@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "updated": "2026-10-21",
+  "exams": {
+    "lgs2027": {
+      "title": "LGS 2027",
+      "date": "2027-06-13T09:30:00+03:00",
+      "official": false,
+      "label": "Tahmini · Haziran 2027 — resmî tarih açıklanmadı",
+      "source": "MEB 2027 takvimi henüz yayımlanmadı"
+    },
+    "yks2027": {
+      "title": "YKS 2027",
+      "date": "2027-06-19T10:15:00+03:00",
+      "official": false,
+      "label": "Tahmini · Haziran 2027 — resmî tarih açıklanmadı",
+      "source": "ÖSYM 2027 takvimi henüz yayımlanmadı"
+    },
+    "kpss2028": {
+      "title": "KPSS Ortaöğretim 2028",
+      "date": "2028-10-22T10:15:00+03:00",
+      "official": false,
+      "label": "Tahmini · Ekim 2028 — resmî tarih açıklanmadı",
+      "source": "KPSS Ortaöğretim 2 yılda bir (çift yıllar) yapılır"
+    }
+  }
+}
