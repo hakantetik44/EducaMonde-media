@@ -1,0 +1,1807 @@
+{
+  "bookId": "ps_milo_lanterne",
+  "language": "en",
+  "title": "Milo's Little Lantern",
+  "voice": "en-US-AvaNeural",
+  "music": "audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "en/audio/p01.mp3",
+      "durationMs": 5224,
+      "matchRatio": 1.0,
+      "transcript": "",
+      "words": [
+        {
+          "w": "In",
+          "s": 80,
+          "e": 313
+        },
+        {
+          "w": "a",
+          "s": 327,
+          "e": 400
+        },
+        {
+          "w": "cozy",
+          "s": 414,
+          "e": 894
+        },
+        {
+          "w": "wooden",
+          "s": 908,
+          "e": 1199
+        },
+        {
+          "w": "house,",
+          "s": 1214,
+          "e": 1708
+        },
+        {
+          "w": "the",
+          "s": 2115,
+          "e": 2246
+        },
+        {
+          "w": "sun",
+          "s": 2260,
+          "e": 2696
+        },
+        {
+          "w": "slowly",
+          "s": 2711,
+          "e": 3336
+        },
+        {
+          "w": "sets",
+          "s": 3350,
+          "e": 3830
+        },
+        {
+          "w": "behind",
+          "s": 3845,
+          "e": 4368
+        },
+        {
+          "w": "the",
+          "s": 4382,
+          "e": 4455
+        },
+        {
+          "w": "hills.",
+          "s": 4470,
+          "e": 5036
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 2,
+      "audio": "en/audio/p02.mp3",
+      "durationMs": 5146,
+      "matchRatio": 1.0,
+      "transcript": "",
+      "words": [
+        {
+          "w": "Milo",
+          "s": 80,
+          "e": 574
+        },
+        {
+          "w": "the",
+          "s": 589,
+          "e": 720
+        },
+        {
+          "w": "little",
+          "s": 734,
+          "e": 1039
+        },
+        {
+          "w": "fox",
+          "s": 1054,
+          "e": 1577
+        },
+        {
+          "w": "puts",
+          "s": 1592,
+          "e": 1868
+        },
+        {
+          "w": "on",
+          "s": 1882,
+          "e": 1999
+        },
+        {
+          "w": "his",
+          "s": 2013,
+          "e": 2158
+        },
+        {
+          "w": "blue",
+          "s": 2173,
+          "e": 2406
+        },
+        {
+          "w": "pajamas",
+          "s": 2420,
+          "e": 3176
+        },
+        {
+          "w": "covered",
+          "s": 3190,
+          "e": 3641
+        },
+        {
+          "w": "with",
+          "s": 3656,
+          "e": 3874
+        },
+        {
+          "w": "pretty",
+          "s": 3888,
+          "e": 4266
+        },
+        {
+          "w": "stars.",
+          "s": 4281,
+          "e": 4978
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 3,
+      "audio": "en/audio/p03.mp3",
+      "durationMs": 6113,
+      "matchRatio": 1.0,
+      "transcript": "",
+      "words": [
+        {
+          "w": "Suddenly,",
+          "s": 80,
+          "e": 821
+        },
+        {
+          "w": "the",
+          "s": 952,
+          "e": 1097
+        },
+        {
+          "w": "bedroom",
+          "s": 1112,
+          "e": 1650
+        },
+        {
+          "w": "turns",
+          "s": 1664,
+          "e": 2100
+        },
+        {
+          "w": "deep",
+          "s": 2129,
+          "e": 2435
+        },
+        {
+          "w": "blue.",
+          "s": 2449,
+          "e": 2914
+        },
+        {
+          "w": "Soft",
+          "s": 3344,
+          "e": 3867
+        },
+        {
+          "w": "shadows",
+          "s": 3882,
+          "e": 4492
+        },
+        {
+          "w": "dance",
+          "s": 4507,
+          "e": 4914
+        },
+        {
+          "w": "across",
+          "s": 4928,
+          "e": 5350
+        },
+        {
+          "w": "the",
+          "s": 5364,
+          "e": 5495
+        },
+        {
+          "w": "wall.",
+          "s": 5510,
+          "e": 5946
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 4,
+      "audio": "en/audio/p04.mp3",
+      "durationMs": 6008,
+      "matchRatio": 1.0,
+      "transcript": "Milo pulls his blanket up to his nose. The night feels a little big, he whispers.",
+      "words": [
+        {
+          "w": "Milo",
+          "s": 180,
+          "e": 520
+        },
+        {
+          "w": "pulls",
+          "s": 520,
+          "e": 920
+        },
+        {
+          "w": "his",
+          "s": 920,
+          "e": 1140
+        },
+        {
+          "w": "blanket",
+          "s": 1140,
+          "e": 1540
+        },
+        {
+          "w": "up",
+          "s": 1540,
+          "e": 1800
+        },
+        {
+          "w": "to",
+          "s": 1800,
+          "e": 1960
+        },
+        {
+          "w": "his",
+          "s": 1960,
+          "e": 2120
+        },
+        {
+          "w": "nose.",
+          "s": 2120,
+          "e": 3280
+        },
+        {
+          "w": "\"The",
+          "s": 3280,
+          "e": 3380
+        },
+        {
+          "w": "night",
+          "s": 3380,
+          "e": 3640
+        },
+        {
+          "w": "feels",
+          "s": 3640,
+          "e": 3980
+        },
+        {
+          "w": "a",
+          "s": 3980,
+          "e": 4140
+        },
+        {
+          "w": "little",
+          "s": 4140,
+          "e": 4340
+        },
+        {
+          "w": "big,\"",
+          "s": 4340,
+          "e": 4760
+        },
+        {
+          "w": "he",
+          "s": 4760,
+          "e": 4960
+        },
+        {
+          "w": "whispers.",
+          "s": 4960,
+          "e": 5340
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "en/audio/p05.mp3",
+      "durationMs": 5068,
+      "matchRatio": 1.0,
+      "transcript": "",
+      "words": [
+        {
+          "w": "Mama",
+          "s": 80,
+          "e": 574
+        },
+        {
+          "w": "Fox",
+          "s": 589,
+          "e": 1025
+        },
+        {
+          "w": "tiptoes",
+          "s": 1039,
+          "e": 1606
+        },
+        {
+          "w": "quietly",
+          "s": 1621,
+          "e": 2275
+        },
+        {
+          "w": "inside",
+          "s": 2289,
+          "e": 2914
+        },
+        {
+          "w": "and",
+          "s": 2943,
+          "e": 3176
+        },
+        {
+          "w": "sits",
+          "s": 3190,
+          "e": 3554
+        },
+        {
+          "w": "right",
+          "s": 3568,
+          "e": 3888
+        },
+        {
+          "w": "beside",
+          "s": 3917,
+          "e": 4310
+        },
+        {
+          "w": "his",
+          "s": 4324,
+          "e": 4499
+        },
+        {
+          "w": "bed.",
+          "s": 4513,
+          "e": 4891
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 6,
+      "audio": "en/audio/p06.mp3",
+      "durationMs": 4859,
+      "matchRatio": 1.0,
+      "transcript": "",
+      "words": [
+        {
+          "w": "She",
+          "s": 80,
+          "e": 385
+        },
+        {
+          "w": "gives",
+          "s": 400,
+          "e": 749
+        },
+        {
+          "w": "him",
+          "s": 763,
+          "e": 952
+        },
+        {
+          "w": "a",
+          "s": 967,
+          "e": 1054
+        },
+        {
+          "w": "little",
+          "s": 1068,
+          "e": 1490
+        },
+        {
+          "w": "golden",
+          "s": 1504,
+          "e": 1970
+        },
+        {
+          "w": "lantern",
+          "s": 1984,
+          "e": 2580
+        },
+        {
+          "w": "that",
+          "s": 2595,
+          "e": 2842
+        },
+        {
+          "w": "glows",
+          "s": 2856,
+          "e": 3336
+        },
+        {
+          "w": "like",
+          "s": 3350,
+          "e": 3525
+        },
+        {
+          "w": "a",
+          "s": 3539,
+          "e": 3656
+        },
+        {
+          "w": "gentle",
+          "s": 3670,
+          "e": 4150
+        },
+        {
+          "w": "sun.",
+          "s": 4164,
+          "e": 4644
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 7,
+      "audio": "en/audio/p07.mp3",
+      "durationMs": 5851,
+      "matchRatio": 1.0,
+      "transcript": "This light keeps your courage safe, sweetheart, whispers Mama with a smile.",
+      "words": [
+        {
+          "w": "\"This",
+          "s": 80,
+          "e": 300
+        },
+        {
+          "w": "light",
+          "s": 300,
+          "e": 640
+        },
+        {
+          "w": "keeps",
+          "s": 640,
+          "e": 980
+        },
+        {
+          "w": "your",
+          "s": 980,
+          "e": 1160
+        },
+        {
+          "w": "courage",
+          "s": 1160,
+          "e": 1640
+        },
+        {
+          "w": "safe,",
+          "s": 1640,
+          "e": 2420
+        },
+        {
+          "w": "sweetheart,\"",
+          "s": 2420,
+          "e": 3660
+        },
+        {
+          "w": "whispers",
+          "s": 3660,
+          "e": 4040
+        },
+        {
+          "w": "Mama",
+          "s": 4040,
+          "e": 4500
+        },
+        {
+          "w": "with",
+          "s": 4500,
+          "e": 4780
+        },
+        {
+          "w": "a",
+          "s": 4780,
+          "e": 4940
+        },
+        {
+          "w": "smile.",
+          "s": 4940,
+          "e": 5920
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "en/audio/p08.mp3",
+      "durationMs": 4362,
+      "matchRatio": 1.0,
+      "transcript": "",
+      "words": [
+        {
+          "w": "Milo",
+          "s": 80,
+          "e": 574
+        },
+        {
+          "w": "climbs",
+          "s": 589,
+          "e": 1039
+        },
+        {
+          "w": "onto",
+          "s": 1054,
+          "e": 1359
+        },
+        {
+          "w": "his",
+          "s": 1374,
+          "e": 1519
+        },
+        {
+          "w": "little",
+          "s": 1534,
+          "e": 1839
+        },
+        {
+          "w": "stool",
+          "s": 1853,
+          "e": 2420
+        },
+        {
+          "w": "and",
+          "s": 2464,
+          "e": 2624
+        },
+        {
+          "w": "looks",
+          "s": 2638,
+          "e": 2943
+        },
+        {
+          "w": "out",
+          "s": 2958,
+          "e": 3132
+        },
+        {
+          "w": "the",
+          "s": 3147,
+          "e": 3263
+        },
+        {
+          "w": "open",
+          "s": 3278,
+          "e": 3612
+        },
+        {
+          "w": "window.",
+          "s": 3626,
+          "e": 4179
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 9,
+      "audio": "en/audio/p09.mp3",
+      "durationMs": 5590,
+      "matchRatio": 1.0,
+      "transcript": "",
+      "words": [
+        {
+          "w": "Up",
+          "s": 80,
+          "e": 342
+        },
+        {
+          "w": "above,",
+          "s": 356,
+          "e": 894
+        },
+        {
+          "w": "a",
+          "s": 1141,
+          "e": 1214
+        },
+        {
+          "w": "thousand",
+          "s": 1228,
+          "e": 1795
+        },
+        {
+          "w": "stars",
+          "s": 1810,
+          "e": 2289
+        },
+        {
+          "w": "twinkle",
+          "s": 2304,
+          "e": 2783
+        },
+        {
+          "w": "in",
+          "s": 2798,
+          "e": 2929
+        },
+        {
+          "w": "the",
+          "s": 2943,
+          "e": 3060
+        },
+        {
+          "w": "blue",
+          "s": 3074,
+          "e": 3336
+        },
+        {
+          "w": "sky",
+          "s": 3350,
+          "e": 3844
+        },
+        {
+          "w": "like",
+          "s": 3859,
+          "e": 4164
+        },
+        {
+          "w": "tiny",
+          "s": 4179,
+          "e": 4644
+        },
+        {
+          "w": "diamonds.",
+          "s": 4658,
+          "e": 5400
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 10,
+      "audio": "en/audio/p10.mp3",
+      "durationMs": 6113,
+      "matchRatio": 1.0,
+      "transcript": "Milo steps gently into the sleepy garden. His lantern lights the mossy path.",
+      "words": [
+        {
+          "w": "Milo",
+          "s": 180,
+          "e": 540
+        },
+        {
+          "w": "steps",
+          "s": 540,
+          "e": 940
+        },
+        {
+          "w": "gently",
+          "s": 940,
+          "e": 1460
+        },
+        {
+          "w": "into",
+          "s": 1460,
+          "e": 1880
+        },
+        {
+          "w": "the",
+          "s": 1880,
+          "e": 2080
+        },
+        {
+          "w": "sleepy",
+          "s": 2080,
+          "e": 2500
+        },
+        {
+          "w": "garden.",
+          "s": 2500,
+          "e": 3740
+        },
+        {
+          "w": "His",
+          "s": 3740,
+          "e": 3860
+        },
+        {
+          "w": "lantern",
+          "s": 3860,
+          "e": 4420
+        },
+        {
+          "w": "lights",
+          "s": 4420,
+          "e": 4820
+        },
+        {
+          "w": "the",
+          "s": 4820,
+          "e": 5120
+        },
+        {
+          "w": "mossy",
+          "s": 5120,
+          "e": 5500
+        },
+        {
+          "w": "path.",
+          "s": 5500,
+          "e": 6300
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "en/audio/p11.mp3",
+      "durationMs": 6008,
+      "matchRatio": 1.0,
+      "transcript": "",
+      "words": [
+        {
+          "w": "Right",
+          "s": 80,
+          "e": 400
+        },
+        {
+          "w": "away,",
+          "s": 414,
+          "e": 908
+        },
+        {
+          "w": "three",
+          "s": 1257,
+          "e": 1563
+        },
+        {
+          "w": "tiny",
+          "s": 1577,
+          "e": 2013
+        },
+        {
+          "w": "golden",
+          "s": 2028,
+          "e": 2522
+        },
+        {
+          "w": "fireflies",
+          "s": 2536,
+          "e": 3438
+        },
+        {
+          "w": "float",
+          "s": 3452,
+          "e": 3888
+        },
+        {
+          "w": "closer",
+          "s": 3903,
+          "e": 4470
+        },
+        {
+          "w": "to",
+          "s": 4484,
+          "e": 4600
+        },
+        {
+          "w": "dance",
+          "s": 4615,
+          "e": 5022
+        },
+        {
+          "w": "around",
+          "s": 5036,
+          "e": 5400
+        },
+        {
+          "w": "him.",
+          "s": 5414,
+          "e": 5792
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 12,
+      "audio": "en/audio/p12.mp3",
+      "durationMs": 5329,
+      "matchRatio": 1.0,
+      "transcript": "",
+      "words": [
+        {
+          "w": "The",
+          "s": 80,
+          "e": 269
+        },
+        {
+          "w": "night",
+          "s": 284,
+          "e": 690
+        },
+        {
+          "w": "is",
+          "s": 749,
+          "e": 908
+        },
+        {
+          "w": "not",
+          "s": 923,
+          "e": 1243
+        },
+        {
+          "w": "empty",
+          "s": 1330,
+          "e": 1693
+        },
+        {
+          "w": "at",
+          "s": 1708,
+          "e": 1824
+        },
+        {
+          "w": "all:",
+          "s": 1839,
+          "e": 2275
+        },
+        {
+          "w": "it",
+          "s": 2638,
+          "e": 2725
+        },
+        {
+          "w": "is",
+          "s": 2740,
+          "e": 2929
+        },
+        {
+          "w": "full",
+          "s": 2943,
+          "e": 3278
+        },
+        {
+          "w": "of",
+          "s": 3292,
+          "e": 3452
+        },
+        {
+          "w": "glowing",
+          "s": 3467,
+          "e": 4092
+        },
+        {
+          "w": "little",
+          "s": 4106,
+          "e": 4382
+        },
+        {
+          "w": "secrets!",
+          "s": 4397,
+          "e": 5167
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 13,
+      "audio": "en/audio/p13.mp3",
+      "durationMs": 6060,
+      "matchRatio": 1.0,
+      "transcript": "Near a big oak tree, Milo hears a tiny sniffle. It is a baby hedgehog.",
+      "words": [
+        {
+          "w": "Near",
+          "s": 160,
+          "e": 280
+        },
+        {
+          "w": "a",
+          "s": 280,
+          "e": 480
+        },
+        {
+          "w": "big",
+          "s": 480,
+          "e": 760
+        },
+        {
+          "w": "oak",
+          "s": 760,
+          "e": 920
+        },
+        {
+          "w": "tree,",
+          "s": 920,
+          "e": 1560
+        },
+        {
+          "w": "Milo",
+          "s": 1560,
+          "e": 1900
+        },
+        {
+          "w": "hears",
+          "s": 1900,
+          "e": 2300
+        },
+        {
+          "w": "a",
+          "s": 2300,
+          "e": 2500
+        },
+        {
+          "w": "tiny",
+          "s": 2500,
+          "e": 2940
+        },
+        {
+          "w": "sniffle.",
+          "s": 2940,
+          "e": 4160
+        },
+        {
+          "w": "It",
+          "s": 4160,
+          "e": 4240
+        },
+        {
+          "w": "is",
+          "s": 4240,
+          "e": 4420
+        },
+        {
+          "w": "a",
+          "s": 4420,
+          "e": 4540
+        },
+        {
+          "w": "baby",
+          "s": 4540,
+          "e": 4980
+        },
+        {
+          "w": "hedgehog!",
+          "s": 4980,
+          "e": 5720
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "en/audio/p14.mp3",
+      "durationMs": 4650,
+      "matchRatio": 1.0,
+      "transcript": "",
+      "words": [
+        {
+          "w": "Milo",
+          "s": 80,
+          "e": 574
+        },
+        {
+          "w": "shares",
+          "s": 589,
+          "e": 1010
+        },
+        {
+          "w": "the",
+          "s": 1025,
+          "e": 1156
+        },
+        {
+          "w": "light",
+          "s": 1170,
+          "e": 1417
+        },
+        {
+          "w": "of",
+          "s": 1432,
+          "e": 1519
+        },
+        {
+          "w": "his",
+          "s": 1534,
+          "e": 1693
+        },
+        {
+          "w": "lantern",
+          "s": 1708,
+          "e": 2217
+        },
+        {
+          "w": "to",
+          "s": 2231,
+          "e": 2347
+        },
+        {
+          "w": "help",
+          "s": 2362,
+          "e": 2594
+        },
+        {
+          "w": "his",
+          "s": 2609,
+          "e": 2783
+        },
+        {
+          "w": "new",
+          "s": 2798,
+          "e": 3118
+        },
+        {
+          "w": "friend",
+          "s": 3132,
+          "e": 3583
+        },
+        {
+          "w": "find",
+          "s": 3597,
+          "e": 3917
+        },
+        {
+          "w": "home.",
+          "s": 3932,
+          "e": 4426
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 15,
+      "audio": "en/audio/p15.mp3",
+      "durationMs": 4598,
+      "matchRatio": 1.0,
+      "transcript": "",
+      "words": [
+        {
+          "w": "On",
+          "s": 80,
+          "e": 342
+        },
+        {
+          "w": "a",
+          "s": 356,
+          "e": 416
+        },
+        {
+          "w": "high",
+          "s": 414,
+          "e": 690
+        },
+        {
+          "w": "branch,",
+          "s": 705,
+          "e": 1272
+        },
+        {
+          "w": "a",
+          "s": 1403,
+          "e": 1504
+        },
+        {
+          "w": "gentle",
+          "s": 1519,
+          "e": 2057
+        },
+        {
+          "w": "white",
+          "s": 2071,
+          "e": 2333
+        },
+        {
+          "w": "owl",
+          "s": 2347,
+          "e": 2595
+        },
+        {
+          "w": "opens",
+          "s": 2609,
+          "e": 3002
+        },
+        {
+          "w": "her",
+          "s": 3016,
+          "e": 3176
+        },
+        {
+          "w": "big",
+          "s": 3190,
+          "e": 3496
+        },
+        {
+          "w": "round",
+          "s": 3510,
+          "e": 3845
+        },
+        {
+          "w": "eyes.",
+          "s": 3859,
+          "e": 4397
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 16,
+      "audio": "en/audio/p16.mp3",
+      "durationMs": 5433,
+      "matchRatio": 1.0,
+      "transcript": "Good evening, Milo. Thank you for being so kind to the garden animals, she says.",
+      "words": [
+        {
+          "w": "\"Good",
+          "s": 100,
+          "e": 260
+        },
+        {
+          "w": "evening,",
+          "s": 260,
+          "e": 820
+        },
+        {
+          "w": "Milo!",
+          "s": 820,
+          "e": 1820
+        },
+        {
+          "w": "Thank",
+          "s": 1820,
+          "e": 2000
+        },
+        {
+          "w": "you",
+          "s": 2000,
+          "e": 2200
+        },
+        {
+          "w": "for",
+          "s": 2200,
+          "e": 2400
+        },
+        {
+          "w": "being",
+          "s": 2400,
+          "e": 2620
+        },
+        {
+          "w": "so",
+          "s": 2620,
+          "e": 2980
+        },
+        {
+          "w": "kind",
+          "s": 2980,
+          "e": 3340
+        },
+        {
+          "w": "to",
+          "s": 3340,
+          "e": 3500
+        },
+        {
+          "w": "the",
+          "s": 3500,
+          "e": 3640
+        },
+        {
+          "w": "garden",
+          "s": 3640,
+          "e": 3900
+        },
+        {
+          "w": "animals,\"",
+          "s": 3900,
+          "e": 4400
+        },
+        {
+          "w": "she",
+          "s": 4400,
+          "e": 4640
+        },
+        {
+          "w": "says.",
+          "s": 4640,
+          "e": 5020
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "en/audio/p17.mp3",
+      "durationMs": 5094,
+      "matchRatio": 1.0,
+      "transcript": "",
+      "words": [
+        {
+          "w": "The",
+          "s": 80,
+          "e": 269
+        },
+        {
+          "w": "owl",
+          "s": 284,
+          "e": 531
+        },
+        {
+          "w": "watches",
+          "s": 545,
+          "e": 1097
+        },
+        {
+          "w": "kindly",
+          "s": 1112,
+          "e": 1664
+        },
+        {
+          "w": "over",
+          "s": 1679,
+          "e": 2057
+        },
+        {
+          "w": "everyone",
+          "s": 2129,
+          "e": 2624
+        },
+        {
+          "w": "while",
+          "s": 2638,
+          "e": 2827
+        },
+        {
+          "w": "the",
+          "s": 2842,
+          "e": 2958
+        },
+        {
+          "w": "children",
+          "s": 2972,
+          "e": 3612
+        },
+        {
+          "w": "are",
+          "s": 3641,
+          "e": 3903
+        },
+        {
+          "w": "fast",
+          "s": 3917,
+          "e": 4455
+        },
+        {
+          "w": "asleep.",
+          "s": 4470,
+          "e": 5051
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 18,
+      "audio": "en/audio/p18.mp3",
+      "durationMs": 5538,
+      "matchRatio": 1.0,
+      "transcript": "",
+      "words": [
+        {
+          "w": "By",
+          "s": 80,
+          "e": 327
+        },
+        {
+          "w": "the",
+          "s": 342,
+          "e": 472
+        },
+        {
+          "w": "quiet",
+          "s": 487,
+          "e": 981
+        },
+        {
+          "w": "pond,",
+          "s": 996,
+          "e": 1490
+        },
+        {
+          "w": "the",
+          "s": 1853,
+          "e": 1970
+        },
+        {
+          "w": "calm",
+          "s": 1984,
+          "e": 2406
+        },
+        {
+          "w": "water",
+          "s": 2420,
+          "e": 2871
+        },
+        {
+          "w": "reflects",
+          "s": 2885,
+          "e": 3467
+        },
+        {
+          "w": "the",
+          "s": 3481,
+          "e": 3626
+        },
+        {
+          "w": "round",
+          "s": 3641,
+          "e": 4063
+        },
+        {
+          "w": "moon",
+          "s": 4077,
+          "e": 4470
+        },
+        {
+          "w": "like",
+          "s": 4484,
+          "e": 4702
+        },
+        {
+          "w": "a",
+          "s": 4731,
+          "e": 4791
+        },
+        {
+          "w": "mirror.",
+          "s": 4789,
+          "e": 5356
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 19,
+      "audio": "en/audio/p19.mp3",
+      "durationMs": 6635,
+      "matchRatio": 1.0,
+      "transcript": "",
+      "words": [
+        {
+          "w": "Milo",
+          "s": 80,
+          "e": 589
+        },
+        {
+          "w": "takes",
+          "s": 603,
+          "e": 967
+        },
+        {
+          "w": "a",
+          "s": 981,
+          "e": 1054
+        },
+        {
+          "w": "slow",
+          "s": 1068,
+          "e": 1548
+        },
+        {
+          "w": "breath",
+          "s": 1563,
+          "e": 2013
+        },
+        {
+          "w": "and",
+          "s": 2028,
+          "e": 2173
+        },
+        {
+          "w": "smiles.",
+          "s": 2188,
+          "e": 2943
+        },
+        {
+          "w": "His",
+          "s": 3373,
+          "e": 3635
+        },
+        {
+          "w": "heart",
+          "s": 3649,
+          "e": 4013
+        },
+        {
+          "w": "now",
+          "s": 4027,
+          "e": 4289
+        },
+        {
+          "w": "feels",
+          "s": 4303,
+          "e": 4768
+        },
+        {
+          "w": "warm",
+          "s": 4783,
+          "e": 5437
+        },
+        {
+          "w": "and",
+          "s": 5597,
+          "e": 5728
+        },
+        {
+          "w": "peaceful.",
+          "s": 5742,
+          "e": 6440
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 20,
+      "audio": "en/audio/p20.mp3",
+      "durationMs": 5982,
+      "matchRatio": 1.0,
+      "transcript": "Back in his bedroom, Milo places his golden lantern safely on the nightstand.",
+      "words": [
+        {
+          "w": "Back",
+          "s": 100,
+          "e": 340
+        },
+        {
+          "w": "in",
+          "s": 340,
+          "e": 560
+        },
+        {
+          "w": "his",
+          "s": 560,
+          "e": 680
+        },
+        {
+          "w": "bedroom,",
+          "s": 680,
+          "e": 1840
+        },
+        {
+          "w": "Milo",
+          "s": 1840,
+          "e": 2120
+        },
+        {
+          "w": "places",
+          "s": 2120,
+          "e": 2620
+        },
+        {
+          "w": "his",
+          "s": 2620,
+          "e": 2960
+        },
+        {
+          "w": "golden",
+          "s": 2960,
+          "e": 3440
+        },
+        {
+          "w": "lantern",
+          "s": 3440,
+          "e": 3860
+        },
+        {
+          "w": "safely",
+          "s": 3860,
+          "e": 4520
+        },
+        {
+          "w": "on",
+          "s": 4520,
+          "e": 4820
+        },
+        {
+          "w": "the",
+          "s": 4820,
+          "e": 4980
+        },
+        {
+          "w": "nightstand.",
+          "s": 4980,
+          "e": 5460
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "en/audio/p21.mp3",
+      "durationMs": 5120,
+      "matchRatio": 1.0,
+      "transcript": "",
+      "words": [
+        {
+          "w": "Mama",
+          "s": 80,
+          "e": 560
+        },
+        {
+          "w": "kisses",
+          "s": 574,
+          "e": 981
+        },
+        {
+          "w": "his",
+          "s": 996,
+          "e": 1199
+        },
+        {
+          "w": "forehead",
+          "s": 1214,
+          "e": 1810
+        },
+        {
+          "w": "tenderly",
+          "s": 1824,
+          "e": 2522
+        },
+        {
+          "w": "and",
+          "s": 2536,
+          "e": 2725
+        },
+        {
+          "w": "tucks",
+          "s": 2754,
+          "e": 3147
+        },
+        {
+          "w": "in",
+          "s": 3161,
+          "e": 3249
+        },
+        {
+          "w": "his",
+          "s": 3263,
+          "e": 3408
+        },
+        {
+          "w": "soft",
+          "s": 3423,
+          "e": 3845
+        },
+        {
+          "w": "cozy",
+          "s": 3859,
+          "e": 4281
+        },
+        {
+          "w": "blanket.",
+          "s": 4295,
+          "e": 4935
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 22,
+      "audio": "en/audio/p22.mp3",
+      "durationMs": 5590,
+      "matchRatio": 1.0,
+      "transcript": "",
+      "words": [
+        {
+          "w": "\"Good",
+          "s": 80,
+          "e": 313
+        },
+        {
+          "w": "night,",
+          "s": 327,
+          "e": 589
+        },
+        {
+          "w": "Mama.",
+          "s": 618,
+          "e": 1126
+        },
+        {
+          "w": "The",
+          "s": 1556,
+          "e": 1745
+        },
+        {
+          "w": "night",
+          "s": 1760,
+          "e": 2108
+        },
+        {
+          "w": "really",
+          "s": 2123,
+          "e": 2545
+        },
+        {
+          "w": "is",
+          "s": 2559,
+          "e": 2763
+        },
+        {
+          "w": "beautiful,\"",
+          "s": 2777,
+          "e": 3533
+        },
+        {
+          "w": "says",
+          "s": 3635,
+          "e": 3969
+        },
+        {
+          "w": "Milo",
+          "s": 3984,
+          "e": 4579
+        },
+        {
+          "w": "with",
+          "s": 4594,
+          "e": 4768
+        },
+        {
+          "w": "a",
+          "s": 4783,
+          "e": 4843
+        },
+        {
+          "w": "yawn.",
+          "s": 4841,
+          "e": 5393
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 23,
+      "audio": "en/audio/p23.mp3",
+      "durationMs": 4989,
+      "matchRatio": 0.923,
+      "transcript": "",
+      "words": [
+        {
+          "w": "Milo's",
+          "s": 80,
+          "e": 676
+        },
+        {
+          "w": "eyes",
+          "s": 690,
+          "e": 1054
+        },
+        {
+          "w": "gently",
+          "s": 1068,
+          "e": 1461
+        },
+        {
+          "w": "close",
+          "s": 1475,
+          "e": 1897
+        },
+        {
+          "w": "to",
+          "s": 1911,
+          "e": 2013
+        },
+        {
+          "w": "the",
+          "s": 2028,
+          "e": 2158
+        },
+        {
+          "w": "rhythm",
+          "s": 2173,
+          "e": 2624
+        },
+        {
+          "w": "of",
+          "s": 2667,
+          "e": 2813
+        },
+        {
+          "w": "a",
+          "s": 2827,
+          "e": 2914
+        },
+        {
+          "w": "sweet",
+          "s": 2929,
+          "e": 3481
+        },
+        {
+          "w": "bedtime",
+          "s": 3496,
+          "e": 4019
+        },
+        {
+          "w": "lullaby.",
+          "s": 4034,
+          "e": 4746
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 24,
+      "audio": "en/audio/p24.mp3",
+      "durationMs": 6348,
+      "matchRatio": 1.0,
+      "transcript": "Under his starry blanket, the little fox is already dreaming the sweetest dreams.",
+      "words": [
+        {
+          "w": "Under",
+          "s": 100,
+          "e": 320
+        },
+        {
+          "w": "his",
+          "s": 320,
+          "e": 600
+        },
+        {
+          "w": "starry",
+          "s": 600,
+          "e": 1020
+        },
+        {
+          "w": "blanket,",
+          "s": 1020,
+          "e": 2240
+        },
+        {
+          "w": "the",
+          "s": 2240,
+          "e": 2340
+        },
+        {
+          "w": "little",
+          "s": 2340,
+          "e": 2600
+        },
+        {
+          "w": "fox",
+          "s": 2600,
+          "e": 3080
+        },
+        {
+          "w": "is",
+          "s": 3080,
+          "e": 3300
+        },
+        {
+          "w": "already",
+          "s": 3300,
+          "e": 3780
+        },
+        {
+          "w": "dreaming",
+          "s": 3780,
+          "e": 4400
+        },
+        {
+          "w": "the",
+          "s": 4400,
+          "e": 4680
+        },
+        {
+          "w": "sweetest",
+          "s": 4680,
+          "e": 5320
+        },
+        {
+          "w": "dreams.",
+          "s": 5320,
+          "e": 5780
+        }
+      ]
+    }
+  ]
+}

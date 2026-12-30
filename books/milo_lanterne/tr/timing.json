@@ -1,0 +1,1370 @@
+{
+  "bookId": "ps_milo_lanterne",
+  "language": "tr",
+  "title": "Milo'nun Küçük Feneri",
+  "voice": "tr-TR-EmelNeural",
+  "music": "audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr/audio/p01.mp3",
+      "durationMs": 4362,
+      "matchRatio": 1.0,
+      "transcript": "Küçük ahşap bir evde, güneş tepelerin ardında yavaşça batıyor.",
+      "words": [
+        {
+          "w": "Küçük",
+          "s": 20,
+          "e": 400
+        },
+        {
+          "w": "ahşap",
+          "s": 400,
+          "e": 840
+        },
+        {
+          "w": "bir",
+          "s": 840,
+          "e": 1060
+        },
+        {
+          "w": "evde,",
+          "s": 1060,
+          "e": 1660
+        },
+        {
+          "w": "güneş",
+          "s": 1660,
+          "e": 1940
+        },
+        {
+          "w": "tepelerin",
+          "s": 1940,
+          "e": 2500
+        },
+        {
+          "w": "ardında",
+          "s": 2500,
+          "e": 2960
+        },
+        {
+          "w": "yavaşça",
+          "s": 2960,
+          "e": 3540
+        },
+        {
+          "w": "batıyor.",
+          "s": 3540,
+          "e": 4360
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr/audio/p02.mp3",
+      "durationMs": 4728,
+      "matchRatio": 1.0,
+      "transcript": "Küçük tilki Milo, güzel yıldızlarla süslü mavi pijamasını giyiyor.",
+      "words": [
+        {
+          "w": "Küçük",
+          "s": 40,
+          "e": 400
+        },
+        {
+          "w": "tilki",
+          "s": 400,
+          "e": 820
+        },
+        {
+          "w": "Milo,",
+          "s": 820,
+          "e": 1480
+        },
+        {
+          "w": "güzel",
+          "s": 1480,
+          "e": 1720
+        },
+        {
+          "w": "yıldızlarla",
+          "s": 1720,
+          "e": 2520
+        },
+        {
+          "w": "süslü",
+          "s": 2520,
+          "e": 2940
+        },
+        {
+          "w": "mavi",
+          "s": 2940,
+          "e": 3280
+        },
+        {
+          "w": "pijamasını",
+          "s": 3280,
+          "e": 3980
+        },
+        {
+          "w": "giyiyor.",
+          "s": 3980,
+          "e": 4360
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr/audio/p03.mp3",
+      "durationMs": 5486,
+      "matchRatio": 1.0,
+      "transcript": "Birden oda masmavi oluyor. Gölgeler duvarda dans ediyor.",
+      "words": [
+        {
+          "w": "Birden",
+          "s": 100,
+          "e": 580
+        },
+        {
+          "w": "oda",
+          "s": 580,
+          "e": 880
+        },
+        {
+          "w": "masmavi",
+          "s": 880,
+          "e": 1420
+        },
+        {
+          "w": "oluyor.",
+          "s": 1420,
+          "e": 2280
+        },
+        {
+          "w": "Gölgeler",
+          "s": 3300,
+          "e": 3820
+        },
+        {
+          "w": "duvarda",
+          "s": 3820,
+          "e": 4400
+        },
+        {
+          "w": "dans",
+          "s": 4400,
+          "e": 4720
+        },
+        {
+          "w": "ediyor.",
+          "s": 4720,
+          "e": 5520
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr/audio/p04.mp3",
+      "durationMs": 6426,
+      "matchRatio": 1.0,
+      "transcript": "Milo yorganını burnuna kadar çekiyor. Gece biraz büyük diye fısıldıyor.",
+      "words": [
+        {
+          "w": "Milo",
+          "s": 120,
+          "e": 420
+        },
+        {
+          "w": "yorganını",
+          "s": 420,
+          "e": 1020
+        },
+        {
+          "w": "burnuna",
+          "s": 1020,
+          "e": 1500
+        },
+        {
+          "w": "kadar",
+          "s": 1500,
+          "e": 1840
+        },
+        {
+          "w": "çekiyor.",
+          "s": 1840,
+          "e": 2940
+        },
+        {
+          "w": "\"Gece",
+          "s": 3840,
+          "e": 4100
+        },
+        {
+          "w": "biraz",
+          "s": 4100,
+          "e": 4540
+        },
+        {
+          "w": "büyük,\"",
+          "s": 4540,
+          "e": 4980
+        },
+        {
+          "w": "diye",
+          "s": 4980,
+          "e": 5360
+        },
+        {
+          "w": "fısıldıyor.",
+          "s": 5360,
+          "e": 6520
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr/audio/p05.mp3",
+      "durationMs": 5303,
+      "matchRatio": 1.0,
+      "transcript": "Anne tilki hiç ses çıkarmadan giriyor ve yatağının hemen yanına oturuyor.",
+      "words": [
+        {
+          "w": "Anne",
+          "s": 120,
+          "e": 420
+        },
+        {
+          "w": "tilki",
+          "s": 420,
+          "e": 820
+        },
+        {
+          "w": "hiç",
+          "s": 820,
+          "e": 1100
+        },
+        {
+          "w": "ses",
+          "s": 1100,
+          "e": 1400
+        },
+        {
+          "w": "çıkarmadan",
+          "s": 1400,
+          "e": 2120
+        },
+        {
+          "w": "giriyor",
+          "s": 2120,
+          "e": 2620
+        },
+        {
+          "w": "ve",
+          "s": 2620,
+          "e": 3040
+        },
+        {
+          "w": "yatağının",
+          "s": 3040,
+          "e": 3600
+        },
+        {
+          "w": "hemen",
+          "s": 3600,
+          "e": 3960
+        },
+        {
+          "w": "yanına",
+          "s": 3960,
+          "e": 4400
+        },
+        {
+          "w": "oturuyor.",
+          "s": 4400,
+          "e": 4940
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr/audio/p06.mp3",
+      "durationMs": 4415,
+      "matchRatio": 1.0,
+      "transcript": "Ona yumuşacık bir güneş gibi parlayan küçük altın bir fener veriyor.",
+      "words": [
+        {
+          "w": "Ona",
+          "s": 140,
+          "e": 300
+        },
+        {
+          "w": "yumuşacık",
+          "s": 300,
+          "e": 980
+        },
+        {
+          "w": "bir",
+          "s": 980,
+          "e": 1140
+        },
+        {
+          "w": "güneş",
+          "s": 1140,
+          "e": 1460
+        },
+        {
+          "w": "gibi",
+          "s": 1460,
+          "e": 1680
+        },
+        {
+          "w": "parlayan",
+          "s": 1680,
+          "e": 2260
+        },
+        {
+          "w": "küçük",
+          "s": 2260,
+          "e": 2580
+        },
+        {
+          "w": "altın",
+          "s": 2580,
+          "e": 3120
+        },
+        {
+          "w": "bir",
+          "s": 3120,
+          "e": 3280
+        },
+        {
+          "w": "fener",
+          "s": 3280,
+          "e": 3560
+        },
+        {
+          "w": "veriyor.",
+          "s": 3560,
+          "e": 4380
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr/audio/p07.mp3",
+      "durationMs": 4885,
+      "matchRatio": 1.0,
+      "transcript": "''Bu ışık cesaretini korur canım'' diye fısıldıyor annesi gülümseyerek.",
+      "words": [
+        {
+          "w": "\"Bu",
+          "s": 100,
+          "e": 240
+        },
+        {
+          "w": "ışık",
+          "s": 240,
+          "e": 600
+        },
+        {
+          "w": "cesaretini",
+          "s": 600,
+          "e": 1380
+        },
+        {
+          "w": "korur",
+          "s": 1380,
+          "e": 1740
+        },
+        {
+          "w": "canım,\"",
+          "s": 1740,
+          "e": 2260
+        },
+        {
+          "w": "diye",
+          "s": 2260,
+          "e": 2680
+        },
+        {
+          "w": "fısıldıyor",
+          "s": 2680,
+          "e": 3340
+        },
+        {
+          "w": "annesi",
+          "s": 3340,
+          "e": 3840
+        },
+        {
+          "w": "gülümseyerek.",
+          "s": 3840,
+          "e": 5320
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr/audio/p08.mp3",
+      "durationMs": 3657,
+      "matchRatio": 1.0,
+      "transcript": "Milo taburesine çıkıp açık pencereden dışarı bakıyor.",
+      "words": [
+        {
+          "w": "Milo",
+          "s": 120,
+          "e": 400
+        },
+        {
+          "w": "taburesine",
+          "s": 400,
+          "e": 1000
+        },
+        {
+          "w": "çıkıp",
+          "s": 1000,
+          "e": 1380
+        },
+        {
+          "w": "açık",
+          "s": 1380,
+          "e": 1680
+        },
+        {
+          "w": "pencereden",
+          "s": 1680,
+          "e": 2360
+        },
+        {
+          "w": "dışarı",
+          "s": 2360,
+          "e": 2840
+        },
+        {
+          "w": "bakıyor.",
+          "s": 2840,
+          "e": 3620
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr/audio/p09.mp3",
+      "durationMs": 5042,
+      "matchRatio": 1.0,
+      "transcript": "Yukarıda binlerce yıldız, minik elmaslar gibi mavi gökte ışıldıyor.",
+      "words": [
+        {
+          "w": "Yukarıda",
+          "s": 80,
+          "e": 660
+        },
+        {
+          "w": "binlerce",
+          "s": 660,
+          "e": 1260
+        },
+        {
+          "w": "yıldız,",
+          "s": 1260,
+          "e": 2060
+        },
+        {
+          "w": "minik",
+          "s": 2060,
+          "e": 2420
+        },
+        {
+          "w": "elmaslar",
+          "s": 2420,
+          "e": 3100
+        },
+        {
+          "w": "gibi",
+          "s": 3100,
+          "e": 3300
+        },
+        {
+          "w": "mavi",
+          "s": 3300,
+          "e": 3720
+        },
+        {
+          "w": "gökte",
+          "s": 3720,
+          "e": 4100
+        },
+        {
+          "w": "ışıldıyor.",
+          "s": 4100,
+          "e": 5000
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr/audio/p10.mp3",
+      "durationMs": 6243,
+      "matchRatio": 1.0,
+      "transcript": "Milo patilerini uykulu bahçeye basıyor. Feneri patikayı aydınlatıyor.",
+      "words": [
+        {
+          "w": "Milo",
+          "s": 100,
+          "e": 520
+        },
+        {
+          "w": "patilerini",
+          "s": 520,
+          "e": 1060
+        },
+        {
+          "w": "uykulu",
+          "s": 1060,
+          "e": 1500
+        },
+        {
+          "w": "bahçeye",
+          "s": 1500,
+          "e": 2020
+        },
+        {
+          "w": "basıyor.",
+          "s": 2020,
+          "e": 3020
+        },
+        {
+          "w": "Feneri",
+          "s": 3980,
+          "e": 4420
+        },
+        {
+          "w": "patikayı",
+          "s": 4420,
+          "e": 4960
+        },
+        {
+          "w": "aydınlatıyor.",
+          "s": 4960,
+          "e": 6320
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr/audio/p11.mp3",
+      "durationMs": 4911,
+      "matchRatio": 1.0,
+      "transcript": "",
+      "words": [
+        {
+          "w": "Hemen",
+          "s": 80,
+          "e": 502
+        },
+        {
+          "w": "üç",
+          "s": 545,
+          "e": 734
+        },
+        {
+          "w": "minik",
+          "s": 836,
+          "e": 1127
+        },
+        {
+          "w": "altın",
+          "s": 1141,
+          "e": 1563
+        },
+        {
+          "w": "ateşböceği",
+          "s": 1563,
+          "e": 2275
+        },
+        {
+          "w": "etrafında",
+          "s": 2275,
+          "e": 2943
+        },
+        {
+          "w": "dans",
+          "s": 2943,
+          "e": 3307
+        },
+        {
+          "w": "etmek",
+          "s": 3307,
+          "e": 3641
+        },
+        {
+          "w": "için",
+          "s": 3641,
+          "e": 3946
+        },
+        {
+          "w": "yaklaşıyor.",
+          "s": 3946,
+          "e": 4717
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 12,
+      "audio": "tr/audio/p12.mp3",
+      "durationMs": 4232,
+      "matchRatio": 1.0,
+      "transcript": "",
+      "words": [
+        {
+          "w": "Gece",
+          "s": 80,
+          "e": 472
+        },
+        {
+          "w": "hiç",
+          "s": 472,
+          "e": 720
+        },
+        {
+          "w": "de",
+          "s": 734,
+          "e": 894
+        },
+        {
+          "w": "boş",
+          "s": 894,
+          "e": 1199
+        },
+        {
+          "w": "değilmiş:",
+          "s": 1199,
+          "e": 1810
+        },
+        {
+          "w": "ışıklı",
+          "s": 1984,
+          "e": 2435
+        },
+        {
+          "w": "küçük",
+          "s": 2435,
+          "e": 2783
+        },
+        {
+          "w": "sırlarla",
+          "s": 2783,
+          "e": 3336
+        },
+        {
+          "w": "doluymuş!",
+          "s": 3336,
+          "e": 4004
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 13,
+      "audio": "tr/audio/p13.mp3",
+      "durationMs": 6243,
+      "matchRatio": 1.0,
+      "transcript": "Büyük bir ağacın yanında milo minik bir iç çekiş duyuyor. Bu bir bebek kirpi.",
+      "words": [
+        {
+          "w": "Büyük",
+          "s": 100,
+          "e": 440
+        },
+        {
+          "w": "bir",
+          "s": 440,
+          "e": 540
+        },
+        {
+          "w": "ağacın",
+          "s": 540,
+          "e": 1020
+        },
+        {
+          "w": "yanında",
+          "s": 1020,
+          "e": 1500
+        },
+        {
+          "w": "Milo",
+          "s": 1500,
+          "e": 1900
+        },
+        {
+          "w": "minik",
+          "s": 1900,
+          "e": 2220
+        },
+        {
+          "w": "bir",
+          "s": 2220,
+          "e": 2440
+        },
+        {
+          "w": "iç",
+          "s": 2440,
+          "e": 2580
+        },
+        {
+          "w": "çekiş",
+          "s": 2580,
+          "e": 2940
+        },
+        {
+          "w": "duyuyor.",
+          "s": 2940,
+          "e": 3940
+        },
+        {
+          "w": "Bu",
+          "s": 4780,
+          "e": 4900
+        },
+        {
+          "w": "bir",
+          "s": 4900,
+          "e": 5120
+        },
+        {
+          "w": "bebek",
+          "s": 5120,
+          "e": 5480
+        },
+        {
+          "w": "kirpi!",
+          "s": 5480,
+          "e": 6400
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr/audio/p14.mp3",
+      "durationMs": 4807,
+      "matchRatio": 1.0,
+      "transcript": "",
+      "words": [
+        {
+          "w": "Milo",
+          "s": 80,
+          "e": 443
+        },
+        {
+          "w": "yeni",
+          "s": 458,
+          "e": 749
+        },
+        {
+          "w": "arkadaşının",
+          "s": 749,
+          "e": 1548
+        },
+        {
+          "w": "evine",
+          "s": 1563,
+          "e": 1940
+        },
+        {
+          "w": "dönmesi",
+          "s": 1940,
+          "e": 2435
+        },
+        {
+          "w": "için",
+          "s": 2435,
+          "e": 2754
+        },
+        {
+          "w": "fenerinin",
+          "s": 2754,
+          "e": 3336
+        },
+        {
+          "w": "ışığını",
+          "s": 3350,
+          "e": 3757
+        },
+        {
+          "w": "paylaşıyor.",
+          "s": 3757,
+          "e": 4571
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 15,
+      "audio": "tr/audio/p15.mp3",
+      "durationMs": 5224,
+      "matchRatio": 1.0,
+      "transcript": "",
+      "words": [
+        {
+          "w": "Yüksek",
+          "s": 80,
+          "e": 531
+        },
+        {
+          "w": "bir",
+          "s": 531,
+          "e": 705
+        },
+        {
+          "w": "dalda",
+          "s": 705,
+          "e": 1126
+        },
+        {
+          "w": "yumuşacık",
+          "s": 1127,
+          "e": 1766
+        },
+        {
+          "w": "beyaz",
+          "s": 1781,
+          "e": 2231
+        },
+        {
+          "w": "bir",
+          "s": 2231,
+          "e": 2347
+        },
+        {
+          "w": "baykuş",
+          "s": 2347,
+          "e": 2856
+        },
+        {
+          "w": "kocaman",
+          "s": 2856,
+          "e": 3365
+        },
+        {
+          "w": "yuvarlak",
+          "s": 3365,
+          "e": 3874
+        },
+        {
+          "w": "gözlerini",
+          "s": 3888,
+          "e": 4426
+        },
+        {
+          "w": "açıyor.",
+          "s": 4426,
+          "e": 4964
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 16,
+      "audio": "tr/audio/p16.mp3",
+      "durationMs": 7576,
+      "matchRatio": 1.0,
+      "transcript": "",
+      "words": [
+        {
+          "w": "\"İyi",
+          "s": 80,
+          "e": 400
+        },
+        {
+          "w": "akşamlar",
+          "s": 414,
+          "e": 1127
+        },
+        {
+          "w": "Milo!",
+          "s": 1127,
+          "e": 1475
+        },
+        {
+          "w": "Bahçedeki",
+          "s": 2675,
+          "e": 3358
+        },
+        {
+          "w": "hayvanlara",
+          "s": 3358,
+          "e": 4100
+        },
+        {
+          "w": "bu",
+          "s": 4100,
+          "e": 4245
+        },
+        {
+          "w": "kadar",
+          "s": 4245,
+          "e": 4652
+        },
+        {
+          "w": "nazik",
+          "s": 4652,
+          "e": 5103
+        },
+        {
+          "w": "olduğun",
+          "s": 5103,
+          "e": 5510
+        },
+        {
+          "w": "için",
+          "s": 5510,
+          "e": 5786
+        },
+        {
+          "w": "teşekkürler,\"",
+          "s": 5786,
+          "e": 6672
+        },
+        {
+          "w": "diyor.",
+          "s": 6847,
+          "e": 7327
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 17,
+      "audio": "tr/audio/p17.mp3",
+      "durationMs": 3814,
+      "matchRatio": 1.0,
+      "transcript": "Baykuş çocuklar uyurken herkesi sessizce koruyor.",
+      "words": [
+        {
+          "w": "Baykuş",
+          "s": 100,
+          "e": 560
+        },
+        {
+          "w": "çocuklar",
+          "s": 560,
+          "e": 1140
+        },
+        {
+          "w": "uyurken",
+          "s": 1140,
+          "e": 1700
+        },
+        {
+          "w": "herkesi",
+          "s": 1700,
+          "e": 2400
+        },
+        {
+          "w": "sessizce",
+          "s": 2400,
+          "e": 3000
+        },
+        {
+          "w": "koruyor.",
+          "s": 3000,
+          "e": 3360
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr/audio/p18.mp3",
+      "durationMs": 4833,
+      "matchRatio": 1.0,
+      "transcript": "",
+      "words": [
+        {
+          "w": "Göletin",
+          "s": 80,
+          "e": 574
+        },
+        {
+          "w": "kıyısında",
+          "s": 574,
+          "e": 1199
+        },
+        {
+          "w": "sakin",
+          "s": 1199,
+          "e": 1752
+        },
+        {
+          "w": "su,",
+          "s": 1752,
+          "e": 2042
+        },
+        {
+          "w": "yuvarlak",
+          "s": 2231,
+          "e": 2798
+        },
+        {
+          "w": "ayı",
+          "s": 2813,
+          "e": 3060
+        },
+        {
+          "w": "bir",
+          "s": 3060,
+          "e": 3220
+        },
+        {
+          "w": "ayna",
+          "s": 3220,
+          "e": 3554
+        },
+        {
+          "w": "gibi",
+          "s": 3554,
+          "e": 3801
+        },
+        {
+          "w": "yansıtıyor.",
+          "s": 3801,
+          "e": 4615
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 19,
+      "audio": "tr/audio/p19.mp3",
+      "durationMs": 6374,
+      "matchRatio": 1.0,
+      "transcript": "",
+      "words": [
+        {
+          "w": "Milo",
+          "s": 80,
+          "e": 400
+        },
+        {
+          "w": "yavaşça",
+          "s": 400,
+          "e": 1010
+        },
+        {
+          "w": "nefes",
+          "s": 1010,
+          "e": 1461
+        },
+        {
+          "w": "alıp",
+          "s": 1461,
+          "e": 1708
+        },
+        {
+          "w": "gülümsüyor.",
+          "s": 1722,
+          "e": 2478
+        },
+        {
+          "w": "Kalbi",
+          "s": 3736,
+          "e": 4187
+        },
+        {
+          "w": "artık",
+          "s": 4202,
+          "e": 4681
+        },
+        {
+          "w": "sıcacık",
+          "s": 4696,
+          "e": 5263
+        },
+        {
+          "w": "ve",
+          "s": 5277,
+          "e": 5466
+        },
+        {
+          "w": "huzurlu.",
+          "s": 5466,
+          "e": 6091
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 20,
+      "audio": "tr/audio/p20.mp3",
+      "durationMs": 4336,
+      "matchRatio": 1.0,
+      "transcript": "",
+      "words": [
+        {
+          "w": "Odasına",
+          "s": 80,
+          "e": 618
+        },
+        {
+          "w": "dönünce",
+          "s": 618,
+          "e": 1141
+        },
+        {
+          "w": "Milo",
+          "s": 1141,
+          "e": 1461
+        },
+        {
+          "w": "altın",
+          "s": 1475,
+          "e": 1911
+        },
+        {
+          "w": "fenerini",
+          "s": 1911,
+          "e": 2420
+        },
+        {
+          "w": "komodinin",
+          "s": 2420,
+          "e": 2987
+        },
+        {
+          "w": "üstüne",
+          "s": 3016,
+          "e": 3438
+        },
+        {
+          "w": "bırakıyor.",
+          "s": 3438,
+          "e": 4077
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 21,
+      "audio": "tr/audio/p21.mp3",
+      "durationMs": 4754,
+      "matchRatio": 1.0,
+      "transcript": "Annesi alnından sevgiyle öpüyor ve yumuşacık yorganını örtüyor.",
+      "words": [
+        {
+          "w": "Annesi",
+          "s": 120,
+          "e": 560
+        },
+        {
+          "w": "alnından",
+          "s": 560,
+          "e": 1080
+        },
+        {
+          "w": "sevgiyle",
+          "s": 1080,
+          "e": 1780
+        },
+        {
+          "w": "öpüyor",
+          "s": 1780,
+          "e": 2300
+        },
+        {
+          "w": "ve",
+          "s": 2300,
+          "e": 2660
+        },
+        {
+          "w": "yumuşacık",
+          "s": 2660,
+          "e": 3300
+        },
+        {
+          "w": "yorganını",
+          "s": 3300,
+          "e": 3860
+        },
+        {
+          "w": "örtüyor.",
+          "s": 3860,
+          "e": 4320
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr/audio/p22.mp3",
+      "durationMs": 6740,
+      "matchRatio": 1.0,
+      "transcript": "",
+      "words": [
+        {
+          "w": "\"İyi",
+          "s": 80,
+          "e": 414
+        },
+        {
+          "w": "geceler",
+          "s": 414,
+          "e": 1025
+        },
+        {
+          "w": "anneciğim.",
+          "s": 1025,
+          "e": 1708
+        },
+        {
+          "w": "Gece",
+          "s": 2952,
+          "e": 3286
+        },
+        {
+          "w": "gerçekten",
+          "s": 3286,
+          "e": 4027
+        },
+        {
+          "w": "çok",
+          "s": 4027,
+          "e": 4260
+        },
+        {
+          "w": "güzelmiş,\"",
+          "s": 4260,
+          "e": 4972
+        },
+        {
+          "w": "diyor",
+          "s": 5088,
+          "e": 5524
+        },
+        {
+          "w": "Milo",
+          "s": 5524,
+          "e": 5786
+        },
+        {
+          "w": "esneyerek.",
+          "s": 5786,
+          "e": 6483
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 23,
+      "audio": "tr/audio/p23.mp3",
+      "durationMs": 4127,
+      "matchRatio": 0.889,
+      "transcript": "",
+      "words": [
+        {
+          "w": "Milo'nun",
+          "s": 80,
+          "e": 531
+        },
+        {
+          "w": "gözleri",
+          "s": 545,
+          "e": 1083
+        },
+        {
+          "w": "tatlı",
+          "s": 1097,
+          "e": 1490
+        },
+        {
+          "w": "bir",
+          "s": 1490,
+          "e": 1664
+        },
+        {
+          "w": "ninninin",
+          "s": 1664,
+          "e": 2217
+        },
+        {
+          "w": "ritmiyle",
+          "s": 2217,
+          "e": 2769
+        },
+        {
+          "w": "yavaşça",
+          "s": 2769,
+          "e": 3220
+        },
+        {
+          "w": "kapanıyor.",
+          "s": 3220,
+          "e": 3874
+        }
+      ],
+      "timingSource": "edge_word_boundary"
+    },
+    {
+      "page": 24,
+      "audio": "tr/audio/p24.mp3",
+      "durationMs": 6113,
+      "matchRatio": 1.0,
+      "transcript": "Yıldızlı yorganının altında küçük tilki şimdiden dünyanın en güzel rüyalarını görüyor.",
+      "words": [
+        {
+          "w": "Yıldızlı",
+          "s": 140,
+          "e": 740
+        },
+        {
+          "w": "yorganının",
+          "s": 740,
+          "e": 1280
+        },
+        {
+          "w": "altında",
+          "s": 1280,
+          "e": 1880
+        },
+        {
+          "w": "küçük",
+          "s": 1880,
+          "e": 2280
+        },
+        {
+          "w": "tilki",
+          "s": 2280,
+          "e": 2680
+        },
+        {
+          "w": "şimdiden",
+          "s": 2680,
+          "e": 3300
+        },
+        {
+          "w": "dünyanın",
+          "s": 3300,
+          "e": 3900
+        },
+        {
+          "w": "en",
+          "s": 3900,
+          "e": 4220
+        },
+        {
+          "w": "güzel",
+          "s": 4220,
+          "e": 4580
+        },
+        {
+          "w": "rüyalarını",
+          "s": 4580,
+          "e": 5280
+        },
+        {
+          "w": "görüyor.",
+          "s": 5280,
+          "e": 6280
+        }
+      ]
+    }
+  ]
+}
