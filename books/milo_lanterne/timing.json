@@ -1,0 +1,1833 @@
+{
+  "bookId": "ps_milo_lanterne",
+  "title": "La Petite Lanterne de Milo",
+  "music": "audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "audio/p01.mp3",
+      "durationMs": 4000,
+      "matchRatio": 1.0,
+      "transcript": "Dans une petite maison en bois, le soleil se couche doucement derrière les collines.",
+      "words": [
+        {
+          "w": "Dans",
+          "s": 20,
+          "e": 160
+        },
+        {
+          "w": "une",
+          "s": 160,
+          "e": 360
+        },
+        {
+          "w": "petite",
+          "s": 360,
+          "e": 740
+        },
+        {
+          "w": "maison",
+          "s": 740,
+          "e": 1020
+        },
+        {
+          "w": "en",
+          "s": 1020,
+          "e": 1300
+        },
+        {
+          "w": "bois,",
+          "s": 1300,
+          "e": 1580
+        },
+        {
+          "w": "le",
+          "s": 1580,
+          "e": 1640
+        },
+        {
+          "w": "soleil",
+          "s": 1620,
+          "e": 1960
+        },
+        {
+          "w": "se",
+          "s": 1960,
+          "e": 2240
+        },
+        {
+          "w": "couche",
+          "s": 2240,
+          "e": 2460
+        },
+        {
+          "w": "doucement",
+          "s": 2460,
+          "e": 2920
+        },
+        {
+          "w": "derrière",
+          "s": 2920,
+          "e": 3200
+        },
+        {
+          "w": "les",
+          "s": 3200,
+          "e": 3400
+        },
+        {
+          "w": "collines.",
+          "s": 3400,
+          "e": 4220
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "audio/p02.mp3",
+      "durationMs": 3680,
+      "matchRatio": 1.0,
+      "transcript": "Milo le petit renard met son pyjama bleu couvert de jolies étoiles.",
+      "words": [
+        {
+          "w": "Milo",
+          "s": 0,
+          "e": 320
+        },
+        {
+          "w": "le",
+          "s": 320,
+          "e": 440
+        },
+        {
+          "w": "petit",
+          "s": 440,
+          "e": 640
+        },
+        {
+          "w": "renard",
+          "s": 640,
+          "e": 1100
+        },
+        {
+          "w": "met",
+          "s": 1100,
+          "e": 1320
+        },
+        {
+          "w": "son",
+          "s": 1320,
+          "e": 1460
+        },
+        {
+          "w": "pyjama",
+          "s": 1460,
+          "e": 1880
+        },
+        {
+          "w": "bleu",
+          "s": 1880,
+          "e": 2160
+        },
+        {
+          "w": "couvert",
+          "s": 2160,
+          "e": 2520
+        },
+        {
+          "w": "de",
+          "s": 2520,
+          "e": 2740
+        },
+        {
+          "w": "jolies",
+          "s": 2740,
+          "e": 2980
+        },
+        {
+          "w": "étoiles.",
+          "s": 2980,
+          "e": 3960
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "audio/p03.mp3",
+      "durationMs": 6240,
+      "matchRatio": 1.0,
+      "transcript": "Et soudain, la chambre devient toute bleue, les ombres dansent sur le mur.",
+      "words": [
+        {
+          "w": "Soudain,",
+          "s": 20,
+          "e": 540
+        },
+        {
+          "w": "la",
+          "s": 540,
+          "e": 1620
+        },
+        {
+          "w": "chambre",
+          "s": 1620,
+          "e": 2040
+        },
+        {
+          "w": "devient",
+          "s": 2040,
+          "e": 2440
+        },
+        {
+          "w": "toute",
+          "s": 2440,
+          "e": 2780
+        },
+        {
+          "w": "bleue.",
+          "s": 2780,
+          "e": 4560
+        },
+        {
+          "w": "Les",
+          "s": 4560,
+          "e": 4640
+        },
+        {
+          "w": "ombres",
+          "s": 4640,
+          "e": 5040
+        },
+        {
+          "w": "dansent",
+          "s": 5040,
+          "e": 5480
+        },
+        {
+          "w": "sur",
+          "s": 5480,
+          "e": 5640
+        },
+        {
+          "w": "le",
+          "s": 5640,
+          "e": 5840
+        },
+        {
+          "w": "mur.",
+          "s": 5840,
+          "e": 6600
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "audio/p04.mp3",
+      "durationMs": 4320,
+      "matchRatio": 0.812,
+      "transcript": "Milot tire sa couverture jusqu'au nez. « La nuit est un peu grande », murmure-t-il.",
+      "words": [
+        {
+          "w": "Milo",
+          "s": 0,
+          "e": 340
+        },
+        {
+          "w": "tire",
+          "s": 340,
+          "e": 520
+        },
+        {
+          "w": "sa",
+          "s": 520,
+          "e": 700
+        },
+        {
+          "w": "couverture",
+          "s": 700,
+          "e": 1160
+        },
+        {
+          "w": "jusqu'au",
+          "s": 1160,
+          "e": 1520
+        },
+        {
+          "w": "nez.",
+          "s": 1520,
+          "e": 1680
+        },
+        {
+          "w": "«",
+          "s": 1680,
+          "e": 2280
+        },
+        {
+          "w": "La",
+          "s": 2280,
+          "e": 2340
+        },
+        {
+          "w": "nuit",
+          "s": 2340,
+          "e": 2500
+        },
+        {
+          "w": "est",
+          "s": 2500,
+          "e": 2660
+        },
+        {
+          "w": "un",
+          "s": 2660,
+          "e": 2800
+        },
+        {
+          "w": "peu",
+          "s": 2800,
+          "e": 2900
+        },
+        {
+          "w": "grande",
+          "s": 2900,
+          "e": 3280
+        },
+        {
+          "w": "»,",
+          "s": 3280,
+          "e": 3360
+        },
+        {
+          "w": "murmure-t-il.",
+          "s": 3360,
+          "e": 4660
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "audio/p05.mp3",
+      "durationMs": 3840,
+      "matchRatio": 0.933,
+      "transcript": "Maman renard entre sans faire de bruit et s'assoit tout près de son lit.",
+      "words": [
+        {
+          "w": "Maman",
+          "s": 0,
+          "e": 280
+        },
+        {
+          "w": "renard",
+          "s": 280,
+          "e": 660
+        },
+        {
+          "w": "entre",
+          "s": 660,
+          "e": 940
+        },
+        {
+          "w": "sans",
+          "s": 940,
+          "e": 1240
+        },
+        {
+          "w": "faire",
+          "s": 1240,
+          "e": 1520
+        },
+        {
+          "w": "de",
+          "s": 1520,
+          "e": 1700
+        },
+        {
+          "w": "bruit",
+          "s": 1700,
+          "e": 1900
+        },
+        {
+          "w": "et",
+          "s": 1900,
+          "e": 2480
+        },
+        {
+          "w": "s'assoit",
+          "s": 2480,
+          "e": 2860
+        },
+        {
+          "w": "tout",
+          "s": 2860,
+          "e": 3040
+        },
+        {
+          "w": "près",
+          "s": 3040,
+          "e": 3240
+        },
+        {
+          "w": "de",
+          "s": 3240,
+          "e": 3420
+        },
+        {
+          "w": "son",
+          "s": 3420,
+          "e": 3600
+        },
+        {
+          "w": "lit.",
+          "s": 3600,
+          "e": 3760
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "audio/p06.mp3",
+      "durationMs": 4960,
+      "matchRatio": 1.0,
+      "transcript": "Elle lui offre une petite lanterne dorée qui brille comme un soleil tout doux.",
+      "words": [
+        {
+          "w": "Elle",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "lui",
+          "s": 160,
+          "e": 360
+        },
+        {
+          "w": "offre",
+          "s": 360,
+          "e": 1000
+        },
+        {
+          "w": "une",
+          "s": 1000,
+          "e": 1380
+        },
+        {
+          "w": "petite",
+          "s": 1380,
+          "e": 1840
+        },
+        {
+          "w": "lanterne",
+          "s": 1840,
+          "e": 2380
+        },
+        {
+          "w": "dorée",
+          "s": 2380,
+          "e": 2800
+        },
+        {
+          "w": "qui",
+          "s": 2800,
+          "e": 3060
+        },
+        {
+          "w": "brille",
+          "s": 3060,
+          "e": 3360
+        },
+        {
+          "w": "comme",
+          "s": 3360,
+          "e": 3860
+        },
+        {
+          "w": "un",
+          "s": 3860,
+          "e": 4020
+        },
+        {
+          "w": "soleil",
+          "s": 4020,
+          "e": 4440
+        },
+        {
+          "w": "tout",
+          "s": 4440,
+          "e": 4720
+        },
+        {
+          "w": "doux.",
+          "s": 4720,
+          "e": 4900
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "audio/p07.mp3",
+      "durationMs": 5120,
+      "matchRatio": 1.0,
+      "transcript": "Cette lumière garde ton courage, mon trésor, chuchote maman avec un sourire.",
+      "words": [
+        {
+          "w": "«",
+          "s": 0,
+          "e": 40
+        },
+        {
+          "w": "Cette",
+          "s": 40,
+          "e": 260
+        },
+        {
+          "w": "lumière",
+          "s": 260,
+          "e": 760
+        },
+        {
+          "w": "garde",
+          "s": 760,
+          "e": 1120
+        },
+        {
+          "w": "ton",
+          "s": 1120,
+          "e": 1360
+        },
+        {
+          "w": "courage,",
+          "s": 1360,
+          "e": 2460
+        },
+        {
+          "w": "mon",
+          "s": 2460,
+          "e": 2540
+        },
+        {
+          "w": "trésor",
+          "s": 2540,
+          "e": 3240
+        },
+        {
+          "w": "»,",
+          "s": 3240,
+          "e": 3300
+        },
+        {
+          "w": "chuchote",
+          "s": 3240,
+          "e": 3680
+        },
+        {
+          "w": "Maman",
+          "s": 3680,
+          "e": 4040
+        },
+        {
+          "w": "avec",
+          "s": 4040,
+          "e": 4320
+        },
+        {
+          "w": "un",
+          "s": 4320,
+          "e": 4520
+        },
+        {
+          "w": "sourire.",
+          "s": 4520,
+          "e": 5060
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "audio/p08.mp3",
+      "durationMs": 3360,
+      "matchRatio": 1.0,
+      "transcript": "Milo grimpe sur son tabouret et regarde par la fenêtre ouverte.",
+      "words": [
+        {
+          "w": "Milo",
+          "s": 80,
+          "e": 380
+        },
+        {
+          "w": "grimpe",
+          "s": 380,
+          "e": 600
+        },
+        {
+          "w": "sur",
+          "s": 600,
+          "e": 820
+        },
+        {
+          "w": "son",
+          "s": 820,
+          "e": 980
+        },
+        {
+          "w": "tabouret",
+          "s": 980,
+          "e": 1380
+        },
+        {
+          "w": "et",
+          "s": 1380,
+          "e": 1800
+        },
+        {
+          "w": "regarde",
+          "s": 1800,
+          "e": 2140
+        },
+        {
+          "w": "par",
+          "s": 2140,
+          "e": 2360
+        },
+        {
+          "w": "la",
+          "s": 2360,
+          "e": 2500
+        },
+        {
+          "w": "fenêtre",
+          "s": 2500,
+          "e": 2780
+        },
+        {
+          "w": "ouverte.",
+          "s": 2780,
+          "e": 3240
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "audio/p09.mp3",
+      "durationMs": 4160,
+      "matchRatio": 0.923,
+      "transcript": "Là-haut, mille étoiles scintillent dans le ciel bleu, comme des petits diamants.",
+      "words": [
+        {
+          "w": "Là-haut,",
+          "s": 80,
+          "e": 820
+        },
+        {
+          "w": "mille",
+          "s": 820,
+          "e": 900
+        },
+        {
+          "w": "étoiles",
+          "s": 900,
+          "e": 1360
+        },
+        {
+          "w": "scintillent",
+          "s": 1360,
+          "e": 2020
+        },
+        {
+          "w": "dans",
+          "s": 2020,
+          "e": 2200
+        },
+        {
+          "w": "le",
+          "s": 2200,
+          "e": 2320
+        },
+        {
+          "w": "ciel",
+          "s": 2320,
+          "e": 2540
+        },
+        {
+          "w": "bleu,",
+          "s": 2540,
+          "e": 3140
+        },
+        {
+          "w": "comme",
+          "s": 3140,
+          "e": 3220
+        },
+        {
+          "w": "des",
+          "s": 3220,
+          "e": 3380
+        },
+        {
+          "w": "petits",
+          "s": 3380,
+          "e": 3660
+        },
+        {
+          "w": "diamants.",
+          "s": 3660,
+          "e": 4000
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "audio/p10.mp3",
+      "durationMs": 4640,
+      "matchRatio": 1.0,
+      "transcript": "Milo pose ses pattes dans le jardin endormi. Sa lanterne éclaire le sentier.",
+      "words": [
+        {
+          "w": "Milo",
+          "s": 0,
+          "e": 400
+        },
+        {
+          "w": "pose",
+          "s": 400,
+          "e": 680
+        },
+        {
+          "w": "ses",
+          "s": 680,
+          "e": 880
+        },
+        {
+          "w": "pattes",
+          "s": 880,
+          "e": 1100
+        },
+        {
+          "w": "dans",
+          "s": 1100,
+          "e": 1340
+        },
+        {
+          "w": "le",
+          "s": 1340,
+          "e": 1480
+        },
+        {
+          "w": "jardin",
+          "s": 1480,
+          "e": 1840
+        },
+        {
+          "w": "endormi.",
+          "s": 1840,
+          "e": 2800
+        },
+        {
+          "w": "Sa",
+          "s": 2920,
+          "e": 2980
+        },
+        {
+          "w": "lanterne",
+          "s": 2980,
+          "e": 3500
+        },
+        {
+          "w": "éclaire",
+          "s": 3500,
+          "e": 3840
+        },
+        {
+          "w": "le",
+          "s": 3840,
+          "e": 4000
+        },
+        {
+          "w": "sentier.",
+          "s": 4000,
+          "e": 4480
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "audio/p11.mp3",
+      "durationMs": 4800,
+      "matchRatio": 0.917,
+      "transcript": "Aussitôt, trois petites lucioles dorées s'approchent pour danser autour de lui.",
+      "words": [
+        {
+          "w": "Aussitôt,",
+          "s": 20,
+          "e": 1520
+        },
+        {
+          "w": "trois",
+          "s": 1520,
+          "e": 1620
+        },
+        {
+          "w": "petites",
+          "s": 1620,
+          "e": 2100
+        },
+        {
+          "w": "lucioles",
+          "s": 2100,
+          "e": 2500
+        },
+        {
+          "w": "dorées",
+          "s": 2500,
+          "e": 2800
+        },
+        {
+          "w": "s'approchent",
+          "s": 2800,
+          "e": 3400
+        },
+        {
+          "w": "pour",
+          "s": 3400,
+          "e": 3640
+        },
+        {
+          "w": "danser",
+          "s": 3640,
+          "e": 4020
+        },
+        {
+          "w": "autour",
+          "s": 4020,
+          "e": 4280
+        },
+        {
+          "w": "de",
+          "s": 4280,
+          "e": 4500
+        },
+        {
+          "w": "lui.",
+          "s": 4500,
+          "e": 4680
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "audio/p12.mp3",
+      "durationMs": 3840,
+      "matchRatio": 0.933,
+      "transcript": "La nuit n'est pas vide du tout, elle est remplie de petits secrets lumineux",
+      "words": [
+        {
+          "w": "La",
+          "s": 20,
+          "e": 160
+        },
+        {
+          "w": "nuit",
+          "s": 160,
+          "e": 320
+        },
+        {
+          "w": "n'est",
+          "s": 320,
+          "e": 520
+        },
+        {
+          "w": "pas",
+          "s": 520,
+          "e": 700
+        },
+        {
+          "w": "vide",
+          "s": 700,
+          "e": 900
+        },
+        {
+          "w": "du",
+          "s": 900,
+          "e": 1120
+        },
+        {
+          "w": "tout",
+          "s": 1120,
+          "e": 1540
+        },
+        {
+          "w": ":",
+          "s": 1540,
+          "e": 1600
+        },
+        {
+          "w": "elle",
+          "s": 1540,
+          "e": 1680
+        },
+        {
+          "w": "est",
+          "s": 1680,
+          "e": 1780
+        },
+        {
+          "w": "remplie",
+          "s": 1780,
+          "e": 2200
+        },
+        {
+          "w": "de",
+          "s": 2200,
+          "e": 2480
+        },
+        {
+          "w": "petits",
+          "s": 2480,
+          "e": 2800
+        },
+        {
+          "w": "secrets",
+          "s": 2800,
+          "e": 3240
+        },
+        {
+          "w": "lumineux",
+          "s": 3240,
+          "e": 3780
+        },
+        {
+          "w": "!",
+          "s": 3780,
+          "e": 3860
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "audio/p13.mp3",
+      "durationMs": 4800,
+      "matchRatio": 0.867,
+      "transcript": "Près d'un gros arbre, Milo entend un petit reniflement. C'est un bébé hérisson ?",
+      "words": [
+        {
+          "w": "Près",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "d'un",
+          "s": 160,
+          "e": 380
+        },
+        {
+          "w": "gros",
+          "s": 380,
+          "e": 680
+        },
+        {
+          "w": "arbre,",
+          "s": 680,
+          "e": 1320
+        },
+        {
+          "w": "Milo",
+          "s": 1320,
+          "e": 1500
+        },
+        {
+          "w": "entend",
+          "s": 1500,
+          "e": 1780
+        },
+        {
+          "w": "un",
+          "s": 1780,
+          "e": 1960
+        },
+        {
+          "w": "petit",
+          "s": 1960,
+          "e": 2320
+        },
+        {
+          "w": "reniflement.",
+          "s": 2320,
+          "e": 3180
+        },
+        {
+          "w": "C'est",
+          "s": 3220,
+          "e": 3400
+        },
+        {
+          "w": "un",
+          "s": 3400,
+          "e": 3540
+        },
+        {
+          "w": "bébé",
+          "s": 3540,
+          "e": 3880
+        },
+        {
+          "w": "hérisson",
+          "s": 3880,
+          "e": 4760
+        },
+        {
+          "w": "!",
+          "s": 4760,
+          "e": 4840
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "audio/p14.mp3",
+      "durationMs": 3840,
+      "matchRatio": 1.0,
+      "transcript": "Milo partage la lumière de sa lanterne pour aider son nouvel ami à rentrer.",
+      "words": [
+        {
+          "w": "Milo",
+          "s": 20,
+          "e": 280
+        },
+        {
+          "w": "partage",
+          "s": 280,
+          "e": 760
+        },
+        {
+          "w": "la",
+          "s": 760,
+          "e": 900
+        },
+        {
+          "w": "lumière",
+          "s": 900,
+          "e": 1240
+        },
+        {
+          "w": "de",
+          "s": 1240,
+          "e": 1460
+        },
+        {
+          "w": "sa",
+          "s": 1460,
+          "e": 1600
+        },
+        {
+          "w": "lanterne",
+          "s": 1600,
+          "e": 2120
+        },
+        {
+          "w": "pour",
+          "s": 2120,
+          "e": 2340
+        },
+        {
+          "w": "aider",
+          "s": 2340,
+          "e": 2540
+        },
+        {
+          "w": "son",
+          "s": 2540,
+          "e": 2720
+        },
+        {
+          "w": "nouvel",
+          "s": 2720,
+          "e": 2940
+        },
+        {
+          "w": "ami",
+          "s": 2940,
+          "e": 3180
+        },
+        {
+          "w": "à",
+          "s": 3180,
+          "e": 3320
+        },
+        {
+          "w": "rentrer.",
+          "s": 3320,
+          "e": 4200
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "audio/p15.mp3",
+      "durationMs": 3840,
+      "matchRatio": 1.0,
+      "transcript": "Sur une branche haute, une douce chouette blanche ouvre ses grands yeux ronds.",
+      "words": [
+        {
+          "w": "Sur",
+          "s": 40,
+          "e": 200
+        },
+        {
+          "w": "une",
+          "s": 200,
+          "e": 440
+        },
+        {
+          "w": "branche",
+          "s": 440,
+          "e": 740
+        },
+        {
+          "w": "haute,",
+          "s": 740,
+          "e": 1480
+        },
+        {
+          "w": "une",
+          "s": 1480,
+          "e": 1580
+        },
+        {
+          "w": "douce",
+          "s": 1580,
+          "e": 1840
+        },
+        {
+          "w": "chouette",
+          "s": 1840,
+          "e": 2140
+        },
+        {
+          "w": "blanche",
+          "s": 2140,
+          "e": 2540
+        },
+        {
+          "w": "ouvre",
+          "s": 2540,
+          "e": 2800
+        },
+        {
+          "w": "ses",
+          "s": 2800,
+          "e": 3000
+        },
+        {
+          "w": "grands",
+          "s": 3000,
+          "e": 3260
+        },
+        {
+          "w": "yeux",
+          "s": 3260,
+          "e": 3480
+        },
+        {
+          "w": "ronds.",
+          "s": 3480,
+          "e": 4120
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "audio/p16.mp3",
+      "durationMs": 5120,
+      "matchRatio": 0.857,
+      "transcript": "Bonsoir Milo, merci d'être si gentille avec les animaux du jardin, dit-elle.",
+      "words": [
+        {
+          "w": "«",
+          "s": 0,
+          "e": 20
+        },
+        {
+          "w": "Bonsoir",
+          "s": 20,
+          "e": 580
+        },
+        {
+          "w": "Milo",
+          "s": 580,
+          "e": 1500
+        },
+        {
+          "w": "!",
+          "s": 1500,
+          "e": 1560
+        },
+        {
+          "w": "Merci",
+          "s": 1500,
+          "e": 1800
+        },
+        {
+          "w": "d'être",
+          "s": 1800,
+          "e": 2040
+        },
+        {
+          "w": "si",
+          "s": 2040,
+          "e": 2320
+        },
+        {
+          "w": "gentil",
+          "s": 2320,
+          "e": 2740
+        },
+        {
+          "w": "avec",
+          "s": 2740,
+          "e": 3140
+        },
+        {
+          "w": "les",
+          "s": 3140,
+          "e": 3320
+        },
+        {
+          "w": "animaux",
+          "s": 3320,
+          "e": 3660
+        },
+        {
+          "w": "du",
+          "s": 3660,
+          "e": 3820
+        },
+        {
+          "w": "jardin",
+          "s": 3820,
+          "e": 4640
+        },
+        {
+          "w": "»,",
+          "s": 4640,
+          "e": 4700
+        },
+        {
+          "w": "dit-elle.",
+          "s": 4640,
+          "e": 5420
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "audio/p17.mp3",
+      "durationMs": 4000,
+      "matchRatio": 1.0,
+      "transcript": "La chouette veille sur tout le monde pendant que les enfants dorment.",
+      "words": [
+        {
+          "w": "La",
+          "s": 20,
+          "e": 160
+        },
+        {
+          "w": "chouette",
+          "s": 160,
+          "e": 400
+        },
+        {
+          "w": "veille",
+          "s": 400,
+          "e": 560
+        },
+        {
+          "w": "sur",
+          "s": 560,
+          "e": 760
+        },
+        {
+          "w": "tout",
+          "s": 760,
+          "e": 920
+        },
+        {
+          "w": "le",
+          "s": 920,
+          "e": 980
+        },
+        {
+          "w": "monde",
+          "s": 980,
+          "e": 1140
+        },
+        {
+          "w": "pendant",
+          "s": 1140,
+          "e": 1380
+        },
+        {
+          "w": "que",
+          "s": 1380,
+          "e": 1560
+        },
+        {
+          "w": "les",
+          "s": 1560,
+          "e": 1680
+        },
+        {
+          "w": "enfants",
+          "s": 1680,
+          "e": 1940
+        },
+        {
+          "w": "dorment.",
+          "s": 1940,
+          "e": 2300
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "audio/p18.mp3",
+      "durationMs": 4320,
+      "matchRatio": 0.933,
+      "transcript": "Au bord de la mare, l'eau calme reflète la lune ronde comme un miroir.",
+      "words": [
+        {
+          "w": "Au",
+          "s": 20,
+          "e": 240
+        },
+        {
+          "w": "bord",
+          "s": 240,
+          "e": 400
+        },
+        {
+          "w": "de",
+          "s": 400,
+          "e": 620
+        },
+        {
+          "w": "la",
+          "s": 620,
+          "e": 840
+        },
+        {
+          "w": "mare,",
+          "s": 840,
+          "e": 1540
+        },
+        {
+          "w": "l'eau",
+          "s": 1540,
+          "e": 1700
+        },
+        {
+          "w": "calme",
+          "s": 1700,
+          "e": 2080
+        },
+        {
+          "w": "reflète",
+          "s": 2080,
+          "e": 2540
+        },
+        {
+          "w": "la",
+          "s": 2540,
+          "e": 2720
+        },
+        {
+          "w": "lune",
+          "s": 2720,
+          "e": 2900
+        },
+        {
+          "w": "ronde",
+          "s": 2900,
+          "e": 3180
+        },
+        {
+          "w": "comme",
+          "s": 3180,
+          "e": 3460
+        },
+        {
+          "w": "un",
+          "s": 3460,
+          "e": 3620
+        },
+        {
+          "w": "miroir.",
+          "s": 3620,
+          "e": 4620
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "audio/p19.mp3",
+      "durationMs": 4480,
+      "matchRatio": 1.0,
+      "transcript": "Milo respire lentement et sourit. Son cœur est maintenant tout chaud et tranquille.",
+      "words": [
+        {
+          "w": "Milo",
+          "s": 20,
+          "e": 380
+        },
+        {
+          "w": "respire",
+          "s": 380,
+          "e": 820
+        },
+        {
+          "w": "lentement",
+          "s": 820,
+          "e": 1320
+        },
+        {
+          "w": "et",
+          "s": 1320,
+          "e": 1560
+        },
+        {
+          "w": "sourit.",
+          "s": 1560,
+          "e": 2420
+        },
+        {
+          "w": "Son",
+          "s": 2420,
+          "e": 2520
+        },
+        {
+          "w": "cœur",
+          "s": 2520,
+          "e": 2780
+        },
+        {
+          "w": "est",
+          "s": 2780,
+          "e": 2900
+        },
+        {
+          "w": "maintenant",
+          "s": 2900,
+          "e": 3280
+        },
+        {
+          "w": "tout",
+          "s": 3280,
+          "e": 3560
+        },
+        {
+          "w": "chaud",
+          "s": 3560,
+          "e": 3700
+        },
+        {
+          "w": "et",
+          "s": 3700,
+          "e": 3820
+        },
+        {
+          "w": "tranquille.",
+          "s": 3820,
+          "e": 4800
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "audio/p20.mp3",
+      "durationMs": 5280,
+      "matchRatio": 1.0,
+      "transcript": "De retour dans sa chambre, Milo pose sa lanterne dorée sur la table de nuit.",
+      "words": [
+        {
+          "w": "De",
+          "s": 20,
+          "e": 180
+        },
+        {
+          "w": "retour",
+          "s": 180,
+          "e": 600
+        },
+        {
+          "w": "dans",
+          "s": 600,
+          "e": 800
+        },
+        {
+          "w": "sa",
+          "s": 800,
+          "e": 980
+        },
+        {
+          "w": "chambre,",
+          "s": 980,
+          "e": 2140
+        },
+        {
+          "w": "Milo",
+          "s": 2140,
+          "e": 2380
+        },
+        {
+          "w": "pose",
+          "s": 2380,
+          "e": 2700
+        },
+        {
+          "w": "sa",
+          "s": 2700,
+          "e": 3040
+        },
+        {
+          "w": "lanterne",
+          "s": 3040,
+          "e": 3540
+        },
+        {
+          "w": "dorée",
+          "s": 3540,
+          "e": 3920
+        },
+        {
+          "w": "sur",
+          "s": 3920,
+          "e": 4320
+        },
+        {
+          "w": "la",
+          "s": 4320,
+          "e": 4520
+        },
+        {
+          "w": "table",
+          "s": 4520,
+          "e": 4760
+        },
+        {
+          "w": "de",
+          "s": 4760,
+          "e": 5000
+        },
+        {
+          "w": "nuit.",
+          "s": 5000,
+          "e": 5620
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "audio/p21.mp3",
+      "durationMs": 3840,
+      "matchRatio": 0.923,
+      "transcript": "Maman l'embrasse tendrement sur le front et borde sa couverture toute douce.",
+      "words": [
+        {
+          "w": "Maman",
+          "s": 40,
+          "e": 300
+        },
+        {
+          "w": "l'embrasse",
+          "s": 300,
+          "e": 680
+        },
+        {
+          "w": "tendrement",
+          "s": 680,
+          "e": 1160
+        },
+        {
+          "w": "sur",
+          "s": 1160,
+          "e": 1420
+        },
+        {
+          "w": "le",
+          "s": 1420,
+          "e": 1560
+        },
+        {
+          "w": "front",
+          "s": 1560,
+          "e": 1800
+        },
+        {
+          "w": "et",
+          "s": 1800,
+          "e": 2100
+        },
+        {
+          "w": "borde",
+          "s": 2100,
+          "e": 2340
+        },
+        {
+          "w": "sa",
+          "s": 2340,
+          "e": 2520
+        },
+        {
+          "w": "couverture",
+          "s": 2520,
+          "e": 3100
+        },
+        {
+          "w": "toute",
+          "s": 3100,
+          "e": 3360
+        },
+        {
+          "w": "douce.",
+          "s": 3360,
+          "e": 3740
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "audio/p22.mp3",
+      "durationMs": 5920,
+      "matchRatio": 1.0,
+      "transcript": "« Bonne nuit, maman. » « La nuit est vraiment très belle, » dit Milo en baillant.",
+      "words": [
+        {
+          "w": "«",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "Bonne",
+          "s": 140,
+          "e": 400
+        },
+        {
+          "w": "nuit,",
+          "s": 400,
+          "e": 760
+        },
+        {
+          "w": "Maman.",
+          "s": 760,
+          "e": 1060
+        },
+        {
+          "w": "La",
+          "s": 2500,
+          "e": 2640
+        },
+        {
+          "w": "nuit",
+          "s": 2640,
+          "e": 2900
+        },
+        {
+          "w": "est",
+          "s": 2900,
+          "e": 3100
+        },
+        {
+          "w": "vraiment",
+          "s": 3100,
+          "e": 3500
+        },
+        {
+          "w": "très",
+          "s": 3500,
+          "e": 3760
+        },
+        {
+          "w": "belle",
+          "s": 3760,
+          "e": 4120
+        },
+        {
+          "w": "»,",
+          "s": 4120,
+          "e": 4360
+        },
+        {
+          "w": "dit",
+          "s": 4360,
+          "e": 5020
+        },
+        {
+          "w": "Milo",
+          "s": 5020,
+          "e": 5280
+        },
+        {
+          "w": "en",
+          "s": 5280,
+          "e": 5520
+        },
+        {
+          "w": "bâillant.",
+          "s": 5520,
+          "e": 5840
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "audio/p23.mp3",
+      "durationMs": 3360,
+      "matchRatio": 0.923,
+      "transcript": "Les yeux de Milo se ferment doucement au rythme d'une jolie berceuse.",
+      "words": [
+        {
+          "w": "Les",
+          "s": 20,
+          "e": 160
+        },
+        {
+          "w": "yeux",
+          "s": 160,
+          "e": 360
+        },
+        {
+          "w": "de",
+          "s": 360,
+          "e": 580
+        },
+        {
+          "w": "Milo",
+          "s": 580,
+          "e": 720
+        },
+        {
+          "w": "se",
+          "s": 720,
+          "e": 920
+        },
+        {
+          "w": "ferment",
+          "s": 920,
+          "e": 1200
+        },
+        {
+          "w": "doucement",
+          "s": 1200,
+          "e": 1700
+        },
+        {
+          "w": "au",
+          "s": 1700,
+          "e": 1860
+        },
+        {
+          "w": "rythme",
+          "s": 1860,
+          "e": 2140
+        },
+        {
+          "w": "d'une",
+          "s": 2140,
+          "e": 2400
+        },
+        {
+          "w": "jolie",
+          "s": 2400,
+          "e": 2700
+        },
+        {
+          "w": "berceuse.",
+          "s": 2700,
+          "e": 3660
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "audio/p24.mp3",
+      "durationMs": 5600,
+      "matchRatio": 1.0,
+      "transcript": "Sous sa couverture étoilée, le petit renard fait déjà les plus beaux rêves du monde.",
+      "words": [
+        {
+          "w": "Sous",
+          "s": 40,
+          "e": 200
+        },
+        {
+          "w": "sa",
+          "s": 200,
+          "e": 460
+        },
+        {
+          "w": "couverture",
+          "s": 460,
+          "e": 1200
+        },
+        {
+          "w": "étoilée,",
+          "s": 1200,
+          "e": 2340
+        },
+        {
+          "w": "le",
+          "s": 2340,
+          "e": 2400
+        },
+        {
+          "w": "petit",
+          "s": 2380,
+          "e": 2780
+        },
+        {
+          "w": "renard",
+          "s": 2780,
+          "e": 3320
+        },
+        {
+          "w": "fait",
+          "s": 3320,
+          "e": 3720
+        },
+        {
+          "w": "déjà",
+          "s": 3720,
+          "e": 4060
+        },
+        {
+          "w": "les",
+          "s": 4060,
+          "e": 4220
+        },
+        {
+          "w": "plus",
+          "s": 4220,
+          "e": 4400
+        },
+        {
+          "w": "beaux",
+          "s": 4400,
+          "e": 4640
+        },
+        {
+          "w": "rêves",
+          "s": 4640,
+          "e": 4900
+        },
+        {
+          "w": "du",
+          "s": 4900,
+          "e": 5100
+        },
+        {
+          "w": "monde.",
+          "s": 5100,
+          "e": 5880
+        }
+      ]
+    }
+  ]
+}
