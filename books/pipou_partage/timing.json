@@ -1,0 +1,864 @@
+{
+  "bookId": "ps_pipou_partage",
+  "language": "fr",
+  "title": "Pipou apprend à partager",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "pipou_partage/audio/p01.mp3",
+      "durationMs": 6217,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "À la récréation, Pipou voit une belle voiture rouge, il la prend tout de suite. « À moi ? » dit-il.",
+      "words": [
+        {
+          "w": "À",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "la",
+          "s": 100,
+          "e": 220
+        },
+        {
+          "w": "récréation,",
+          "s": 220,
+          "e": 840
+        },
+        {
+          "w": "Pipou",
+          "s": 1500,
+          "e": 1780
+        },
+        {
+          "w": "voit",
+          "s": 1780,
+          "e": 1940
+        },
+        {
+          "w": "une",
+          "s": 1940,
+          "e": 2060
+        },
+        {
+          "w": "belle",
+          "s": 2060,
+          "e": 2280
+        },
+        {
+          "w": "voiture",
+          "s": 2280,
+          "e": 2600
+        },
+        {
+          "w": "rouge.",
+          "s": 2600,
+          "e": 2900
+        },
+        {
+          "w": "Il",
+          "s": 3040,
+          "e": 3360
+        },
+        {
+          "w": "la",
+          "s": 3360,
+          "e": 3500
+        },
+        {
+          "w": "prend",
+          "s": 3500,
+          "e": 3640
+        },
+        {
+          "w": "tout",
+          "s": 3640,
+          "e": 3780
+        },
+        {
+          "w": "de",
+          "s": 3780,
+          "e": 3860
+        },
+        {
+          "w": "suite.",
+          "s": 3860,
+          "e": 4060
+        },
+        {
+          "w": "«",
+          "s": 4060,
+          "e": 4600
+        },
+        {
+          "w": "À",
+          "s": 4600,
+          "e": 4760
+        },
+        {
+          "w": "moi",
+          "s": 4760,
+          "e": 5140
+        },
+        {
+          "w": "!",
+          "s": 5140,
+          "e": 5290
+        },
+        {
+          "w": "»",
+          "s": 5290,
+          "e": 5440
+        },
+        {
+          "w": "dit-il.",
+          "s": 5440,
+          "e": 5960
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "pipou_partage/audio/p02.mp3",
+      "durationMs": 7340,
+      "matchRatio": 0.944,
+      "precision": 0.944,
+      "missing": [
+        "souris"
+      ],
+      "extra": [
+        "sourit"
+      ],
+      "transcript": "Lila la sourit, regarde tristement. Elle voulait jouer aussi. Pipou ne regarde pas. Il fait vroom tout seul.",
+      "words": [
+        {
+          "w": "Lila",
+          "s": 0,
+          "e": 300
+        },
+        {
+          "w": "la",
+          "s": 300,
+          "e": 500
+        },
+        {
+          "w": "souris",
+          "s": 500,
+          "e": 900
+        },
+        {
+          "w": "regarde",
+          "s": 900,
+          "e": 1200
+        },
+        {
+          "w": "tristement.",
+          "s": 1200,
+          "e": 1800
+        },
+        {
+          "w": "Elle",
+          "s": 2240,
+          "e": 2800
+        },
+        {
+          "w": "voulait",
+          "s": 2800,
+          "e": 3040
+        },
+        {
+          "w": "jouer",
+          "s": 3040,
+          "e": 3240
+        },
+        {
+          "w": "aussi.",
+          "s": 3240,
+          "e": 3580
+        },
+        {
+          "w": "Pipou",
+          "s": 4140,
+          "e": 4520
+        },
+        {
+          "w": "ne",
+          "s": 4520,
+          "e": 4640
+        },
+        {
+          "w": "regarde",
+          "s": 4640,
+          "e": 4980
+        },
+        {
+          "w": "pas.",
+          "s": 4980,
+          "e": 5240
+        },
+        {
+          "w": "Il",
+          "s": 5500,
+          "e": 5860
+        },
+        {
+          "w": "fait",
+          "s": 5860,
+          "e": 6060
+        },
+        {
+          "w": "«",
+          "s": 6060,
+          "e": 6120
+        },
+        {
+          "w": "vroom",
+          "s": 6060,
+          "e": 6400
+        },
+        {
+          "w": "»",
+          "s": 6400,
+          "e": 6460
+        },
+        {
+          "w": "tout",
+          "s": 6400,
+          "e": 6740
+        },
+        {
+          "w": "seul.",
+          "s": 6740,
+          "e": 7120
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "pipou_partage/audio/p03.mp3",
+      "durationMs": 6609,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "La maîtresse s'approche tout doucement. Pipou, Lila aimerait jouer. Que peux-tu faire ?",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 200
+        },
+        {
+          "w": "maîtresse",
+          "s": 200,
+          "e": 820
+        },
+        {
+          "w": "s'approche",
+          "s": 820,
+          "e": 1400
+        },
+        {
+          "w": "tout",
+          "s": 1400,
+          "e": 1620
+        },
+        {
+          "w": "doucement.",
+          "s": 1620,
+          "e": 2140
+        },
+        {
+          "w": "«",
+          "s": 2140,
+          "e": 2860
+        },
+        {
+          "w": "Pipou,",
+          "s": 2860,
+          "e": 3520
+        },
+        {
+          "w": "Lila",
+          "s": 4040,
+          "e": 4320
+        },
+        {
+          "w": "aimerait",
+          "s": 4320,
+          "e": 4760
+        },
+        {
+          "w": "jouer.",
+          "s": 4760,
+          "e": 5000
+        },
+        {
+          "w": "Que",
+          "s": 5300,
+          "e": 5720
+        },
+        {
+          "w": "peux-tu",
+          "s": 5720,
+          "e": 6060
+        },
+        {
+          "w": "faire",
+          "s": 6060,
+          "e": 6440
+        },
+        {
+          "w": "?",
+          "s": 6440,
+          "e": 6524
+        },
+        {
+          "w": "»",
+          "s": 6524,
+          "e": 6609
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "pipou_partage/audio/p04.mp3",
+      "durationMs": 8777,
+      "matchRatio": 0.95,
+      "precision": 0.95,
+      "missing": [
+        "fronce"
+      ],
+      "extra": [
+        "france"
+      ],
+      "transcript": "Pipou, France le museau. Son cœur bat fort. Il aime la voiture. Mais il n'aime pas voir Lila triste.",
+      "words": [
+        {
+          "w": "Pipou",
+          "s": 0,
+          "e": 460
+        },
+        {
+          "w": "fronce",
+          "s": 460,
+          "e": 1320
+        },
+        {
+          "w": "le",
+          "s": 1320,
+          "e": 1520
+        },
+        {
+          "w": "museau.",
+          "s": 1520,
+          "e": 1880
+        },
+        {
+          "w": "Son",
+          "s": 2540,
+          "e": 3180
+        },
+        {
+          "w": "cœur",
+          "s": 3180,
+          "e": 3420
+        },
+        {
+          "w": "bat",
+          "s": 3420,
+          "e": 3600
+        },
+        {
+          "w": "fort.",
+          "s": 3600,
+          "e": 3940
+        },
+        {
+          "w": "Il",
+          "s": 4580,
+          "e": 5220
+        },
+        {
+          "w": "aime",
+          "s": 5220,
+          "e": 5480
+        },
+        {
+          "w": "la",
+          "s": 5480,
+          "e": 5640
+        },
+        {
+          "w": "voiture…",
+          "s": 5640,
+          "e": 6160
+        },
+        {
+          "w": "mais",
+          "s": 6380,
+          "e": 6820
+        },
+        {
+          "w": "il",
+          "s": 6820,
+          "e": 7340
+        },
+        {
+          "w": "n'aime",
+          "s": 7340,
+          "e": 7500
+        },
+        {
+          "w": "pas",
+          "s": 7500,
+          "e": 7640
+        },
+        {
+          "w": "voir",
+          "s": 7640,
+          "e": 7860
+        },
+        {
+          "w": "Lila",
+          "s": 7860,
+          "e": 8120
+        },
+        {
+          "w": "triste.",
+          "s": 8120,
+          "e": 8400
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "pipou_partage/audio/p05.mp3",
+      "durationMs": 6060,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Ils tendent la voiture, on fait un tour chacun, Lila sourit. Oui, puis on construit une route.",
+      "words": [
+        {
+          "w": "Il",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "tend",
+          "s": 140,
+          "e": 400
+        },
+        {
+          "w": "la",
+          "s": 400,
+          "e": 460
+        },
+        {
+          "w": "voiture",
+          "s": 460,
+          "e": 840
+        },
+        {
+          "w": ":",
+          "s": 840,
+          "e": 1010
+        },
+        {
+          "w": "«",
+          "s": 1010,
+          "e": 1180
+        },
+        {
+          "w": "On",
+          "s": 1180,
+          "e": 1600
+        },
+        {
+          "w": "fait",
+          "s": 1600,
+          "e": 1760
+        },
+        {
+          "w": "un",
+          "s": 1760,
+          "e": 1920
+        },
+        {
+          "w": "tour",
+          "s": 1920,
+          "e": 2100
+        },
+        {
+          "w": "chacun",
+          "s": 2100,
+          "e": 2520
+        },
+        {
+          "w": "?",
+          "s": 2520,
+          "e": 2750
+        },
+        {
+          "w": "»",
+          "s": 2750,
+          "e": 2980
+        },
+        {
+          "w": "Lila",
+          "s": 2980,
+          "e": 3240
+        },
+        {
+          "w": "sourit.",
+          "s": 3240,
+          "e": 3640
+        },
+        {
+          "w": "«",
+          "s": 3640,
+          "e": 4000
+        },
+        {
+          "w": "Oui",
+          "s": 4000,
+          "e": 4340
+        },
+        {
+          "w": "!",
+          "s": 4340,
+          "e": 4640
+        },
+        {
+          "w": "Puis",
+          "s": 4640,
+          "e": 4840
+        },
+        {
+          "w": "on",
+          "s": 4840,
+          "e": 4980
+        },
+        {
+          "w": "construit",
+          "s": 4980,
+          "e": 5420
+        },
+        {
+          "w": "une",
+          "s": 5420,
+          "e": 5540
+        },
+        {
+          "w": "route.",
+          "s": 5540,
+          "e": 5820
+        },
+        {
+          "w": "»",
+          "s": 5820,
+          "e": 6060
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "pipou_partage/audio/p06.mp3",
+      "durationMs": 6531,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Ils font une longue route avec des cubes, la voiture roule, roule, et les deux amis rient fort.",
+      "words": [
+        {
+          "w": "Ils",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "font",
+          "s": 180,
+          "e": 340
+        },
+        {
+          "w": "une",
+          "s": 340,
+          "e": 560
+        },
+        {
+          "w": "longue",
+          "s": 560,
+          "e": 760
+        },
+        {
+          "w": "route",
+          "s": 760,
+          "e": 1040
+        },
+        {
+          "w": "avec",
+          "s": 1040,
+          "e": 1300
+        },
+        {
+          "w": "des",
+          "s": 1300,
+          "e": 1460
+        },
+        {
+          "w": "cubes.",
+          "s": 1460,
+          "e": 1760
+        },
+        {
+          "w": "La",
+          "s": 2080,
+          "e": 2220
+        },
+        {
+          "w": "voiture",
+          "s": 2220,
+          "e": 2620
+        },
+        {
+          "w": "roule,",
+          "s": 2620,
+          "e": 3020
+        },
+        {
+          "w": "roule…",
+          "s": 3320,
+          "e": 3680
+        },
+        {
+          "w": "et",
+          "s": 3800,
+          "e": 4220
+        },
+        {
+          "w": "les",
+          "s": 4220,
+          "e": 4400
+        },
+        {
+          "w": "deux",
+          "s": 4400,
+          "e": 4500
+        },
+        {
+          "w": "amis",
+          "s": 4500,
+          "e": 4880
+        },
+        {
+          "w": "rient",
+          "s": 4880,
+          "e": 5200
+        },
+        {
+          "w": "fort.",
+          "s": 5200,
+          "e": 5660
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "pipou_partage/audio/p07.mp3",
+      "durationMs": 5486,
+      "matchRatio": 0.938,
+      "precision": 0.938,
+      "missing": [
+        "partager"
+      ],
+      "extra": [
+        "partagez"
+      ],
+      "transcript": "La maîtresse applaudit. Bravo Pipou. Partagez, c'est grand. Pipou se sent léger comme une feuille.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "maîtresse",
+          "s": 160,
+          "e": 640
+        },
+        {
+          "w": "applaudit.",
+          "s": 640,
+          "e": 1280
+        },
+        {
+          "w": "«",
+          "s": 1280,
+          "e": 1480
+        },
+        {
+          "w": "Bravo,",
+          "s": 1480,
+          "e": 1760
+        },
+        {
+          "w": "Pipou.",
+          "s": 1760,
+          "e": 2220
+        },
+        {
+          "w": "Partager,",
+          "s": 2220,
+          "e": 3020
+        },
+        {
+          "w": "c'est",
+          "s": 3020,
+          "e": 3140
+        },
+        {
+          "w": "grand.",
+          "s": 3140,
+          "e": 3340
+        },
+        {
+          "w": "»",
+          "s": 3340,
+          "e": 3640
+        },
+        {
+          "w": "Pipou",
+          "s": 3640,
+          "e": 4040
+        },
+        {
+          "w": "se",
+          "s": 4040,
+          "e": 4200
+        },
+        {
+          "w": "sent",
+          "s": 4200,
+          "e": 4360
+        },
+        {
+          "w": "léger",
+          "s": 4360,
+          "e": 4640
+        },
+        {
+          "w": "comme",
+          "s": 4640,
+          "e": 4860
+        },
+        {
+          "w": "une",
+          "s": 4860,
+          "e": 5000
+        },
+        {
+          "w": "feuille.",
+          "s": 5000,
+          "e": 5320
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "pipou_partage/audio/p08.mp3",
+      "durationMs": 5956,
+      "matchRatio": 1.0,
+      "precision": 0.929,
+      "missing": [],
+      "extra": [
+        "aujourd"
+      ],
+      "transcript": "Le soir, Pipou dit à maman, aujourd'hui j'ai partagé, mot magique, partagé.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "soir,",
+          "s": 120,
+          "e": 540
+        },
+        {
+          "w": "Pipou",
+          "s": 760,
+          "e": 1200
+        },
+        {
+          "w": "dit",
+          "s": 1200,
+          "e": 1320
+        },
+        {
+          "w": "à",
+          "s": 1320,
+          "e": 1500
+        },
+        {
+          "w": "maman",
+          "s": 1500,
+          "e": 1800
+        },
+        {
+          "w": ":",
+          "s": 1800,
+          "e": 2200
+        },
+        {
+          "w": "«",
+          "s": 2200,
+          "e": 2600
+        },
+        {
+          "w": "Aujourd'hui,",
+          "s": 2600,
+          "e": 2900
+        },
+        {
+          "w": "j'ai",
+          "s": 2900,
+          "e": 3120
+        },
+        {
+          "w": "partagé.",
+          "s": 3120,
+          "e": 3740
+        },
+        {
+          "w": "»",
+          "s": 3740,
+          "e": 4140
+        },
+        {
+          "w": "Mot",
+          "s": 4140,
+          "e": 4360
+        },
+        {
+          "w": "magique…",
+          "s": 4360,
+          "e": 4860
+        },
+        {
+          "w": "Partager.",
+          "s": 5100,
+          "e": 5740
+        }
+      ]
+    }
+  ]
+}

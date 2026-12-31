@@ -1,0 +1,586 @@
+{
+  "bookId": "ps_pipou_aide",
+  "language": "tr",
+  "title": "Pipou bir arkadaşa yardım eder",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "pipou_aide/tr/audio/p01.mp3",
+      "durationMs": 9874,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bahçede",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "güneş",
+          "s": 689,
+          "e": 1110
+        },
+        {
+          "w": "parlıyor!",
+          "s": 1125,
+          "e": 1793
+        },
+        {
+          "w": "Pipou",
+          "s": 3066,
+          "e": 3516
+        },
+        {
+          "w": "topun",
+          "s": 3517,
+          "e": 3938
+        },
+        {
+          "w": "peşinde",
+          "s": 3953,
+          "e": 4505
+        },
+        {
+          "w": "koşar.",
+          "s": 4505,
+          "e": 5042
+        },
+        {
+          "w": "Tavşan",
+          "s": 6293,
+          "e": 6845
+        },
+        {
+          "w": "Tom",
+          "s": 6845,
+          "e": 7092
+        },
+        {
+          "w": "da",
+          "s": 7107,
+          "e": 7237
+        },
+        {
+          "w": "koşar,",
+          "s": 7238,
+          "e": 7790
+        },
+        {
+          "w": "çok",
+          "s": 7921,
+          "e": 8182
+        },
+        {
+          "w": "mutlu.",
+          "s": 8197,
+          "e": 8662
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "pipou_aide/tr/audio/p02.mp3",
+      "durationMs": 12539,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Hay",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "aksi!",
+          "s": 413,
+          "e": 936
+        },
+        {
+          "w": "Tom",
+          "s": 2151,
+          "e": 2398
+        },
+        {
+          "w": "takılır.",
+          "s": 2427,
+          "e": 2964
+        },
+        {
+          "w": "Dizlerinin",
+          "s": 4156,
+          "e": 4853
+        },
+        {
+          "w": "üstüne",
+          "s": 4898,
+          "e": 5363
+        },
+        {
+          "w": "düşer.",
+          "s": 5363,
+          "e": 5886
+        },
+        {
+          "w": "Küçük",
+          "s": 7122,
+          "e": 7485
+        },
+        {
+          "w": "bir",
+          "s": 7485,
+          "e": 7688
+        },
+        {
+          "w": "damla",
+          "s": 7688,
+          "e": 8124
+        },
+        {
+          "w": "süzülür.",
+          "s": 8125,
+          "e": 8720
+        },
+        {
+          "w": "Pipou",
+          "s": 9912,
+          "e": 10420
+        },
+        {
+          "w": "hemen",
+          "s": 10421,
+          "e": 10886
+        },
+        {
+          "w": "durur.",
+          "s": 10886,
+          "e": 11278
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "pipou_aide/tr/audio/p03.mp3",
+      "durationMs": 11886,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pipou",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "yaklaşır.",
+          "s": 587,
+          "e": 1299
+        },
+        {
+          "w": "\"Elimi",
+          "s": 2500,
+          "e": 2863
+        },
+        {
+          "w": "tutmak",
+          "s": 2863,
+          "e": 3284
+        },
+        {
+          "w": "ister",
+          "s": 3313,
+          "e": 3778
+        },
+        {
+          "w": "misin?\"",
+          "s": 3779,
+          "e": 4244
+        },
+        {
+          "w": "Tom",
+          "s": 5406,
+          "e": 5667
+        },
+        {
+          "w": "başını",
+          "s": 5683,
+          "e": 6119
+        },
+        {
+          "w": "sallar.",
+          "s": 6119,
+          "e": 6714
+        },
+        {
+          "w": "Pipou",
+          "s": 7965,
+          "e": 8444
+        },
+        {
+          "w": "onun",
+          "s": 8459,
+          "e": 8807
+        },
+        {
+          "w": "ayağa",
+          "s": 8822,
+          "e": 9069
+        },
+        {
+          "w": "kalkmasına",
+          "s": 9098,
+          "e": 9781
+        },
+        {
+          "w": "yardım",
+          "s": 9781,
+          "e": 10231
+        },
+        {
+          "w": "eder.",
+          "s": 10232,
+          "e": 10624
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "pipou_aide/tr/audio/p04.mp3",
+      "durationMs": 12513,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmene",
+          "s": 108,
+          "e": 805
+        },
+        {
+          "w": "giderler.",
+          "s": 805,
+          "e": 1531
+        },
+        {
+          "w": "Öğretmen",
+          "s": 2790,
+          "e": 3385
+        },
+        {
+          "w": "dizine",
+          "s": 3386,
+          "e": 3822
+        },
+        {
+          "w": "yumuşak",
+          "s": 3822,
+          "e": 4330
+        },
+        {
+          "w": "bir",
+          "s": 4345,
+          "e": 4519
+        },
+        {
+          "w": "yara",
+          "s": 4520,
+          "e": 4796
+        },
+        {
+          "w": "bandı",
+          "s": 4796,
+          "e": 5159
+        },
+        {
+          "w": "yapıştırır.",
+          "s": 5159,
+          "e": 5900
+        },
+        {
+          "w": "\"Teşekkürler",
+          "s": 7078,
+          "e": 7921
+        },
+        {
+          "w": "Pipou.",
+          "s": 7921,
+          "e": 8458
+        },
+        {
+          "w": "Gerçek",
+          "s": 9622,
+          "e": 10145
+        },
+        {
+          "w": "bir",
+          "s": 10159,
+          "e": 10347
+        },
+        {
+          "w": "arkadaşsın.\"",
+          "s": 10348,
+          "e": 11263
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "pipou_aide/tr/audio/p05.mp3",
+      "durationMs": 8464,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pipou",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "bir",
+          "s": 529,
+          "e": 717
+        },
+        {
+          "w": "bardak",
+          "s": 718,
+          "e": 1241
+        },
+        {
+          "w": "su",
+          "s": 1241,
+          "e": 1415
+        },
+        {
+          "w": "da",
+          "s": 1416,
+          "e": 1561
+        },
+        {
+          "w": "getirir.",
+          "s": 1561,
+          "e": 2156
+        },
+        {
+          "w": "Tom",
+          "s": 3328,
+          "e": 3575
+        },
+        {
+          "w": "içer,",
+          "s": 3590,
+          "e": 4026
+        },
+        {
+          "w": "biraz",
+          "s": 4098,
+          "e": 4606
+        },
+        {
+          "w": "gülümser.",
+          "s": 4607,
+          "e": 5261
+        },
+        {
+          "w": "\"Naziksin.\"",
+          "s": 6482,
+          "e": 7295
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "pipou_aide/tr/audio/p06.mp3",
+      "durationMs": 10710,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sonra",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "yine",
+          "s": 573,
+          "e": 950
+        },
+        {
+          "w": "oynarlar…",
+          "s": 965,
+          "e": 1691
+        },
+        {
+          "w": "daha",
+          "s": 1823,
+          "e": 2215
+        },
+        {
+          "w": "yavaş.",
+          "s": 2215,
+          "e": 2767
+        },
+        {
+          "w": "Pipou",
+          "s": 4011,
+          "e": 4490
+        },
+        {
+          "w": "Tom'un",
+          "s": 4505,
+          "e": 4941
+        },
+        {
+          "w": "yanında",
+          "s": 4956,
+          "e": 5435
+        },
+        {
+          "w": "kalır.",
+          "s": 5436,
+          "e": 5872
+        },
+        {
+          "w": "Birlikte",
+          "s": 7093,
+          "e": 7674
+        },
+        {
+          "w": "daha",
+          "s": 7674,
+          "e": 7964
+        },
+        {
+          "w": "güvende",
+          "s": 7965,
+          "e": 8502
+        },
+        {
+          "w": "hissederler.",
+          "s": 8502,
+          "e": 9403
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "pipou_aide/tr/audio/p07.mp3",
+      "durationMs": 8594,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "grubu",
+          "s": 689,
+          "e": 1037
+        },
+        {
+          "w": "toplar:",
+          "s": 1038,
+          "e": 1590
+        },
+        {
+          "w": "\"Bugün",
+          "s": 1808,
+          "e": 2229
+        },
+        {
+          "w": "Pipou",
+          "s": 2230,
+          "e": 2651
+        },
+        {
+          "w": "yardım",
+          "s": 2651,
+          "e": 3101
+        },
+        {
+          "w": "etti.",
+          "s": 3102,
+          "e": 3508
+        },
+        {
+          "w": "Sınıfımızda",
+          "s": 4738,
+          "e": 5522
+        },
+        {
+          "w": "birbirimize",
+          "s": 5523,
+          "e": 6264
+        },
+        {
+          "w": "yardım",
+          "s": 6264,
+          "e": 6729
+        },
+        {
+          "w": "ederiz.\"",
+          "s": 6729,
+          "e": 7252
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "pipou_aide/tr/audio/p08.mp3",
+      "durationMs": 8385,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Akşam",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "Pipou",
+          "s": 587,
+          "e": 1023
+        },
+        {
+          "w": "yardım",
+          "s": 1023,
+          "e": 1473
+        },
+        {
+          "w": "ettiği",
+          "s": 1474,
+          "e": 1793
+        },
+        {
+          "w": "için",
+          "s": 1794,
+          "e": 2113
+        },
+        {
+          "w": "gurur",
+          "s": 2113,
+          "e": 2447
+        },
+        {
+          "w": "duyar.",
+          "s": 2448,
+          "e": 2854
+        },
+        {
+          "w": "Sihirli",
+          "s": 4127,
+          "e": 4693
+        },
+        {
+          "w": "kelime…",
+          "s": 4694,
+          "e": 5246
+        },
+        {
+          "w": "Yardım.",
+          "s": 6526,
+          "e": 7107
+        }
+      ]
+    }
+  ]
+}

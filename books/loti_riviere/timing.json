@@ -1,0 +1,1365 @@
+{
+  "bookId": "ps_loti_riviere",
+  "language": "fr",
+  "title": "Loti découvre la rivière",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "loti_riviere/audio/p01.mp3",
+      "durationMs": 7811,
+      "matchRatio": 1.0,
+      "precision": 0.926,
+      "missing": [],
+      "extra": [
+        "outil",
+        "aujourd"
+      ],
+      "transcript": "L'outil ouvre les yeux dans le terrier doux. Son foulard bleu pétrole est déjà noué à gauche. « Aujourd'hui, on va voir la rivière, dit maman. »",
+      "words": [
+        {
+          "w": "Loti",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "ouvre",
+          "s": 260,
+          "e": 500
+        },
+        {
+          "w": "les",
+          "s": 500,
+          "e": 640
+        },
+        {
+          "w": "yeux",
+          "s": 640,
+          "e": 820
+        },
+        {
+          "w": "dans",
+          "s": 820,
+          "e": 960
+        },
+        {
+          "w": "le",
+          "s": 960,
+          "e": 1120
+        },
+        {
+          "w": "terrier",
+          "s": 1120,
+          "e": 1360
+        },
+        {
+          "w": "doux.",
+          "s": 1360,
+          "e": 1680
+        },
+        {
+          "w": "Son",
+          "s": 2120,
+          "e": 2520
+        },
+        {
+          "w": "foulard",
+          "s": 2520,
+          "e": 2880
+        },
+        {
+          "w": "bleu",
+          "s": 2880,
+          "e": 3080
+        },
+        {
+          "w": "pétrole",
+          "s": 3080,
+          "e": 3460
+        },
+        {
+          "w": "est",
+          "s": 3460,
+          "e": 3880
+        },
+        {
+          "w": "déjà",
+          "s": 3880,
+          "e": 4120
+        },
+        {
+          "w": "noué",
+          "s": 4120,
+          "e": 4380
+        },
+        {
+          "w": "à",
+          "s": 4380,
+          "e": 4500
+        },
+        {
+          "w": "gauche.",
+          "s": 4500,
+          "e": 4780
+        },
+        {
+          "w": "«",
+          "s": 4780,
+          "e": 5420
+        },
+        {
+          "w": "Aujourd’hui,",
+          "s": 5420,
+          "e": 5740
+        },
+        {
+          "w": "on",
+          "s": 5840,
+          "e": 5980
+        },
+        {
+          "w": "va",
+          "s": 5980,
+          "e": 6100
+        },
+        {
+          "w": "voir",
+          "s": 6100,
+          "e": 6300
+        },
+        {
+          "w": "la",
+          "s": 6300,
+          "e": 6460
+        },
+        {
+          "w": "rivière",
+          "s": 6460,
+          "e": 6920
+        },
+        {
+          "w": "»,",
+          "s": 6920,
+          "e": 7100
+        },
+        {
+          "w": "dit",
+          "s": 7100,
+          "e": 7240
+        },
+        {
+          "w": "maman.",
+          "s": 7240,
+          "e": 7540
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "loti_riviere/audio/p02.mp3",
+      "durationMs": 9900,
+      "matchRatio": 0.955,
+      "precision": 0.955,
+      "missing": [
+        "chemin"
+      ],
+      "extra": [
+        "cheveu"
+      ],
+      "transcript": "Sur le cheveu, Lottie marche derrière maman. Les roseaux bougent, elle tient sa queue bien droite. Le foulard bleu flotte un peu.",
+      "words": [
+        {
+          "w": "Sur",
+          "s": 0,
+          "e": 280
+        },
+        {
+          "w": "le",
+          "s": 280,
+          "e": 460
+        },
+        {
+          "w": "chemin,",
+          "s": 460,
+          "e": 1520
+        },
+        {
+          "w": "Loti",
+          "s": 1520,
+          "e": 2020
+        },
+        {
+          "w": "marche",
+          "s": 2020,
+          "e": 2260
+        },
+        {
+          "w": "derrière",
+          "s": 2260,
+          "e": 2600
+        },
+        {
+          "w": "maman.",
+          "s": 2600,
+          "e": 3120
+        },
+        {
+          "w": "Les",
+          "s": 3580,
+          "e": 4120
+        },
+        {
+          "w": "roseaux",
+          "s": 4120,
+          "e": 4560
+        },
+        {
+          "w": "bougent.",
+          "s": 4560,
+          "e": 4900
+        },
+        {
+          "w": "Elle",
+          "s": 5120,
+          "e": 5500
+        },
+        {
+          "w": "tient",
+          "s": 5500,
+          "e": 5760
+        },
+        {
+          "w": "sa",
+          "s": 5760,
+          "e": 5960
+        },
+        {
+          "w": "queue",
+          "s": 5960,
+          "e": 6100
+        },
+        {
+          "w": "bien",
+          "s": 6100,
+          "e": 6340
+        },
+        {
+          "w": "droite.",
+          "s": 6340,
+          "e": 6700
+        },
+        {
+          "w": "Le",
+          "s": 7040,
+          "e": 7500
+        },
+        {
+          "w": "foulard",
+          "s": 7500,
+          "e": 7960
+        },
+        {
+          "w": "bleu",
+          "s": 7960,
+          "e": 8300
+        },
+        {
+          "w": "flotte",
+          "s": 8300,
+          "e": 8580
+        },
+        {
+          "w": "un",
+          "s": 8580,
+          "e": 8720
+        },
+        {
+          "w": "peu.",
+          "s": 8720,
+          "e": 8880
+        }
+      ],
+      "verifier": "local-large-v3-turbo"
+    },
+    {
+      "page": 3,
+      "audio": "loti_riviere/audio/p03.mp3",
+      "durationMs": 8777,
+      "matchRatio": 1.0,
+      "precision": 0.96,
+      "missing": [],
+      "extra": [
+        "auti"
+      ],
+      "transcript": "Soudain, l'eau brille, l'auti s'arrête, la rivière est large, claire, avec des cailloux ronds. Elle n'avait jamais vu autant d'eau !",
+      "words": [
+        {
+          "w": "Soudain,",
+          "s": 0,
+          "e": 480
+        },
+        {
+          "w": "l’eau",
+          "s": 800,
+          "e": 1000
+        },
+        {
+          "w": "brille.",
+          "s": 1000,
+          "e": 1340
+        },
+        {
+          "w": "Loti",
+          "s": 1680,
+          "e": 1740
+        },
+        {
+          "w": "s’arrête.",
+          "s": 2020,
+          "e": 2460
+        },
+        {
+          "w": "La",
+          "s": 2680,
+          "e": 3060
+        },
+        {
+          "w": "rivière",
+          "s": 3060,
+          "e": 3440
+        },
+        {
+          "w": "est",
+          "s": 3440,
+          "e": 3540
+        },
+        {
+          "w": "large,",
+          "s": 3540,
+          "e": 3940
+        },
+        {
+          "w": "claire,",
+          "s": 4360,
+          "e": 4680
+        },
+        {
+          "w": "avec",
+          "s": 5060,
+          "e": 5180
+        },
+        {
+          "w": "des",
+          "s": 5180,
+          "e": 5340
+        },
+        {
+          "w": "cailloux",
+          "s": 5340,
+          "e": 5760
+        },
+        {
+          "w": "ronds.",
+          "s": 5760,
+          "e": 5920
+        },
+        {
+          "w": "Elle",
+          "s": 6160,
+          "e": 6440
+        },
+        {
+          "w": "n’avait",
+          "s": 6440,
+          "e": 6700
+        },
+        {
+          "w": "jamais",
+          "s": 6700,
+          "e": 6960
+        },
+        {
+          "w": "vu",
+          "s": 6960,
+          "e": 7160
+        },
+        {
+          "w": "autant",
+          "s": 7160,
+          "e": 7520
+        },
+        {
+          "w": "d’eau.",
+          "s": 7520,
+          "e": 7960
+        }
+      ],
+      "verifier": "local-large-v3-turbo"
+    },
+    {
+      "page": 4,
+      "audio": "loti_riviere/audio/p04.mp3",
+      "durationMs": 7497,
+      "matchRatio": 0.958,
+      "precision": 1.0,
+      "missing": [
+        "on"
+      ],
+      "extra": [],
+      "transcript": "Lottie recule d'un pas, son cœur bat. Maman pose une patte douce sur son épaule. Regarde d'abord, on ne saute pas.",
+      "words": [
+        {
+          "w": "Loti",
+          "s": 0,
+          "e": 500
+        },
+        {
+          "w": "recule",
+          "s": 500,
+          "e": 1180
+        },
+        {
+          "w": "d’un",
+          "s": 1180,
+          "e": 1420
+        },
+        {
+          "w": "pas.",
+          "s": 1420,
+          "e": 1600
+        },
+        {
+          "w": "Son",
+          "s": 1880,
+          "e": 2240
+        },
+        {
+          "w": "cœur",
+          "s": 2240,
+          "e": 2480
+        },
+        {
+          "w": "bat.",
+          "s": 2480,
+          "e": 2680
+        },
+        {
+          "w": "Maman",
+          "s": 3020,
+          "e": 3460
+        },
+        {
+          "w": "pose",
+          "s": 3460,
+          "e": 3720
+        },
+        {
+          "w": "une",
+          "s": 3720,
+          "e": 3860
+        },
+        {
+          "w": "patte",
+          "s": 3860,
+          "e": 4140
+        },
+        {
+          "w": "douce",
+          "s": 4140,
+          "e": 4380
+        },
+        {
+          "w": "sur",
+          "s": 4380,
+          "e": 4580
+        },
+        {
+          "w": "son",
+          "s": 4580,
+          "e": 4760
+        },
+        {
+          "w": "épaule.",
+          "s": 4760,
+          "e": 5220
+        },
+        {
+          "w": "«",
+          "s": 5220,
+          "e": 5470
+        },
+        {
+          "w": "On",
+          "s": 5470,
+          "e": 5720
+        },
+        {
+          "w": "regarde",
+          "s": 5720,
+          "e": 6160
+        },
+        {
+          "w": "d’abord.",
+          "s": 6160,
+          "e": 6480
+        },
+        {
+          "w": "On",
+          "s": 6700,
+          "e": 6880
+        },
+        {
+          "w": "ne",
+          "s": 6880,
+          "e": 6940
+        },
+        {
+          "w": "saute",
+          "s": 6940,
+          "e": 7120
+        },
+        {
+          "w": "pas.",
+          "s": 7120,
+          "e": 7340
+        },
+        {
+          "w": "»",
+          "s": 7340,
+          "e": 7497
+        }
+      ],
+      "verifier": "local-large-v3-turbo"
+    },
+    {
+      "page": 5,
+      "audio": "loti_riviere/audio/p05.mp3",
+      "durationMs": 9091,
+      "matchRatio": 0.958,
+      "precision": 0.958,
+      "missing": [
+        "ferme"
+      ],
+      "extra": [
+        "fermait"
+      ],
+      "transcript": "Lottie fermait à moitié les yeux. Elle écoute. Glou-glou, clapotis, un oiseau. La rivière parle tout bas. Ce n'est pas un monstre.",
+      "words": [
+        {
+          "w": "Loti",
+          "s": 0,
+          "e": 480
+        },
+        {
+          "w": "ferme",
+          "s": 480,
+          "e": 900
+        },
+        {
+          "w": "à",
+          "s": 900,
+          "e": 1020
+        },
+        {
+          "w": "moitié",
+          "s": 1020,
+          "e": 1340
+        },
+        {
+          "w": "les",
+          "s": 1340,
+          "e": 1520
+        },
+        {
+          "w": "yeux.",
+          "s": 1520,
+          "e": 1740
+        },
+        {
+          "w": "Elle",
+          "s": 2040,
+          "e": 2380
+        },
+        {
+          "w": "écoute",
+          "s": 2380,
+          "e": 2820
+        },
+        {
+          "w": ":",
+          "s": 2820,
+          "e": 3260
+        },
+        {
+          "w": "glou-glou,",
+          "s": 3260,
+          "e": 3820
+        },
+        {
+          "w": "clapotis,",
+          "s": 4060,
+          "e": 4680
+        },
+        {
+          "w": "un",
+          "s": 4840,
+          "e": 5120
+        },
+        {
+          "w": "oiseau.",
+          "s": 5120,
+          "e": 5560
+        },
+        {
+          "w": "La",
+          "s": 5800,
+          "e": 6200
+        },
+        {
+          "w": "rivière",
+          "s": 6200,
+          "e": 6700
+        },
+        {
+          "w": "parle",
+          "s": 6700,
+          "e": 6980
+        },
+        {
+          "w": "tout",
+          "s": 6980,
+          "e": 7220
+        },
+        {
+          "w": "bas.",
+          "s": 7220,
+          "e": 7420
+        },
+        {
+          "w": "Ce",
+          "s": 7660,
+          "e": 7980
+        },
+        {
+          "w": "n’est",
+          "s": 7980,
+          "e": 8140
+        },
+        {
+          "w": "pas",
+          "s": 8140,
+          "e": 8280
+        },
+        {
+          "w": "un",
+          "s": 8280,
+          "e": 8460
+        },
+        {
+          "w": "monstre.",
+          "s": 8460,
+          "e": 8860
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "loti_riviere/audio/p06.mp3",
+      "durationMs": 10214,
+      "matchRatio": 0.958,
+      "precision": 0.958,
+      "missing": [
+        "patte"
+      ],
+      "extra": [
+        "pate"
+      ],
+      "transcript": "Du bout de la pâte, Lottie touche l'eau, fraîche, elle rit, une goutte, reste sur son museau crème. Maman sourit, bravo, tout doucement.",
+      "words": [
+        {
+          "w": "Du",
+          "s": 0,
+          "e": 220
+        },
+        {
+          "w": "bout",
+          "s": 220,
+          "e": 460
+        },
+        {
+          "w": "de",
+          "s": 460,
+          "e": 600
+        },
+        {
+          "w": "la",
+          "s": 600,
+          "e": 780
+        },
+        {
+          "w": "patte,",
+          "s": 780,
+          "e": 1360
+        },
+        {
+          "w": "Loti",
+          "s": 1360,
+          "e": 1760
+        },
+        {
+          "w": "touche",
+          "s": 1760,
+          "e": 2140
+        },
+        {
+          "w": "l’eau.",
+          "s": 2140,
+          "e": 2480
+        },
+        {
+          "w": "Fraîche",
+          "s": 2720,
+          "e": 3180
+        },
+        {
+          "w": "!",
+          "s": 3180,
+          "e": 3440
+        },
+        {
+          "w": "Elle",
+          "s": 3440,
+          "e": 3780
+        },
+        {
+          "w": "rit.",
+          "s": 3780,
+          "e": 4000
+        },
+        {
+          "w": "Une",
+          "s": 4340,
+          "e": 4580
+        },
+        {
+          "w": "goutte",
+          "s": 4580,
+          "e": 4920
+        },
+        {
+          "w": "reste",
+          "s": 5060,
+          "e": 5620
+        },
+        {
+          "w": "sur",
+          "s": 5620,
+          "e": 5900
+        },
+        {
+          "w": "son",
+          "s": 5900,
+          "e": 6100
+        },
+        {
+          "w": "museau",
+          "s": 6100,
+          "e": 6420
+        },
+        {
+          "w": "crème.",
+          "s": 6420,
+          "e": 6720
+        },
+        {
+          "w": "Maman",
+          "s": 7180,
+          "e": 7820
+        },
+        {
+          "w": "sourit",
+          "s": 7820,
+          "e": 8240
+        },
+        {
+          "w": ":",
+          "s": 8240,
+          "e": 8410
+        },
+        {
+          "w": "«",
+          "s": 8410,
+          "e": 8580
+        },
+        {
+          "w": "Bravo.",
+          "s": 8580,
+          "e": 8960
+        },
+        {
+          "w": "Tout",
+          "s": 9340,
+          "e": 9700
+        },
+        {
+          "w": "doucement.",
+          "s": 9700,
+          "e": 10060
+        },
+        {
+          "w": "»",
+          "s": 10060,
+          "e": 10214
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "loti_riviere/audio/p07.mp3",
+      "durationMs": 9091,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "",
+      "words": [
+        {
+          "w": "Un",
+          "s": 80,
+          "e": 220
+        },
+        {
+          "w": "petit",
+          "s": 220,
+          "e": 570
+        },
+        {
+          "w": "poisson",
+          "s": 570,
+          "e": 1060
+        },
+        {
+          "w": "argenté",
+          "s": 1060,
+          "e": 1550
+        },
+        {
+          "w": "passe",
+          "s": 1550,
+          "e": 1900
+        },
+        {
+          "w": "sous",
+          "s": 1900,
+          "e": 2180
+        },
+        {
+          "w": "l’eau.",
+          "s": 2180,
+          "e": 2600
+        },
+        {
+          "w": "Loti",
+          "s": 2600,
+          "e": 2880
+        },
+        {
+          "w": "le",
+          "s": 2880,
+          "e": 3020
+        },
+        {
+          "w": "suit",
+          "s": 3020,
+          "e": 3300
+        },
+        {
+          "w": "des",
+          "s": 3300,
+          "e": 3510
+        },
+        {
+          "w": "yeux.",
+          "s": 3510,
+          "e": 3860
+        },
+        {
+          "w": "Elle",
+          "s": 3860,
+          "e": 4140
+        },
+        {
+          "w": "ne",
+          "s": 4140,
+          "e": 4280
+        },
+        {
+          "w": "l’attrape",
+          "s": 4280,
+          "e": 4910
+        },
+        {
+          "w": "pas",
+          "s": 4910,
+          "e": 5120
+        },
+        {
+          "w": ":",
+          "s": 5120,
+          "e": 5190
+        },
+        {
+          "w": "elle",
+          "s": 5190,
+          "e": 5470
+        },
+        {
+          "w": "le",
+          "s": 5470,
+          "e": 5610
+        },
+        {
+          "w": "regarde",
+          "s": 5610,
+          "e": 6100
+        },
+        {
+          "w": "seulement.",
+          "s": 6100,
+          "e": 6800
+        },
+        {
+          "w": "Le",
+          "s": 6800,
+          "e": 6940
+        },
+        {
+          "w": "poisson",
+          "s": 6940,
+          "e": 7430
+        },
+        {
+          "w": "file",
+          "s": 7430,
+          "e": 7710
+        },
+        {
+          "w": "entre",
+          "s": 7710,
+          "e": 8060
+        },
+        {
+          "w": "deux",
+          "s": 8060,
+          "e": 8340
+        },
+        {
+          "w": "cailloux.",
+          "s": 8340,
+          "e": 8971
+        }
+      ],
+      "timingSource": "proportional-fallback"
+    },
+    {
+      "page": 8,
+      "audio": "loti_riviere/audio/p08.mp3",
+      "durationMs": 8464,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "",
+      "words": [
+        {
+          "w": "Loti",
+          "s": 80,
+          "e": 362
+        },
+        {
+          "w": "choisit",
+          "s": 362,
+          "e": 856
+        },
+        {
+          "w": "un",
+          "s": 856,
+          "e": 998
+        },
+        {
+          "w": "caillou",
+          "s": 998,
+          "e": 1492
+        },
+        {
+          "w": "lisse",
+          "s": 1492,
+          "e": 1845
+        },
+        {
+          "w": "et",
+          "s": 1845,
+          "e": 1987
+        },
+        {
+          "w": "chaud.",
+          "s": 1987,
+          "e": 2410
+        },
+        {
+          "w": "Elle",
+          "s": 2410,
+          "e": 2693
+        },
+        {
+          "w": "le",
+          "s": 2693,
+          "e": 2834
+        },
+        {
+          "w": "pose",
+          "s": 2834,
+          "e": 3117
+        },
+        {
+          "w": "près",
+          "s": 3117,
+          "e": 3399
+        },
+        {
+          "w": "d’elle.",
+          "s": 3399,
+          "e": 3894
+        },
+        {
+          "w": "«",
+          "s": 3894,
+          "e": 3964
+        },
+        {
+          "w": "C’est",
+          "s": 3964,
+          "e": 4317
+        },
+        {
+          "w": "mon",
+          "s": 4317,
+          "e": 4529
+        },
+        {
+          "w": "marque-page",
+          "s": 4529,
+          "e": 5306
+        },
+        {
+          "w": "de",
+          "s": 5306,
+          "e": 5448
+        },
+        {
+          "w": "rivière",
+          "s": 5448,
+          "e": 5942
+        },
+        {
+          "w": "»,",
+          "s": 5942,
+          "e": 6083
+        },
+        {
+          "w": "murmure-t-elle.",
+          "s": 6083,
+          "e": 7143
+        },
+        {
+          "w": "Maman",
+          "s": 7143,
+          "e": 7496
+        },
+        {
+          "w": "hoche",
+          "s": 7496,
+          "e": 7849
+        },
+        {
+          "w": "la",
+          "s": 7849,
+          "e": 7990
+        },
+        {
+          "w": "tête.",
+          "s": 7990,
+          "e": 8344
+        }
+      ],
+      "timingSource": "proportional-fallback"
+    },
+    {
+      "page": 9,
+      "audio": "loti_riviere/audio/p09.mp3",
+      "durationMs": 10214,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "",
+      "words": [
+        {
+          "w": "Sur",
+          "s": 80,
+          "e": 326
+        },
+        {
+          "w": "le",
+          "s": 326,
+          "e": 490
+        },
+        {
+          "w": "chemin",
+          "s": 490,
+          "e": 982
+        },
+        {
+          "w": "du",
+          "s": 982,
+          "e": 1147
+        },
+        {
+          "w": "retour,",
+          "s": 1147,
+          "e": 1721
+        },
+        {
+          "w": "Loti",
+          "s": 1721,
+          "e": 2049
+        },
+        {
+          "w": "regarde",
+          "s": 2049,
+          "e": 2624
+        },
+        {
+          "w": "encore",
+          "s": 2624,
+          "e": 3117
+        },
+        {
+          "w": "une",
+          "s": 3117,
+          "e": 3363
+        },
+        {
+          "w": "fois.",
+          "s": 3363,
+          "e": 3773
+        },
+        {
+          "w": "«",
+          "s": 3773,
+          "e": 3855
+        },
+        {
+          "w": "Demain,",
+          "s": 3855,
+          "e": 4430
+        },
+        {
+          "w": "je",
+          "s": 4430,
+          "e": 4594
+        },
+        {
+          "w": "reviendrai.",
+          "s": 4594,
+          "e": 5497
+        },
+        {
+          "w": "Peut-être",
+          "s": 5497,
+          "e": 6236
+        },
+        {
+          "w": "que",
+          "s": 6236,
+          "e": 6482
+        },
+        {
+          "w": "j’apprendrai",
+          "s": 6482,
+          "e": 7467
+        },
+        {
+          "w": "à",
+          "s": 7467,
+          "e": 7549
+        },
+        {
+          "w": "nager.",
+          "s": 7549,
+          "e": 8041
+        },
+        {
+          "w": "»",
+          "s": 8041,
+          "e": 8124
+        },
+        {
+          "w": "Maman",
+          "s": 8124,
+          "e": 8534
+        },
+        {
+          "w": "serre",
+          "s": 8534,
+          "e": 8944
+        },
+        {
+          "w": "sa",
+          "s": 8944,
+          "e": 9109
+        },
+        {
+          "w": "petite",
+          "s": 9109,
+          "e": 9601
+        },
+        {
+          "w": "patte.",
+          "s": 9601,
+          "e": 10094
+        }
+      ],
+      "timingSource": "proportional-fallback"
+    },
+    {
+      "page": 10,
+      "audio": "loti_riviere/audio/p10.mp3",
+      "durationMs": 8934,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "",
+      "words": [
+        {
+          "w": "Le",
+          "s": 80,
+          "e": 240
+        },
+        {
+          "w": "soir,",
+          "s": 240,
+          "e": 640
+        },
+        {
+          "w": "dans",
+          "s": 640,
+          "e": 961
+        },
+        {
+          "w": "le",
+          "s": 961,
+          "e": 1121
+        },
+        {
+          "w": "terrier,",
+          "s": 1121,
+          "e": 1762
+        },
+        {
+          "w": "Loti",
+          "s": 1762,
+          "e": 2083
+        },
+        {
+          "w": "serre",
+          "s": 2083,
+          "e": 2483
+        },
+        {
+          "w": "son",
+          "s": 2483,
+          "e": 2724
+        },
+        {
+          "w": "caillou.",
+          "s": 2724,
+          "e": 3365
+        },
+        {
+          "w": "Le",
+          "s": 3365,
+          "e": 3525
+        },
+        {
+          "w": "foulard",
+          "s": 3525,
+          "e": 4086
+        },
+        {
+          "w": "bleu",
+          "s": 4086,
+          "e": 4406
+        },
+        {
+          "w": "est",
+          "s": 4406,
+          "e": 4647
+        },
+        {
+          "w": "toujours",
+          "s": 4647,
+          "e": 5288
+        },
+        {
+          "w": "à",
+          "s": 5288,
+          "e": 5368
+        },
+        {
+          "w": "gauche.",
+          "s": 5368,
+          "e": 5929
+        },
+        {
+          "w": "Elle",
+          "s": 5929,
+          "e": 6249
+        },
+        {
+          "w": "ferme",
+          "s": 6249,
+          "e": 6650
+        },
+        {
+          "w": "les",
+          "s": 6650,
+          "e": 6890
+        },
+        {
+          "w": "yeux.",
+          "s": 6890,
+          "e": 7291
+        },
+        {
+          "w": "Mot",
+          "s": 7291,
+          "e": 7531
+        },
+        {
+          "w": "magique…",
+          "s": 7531,
+          "e": 8172
+        },
+        {
+          "w": "Rivière.",
+          "s": 8172,
+          "e": 8814
+        }
+      ],
+      "timingSource": "proportional-fallback"
+    }
+  ]
+}

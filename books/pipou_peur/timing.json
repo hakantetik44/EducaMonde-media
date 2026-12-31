@@ -1,0 +1,963 @@
+{
+  "bookId": "ps_pipou_peur",
+  "language": "fr",
+  "title": "Pipou a un peu peur",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "pipou_peur/audio/p01.mp3",
+      "durationMs": 7811,
+      "matchRatio": 0.962,
+      "precision": 0.926,
+      "missing": [
+        "boum"
+      ],
+      "extra": [
+        "aujourd",
+        "boom"
+      ],
+      "transcript": "Pipou, le petit hérisson ouvre un oeil. Aujourd'hui, c'est le premier jour d'école. Son ventre fait un petit boom. Il a un peu peur.",
+      "words": [
+        {
+          "w": "Pipou",
+          "s": 0,
+          "e": 360
+        },
+        {
+          "w": "le",
+          "s": 480,
+          "e": 600
+        },
+        {
+          "w": "petit",
+          "s": 600,
+          "e": 800
+        },
+        {
+          "w": "hérisson",
+          "s": 800,
+          "e": 1240
+        },
+        {
+          "w": "ouvre",
+          "s": 1240,
+          "e": 1500
+        },
+        {
+          "w": "un",
+          "s": 1500,
+          "e": 1600
+        },
+        {
+          "w": "œil.",
+          "s": 1600,
+          "e": 1820
+        },
+        {
+          "w": "Aujourd'hui,",
+          "s": 2360,
+          "e": 2640
+        },
+        {
+          "w": "c'est",
+          "s": 2760,
+          "e": 2880
+        },
+        {
+          "w": "le",
+          "s": 2880,
+          "e": 2980
+        },
+        {
+          "w": "premier",
+          "s": 2980,
+          "e": 3280
+        },
+        {
+          "w": "jour",
+          "s": 3280,
+          "e": 3500
+        },
+        {
+          "w": "d'école.",
+          "s": 3500,
+          "e": 3880
+        },
+        {
+          "w": "Son",
+          "s": 4200,
+          "e": 4620
+        },
+        {
+          "w": "ventre",
+          "s": 4620,
+          "e": 4940
+        },
+        {
+          "w": "fait",
+          "s": 4940,
+          "e": 5160
+        },
+        {
+          "w": "un",
+          "s": 5160,
+          "e": 5360
+        },
+        {
+          "w": "petit",
+          "s": 5360,
+          "e": 5660
+        },
+        {
+          "w": "«",
+          "s": 5660,
+          "e": 5913
+        },
+        {
+          "w": "boum",
+          "s": 5913,
+          "e": 6166
+        },
+        {
+          "w": "».",
+          "s": 6166,
+          "e": 6420
+        },
+        {
+          "w": "Il",
+          "s": 6420,
+          "e": 6860
+        },
+        {
+          "w": "a",
+          "s": 6860,
+          "e": 6980
+        },
+        {
+          "w": "un",
+          "s": 6980,
+          "e": 7160
+        },
+        {
+          "w": "peu",
+          "s": 7160,
+          "e": 7300
+        },
+        {
+          "w": "peur.",
+          "s": 7300,
+          "e": 7640
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "pipou_peur/audio/p02.mp3",
+      "durationMs": 7654,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Maman glisse un doudou dans son sac, tu peux le serrer si tu veux. Pipou mette son manteau. Il respire comme un petit nuage.",
+      "words": [
+        {
+          "w": "Maman",
+          "s": 0,
+          "e": 500
+        },
+        {
+          "w": "glisse",
+          "s": 500,
+          "e": 1100
+        },
+        {
+          "w": "un",
+          "s": 1100,
+          "e": 1240
+        },
+        {
+          "w": "doudou",
+          "s": 1240,
+          "e": 1480
+        },
+        {
+          "w": "dans",
+          "s": 1480,
+          "e": 1620
+        },
+        {
+          "w": "son",
+          "s": 1620,
+          "e": 1820
+        },
+        {
+          "w": "sac.",
+          "s": 1820,
+          "e": 2140
+        },
+        {
+          "w": "«",
+          "s": 2140,
+          "e": 2340
+        },
+        {
+          "w": "Tu",
+          "s": 2340,
+          "e": 2560
+        },
+        {
+          "w": "peux",
+          "s": 2560,
+          "e": 2680
+        },
+        {
+          "w": "le",
+          "s": 2680,
+          "e": 2780
+        },
+        {
+          "w": "serrer",
+          "s": 2780,
+          "e": 3080
+        },
+        {
+          "w": "si",
+          "s": 3080,
+          "e": 3240
+        },
+        {
+          "w": "tu",
+          "s": 3240,
+          "e": 3380
+        },
+        {
+          "w": "veux.",
+          "s": 3380,
+          "e": 3580
+        },
+        {
+          "w": "»",
+          "s": 3580,
+          "e": 3900
+        },
+        {
+          "w": "Pipou",
+          "s": 3900,
+          "e": 4260
+        },
+        {
+          "w": "met",
+          "s": 4260,
+          "e": 4500
+        },
+        {
+          "w": "son",
+          "s": 4500,
+          "e": 4620
+        },
+        {
+          "w": "manteau.",
+          "s": 4620,
+          "e": 5080
+        },
+        {
+          "w": "Il",
+          "s": 5440,
+          "e": 5900
+        },
+        {
+          "w": "respire",
+          "s": 5900,
+          "e": 6360
+        },
+        {
+          "w": "comme",
+          "s": 6360,
+          "e": 6580
+        },
+        {
+          "w": "un",
+          "s": 6580,
+          "e": 6700
+        },
+        {
+          "w": "petit",
+          "s": 6700,
+          "e": 6960
+        },
+        {
+          "w": "nuage.",
+          "s": 6960,
+          "e": 7420
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "pipou_peur/audio/p03.mp3",
+      "durationMs": 7889,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Devant l'école, des enfants rient. Pipou se cache derrière maman. La maîtresse sourit. Bonjour Pipou, bienvenue.",
+      "words": [
+        {
+          "w": "Devant",
+          "s": 0,
+          "e": 320
+        },
+        {
+          "w": "l'école,",
+          "s": 320,
+          "e": 700
+        },
+        {
+          "w": "des",
+          "s": 1000,
+          "e": 1120
+        },
+        {
+          "w": "enfants",
+          "s": 1120,
+          "e": 1440
+        },
+        {
+          "w": "rient.",
+          "s": 1440,
+          "e": 1720
+        },
+        {
+          "w": "Pipou",
+          "s": 2300,
+          "e": 2620
+        },
+        {
+          "w": "se",
+          "s": 2620,
+          "e": 2780
+        },
+        {
+          "w": "cache",
+          "s": 2780,
+          "e": 3000
+        },
+        {
+          "w": "derrière",
+          "s": 3000,
+          "e": 3220
+        },
+        {
+          "w": "maman.",
+          "s": 3220,
+          "e": 3620
+        },
+        {
+          "w": "La",
+          "s": 4360,
+          "e": 4680
+        },
+        {
+          "w": "maîtresse",
+          "s": 4680,
+          "e": 5060
+        },
+        {
+          "w": "sourit",
+          "s": 5060,
+          "e": 5420
+        },
+        {
+          "w": ":",
+          "s": 5420,
+          "e": 5690
+        },
+        {
+          "w": "«",
+          "s": 5690,
+          "e": 5960
+        },
+        {
+          "w": "Bonjour,",
+          "s": 5960,
+          "e": 6340
+        },
+        {
+          "w": "Pipou.",
+          "s": 6340,
+          "e": 6740
+        },
+        {
+          "w": "Bienvenue.",
+          "s": 7080,
+          "e": 7660
+        },
+        {
+          "w": "»",
+          "s": 7660,
+          "e": 7889
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "pipou_peur/audio/p04.mp3",
+      "durationMs": 10031,
+      "matchRatio": 0.96,
+      "precision": 0.96,
+      "missing": [
+        "coussins"
+      ],
+      "extra": [
+        "cousins"
+      ],
+      "transcript": "Dans la classe, il y a des cousins, des livres et des cubes. Pipou serre son doudou. Un petit écureuil s'approche. Tu veux jouer ?",
+      "words": [
+        {
+          "w": "Dans",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "la",
+          "s": 140,
+          "e": 300
+        },
+        {
+          "w": "classe,",
+          "s": 300,
+          "e": 740
+        },
+        {
+          "w": "il",
+          "s": 920,
+          "e": 1320
+        },
+        {
+          "w": "y",
+          "s": 1320,
+          "e": 1400
+        },
+        {
+          "w": "a",
+          "s": 1400,
+          "e": 1460
+        },
+        {
+          "w": "des",
+          "s": 1440,
+          "e": 1540
+        },
+        {
+          "w": "coussins,",
+          "s": 1540,
+          "e": 2300
+        },
+        {
+          "w": "des",
+          "s": 2300,
+          "e": 2660
+        },
+        {
+          "w": "livres",
+          "s": 2660,
+          "e": 3120
+        },
+        {
+          "w": "et",
+          "s": 3120,
+          "e": 3440
+        },
+        {
+          "w": "des",
+          "s": 3440,
+          "e": 3580
+        },
+        {
+          "w": "cubes.",
+          "s": 3580,
+          "e": 3980
+        },
+        {
+          "w": "Pipou",
+          "s": 4860,
+          "e": 5460
+        },
+        {
+          "w": "serre",
+          "s": 5460,
+          "e": 5700
+        },
+        {
+          "w": "son",
+          "s": 5700,
+          "e": 5880
+        },
+        {
+          "w": "doudou.",
+          "s": 5880,
+          "e": 6220
+        },
+        {
+          "w": "Un",
+          "s": 6440,
+          "e": 6820
+        },
+        {
+          "w": "petit",
+          "s": 6820,
+          "e": 7160
+        },
+        {
+          "w": "écureuil",
+          "s": 7160,
+          "e": 7760
+        },
+        {
+          "w": "s'approche",
+          "s": 7760,
+          "e": 8480
+        },
+        {
+          "w": ":",
+          "s": 8480,
+          "e": 8620
+        },
+        {
+          "w": "«",
+          "s": 8620,
+          "e": 8760
+        },
+        {
+          "w": "Tu",
+          "s": 8760,
+          "e": 9200
+        },
+        {
+          "w": "veux",
+          "s": 9200,
+          "e": 9380
+        },
+        {
+          "w": "jouer",
+          "s": 9380,
+          "e": 9680
+        },
+        {
+          "w": "?",
+          "s": 9680,
+          "e": 9855
+        },
+        {
+          "w": "»",
+          "s": 9855,
+          "e": 10031
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "pipou_peur/audio/p05.mp3",
+      "durationMs": 7497,
+      "matchRatio": 0.947,
+      "precision": 0.947,
+      "missing": [
+        "sent"
+      ],
+      "extra": [
+        "sainte"
+      ],
+      "transcript": "Ensemble, ils construisent une tour. La tour tombe, puis ils rient. Pipou sainte que son ventre est moins serré.",
+      "words": [
+        {
+          "w": "Ensemble,",
+          "s": 0,
+          "e": 540
+        },
+        {
+          "w": "ils",
+          "s": 800,
+          "e": 1220
+        },
+        {
+          "w": "construisent",
+          "s": 1220,
+          "e": 1740
+        },
+        {
+          "w": "une",
+          "s": 1740,
+          "e": 1900
+        },
+        {
+          "w": "tour.",
+          "s": 1900,
+          "e": 2200
+        },
+        {
+          "w": "La",
+          "s": 2600,
+          "e": 3060
+        },
+        {
+          "w": "tour",
+          "s": 3060,
+          "e": 3280
+        },
+        {
+          "w": "tombe…",
+          "s": 3280,
+          "e": 3720
+        },
+        {
+          "w": "puis",
+          "s": 3880,
+          "e": 4280
+        },
+        {
+          "w": "ils",
+          "s": 4280,
+          "e": 4440
+        },
+        {
+          "w": "rient.",
+          "s": 4440,
+          "e": 4700
+        },
+        {
+          "w": "Pipou",
+          "s": 5060,
+          "e": 5500
+        },
+        {
+          "w": "sent",
+          "s": 5500,
+          "e": 5780
+        },
+        {
+          "w": "que",
+          "s": 5780,
+          "e": 5900
+        },
+        {
+          "w": "son",
+          "s": 5900,
+          "e": 6060
+        },
+        {
+          "w": "ventre",
+          "s": 6060,
+          "e": 6440
+        },
+        {
+          "w": "est",
+          "s": 6440,
+          "e": 6660
+        },
+        {
+          "w": "moins",
+          "s": 6660,
+          "e": 6860
+        },
+        {
+          "w": "serré.",
+          "s": 6860,
+          "e": 7220
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "pipou_peur/audio/p06.mp3",
+      "durationMs": 8464,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Au goûter, Pipou croque une pomme. La maîtresse dit « Tu es courageux ». Pipou rougit sous ses piquants.",
+      "words": [
+        {
+          "w": "Au",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "goûter,",
+          "s": 160,
+          "e": 540
+        },
+        {
+          "w": "Pipou",
+          "s": 1340,
+          "e": 1680
+        },
+        {
+          "w": "croque",
+          "s": 1680,
+          "e": 2180
+        },
+        {
+          "w": "une",
+          "s": 2180,
+          "e": 2320
+        },
+        {
+          "w": "pomme.",
+          "s": 2320,
+          "e": 2560
+        },
+        {
+          "w": "La",
+          "s": 3880,
+          "e": 4240
+        },
+        {
+          "w": "maîtresse",
+          "s": 4240,
+          "e": 4620
+        },
+        {
+          "w": "dit",
+          "s": 4620,
+          "e": 4840
+        },
+        {
+          "w": ":",
+          "s": 4840,
+          "e": 5000
+        },
+        {
+          "w": "«",
+          "s": 5000,
+          "e": 5160
+        },
+        {
+          "w": "Tu",
+          "s": 5160,
+          "e": 5640
+        },
+        {
+          "w": "es",
+          "s": 5640,
+          "e": 5780
+        },
+        {
+          "w": "courageux.",
+          "s": 5780,
+          "e": 6300
+        },
+        {
+          "w": "»",
+          "s": 6300,
+          "e": 6500
+        },
+        {
+          "w": "Pipou",
+          "s": 6500,
+          "e": 7060
+        },
+        {
+          "w": "rougit",
+          "s": 7060,
+          "e": 7500
+        },
+        {
+          "w": "sous",
+          "s": 7500,
+          "e": 7640
+        },
+        {
+          "w": "ses",
+          "s": 7640,
+          "e": 7840
+        },
+        {
+          "w": "piquants.",
+          "s": 7840,
+          "e": 8220
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "pipou_peur/audio/p07.mp3",
+      "durationMs": 6922,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le soir, maman revient. « Alors ? » Pipou murmure. « J'avais peur, mais maintenant j'ai un ami. »",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "soir,",
+          "s": 180,
+          "e": 560
+        },
+        {
+          "w": "maman",
+          "s": 860,
+          "e": 1060
+        },
+        {
+          "w": "revient.",
+          "s": 1060,
+          "e": 1460
+        },
+        {
+          "w": "«",
+          "s": 1460,
+          "e": 2000
+        },
+        {
+          "w": "Alors",
+          "s": 2000,
+          "e": 2300
+        },
+        {
+          "w": "?",
+          "s": 2300,
+          "e": 2660
+        },
+        {
+          "w": "»",
+          "s": 2660,
+          "e": 3020
+        },
+        {
+          "w": "Pipou",
+          "s": 3020,
+          "e": 3300
+        },
+        {
+          "w": "murmure",
+          "s": 3300,
+          "e": 3820
+        },
+        {
+          "w": ":",
+          "s": 3820,
+          "e": 4100
+        },
+        {
+          "w": "«",
+          "s": 4100,
+          "e": 4380
+        },
+        {
+          "w": "J'avais",
+          "s": 4380,
+          "e": 4680
+        },
+        {
+          "w": "peur…",
+          "s": 4680,
+          "e": 5020
+        },
+        {
+          "w": "mais",
+          "s": 5320,
+          "e": 5760
+        },
+        {
+          "w": "maintenant",
+          "s": 5760,
+          "e": 6080
+        },
+        {
+          "w": "j'ai",
+          "s": 6080,
+          "e": 6320
+        },
+        {
+          "w": "un",
+          "s": 6320,
+          "e": 6460
+        },
+        {
+          "w": "ami.",
+          "s": 6460,
+          "e": 6680
+        },
+        {
+          "w": "»",
+          "s": 6680,
+          "e": 6922
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "pipou_peur/audio/p08.mp3",
+      "durationMs": 5642,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Dans son lit, Pipou sourit. Demain, il reviendra. Mot magique, courage.",
+      "words": [
+        {
+          "w": "Dans",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "son",
+          "s": 140,
+          "e": 400
+        },
+        {
+          "w": "lit,",
+          "s": 400,
+          "e": 620
+        },
+        {
+          "w": "Pipou",
+          "s": 760,
+          "e": 1080
+        },
+        {
+          "w": "sourit.",
+          "s": 1080,
+          "e": 1520
+        },
+        {
+          "w": "Demain,",
+          "s": 1840,
+          "e": 2400
+        },
+        {
+          "w": "il",
+          "s": 2580,
+          "e": 2900
+        },
+        {
+          "w": "reviendra.",
+          "s": 2900,
+          "e": 3460
+        },
+        {
+          "w": "Mot",
+          "s": 3980,
+          "e": 4200
+        },
+        {
+          "w": "magique…",
+          "s": 4200,
+          "e": 4660
+        },
+        {
+          "w": "Courage.",
+          "s": 5040,
+          "e": 5300
+        }
+      ]
+    }
+  ]
+}

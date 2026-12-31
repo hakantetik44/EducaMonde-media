@@ -1,0 +1,766 @@
+{
+  "bookId": "ps_pipou_aide",
+  "language": "fr",
+  "title": "Pipou aide un ami",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "pipou_aide/audio/p01.mp3",
+      "durationMs": 6426,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Soleil dans la cour, pipou court après un ballon, Tom le lapin court aussi, tout content.",
+      "words": [
+        {
+          "w": "Soleil",
+          "s": 0,
+          "e": 540
+        },
+        {
+          "w": "dans",
+          "s": 540,
+          "e": 660
+        },
+        {
+          "w": "la",
+          "s": 660,
+          "e": 820
+        },
+        {
+          "w": "cour",
+          "s": 820,
+          "e": 1220
+        },
+        {
+          "w": "!",
+          "s": 1220,
+          "e": 1800
+        },
+        {
+          "w": "Pipou",
+          "s": 1800,
+          "e": 2180
+        },
+        {
+          "w": "court",
+          "s": 2180,
+          "e": 2440
+        },
+        {
+          "w": "après",
+          "s": 2440,
+          "e": 2720
+        },
+        {
+          "w": "un",
+          "s": 2720,
+          "e": 2940
+        },
+        {
+          "w": "ballon.",
+          "s": 2940,
+          "e": 3340
+        },
+        {
+          "w": "Tom",
+          "s": 3760,
+          "e": 3980
+        },
+        {
+          "w": "le",
+          "s": 3980,
+          "e": 4160
+        },
+        {
+          "w": "lapin",
+          "s": 4160,
+          "e": 4540
+        },
+        {
+          "w": "court",
+          "s": 4540,
+          "e": 4760
+        },
+        {
+          "w": "aussi,",
+          "s": 4760,
+          "e": 5180
+        },
+        {
+          "w": "tout",
+          "s": 5540,
+          "e": 5740
+        },
+        {
+          "w": "content.",
+          "s": 5740,
+          "e": 6100
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "pipou_aide/audio/p02.mp3",
+      "durationMs": 8359,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Oh non ! Tom trébuche, il tombe sur les genoux, une petite larme coule, Pipou s'arrête net.",
+      "words": [
+        {
+          "w": "Oh",
+          "s": 0,
+          "e": 200
+        },
+        {
+          "w": "non",
+          "s": 200,
+          "e": 600
+        },
+        {
+          "w": "!",
+          "s": 600,
+          "e": 1460
+        },
+        {
+          "w": "Tom",
+          "s": 1460,
+          "e": 1840
+        },
+        {
+          "w": "trébuche.",
+          "s": 1840,
+          "e": 2740
+        },
+        {
+          "w": "Il",
+          "s": 3020,
+          "e": 3240
+        },
+        {
+          "w": "tombe",
+          "s": 3240,
+          "e": 3700
+        },
+        {
+          "w": "sur",
+          "s": 3700,
+          "e": 3920
+        },
+        {
+          "w": "les",
+          "s": 3920,
+          "e": 4080
+        },
+        {
+          "w": "genoux.",
+          "s": 4080,
+          "e": 4500
+        },
+        {
+          "w": "Une",
+          "s": 4800,
+          "e": 5280
+        },
+        {
+          "w": "petite",
+          "s": 5280,
+          "e": 5620
+        },
+        {
+          "w": "larme",
+          "s": 5620,
+          "e": 6040
+        },
+        {
+          "w": "coule.",
+          "s": 6040,
+          "e": 6440
+        },
+        {
+          "w": "Pipou",
+          "s": 6960,
+          "e": 7320
+        },
+        {
+          "w": "s'arrête",
+          "s": 7320,
+          "e": 7700
+        },
+        {
+          "w": "net.",
+          "s": 7700,
+          "e": 7900
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "pipou_aide/audio/p03.mp3",
+      "durationMs": 5486,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Pipou s'approche. « Tu veux ma main ? » Tom hoche la tête. Pipou l'aide à se relever.",
+      "words": [
+        {
+          "w": "Pipou",
+          "s": 0,
+          "e": 340
+        },
+        {
+          "w": "s'approche.",
+          "s": 340,
+          "e": 1020
+        },
+        {
+          "w": "«",
+          "s": 1020,
+          "e": 1560
+        },
+        {
+          "w": "Tu",
+          "s": 1560,
+          "e": 1680
+        },
+        {
+          "w": "veux",
+          "s": 1680,
+          "e": 1820
+        },
+        {
+          "w": "ma",
+          "s": 1820,
+          "e": 2020
+        },
+        {
+          "w": "main",
+          "s": 2020,
+          "e": 2200
+        },
+        {
+          "w": "?",
+          "s": 2200,
+          "e": 2440
+        },
+        {
+          "w": "»",
+          "s": 2440,
+          "e": 2680
+        },
+        {
+          "w": "Tom",
+          "s": 2680,
+          "e": 2920
+        },
+        {
+          "w": "hoche",
+          "s": 2920,
+          "e": 3240
+        },
+        {
+          "w": "la",
+          "s": 3240,
+          "e": 3380
+        },
+        {
+          "w": "tête.",
+          "s": 3380,
+          "e": 3700
+        },
+        {
+          "w": "Pipou",
+          "s": 3980,
+          "e": 4380
+        },
+        {
+          "w": "l'aide",
+          "s": 4380,
+          "e": 4580
+        },
+        {
+          "w": "à",
+          "s": 4580,
+          "e": 4680
+        },
+        {
+          "w": "se",
+          "s": 4680,
+          "e": 4880
+        },
+        {
+          "w": "relever.",
+          "s": 4880,
+          "e": 5220
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "pipou_aide/audio/p04.mp3",
+      "durationMs": 9064,
+      "matchRatio": 0.944,
+      "precision": 0.944,
+      "missing": [
+        "un"
+      ],
+      "extra": [
+        "son"
+      ],
+      "transcript": "Ils vont voir la maîtresse. Elle met un pansement tout doux. Merci Pipou. Tu es son vrai ami.",
+      "words": [
+        {
+          "w": "Ils",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "vont",
+          "s": 120,
+          "e": 240
+        },
+        {
+          "w": "voir",
+          "s": 240,
+          "e": 440
+        },
+        {
+          "w": "la",
+          "s": 440,
+          "e": 540
+        },
+        {
+          "w": "maîtresse.",
+          "s": 540,
+          "e": 1060
+        },
+        {
+          "w": "Elle",
+          "s": 1300,
+          "e": 1600
+        },
+        {
+          "w": "met",
+          "s": 1600,
+          "e": 1720
+        },
+        {
+          "w": "un",
+          "s": 1720,
+          "e": 1840
+        },
+        {
+          "w": "pansement",
+          "s": 1840,
+          "e": 2200
+        },
+        {
+          "w": "tout",
+          "s": 2200,
+          "e": 2420
+        },
+        {
+          "w": "doux.",
+          "s": 2420,
+          "e": 2720
+        },
+        {
+          "w": "«",
+          "s": 2720,
+          "e": 3540
+        },
+        {
+          "w": "Merci,",
+          "s": 3540,
+          "e": 3820
+        },
+        {
+          "w": "Pipou.",
+          "s": 3820,
+          "e": 4360
+        },
+        {
+          "w": "Tu",
+          "s": 4500,
+          "e": 4900
+        },
+        {
+          "w": "es",
+          "s": 4900,
+          "e": 5680
+        },
+        {
+          "w": "un",
+          "s": 5680,
+          "e": 6060
+        },
+        {
+          "w": "vrai",
+          "s": 6060,
+          "e": 6480
+        },
+        {
+          "w": "ami.",
+          "s": 6480,
+          "e": 7060
+        },
+        {
+          "w": "»",
+          "s": 7060,
+          "e": 9064
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "pipou_aide/audio/p05.mp3",
+      "durationMs": 4676,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Pipou apporte aussi un verre d'eau. Tom boit et sourit un peu. Tu es gentil.",
+      "words": [
+        {
+          "w": "Pipou",
+          "s": 0,
+          "e": 340
+        },
+        {
+          "w": "apporte",
+          "s": 340,
+          "e": 780
+        },
+        {
+          "w": "aussi",
+          "s": 780,
+          "e": 1040
+        },
+        {
+          "w": "un",
+          "s": 1040,
+          "e": 1240
+        },
+        {
+          "w": "verre",
+          "s": 1240,
+          "e": 1440
+        },
+        {
+          "w": "d'eau.",
+          "s": 1440,
+          "e": 1540
+        },
+        {
+          "w": "Tom",
+          "s": 1920,
+          "e": 2280
+        },
+        {
+          "w": "boit",
+          "s": 2280,
+          "e": 2780
+        },
+        {
+          "w": "et",
+          "s": 2780,
+          "e": 2960
+        },
+        {
+          "w": "sourit",
+          "s": 2960,
+          "e": 3220
+        },
+        {
+          "w": "un",
+          "s": 3220,
+          "e": 3360
+        },
+        {
+          "w": "peu.",
+          "s": 3360,
+          "e": 3480
+        },
+        {
+          "w": "«",
+          "s": 3480,
+          "e": 3660
+        },
+        {
+          "w": "Tu",
+          "s": 3660,
+          "e": 3980
+        },
+        {
+          "w": "es",
+          "s": 3980,
+          "e": 4100
+        },
+        {
+          "w": "gentil.",
+          "s": 4100,
+          "e": 4400
+        },
+        {
+          "w": "»",
+          "s": 4400,
+          "e": 4676
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "pipou_aide/audio/p06.mp3",
+      "durationMs": 6426,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Plus tard, il rejoue, plus lentement. Pipou reste près de Tom. Ensemble, c'est plus sûr.",
+      "words": [
+        {
+          "w": "Plus",
+          "s": 0,
+          "e": 240
+        },
+        {
+          "w": "tard,",
+          "s": 240,
+          "e": 660
+        },
+        {
+          "w": "ils",
+          "s": 820,
+          "e": 980
+        },
+        {
+          "w": "rejouent…",
+          "s": 980,
+          "e": 1400
+        },
+        {
+          "w": "plus",
+          "s": 1720,
+          "e": 1960
+        },
+        {
+          "w": "lentement.",
+          "s": 1960,
+          "e": 2380
+        },
+        {
+          "w": "Pipou",
+          "s": 2920,
+          "e": 3380
+        },
+        {
+          "w": "reste",
+          "s": 3380,
+          "e": 3700
+        },
+        {
+          "w": "près",
+          "s": 3700,
+          "e": 3920
+        },
+        {
+          "w": "de",
+          "s": 3920,
+          "e": 4100
+        },
+        {
+          "w": "Tom.",
+          "s": 4100,
+          "e": 4360
+        },
+        {
+          "w": "Ensemble,",
+          "s": 4680,
+          "e": 5140
+        },
+        {
+          "w": "c'est",
+          "s": 5420,
+          "e": 5720
+        },
+        {
+          "w": "plus",
+          "s": 5720,
+          "e": 5920
+        },
+        {
+          "w": "sûr.",
+          "s": 5920,
+          "e": 6220
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "pipou_aide/audio/p07.mp3",
+      "durationMs": 5956,
+      "matchRatio": 1.0,
+      "precision": 0.938,
+      "missing": [],
+      "extra": [
+        "aujourd"
+      ],
+      "transcript": "La maîtresse rassemble le groupe. Aujourd'hui, Pipou a aidé. Dans notre classe, on s'entraide.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "maîtresse",
+          "s": 160,
+          "e": 620
+        },
+        {
+          "w": "rassemble",
+          "s": 620,
+          "e": 1080
+        },
+        {
+          "w": "le",
+          "s": 1080,
+          "e": 1300
+        },
+        {
+          "w": "groupe",
+          "s": 1300,
+          "e": 1540
+        },
+        {
+          "w": ":",
+          "s": 1540,
+          "e": 1870
+        },
+        {
+          "w": "«",
+          "s": 1870,
+          "e": 2200
+        },
+        {
+          "w": "Aujourd'hui,",
+          "s": 2200,
+          "e": 2600
+        },
+        {
+          "w": "Pipou",
+          "s": 2820,
+          "e": 3160
+        },
+        {
+          "w": "a",
+          "s": 3160,
+          "e": 3320
+        },
+        {
+          "w": "aidé.",
+          "s": 3320,
+          "e": 3620
+        },
+        {
+          "w": "Dans",
+          "s": 4040,
+          "e": 4200
+        },
+        {
+          "w": "notre",
+          "s": 4200,
+          "e": 4460
+        },
+        {
+          "w": "classe,",
+          "s": 4460,
+          "e": 4920
+        },
+        {
+          "w": "on",
+          "s": 5060,
+          "e": 5140
+        },
+        {
+          "w": "s'entraide.",
+          "s": 5140,
+          "e": 5700
+        },
+        {
+          "w": "»",
+          "s": 5700,
+          "e": 5956
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "pipou_aide/audio/p08.mp3",
+      "durationMs": 4519,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le soir, Pipou est fier d'avoir aidé. Mot magique, aidé.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "soir,",
+          "s": 140,
+          "e": 600
+        },
+        {
+          "w": "Pipou",
+          "s": 880,
+          "e": 1220
+        },
+        {
+          "w": "est",
+          "s": 1220,
+          "e": 1420
+        },
+        {
+          "w": "fier",
+          "s": 1420,
+          "e": 1660
+        },
+        {
+          "w": "d'avoir",
+          "s": 1660,
+          "e": 2040
+        },
+        {
+          "w": "aidé.",
+          "s": 2040,
+          "e": 2440
+        },
+        {
+          "w": "Mot",
+          "s": 2820,
+          "e": 3060
+        },
+        {
+          "w": "magique…",
+          "s": 3060,
+          "e": 3640
+        },
+        {
+          "w": "Aider.",
+          "s": 4100,
+          "e": 4400
+        }
+      ]
+    }
+  ]
+}

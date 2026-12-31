@@ -1,0 +1,893 @@
+{
+  "bookId": "ps_pipou_fier",
+  "language": "fr",
+  "title": "Pipou est fier",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "pipou_fier/audio/p01.mp3",
+      "durationMs": 6531,
+      "matchRatio": 1.0,
+      "precision": 0.955,
+      "missing": [],
+      "extra": [
+        "aujourd"
+      ],
+      "transcript": "Il fait un peu froid, Pipou regarde son manteau sur le crochet. D'habitude, maman l'aide. Aujourd'hui, il veut essayer.",
+      "words": [
+        {
+          "w": "Il",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "fait",
+          "s": 120,
+          "e": 240
+        },
+        {
+          "w": "un",
+          "s": 240,
+          "e": 380
+        },
+        {
+          "w": "peu",
+          "s": 380,
+          "e": 460
+        },
+        {
+          "w": "froid.",
+          "s": 460,
+          "e": 740
+        },
+        {
+          "w": "Pipou",
+          "s": 1200,
+          "e": 1480
+        },
+        {
+          "w": "regarde",
+          "s": 1480,
+          "e": 1760
+        },
+        {
+          "w": "son",
+          "s": 1760,
+          "e": 1900
+        },
+        {
+          "w": "manteau",
+          "s": 1900,
+          "e": 2180
+        },
+        {
+          "w": "sur",
+          "s": 2180,
+          "e": 2300
+        },
+        {
+          "w": "le",
+          "s": 2300,
+          "e": 2420
+        },
+        {
+          "w": "crochet.",
+          "s": 2420,
+          "e": 2720
+        },
+        {
+          "w": "D'habitude,",
+          "s": 3140,
+          "e": 3700
+        },
+        {
+          "w": "maman",
+          "s": 3860,
+          "e": 4020
+        },
+        {
+          "w": "l'aide.",
+          "s": 4020,
+          "e": 4320
+        },
+        {
+          "w": "Aujourd'hui,",
+          "s": 4940,
+          "e": 5300
+        },
+        {
+          "w": "il",
+          "s": 5460,
+          "e": 5740
+        },
+        {
+          "w": "veut",
+          "s": 5740,
+          "e": 5880
+        },
+        {
+          "w": "essayer.",
+          "s": 5880,
+          "e": 6240
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "pipou_fier/audio/p02.mp3",
+      "durationMs": 6269,
+      "matchRatio": 0.176,
+      "precision": 0.75,
+      "missing": [
+        "une",
+        "manche",
+        "puis",
+        "l",
+        "autre",
+        "difficile",
+        "le",
+        "col",
+        "se",
+        "coince",
+        "pipou",
+        "souffle",
+        "encore",
+        "essai"
+      ],
+      "extra": [
+        "parti"
+      ],
+      "transcript": "C'est parti Hyung.",
+      "words": [
+        {
+          "w": "Une",
+          "s": 0,
+          "e": 0
+        },
+        {
+          "w": "manche…",
+          "s": 0,
+          "e": 50
+        },
+        {
+          "w": "puis",
+          "s": 0,
+          "e": 50
+        },
+        {
+          "w": "l'autre.",
+          "s": 0,
+          "e": 50
+        },
+        {
+          "w": "C'est",
+          "s": 0,
+          "e": 1340
+        },
+        {
+          "w": "difficile",
+          "s": 1340,
+          "e": 1400
+        },
+        {
+          "w": "!",
+          "s": 1400,
+          "e": 1460
+        },
+        {
+          "w": "Le",
+          "s": 1460,
+          "e": 1520
+        },
+        {
+          "w": "col",
+          "s": 1520,
+          "e": 1580
+        },
+        {
+          "w": "se",
+          "s": 1580,
+          "e": 1640
+        },
+        {
+          "w": "coince.",
+          "s": 1640,
+          "e": 1700
+        },
+        {
+          "w": "Pipou",
+          "s": 1700,
+          "e": 1760
+        },
+        {
+          "w": "souffle",
+          "s": 1760,
+          "e": 1820
+        },
+        {
+          "w": ":",
+          "s": 1820,
+          "e": 1880
+        },
+        {
+          "w": "«",
+          "s": 1880,
+          "e": 1940
+        },
+        {
+          "w": "Encore",
+          "s": 1940,
+          "e": 2000
+        },
+        {
+          "w": "un",
+          "s": 1940,
+          "e": 1960
+        },
+        {
+          "w": "essai.",
+          "s": 1960,
+          "e": 4114
+        },
+        {
+          "w": "»",
+          "s": 4114,
+          "e": 6269
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "pipou_fier/audio/p03.mp3",
+      "durationMs": 4989,
+      "matchRatio": 0.938,
+      "precision": 1.0,
+      "missing": [
+        "enfin"
+      ],
+      "extra": [],
+      "transcript": "Les boutons sont fermés, Pipou se regarde, il se sent grand, un sourire tout doux.",
+      "words": [
+        {
+          "w": "Enfin",
+          "s": 0,
+          "e": 0
+        },
+        {
+          "w": "!",
+          "s": 0,
+          "e": 50
+        },
+        {
+          "w": "Les",
+          "s": 0,
+          "e": 780
+        },
+        {
+          "w": "boutons",
+          "s": 780,
+          "e": 1100
+        },
+        {
+          "w": "sont",
+          "s": 1100,
+          "e": 1260
+        },
+        {
+          "w": "fermés.",
+          "s": 1260,
+          "e": 1720
+        },
+        {
+          "w": "Pipou",
+          "s": 1940,
+          "e": 2260
+        },
+        {
+          "w": "se",
+          "s": 2260,
+          "e": 2420
+        },
+        {
+          "w": "regarde.",
+          "s": 2420,
+          "e": 2860
+        },
+        {
+          "w": "Il",
+          "s": 3060,
+          "e": 3220
+        },
+        {
+          "w": "se",
+          "s": 3220,
+          "e": 3360
+        },
+        {
+          "w": "sent",
+          "s": 3360,
+          "e": 3540
+        },
+        {
+          "w": "grand.",
+          "s": 3540,
+          "e": 3780
+        },
+        {
+          "w": "Un",
+          "s": 4060,
+          "e": 4200
+        },
+        {
+          "w": "sourire",
+          "s": 4200,
+          "e": 4520
+        },
+        {
+          "w": "tout",
+          "s": 4520,
+          "e": 4720
+        },
+        {
+          "w": "doux.",
+          "s": 4720,
+          "e": 4940
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "pipou_fier/audio/p04.mp3",
+      "durationMs": 7967,
+      "matchRatio": 0.952,
+      "precision": 0.952,
+      "missing": [
+        "aider"
+      ],
+      "extra": [
+        "andomiser"
+      ],
+      "transcript": "Lila dit « Bravo ». Pipou répond « Merci, tu peux m'andomiser pour les bottes ? » Être fière, ce n'est pas se vanter.",
+      "words": [
+        {
+          "w": "Lila",
+          "s": 0,
+          "e": 360
+        },
+        {
+          "w": "dit",
+          "s": 360,
+          "e": 560
+        },
+        {
+          "w": ":",
+          "s": 560,
+          "e": 690
+        },
+        {
+          "w": "«",
+          "s": 690,
+          "e": 820
+        },
+        {
+          "w": "Bravo",
+          "s": 820,
+          "e": 1180
+        },
+        {
+          "w": "!",
+          "s": 1180,
+          "e": 1420
+        },
+        {
+          "w": "»",
+          "s": 1420,
+          "e": 1660
+        },
+        {
+          "w": "Pipou",
+          "s": 1660,
+          "e": 2120
+        },
+        {
+          "w": "répond",
+          "s": 2120,
+          "e": 2380
+        },
+        {
+          "w": ":",
+          "s": 2380,
+          "e": 2600
+        },
+        {
+          "w": "«",
+          "s": 2600,
+          "e": 2820
+        },
+        {
+          "w": "Merci.",
+          "s": 2820,
+          "e": 3180
+        },
+        {
+          "w": "Tu",
+          "s": 3480,
+          "e": 3820
+        },
+        {
+          "w": "peux",
+          "s": 3820,
+          "e": 4000
+        },
+        {
+          "w": "m'aider",
+          "s": 4000,
+          "e": 4120
+        },
+        {
+          "w": "pour",
+          "s": 4260,
+          "e": 4440
+        },
+        {
+          "w": "les",
+          "s": 4440,
+          "e": 4600
+        },
+        {
+          "w": "bottes",
+          "s": 4600,
+          "e": 4960
+        },
+        {
+          "w": "?",
+          "s": 4960,
+          "e": 5200
+        },
+        {
+          "w": "»",
+          "s": 5200,
+          "e": 5440
+        },
+        {
+          "w": "Être",
+          "s": 5440,
+          "e": 5640
+        },
+        {
+          "w": "fier,",
+          "s": 5640,
+          "e": 6160
+        },
+        {
+          "w": "ce",
+          "s": 6320,
+          "e": 6760
+        },
+        {
+          "w": "n'est",
+          "s": 6760,
+          "e": 6920
+        },
+        {
+          "w": "pas",
+          "s": 6920,
+          "e": 7100
+        },
+        {
+          "w": "se",
+          "s": 7100,
+          "e": 7340
+        },
+        {
+          "w": "vanter.",
+          "s": 7340,
+          "e": 7700
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "pipou_fier/audio/p05.mp3",
+      "durationMs": 5146,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Ensemble, ils mettent les bottes jaunes. Pipou marche droit, clic, clac, clic.",
+      "words": [
+        {
+          "w": "Ensemble,",
+          "s": 0,
+          "e": 520
+        },
+        {
+          "w": "ils",
+          "s": 780,
+          "e": 960
+        },
+        {
+          "w": "mettent",
+          "s": 960,
+          "e": 1200
+        },
+        {
+          "w": "les",
+          "s": 1200,
+          "e": 1280
+        },
+        {
+          "w": "bottes",
+          "s": 1280,
+          "e": 1600
+        },
+        {
+          "w": "jaunes.",
+          "s": 1600,
+          "e": 1820
+        },
+        {
+          "w": "Pipou",
+          "s": 2220,
+          "e": 2580
+        },
+        {
+          "w": "marche",
+          "s": 2580,
+          "e": 2820
+        },
+        {
+          "w": "droit",
+          "s": 2820,
+          "e": 3080
+        },
+        {
+          "w": ":",
+          "s": 3080,
+          "e": 3600
+        },
+        {
+          "w": "clic,",
+          "s": 3600,
+          "e": 3820
+        },
+        {
+          "w": "clac,",
+          "s": 4140,
+          "e": 4360
+        },
+        {
+          "w": "clic.",
+          "s": 4700,
+          "e": 4860
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "pipou_fier/audio/p06.mp3",
+      "durationMs": 6766,
+      "matchRatio": 0.938,
+      "precision": 0.938,
+      "missing": [
+        "en"
+      ],
+      "extra": [
+        "on"
+      ],
+      "transcript": "On classe, Pipou dessine un hérisson en manteau. Il écrit presque son prénom. La maîtresse sourit.",
+      "words": [
+        {
+          "w": "En",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "classe,",
+          "s": 180,
+          "e": 640
+        },
+        {
+          "w": "Pipou",
+          "s": 940,
+          "e": 1500
+        },
+        {
+          "w": "dessine",
+          "s": 1500,
+          "e": 2180
+        },
+        {
+          "w": "un",
+          "s": 2180,
+          "e": 2320
+        },
+        {
+          "w": "hérisson",
+          "s": 2320,
+          "e": 2800
+        },
+        {
+          "w": "en",
+          "s": 2800,
+          "e": 3040
+        },
+        {
+          "w": "manteau.",
+          "s": 3040,
+          "e": 3420
+        },
+        {
+          "w": "Il",
+          "s": 3520,
+          "e": 3780
+        },
+        {
+          "w": "écrit",
+          "s": 3780,
+          "e": 4060
+        },
+        {
+          "w": "presque",
+          "s": 4060,
+          "e": 4480
+        },
+        {
+          "w": "son",
+          "s": 4480,
+          "e": 4760
+        },
+        {
+          "w": "prénom.",
+          "s": 4760,
+          "e": 5100
+        },
+        {
+          "w": "La",
+          "s": 5380,
+          "e": 5780
+        },
+        {
+          "w": "maîtresse",
+          "s": 5780,
+          "e": 6220
+        },
+        {
+          "w": "sourit.",
+          "s": 6220,
+          "e": 6600
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "pipou_fier/audio/p07.mp3",
+      "durationMs": 8464,
+      "matchRatio": 0.957,
+      "precision": 0.957,
+      "missing": [
+        "serre"
+      ],
+      "extra": [
+        "sert"
+      ],
+      "transcript": "Le soir, il montre à maman, j'ai mis mon manteau. Maman le sert, je suis fière de toi et tu es humble.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "soir,",
+          "s": 180,
+          "e": 520
+        },
+        {
+          "w": "il",
+          "s": 800,
+          "e": 880
+        },
+        {
+          "w": "montre",
+          "s": 880,
+          "e": 1120
+        },
+        {
+          "w": "à",
+          "s": 1120,
+          "e": 1260
+        },
+        {
+          "w": "maman",
+          "s": 1260,
+          "e": 1560
+        },
+        {
+          "w": ":",
+          "s": 1560,
+          "e": 1680
+        },
+        {
+          "w": "«",
+          "s": 1680,
+          "e": 1800
+        },
+        {
+          "w": "J'ai",
+          "s": 1800,
+          "e": 2240
+        },
+        {
+          "w": "mis",
+          "s": 2240,
+          "e": 2340
+        },
+        {
+          "w": "mon",
+          "s": 2340,
+          "e": 2560
+        },
+        {
+          "w": "manteau",
+          "s": 2560,
+          "e": 2940
+        },
+        {
+          "w": "!",
+          "s": 2940,
+          "e": 3050
+        },
+        {
+          "w": "»",
+          "s": 3050,
+          "e": 3160
+        },
+        {
+          "w": "Maman",
+          "s": 3160,
+          "e": 3680
+        },
+        {
+          "w": "le",
+          "s": 3680,
+          "e": 3880
+        },
+        {
+          "w": "serre",
+          "s": 3880,
+          "e": 4206
+        },
+        {
+          "w": ":",
+          "s": 4206,
+          "e": 4533
+        },
+        {
+          "w": "«",
+          "s": 4533,
+          "e": 4860
+        },
+        {
+          "w": "Je",
+          "s": 4860,
+          "e": 5320
+        },
+        {
+          "w": "suis",
+          "s": 5320,
+          "e": 5600
+        },
+        {
+          "w": "fière",
+          "s": 5600,
+          "e": 5900
+        },
+        {
+          "w": "de",
+          "s": 5900,
+          "e": 6100
+        },
+        {
+          "w": "toi…",
+          "s": 6100,
+          "e": 6440
+        },
+        {
+          "w": "et",
+          "s": 6440,
+          "e": 7400
+        },
+        {
+          "w": "tu",
+          "s": 7400,
+          "e": 7620
+        },
+        {
+          "w": "es",
+          "s": 7620,
+          "e": 7840
+        },
+        {
+          "w": "humble.",
+          "s": 7840,
+          "e": 8160
+        },
+        {
+          "w": "»",
+          "s": 8160,
+          "e": 8464
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "pipou_fier/audio/p08.mp3",
+      "durationMs": 4833,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Pipou s'endort. Grandir, c'est un pas après l'autre. Mot magique, fier.",
+      "words": [
+        {
+          "w": "Pipou",
+          "s": 0,
+          "e": 420
+        },
+        {
+          "w": "s'endort.",
+          "s": 420,
+          "e": 860
+        },
+        {
+          "w": "Grandir,",
+          "s": 1480,
+          "e": 1880
+        },
+        {
+          "w": "c'est",
+          "s": 1940,
+          "e": 2100
+        },
+        {
+          "w": "un",
+          "s": 2100,
+          "e": 2220
+        },
+        {
+          "w": "pas",
+          "s": 2220,
+          "e": 2360
+        },
+        {
+          "w": "après",
+          "s": 2360,
+          "e": 2620
+        },
+        {
+          "w": "l'autre.",
+          "s": 2620,
+          "e": 2940
+        },
+        {
+          "w": "Mot",
+          "s": 3400,
+          "e": 3580
+        },
+        {
+          "w": "magique…",
+          "s": 3580,
+          "e": 4080
+        },
+        {
+          "w": "Fier.",
+          "s": 4400,
+          "e": 4600
+        }
+      ]
+    }
+  ]
+}

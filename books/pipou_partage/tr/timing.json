@@ -1,0 +1,566 @@
+{
+  "bookId": "ps_pipou_partage",
+  "language": "tr",
+  "title": "Pipou paylaşmayı öğreniyor",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "pipou_partage/tr/audio/p01.mp3",
+      "durationMs": 9822,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Oyun",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "saatinde",
+          "s": 413,
+          "e": 1081
+        },
+        {
+          "w": "Pipou",
+          "s": 1111,
+          "e": 1547
+        },
+        {
+          "w": "güzel",
+          "s": 1547,
+          "e": 1953
+        },
+        {
+          "w": "kırmızı",
+          "s": 1954,
+          "e": 2419
+        },
+        {
+          "w": "bir",
+          "s": 2419,
+          "e": 2593
+        },
+        {
+          "w": "araba",
+          "s": 2593,
+          "e": 2956
+        },
+        {
+          "w": "görür.",
+          "s": 2956,
+          "e": 3406
+        },
+        {
+          "w": "Hemen",
+          "s": 4636,
+          "e": 5042
+        },
+        {
+          "w": "alır.",
+          "s": 5058,
+          "e": 5421
+        },
+        {
+          "w": "\"Benim!\"",
+          "s": 6627,
+          "e": 7048
+        },
+        {
+          "w": "der.",
+          "s": 8241,
+          "e": 8662
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "pipou_partage/tr/audio/p02.mp3",
+      "durationMs": 12278,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Fare",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "Lila",
+          "s": 602,
+          "e": 1023
+        },
+        {
+          "w": "üzgün",
+          "s": 1081,
+          "e": 1517
+        },
+        {
+          "w": "görünür.",
+          "s": 1532,
+          "e": 2098
+        },
+        {
+          "w": "O",
+          "s": 3328,
+          "e": 3388
+        },
+        {
+          "w": "da",
+          "s": 3502,
+          "e": 3661
+        },
+        {
+          "w": "oynamak",
+          "s": 3677,
+          "e": 4214
+        },
+        {
+          "w": "istemişti.",
+          "s": 4244,
+          "e": 5028
+        },
+        {
+          "w": "Pipou",
+          "s": 6220,
+          "e": 6641
+        },
+        {
+          "w": "bakmaz.",
+          "s": 6642,
+          "e": 7296
+        },
+        {
+          "w": "Tek",
+          "s": 8473,
+          "e": 8676
+        },
+        {
+          "w": "başına",
+          "s": 8706,
+          "e": 9171
+        },
+        {
+          "w": "\"vrr",
+          "s": 9171,
+          "e": 9839
+        },
+        {
+          "w": "vrr\"",
+          "s": 9854,
+          "e": 10566
+        },
+        {
+          "w": "yapar.",
+          "s": 10566,
+          "e": 11016
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "pipou_partage/tr/audio/p03.mp3",
+      "durationMs": 9195,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "çok",
+          "s": 733,
+          "e": 980
+        },
+        {
+          "w": "nazikçe",
+          "s": 994,
+          "e": 1517
+        },
+        {
+          "w": "gelir.",
+          "s": 1518,
+          "e": 1939
+        },
+        {
+          "w": "\"Pipou,",
+          "s": 3168,
+          "e": 3749
+        },
+        {
+          "w": "Lila",
+          "s": 3866,
+          "e": 4258
+        },
+        {
+          "w": "da",
+          "s": 4273,
+          "e": 4418
+        },
+        {
+          "w": "oynamak",
+          "s": 4418,
+          "e": 4955
+        },
+        {
+          "w": "istiyor.",
+          "s": 4970,
+          "e": 5609
+        },
+        {
+          "w": "Ne",
+          "s": 6831,
+          "e": 7019
+        },
+        {
+          "w": "yapabilirsin?\"",
+          "s": 7020,
+          "e": 7964
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "pipou_partage/tr/audio/p04.mp3",
+      "durationMs": 10449,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pipou",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "burnunu",
+          "s": 529,
+          "e": 1008
+        },
+        {
+          "w": "buruşturur.",
+          "s": 1009,
+          "e": 1750
+        },
+        {
+          "w": "Kalbi",
+          "s": 2979,
+          "e": 3458
+        },
+        {
+          "w": "hızlı",
+          "s": 3459,
+          "e": 3895
+        },
+        {
+          "w": "atar.",
+          "s": 3895,
+          "e": 4345
+        },
+        {
+          "w": "Arabayı",
+          "s": 5610,
+          "e": 6089
+        },
+        {
+          "w": "sever…",
+          "s": 6090,
+          "e": 6569
+        },
+        {
+          "w": "ama",
+          "s": 6875,
+          "e": 7107
+        },
+        {
+          "w": "Lila'yı",
+          "s": 7107,
+          "e": 7528
+        },
+        {
+          "w": "üzgün",
+          "s": 7529,
+          "e": 7921
+        },
+        {
+          "w": "görmek",
+          "s": 7936,
+          "e": 8401
+        },
+        {
+          "w": "istemez.",
+          "s": 8415,
+          "e": 9127
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "pipou_partage/tr/audio/p05.mp3",
+      "durationMs": 10109,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Arabayı",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "uzatır:",
+          "s": 587,
+          "e": 1168
+        },
+        {
+          "w": "\"Sırayla",
+          "s": 1372,
+          "e": 1967
+        },
+        {
+          "w": "mı?\"",
+          "s": 1968,
+          "e": 2200
+        },
+        {
+          "w": "Lila",
+          "s": 3401,
+          "e": 3778
+        },
+        {
+          "w": "gülümser.",
+          "s": 3793,
+          "e": 4534
+        },
+        {
+          "w": "\"Evet!",
+          "s": 5784,
+          "e": 6190
+        },
+        {
+          "w": "Sonra",
+          "s": 7412,
+          "e": 7906
+        },
+        {
+          "w": "yol",
+          "s": 7921,
+          "e": 8240
+        },
+        {
+          "w": "yaparız.\"",
+          "s": 8241,
+          "e": 8866
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "pipou_partage/tr/audio/p06.mp3",
+      "durationMs": 8490,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bloklarla",
+          "s": 108,
+          "e": 805
+        },
+        {
+          "w": "uzun",
+          "s": 863,
+          "e": 1255
+        },
+        {
+          "w": "bir",
+          "s": 1270,
+          "e": 1531
+        },
+        {
+          "w": "yol",
+          "s": 1532,
+          "e": 1779
+        },
+        {
+          "w": "yaparlar.",
+          "s": 1779,
+          "e": 2433
+        },
+        {
+          "w": "Araba",
+          "s": 3662,
+          "e": 4025
+        },
+        {
+          "w": "gider",
+          "s": 4026,
+          "e": 4447
+        },
+        {
+          "w": "gider…",
+          "s": 4447,
+          "e": 4912
+        },
+        {
+          "w": "iki",
+          "s": 5087,
+          "e": 5348
+        },
+        {
+          "w": "arkadaş",
+          "s": 5348,
+          "e": 5973
+        },
+        {
+          "w": "yüksek",
+          "s": 5973,
+          "e": 6365
+        },
+        {
+          "w": "sesle",
+          "s": 6366,
+          "e": 6787
+        },
+        {
+          "w": "güler.",
+          "s": 6787,
+          "e": 7223
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "pipou_partage/tr/audio/p07.mp3",
+      "durationMs": 11833,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "alkışlar.",
+          "s": 689,
+          "e": 1386
+        },
+        {
+          "w": "\"Aferin",
+          "s": 2659,
+          "e": 3211
+        },
+        {
+          "w": "Pipou.",
+          "s": 3226,
+          "e": 3778
+        },
+        {
+          "w": "Paylaşmak",
+          "s": 4956,
+          "e": 5682
+        },
+        {
+          "w": "büyük",
+          "s": 5697,
+          "e": 6045
+        },
+        {
+          "w": "bir",
+          "s": 6046,
+          "e": 6162
+        },
+        {
+          "w": "şey.\"",
+          "s": 6162,
+          "e": 6525
+        },
+        {
+          "w": "Pipou",
+          "s": 7688,
+          "e": 8080
+        },
+        {
+          "w": "kendini",
+          "s": 8081,
+          "e": 8647
+        },
+        {
+          "w": "yaprak",
+          "s": 8648,
+          "e": 9127
+        },
+        {
+          "w": "kadar",
+          "s": 9142,
+          "e": 9519
+        },
+        {
+          "w": "hafif",
+          "s": 9520,
+          "e": 9897
+        },
+        {
+          "w": "hisseder.",
+          "s": 9898,
+          "e": 10552
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "pipou_partage/tr/audio/p08.mp3",
+      "durationMs": 9195,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Akşam",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "Pipou",
+          "s": 587,
+          "e": 1037
+        },
+        {
+          "w": "anneye",
+          "s": 1038,
+          "e": 1459
+        },
+        {
+          "w": "anlatır:",
+          "s": 1459,
+          "e": 2054
+        },
+        {
+          "w": "\"Bugün",
+          "s": 2273,
+          "e": 2665
+        },
+        {
+          "w": "paylaştım.\"",
+          "s": 2680,
+          "e": 3421
+        },
+        {
+          "w": "Sihirli",
+          "s": 4709,
+          "e": 5275
+        },
+        {
+          "w": "kelime…",
+          "s": 5276,
+          "e": 5828
+        },
+        {
+          "w": "Paylaşmak.",
+          "s": 7107,
+          "e": 7862
+        }
+      ]
+    }
+  ]
+}
