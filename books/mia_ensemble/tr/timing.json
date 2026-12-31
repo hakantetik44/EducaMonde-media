@@ -1,0 +1,979 @@
+{
+  "bookId": "ps_mia_ensemble",
+  "language": "tr",
+  "title": "Mia Arkadaşına Yardım Ediyor",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "mia_ensemble/tr/audio/p01.mp3",
+      "durationMs": 16118,
+      "matchRatio": 1.0,
+      "transcript": "Teneffüs vakti. Mia bahçede koşar. Mercan atkısı rüzgarda dans eder. Kum havuzunun yanında porsuk tim yere bakmaktadır. Bal sarısı atkısı biraz kaymıştır.",
+      "words": [
+        {
+          "w": "Teneffüs",
+          "s": 0,
+          "e": 660
+        },
+        {
+          "w": "vakti.",
+          "s": 660,
+          "e": 1720
+        },
+        {
+          "w": "Mia",
+          "s": 2420,
+          "e": 2660
+        },
+        {
+          "w": "bahçede",
+          "s": 2660,
+          "e": 3240
+        },
+        {
+          "w": "koşar.",
+          "s": 3240,
+          "e": 3800
+        },
+        {
+          "w": "Mercan",
+          "s": 5180,
+          "e": 5640
+        },
+        {
+          "w": "atkısı",
+          "s": 5640,
+          "e": 6160
+        },
+        {
+          "w": "rüzgârda",
+          "s": 6160,
+          "e": 6800
+        },
+        {
+          "w": "dans",
+          "s": 6800,
+          "e": 7180
+        },
+        {
+          "w": "eder.",
+          "s": 7180,
+          "e": 8020
+        },
+        {
+          "w": "Kum",
+          "s": 8920,
+          "e": 9100
+        },
+        {
+          "w": "havuzunun",
+          "s": 9100,
+          "e": 9640
+        },
+        {
+          "w": "yanında",
+          "s": 9640,
+          "e": 10140
+        },
+        {
+          "w": "porsuk",
+          "s": 10140,
+          "e": 10680
+        },
+        {
+          "w": "Tim",
+          "s": 10680,
+          "e": 10940
+        },
+        {
+          "w": "yere",
+          "s": 10940,
+          "e": 11160
+        },
+        {
+          "w": "bakmaktadır.",
+          "s": 11160,
+          "e": 11980
+        },
+        {
+          "w": "Bal",
+          "s": 13400,
+          "e": 13680
+        },
+        {
+          "w": "sarısı",
+          "s": 13680,
+          "e": 14100
+        },
+        {
+          "w": "atkısı",
+          "s": 14100,
+          "e": 14660
+        },
+        {
+          "w": "biraz",
+          "s": 14660,
+          "e": 15060
+        },
+        {
+          "w": "kaymıştır.",
+          "s": 15060,
+          "e": 16280
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "mia_ensemble/tr/audio/p02.mp3",
+      "durationMs": 11128,
+      "matchRatio": 0.933,
+      "transcript": "Tim'in kum kulesi yıkılmıştır. Gözleri dolmuştur. Mia durur. Gülebilirdi ama kalbi buna izin vermez.",
+      "words": [
+        {
+          "w": "Tim'in",
+          "s": 80,
+          "e": 480
+        },
+        {
+          "w": "kum",
+          "s": 480,
+          "e": 780
+        },
+        {
+          "w": "kulesi",
+          "s": 780,
+          "e": 1240
+        },
+        {
+          "w": "yıkılmıştır.",
+          "s": 1240,
+          "e": 2480
+        },
+        {
+          "w": "Gözleri",
+          "s": 3320,
+          "e": 3780
+        },
+        {
+          "w": "dolmuştur.",
+          "s": 3780,
+          "e": 4500
+        },
+        {
+          "w": "Mia",
+          "s": 5860,
+          "e": 6120
+        },
+        {
+          "w": "durur.",
+          "s": 6120,
+          "e": 6640
+        },
+        {
+          "w": "Gülebilirdi…",
+          "s": 7960,
+          "e": 8660
+        },
+        {
+          "w": "ama",
+          "s": 8660,
+          "e": 9160
+        },
+        {
+          "w": "kalbi",
+          "s": 9160,
+          "e": 9620
+        },
+        {
+          "w": "buna",
+          "s": 9620,
+          "e": 9880
+        },
+        {
+          "w": "izin",
+          "s": 9880,
+          "e": 10220
+        },
+        {
+          "w": "vermez.",
+          "s": 10220,
+          "e": 10700
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "mia_ensemble/tr/audio/p03.mp3",
+      "durationMs": 12983,
+      "matchRatio": 0.941,
+      "transcript": "Mia Tim'in yanına oturur. Benim de başıma geldi. Birlikte yeniden yapabiliriz. Tim burnunu çeker. Gerçekten mi?",
+      "words": [
+        {
+          "w": "Mia",
+          "s": 120,
+          "e": 420
+        },
+        {
+          "w": "Tim'in",
+          "s": 420,
+          "e": 920
+        },
+        {
+          "w": "yanına",
+          "s": 920,
+          "e": 1380
+        },
+        {
+          "w": "oturur.",
+          "s": 1380,
+          "e": 2400
+        },
+        {
+          "w": "\"Benim",
+          "s": 3240,
+          "e": 3460
+        },
+        {
+          "w": "de",
+          "s": 3460,
+          "e": 3680
+        },
+        {
+          "w": "başıma",
+          "s": 3680,
+          "e": 4080
+        },
+        {
+          "w": "geldi.",
+          "s": 4080,
+          "e": 5020
+        },
+        {
+          "w": "Birlikte",
+          "s": 6000,
+          "e": 6440
+        },
+        {
+          "w": "yeniden",
+          "s": 6440,
+          "e": 6980
+        },
+        {
+          "w": "yapabiliriz.\"",
+          "s": 6980,
+          "e": 7860
+        },
+        {
+          "w": "Tim",
+          "s": 9200,
+          "e": 9420
+        },
+        {
+          "w": "burnunu",
+          "s": 9420,
+          "e": 9880
+        },
+        {
+          "w": "çeker.",
+          "s": 9880,
+          "e": 10420
+        },
+        {
+          "w": "\"Gerçekten",
+          "s": 11760,
+          "e": 12480
+        },
+        {
+          "w": "mi?\"",
+          "s": 12480,
+          "e": 13120
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "mia_ensemble/tr/audio/p04.mp3",
+      "durationMs": 10632,
+      "matchRatio": 1.0,
+      "transcript": "Mia bir kova getirir. Tim bir kürek getirir. Dört pati tek bir hedef. Yeni kule daha sağlam yükselir.",
+      "words": [
+        {
+          "w": "Mia",
+          "s": 100,
+          "e": 400
+        },
+        {
+          "w": "bir",
+          "s": 400,
+          "e": 660
+        },
+        {
+          "w": "kova",
+          "s": 660,
+          "e": 960
+        },
+        {
+          "w": "getirir.",
+          "s": 960,
+          "e": 2080
+        },
+        {
+          "w": "Tim",
+          "s": 2840,
+          "e": 3040
+        },
+        {
+          "w": "bir",
+          "s": 3040,
+          "e": 3240
+        },
+        {
+          "w": "kürek",
+          "s": 3240,
+          "e": 3580
+        },
+        {
+          "w": "getirir.",
+          "s": 3580,
+          "e": 4180
+        },
+        {
+          "w": "Dört",
+          "s": 5460,
+          "e": 5760
+        },
+        {
+          "w": "pati,",
+          "s": 5760,
+          "e": 6140
+        },
+        {
+          "w": "tek",
+          "s": 6140,
+          "e": 6460
+        },
+        {
+          "w": "bir",
+          "s": 6460,
+          "e": 6660
+        },
+        {
+          "w": "hedef.",
+          "s": 6660,
+          "e": 7120
+        },
+        {
+          "w": "Yeni",
+          "s": 8360,
+          "e": 8620
+        },
+        {
+          "w": "kule",
+          "s": 8620,
+          "e": 8860
+        },
+        {
+          "w": "daha",
+          "s": 8860,
+          "e": 9180
+        },
+        {
+          "w": "sağlam",
+          "s": 9180,
+          "e": 9700
+        },
+        {
+          "w": "yükselir.",
+          "s": 9700,
+          "e": 10800
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "mia_ensemble/tr/audio/p05.mp3",
+      "durationMs": 15700,
+      "matchRatio": 1.0,
+      "transcript": "Hule dimdik durur. Tim gülümser. Teşekkür ederim, Mia. Mia cevap verir, yardımımı kabul ettiğin için ben teşekkür ederim. İki teşekkür, güzel bir çember.",
+      "words": [
+        {
+          "w": "Kule",
+          "s": 20,
+          "e": 300
+        },
+        {
+          "w": "dimdik",
+          "s": 300,
+          "e": 780
+        },
+        {
+          "w": "durur.",
+          "s": 780,
+          "e": 1680
+        },
+        {
+          "w": "Tim",
+          "s": 2440,
+          "e": 2660
+        },
+        {
+          "w": "gülümser.",
+          "s": 2660,
+          "e": 3840
+        },
+        {
+          "w": "\"Teşekkür",
+          "s": 4680,
+          "e": 5100
+        },
+        {
+          "w": "ederim,",
+          "s": 5100,
+          "e": 6060
+        },
+        {
+          "w": "Mia.\"",
+          "s": 6060,
+          "e": 6700
+        },
+        {
+          "w": "Mia",
+          "s": 7600,
+          "e": 7800
+        },
+        {
+          "w": "cevap",
+          "s": 7800,
+          "e": 8300
+        },
+        {
+          "w": "verir:",
+          "s": 8300,
+          "e": 9180
+        },
+        {
+          "w": "\"Yardımımı",
+          "s": 9180,
+          "e": 9620
+        },
+        {
+          "w": "kabul",
+          "s": 9620,
+          "e": 9920
+        },
+        {
+          "w": "ettiğin",
+          "s": 9920,
+          "e": 10400
+        },
+        {
+          "w": "için",
+          "s": 10400,
+          "e": 10580
+        },
+        {
+          "w": "ben",
+          "s": 10580,
+          "e": 10880
+        },
+        {
+          "w": "teşekkür",
+          "s": 10880,
+          "e": 11400
+        },
+        {
+          "w": "ederim.\"",
+          "s": 11400,
+          "e": 11780
+        },
+        {
+          "w": "İki",
+          "s": 13160,
+          "e": 13340
+        },
+        {
+          "w": "teşekkür,",
+          "s": 13340,
+          "e": 14380
+        },
+        {
+          "w": "güzel",
+          "s": 14380,
+          "e": 14680
+        },
+        {
+          "w": "bir",
+          "s": 14680,
+          "e": 14880
+        },
+        {
+          "w": "çember.",
+          "s": 14880,
+          "e": 15160
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "mia_ensemble/tr/audio/p06.mp3",
+      "durationMs": 13113,
+      "matchRatio": 1.0,
+      "transcript": "Tilki öğretmen yanlarından geçer. Lavanta atkısıyla gülümser. Birbirine yardım eden iki öğrenci görüyorum. Birlikte yaşamak işte budur.",
+      "words": [
+        {
+          "w": "Tilki",
+          "s": 80,
+          "e": 480
+        },
+        {
+          "w": "öğretmen",
+          "s": 480,
+          "e": 1140
+        },
+        {
+          "w": "yanlarından",
+          "s": 1140,
+          "e": 1880
+        },
+        {
+          "w": "geçer.",
+          "s": 1880,
+          "e": 2940
+        },
+        {
+          "w": "Lavanta",
+          "s": 3800,
+          "e": 4240
+        },
+        {
+          "w": "atkısıyla",
+          "s": 4240,
+          "e": 4940
+        },
+        {
+          "w": "gülümser.",
+          "s": 4940,
+          "e": 6100
+        },
+        {
+          "w": "\"Birbirine",
+          "s": 6980,
+          "e": 7480
+        },
+        {
+          "w": "yardım",
+          "s": 7480,
+          "e": 7920
+        },
+        {
+          "w": "eden",
+          "s": 7920,
+          "e": 8240
+        },
+        {
+          "w": "iki",
+          "s": 8240,
+          "e": 8540
+        },
+        {
+          "w": "öğrenci",
+          "s": 8540,
+          "e": 9080
+        },
+        {
+          "w": "görüyorum.",
+          "s": 9080,
+          "e": 10100
+        },
+        {
+          "w": "Birlikte",
+          "s": 11120,
+          "e": 11520
+        },
+        {
+          "w": "yaşamak",
+          "s": 11520,
+          "e": 12080
+        },
+        {
+          "w": "işte",
+          "s": 12080,
+          "e": 12440
+        },
+        {
+          "w": "budur.\"",
+          "s": 12440,
+          "e": 12820
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "mia_ensemble/tr/audio/p07.mp3",
+      "durationMs": 10998,
+      "matchRatio": 1.0,
+      "transcript": "Daha sonra resim masasında tim bir boya kavanozunu açamaz. Mia onun yerine geçmeden yardım eder. Boyama sırası sende.",
+      "words": [
+        {
+          "w": "Daha",
+          "s": 20,
+          "e": 320
+        },
+        {
+          "w": "sonra",
+          "s": 320,
+          "e": 740
+        },
+        {
+          "w": "resim",
+          "s": 740,
+          "e": 1200
+        },
+        {
+          "w": "masasında",
+          "s": 1200,
+          "e": 1800
+        },
+        {
+          "w": "Tim",
+          "s": 1800,
+          "e": 2200
+        },
+        {
+          "w": "bir",
+          "s": 2200,
+          "e": 2380
+        },
+        {
+          "w": "boya",
+          "s": 2380,
+          "e": 2620
+        },
+        {
+          "w": "kavanozunu",
+          "s": 2620,
+          "e": 3300
+        },
+        {
+          "w": "açamaz.",
+          "s": 3300,
+          "e": 4260
+        },
+        {
+          "w": "Mia",
+          "s": 5280,
+          "e": 5540
+        },
+        {
+          "w": "onun",
+          "s": 5540,
+          "e": 5940
+        },
+        {
+          "w": "yerine",
+          "s": 5940,
+          "e": 6400
+        },
+        {
+          "w": "geçmeden",
+          "s": 6400,
+          "e": 7000
+        },
+        {
+          "w": "yardım",
+          "s": 7000,
+          "e": 7520
+        },
+        {
+          "w": "eder.",
+          "s": 7520,
+          "e": 8380
+        },
+        {
+          "w": "\"Boyama",
+          "s": 9380,
+          "e": 9720
+        },
+        {
+          "w": "sırası",
+          "s": 9720,
+          "e": 10160
+        },
+        {
+          "w": "sende.\"",
+          "s": 10160,
+          "e": 11140
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "mia_ensemble/tr/audio/p08.mp3",
+      "durationMs": 11546,
+      "matchRatio": 1.0,
+      "transcript": "Zil çalar. Birlikte fırçaları toplarlar. Yardımlaşma sonuna kadar sürer. Sınıf diğerleri için tertemiz kalır.",
+      "words": [
+        {
+          "w": "Zil",
+          "s": 120,
+          "e": 440
+        },
+        {
+          "w": "çalar.",
+          "s": 440,
+          "e": 1340
+        },
+        {
+          "w": "Birlikte",
+          "s": 2240,
+          "e": 2700
+        },
+        {
+          "w": "fırçaları",
+          "s": 2700,
+          "e": 3320
+        },
+        {
+          "w": "toplarlar.",
+          "s": 3320,
+          "e": 4100
+        },
+        {
+          "w": "Yardımlaşma",
+          "s": 5440,
+          "e": 6300
+        },
+        {
+          "w": "sonuna",
+          "s": 6300,
+          "e": 6700
+        },
+        {
+          "w": "kadar",
+          "s": 6700,
+          "e": 7060
+        },
+        {
+          "w": "sürer.",
+          "s": 7060,
+          "e": 7580
+        },
+        {
+          "w": "Sınıf",
+          "s": 8940,
+          "e": 9280
+        },
+        {
+          "w": "diğerleri",
+          "s": 9280,
+          "e": 9900
+        },
+        {
+          "w": "için",
+          "s": 9900,
+          "e": 10200
+        },
+        {
+          "w": "tertemiz",
+          "s": 10200,
+          "e": 10860
+        },
+        {
+          "w": "kalır.",
+          "s": 10860,
+          "e": 11720
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "mia_ensemble/tr/audio/p09.mp3",
+      "durationMs": 15177,
+      "matchRatio": 0.957,
+      "transcript": "Akşam Mia annesine ve babasına anlatır. Tim'e yardım ettim. Bana teşekkür etti. Ben de ona teşekkür ettim. Babası minik patisini sevgiyle sıkar.",
+      "words": [
+        {
+          "w": "Akşam",
+          "s": 40,
+          "e": 580
+        },
+        {
+          "w": "Mia",
+          "s": 580,
+          "e": 800
+        },
+        {
+          "w": "annesine",
+          "s": 800,
+          "e": 1460
+        },
+        {
+          "w": "ve",
+          "s": 1460,
+          "e": 1720
+        },
+        {
+          "w": "babasına",
+          "s": 1720,
+          "e": 2240
+        },
+        {
+          "w": "anlatır.",
+          "s": 2240,
+          "e": 3340
+        },
+        {
+          "w": "\"Tim'e",
+          "s": 4220,
+          "e": 4520
+        },
+        {
+          "w": "yardım",
+          "s": 4520,
+          "e": 4940
+        },
+        {
+          "w": "ettim.",
+          "s": 4940,
+          "e": 5440
+        },
+        {
+          "w": "Bana",
+          "s": 6820,
+          "e": 7020
+        },
+        {
+          "w": "teşekkür",
+          "s": 7020,
+          "e": 7600
+        },
+        {
+          "w": "etti.",
+          "s": 7600,
+          "e": 7940
+        },
+        {
+          "w": "Ben",
+          "s": 9340,
+          "e": 9560
+        },
+        {
+          "w": "de",
+          "s": 9560,
+          "e": 9720
+        },
+        {
+          "w": "ona",
+          "s": 9720,
+          "e": 10020
+        },
+        {
+          "w": "teşekkür",
+          "s": 10020,
+          "e": 10580
+        },
+        {
+          "w": "ettim.\"",
+          "s": 10580,
+          "e": 11040
+        },
+        {
+          "w": "Babası",
+          "s": 12460,
+          "e": 12860
+        },
+        {
+          "w": "minik",
+          "s": 12860,
+          "e": 13240
+        },
+        {
+          "w": "patisini",
+          "s": 13240,
+          "e": 13720
+        },
+        {
+          "w": "sevgiyle",
+          "s": 13720,
+          "e": 14380
+        },
+        {
+          "w": "sıkar.",
+          "s": 14380,
+          "e": 15360
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "mia_ensemble/tr/audio/p10.mp3",
+      "durationMs": 10057,
+      "matchRatio": 0.923,
+      "transcript": "Mia uykuya dalar, mercan atkısı sol taraftadır. Timmy düşünür. Sihirli söz. Birlikte.",
+      "words": [
+        {
+          "w": "Mia",
+          "s": 100,
+          "e": 340
+        },
+        {
+          "w": "uykuya",
+          "s": 340,
+          "e": 860
+        },
+        {
+          "w": "dalar,",
+          "s": 860,
+          "e": 1560
+        },
+        {
+          "w": "mercan",
+          "s": 1560,
+          "e": 1940
+        },
+        {
+          "w": "atkısı",
+          "s": 1940,
+          "e": 2440
+        },
+        {
+          "w": "sol",
+          "s": 2440,
+          "e": 2660
+        },
+        {
+          "w": "taraftadır.",
+          "s": 2660,
+          "e": 3420
+        },
+        {
+          "w": "Tim'i",
+          "s": 4680,
+          "e": 5000
+        },
+        {
+          "w": "düşünür.",
+          "s": 5000,
+          "e": 5600
+        },
+        {
+          "w": "Sihirli",
+          "s": 6940,
+          "e": 7500
+        },
+        {
+          "w": "söz…",
+          "s": 7500,
+          "e": 8340
+        },
+        {
+          "w": "Birlikte.",
+          "s": 9100,
+          "e": 10100
+        }
+      ]
+    }
+  ]
+}

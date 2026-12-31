@@ -1,0 +1,1234 @@
+{
+  "bookId": "ps_mia_ecoute",
+  "language": "en",
+  "title": "Mia listens at school",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "mia_ecoute/en/audio/p01.mp3",
+      "durationMs": 8882,
+      "matchRatio": 1.0,
+      "transcript": "It is a school morning. Mia wears her coral scarf on the left and her little bag. Mom kisses her. Listen well today.",
+      "words": [
+        {
+          "w": "It",
+          "s": 100,
+          "e": 220
+        },
+        {
+          "w": "is",
+          "s": 220,
+          "e": 360
+        },
+        {
+          "w": "a",
+          "s": 360,
+          "e": 480
+        },
+        {
+          "w": "school",
+          "s": 480,
+          "e": 820
+        },
+        {
+          "w": "morning.",
+          "s": 820,
+          "e": 1980
+        },
+        {
+          "w": "Mia",
+          "s": 1980,
+          "e": 2120
+        },
+        {
+          "w": "wears",
+          "s": 2120,
+          "e": 2400
+        },
+        {
+          "w": "her",
+          "s": 2400,
+          "e": 2620
+        },
+        {
+          "w": "coral",
+          "s": 2620,
+          "e": 3000
+        },
+        {
+          "w": "scarf",
+          "s": 3000,
+          "e": 3400
+        },
+        {
+          "w": "on",
+          "s": 3400,
+          "e": 3620
+        },
+        {
+          "w": "the",
+          "s": 3620,
+          "e": 3760
+        },
+        {
+          "w": "left",
+          "s": 3760,
+          "e": 4140
+        },
+        {
+          "w": "and",
+          "s": 4140,
+          "e": 4480
+        },
+        {
+          "w": "her",
+          "s": 4480,
+          "e": 4660
+        },
+        {
+          "w": "little",
+          "s": 4660,
+          "e": 4960
+        },
+        {
+          "w": "bag.",
+          "s": 4960,
+          "e": 5940
+        },
+        {
+          "w": "Mum",
+          "s": 6100,
+          "e": 6280
+        },
+        {
+          "w": "kisses",
+          "s": 6280,
+          "e": 6680
+        },
+        {
+          "w": "her:",
+          "s": 6680,
+          "e": 7500
+        },
+        {
+          "w": "“Listen",
+          "s": 7500,
+          "e": 7700
+        },
+        {
+          "w": "well",
+          "s": 7700,
+          "e": 8000
+        },
+        {
+          "w": "today.”",
+          "s": 8000,
+          "e": 8340
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "mia_ecoute/en/audio/p02.mp3",
+      "durationMs": 10188,
+      "matchRatio": 1.0,
+      "transcript": "In the bright classroom, the fox teacher smiles. Her lavender scarf is tied neatly. Hello, children. Sit in a circle.",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 220
+        },
+        {
+          "w": "the",
+          "s": 220,
+          "e": 360
+        },
+        {
+          "w": "bright",
+          "s": 360,
+          "e": 660
+        },
+        {
+          "w": "classroom,",
+          "s": 660,
+          "e": 1860
+        },
+        {
+          "w": "the",
+          "s": 1860,
+          "e": 1960
+        },
+        {
+          "w": "fox",
+          "s": 1960,
+          "e": 2420
+        },
+        {
+          "w": "teacher",
+          "s": 2420,
+          "e": 2840
+        },
+        {
+          "w": "smiles.",
+          "s": 2840,
+          "e": 3480
+        },
+        {
+          "w": "Her",
+          "s": 4380,
+          "e": 4520
+        },
+        {
+          "w": "lavender",
+          "s": 4520,
+          "e": 5000
+        },
+        {
+          "w": "scarf",
+          "s": 5000,
+          "e": 5500
+        },
+        {
+          "w": "is",
+          "s": 5500,
+          "e": 5780
+        },
+        {
+          "w": "tied",
+          "s": 5780,
+          "e": 6120
+        },
+        {
+          "w": "neatly.",
+          "s": 6120,
+          "e": 6420
+        },
+        {
+          "w": "“Hello,",
+          "s": 7300,
+          "e": 7560
+        },
+        {
+          "w": "children.",
+          "s": 7560,
+          "e": 8000
+        },
+        {
+          "w": "Sit",
+          "s": 8900,
+          "e": 9100
+        },
+        {
+          "w": "in",
+          "s": 9100,
+          "e": 9240
+        },
+        {
+          "w": "a",
+          "s": 9240,
+          "e": 9360
+        },
+        {
+          "w": "circle.”",
+          "s": 9360,
+          "e": 10160
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "mia_ecoute/en/audio/p03.mp3",
+      "durationMs": 8777,
+      "matchRatio": 1.0,
+      "transcript": "Mia wants to talk about her ball. She opens her mouth. But the teacher is still speaking. Mia bites her lip a little.",
+      "words": [
+        {
+          "w": "Mia",
+          "s": 160,
+          "e": 320
+        },
+        {
+          "w": "wants",
+          "s": 320,
+          "e": 560
+        },
+        {
+          "w": "to",
+          "s": 560,
+          "e": 760
+        },
+        {
+          "w": "talk",
+          "s": 760,
+          "e": 960
+        },
+        {
+          "w": "about",
+          "s": 960,
+          "e": 1220
+        },
+        {
+          "w": "her",
+          "s": 1220,
+          "e": 1420
+        },
+        {
+          "w": "ball.",
+          "s": 1420,
+          "e": 2220
+        },
+        {
+          "w": "She",
+          "s": 2480,
+          "e": 2640
+        },
+        {
+          "w": "opens",
+          "s": 2640,
+          "e": 3120
+        },
+        {
+          "w": "her",
+          "s": 3120,
+          "e": 3300
+        },
+        {
+          "w": "mouth…",
+          "s": 3300,
+          "e": 4260
+        },
+        {
+          "w": "But",
+          "s": 4460,
+          "e": 4600
+        },
+        {
+          "w": "the",
+          "s": 4600,
+          "e": 4740
+        },
+        {
+          "w": "teacher",
+          "s": 4740,
+          "e": 5080
+        },
+        {
+          "w": "is",
+          "s": 5080,
+          "e": 5320
+        },
+        {
+          "w": "still",
+          "s": 5320,
+          "e": 5560
+        },
+        {
+          "w": "speaking.",
+          "s": 5560,
+          "e": 6020
+        },
+        {
+          "w": "Mia",
+          "s": 6940,
+          "e": 7140
+        },
+        {
+          "w": "bites",
+          "s": 7140,
+          "e": 7500
+        },
+        {
+          "w": "her",
+          "s": 7500,
+          "e": 7700
+        },
+        {
+          "w": "lip",
+          "s": 7700,
+          "e": 7960
+        },
+        {
+          "w": "a",
+          "s": 7960,
+          "e": 8120
+        },
+        {
+          "w": "little.",
+          "s": 8120,
+          "e": 8320
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "mia_ecoute/en/audio/p04.mp3",
+      "durationMs": 8699,
+      "matchRatio": 1.0,
+      "transcript": "The teacher shows a raised hand. When I speak, we listen. Then we raise a paw to talk. Mia looks at her own paw.",
+      "words": [
+        {
+          "w": "The",
+          "s": 80,
+          "e": 200
+        },
+        {
+          "w": "teacher",
+          "s": 200,
+          "e": 580
+        },
+        {
+          "w": "shows",
+          "s": 580,
+          "e": 960
+        },
+        {
+          "w": "a",
+          "s": 960,
+          "e": 1120
+        },
+        {
+          "w": "raised",
+          "s": 1120,
+          "e": 1480
+        },
+        {
+          "w": "hand.",
+          "s": 1480,
+          "e": 2460
+        },
+        {
+          "w": "“When",
+          "s": 2660,
+          "e": 2780
+        },
+        {
+          "w": "I",
+          "s": 2780,
+          "e": 2920
+        },
+        {
+          "w": "speak,",
+          "s": 2920,
+          "e": 3600
+        },
+        {
+          "w": "we",
+          "s": 3600,
+          "e": 3680
+        },
+        {
+          "w": "listen.",
+          "s": 3680,
+          "e": 4640
+        },
+        {
+          "w": "Then",
+          "s": 4820,
+          "e": 5000
+        },
+        {
+          "w": "we",
+          "s": 5000,
+          "e": 5160
+        },
+        {
+          "w": "raise",
+          "s": 5160,
+          "e": 5440
+        },
+        {
+          "w": "a",
+          "s": 5440,
+          "e": 5600
+        },
+        {
+          "w": "paw",
+          "s": 5600,
+          "e": 5740
+        },
+        {
+          "w": "to",
+          "s": 5740,
+          "e": 5860
+        },
+        {
+          "w": "talk.”",
+          "s": 5860,
+          "e": 6760
+        },
+        {
+          "w": "Mia",
+          "s": 6940,
+          "e": 7160
+        },
+        {
+          "w": "looks",
+          "s": 7160,
+          "e": 7440
+        },
+        {
+          "w": "at",
+          "s": 7440,
+          "e": 7620
+        },
+        {
+          "w": "her",
+          "s": 7620,
+          "e": 7760
+        },
+        {
+          "w": "own",
+          "s": 7760,
+          "e": 8000
+        },
+        {
+          "w": "paw.",
+          "s": 8000,
+          "e": 8800
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "mia_ecoute/en/audio/p05.mp3",
+      "durationMs": 10475,
+      "matchRatio": 1.0,
+      "transcript": "Mia keeps her words in her head. She listens to the morning story. Ears open. Heart calm. She understands almost everything.",
+      "words": [
+        {
+          "w": "Mia",
+          "s": 140,
+          "e": 380
+        },
+        {
+          "w": "keeps",
+          "s": 380,
+          "e": 680
+        },
+        {
+          "w": "her",
+          "s": 680,
+          "e": 880
+        },
+        {
+          "w": "words",
+          "s": 880,
+          "e": 1220
+        },
+        {
+          "w": "in",
+          "s": 1220,
+          "e": 1380
+        },
+        {
+          "w": "her",
+          "s": 1380,
+          "e": 1540
+        },
+        {
+          "w": "head.",
+          "s": 1540,
+          "e": 2480
+        },
+        {
+          "w": "She",
+          "s": 2480,
+          "e": 2600
+        },
+        {
+          "w": "listens",
+          "s": 2600,
+          "e": 2980
+        },
+        {
+          "w": "to",
+          "s": 2980,
+          "e": 3320
+        },
+        {
+          "w": "the",
+          "s": 3320,
+          "e": 3480
+        },
+        {
+          "w": "morning",
+          "s": 3480,
+          "e": 3800
+        },
+        {
+          "w": "story.",
+          "s": 3800,
+          "e": 5120
+        },
+        {
+          "w": "Ears",
+          "s": 5120,
+          "e": 5220
+        },
+        {
+          "w": "open.",
+          "s": 5220,
+          "e": 6600
+        },
+        {
+          "w": "Heart",
+          "s": 6600,
+          "e": 6740
+        },
+        {
+          "w": "calm.",
+          "s": 6740,
+          "e": 7740
+        },
+        {
+          "w": "She",
+          "s": 7940,
+          "e": 8080
+        },
+        {
+          "w": "understands",
+          "s": 8080,
+          "e": 8820
+        },
+        {
+          "w": "almost",
+          "s": 8820,
+          "e": 9360
+        },
+        {
+          "w": "everything.",
+          "s": 9360,
+          "e": 9880
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "mia_ecoute/en/audio/p06.mp3",
+      "durationMs": 11833,
+      "matchRatio": 1.0,
+      "transcript": "The story is over. Mia raises her paw. The teacher says, yes, Mia? Mia talks about her ball. Everyone hears her. It feels nicer.",
+      "words": [
+        {
+          "w": "The",
+          "s": 40,
+          "e": 180
+        },
+        {
+          "w": "story",
+          "s": 180,
+          "e": 600
+        },
+        {
+          "w": "is",
+          "s": 600,
+          "e": 920
+        },
+        {
+          "w": "over.",
+          "s": 920,
+          "e": 1720
+        },
+        {
+          "w": "Mia",
+          "s": 2020,
+          "e": 2180
+        },
+        {
+          "w": "raises",
+          "s": 2180,
+          "e": 2620
+        },
+        {
+          "w": "her",
+          "s": 2620,
+          "e": 2880
+        },
+        {
+          "w": "paw.",
+          "s": 2880,
+          "e": 3760
+        },
+        {
+          "w": "The",
+          "s": 3900,
+          "e": 4040
+        },
+        {
+          "w": "teacher",
+          "s": 4040,
+          "e": 4360
+        },
+        {
+          "w": "says:",
+          "s": 4360,
+          "e": 5160
+        },
+        {
+          "w": "“Yes,",
+          "s": 5160,
+          "e": 5660
+        },
+        {
+          "w": "Mia?”",
+          "s": 5660,
+          "e": 5880
+        },
+        {
+          "w": "Mia",
+          "s": 6640,
+          "e": 6820
+        },
+        {
+          "w": "talks",
+          "s": 6820,
+          "e": 7200
+        },
+        {
+          "w": "about",
+          "s": 7200,
+          "e": 7460
+        },
+        {
+          "w": "her",
+          "s": 7460,
+          "e": 7640
+        },
+        {
+          "w": "ball.",
+          "s": 7640,
+          "e": 8420
+        },
+        {
+          "w": "Everyone",
+          "s": 8660,
+          "e": 9040
+        },
+        {
+          "w": "hears",
+          "s": 9040,
+          "e": 9360
+        },
+        {
+          "w": "her.",
+          "s": 9360,
+          "e": 9600
+        },
+        {
+          "w": "It",
+          "s": 10280,
+          "e": 10400
+        },
+        {
+          "w": "feels",
+          "s": 10400,
+          "e": 10860
+        },
+        {
+          "w": "nicer.",
+          "s": 10860,
+          "e": 11760
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "mia_ecoute/en/audio/p07.mp3",
+      "durationMs": 11416,
+      "matchRatio": 1.0,
+      "transcript": "At the puzzle table, a classmate bumps the pieces a little. Mia breathes. She listens to the rule. We share the space. She moves back a bit.",
+      "words": [
+        {
+          "w": "At",
+          "s": 100,
+          "e": 200
+        },
+        {
+          "w": "the",
+          "s": 200,
+          "e": 360
+        },
+        {
+          "w": "puzzle",
+          "s": 360,
+          "e": 740
+        },
+        {
+          "w": "table,",
+          "s": 740,
+          "e": 1620
+        },
+        {
+          "w": "a",
+          "s": 1620,
+          "e": 1720
+        },
+        {
+          "w": "classmate",
+          "s": 1720,
+          "e": 2480
+        },
+        {
+          "w": "bumps",
+          "s": 2480,
+          "e": 2880
+        },
+        {
+          "w": "the",
+          "s": 2880,
+          "e": 3160
+        },
+        {
+          "w": "pieces",
+          "s": 3160,
+          "e": 3580
+        },
+        {
+          "w": "a",
+          "s": 3580,
+          "e": 3820
+        },
+        {
+          "w": "little.",
+          "s": 3820,
+          "e": 4580
+        },
+        {
+          "w": "Mia",
+          "s": 4800,
+          "e": 5060
+        },
+        {
+          "w": "breathes.",
+          "s": 5060,
+          "e": 5800
+        },
+        {
+          "w": "She",
+          "s": 6500,
+          "e": 6660
+        },
+        {
+          "w": "listens",
+          "s": 6660,
+          "e": 7060
+        },
+        {
+          "w": "to",
+          "s": 7060,
+          "e": 7280
+        },
+        {
+          "w": "the",
+          "s": 7280,
+          "e": 7500
+        },
+        {
+          "w": "rule:",
+          "s": 7500,
+          "e": 8220
+        },
+        {
+          "w": "“We",
+          "s": 8220,
+          "e": 8340
+        },
+        {
+          "w": "share",
+          "s": 8340,
+          "e": 8640
+        },
+        {
+          "w": "the",
+          "s": 8640,
+          "e": 8820
+        },
+        {
+          "w": "space.”",
+          "s": 8820,
+          "e": 9760
+        },
+        {
+          "w": "She",
+          "s": 10000,
+          "e": 10160
+        },
+        {
+          "w": "moves",
+          "s": 10160,
+          "e": 10460
+        },
+        {
+          "w": "back",
+          "s": 10460,
+          "e": 10760
+        },
+        {
+          "w": "a",
+          "s": 10760,
+          "e": 10940
+        },
+        {
+          "w": "bit.",
+          "s": 10940,
+          "e": 11720
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "mia_ecoute/en/audio/p08.mp3",
+      "durationMs": 11050,
+      "matchRatio": 1.0,
+      "transcript": "The teacher looks at Mia. Well done. You listened and you waited your turn. You are a real pupil. Mia feels a soft warmth in her chest.",
+      "words": [
+        {
+          "w": "The",
+          "s": 40,
+          "e": 180
+        },
+        {
+          "w": "teacher",
+          "s": 180,
+          "e": 560
+        },
+        {
+          "w": "looks",
+          "s": 560,
+          "e": 840
+        },
+        {
+          "w": "at",
+          "s": 840,
+          "e": 1040
+        },
+        {
+          "w": "Mia.",
+          "s": 1040,
+          "e": 1240
+        },
+        {
+          "w": "“Well",
+          "s": 1240,
+          "e": 2100
+        },
+        {
+          "w": "done.",
+          "s": 2100,
+          "e": 3180
+        },
+        {
+          "w": "You",
+          "s": 3180,
+          "e": 3280
+        },
+        {
+          "w": "listened",
+          "s": 3280,
+          "e": 3740
+        },
+        {
+          "w": "and",
+          "s": 3740,
+          "e": 4060
+        },
+        {
+          "w": "you",
+          "s": 4060,
+          "e": 4320
+        },
+        {
+          "w": "waited",
+          "s": 4320,
+          "e": 4540
+        },
+        {
+          "w": "your",
+          "s": 4540,
+          "e": 4700
+        },
+        {
+          "w": "turn.",
+          "s": 4700,
+          "e": 5640
+        },
+        {
+          "w": "You",
+          "s": 5880,
+          "e": 6080
+        },
+        {
+          "w": "are",
+          "s": 6080,
+          "e": 6340
+        },
+        {
+          "w": "a",
+          "s": 6340,
+          "e": 6520
+        },
+        {
+          "w": "real",
+          "s": 6520,
+          "e": 6860
+        },
+        {
+          "w": "pupil.”",
+          "s": 6860,
+          "e": 8080
+        },
+        {
+          "w": "Mia",
+          "s": 8080,
+          "e": 8320
+        },
+        {
+          "w": "feels",
+          "s": 8320,
+          "e": 8720
+        },
+        {
+          "w": "a",
+          "s": 8720,
+          "e": 8860
+        },
+        {
+          "w": "soft",
+          "s": 8860,
+          "e": 9320
+        },
+        {
+          "w": "warmth",
+          "s": 9320,
+          "e": 9840
+        },
+        {
+          "w": "in",
+          "s": 9840,
+          "e": 10060
+        },
+        {
+          "w": "her",
+          "s": 10060,
+          "e": 10180
+        },
+        {
+          "w": "chest.",
+          "s": 10180,
+          "e": 10620
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "mia_ecoute/en/audio/p09.mp3",
+      "durationMs": 10397,
+      "matchRatio": 1.0,
+      "transcript": "At night, Mia tells Mom and Dad, Today I listened. I raised my paw. Thank you for getting me ready. Dad smiles.",
+      "words": [
+        {
+          "w": "At",
+          "s": 140,
+          "e": 260
+        },
+        {
+          "w": "night,",
+          "s": 260,
+          "e": 1420
+        },
+        {
+          "w": "Mia",
+          "s": 1420,
+          "e": 1580
+        },
+        {
+          "w": "tells",
+          "s": 1580,
+          "e": 2000
+        },
+        {
+          "w": "Mum",
+          "s": 2000,
+          "e": 2380
+        },
+        {
+          "w": "and",
+          "s": 2380,
+          "e": 2720
+        },
+        {
+          "w": "Dad:",
+          "s": 2720,
+          "e": 3560
+        },
+        {
+          "w": "“Today",
+          "s": 3640,
+          "e": 3760
+        },
+        {
+          "w": "I",
+          "s": 3760,
+          "e": 4040
+        },
+        {
+          "w": "listened.",
+          "s": 4040,
+          "e": 5000
+        },
+        {
+          "w": "I",
+          "s": 5220,
+          "e": 5360
+        },
+        {
+          "w": "raised",
+          "s": 5360,
+          "e": 5780
+        },
+        {
+          "w": "my",
+          "s": 5780,
+          "e": 6020
+        },
+        {
+          "w": "paw.",
+          "s": 6020,
+          "e": 6880
+        },
+        {
+          "w": "Thank",
+          "s": 7000,
+          "e": 7240
+        },
+        {
+          "w": "you",
+          "s": 7240,
+          "e": 7420
+        },
+        {
+          "w": "for",
+          "s": 7420,
+          "e": 7620
+        },
+        {
+          "w": "getting",
+          "s": 7620,
+          "e": 7840
+        },
+        {
+          "w": "me",
+          "s": 7840,
+          "e": 8000
+        },
+        {
+          "w": "ready.”",
+          "s": 8000,
+          "e": 8260
+        },
+        {
+          "w": "Dad",
+          "s": 9020,
+          "e": 9260
+        },
+        {
+          "w": "smiles.",
+          "s": 9260,
+          "e": 10460
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "mia_ecoute/en/audio/p10.mp3",
+      "durationMs": 7915,
+      "matchRatio": 1.0,
+      "transcript": "In her bed, Mia thinks of the class. Coral scarf on the left. Magic word. Listen.",
+      "words": [
+        {
+          "w": "In",
+          "s": 120,
+          "e": 240
+        },
+        {
+          "w": "her",
+          "s": 240,
+          "e": 380
+        },
+        {
+          "w": "bed,",
+          "s": 380,
+          "e": 1460
+        },
+        {
+          "w": "Mia",
+          "s": 1460,
+          "e": 1600
+        },
+        {
+          "w": "thinks",
+          "s": 1600,
+          "e": 1860
+        },
+        {
+          "w": "of",
+          "s": 1860,
+          "e": 2040
+        },
+        {
+          "w": "the",
+          "s": 2040,
+          "e": 2240
+        },
+        {
+          "w": "class.",
+          "s": 2240,
+          "e": 3340
+        },
+        {
+          "w": "Coral",
+          "s": 3340,
+          "e": 3680
+        },
+        {
+          "w": "scarf",
+          "s": 3680,
+          "e": 4080
+        },
+        {
+          "w": "on",
+          "s": 4080,
+          "e": 4320
+        },
+        {
+          "w": "the",
+          "s": 4320,
+          "e": 4440
+        },
+        {
+          "w": "left.",
+          "s": 4440,
+          "e": 5540
+        },
+        {
+          "w": "Magic",
+          "s": 5540,
+          "e": 5940
+        },
+        {
+          "w": "word…",
+          "s": 5940,
+          "e": 7100
+        },
+        {
+          "w": "Listen.",
+          "s": 7100,
+          "e": 7860
+        }
+      ]
+    }
+  ]
+}

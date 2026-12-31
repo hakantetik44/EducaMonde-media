@@ -1,0 +1,899 @@
+{
+  "bookId": "ps_mia_ecoute",
+  "language": "tr",
+  "title": "Mia Okulda Dinliyor",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "mia_ecoute/tr/audio/p01.mp3",
+      "durationMs": 11833,
+      "matchRatio": 1.0,
+      "transcript": "Okul sabahıdır. Mia mercan atkısını sol tarafına bağlar, küçük çantasını takar. Annesi onu öper, bugün güzelce dinle, olur mu?",
+      "words": [
+        {
+          "w": "Okul",
+          "s": 20,
+          "e": 440
+        },
+        {
+          "w": "sabahıdır.",
+          "s": 440,
+          "e": 1600
+        },
+        {
+          "w": "Mia",
+          "s": 2400,
+          "e": 2600
+        },
+        {
+          "w": "mercan",
+          "s": 2600,
+          "e": 3120
+        },
+        {
+          "w": "atkısını",
+          "s": 3120,
+          "e": 3700
+        },
+        {
+          "w": "sol",
+          "s": 3700,
+          "e": 3920
+        },
+        {
+          "w": "tarafına",
+          "s": 3920,
+          "e": 4420
+        },
+        {
+          "w": "bağlar,",
+          "s": 4420,
+          "e": 5260
+        },
+        {
+          "w": "küçük",
+          "s": 5260,
+          "e": 5400
+        },
+        {
+          "w": "çantasını",
+          "s": 5400,
+          "e": 6100
+        },
+        {
+          "w": "takar.",
+          "s": 6100,
+          "e": 6560
+        },
+        {
+          "w": "Annesi",
+          "s": 8000,
+          "e": 8420
+        },
+        {
+          "w": "onu",
+          "s": 8420,
+          "e": 8640
+        },
+        {
+          "w": "öper:",
+          "s": 8640,
+          "e": 9440
+        },
+        {
+          "w": "\"Bugün",
+          "s": 9440,
+          "e": 9700
+        },
+        {
+          "w": "güzelce",
+          "s": 9700,
+          "e": 10340
+        },
+        {
+          "w": "dinle,",
+          "s": 10340,
+          "e": 11180
+        },
+        {
+          "w": "olur",
+          "s": 11180,
+          "e": 11340
+        },
+        {
+          "w": "mu?\"",
+          "s": 11340,
+          "e": 11980
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "mia_ecoute/tr/audio/p02.mp3",
+      "durationMs": 12356,
+      "matchRatio": 1.0,
+      "transcript": "Aydınlık sınıfta tilki öğretmen gülümser. Lavanta rengi atkısı özenle bağlıdır. Günaydın çocuklar. Hadi çember olalım.",
+      "words": [
+        {
+          "w": "Aydınlık",
+          "s": 100,
+          "e": 700
+        },
+        {
+          "w": "sınıfta",
+          "s": 700,
+          "e": 1140
+        },
+        {
+          "w": "tilki",
+          "s": 1140,
+          "e": 1560
+        },
+        {
+          "w": "öğretmen",
+          "s": 1560,
+          "e": 2160
+        },
+        {
+          "w": "gülümser.",
+          "s": 2160,
+          "e": 3300
+        },
+        {
+          "w": "Lavanta",
+          "s": 4160,
+          "e": 4580
+        },
+        {
+          "w": "rengi",
+          "s": 4580,
+          "e": 5060
+        },
+        {
+          "w": "atkısı",
+          "s": 5060,
+          "e": 5540
+        },
+        {
+          "w": "özenle",
+          "s": 5540,
+          "e": 6120
+        },
+        {
+          "w": "bağlıdır.",
+          "s": 6120,
+          "e": 6720
+        },
+        {
+          "w": "\"Günaydın",
+          "s": 8180,
+          "e": 8760
+        },
+        {
+          "w": "çocuklar.",
+          "s": 8760,
+          "e": 9440
+        },
+        {
+          "w": "Hadi",
+          "s": 10820,
+          "e": 11060
+        },
+        {
+          "w": "çember",
+          "s": 11060,
+          "e": 11520
+        },
+        {
+          "w": "olalım.\"",
+          "s": 11520,
+          "e": 11940
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "mia_ecoute/tr/audio/p03.mp3",
+      "durationMs": 11442,
+      "matchRatio": 1.0,
+      "transcript": "Mia topundan bahsetmek ister. Ağzını açar. Ama öğretmen hala konuşmaktadır. Mia dudağını hafifçe ısırır.",
+      "words": [
+        {
+          "w": "Mia",
+          "s": 100,
+          "e": 340
+        },
+        {
+          "w": "topundan",
+          "s": 340,
+          "e": 980
+        },
+        {
+          "w": "bahsetmek",
+          "s": 980,
+          "e": 1680
+        },
+        {
+          "w": "ister.",
+          "s": 1680,
+          "e": 2640
+        },
+        {
+          "w": "Ağzını",
+          "s": 3520,
+          "e": 3920
+        },
+        {
+          "w": "açar…",
+          "s": 3920,
+          "e": 4460
+        },
+        {
+          "w": "Ama",
+          "s": 5680,
+          "e": 5860
+        },
+        {
+          "w": "öğretmen",
+          "s": 5860,
+          "e": 6460
+        },
+        {
+          "w": "hâlâ",
+          "s": 6460,
+          "e": 6900
+        },
+        {
+          "w": "konuşmaktadır.",
+          "s": 6900,
+          "e": 7960
+        },
+        {
+          "w": "Mia",
+          "s": 9280,
+          "e": 9500
+        },
+        {
+          "w": "dudağını",
+          "s": 9500,
+          "e": 10080
+        },
+        {
+          "w": "hafifçe",
+          "s": 10080,
+          "e": 10640
+        },
+        {
+          "w": "ısırır.",
+          "s": 10640,
+          "e": 11620
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "mia_ecoute/tr/audio/p04.mp3",
+      "durationMs": 12800,
+      "matchRatio": 1.0,
+      "transcript": "Öğretmen kaldırdığı elini gösterir. Ben konuşurken dinleriz. Sonra konuşmak için patimizi kaldırırız. Mia kendi patisine bakar.",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 80,
+          "e": 680
+        },
+        {
+          "w": "kaldırdığı",
+          "s": 680,
+          "e": 1400
+        },
+        {
+          "w": "elini",
+          "s": 1400,
+          "e": 1800
+        },
+        {
+          "w": "gösterir.",
+          "s": 1800,
+          "e": 2980
+        },
+        {
+          "w": "\"Ben",
+          "s": 3800,
+          "e": 4020
+        },
+        {
+          "w": "konuşurken",
+          "s": 4020,
+          "e": 4780
+        },
+        {
+          "w": "dinleriz.",
+          "s": 4780,
+          "e": 5480
+        },
+        {
+          "w": "Sonra",
+          "s": 6860,
+          "e": 7140
+        },
+        {
+          "w": "konuşmak",
+          "s": 7140,
+          "e": 7780
+        },
+        {
+          "w": "için",
+          "s": 7780,
+          "e": 8100
+        },
+        {
+          "w": "patimizi",
+          "s": 8100,
+          "e": 8580
+        },
+        {
+          "w": "kaldırırız.\"",
+          "s": 8580,
+          "e": 9420
+        },
+        {
+          "w": "Mia",
+          "s": 10760,
+          "e": 10960
+        },
+        {
+          "w": "kendi",
+          "s": 10960,
+          "e": 11420
+        },
+        {
+          "w": "patisine",
+          "s": 11420,
+          "e": 11980
+        },
+        {
+          "w": "bakar.",
+          "s": 11980,
+          "e": 12960
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "mia_ecoute/tr/audio/p05.mp3",
+      "durationMs": 11990,
+      "matchRatio": 1.0,
+      "transcript": "Mia sözlerini aklında saklar. Sabah masalını dinler. Kulakları açık, kalbi sakindir. Neredeyse her şeyi anlar.",
+      "words": [
+        {
+          "w": "Mia",
+          "s": 100,
+          "e": 340
+        },
+        {
+          "w": "sözlerini",
+          "s": 340,
+          "e": 1060
+        },
+        {
+          "w": "aklında",
+          "s": 1060,
+          "e": 1640
+        },
+        {
+          "w": "saklar.",
+          "s": 1640,
+          "e": 2740
+        },
+        {
+          "w": "Sabah",
+          "s": 3680,
+          "e": 4020
+        },
+        {
+          "w": "masalını",
+          "s": 4020,
+          "e": 4560
+        },
+        {
+          "w": "dinler.",
+          "s": 4560,
+          "e": 5100
+        },
+        {
+          "w": "Kulakları",
+          "s": 6480,
+          "e": 6960
+        },
+        {
+          "w": "açık,",
+          "s": 6960,
+          "e": 7560
+        },
+        {
+          "w": "kalbi",
+          "s": 7560,
+          "e": 7900
+        },
+        {
+          "w": "sakindir.",
+          "s": 7900,
+          "e": 8500
+        },
+        {
+          "w": "Neredeyse",
+          "s": 9840,
+          "e": 10440
+        },
+        {
+          "w": "her",
+          "s": 10440,
+          "e": 10860
+        },
+        {
+          "w": "şeyi",
+          "s": 10860,
+          "e": 11140
+        },
+        {
+          "w": "anlar.",
+          "s": 11140,
+          "e": 12140
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "mia_ecoute/tr/audio/p06.mp3",
+      "durationMs": 16875,
+      "matchRatio": 1.0,
+      "transcript": "Masal biter. Mia patisini kaldırır. Öğretmen, buyur Mia. Der. Mia topunu anlatır. Herkes onu duyar. Böyle çok daha güzeldir.",
+      "words": [
+        {
+          "w": "Masal",
+          "s": 80,
+          "e": 600
+        },
+        {
+          "w": "biter.",
+          "s": 600,
+          "e": 1580
+        },
+        {
+          "w": "Mia",
+          "s": 2440,
+          "e": 2620
+        },
+        {
+          "w": "patisini",
+          "s": 2620,
+          "e": 3160
+        },
+        {
+          "w": "kaldırır.",
+          "s": 3160,
+          "e": 3920
+        },
+        {
+          "w": "Öğretmen:",
+          "s": 5200,
+          "e": 6280
+        },
+        {
+          "w": "\"Buyur",
+          "s": 6280,
+          "e": 6520
+        },
+        {
+          "w": "Mia?\"",
+          "s": 6520,
+          "e": 6760
+        },
+        {
+          "w": "der.",
+          "s": 8180,
+          "e": 8980
+        },
+        {
+          "w": "Mia",
+          "s": 9740,
+          "e": 9940
+        },
+        {
+          "w": "topunu",
+          "s": 9940,
+          "e": 10440
+        },
+        {
+          "w": "anlatır.",
+          "s": 10440,
+          "e": 11080
+        },
+        {
+          "w": "Herkes",
+          "s": 12460,
+          "e": 12920
+        },
+        {
+          "w": "onu",
+          "s": 12920,
+          "e": 13180
+        },
+        {
+          "w": "duyar.",
+          "s": 13180,
+          "e": 13640
+        },
+        {
+          "w": "Böyle",
+          "s": 14980,
+          "e": 15260
+        },
+        {
+          "w": "çok",
+          "s": 15260,
+          "e": 15540
+        },
+        {
+          "w": "daha",
+          "s": 15540,
+          "e": 15840
+        },
+        {
+          "w": "güzeldir.",
+          "s": 15840,
+          "e": 16560
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "mia_ecoute/tr/audio/p07.mp3",
+      "durationMs": 13636,
+      "matchRatio": 1.0,
+      "transcript": "Yapboz masasında bir arkadaşı parçalara hafifçe çarpar. Mia derin bir nefes alır. Kuralı hatırlar, alanımızı paylaşırız. Biraz geri çekilir.",
+      "words": [
+        {
+          "w": "Yapboz",
+          "s": 80,
+          "e": 700
+        },
+        {
+          "w": "masasında",
+          "s": 700,
+          "e": 1240
+        },
+        {
+          "w": "bir",
+          "s": 1240,
+          "e": 1460
+        },
+        {
+          "w": "arkadaşı",
+          "s": 1460,
+          "e": 2140
+        },
+        {
+          "w": "parçalara",
+          "s": 2140,
+          "e": 2740
+        },
+        {
+          "w": "hafifçe",
+          "s": 2740,
+          "e": 3280
+        },
+        {
+          "w": "çarpar.",
+          "s": 3280,
+          "e": 4300
+        },
+        {
+          "w": "Mia",
+          "s": 5160,
+          "e": 5400
+        },
+        {
+          "w": "derin",
+          "s": 5400,
+          "e": 5840
+        },
+        {
+          "w": "bir",
+          "s": 5840,
+          "e": 6040
+        },
+        {
+          "w": "nefes",
+          "s": 6040,
+          "e": 6460
+        },
+        {
+          "w": "alır.",
+          "s": 6460,
+          "e": 6800
+        },
+        {
+          "w": "Kuralı",
+          "s": 8100,
+          "e": 8540
+        },
+        {
+          "w": "hatırlar:",
+          "s": 8540,
+          "e": 9460
+        },
+        {
+          "w": "\"Alanımızı",
+          "s": 9460,
+          "e": 9960
+        },
+        {
+          "w": "paylaşırız.\"",
+          "s": 9960,
+          "e": 10800
+        },
+        {
+          "w": "Biraz",
+          "s": 12080,
+          "e": 12460
+        },
+        {
+          "w": "geri",
+          "s": 12460,
+          "e": 12800
+        },
+        {
+          "w": "çekilir.",
+          "s": 12800,
+          "e": 13840
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "mia_ecoute/tr/audio/p08.mp3",
+      "durationMs": 12591,
+      "matchRatio": 0.882,
+      "transcript": "Öğretmen Mia'ya bakar. Aferin. Dinledin ve sıralı bekledin. Harika bir öğrencisin. Mia'nın içi sıcacık olur.",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 100,
+          "e": 740
+        },
+        {
+          "w": "Mia'ya",
+          "s": 740,
+          "e": 1160
+        },
+        {
+          "w": "bakar.",
+          "s": 1160,
+          "e": 2180
+        },
+        {
+          "w": "\"Aferin.",
+          "s": 3000,
+          "e": 3520
+        },
+        {
+          "w": "Dinledin",
+          "s": 4800,
+          "e": 5320
+        },
+        {
+          "w": "ve",
+          "s": 5320,
+          "e": 5500
+        },
+        {
+          "w": "sıranı",
+          "s": 5500,
+          "e": 5940
+        },
+        {
+          "w": "bekledin.",
+          "s": 5940,
+          "e": 6520
+        },
+        {
+          "w": "Harika",
+          "s": 7820,
+          "e": 8260
+        },
+        {
+          "w": "bir",
+          "s": 8260,
+          "e": 8440
+        },
+        {
+          "w": "öğrencisin.\"",
+          "s": 8440,
+          "e": 9320
+        },
+        {
+          "w": "Mia'nın",
+          "s": 10660,
+          "e": 11100
+        },
+        {
+          "w": "içi",
+          "s": 11100,
+          "e": 11460
+        },
+        {
+          "w": "sıcacık",
+          "s": 11460,
+          "e": 11940
+        },
+        {
+          "w": "olur.",
+          "s": 11940,
+          "e": 12720
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "mia_ecoute/tr/audio/p09.mp3",
+      "durationMs": 12983,
+      "matchRatio": 1.0,
+      "transcript": "Akşam Mia annesine ve babasına anlatır. Bugün dinledim. Fatih'imi kaldırdım. Beni hazırladığınız için teşekkür ederim. Babası gülümser.",
+      "words": [
+        {
+          "w": "Akşam",
+          "s": 40,
+          "e": 560
+        },
+        {
+          "w": "Mia",
+          "s": 560,
+          "e": 760
+        },
+        {
+          "w": "annesine",
+          "s": 760,
+          "e": 1420
+        },
+        {
+          "w": "ve",
+          "s": 1420,
+          "e": 1620
+        },
+        {
+          "w": "babasına",
+          "s": 1620,
+          "e": 2140
+        },
+        {
+          "w": "anlatır:",
+          "s": 2140,
+          "e": 3140
+        },
+        {
+          "w": "\"Bugün",
+          "s": 3100,
+          "e": 3300
+        },
+        {
+          "w": "dinledim.",
+          "s": 3300,
+          "e": 3920
+        },
+        {
+          "w": "Patimi",
+          "s": 5340,
+          "e": 5680
+        },
+        {
+          "w": "kaldırdım.",
+          "s": 5680,
+          "e": 6420
+        },
+        {
+          "w": "Beni",
+          "s": 7780,
+          "e": 7980
+        },
+        {
+          "w": "hazırladığınız",
+          "s": 7980,
+          "e": 8840
+        },
+        {
+          "w": "için",
+          "s": 8840,
+          "e": 9140
+        },
+        {
+          "w": "teşekkür",
+          "s": 9140,
+          "e": 9740
+        },
+        {
+          "w": "ederim.\"",
+          "s": 9740,
+          "e": 10140
+        },
+        {
+          "w": "Babası",
+          "s": 11580,
+          "e": 12020
+        },
+        {
+          "w": "gülümser.",
+          "s": 12020,
+          "e": 13140
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "mia_ecoute/tr/audio/p10.mp3",
+      "durationMs": 9927,
+      "matchRatio": 1.0,
+      "transcript": "Yatağında Mia sınıfını düşünür. Mercan atkısı sol taraftadır. Sihirli Söz Dinlemek",
+      "words": [
+        {
+          "w": "Yatağında",
+          "s": 40,
+          "e": 760
+        },
+        {
+          "w": "Mia",
+          "s": 760,
+          "e": 1040
+        },
+        {
+          "w": "sınıfını",
+          "s": 1040,
+          "e": 1660
+        },
+        {
+          "w": "düşünür.",
+          "s": 1660,
+          "e": 2740
+        },
+        {
+          "w": "Mercan",
+          "s": 3480,
+          "e": 3940
+        },
+        {
+          "w": "atkısı",
+          "s": 3940,
+          "e": 4460
+        },
+        {
+          "w": "sol",
+          "s": 4460,
+          "e": 4740
+        },
+        {
+          "w": "taraftadır.",
+          "s": 4740,
+          "e": 5560
+        },
+        {
+          "w": "Sihirli",
+          "s": 6860,
+          "e": 7440
+        },
+        {
+          "w": "söz…",
+          "s": 7440,
+          "e": 7760
+        },
+        {
+          "w": "Dinlemek.",
+          "s": 8960,
+          "e": 9640
+        }
+      ]
+    }
+  ]
+}

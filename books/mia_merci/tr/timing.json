@@ -1,0 +1,1034 @@
+{
+  "bookId": "ps_mia_merci",
+  "language": "tr",
+  "title": "Mia Teşekkür Ediyor",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "mia_merci/tr/audio/p01.mp3",
+      "durationMs": 14132,
+      "matchRatio": 1.0,
+      "transcript": "Mia yumuşacık odasında gözlerini açar. Mercan rengi atkısı sol tarafta bağlıdır. Mutfakta annesi kahvaltı hazırlar. Mis gibi sıcak ekmek kokar.",
+      "words": [
+        {
+          "w": "Mia",
+          "s": 100,
+          "e": 360
+        },
+        {
+          "w": "yumuşacık",
+          "s": 360,
+          "e": 1040
+        },
+        {
+          "w": "odasında",
+          "s": 1040,
+          "e": 1580
+        },
+        {
+          "w": "gözlerini",
+          "s": 1580,
+          "e": 2260
+        },
+        {
+          "w": "açar.",
+          "s": 2260,
+          "e": 3260
+        },
+        {
+          "w": "Mercan",
+          "s": 4080,
+          "e": 4540
+        },
+        {
+          "w": "rengi",
+          "s": 4540,
+          "e": 4980
+        },
+        {
+          "w": "atkısı",
+          "s": 4980,
+          "e": 5440
+        },
+        {
+          "w": "sol",
+          "s": 5440,
+          "e": 5680
+        },
+        {
+          "w": "tarafta",
+          "s": 5680,
+          "e": 6160
+        },
+        {
+          "w": "bağlıdır.",
+          "s": 6160,
+          "e": 6760
+        },
+        {
+          "w": "Mutfakta",
+          "s": 8180,
+          "e": 8740
+        },
+        {
+          "w": "annesi",
+          "s": 8740,
+          "e": 9260
+        },
+        {
+          "w": "kahvaltı",
+          "s": 9260,
+          "e": 9940
+        },
+        {
+          "w": "hazırlar.",
+          "s": 9940,
+          "e": 10540
+        },
+        {
+          "w": "Mis",
+          "s": 11940,
+          "e": 12200
+        },
+        {
+          "w": "gibi",
+          "s": 12200,
+          "e": 12500
+        },
+        {
+          "w": "sıcak",
+          "s": 12500,
+          "e": 12900
+        },
+        {
+          "w": "ekmek",
+          "s": 12900,
+          "e": 13340
+        },
+        {
+          "w": "kokar.",
+          "s": 13340,
+          "e": 14280
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "mia_merci/tr/audio/p02.mp3",
+      "durationMs": 14576,
+      "matchRatio": 0.96,
+      "transcript": "Annesi Mia'nın önüne bir kase ılık süt koyar. Babası bir armudu küçük dilimlere böler. Mia çok acıkmıştır. Yemeğini yer, sonra hiçbir şey söylemeden kalkar.",
+      "words": [
+        {
+          "w": "Annesi",
+          "s": 40,
+          "e": 620
+        },
+        {
+          "w": "Mia'nın",
+          "s": 620,
+          "e": 920
+        },
+        {
+          "w": "önüne",
+          "s": 920,
+          "e": 1400
+        },
+        {
+          "w": "bir",
+          "s": 1400,
+          "e": 1600
+        },
+        {
+          "w": "kâse",
+          "s": 1600,
+          "e": 2000
+        },
+        {
+          "w": "ılık",
+          "s": 2000,
+          "e": 2380
+        },
+        {
+          "w": "süt",
+          "s": 2380,
+          "e": 2600
+        },
+        {
+          "w": "koyar.",
+          "s": 2600,
+          "e": 3580
+        },
+        {
+          "w": "Babası",
+          "s": 4420,
+          "e": 4840
+        },
+        {
+          "w": "bir",
+          "s": 4840,
+          "e": 5060
+        },
+        {
+          "w": "armudu",
+          "s": 5060,
+          "e": 5520
+        },
+        {
+          "w": "küçük",
+          "s": 5520,
+          "e": 5860
+        },
+        {
+          "w": "dilimlere",
+          "s": 5860,
+          "e": 6380
+        },
+        {
+          "w": "böler.",
+          "s": 6380,
+          "e": 6760
+        },
+        {
+          "w": "Mia",
+          "s": 8100,
+          "e": 8340
+        },
+        {
+          "w": "çok",
+          "s": 8340,
+          "e": 8660
+        },
+        {
+          "w": "acıkmıştır.",
+          "s": 8660,
+          "e": 9460
+        },
+        {
+          "w": "Yemeğini",
+          "s": 10880,
+          "e": 11240
+        },
+        {
+          "w": "yer…",
+          "s": 11240,
+          "e": 12000
+        },
+        {
+          "w": "sonra",
+          "s": 12000,
+          "e": 12260
+        },
+        {
+          "w": "hiçbir",
+          "s": 12260,
+          "e": 12740
+        },
+        {
+          "w": "şey",
+          "s": 12740,
+          "e": 12980
+        },
+        {
+          "w": "söylemeden",
+          "s": 12980,
+          "e": 13580
+        },
+        {
+          "w": "kalkar.",
+          "s": 13580,
+          "e": 14760
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "mia_merci/tr/audio/p03.mp3",
+      "durationMs": 14733,
+      "matchRatio": 1.0,
+      "transcript": "Annesi tabakları toplar. Biraz yorgun görünür. Babası sandalyeleri yerleştirir. Mia patilerine bakar. Bir şey eksiktir, küçücük bir söz.",
+      "words": [
+        {
+          "w": "Annesi",
+          "s": 100,
+          "e": 580
+        },
+        {
+          "w": "tabakları",
+          "s": 580,
+          "e": 1140
+        },
+        {
+          "w": "toplar.",
+          "s": 1140,
+          "e": 2180
+        },
+        {
+          "w": "Biraz",
+          "s": 3000,
+          "e": 3300
+        },
+        {
+          "w": "yorgun",
+          "s": 3300,
+          "e": 3940
+        },
+        {
+          "w": "görünür.",
+          "s": 3940,
+          "e": 4480
+        },
+        {
+          "w": "Babası",
+          "s": 5820,
+          "e": 6180
+        },
+        {
+          "w": "sandalyeleri",
+          "s": 6180,
+          "e": 7080
+        },
+        {
+          "w": "yerleştirir.",
+          "s": 7080,
+          "e": 8000
+        },
+        {
+          "w": "Mia",
+          "s": 9360,
+          "e": 9640
+        },
+        {
+          "w": "patilerine",
+          "s": 9640,
+          "e": 10300
+        },
+        {
+          "w": "bakar.",
+          "s": 10300,
+          "e": 10800
+        },
+        {
+          "w": "Bir",
+          "s": 12160,
+          "e": 12280
+        },
+        {
+          "w": "şey",
+          "s": 12280,
+          "e": 12500
+        },
+        {
+          "w": "eksiktir…",
+          "s": 12500,
+          "e": 13480
+        },
+        {
+          "w": "küçücük",
+          "s": 13480,
+          "e": 13820
+        },
+        {
+          "w": "bir",
+          "s": 13820,
+          "e": 14040
+        },
+        {
+          "w": "söz.",
+          "s": 14040,
+          "e": 14840
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "mia_merci/tr/audio/p04.mp3",
+      "durationMs": 13244,
+      "matchRatio": 1.0,
+      "transcript": "Babası yanına oturur. Biliyor musun Mia, biri senin için bir şey yaptığında teşekkür edebilirsin. Bu, kalbe çok iyi gelir. Sesi yumuşacıktır.",
+      "words": [
+        {
+          "w": "Babası",
+          "s": 40,
+          "e": 540
+        },
+        {
+          "w": "yanına",
+          "s": 540,
+          "e": 940
+        },
+        {
+          "w": "oturur.",
+          "s": 940,
+          "e": 1960
+        },
+        {
+          "w": "\"Biliyor",
+          "s": 2780,
+          "e": 3080
+        },
+        {
+          "w": "musun",
+          "s": 3080,
+          "e": 3460
+        },
+        {
+          "w": "Mia,",
+          "s": 3460,
+          "e": 4240
+        },
+        {
+          "w": "biri",
+          "s": 4240,
+          "e": 4340
+        },
+        {
+          "w": "senin",
+          "s": 4340,
+          "e": 4660
+        },
+        {
+          "w": "için",
+          "s": 4660,
+          "e": 5000
+        },
+        {
+          "w": "bir",
+          "s": 5000,
+          "e": 5240
+        },
+        {
+          "w": "şey",
+          "s": 5240,
+          "e": 5420
+        },
+        {
+          "w": "yaptığında",
+          "s": 5420,
+          "e": 6000
+        },
+        {
+          "w": "teşekkür",
+          "s": 6000,
+          "e": 6500
+        },
+        {
+          "w": "edebilirsin.",
+          "s": 6500,
+          "e": 7260
+        },
+        {
+          "w": "Bu,",
+          "s": 8720,
+          "e": 9060
+        },
+        {
+          "w": "kalbe",
+          "s": 9060,
+          "e": 9420
+        },
+        {
+          "w": "çok",
+          "s": 9420,
+          "e": 9660
+        },
+        {
+          "w": "iyi",
+          "s": 9660,
+          "e": 9900
+        },
+        {
+          "w": "gelir.\"",
+          "s": 9900,
+          "e": 10240
+        },
+        {
+          "w": "Sesi",
+          "s": 11680,
+          "e": 11960
+        },
+        {
+          "w": "yumuşacıktır.",
+          "s": 11960,
+          "e": 13400
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "mia_merci/tr/audio/p05.mp3",
+      "durationMs": 12382,
+      "matchRatio": 1.0,
+      "transcript": "Mia annesinin yanına döner. Derin bir nefes alır. Ilık süt için teşekkür ederim anneciğim. Annesi gülümser, gözleri parlar.",
+      "words": [
+        {
+          "w": "Mia",
+          "s": 100,
+          "e": 400
+        },
+        {
+          "w": "annesinin",
+          "s": 400,
+          "e": 1120
+        },
+        {
+          "w": "yanına",
+          "s": 1120,
+          "e": 1580
+        },
+        {
+          "w": "döner.",
+          "s": 1580,
+          "e": 2520
+        },
+        {
+          "w": "Derin",
+          "s": 3380,
+          "e": 3680
+        },
+        {
+          "w": "bir",
+          "s": 3680,
+          "e": 3880
+        },
+        {
+          "w": "nefes",
+          "s": 3880,
+          "e": 4280
+        },
+        {
+          "w": "alır.",
+          "s": 4280,
+          "e": 5120
+        },
+        {
+          "w": "\"Ilık",
+          "s": 5960,
+          "e": 6180
+        },
+        {
+          "w": "süt",
+          "s": 6180,
+          "e": 6420
+        },
+        {
+          "w": "için",
+          "s": 6420,
+          "e": 6740
+        },
+        {
+          "w": "teşekkür",
+          "s": 6740,
+          "e": 7260
+        },
+        {
+          "w": "ederim",
+          "s": 7260,
+          "e": 7680
+        },
+        {
+          "w": "anneciğim.\"",
+          "s": 7680,
+          "e": 8280
+        },
+        {
+          "w": "Annesi",
+          "s": 9780,
+          "e": 10200
+        },
+        {
+          "w": "gülümser,",
+          "s": 10200,
+          "e": 11100
+        },
+        {
+          "w": "gözleri",
+          "s": 11100,
+          "e": 11520
+        },
+        {
+          "w": "parlar.",
+          "s": 11520,
+          "e": 12500
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "mia_merci/tr/audio/p06.mp3",
+      "durationMs": 12774,
+      "matchRatio": 1.0,
+      "transcript": "Sonra Mia babasına döner. Armut için teşekkür ederim babacığım. Babası omzuna yumuşacık bir pati koyar. Rica ederim kuzucuğum.",
+      "words": [
+        {
+          "w": "Sonra",
+          "s": 120,
+          "e": 580
+        },
+        {
+          "w": "Mia",
+          "s": 580,
+          "e": 880
+        },
+        {
+          "w": "babasına",
+          "s": 880,
+          "e": 1460
+        },
+        {
+          "w": "döner.",
+          "s": 1460,
+          "e": 2420
+        },
+        {
+          "w": "\"Armut",
+          "s": 3300,
+          "e": 3640
+        },
+        {
+          "w": "için",
+          "s": 3640,
+          "e": 3900
+        },
+        {
+          "w": "teşekkür",
+          "s": 3900,
+          "e": 4480
+        },
+        {
+          "w": "ederim",
+          "s": 4480,
+          "e": 4900
+        },
+        {
+          "w": "babacığım.\"",
+          "s": 4900,
+          "e": 5500
+        },
+        {
+          "w": "Babası",
+          "s": 6940,
+          "e": 7360
+        },
+        {
+          "w": "omzuna",
+          "s": 7360,
+          "e": 7920
+        },
+        {
+          "w": "yumuşacık",
+          "s": 7920,
+          "e": 8540
+        },
+        {
+          "w": "bir",
+          "s": 8540,
+          "e": 8740
+        },
+        {
+          "w": "pati",
+          "s": 8740,
+          "e": 9000
+        },
+        {
+          "w": "koyar.",
+          "s": 9000,
+          "e": 9460
+        },
+        {
+          "w": "\"Rica",
+          "s": 10860,
+          "e": 11100
+        },
+        {
+          "w": "ederim,",
+          "s": 11100,
+          "e": 11600
+        },
+        {
+          "w": "kuzucuğum.\"",
+          "s": 11600,
+          "e": 12420
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "mia_merci/tr/audio/p07.mp3",
+      "durationMs": 12722,
+      "matchRatio": 0.952,
+      "transcript": "Biraz sonra annesi Mia'nın montunu iliklemesine yardım eder. Mia unutmaz, yardım ettiğin için teşekkür ederim. Sözler küçüktür ama çok değerlidir.",
+      "words": [
+        {
+          "w": "Biraz",
+          "s": 40,
+          "e": 380
+        },
+        {
+          "w": "sonra",
+          "s": 380,
+          "e": 880
+        },
+        {
+          "w": "annesi",
+          "s": 880,
+          "e": 1500
+        },
+        {
+          "w": "Mia'nın",
+          "s": 1500,
+          "e": 1860
+        },
+        {
+          "w": "montunu",
+          "s": 1860,
+          "e": 2400
+        },
+        {
+          "w": "iliklemesine",
+          "s": 2400,
+          "e": 3140
+        },
+        {
+          "w": "yardım",
+          "s": 3140,
+          "e": 3540
+        },
+        {
+          "w": "eder.",
+          "s": 3540,
+          "e": 4400
+        },
+        {
+          "w": "Mia",
+          "s": 5420,
+          "e": 5600
+        },
+        {
+          "w": "unutmaz:",
+          "s": 5600,
+          "e": 6660
+        },
+        {
+          "w": "\"Yardım",
+          "s": 6660,
+          "e": 6980
+        },
+        {
+          "w": "ettiğin",
+          "s": 6980,
+          "e": 7480
+        },
+        {
+          "w": "için",
+          "s": 7480,
+          "e": 7680
+        },
+        {
+          "w": "teşekkür",
+          "s": 7680,
+          "e": 8220
+        },
+        {
+          "w": "ederim.\"",
+          "s": 8220,
+          "e": 9100
+        },
+        {
+          "w": "Sözler",
+          "s": 10060,
+          "e": 10540
+        },
+        {
+          "w": "küçüktür",
+          "s": 10540,
+          "e": 11180
+        },
+        {
+          "w": "ama",
+          "s": 11180,
+          "e": 11480
+        },
+        {
+          "w": "çok",
+          "s": 11480,
+          "e": 11740
+        },
+        {
+          "w": "değerlidir.",
+          "s": 11740,
+          "e": 12840
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "mia_merci/tr/audio/p08.mp3",
+      "durationMs": 13140,
+      "matchRatio": 1.0,
+      "transcript": "Bahçede babası salıncağı sallar. Mia kıkır kıkır güler. Teşekkür ederim baba. Biraz daha lütfen. Babası da güler.",
+      "words": [
+        {
+          "w": "Bahçede",
+          "s": 40,
+          "e": 620
+        },
+        {
+          "w": "babası",
+          "s": 620,
+          "e": 1080
+        },
+        {
+          "w": "salıncağı",
+          "s": 1080,
+          "e": 1760
+        },
+        {
+          "w": "sallar.",
+          "s": 1760,
+          "e": 2820
+        },
+        {
+          "w": "Mia",
+          "s": 3700,
+          "e": 3920
+        },
+        {
+          "w": "kıkır",
+          "s": 3920,
+          "e": 4360
+        },
+        {
+          "w": "kıkır",
+          "s": 4360,
+          "e": 4720
+        },
+        {
+          "w": "güler.",
+          "s": 4720,
+          "e": 5080
+        },
+        {
+          "w": "\"Teşekkür",
+          "s": 6420,
+          "e": 6880
+        },
+        {
+          "w": "ederim",
+          "s": 6880,
+          "e": 7340
+        },
+        {
+          "w": "baba!",
+          "s": 7340,
+          "e": 7620
+        },
+        {
+          "w": "Biraz",
+          "s": 9000,
+          "e": 9340
+        },
+        {
+          "w": "daha,",
+          "s": 9340,
+          "e": 9740
+        },
+        {
+          "w": "lütfen.\"",
+          "s": 9740,
+          "e": 10340
+        },
+        {
+          "w": "Babası",
+          "s": 11840,
+          "e": 12220
+        },
+        {
+          "w": "da",
+          "s": 12220,
+          "e": 12380
+        },
+        {
+          "w": "güler.",
+          "s": 12380,
+          "e": 13280
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "mia_merci/tr/audio/p09.mp3",
+      "durationMs": 12356,
+      "matchRatio": 1.0,
+      "transcript": "Akşam olunca Mia annesine ve babasına sarılır. Bugün teşekkür ettim. Kalbim sıcacık oldu. Annesi fısıldar, bizimki de.",
+      "words": [
+        {
+          "w": "Akşam",
+          "s": 80,
+          "e": 500
+        },
+        {
+          "w": "olunca",
+          "s": 500,
+          "e": 980
+        },
+        {
+          "w": "Mia",
+          "s": 980,
+          "e": 1200
+        },
+        {
+          "w": "annesine",
+          "s": 1200,
+          "e": 1880
+        },
+        {
+          "w": "ve",
+          "s": 1880,
+          "e": 2140
+        },
+        {
+          "w": "babasına",
+          "s": 2140,
+          "e": 2660
+        },
+        {
+          "w": "sarılır.",
+          "s": 2660,
+          "e": 3680
+        },
+        {
+          "w": "\"Bugün",
+          "s": 4540,
+          "e": 4820
+        },
+        {
+          "w": "teşekkür",
+          "s": 4820,
+          "e": 5420
+        },
+        {
+          "w": "ettim.",
+          "s": 5420,
+          "e": 5900
+        },
+        {
+          "w": "Kalbim",
+          "s": 7300,
+          "e": 7720
+        },
+        {
+          "w": "sıcacık",
+          "s": 7720,
+          "e": 8180
+        },
+        {
+          "w": "oldu.\"",
+          "s": 8180,
+          "e": 8540
+        },
+        {
+          "w": "Annesi",
+          "s": 10020,
+          "e": 10420
+        },
+        {
+          "w": "fısıldar:",
+          "s": 10420,
+          "e": 11480
+        },
+        {
+          "w": "\"Bizimki",
+          "s": 11480,
+          "e": 11860
+        },
+        {
+          "w": "de.\"",
+          "s": 11860,
+          "e": 12480
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "mia_merci/tr/audio/p10.mp3",
+      "durationMs": 10397,
+      "matchRatio": 1.0,
+      "transcript": "Yatağında, mercan atkısı sol tarafta, Mia gözlerini kapatır. Alçak sesle sihirli sözü fısıldar. Teşekkürler.",
+      "words": [
+        {
+          "w": "Yatağında,",
+          "s": 120,
+          "e": 1020
+        },
+        {
+          "w": "mercan",
+          "s": 1020,
+          "e": 1400
+        },
+        {
+          "w": "atkısı",
+          "s": 1400,
+          "e": 1840
+        },
+        {
+          "w": "sol",
+          "s": 1840,
+          "e": 2080
+        },
+        {
+          "w": "tarafta,",
+          "s": 2080,
+          "e": 3020
+        },
+        {
+          "w": "Mia",
+          "s": 3020,
+          "e": 3120
+        },
+        {
+          "w": "gözlerini",
+          "s": 3120,
+          "e": 3720
+        },
+        {
+          "w": "kapatır.",
+          "s": 3720,
+          "e": 4760
+        },
+        {
+          "w": "Alçak",
+          "s": 5640,
+          "e": 6080
+        },
+        {
+          "w": "sesle",
+          "s": 6080,
+          "e": 6520
+        },
+        {
+          "w": "sihirli",
+          "s": 6520,
+          "e": 7060
+        },
+        {
+          "w": "sözü",
+          "s": 7060,
+          "e": 7360
+        },
+        {
+          "w": "fısıldar…",
+          "s": 7360,
+          "e": 8000
+        },
+        {
+          "w": "Teşekkürler.",
+          "s": 9200,
+          "e": 10560
+        }
+      ]
+    }
+  ]
+}

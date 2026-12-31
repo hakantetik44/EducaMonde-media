@@ -1,0 +1,1089 @@
+{
+  "bookId": "ps_mia_ensemble",
+  "language": "en",
+  "title": "Mia helps her friend",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "mia_ensemble/en/audio/p01.mp3",
+      "durationMs": 12565,
+      "matchRatio": 1.0,
+      "transcript": "Playtime. Mia runs in the yard. Her coral scarf dances. Near the sandpit, Tim the Badger looks at the ground. His honey yellow scarf is a little crooked.",
+      "words": [
+        {
+          "w": "Playtime.",
+          "s": 0,
+          "e": 880
+        },
+        {
+          "w": "Mia",
+          "s": 1240,
+          "e": 1480
+        },
+        {
+          "w": "runs",
+          "s": 1480,
+          "e": 1840
+        },
+        {
+          "w": "in",
+          "s": 1840,
+          "e": 2020
+        },
+        {
+          "w": "the",
+          "s": 2020,
+          "e": 2100
+        },
+        {
+          "w": "yard.",
+          "s": 2100,
+          "e": 2740
+        },
+        {
+          "w": "Her",
+          "s": 3100,
+          "e": 3280
+        },
+        {
+          "w": "coral",
+          "s": 3280,
+          "e": 3660
+        },
+        {
+          "w": "scarf",
+          "s": 3660,
+          "e": 4040
+        },
+        {
+          "w": "dances.",
+          "s": 4040,
+          "e": 4540
+        },
+        {
+          "w": "Near",
+          "s": 5440,
+          "e": 5640
+        },
+        {
+          "w": "the",
+          "s": 5640,
+          "e": 5860
+        },
+        {
+          "w": "sandpit,",
+          "s": 5860,
+          "e": 7000
+        },
+        {
+          "w": "Tim",
+          "s": 7000,
+          "e": 7220
+        },
+        {
+          "w": "the",
+          "s": 7220,
+          "e": 7440
+        },
+        {
+          "w": "badger",
+          "s": 7440,
+          "e": 7920
+        },
+        {
+          "w": "looks",
+          "s": 7920,
+          "e": 8240
+        },
+        {
+          "w": "at",
+          "s": 8240,
+          "e": 8440
+        },
+        {
+          "w": "the",
+          "s": 8440,
+          "e": 8540
+        },
+        {
+          "w": "ground.",
+          "s": 8540,
+          "e": 8860
+        },
+        {
+          "w": "His",
+          "s": 9640,
+          "e": 9840
+        },
+        {
+          "w": "honey-yellow",
+          "s": 9840,
+          "e": 10380
+        },
+        {
+          "w": "scarf",
+          "s": 10380,
+          "e": 10840
+        },
+        {
+          "w": "is",
+          "s": 10840,
+          "e": 11220
+        },
+        {
+          "w": "a",
+          "s": 11220,
+          "e": 11380
+        },
+        {
+          "w": "little",
+          "s": 11380,
+          "e": 11620
+        },
+        {
+          "w": "crooked.",
+          "s": 11620,
+          "e": 12520
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "mia_ensemble/en/audio/p02.mp3",
+      "durationMs": 8882,
+      "matchRatio": 0.95,
+      "transcript": "Tim's sand tower has fallen. His eyes are wet. Mia stops. She could laugh, but her heart says no.",
+      "words": [
+        {
+          "w": "Tim’s",
+          "s": 20,
+          "e": 520
+        },
+        {
+          "w": "sand",
+          "s": 520,
+          "e": 860
+        },
+        {
+          "w": "tower",
+          "s": 860,
+          "e": 1120
+        },
+        {
+          "w": "has",
+          "s": 1120,
+          "e": 1380
+        },
+        {
+          "w": "fallen.",
+          "s": 1380,
+          "e": 2160
+        },
+        {
+          "w": "His",
+          "s": 2160,
+          "e": 2660
+        },
+        {
+          "w": "eyes",
+          "s": 2660,
+          "e": 3020
+        },
+        {
+          "w": "are",
+          "s": 3020,
+          "e": 3260
+        },
+        {
+          "w": "wet.",
+          "s": 3260,
+          "e": 4220
+        },
+        {
+          "w": "Mia",
+          "s": 4220,
+          "e": 4480
+        },
+        {
+          "w": "stops.",
+          "s": 4480,
+          "e": 5060
+        },
+        {
+          "w": "She",
+          "s": 5060,
+          "e": 5980
+        },
+        {
+          "w": "could",
+          "s": 5980,
+          "e": 6180
+        },
+        {
+          "w": "laugh…",
+          "s": 6180,
+          "e": 6900
+        },
+        {
+          "w": "but",
+          "s": 6900,
+          "e": 7220
+        },
+        {
+          "w": "her",
+          "s": 7220,
+          "e": 7440
+        },
+        {
+          "w": "heart",
+          "s": 7440,
+          "e": 7760
+        },
+        {
+          "w": "says",
+          "s": 7760,
+          "e": 8100
+        },
+        {
+          "w": "no.",
+          "s": 8100,
+          "e": 8940
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "mia_ensemble/en/audio/p03.mp3",
+      "durationMs": 7993,
+      "matchRatio": 1.0,
+      "transcript": "Mia sits beside Tim. That happened to me too. We can start again together. Tim sniffs. Really?",
+      "words": [
+        {
+          "w": "Mia",
+          "s": 100,
+          "e": 320
+        },
+        {
+          "w": "sits",
+          "s": 320,
+          "e": 700
+        },
+        {
+          "w": "beside",
+          "s": 700,
+          "e": 1060
+        },
+        {
+          "w": "Tim.",
+          "s": 1060,
+          "e": 1760
+        },
+        {
+          "w": "“That",
+          "s": 2020,
+          "e": 2240
+        },
+        {
+          "w": "happened",
+          "s": 2240,
+          "e": 2580
+        },
+        {
+          "w": "to",
+          "s": 2580,
+          "e": 2740
+        },
+        {
+          "w": "me",
+          "s": 2740,
+          "e": 2860
+        },
+        {
+          "w": "too.",
+          "s": 2860,
+          "e": 3420
+        },
+        {
+          "w": "We",
+          "s": 3800,
+          "e": 3940
+        },
+        {
+          "w": "can",
+          "s": 3940,
+          "e": 4080
+        },
+        {
+          "w": "start",
+          "s": 4080,
+          "e": 4320
+        },
+        {
+          "w": "again",
+          "s": 4320,
+          "e": 4620
+        },
+        {
+          "w": "together.”",
+          "s": 4620,
+          "e": 5400
+        },
+        {
+          "w": "Tim",
+          "s": 5740,
+          "e": 6040
+        },
+        {
+          "w": "sniffs.",
+          "s": 6040,
+          "e": 7000
+        },
+        {
+          "w": "“Really?”",
+          "s": 7280,
+          "e": 7540
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "mia_ensemble/en/audio/p04.mp3",
+      "durationMs": 9064,
+      "matchRatio": 1.0,
+      "transcript": "Mia brings a bucket. Tim brings a shovel. For Paws, one project. The new tower rises stronger.",
+      "words": [
+        {
+          "w": "Mia",
+          "s": 100,
+          "e": 340
+        },
+        {
+          "w": "brings",
+          "s": 340,
+          "e": 740
+        },
+        {
+          "w": "a",
+          "s": 740,
+          "e": 920
+        },
+        {
+          "w": "bucket.",
+          "s": 920,
+          "e": 1600
+        },
+        {
+          "w": "Tim",
+          "s": 1920,
+          "e": 2160
+        },
+        {
+          "w": "brings",
+          "s": 2160,
+          "e": 2500
+        },
+        {
+          "w": "a",
+          "s": 2500,
+          "e": 2700
+        },
+        {
+          "w": "shovel.",
+          "s": 2700,
+          "e": 3380
+        },
+        {
+          "w": "Four",
+          "s": 3760,
+          "e": 3960
+        },
+        {
+          "w": "paws.",
+          "s": 3960,
+          "e": 4900
+        },
+        {
+          "w": "One",
+          "s": 4900,
+          "e": 5300
+        },
+        {
+          "w": "project.",
+          "s": 5300,
+          "e": 6180
+        },
+        {
+          "w": "The",
+          "s": 6540,
+          "e": 6700
+        },
+        {
+          "w": "new",
+          "s": 6700,
+          "e": 6940
+        },
+        {
+          "w": "tower",
+          "s": 6940,
+          "e": 7300
+        },
+        {
+          "w": "rises,",
+          "s": 7300,
+          "e": 7740
+        },
+        {
+          "w": "stronger.",
+          "s": 7740,
+          "e": 8540
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "mia_ensemble/en/audio/p05.mp3",
+      "durationMs": 11912,
+      "matchRatio": 1.0,
+      "transcript": "The tower stands. Tim smiles. Thank you, Mia. Mia answers. Thank you for accepting my help. Two thank yous. A lovely circle.",
+      "words": [
+        {
+          "w": "The",
+          "s": 20,
+          "e": 180
+        },
+        {
+          "w": "tower",
+          "s": 180,
+          "e": 520
+        },
+        {
+          "w": "stands.",
+          "s": 520,
+          "e": 1500
+        },
+        {
+          "w": "Tim",
+          "s": 1880,
+          "e": 2160
+        },
+        {
+          "w": "smiles.",
+          "s": 2160,
+          "e": 3080
+        },
+        {
+          "w": "“Thank",
+          "s": 3520,
+          "e": 3720
+        },
+        {
+          "w": "you,",
+          "s": 3720,
+          "e": 4000
+        },
+        {
+          "w": "Mia.”",
+          "s": 4000,
+          "e": 4200
+        },
+        {
+          "w": "Mia",
+          "s": 4900,
+          "e": 5120
+        },
+        {
+          "w": "answers:",
+          "s": 5120,
+          "e": 5500
+        },
+        {
+          "w": "“Thank",
+          "s": 6280,
+          "e": 6480
+        },
+        {
+          "w": "you",
+          "s": 6480,
+          "e": 6720
+        },
+        {
+          "w": "for",
+          "s": 6720,
+          "e": 6940
+        },
+        {
+          "w": "accepting",
+          "s": 6940,
+          "e": 7380
+        },
+        {
+          "w": "my",
+          "s": 7380,
+          "e": 7720
+        },
+        {
+          "w": "help.”",
+          "s": 7720,
+          "e": 8280
+        },
+        {
+          "w": "Two",
+          "s": 8740,
+          "e": 8940
+        },
+        {
+          "w": "thank-yous.",
+          "s": 8940,
+          "e": 9840
+        },
+        {
+          "w": "A",
+          "s": 10300,
+          "e": 10480
+        },
+        {
+          "w": "lovely",
+          "s": 10480,
+          "e": 10900
+        },
+        {
+          "w": "circle.",
+          "s": 10900,
+          "e": 11860
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "mia_ensemble/en/audio/p06.mp3",
+      "durationMs": 8673,
+      "matchRatio": 1.0,
+      "transcript": "The fox teacher walks by. Lavender scarf. I see two pupils helping each other. That is living together.",
+      "words": [
+        {
+          "w": "The",
+          "s": 20,
+          "e": 220
+        },
+        {
+          "w": "fox",
+          "s": 220,
+          "e": 560
+        },
+        {
+          "w": "teacher",
+          "s": 560,
+          "e": 920
+        },
+        {
+          "w": "walks",
+          "s": 920,
+          "e": 1360
+        },
+        {
+          "w": "by.",
+          "s": 1360,
+          "e": 2080
+        },
+        {
+          "w": "Lavender",
+          "s": 2520,
+          "e": 2880
+        },
+        {
+          "w": "scarf.",
+          "s": 2880,
+          "e": 3740
+        },
+        {
+          "w": "“I",
+          "s": 4240,
+          "e": 4380
+        },
+        {
+          "w": "see",
+          "s": 4380,
+          "e": 4680
+        },
+        {
+          "w": "two",
+          "s": 4680,
+          "e": 4960
+        },
+        {
+          "w": "pupils",
+          "s": 4960,
+          "e": 5380
+        },
+        {
+          "w": "helping",
+          "s": 5380,
+          "e": 5760
+        },
+        {
+          "w": "each",
+          "s": 5760,
+          "e": 6040
+        },
+        {
+          "w": "other.",
+          "s": 6040,
+          "e": 6500
+        },
+        {
+          "w": "That",
+          "s": 6980,
+          "e": 7180
+        },
+        {
+          "w": "is",
+          "s": 7180,
+          "e": 7380
+        },
+        {
+          "w": "living",
+          "s": 7380,
+          "e": 7680
+        },
+        {
+          "w": "together.”",
+          "s": 7680,
+          "e": 8120
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "mia_ensemble/en/audio/p07.mp3",
+      "durationMs": 8516,
+      "matchRatio": 1.0,
+      "transcript": "Later at the drawing table, Tim cannot open a jar. Mia helps without taking his place. Your turn to paint.",
+      "words": [
+        {
+          "w": "Later",
+          "s": 140,
+          "e": 380
+        },
+        {
+          "w": "at",
+          "s": 380,
+          "e": 580
+        },
+        {
+          "w": "the",
+          "s": 580,
+          "e": 700
+        },
+        {
+          "w": "drawing",
+          "s": 700,
+          "e": 1020
+        },
+        {
+          "w": "table,",
+          "s": 1020,
+          "e": 1760
+        },
+        {
+          "w": "Tim",
+          "s": 1760,
+          "e": 2300
+        },
+        {
+          "w": "cannot",
+          "s": 2300,
+          "e": 2740
+        },
+        {
+          "w": "open",
+          "s": 2740,
+          "e": 3120
+        },
+        {
+          "w": "a",
+          "s": 3120,
+          "e": 3340
+        },
+        {
+          "w": "jar.",
+          "s": 3340,
+          "e": 3840
+        },
+        {
+          "w": "Mia",
+          "s": 4340,
+          "e": 4600
+        },
+        {
+          "w": "helps",
+          "s": 4600,
+          "e": 4980
+        },
+        {
+          "w": "without",
+          "s": 4980,
+          "e": 5320
+        },
+        {
+          "w": "taking",
+          "s": 5320,
+          "e": 5700
+        },
+        {
+          "w": "his",
+          "s": 5700,
+          "e": 5960
+        },
+        {
+          "w": "place.",
+          "s": 5960,
+          "e": 6380
+        },
+        {
+          "w": "“Your",
+          "s": 7120,
+          "e": 7280
+        },
+        {
+          "w": "turn",
+          "s": 7280,
+          "e": 7540
+        },
+        {
+          "w": "to",
+          "s": 7540,
+          "e": 7700
+        },
+        {
+          "w": "paint.”",
+          "s": 7700,
+          "e": 8060
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "mia_ensemble/en/audio/p08.mp3",
+      "durationMs": 8725,
+      "matchRatio": 1.0,
+      "transcript": "The bell rings. Together they put the brushes away. Helping goes all the way. The class stays nice for others.",
+      "words": [
+        {
+          "w": "The",
+          "s": 20,
+          "e": 200
+        },
+        {
+          "w": "bell",
+          "s": 200,
+          "e": 480
+        },
+        {
+          "w": "rings.",
+          "s": 480,
+          "e": 1180
+        },
+        {
+          "w": "Together",
+          "s": 1560,
+          "e": 1940
+        },
+        {
+          "w": "they",
+          "s": 1940,
+          "e": 2300
+        },
+        {
+          "w": "put",
+          "s": 2300,
+          "e": 2580
+        },
+        {
+          "w": "the",
+          "s": 2580,
+          "e": 2740
+        },
+        {
+          "w": "brushes",
+          "s": 2740,
+          "e": 3120
+        },
+        {
+          "w": "away.",
+          "s": 3120,
+          "e": 3560
+        },
+        {
+          "w": "Helping",
+          "s": 4300,
+          "e": 4600
+        },
+        {
+          "w": "goes",
+          "s": 4600,
+          "e": 4980
+        },
+        {
+          "w": "all",
+          "s": 4980,
+          "e": 5260
+        },
+        {
+          "w": "the",
+          "s": 5260,
+          "e": 5420
+        },
+        {
+          "w": "way.",
+          "s": 5420,
+          "e": 5920
+        },
+        {
+          "w": "The",
+          "s": 6280,
+          "e": 6440
+        },
+        {
+          "w": "class",
+          "s": 6440,
+          "e": 6800
+        },
+        {
+          "w": "stays",
+          "s": 6800,
+          "e": 7200
+        },
+        {
+          "w": "nice",
+          "s": 7200,
+          "e": 7600
+        },
+        {
+          "w": "for",
+          "s": 7600,
+          "e": 7860
+        },
+        {
+          "w": "others.",
+          "s": 7860,
+          "e": 8160
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "mia_ensemble/en/audio/p09.mp3",
+      "durationMs": 10632,
+      "matchRatio": 1.0,
+      "transcript": "At night, Mia tells Mom and Dad, I helped him. He said thank you. I said thank you, too. Dad squeezes her little paw.",
+      "words": [
+        {
+          "w": "At",
+          "s": 100,
+          "e": 260
+        },
+        {
+          "w": "night,",
+          "s": 260,
+          "e": 1320
+        },
+        {
+          "w": "Mia",
+          "s": 1320,
+          "e": 1520
+        },
+        {
+          "w": "tells",
+          "s": 1520,
+          "e": 1860
+        },
+        {
+          "w": "Mum",
+          "s": 1860,
+          "e": 2200
+        },
+        {
+          "w": "and",
+          "s": 2200,
+          "e": 2560
+        },
+        {
+          "w": "Dad.",
+          "s": 2560,
+          "e": 2960
+        },
+        {
+          "w": "“I",
+          "s": 3620,
+          "e": 3760
+        },
+        {
+          "w": "helped",
+          "s": 3760,
+          "e": 4100
+        },
+        {
+          "w": "Tim.",
+          "s": 4100,
+          "e": 4660
+        },
+        {
+          "w": "He",
+          "s": 4960,
+          "e": 5140
+        },
+        {
+          "w": "said",
+          "s": 5140,
+          "e": 5400
+        },
+        {
+          "w": "thank",
+          "s": 5400,
+          "e": 5660
+        },
+        {
+          "w": "you.",
+          "s": 5660,
+          "e": 5900
+        },
+        {
+          "w": "I",
+          "s": 6620,
+          "e": 6760
+        },
+        {
+          "w": "said",
+          "s": 6760,
+          "e": 7020
+        },
+        {
+          "w": "thank",
+          "s": 7020,
+          "e": 7280
+        },
+        {
+          "w": "you",
+          "s": 7280,
+          "e": 7540
+        },
+        {
+          "w": "too.”",
+          "s": 7540,
+          "e": 7680
+        },
+        {
+          "w": "Dad",
+          "s": 8340,
+          "e": 8640
+        },
+        {
+          "w": "squeezes",
+          "s": 8640,
+          "e": 9300
+        },
+        {
+          "w": "her",
+          "s": 9300,
+          "e": 9500
+        },
+        {
+          "w": "little",
+          "s": 9500,
+          "e": 9820
+        },
+        {
+          "w": "paw.",
+          "s": 9820,
+          "e": 10740
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "mia_ensemble/en/audio/p10.mp3",
+      "durationMs": 8124,
+      "matchRatio": 1.0,
+      "transcript": "Mia falls asleep, coral scarf on the left. She thinks of Tim. Magic word. Together.",
+      "words": [
+        {
+          "w": "Mia",
+          "s": 120,
+          "e": 340
+        },
+        {
+          "w": "falls",
+          "s": 340,
+          "e": 760
+        },
+        {
+          "w": "asleep,",
+          "s": 760,
+          "e": 1800
+        },
+        {
+          "w": "coral",
+          "s": 1800,
+          "e": 2080
+        },
+        {
+          "w": "scarf",
+          "s": 2080,
+          "e": 2520
+        },
+        {
+          "w": "on",
+          "s": 2520,
+          "e": 2820
+        },
+        {
+          "w": "the",
+          "s": 2820,
+          "e": 2980
+        },
+        {
+          "w": "left.",
+          "s": 2980,
+          "e": 3320
+        },
+        {
+          "w": "She",
+          "s": 4080,
+          "e": 4240
+        },
+        {
+          "w": "thinks",
+          "s": 4240,
+          "e": 4540
+        },
+        {
+          "w": "of",
+          "s": 4540,
+          "e": 4720
+        },
+        {
+          "w": "Tim.",
+          "s": 4720,
+          "e": 5380
+        },
+        {
+          "w": "Magic",
+          "s": 5740,
+          "e": 6080
+        },
+        {
+          "w": "word…",
+          "s": 6080,
+          "e": 6780
+        },
+        {
+          "w": "Together.",
+          "s": 7220,
+          "e": 7520
+        }
+      ]
+    }
+  ]
+}

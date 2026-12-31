@@ -1,0 +1,1284 @@
+{
+  "bookId": "ps_mia_ecoute",
+  "language": "fr",
+  "title": "Mia écoute à l’école",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "mia_ecoute/audio/p01.mp3",
+      "durationMs": 7811,
+      "matchRatio": 0.833,
+      "transcript": "C'est le matin d'école. Mia porte son foulard, corail à gauche et son petit sac. Maman l'embrasse, écoute bien aujourd'hui.",
+      "words": [
+        {
+          "w": "C’est",
+          "s": 20,
+          "e": 200
+        },
+        {
+          "w": "le",
+          "s": 200,
+          "e": 320
+        },
+        {
+          "w": "matin",
+          "s": 320,
+          "e": 560
+        },
+        {
+          "w": "d’école.",
+          "s": 560,
+          "e": 1340
+        },
+        {
+          "w": "Mia",
+          "s": 1340,
+          "e": 1600
+        },
+        {
+          "w": "porte",
+          "s": 1600,
+          "e": 2080
+        },
+        {
+          "w": "son",
+          "s": 2080,
+          "e": 2320
+        },
+        {
+          "w": "foulard",
+          "s": 2320,
+          "e": 3060
+        },
+        {
+          "w": "corail",
+          "s": 3060,
+          "e": 3500
+        },
+        {
+          "w": "à",
+          "s": 3500,
+          "e": 3700
+        },
+        {
+          "w": "gauche",
+          "s": 3700,
+          "e": 4140
+        },
+        {
+          "w": "et",
+          "s": 4140,
+          "e": 4340
+        },
+        {
+          "w": "son",
+          "s": 4340,
+          "e": 4520
+        },
+        {
+          "w": "petit",
+          "s": 4520,
+          "e": 4740
+        },
+        {
+          "w": "sac.",
+          "s": 4740,
+          "e": 5340
+        },
+        {
+          "w": "Maman",
+          "s": 5560,
+          "e": 5860
+        },
+        {
+          "w": "l’embrasse",
+          "s": 5860,
+          "e": 6620
+        },
+        {
+          "w": ":",
+          "s": 6620,
+          "e": 6680
+        },
+        {
+          "w": "«",
+          "s": 6680,
+          "e": 6740
+        },
+        {
+          "w": "Écoute",
+          "s": 6680,
+          "e": 6820
+        },
+        {
+          "w": "bien",
+          "s": 6820,
+          "e": 7020
+        },
+        {
+          "w": "aujourd’hui.",
+          "s": 7020,
+          "e": 7660
+        },
+        {
+          "w": "»",
+          "s": 7660,
+          "e": 7811
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "mia_ecoute/audio/p02.mp3",
+      "durationMs": 8150,
+      "matchRatio": 0.952,
+      "transcript": "Dans la classe claire, la maîtresse renard de souris, son foulard lavande est nouée nette. Bonjour les enfants. Assiez-vous en cercle ?",
+      "words": [
+        {
+          "w": "Dans",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "la",
+          "s": 140,
+          "e": 300
+        },
+        {
+          "w": "classe",
+          "s": 300,
+          "e": 560
+        },
+        {
+          "w": "claire,",
+          "s": 560,
+          "e": 1200
+        },
+        {
+          "w": "la",
+          "s": 1200,
+          "e": 1320
+        },
+        {
+          "w": "maîtresse",
+          "s": 1320,
+          "e": 1700
+        },
+        {
+          "w": "renarde",
+          "s": 2020,
+          "e": 2160
+        },
+        {
+          "w": "sourit.",
+          "s": 2160,
+          "e": 2700
+        },
+        {
+          "w": "Son",
+          "s": 2700,
+          "e": 3060
+        },
+        {
+          "w": "foulard",
+          "s": 3060,
+          "e": 3400
+        },
+        {
+          "w": "lavande",
+          "s": 3400,
+          "e": 3840
+        },
+        {
+          "w": "est",
+          "s": 3840,
+          "e": 4280
+        },
+        {
+          "w": "noué",
+          "s": 4280,
+          "e": 4500
+        },
+        {
+          "w": "net.",
+          "s": 4500,
+          "e": 4940
+        },
+        {
+          "w": "«",
+          "s": 4940,
+          "e": 5260
+        },
+        {
+          "w": "Bonjour",
+          "s": 5260,
+          "e": 5480
+        },
+        {
+          "w": "les",
+          "s": 5480,
+          "e": 5700
+        },
+        {
+          "w": "enfants.",
+          "s": 5700,
+          "e": 6180
+        },
+        {
+          "w": "Asseyez-vous",
+          "s": 6520,
+          "e": 7180
+        },
+        {
+          "w": "en",
+          "s": 7180,
+          "e": 7460
+        },
+        {
+          "w": "cercle.",
+          "s": 7460,
+          "e": 8080
+        },
+        {
+          "w": "»",
+          "s": 8080,
+          "e": 8160
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "mia_ecoute/audio/p03.mp3",
+      "durationMs": 7654,
+      "matchRatio": 1.0,
+      "transcript": "Mia a envie de parler de son ballon. Elle ouvre la bouche, mais la maîtresse parle encore. Mia se mord un peu la lèvre.",
+      "words": [
+        {
+          "w": "Mia",
+          "s": 20,
+          "e": 260
+        },
+        {
+          "w": "a",
+          "s": 260,
+          "e": 540
+        },
+        {
+          "w": "envie",
+          "s": 540,
+          "e": 860
+        },
+        {
+          "w": "de",
+          "s": 860,
+          "e": 1020
+        },
+        {
+          "w": "parler",
+          "s": 1020,
+          "e": 1300
+        },
+        {
+          "w": "de",
+          "s": 1300,
+          "e": 1480
+        },
+        {
+          "w": "son",
+          "s": 1480,
+          "e": 1700
+        },
+        {
+          "w": "ballon.",
+          "s": 1700,
+          "e": 2220
+        },
+        {
+          "w": "Elle",
+          "s": 2580,
+          "e": 2700
+        },
+        {
+          "w": "ouvre",
+          "s": 2700,
+          "e": 2940
+        },
+        {
+          "w": "la",
+          "s": 2940,
+          "e": 3180
+        },
+        {
+          "w": "bouche…",
+          "s": 3180,
+          "e": 3800
+        },
+        {
+          "w": "Mais",
+          "s": 3800,
+          "e": 4220
+        },
+        {
+          "w": "la",
+          "s": 4220,
+          "e": 4380
+        },
+        {
+          "w": "maîtresse",
+          "s": 4380,
+          "e": 4820
+        },
+        {
+          "w": "parle",
+          "s": 4820,
+          "e": 5180
+        },
+        {
+          "w": "encore.",
+          "s": 5180,
+          "e": 5800
+        },
+        {
+          "w": "Mia",
+          "s": 6020,
+          "e": 6240
+        },
+        {
+          "w": "se",
+          "s": 6240,
+          "e": 6520
+        },
+        {
+          "w": "mord",
+          "s": 6520,
+          "e": 6700
+        },
+        {
+          "w": "un",
+          "s": 6700,
+          "e": 6880
+        },
+        {
+          "w": "peu",
+          "s": 6880,
+          "e": 6940
+        },
+        {
+          "w": "la",
+          "s": 6940,
+          "e": 7120
+        },
+        {
+          "w": "lèvre.",
+          "s": 7120,
+          "e": 7560
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "mia_ecoute/audio/p04.mp3",
+      "durationMs": 8777,
+      "matchRatio": 1.0,
+      "transcript": "La maîtresse montre une main levée. Quand je parle, on écoute. Ensuite, on lève la patte pour parler. Mia regarde sa propre patte.",
+      "words": [
+        {
+          "w": "La",
+          "s": 20,
+          "e": 140
+        },
+        {
+          "w": "maîtresse",
+          "s": 140,
+          "e": 620
+        },
+        {
+          "w": "montre",
+          "s": 620,
+          "e": 980
+        },
+        {
+          "w": "une",
+          "s": 980,
+          "e": 1160
+        },
+        {
+          "w": "main",
+          "s": 1160,
+          "e": 1320
+        },
+        {
+          "w": "levée.",
+          "s": 1320,
+          "e": 1880
+        },
+        {
+          "w": "«",
+          "s": 1880,
+          "e": 2180
+        },
+        {
+          "w": "Quand",
+          "s": 2180,
+          "e": 2360
+        },
+        {
+          "w": "je",
+          "s": 2360,
+          "e": 2560
+        },
+        {
+          "w": "parle,",
+          "s": 2560,
+          "e": 3060
+        },
+        {
+          "w": "on",
+          "s": 3060,
+          "e": 3420
+        },
+        {
+          "w": "écoute.",
+          "s": 3420,
+          "e": 4020
+        },
+        {
+          "w": "Ensuite,",
+          "s": 4260,
+          "e": 4860
+        },
+        {
+          "w": "on",
+          "s": 4860,
+          "e": 5440
+        },
+        {
+          "w": "lève",
+          "s": 5440,
+          "e": 5620
+        },
+        {
+          "w": "la",
+          "s": 5620,
+          "e": 5780
+        },
+        {
+          "w": "patte",
+          "s": 5780,
+          "e": 6000
+        },
+        {
+          "w": "pour",
+          "s": 6000,
+          "e": 6160
+        },
+        {
+          "w": "parler.",
+          "s": 6160,
+          "e": 6780
+        },
+        {
+          "w": "»",
+          "s": 6780,
+          "e": 7180
+        },
+        {
+          "w": "Mia",
+          "s": 7180,
+          "e": 7320
+        },
+        {
+          "w": "regarde",
+          "s": 7320,
+          "e": 7680
+        },
+        {
+          "w": "sa",
+          "s": 7680,
+          "e": 7900
+        },
+        {
+          "w": "propre",
+          "s": 7900,
+          "e": 8200
+        },
+        {
+          "w": "patte.",
+          "s": 8200,
+          "e": 8980
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "mia_ecoute/audio/p05.mp3",
+      "durationMs": 9091,
+      "matchRatio": 0.957,
+      "transcript": "Mia range ses mots dans sa tête. Elle écoute l'histoire du matin. Les oreilles ouvertes. Le cœur calme. Elle comprend presque tout.",
+      "words": [
+        {
+          "w": "Mia",
+          "s": 20,
+          "e": 240
+        },
+        {
+          "w": "range",
+          "s": 240,
+          "e": 660
+        },
+        {
+          "w": "ses",
+          "s": 660,
+          "e": 1080
+        },
+        {
+          "w": "mots",
+          "s": 1080,
+          "e": 1280
+        },
+        {
+          "w": "dans",
+          "s": 1280,
+          "e": 1500
+        },
+        {
+          "w": "sa",
+          "s": 1500,
+          "e": 1680
+        },
+        {
+          "w": "tête.",
+          "s": 1680,
+          "e": 2220
+        },
+        {
+          "w": "Elle",
+          "s": 2500,
+          "e": 2640
+        },
+        {
+          "w": "écoute",
+          "s": 2640,
+          "e": 2820
+        },
+        {
+          "w": "l’histoire",
+          "s": 2820,
+          "e": 3180
+        },
+        {
+          "w": "du",
+          "s": 3180,
+          "e": 3380
+        },
+        {
+          "w": "matin.",
+          "s": 3380,
+          "e": 3700
+        },
+        {
+          "w": "Les",
+          "s": 4940,
+          "e": 5140
+        },
+        {
+          "w": "oreilles",
+          "s": 5140,
+          "e": 5420
+        },
+        {
+          "w": "ouvertes.",
+          "s": 5420,
+          "e": 6040
+        },
+        {
+          "w": "Le",
+          "s": 6320,
+          "e": 6540
+        },
+        {
+          "w": "cœur",
+          "s": 6540,
+          "e": 6680
+        },
+        {
+          "w": "calme.",
+          "s": 6680,
+          "e": 7360
+        },
+        {
+          "w": "Elle",
+          "s": 7720,
+          "e": 7880
+        },
+        {
+          "w": "comprend",
+          "s": 7880,
+          "e": 8180
+        },
+        {
+          "w": "presque",
+          "s": 8180,
+          "e": 8520
+        },
+        {
+          "w": "tout.",
+          "s": 8520,
+          "e": 9380
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "mia_ecoute/audio/p06.mp3",
+      "durationMs": 10371,
+      "matchRatio": 0.885,
+      "transcript": "L'histoire est finie. Mia lève la patte. La maîtresse dit « Oui, Mia ? » Mia raconte son ballon. Tout le monde l'entend. C'est plus beau.",
+      "words": [
+        {
+          "w": "L’histoire",
+          "s": 0,
+          "e": 260
+        },
+        {
+          "w": "est",
+          "s": 260,
+          "e": 480
+        },
+        {
+          "w": "finie.",
+          "s": 480,
+          "e": 1200
+        },
+        {
+          "w": "Mia",
+          "s": 1200,
+          "e": 1680
+        },
+        {
+          "w": "lève",
+          "s": 1680,
+          "e": 1940
+        },
+        {
+          "w": "la",
+          "s": 1940,
+          "e": 2080
+        },
+        {
+          "w": "patte.",
+          "s": 2080,
+          "e": 2920
+        },
+        {
+          "w": "La",
+          "s": 3700,
+          "e": 3880
+        },
+        {
+          "w": "maîtresse",
+          "s": 3880,
+          "e": 4220
+        },
+        {
+          "w": "dit",
+          "s": 4220,
+          "e": 4460
+        },
+        {
+          "w": ":",
+          "s": 4460,
+          "e": 4750
+        },
+        {
+          "w": "«",
+          "s": 4750,
+          "e": 5040
+        },
+        {
+          "w": "Oui,",
+          "s": 5040,
+          "e": 5340
+        },
+        {
+          "w": "Mia",
+          "s": 5340,
+          "e": 5660
+        },
+        {
+          "w": "?",
+          "s": 5660,
+          "e": 5720
+        },
+        {
+          "w": "»",
+          "s": 5720,
+          "e": 5780
+        },
+        {
+          "w": "Mia",
+          "s": 5720,
+          "e": 6260
+        },
+        {
+          "w": "raconte",
+          "s": 6260,
+          "e": 6800
+        },
+        {
+          "w": "son",
+          "s": 6800,
+          "e": 7060
+        },
+        {
+          "w": "ballon.",
+          "s": 7060,
+          "e": 8080
+        },
+        {
+          "w": "Tout",
+          "s": 8040,
+          "e": 8240
+        },
+        {
+          "w": "le",
+          "s": 8240,
+          "e": 8360
+        },
+        {
+          "w": "monde",
+          "s": 8360,
+          "e": 8500
+        },
+        {
+          "w": "l’entend.",
+          "s": 8500,
+          "e": 9260
+        },
+        {
+          "w": "C’est",
+          "s": 9260,
+          "e": 9680
+        },
+        {
+          "w": "plus",
+          "s": 9680,
+          "e": 9920
+        },
+        {
+          "w": "beau.",
+          "s": 9920,
+          "e": 10700
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "mia_ecoute/audio/p07.mp3",
+      "durationMs": 9091,
+      "matchRatio": 0.92,
+      "transcript": "À l'atelier puzzle, un camarade bouscule un peu les pièces. Mia respire. Elle écoute la règle. On partage l'espace. Elle recule un peu.",
+      "words": [
+        {
+          "w": "À",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "l’atelier",
+          "s": 100,
+          "e": 480
+        },
+        {
+          "w": "puzzles,",
+          "s": 480,
+          "e": 1360
+        },
+        {
+          "w": "un",
+          "s": 1360,
+          "e": 1480
+        },
+        {
+          "w": "camarade",
+          "s": 1480,
+          "e": 1900
+        },
+        {
+          "w": "bouscule",
+          "s": 1900,
+          "e": 2440
+        },
+        {
+          "w": "un",
+          "s": 2440,
+          "e": 2720
+        },
+        {
+          "w": "peu",
+          "s": 2720,
+          "e": 2820
+        },
+        {
+          "w": "les",
+          "s": 2820,
+          "e": 2960
+        },
+        {
+          "w": "pièces.",
+          "s": 2960,
+          "e": 3820
+        },
+        {
+          "w": "Mia",
+          "s": 3800,
+          "e": 4020
+        },
+        {
+          "w": "respire.",
+          "s": 4020,
+          "e": 4880
+        },
+        {
+          "w": "Elle",
+          "s": 5060,
+          "e": 5200
+        },
+        {
+          "w": "écoute",
+          "s": 5200,
+          "e": 5440
+        },
+        {
+          "w": "la",
+          "s": 5440,
+          "e": 5600
+        },
+        {
+          "w": "règle",
+          "s": 5600,
+          "e": 6060
+        },
+        {
+          "w": ":",
+          "s": 6060,
+          "e": 6230
+        },
+        {
+          "w": "«",
+          "s": 6230,
+          "e": 6400
+        },
+        {
+          "w": "On",
+          "s": 6400,
+          "e": 6520
+        },
+        {
+          "w": "partage",
+          "s": 6520,
+          "e": 6920
+        },
+        {
+          "w": "l’espace.",
+          "s": 6920,
+          "e": 7760
+        },
+        {
+          "w": "»",
+          "s": 7760,
+          "e": 8160
+        },
+        {
+          "w": "Elle",
+          "s": 8160,
+          "e": 8300
+        },
+        {
+          "w": "recule",
+          "s": 8300,
+          "e": 8640
+        },
+        {
+          "w": "un",
+          "s": 8640,
+          "e": 8800
+        },
+        {
+          "w": "peu.",
+          "s": 8800,
+          "e": 9420
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "mia_ecoute/audio/p08.mp3",
+      "durationMs": 9587,
+      "matchRatio": 1.0,
+      "transcript": "La maîtresse regarde Mia. Bravo. Tu as écouté et tu as attendu ton tour. Tu es une vraie élève. Mia sent une chaleur douce dans sa poitrine.",
+      "words": [
+        {
+          "w": "La",
+          "s": 20,
+          "e": 140
+        },
+        {
+          "w": "maîtresse",
+          "s": 140,
+          "e": 540
+        },
+        {
+          "w": "regarde",
+          "s": 540,
+          "e": 940
+        },
+        {
+          "w": "Mia.",
+          "s": 940,
+          "e": 1500
+        },
+        {
+          "w": "«",
+          "s": 1500,
+          "e": 1940
+        },
+        {
+          "w": "Bravo.",
+          "s": 1940,
+          "e": 2540
+        },
+        {
+          "w": "Tu",
+          "s": 2800,
+          "e": 2960
+        },
+        {
+          "w": "as",
+          "s": 2960,
+          "e": 3060
+        },
+        {
+          "w": "écouté",
+          "s": 3060,
+          "e": 3520
+        },
+        {
+          "w": "et",
+          "s": 3520,
+          "e": 3840
+        },
+        {
+          "w": "tu",
+          "s": 3840,
+          "e": 4000
+        },
+        {
+          "w": "as",
+          "s": 4000,
+          "e": 4120
+        },
+        {
+          "w": "attendu",
+          "s": 4120,
+          "e": 4420
+        },
+        {
+          "w": "ton",
+          "s": 4420,
+          "e": 4600
+        },
+        {
+          "w": "tour.",
+          "s": 4600,
+          "e": 5020
+        },
+        {
+          "w": "Tu",
+          "s": 5280,
+          "e": 5600
+        },
+        {
+          "w": "es",
+          "s": 5600,
+          "e": 5820
+        },
+        {
+          "w": "une",
+          "s": 5820,
+          "e": 6160
+        },
+        {
+          "w": "vraie",
+          "s": 6160,
+          "e": 6340
+        },
+        {
+          "w": "élève.",
+          "s": 6340,
+          "e": 7040
+        },
+        {
+          "w": "»",
+          "s": 7040,
+          "e": 7360
+        },
+        {
+          "w": "Mia",
+          "s": 7360,
+          "e": 7560
+        },
+        {
+          "w": "sent",
+          "s": 7560,
+          "e": 7720
+        },
+        {
+          "w": "une",
+          "s": 7720,
+          "e": 7880
+        },
+        {
+          "w": "chaleur",
+          "s": 7880,
+          "e": 8240
+        },
+        {
+          "w": "douce",
+          "s": 8240,
+          "e": 8520
+        },
+        {
+          "w": "dans",
+          "s": 8520,
+          "e": 8680
+        },
+        {
+          "w": "sa",
+          "s": 8680,
+          "e": 8820
+        },
+        {
+          "w": "poitrine.",
+          "s": 8820,
+          "e": 9800
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "mia_ecoute/audio/p09.mp3",
+      "durationMs": 8150,
+      "matchRatio": 0.84,
+      "transcript": "« Le soir, Mia dit à maman et papa, aujourd'hui j'ai écouté, j'ai levé la patte. Merci de m'avoir préparé. » Papa sourit.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 120,
+          "e": 180
+        },
+        {
+          "w": "soir,",
+          "s": 140,
+          "e": 600
+        },
+        {
+          "w": "Mia",
+          "s": 600,
+          "e": 840
+        },
+        {
+          "w": "dit",
+          "s": 840,
+          "e": 1040
+        },
+        {
+          "w": "à",
+          "s": 1040,
+          "e": 1180
+        },
+        {
+          "w": "maman",
+          "s": 1180,
+          "e": 1420
+        },
+        {
+          "w": "et",
+          "s": 1420,
+          "e": 1560
+        },
+        {
+          "w": "papa",
+          "s": 1560,
+          "e": 2100
+        },
+        {
+          "w": ":",
+          "s": 2100,
+          "e": 2160
+        },
+        {
+          "w": "«",
+          "s": 2160,
+          "e": 2220
+        },
+        {
+          "w": "Aujourd’hui",
+          "s": 2220,
+          "e": 2280
+        },
+        {
+          "w": "j’ai",
+          "s": 2220,
+          "e": 3140
+        },
+        {
+          "w": "écouté.",
+          "s": 3140,
+          "e": 4040
+        },
+        {
+          "w": "J’ai",
+          "s": 4040,
+          "e": 4320
+        },
+        {
+          "w": "levé",
+          "s": 4320,
+          "e": 4480
+        },
+        {
+          "w": "la",
+          "s": 4480,
+          "e": 4680
+        },
+        {
+          "w": "patte.",
+          "s": 4680,
+          "e": 5180
+        },
+        {
+          "w": "Merci",
+          "s": 5540,
+          "e": 5780
+        },
+        {
+          "w": "de",
+          "s": 5780,
+          "e": 6020
+        },
+        {
+          "w": "m’avoir",
+          "s": 6020,
+          "e": 6260
+        },
+        {
+          "w": "préparée.",
+          "s": 6260,
+          "e": 7000
+        },
+        {
+          "w": "»",
+          "s": 7000,
+          "e": 7060
+        },
+        {
+          "w": "Papa",
+          "s": 7000,
+          "e": 7560
+        },
+        {
+          "w": "sourit.",
+          "s": 7560,
+          "e": 8420
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "mia_ecoute/audio/p10.mp3",
+      "durationMs": 6922,
+      "matchRatio": 1.0,
+      "transcript": "Dans son lit, il n'y a pense à la classe, foulard corail à gauche, mots magiques écoutés.",
+      "words": [
+        {
+          "w": "Dans",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "son",
+          "s": 180,
+          "e": 480
+        },
+        {
+          "w": "lit,",
+          "s": 480,
+          "e": 1340
+        },
+        {
+          "w": "Mia",
+          "s": 1500,
+          "e": 1620
+        },
+        {
+          "w": "pense",
+          "s": 1620,
+          "e": 1860
+        },
+        {
+          "w": "à",
+          "s": 1860,
+          "e": 2020
+        },
+        {
+          "w": "la",
+          "s": 2020,
+          "e": 2120
+        },
+        {
+          "w": "classe.",
+          "s": 2120,
+          "e": 3040
+        },
+        {
+          "w": "Foulard",
+          "s": 3040,
+          "e": 3480
+        },
+        {
+          "w": "corail",
+          "s": 3480,
+          "e": 3940
+        },
+        {
+          "w": "à",
+          "s": 3940,
+          "e": 4140
+        },
+        {
+          "w": "gauche.",
+          "s": 4140,
+          "e": 5200
+        },
+        {
+          "w": "Mot",
+          "s": 5200,
+          "e": 5460
+        },
+        {
+          "w": "magique…",
+          "s": 5460,
+          "e": 5960
+        },
+        {
+          "w": "Écouter.",
+          "s": 5960,
+          "e": 7260
+        }
+      ]
+    }
+  ]
+}
