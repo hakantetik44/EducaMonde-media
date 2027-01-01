@@ -1,0 +1,1031 @@
+{
+  "bookId": "gs_alma_lire",
+  "language": "fr",
+  "title": "Alma veut lire",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "alma_lire/audio/p01.mp3",
+      "durationMs": 8777,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Sur le mur de la classe, la lettre A. Alma, la suite du doigt. A comme Alma. Ses tresses tombent sur le cardigan moutarde, comme toujours.",
+      "words": [
+        {
+          "w": "Sur",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "le",
+          "s": 120,
+          "e": 240
+        },
+        {
+          "w": "mur",
+          "s": 240,
+          "e": 460
+        },
+        {
+          "w": "de",
+          "s": 460,
+          "e": 560
+        },
+        {
+          "w": "la",
+          "s": 560,
+          "e": 660
+        },
+        {
+          "w": "classe,",
+          "s": 660,
+          "e": 960
+        },
+        {
+          "w": "la",
+          "s": 1140,
+          "e": 1260
+        },
+        {
+          "w": "lettre",
+          "s": 1260,
+          "e": 1620
+        },
+        {
+          "w": "A.",
+          "s": 1620,
+          "e": 1780
+        },
+        {
+          "w": "Alma",
+          "s": 2180,
+          "e": 2620
+        },
+        {
+          "w": "la",
+          "s": 2800,
+          "e": 2980
+        },
+        {
+          "w": "suit",
+          "s": 2980,
+          "e": 3220
+        },
+        {
+          "w": "du",
+          "s": 3220,
+          "e": 3360
+        },
+        {
+          "w": "doigt.",
+          "s": 3360,
+          "e": 3600
+        },
+        {
+          "w": "«",
+          "s": 3600,
+          "e": 3660
+        },
+        {
+          "w": "A",
+          "s": 3660,
+          "e": 4000
+        },
+        {
+          "w": "comme",
+          "s": 4000,
+          "e": 4220
+        },
+        {
+          "w": "Alma.",
+          "s": 4220,
+          "e": 4540
+        },
+        {
+          "w": "»",
+          "s": 4540,
+          "e": 4900
+        },
+        {
+          "w": "Ses",
+          "s": 4900,
+          "e": 5340
+        },
+        {
+          "w": "tresses",
+          "s": 5340,
+          "e": 5800
+        },
+        {
+          "w": "tombent",
+          "s": 5800,
+          "e": 6360
+        },
+        {
+          "w": "sur",
+          "s": 6360,
+          "e": 6440
+        },
+        {
+          "w": "le",
+          "s": 6440,
+          "e": 6620
+        },
+        {
+          "w": "cardigan",
+          "s": 6620,
+          "e": 7120
+        },
+        {
+          "w": "moutarde,",
+          "s": 7120,
+          "e": 7620
+        },
+        {
+          "w": "comme",
+          "s": 7720,
+          "e": 8060
+        },
+        {
+          "w": "toujours.",
+          "s": 8060,
+          "e": 8380
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "alma_lire/audio/p02.mp3",
+      "durationMs": 10867,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "La maîtresse, dit le son, Alma le répète, pas trop fort, A.A. Alma. Le son reste dans la bouche comme un bonbon.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "maîtresse",
+          "s": 140,
+          "e": 780
+        },
+        {
+          "w": "dit",
+          "s": 940,
+          "e": 1240
+        },
+        {
+          "w": "le",
+          "s": 1240,
+          "e": 1440
+        },
+        {
+          "w": "son.",
+          "s": 1440,
+          "e": 1620
+        },
+        {
+          "w": "Alma",
+          "s": 2400,
+          "e": 2700
+        },
+        {
+          "w": "le",
+          "s": 2700,
+          "e": 2880
+        },
+        {
+          "w": "répète,",
+          "s": 2880,
+          "e": 3340
+        },
+        {
+          "w": "pas",
+          "s": 3540,
+          "e": 3960
+        },
+        {
+          "w": "trop",
+          "s": 3960,
+          "e": 4100
+        },
+        {
+          "w": "fort.",
+          "s": 4100,
+          "e": 4460
+        },
+        {
+          "w": "A,",
+          "s": 5240,
+          "e": 5380
+        },
+        {
+          "w": "A,",
+          "s": 5380,
+          "e": 5640
+        },
+        {
+          "w": "Alma.",
+          "s": 5920,
+          "e": 6380
+        },
+        {
+          "w": "Le",
+          "s": 7920,
+          "e": 8500
+        },
+        {
+          "w": "son",
+          "s": 8500,
+          "e": 8800
+        },
+        {
+          "w": "reste",
+          "s": 8800,
+          "e": 9240
+        },
+        {
+          "w": "dans",
+          "s": 9240,
+          "e": 9460
+        },
+        {
+          "w": "la",
+          "s": 9460,
+          "e": 9640
+        },
+        {
+          "w": "bouche",
+          "s": 9640,
+          "e": 9940
+        },
+        {
+          "w": "comme",
+          "s": 9940,
+          "e": 10200
+        },
+        {
+          "w": "un",
+          "s": 10200,
+          "e": 10320
+        },
+        {
+          "w": "bonbon.",
+          "s": 10320,
+          "e": 10680
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "alma_lire/audio/p03.mp3",
+      "durationMs": 7340,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Elle écrit à trois fois. Les lettres penchent, elle recommence. La troisième tient mieux. Elle ne déchire pas la page.",
+      "words": [
+        {
+          "w": "Elle",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "écrit",
+          "s": 140,
+          "e": 400
+        },
+        {
+          "w": "A",
+          "s": 400,
+          "e": 640
+        },
+        {
+          "w": "trois",
+          "s": 640,
+          "e": 920
+        },
+        {
+          "w": "fois.",
+          "s": 920,
+          "e": 1200
+        },
+        {
+          "w": "Les",
+          "s": 1480,
+          "e": 1840
+        },
+        {
+          "w": "lettres",
+          "s": 1840,
+          "e": 2120
+        },
+        {
+          "w": "penchent.",
+          "s": 2120,
+          "e": 2580
+        },
+        {
+          "w": "Elle",
+          "s": 2720,
+          "e": 2900
+        },
+        {
+          "w": "recommence.",
+          "s": 2900,
+          "e": 3460
+        },
+        {
+          "w": "La",
+          "s": 3760,
+          "e": 4200
+        },
+        {
+          "w": "troisième",
+          "s": 4200,
+          "e": 4580
+        },
+        {
+          "w": "tient",
+          "s": 4580,
+          "e": 4960
+        },
+        {
+          "w": "mieux.",
+          "s": 4960,
+          "e": 5160
+        },
+        {
+          "w": "Elle",
+          "s": 5360,
+          "e": 5680
+        },
+        {
+          "w": "ne",
+          "s": 5680,
+          "e": 5880
+        },
+        {
+          "w": "déchire",
+          "s": 5880,
+          "e": 6400
+        },
+        {
+          "w": "pas",
+          "s": 6400,
+          "e": 6580
+        },
+        {
+          "w": "la",
+          "s": 6580,
+          "e": 6740
+        },
+        {
+          "w": "page.",
+          "s": 6740,
+          "e": 7060
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "alma_lire/audio/p04.mp3",
+      "durationMs": 8620,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "À la maison, maman lit la première phrase, Alma lit le mot « maman » parce qu'elle le reconnaît. Elle ne devine pas tout le livre, elle est honnête.",
+      "words": [
+        {
+          "w": "À",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "la",
+          "s": 120,
+          "e": 260
+        },
+        {
+          "w": "maison,",
+          "s": 260,
+          "e": 620
+        },
+        {
+          "w": "maman",
+          "s": 820,
+          "e": 1020
+        },
+        {
+          "w": "lit",
+          "s": 1020,
+          "e": 1320
+        },
+        {
+          "w": "la",
+          "s": 1320,
+          "e": 1500
+        },
+        {
+          "w": "première",
+          "s": 1500,
+          "e": 1820
+        },
+        {
+          "w": "phrase.",
+          "s": 1820,
+          "e": 2340
+        },
+        {
+          "w": "Alma",
+          "s": 2660,
+          "e": 2900
+        },
+        {
+          "w": "lit",
+          "s": 2900,
+          "e": 3100
+        },
+        {
+          "w": "le",
+          "s": 3100,
+          "e": 3240
+        },
+        {
+          "w": "mot",
+          "s": 3240,
+          "e": 3460
+        },
+        {
+          "w": "MAMAN,",
+          "s": 3640,
+          "e": 3940
+        },
+        {
+          "w": "parce",
+          "s": 4080,
+          "e": 4400
+        },
+        {
+          "w": "qu'elle",
+          "s": 4400,
+          "e": 4560
+        },
+        {
+          "w": "le",
+          "s": 4560,
+          "e": 4680
+        },
+        {
+          "w": "reconnaît.",
+          "s": 4680,
+          "e": 5140
+        },
+        {
+          "w": "Elle",
+          "s": 5420,
+          "e": 5740
+        },
+        {
+          "w": "ne",
+          "s": 5740,
+          "e": 5940
+        },
+        {
+          "w": "devine",
+          "s": 5940,
+          "e": 6380
+        },
+        {
+          "w": "pas",
+          "s": 6380,
+          "e": 6580
+        },
+        {
+          "w": "tout",
+          "s": 6580,
+          "e": 6780
+        },
+        {
+          "w": "le",
+          "s": 6780,
+          "e": 6940
+        },
+        {
+          "w": "livre",
+          "s": 6940,
+          "e": 7320
+        },
+        {
+          "w": ":",
+          "s": 7320,
+          "e": 7540
+        },
+        {
+          "w": "elle",
+          "s": 7540,
+          "e": 7680
+        },
+        {
+          "w": "est",
+          "s": 7680,
+          "e": 7840
+        },
+        {
+          "w": "honnête.",
+          "s": 7840,
+          "e": 8320
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "alma_lire/audio/p05.mp3",
+      "durationMs": 7184,
+      "matchRatio": 0.952,
+      "precision": 0.952,
+      "missing": [
+        "relit"
+      ],
+      "extra": [
+        "relie"
+      ],
+      "transcript": "Le soir, elle relie les trois A. « Bientôt le CP, dit maman. » Alma a un peu peur et beaucoup d'envie.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "soir,",
+          "s": 180,
+          "e": 480
+        },
+        {
+          "w": "elle",
+          "s": 640,
+          "e": 720
+        },
+        {
+          "w": "relit",
+          "s": 720,
+          "e": 980
+        },
+        {
+          "w": "les",
+          "s": 980,
+          "e": 1140
+        },
+        {
+          "w": "trois",
+          "s": 1140,
+          "e": 1360
+        },
+        {
+          "w": "A.",
+          "s": 1360,
+          "e": 1640
+        },
+        {
+          "w": "«",
+          "s": 1640,
+          "e": 2200
+        },
+        {
+          "w": "Bientôt",
+          "s": 2200,
+          "e": 2560
+        },
+        {
+          "w": "le",
+          "s": 2560,
+          "e": 2740
+        },
+        {
+          "w": "CP",
+          "s": 2740,
+          "e": 3080
+        },
+        {
+          "w": "»,",
+          "s": 3080,
+          "e": 3280
+        },
+        {
+          "w": "dit",
+          "s": 3280,
+          "e": 3440
+        },
+        {
+          "w": "maman.",
+          "s": 3440,
+          "e": 3740
+        },
+        {
+          "w": "Alma",
+          "s": 4220,
+          "e": 4560
+        },
+        {
+          "w": "a",
+          "s": 4560,
+          "e": 4980
+        },
+        {
+          "w": "un",
+          "s": 4980,
+          "e": 5160
+        },
+        {
+          "w": "peu",
+          "s": 5160,
+          "e": 5280
+        },
+        {
+          "w": "peur,",
+          "s": 5280,
+          "e": 5680
+        },
+        {
+          "w": "et",
+          "s": 5680,
+          "e": 6280
+        },
+        {
+          "w": "beaucoup",
+          "s": 6280,
+          "e": 6540
+        },
+        {
+          "w": "d'envie.",
+          "s": 6540,
+          "e": 6880
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "alma_lire/audio/p06.mp3",
+      "durationMs": 9744,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Elle prépare un coin de cartable imaginaire, un crayon, le carnet, le courage. Les baskets rouges attendent près de la porte.",
+      "words": [
+        {
+          "w": "Elle",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "prépare",
+          "s": 160,
+          "e": 740
+        },
+        {
+          "w": "un",
+          "s": 740,
+          "e": 980
+        },
+        {
+          "w": "coin",
+          "s": 980,
+          "e": 1660
+        },
+        {
+          "w": "de",
+          "s": 1660,
+          "e": 1880
+        },
+        {
+          "w": "cartable",
+          "s": 1880,
+          "e": 2420
+        },
+        {
+          "w": "imaginaire",
+          "s": 2420,
+          "e": 3120
+        },
+        {
+          "w": ":",
+          "s": 3120,
+          "e": 3380
+        },
+        {
+          "w": "un",
+          "s": 3380,
+          "e": 3840
+        },
+        {
+          "w": "crayon,",
+          "s": 3840,
+          "e": 4360
+        },
+        {
+          "w": "le",
+          "s": 4640,
+          "e": 5100
+        },
+        {
+          "w": "carnet,",
+          "s": 5100,
+          "e": 5580
+        },
+        {
+          "w": "le",
+          "s": 6020,
+          "e": 6240
+        },
+        {
+          "w": "courage.",
+          "s": 6240,
+          "e": 6800
+        },
+        {
+          "w": "Les",
+          "s": 7080,
+          "e": 7440
+        },
+        {
+          "w": "baskets",
+          "s": 7440,
+          "e": 7780
+        },
+        {
+          "w": "rouges",
+          "s": 7780,
+          "e": 8260
+        },
+        {
+          "w": "attendent",
+          "s": 8260,
+          "e": 8620
+        },
+        {
+          "w": "près",
+          "s": 8620,
+          "e": 8780
+        },
+        {
+          "w": "de",
+          "s": 8780,
+          "e": 8920
+        },
+        {
+          "w": "la",
+          "s": 8920,
+          "e": 9060
+        },
+        {
+          "w": "porte.",
+          "s": 9060,
+          "e": 9460
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "alma_lire/audio/p07.mp3",
+      "durationMs": 8777,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Alma dit « Je serai la même Alma au CP, juste avec plus de mots. » Maman hoche la tête. Les tresses jaunes brillent sous la lampe.",
+      "words": [
+        {
+          "w": "Alma",
+          "s": 0,
+          "e": 280
+        },
+        {
+          "w": "dit",
+          "s": 280,
+          "e": 480
+        },
+        {
+          "w": ":",
+          "s": 480,
+          "e": 600
+        },
+        {
+          "w": "«",
+          "s": 600,
+          "e": 720
+        },
+        {
+          "w": "Je",
+          "s": 720,
+          "e": 1080
+        },
+        {
+          "w": "serai",
+          "s": 1080,
+          "e": 1420
+        },
+        {
+          "w": "la",
+          "s": 1420,
+          "e": 1560
+        },
+        {
+          "w": "même",
+          "s": 1560,
+          "e": 1760
+        },
+        {
+          "w": "Alma",
+          "s": 1760,
+          "e": 2100
+        },
+        {
+          "w": "au",
+          "s": 2100,
+          "e": 2260
+        },
+        {
+          "w": "CP.",
+          "s": 2260,
+          "e": 2460
+        },
+        {
+          "w": "Juste",
+          "s": 2880,
+          "e": 3180
+        },
+        {
+          "w": "avec",
+          "s": 3180,
+          "e": 3440
+        },
+        {
+          "w": "plus",
+          "s": 3440,
+          "e": 3680
+        },
+        {
+          "w": "de",
+          "s": 3680,
+          "e": 3860
+        },
+        {
+          "w": "mots.",
+          "s": 3860,
+          "e": 4040
+        },
+        {
+          "w": "»",
+          "s": 4040,
+          "e": 4500
+        },
+        {
+          "w": "Maman",
+          "s": 4500,
+          "e": 4820
+        },
+        {
+          "w": "hoche",
+          "s": 4820,
+          "e": 5340
+        },
+        {
+          "w": "la",
+          "s": 5340,
+          "e": 5460
+        },
+        {
+          "w": "tête.",
+          "s": 5460,
+          "e": 5840
+        },
+        {
+          "w": "Les",
+          "s": 6500,
+          "e": 7020
+        },
+        {
+          "w": "tresses",
+          "s": 7020,
+          "e": 7240
+        },
+        {
+          "w": "jaunes",
+          "s": 7240,
+          "e": 7500
+        },
+        {
+          "w": "brillent",
+          "s": 7500,
+          "e": 7880
+        },
+        {
+          "w": "sous",
+          "s": 7880,
+          "e": 8000
+        },
+        {
+          "w": "la",
+          "s": 8000,
+          "e": 8160
+        },
+        {
+          "w": "lampe.",
+          "s": 8160,
+          "e": 8520
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "alma_lire/audio/p08.mp3",
+      "durationMs": 4206,
+      "matchRatio": 1.0,
+      "precision": 0.929,
+      "missing": [],
+      "extra": [
+        "hygiere"
+      ],
+      "transcript": "L'hygière commence par un son, puis un mot, puis une histoire. Mot magique.",
+      "words": [
+        {
+          "w": "Lire",
+          "s": 0,
+          "e": 80
+        },
+        {
+          "w": "commence",
+          "s": 300,
+          "e": 600
+        },
+        {
+          "w": "par",
+          "s": 600,
+          "e": 840
+        },
+        {
+          "w": "un",
+          "s": 840,
+          "e": 1000
+        },
+        {
+          "w": "son,",
+          "s": 1000,
+          "e": 1220
+        },
+        {
+          "w": "puis",
+          "s": 1380,
+          "e": 1500
+        },
+        {
+          "w": "un",
+          "s": 1500,
+          "e": 1640
+        },
+        {
+          "w": "mot,",
+          "s": 1640,
+          "e": 1800
+        },
+        {
+          "w": "puis",
+          "s": 1980,
+          "e": 2120
+        },
+        {
+          "w": "une",
+          "s": 2120,
+          "e": 2280
+        },
+        {
+          "w": "histoire.",
+          "s": 2280,
+          "e": 2620
+        },
+        {
+          "w": "Mot",
+          "s": 3200,
+          "e": 3400
+        },
+        {
+          "w": "magique…",
+          "s": 3400,
+          "e": 3880
+        }
+      ]
+    }
+  ]
+}

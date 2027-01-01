@@ -1,0 +1,2174 @@
+{
+  "bookId": "gs_chloe_star",
+  "language": "en",
+  "title": "The Secret of the Star",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "chloe_star/en/audio/p01.mp3",
+      "durationMs": 15020,
+      "matchRatio": 1.0,
+      "text": "Chloe loves space. Every evening she watches the stars from her window. Tonight a trail of light crosses the sky: a shooting star! “I must find it!” she exclaims with enthusiasm.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Chloe",
+          "s": 100,
+          "e": 550
+        },
+        {
+          "w": "loves",
+          "s": 565,
+          "e": 971
+        },
+        {
+          "w": "space.",
+          "s": 986,
+          "e": 1625
+        },
+        {
+          "w": "Every",
+          "s": 2055,
+          "e": 2505
+        },
+        {
+          "w": "evening",
+          "s": 2520,
+          "e": 2970
+        },
+        {
+          "w": "she",
+          "s": 2986,
+          "e": 3204
+        },
+        {
+          "w": "watches",
+          "s": 3218,
+          "e": 3712
+        },
+        {
+          "w": "the",
+          "s": 3727,
+          "e": 3843
+        },
+        {
+          "w": "stars",
+          "s": 3858,
+          "e": 4497
+        },
+        {
+          "w": "from",
+          "s": 4512,
+          "e": 4700
+        },
+        {
+          "w": "her",
+          "s": 4715,
+          "e": 4889
+        },
+        {
+          "w": "window.",
+          "s": 4904,
+          "e": 5456
+        },
+        {
+          "w": "Tonight",
+          "s": 5878,
+          "e": 6415
+        },
+        {
+          "w": "a",
+          "s": 6430,
+          "e": 6502
+        },
+        {
+          "w": "trail",
+          "s": 6518,
+          "e": 6954
+        },
+        {
+          "w": "of",
+          "s": 6968,
+          "e": 7069
+        },
+        {
+          "w": "light",
+          "s": 7084,
+          "e": 7447
+        },
+        {
+          "w": "crosses",
+          "s": 7462,
+          "e": 8028
+        },
+        {
+          "w": "the",
+          "s": 8044,
+          "e": 8145
+        },
+        {
+          "w": "sky:",
+          "s": 8160,
+          "e": 8726
+        },
+        {
+          "w": "a",
+          "s": 9076,
+          "e": 9136
+        },
+        {
+          "w": "shooting",
+          "s": 9148,
+          "e": 9613
+        },
+        {
+          "w": "star!",
+          "s": 9628,
+          "e": 10209
+        },
+        {
+          "w": "“I",
+          "s": 10631,
+          "e": 10921
+        },
+        {
+          "w": "must",
+          "s": 10936,
+          "e": 11270
+        },
+        {
+          "w": "find",
+          "s": 11285,
+          "e": 11575
+        },
+        {
+          "w": "it!”",
+          "s": 11590,
+          "e": 11851
+        },
+        {
+          "w": "she",
+          "s": 12273,
+          "e": 12578
+        },
+        {
+          "w": "exclaims",
+          "s": 12593,
+          "e": 13334
+        },
+        {
+          "w": "with",
+          "s": 13349,
+          "e": 13494
+        },
+        {
+          "w": "enthusiasm.",
+          "s": 13509,
+          "e": 14540
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "chloe_star/en/audio/p02.mp3",
+      "durationMs": 15438,
+      "matchRatio": 1.0,
+      "text": "The next day Chloe finds a blue stone that shines in the garden. It is a secret of the universe! She runs to her room to prepare her journey to the stars. Her cat Liquorice meows: he wants to come too.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 274
+        },
+        {
+          "w": "next",
+          "s": 288,
+          "e": 651
+        },
+        {
+          "w": "day",
+          "s": 666,
+          "e": 898
+        },
+        {
+          "w": "Chloe",
+          "s": 913,
+          "e": 1421
+        },
+        {
+          "w": "finds",
+          "s": 1437,
+          "e": 1785
+        },
+        {
+          "w": "a",
+          "s": 1800,
+          "e": 1887
+        },
+        {
+          "w": "blue",
+          "s": 1902,
+          "e": 2192
+        },
+        {
+          "w": "stone",
+          "s": 2207,
+          "e": 2628
+        },
+        {
+          "w": "that",
+          "s": 2643,
+          "e": 2875
+        },
+        {
+          "w": "shines",
+          "s": 2890,
+          "e": 3413
+        },
+        {
+          "w": "in",
+          "s": 3428,
+          "e": 3500
+        },
+        {
+          "w": "the",
+          "s": 3515,
+          "e": 3602
+        },
+        {
+          "w": "garden.",
+          "s": 3617,
+          "e": 4183
+        },
+        {
+          "w": "It",
+          "s": 4613,
+          "e": 4801
+        },
+        {
+          "w": "is",
+          "s": 4817,
+          "e": 4904
+        },
+        {
+          "w": "a",
+          "s": 4919,
+          "e": 5006
+        },
+        {
+          "w": "secret",
+          "s": 5020,
+          "e": 5630
+        },
+        {
+          "w": "of",
+          "s": 5645,
+          "e": 5746
+        },
+        {
+          "w": "the",
+          "s": 5762,
+          "e": 5834
+        },
+        {
+          "w": "universe!",
+          "s": 5849,
+          "e": 6633
+        },
+        {
+          "w": "She",
+          "s": 7055,
+          "e": 7432
+        },
+        {
+          "w": "runs",
+          "s": 7448,
+          "e": 7840
+        },
+        {
+          "w": "to",
+          "s": 7855,
+          "e": 7942
+        },
+        {
+          "w": "her",
+          "s": 7956,
+          "e": 8115
+        },
+        {
+          "w": "room",
+          "s": 8131,
+          "e": 8465
+        },
+        {
+          "w": "to",
+          "s": 8480,
+          "e": 8625
+        },
+        {
+          "w": "prepare",
+          "s": 8640,
+          "e": 9206
+        },
+        {
+          "w": "her",
+          "s": 9221,
+          "e": 9424
+        },
+        {
+          "w": "journey",
+          "s": 9439,
+          "e": 9904
+        },
+        {
+          "w": "to",
+          "s": 9919,
+          "e": 10035
+        },
+        {
+          "w": "the",
+          "s": 10050,
+          "e": 10166
+        },
+        {
+          "w": "stars.",
+          "s": 10180,
+          "e": 10979
+        },
+        {
+          "w": "Her",
+          "s": 11401,
+          "e": 11691
+        },
+        {
+          "w": "cat",
+          "s": 11706,
+          "e": 12069
+        },
+        {
+          "w": "Liquorice",
+          "s": 12084,
+          "e": 12549
+        },
+        {
+          "w": "meows:",
+          "s": 12564,
+          "e": 13218
+        },
+        {
+          "w": "he",
+          "s": 13596,
+          "e": 13726
+        },
+        {
+          "w": "wants",
+          "s": 13741,
+          "e": 14002
+        },
+        {
+          "w": "to",
+          "s": 14018,
+          "e": 14119
+        },
+        {
+          "w": "come",
+          "s": 14134,
+          "e": 14424
+        },
+        {
+          "w": "too.",
+          "s": 14439,
+          "e": 14962
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "chloe_star/en/audio/p03.mp3",
+      "durationMs": 15830,
+      "matchRatio": 1.0,
+      "text": "Chloe puts on her astronaut helmet made from a colander. “Ready, Liquorice?” The cat meows bravely. They climb into their cushion rocket. Countdown: 5, 4, 3, 2, 1… Liftoff!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Chloe",
+          "s": 100,
+          "e": 550
+        },
+        {
+          "w": "puts",
+          "s": 565,
+          "e": 899
+        },
+        {
+          "w": "on",
+          "s": 913,
+          "e": 1043
+        },
+        {
+          "w": "her",
+          "s": 1059,
+          "e": 1247
+        },
+        {
+          "w": "astronaut",
+          "s": 1262,
+          "e": 1872
+        },
+        {
+          "w": "helmet",
+          "s": 1887,
+          "e": 2366
+        },
+        {
+          "w": "made",
+          "s": 2381,
+          "e": 2729
+        },
+        {
+          "w": "from",
+          "s": 2745,
+          "e": 2948
+        },
+        {
+          "w": "a",
+          "s": 2963,
+          "e": 3023
+        },
+        {
+          "w": "colander.",
+          "s": 3036,
+          "e": 3704
+        },
+        {
+          "w": "“Ready,",
+          "s": 4134,
+          "e": 4511
+        },
+        {
+          "w": "Liquorice?”",
+          "s": 4541,
+          "e": 5224
+        },
+        {
+          "w": "The",
+          "s": 5645,
+          "e": 5819
+        },
+        {
+          "w": "cat",
+          "s": 5834,
+          "e": 6153
+        },
+        {
+          "w": "meows",
+          "s": 6169,
+          "e": 6561
+        },
+        {
+          "w": "bravely.",
+          "s": 6576,
+          "e": 7288
+        },
+        {
+          "w": "They",
+          "s": 7709,
+          "e": 7956
+        },
+        {
+          "w": "climb",
+          "s": 7971,
+          "e": 8363
+        },
+        {
+          "w": "into",
+          "s": 8378,
+          "e": 8581
+        },
+        {
+          "w": "their",
+          "s": 8596,
+          "e": 8770
+        },
+        {
+          "w": "cushion",
+          "s": 8785,
+          "e": 9162
+        },
+        {
+          "w": "rocket.",
+          "s": 9177,
+          "e": 9743
+        },
+        {
+          "w": "Countdown:",
+          "s": 10166,
+          "e": 10950
+        },
+        {
+          "w": "5,",
+          "s": 11343,
+          "e": 11982
+        },
+        {
+          "w": "4,",
+          "s": 12070,
+          "e": 12593
+        },
+        {
+          "w": "3,",
+          "s": 12709,
+          "e": 13203
+        },
+        {
+          "w": "2,",
+          "s": 13247,
+          "e": 13624
+        },
+        {
+          "w": "1…",
+          "s": 13654,
+          "e": 14060
+        },
+        {
+          "w": "Liftoff!",
+          "s": 14497,
+          "e": 15354
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "chloe_star/en/audio/p04.mp3",
+      "durationMs": 14733,
+      "matchRatio": 1.0,
+      "text": "In their imagination the bedroom flies away. The sky becomes black and deep, full of bright points. It is magnificent! They float as if in a bath of stardust. Chloe holds her breath.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 347
+        },
+        {
+          "w": "their",
+          "s": 361,
+          "e": 549
+        },
+        {
+          "w": "imagination",
+          "s": 565,
+          "e": 1538
+        },
+        {
+          "w": "the",
+          "s": 1553,
+          "e": 1669
+        },
+        {
+          "w": "bedroom",
+          "s": 1684,
+          "e": 2207
+        },
+        {
+          "w": "flies",
+          "s": 2222,
+          "e": 2672
+        },
+        {
+          "w": "away.",
+          "s": 2687,
+          "e": 3210
+        },
+        {
+          "w": "The",
+          "s": 3640,
+          "e": 3828
+        },
+        {
+          "w": "sky",
+          "s": 3843,
+          "e": 4220
+        },
+        {
+          "w": "becomes",
+          "s": 4236,
+          "e": 4846
+        },
+        {
+          "w": "black",
+          "s": 4861,
+          "e": 5282
+        },
+        {
+          "w": "and",
+          "s": 5311,
+          "e": 5427
+        },
+        {
+          "w": "deep,",
+          "s": 5442,
+          "e": 5863
+        },
+        {
+          "w": "full",
+          "s": 5980,
+          "e": 6154
+        },
+        {
+          "w": "of",
+          "s": 6169,
+          "e": 6328
+        },
+        {
+          "w": "bright",
+          "s": 6343,
+          "e": 6648
+        },
+        {
+          "w": "points.",
+          "s": 6663,
+          "e": 7317
+        },
+        {
+          "w": "It",
+          "s": 7738,
+          "e": 7941
+        },
+        {
+          "w": "is",
+          "s": 7956,
+          "e": 8086
+        },
+        {
+          "w": "magnificent!",
+          "s": 8102,
+          "e": 9061
+        },
+        {
+          "w": "They",
+          "s": 9483,
+          "e": 9759
+        },
+        {
+          "w": "float",
+          "s": 9773,
+          "e": 10238
+        },
+        {
+          "w": "as",
+          "s": 10355,
+          "e": 10573
+        },
+        {
+          "w": "if",
+          "s": 10587,
+          "e": 10703
+        },
+        {
+          "w": "in",
+          "s": 10718,
+          "e": 10819
+        },
+        {
+          "w": "a",
+          "s": 10834,
+          "e": 10906
+        },
+        {
+          "w": "bath",
+          "s": 10922,
+          "e": 11285
+        },
+        {
+          "w": "of",
+          "s": 11300,
+          "e": 11401
+        },
+        {
+          "w": "stardust.",
+          "s": 11416,
+          "e": 12200
+        },
+        {
+          "w": "Chloe",
+          "s": 12622,
+          "e": 13130
+        },
+        {
+          "w": "holds",
+          "s": 13145,
+          "e": 13493
+        },
+        {
+          "w": "her",
+          "s": 13509,
+          "e": 13683
+        },
+        {
+          "w": "breath.",
+          "s": 13698,
+          "e": 14250
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "chloe_star/en/audio/p05.mp3",
+      "durationMs": 16039,
+      "matchRatio": 1.0,
+      "text": "They fly over the Moon, a grey ball with big craters. Chloe feels very light. She imagines she can jump very high on the lunar ground, like a little space kangaroo. Liquorice meows in admiration.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "They",
+          "s": 100,
+          "e": 376
+        },
+        {
+          "w": "fly",
+          "s": 390,
+          "e": 738
+        },
+        {
+          "w": "over",
+          "s": 754,
+          "e": 1001
+        },
+        {
+          "w": "the",
+          "s": 1015,
+          "e": 1116
+        },
+        {
+          "w": "Moon,",
+          "s": 1131,
+          "e": 1537
+        },
+        {
+          "w": "a",
+          "s": 1916,
+          "e": 1976
+        },
+        {
+          "w": "grey",
+          "s": 1989,
+          "e": 2279
+        },
+        {
+          "w": "ball",
+          "s": 2294,
+          "e": 2642
+        },
+        {
+          "w": "with",
+          "s": 2658,
+          "e": 2846
+        },
+        {
+          "w": "big",
+          "s": 2861,
+          "e": 3151
+        },
+        {
+          "w": "craters.",
+          "s": 3166,
+          "e": 3950
+        },
+        {
+          "w": "Chloe",
+          "s": 4381,
+          "e": 4889
+        },
+        {
+          "w": "feels",
+          "s": 4904,
+          "e": 5369
+        },
+        {
+          "w": "very",
+          "s": 5384,
+          "e": 5732
+        },
+        {
+          "w": "light.",
+          "s": 5747,
+          "e": 6226
+        },
+        {
+          "w": "She",
+          "s": 6648,
+          "e": 6924
+        },
+        {
+          "w": "imagines",
+          "s": 6939,
+          "e": 7636
+        },
+        {
+          "w": "she",
+          "s": 7651,
+          "e": 7883
+        },
+        {
+          "w": "can",
+          "s": 7898,
+          "e": 8130
+        },
+        {
+          "w": "jump",
+          "s": 8145,
+          "e": 8435
+        },
+        {
+          "w": "very",
+          "s": 8451,
+          "e": 8814
+        },
+        {
+          "w": "high",
+          "s": 8829,
+          "e": 9235
+        },
+        {
+          "w": "on",
+          "s": 9250,
+          "e": 9395
+        },
+        {
+          "w": "the",
+          "s": 9410,
+          "e": 9511
+        },
+        {
+          "w": "lunar",
+          "s": 9526,
+          "e": 9874
+        },
+        {
+          "w": "ground,",
+          "s": 9890,
+          "e": 10369
+        },
+        {
+          "w": "like",
+          "s": 10907,
+          "e": 11139
+        },
+        {
+          "w": "a",
+          "s": 11227,
+          "e": 11299
+        },
+        {
+          "w": "little",
+          "s": 11314,
+          "e": 11720
+        },
+        {
+          "w": "space",
+          "s": 11736,
+          "e": 12201
+        },
+        {
+          "w": "kangaroo.",
+          "s": 12215,
+          "e": 12970
+        },
+        {
+          "w": "Liquorice",
+          "s": 13393,
+          "e": 14003
+        },
+        {
+          "w": "meows",
+          "s": 14018,
+          "e": 14468
+        },
+        {
+          "w": "in",
+          "s": 14483,
+          "e": 14613
+        },
+        {
+          "w": "admiration.",
+          "s": 14628,
+          "e": 15572
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "chloe_star/en/audio/p06.mp3",
+      "durationMs": 13558,
+      "matchRatio": 1.0,
+      "text": "An ice comet passes right beside them! It has a long dusty tail that shines. Chloe steers her ship carefully. “It looks like a giant ice-cream van!” the little girl laughs.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "An",
+          "s": 100,
+          "e": 419
+        },
+        {
+          "w": "ice",
+          "s": 434,
+          "e": 753
+        },
+        {
+          "w": "comet",
+          "s": 768,
+          "e": 1174
+        },
+        {
+          "w": "passes",
+          "s": 1190,
+          "e": 1727
+        },
+        {
+          "w": "right",
+          "s": 1742,
+          "e": 2018
+        },
+        {
+          "w": "beside",
+          "s": 2033,
+          "e": 2439
+        },
+        {
+          "w": "them!",
+          "s": 2454,
+          "e": 2788
+        },
+        {
+          "w": "It",
+          "s": 3218,
+          "e": 3406
+        },
+        {
+          "w": "has",
+          "s": 3422,
+          "e": 3581
+        },
+        {
+          "w": "a",
+          "s": 3596,
+          "e": 3683
+        },
+        {
+          "w": "long",
+          "s": 3698,
+          "e": 4192
+        },
+        {
+          "w": "dusty",
+          "s": 4206,
+          "e": 4627
+        },
+        {
+          "w": "tail",
+          "s": 4643,
+          "e": 4933
+        },
+        {
+          "w": "that",
+          "s": 4948,
+          "e": 5122
+        },
+        {
+          "w": "shines.",
+          "s": 5137,
+          "e": 5820
+        },
+        {
+          "w": "Chloe",
+          "s": 6241,
+          "e": 6749
+        },
+        {
+          "w": "steers",
+          "s": 6765,
+          "e": 7215
+        },
+        {
+          "w": "her",
+          "s": 7230,
+          "e": 7389
+        },
+        {
+          "w": "ship",
+          "s": 7404,
+          "e": 7752
+        },
+        {
+          "w": "carefully.",
+          "s": 7768,
+          "e": 8451
+        },
+        {
+          "w": "“It",
+          "s": 8872,
+          "e": 9104
+        },
+        {
+          "w": "looks",
+          "s": 9119,
+          "e": 9366
+        },
+        {
+          "w": "like",
+          "s": 9381,
+          "e": 9569
+        },
+        {
+          "w": "a",
+          "s": 9584,
+          "e": 9700
+        },
+        {
+          "w": "giant",
+          "s": 9715,
+          "e": 10165
+        },
+        {
+          "w": "ice-cream",
+          "s": 10180,
+          "e": 10674
+        },
+        {
+          "w": "van!”",
+          "s": 10689,
+          "e": 11125
+        },
+        {
+          "w": "the",
+          "s": 11547,
+          "e": 11765
+        },
+        {
+          "w": "little",
+          "s": 11779,
+          "e": 12142
+        },
+        {
+          "w": "girl",
+          "s": 12157,
+          "e": 12447
+        },
+        {
+          "w": "laughs.",
+          "s": 12462,
+          "e": 13087
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "chloe_star/en/audio/p07.mp3",
+      "durationMs": 15830,
+      "matchRatio": 1.0,
+      "text": "They arrive near Mars, the red planet that looks like a big desert. Chloe looks for traces of mystery. The landscape is calm and impressive under the light of distant stars. Everything seems silent.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "They",
+          "s": 100,
+          "e": 332
+        },
+        {
+          "w": "arrive",
+          "s": 347,
+          "e": 812
+        },
+        {
+          "w": "near",
+          "s": 826,
+          "e": 1044
+        },
+        {
+          "w": "Mars,",
+          "s": 1059,
+          "e": 1582
+        },
+        {
+          "w": "the",
+          "s": 1815,
+          "e": 1945
+        },
+        {
+          "w": "red",
+          "s": 1960,
+          "e": 2236
+        },
+        {
+          "w": "planet",
+          "s": 2251,
+          "e": 2745
+        },
+        {
+          "w": "that",
+          "s": 2759,
+          "e": 2977
+        },
+        {
+          "w": "looks",
+          "s": 2992,
+          "e": 3253
+        },
+        {
+          "w": "like",
+          "s": 3268,
+          "e": 3456
+        },
+        {
+          "w": "a",
+          "s": 3472,
+          "e": 3559
+        },
+        {
+          "w": "big",
+          "s": 3573,
+          "e": 3892
+        },
+        {
+          "w": "desert.",
+          "s": 3908,
+          "e": 4518
+        },
+        {
+          "w": "Chloe",
+          "s": 4948,
+          "e": 5427
+        },
+        {
+          "w": "looks",
+          "s": 5442,
+          "e": 5761
+        },
+        {
+          "w": "for",
+          "s": 5776,
+          "e": 5950
+        },
+        {
+          "w": "traces",
+          "s": 5965,
+          "e": 6502
+        },
+        {
+          "w": "of",
+          "s": 6518,
+          "e": 6619
+        },
+        {
+          "w": "mystery.",
+          "s": 6634,
+          "e": 7360
+        },
+        {
+          "w": "The",
+          "s": 7782,
+          "e": 7985
+        },
+        {
+          "w": "landscape",
+          "s": 8000,
+          "e": 8697
+        },
+        {
+          "w": "is",
+          "s": 8741,
+          "e": 8959
+        },
+        {
+          "w": "calm",
+          "s": 8974,
+          "e": 9526
+        },
+        {
+          "w": "and",
+          "s": 9802,
+          "e": 9947
+        },
+        {
+          "w": "impressive",
+          "s": 9962,
+          "e": 10688
+        },
+        {
+          "w": "under",
+          "s": 10805,
+          "e": 11081
+        },
+        {
+          "w": "the",
+          "s": 11096,
+          "e": 11241
+        },
+        {
+          "w": "light",
+          "s": 11256,
+          "e": 11735
+        },
+        {
+          "w": "of",
+          "s": 11765,
+          "e": 11924
+        },
+        {
+          "w": "distant",
+          "s": 11939,
+          "e": 12389
+        },
+        {
+          "w": "stars.",
+          "s": 12404,
+          "e": 13130
+        },
+        {
+          "w": "Everything",
+          "s": 13552,
+          "e": 14235
+        },
+        {
+          "w": "seems",
+          "s": 14250,
+          "e": 14642
+        },
+        {
+          "w": "silent.",
+          "s": 14657,
+          "e": 15354
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "chloe_star/en/audio/p08.mp3",
+      "durationMs": 14341,
+      "matchRatio": 1.0,
+      "text": "“Look — Saturn’s rings!” Chloe cries. Millions of pebbles and ice turn around the planet. Chloe imagines sliding on them like a slide. What a wild and wonderful idea!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "“Look",
+          "s": 100,
+          "e": 536
+        },
+        {
+          "w": "—",
+          "s": 536,
+          "e": 710
+        },
+        {
+          "w": "Saturn’s",
+          "s": 710,
+          "e": 1291
+        },
+        {
+          "w": "rings!”",
+          "s": 1306,
+          "e": 1843
+        },
+        {
+          "w": "Chloe",
+          "s": 2273,
+          "e": 2723
+        },
+        {
+          "w": "cries.",
+          "s": 2738,
+          "e": 3435
+        },
+        {
+          "w": "Millions",
+          "s": 3858,
+          "e": 4483
+        },
+        {
+          "w": "of",
+          "s": 4497,
+          "e": 4598
+        },
+        {
+          "w": "pebbles",
+          "s": 4613,
+          "e": 5150
+        },
+        {
+          "w": "and",
+          "s": 5326,
+          "e": 5587
+        },
+        {
+          "w": "ice",
+          "s": 5631,
+          "e": 5936
+        },
+        {
+          "w": "turn",
+          "s": 5951,
+          "e": 6241
+        },
+        {
+          "w": "around",
+          "s": 6256,
+          "e": 6575
+        },
+        {
+          "w": "the",
+          "s": 6590,
+          "e": 6677
+        },
+        {
+          "w": "planet.",
+          "s": 6692,
+          "e": 7360
+        },
+        {
+          "w": "Chloe",
+          "s": 7782,
+          "e": 8247
+        },
+        {
+          "w": "imagines",
+          "s": 8262,
+          "e": 8974
+        },
+        {
+          "w": "sliding",
+          "s": 8988,
+          "e": 9554
+        },
+        {
+          "w": "on",
+          "s": 9570,
+          "e": 9700
+        },
+        {
+          "w": "them",
+          "s": 9715,
+          "e": 9947
+        },
+        {
+          "w": "like",
+          "s": 9962,
+          "e": 10150
+        },
+        {
+          "w": "a",
+          "s": 10166,
+          "e": 10238
+        },
+        {
+          "w": "slide.",
+          "s": 10253,
+          "e": 10936
+        },
+        {
+          "w": "What",
+          "s": 11358,
+          "e": 11605
+        },
+        {
+          "w": "a",
+          "s": 11619,
+          "e": 11720
+        },
+        {
+          "w": "wild",
+          "s": 11736,
+          "e": 12390
+        },
+        {
+          "w": "and",
+          "s": 12419,
+          "e": 12680
+        },
+        {
+          "w": "wonderful",
+          "s": 12724,
+          "e": 13261
+        },
+        {
+          "w": "idea!",
+          "s": 13276,
+          "e": 13857
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "chloe_star/en/audio/p09.mp3",
+      "durationMs": 13793,
+      "matchRatio": 1.0,
+      "text": "Earth looks so small from so high. It looks like a magnificent blue jewel on black velvet. It is time to go home with all these beautiful memories in her head. Liquorice is already purring.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Earth",
+          "s": 100,
+          "e": 506
+        },
+        {
+          "w": "looks",
+          "s": 521,
+          "e": 884
+        },
+        {
+          "w": "so",
+          "s": 899,
+          "e": 1160
+        },
+        {
+          "w": "small",
+          "s": 1175,
+          "e": 1625
+        },
+        {
+          "w": "from",
+          "s": 1640,
+          "e": 1887
+        },
+        {
+          "w": "so",
+          "s": 1902,
+          "e": 2250
+        },
+        {
+          "w": "high.",
+          "s": 2265,
+          "e": 2715
+        },
+        {
+          "w": "It",
+          "s": 3145,
+          "e": 3363
+        },
+        {
+          "w": "looks",
+          "s": 3378,
+          "e": 3625
+        },
+        {
+          "w": "like",
+          "s": 3640,
+          "e": 3843
+        },
+        {
+          "w": "a",
+          "s": 3872,
+          "e": 3932
+        },
+        {
+          "w": "magnificent",
+          "s": 3930,
+          "e": 4758
+        },
+        {
+          "w": "blue",
+          "s": 4773,
+          "e": 5034
+        },
+        {
+          "w": "jewel",
+          "s": 5050,
+          "e": 5456
+        },
+        {
+          "w": "on",
+          "s": 5471,
+          "e": 5659
+        },
+        {
+          "w": "black",
+          "s": 5675,
+          "e": 5994
+        },
+        {
+          "w": "velvet.",
+          "s": 6009,
+          "e": 6590
+        },
+        {
+          "w": "It",
+          "s": 7012,
+          "e": 7200
+        },
+        {
+          "w": "is",
+          "s": 7215,
+          "e": 7345
+        },
+        {
+          "w": "time",
+          "s": 7361,
+          "e": 7666
+        },
+        {
+          "w": "to",
+          "s": 7680,
+          "e": 7767
+        },
+        {
+          "w": "go",
+          "s": 7782,
+          "e": 7956
+        },
+        {
+          "w": "home",
+          "s": 7971,
+          "e": 8305
+        },
+        {
+          "w": "with",
+          "s": 8320,
+          "e": 8479
+        },
+        {
+          "w": "all",
+          "s": 8567,
+          "e": 8770
+        },
+        {
+          "w": "these",
+          "s": 8785,
+          "e": 9061
+        },
+        {
+          "w": "beautiful",
+          "s": 9090,
+          "e": 9715
+        },
+        {
+          "w": "memories",
+          "s": 9730,
+          "e": 10195
+        },
+        {
+          "w": "in",
+          "s": 10209,
+          "e": 10296
+        },
+        {
+          "w": "her",
+          "s": 10311,
+          "e": 10456
+        },
+        {
+          "w": "head.",
+          "s": 10471,
+          "e": 10834
+        },
+        {
+          "w": "Liquorice",
+          "s": 11256,
+          "e": 11939
+        },
+        {
+          "w": "is",
+          "s": 12026,
+          "e": 12214
+        },
+        {
+          "w": "already",
+          "s": 12230,
+          "e": 12695
+        },
+        {
+          "w": "purring.",
+          "s": 12709,
+          "e": 13319
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "chloe_star/en/audio/p10.mp3",
+      "durationMs": 17058,
+      "matchRatio": 1.0,
+      "text": "Chloe takes off her colander. She looks at her magic stone on the bedside table. The universe is so vast and full of secrets. She draws everything she saw in her big astronomer’s notebook. Each page is a planet.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Chloe",
+          "s": 100,
+          "e": 565
+        },
+        {
+          "w": "takes",
+          "s": 579,
+          "e": 942
+        },
+        {
+          "w": "off",
+          "s": 957,
+          "e": 1145
+        },
+        {
+          "w": "her",
+          "s": 1161,
+          "e": 1320
+        },
+        {
+          "w": "colander.",
+          "s": 1335,
+          "e": 2003
+        },
+        {
+          "w": "She",
+          "s": 2433,
+          "e": 2767
+        },
+        {
+          "w": "looks",
+          "s": 2782,
+          "e": 3087
+        },
+        {
+          "w": "at",
+          "s": 3102,
+          "e": 3189
+        },
+        {
+          "w": "her",
+          "s": 3204,
+          "e": 3349
+        },
+        {
+          "w": "magic",
+          "s": 3363,
+          "e": 3813
+        },
+        {
+          "w": "stone",
+          "s": 3829,
+          "e": 4206
+        },
+        {
+          "w": "on",
+          "s": 4221,
+          "e": 4351
+        },
+        {
+          "w": "the",
+          "s": 4366,
+          "e": 4467
+        },
+        {
+          "w": "bedside",
+          "s": 4483,
+          "e": 4991
+        },
+        {
+          "w": "table.",
+          "s": 5006,
+          "e": 5529
+        },
+        {
+          "w": "The",
+          "s": 5951,
+          "e": 6096
+        },
+        {
+          "w": "universe",
+          "s": 6111,
+          "e": 6750
+        },
+        {
+          "w": "is",
+          "s": 6808,
+          "e": 7026
+        },
+        {
+          "w": "so",
+          "s": 7041,
+          "e": 7506
+        },
+        {
+          "w": "vast",
+          "s": 7520,
+          "e": 8232
+        },
+        {
+          "w": "and",
+          "s": 8320,
+          "e": 8538
+        },
+        {
+          "w": "full",
+          "s": 8552,
+          "e": 8915
+        },
+        {
+          "w": "of",
+          "s": 8930,
+          "e": 9060
+        },
+        {
+          "w": "secrets.",
+          "s": 9076,
+          "e": 9831
+        },
+        {
+          "w": "She",
+          "s": 10253,
+          "e": 10572
+        },
+        {
+          "w": "draws",
+          "s": 10587,
+          "e": 10979
+        },
+        {
+          "w": "everything",
+          "s": 11052,
+          "e": 11604
+        },
+        {
+          "w": "she",
+          "s": 11619,
+          "e": 11822
+        },
+        {
+          "w": "saw",
+          "s": 11837,
+          "e": 12200
+        },
+        {
+          "w": "in",
+          "s": 12215,
+          "e": 12316
+        },
+        {
+          "w": "her",
+          "s": 12331,
+          "e": 12490
+        },
+        {
+          "w": "big",
+          "s": 12506,
+          "e": 12796
+        },
+        {
+          "w": "astronomer’s",
+          "s": 12811,
+          "e": 13508
+        },
+        {
+          "w": "notebook.",
+          "s": 13523,
+          "e": 14220
+        },
+        {
+          "w": "Each",
+          "s": 14643,
+          "e": 15035
+        },
+        {
+          "w": "page",
+          "s": 15050,
+          "e": 15602
+        },
+        {
+          "w": "is",
+          "s": 15660,
+          "e": 15761
+        },
+        {
+          "w": "a",
+          "s": 15776,
+          "e": 15863
+        },
+        {
+          "w": "planet.",
+          "s": 15878,
+          "e": 16590
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "chloe_star/en/audio/p11.mp3",
+      "durationMs": 15020,
+      "matchRatio": 1.0,
+      "text": "Mum says good night. “Did you take lovely journeys?” Chloe smiles. “I saw the whole universe, Mum.” She puts away her notebook, sets the blue stone near the pillow and pulls the duvet to her chin.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mum",
+          "s": 100,
+          "e": 521
+        },
+        {
+          "w": "says",
+          "s": 536,
+          "e": 826
+        },
+        {
+          "w": "good",
+          "s": 841,
+          "e": 1029
+        },
+        {
+          "w": "night.",
+          "s": 1044,
+          "e": 1450
+        },
+        {
+          "w": "“Did",
+          "s": 1881,
+          "e": 2128
+        },
+        {
+          "w": "you",
+          "s": 2143,
+          "e": 2230
+        },
+        {
+          "w": "take",
+          "s": 2244,
+          "e": 2505
+        },
+        {
+          "w": "lovely",
+          "s": 2520,
+          "e": 2941
+        },
+        {
+          "w": "journeys?”",
+          "s": 2956,
+          "e": 3595
+        },
+        {
+          "w": "Chloe",
+          "s": 4018,
+          "e": 4526
+        },
+        {
+          "w": "smiles.",
+          "s": 4541,
+          "e": 5369
+        },
+        {
+          "w": "“I",
+          "s": 5791,
+          "e": 6038
+        },
+        {
+          "w": "saw",
+          "s": 6052,
+          "e": 6313
+        },
+        {
+          "w": "the",
+          "s": 6329,
+          "e": 6430
+        },
+        {
+          "w": "whole",
+          "s": 6445,
+          "e": 6706
+        },
+        {
+          "w": "universe,",
+          "s": 6721,
+          "e": 7316
+        },
+        {
+          "w": "Mum.”",
+          "s": 7346,
+          "e": 7854
+        },
+        {
+          "w": "She",
+          "s": 8276,
+          "e": 8595
+        },
+        {
+          "w": "puts",
+          "s": 8611,
+          "e": 8872
+        },
+        {
+          "w": "away",
+          "s": 8887,
+          "e": 9119
+        },
+        {
+          "w": "her",
+          "s": 9134,
+          "e": 9293
+        },
+        {
+          "w": "notebook,",
+          "s": 9308,
+          "e": 9918
+        },
+        {
+          "w": "sets",
+          "s": 10297,
+          "e": 10602
+        },
+        {
+          "w": "the",
+          "s": 10616,
+          "e": 10732
+        },
+        {
+          "w": "blue",
+          "s": 10747,
+          "e": 11023
+        },
+        {
+          "w": "stone",
+          "s": 11038,
+          "e": 11444
+        },
+        {
+          "w": "near",
+          "s": 11459,
+          "e": 11677
+        },
+        {
+          "w": "the",
+          "s": 11692,
+          "e": 11793
+        },
+        {
+          "w": "pillow",
+          "s": 11808,
+          "e": 12374
+        },
+        {
+          "w": "and",
+          "s": 12390,
+          "e": 12651
+        },
+        {
+          "w": "pulls",
+          "s": 12680,
+          "e": 13101
+        },
+        {
+          "w": "the",
+          "s": 13116,
+          "e": 13246
+        },
+        {
+          "w": "duvet",
+          "s": 13262,
+          "e": 13712
+        },
+        {
+          "w": "to",
+          "s": 13727,
+          "e": 13857
+        },
+        {
+          "w": "her",
+          "s": 13872,
+          "e": 14017
+        },
+        {
+          "w": "chin.",
+          "s": 14032,
+          "e": 14540
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "chloe_star/en/audio/p12.mp3",
+      "durationMs": 16065,
+      "matchRatio": 1.0,
+      "text": "Chloe falls asleep with her little blue pebble in her hand. She knows the universe is a great playground. Tomorrow she will watch the stars again with Liquorice. Sleep well, Chloe. The space dreams continue softly.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Chloe",
+          "s": 100,
+          "e": 550
+        },
+        {
+          "w": "falls",
+          "s": 565,
+          "e": 913
+        },
+        {
+          "w": "asleep",
+          "s": 928,
+          "e": 1407
+        },
+        {
+          "w": "with",
+          "s": 1422,
+          "e": 1552
+        },
+        {
+          "w": "her",
+          "s": 1568,
+          "e": 1742
+        },
+        {
+          "w": "little",
+          "s": 1756,
+          "e": 2104
+        },
+        {
+          "w": "blue",
+          "s": 2120,
+          "e": 2352
+        },
+        {
+          "w": "pebble",
+          "s": 2367,
+          "e": 2744
+        },
+        {
+          "w": "in",
+          "s": 2759,
+          "e": 2860
+        },
+        {
+          "w": "her",
+          "s": 2876,
+          "e": 3006
+        },
+        {
+          "w": "hand.",
+          "s": 3021,
+          "e": 3602
+        },
+        {
+          "w": "She",
+          "s": 4032,
+          "e": 4337
+        },
+        {
+          "w": "knows",
+          "s": 4352,
+          "e": 4613
+        },
+        {
+          "w": "the",
+          "s": 4628,
+          "e": 4715
+        },
+        {
+          "w": "universe",
+          "s": 4730,
+          "e": 5384
+        },
+        {
+          "w": "is",
+          "s": 5515,
+          "e": 5631
+        },
+        {
+          "w": "a",
+          "s": 5645,
+          "e": 5717
+        },
+        {
+          "w": "great",
+          "s": 5733,
+          "e": 6139
+        },
+        {
+          "w": "playground.",
+          "s": 6154,
+          "e": 6967
+        },
+        {
+          "w": "Tomorrow",
+          "s": 7390,
+          "e": 8073
+        },
+        {
+          "w": "she",
+          "s": 8087,
+          "e": 8290
+        },
+        {
+          "w": "will",
+          "s": 8305,
+          "e": 8493
+        },
+        {
+          "w": "watch",
+          "s": 8509,
+          "e": 8872
+        },
+        {
+          "w": "the",
+          "s": 8887,
+          "e": 9003
+        },
+        {
+          "w": "stars",
+          "s": 9018,
+          "e": 9541
+        },
+        {
+          "w": "again",
+          "s": 9555,
+          "e": 9932
+        },
+        {
+          "w": "with",
+          "s": 9948,
+          "e": 10122
+        },
+        {
+          "w": "Liquorice.",
+          "s": 10137,
+          "e": 10921
+        },
+        {
+          "w": "Sleep",
+          "s": 11343,
+          "e": 11822
+        },
+        {
+          "w": "well,",
+          "s": 11837,
+          "e": 12098
+        },
+        {
+          "w": "Chloe.",
+          "s": 12157,
+          "e": 12723
+        },
+        {
+          "w": "The",
+          "s": 13145,
+          "e": 13333
+        },
+        {
+          "w": "space",
+          "s": 13349,
+          "e": 13843
+        },
+        {
+          "w": "dreams",
+          "s": 13858,
+          "e": 14264
+        },
+        {
+          "w": "continue",
+          "s": 14279,
+          "e": 14874
+        },
+        {
+          "w": "softly.",
+          "s": 14890,
+          "e": 15602
+        }
+      ]
+    }
+  ]
+}

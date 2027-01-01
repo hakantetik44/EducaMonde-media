@@ -1,0 +1,819 @@
+{
+  "bookId": "gs_voyage_sons",
+  "language": "tr",
+  "title": "Seslerin Yolculuğu",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "voyage_sons/tr/audio/p01.mp3",
+      "durationMs": 11416,
+      "matchRatio": 1.0,
+      "text": "Herkes Ses Trenine! Bugün kafiyeler ülkesine gidiyoruz. Tekerlekleri dikkatle dinle: tıkır tıkır, tıkır tıkır…",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Herkes",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "Ses",
+          "s": 631,
+          "e": 936
+        },
+        {
+          "w": "Trenine!",
+          "s": 936,
+          "e": 1546
+        },
+        {
+          "w": "Bugün",
+          "s": 2732,
+          "e": 3124
+        },
+        {
+          "w": "kafiyeler",
+          "s": 3125,
+          "e": 3779
+        },
+        {
+          "w": "ülkesine",
+          "s": 3779,
+          "e": 4374
+        },
+        {
+          "w": "gidiyoruz.",
+          "s": 4375,
+          "e": 5116
+        },
+        {
+          "w": "Tekerlekleri",
+          "s": 6497,
+          "e": 7267
+        },
+        {
+          "w": "dikkatle",
+          "s": 7267,
+          "e": 7819
+        },
+        {
+          "w": "dinle:",
+          "s": 7819,
+          "e": 8255
+        },
+        {
+          "w": "tıkır",
+          "s": 8415,
+          "e": 8807
+        },
+        {
+          "w": "tıkır,",
+          "s": 8808,
+          "e": 9200
+        },
+        {
+          "w": "tıkır",
+          "s": 9331,
+          "e": 9679
+        },
+        {
+          "w": "tıkır…",
+          "s": 9680,
+          "e": 10057
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "voyage_sons/tr/audio/p02.mp3",
+      "durationMs": 12434,
+      "matchRatio": 1.0,
+      "text": "Tren \"A\" istasyonunda durur. Burada her şey A sesiyle başlar. Bak: uçak, ağaç, arkadaş… A, A, A!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Tren",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "\"A\"",
+          "s": 515,
+          "e": 674
+        },
+        {
+          "w": "istasyonunda",
+          "s": 762,
+          "e": 1634
+        },
+        {
+          "w": "durur.",
+          "s": 1634,
+          "e": 2040
+        },
+        {
+          "w": "Burada",
+          "s": 3255,
+          "e": 3763
+        },
+        {
+          "w": "her",
+          "s": 3764,
+          "e": 4083
+        },
+        {
+          "w": "şey",
+          "s": 4084,
+          "e": 4345
+        },
+        {
+          "w": "A",
+          "s": 4360,
+          "e": 4548
+        },
+        {
+          "w": "sesiyle",
+          "s": 4593,
+          "e": 5116
+        },
+        {
+          "w": "başlar.",
+          "s": 5116,
+          "e": 5697
+        },
+        {
+          "w": "Bak:",
+          "s": 6962,
+          "e": 7281
+        },
+        {
+          "w": "uçak,",
+          "s": 7485,
+          "e": 7891
+        },
+        {
+          "w": "ağaç,",
+          "s": 8052,
+          "e": 8357
+        },
+        {
+          "w": "arkadaş…",
+          "s": 8517,
+          "e": 9214
+        },
+        {
+          "w": "A,",
+          "s": 10305,
+          "e": 10435
+        },
+        {
+          "w": "A,",
+          "s": 10654,
+          "e": 10842
+        },
+        {
+          "w": "A!",
+          "s": 11075,
+          "e": 11249
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "voyage_sons/tr/audio/p03.mp3",
+      "durationMs": 9744,
+      "matchRatio": 1.0,
+      "text": "İleride tren farklı düdükler çalar: \"Çuf çuf!\" Bu \"Ç\" sesidir. Bacada rüzgârı duyarız.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İleride",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "tren",
+          "s": 587,
+          "e": 993
+        },
+        {
+          "w": "farklı",
+          "s": 994,
+          "e": 1400
+        },
+        {
+          "w": "düdükler",
+          "s": 1401,
+          "e": 1996
+        },
+        {
+          "w": "çalar:",
+          "s": 1997,
+          "e": 2447
+        },
+        {
+          "w": "\"Çuf",
+          "s": 2651,
+          "e": 2927
+        },
+        {
+          "w": "çuf!\"",
+          "s": 2971,
+          "e": 3276
+        },
+        {
+          "w": "Bu",
+          "s": 4447,
+          "e": 4665
+        },
+        {
+          "w": "\"Ç\"",
+          "s": 4680,
+          "e": 4941
+        },
+        {
+          "w": "sesidir.",
+          "s": 4956,
+          "e": 5610
+        },
+        {
+          "w": "Bacada",
+          "s": 6802,
+          "e": 7339
+        },
+        {
+          "w": "rüzgârı",
+          "s": 7340,
+          "e": 7834
+        },
+        {
+          "w": "duyarız.",
+          "s": 7834,
+          "e": 8473
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "voyage_sons/tr/audio/p04.mp3",
+      "durationMs": 11442,
+      "matchRatio": 1.0,
+      "text": "Birdenbire tren benzer sesli kelimelerle karşılaşır. \"Balon\" \"salon\" ile kafiyelidir. İkisi de aynı şekilde biter.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Birdenbire",
+          "s": 108,
+          "e": 849
+        },
+        {
+          "w": "tren",
+          "s": 863,
+          "e": 1255
+        },
+        {
+          "w": "benzer",
+          "s": 1256,
+          "e": 1793
+        },
+        {
+          "w": "sesli",
+          "s": 1794,
+          "e": 2215
+        },
+        {
+          "w": "kelimelerle",
+          "s": 2215,
+          "e": 2927
+        },
+        {
+          "w": "karşılaşır.",
+          "s": 2927,
+          "e": 3799
+        },
+        {
+          "w": "\"Balon\"",
+          "s": 5029,
+          "e": 5450
+        },
+        {
+          "w": "\"salon\"",
+          "s": 5450,
+          "e": 5871
+        },
+        {
+          "w": "ile",
+          "s": 5886,
+          "e": 6060
+        },
+        {
+          "w": "kafiyelidir.",
+          "s": 6075,
+          "e": 6918
+        },
+        {
+          "w": "İkisi",
+          "s": 8110,
+          "e": 8531
+        },
+        {
+          "w": "de",
+          "s": 8531,
+          "e": 8719
+        },
+        {
+          "w": "aynı",
+          "s": 8735,
+          "e": 9098
+        },
+        {
+          "w": "şekilde",
+          "s": 9098,
+          "e": 9650
+        },
+        {
+          "w": "biter.",
+          "s": 9651,
+          "e": 10145
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "voyage_sons/tr/audio/p05.mp3",
+      "durationMs": 9326,
+      "matchRatio": 1.0,
+      "text": "Tren ünlüler tünelinden geçer: A, E, İ, O, U! Her ses karanlıkta inci gibi parlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Tren",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "ünlüler",
+          "s": 456,
+          "e": 921
+        },
+        {
+          "w": "tünelinden",
+          "s": 922,
+          "e": 1590
+        },
+        {
+          "w": "geçer:",
+          "s": 1590,
+          "e": 2069
+        },
+        {
+          "w": "A,",
+          "s": 2346,
+          "e": 2549
+        },
+        {
+          "w": "E,",
+          "s": 2797,
+          "e": 3015
+        },
+        {
+          "w": "İ,",
+          "s": 3291,
+          "e": 3436
+        },
+        {
+          "w": "O,",
+          "s": 3770,
+          "e": 3944
+        },
+        {
+          "w": "U!",
+          "s": 4119,
+          "e": 4307
+        },
+        {
+          "w": "Her",
+          "s": 5508,
+          "e": 5813
+        },
+        {
+          "w": "ses",
+          "s": 5828,
+          "e": 6133
+        },
+        {
+          "w": "karanlıkta",
+          "s": 6133,
+          "e": 6830
+        },
+        {
+          "w": "inci",
+          "s": 6831,
+          "e": 7194
+        },
+        {
+          "w": "gibi",
+          "s": 7194,
+          "e": 7455
+        },
+        {
+          "w": "parlar.",
+          "s": 7456,
+          "e": 8008
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "voyage_sons/tr/audio/p06.mp3",
+      "durationMs": 10971,
+      "matchRatio": 1.0,
+      "text": "İstasyon şefi bilge, yaşlı bir baykuştur. \"O\" sesini yuvarlak sesle söyler. Herkes onunla tekrarlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İstasyon",
+          "s": 108,
+          "e": 820
+        },
+        {
+          "w": "şefi",
+          "s": 820,
+          "e": 1154
+        },
+        {
+          "w": "bilge,",
+          "s": 1154,
+          "e": 1590
+        },
+        {
+          "w": "yaşlı",
+          "s": 1750,
+          "e": 2171
+        },
+        {
+          "w": "bir",
+          "s": 2172,
+          "e": 2288
+        },
+        {
+          "w": "baykuştur.",
+          "s": 2288,
+          "e": 3072
+        },
+        {
+          "w": "\"O\"",
+          "s": 4287,
+          "e": 4374
+        },
+        {
+          "w": "sesini",
+          "s": 4433,
+          "e": 4941
+        },
+        {
+          "w": "yuvarlak",
+          "s": 4941,
+          "e": 5522
+        },
+        {
+          "w": "sesle",
+          "s": 5537,
+          "e": 6002
+        },
+        {
+          "w": "söyler.",
+          "s": 6002,
+          "e": 6583
+        },
+        {
+          "w": "Herkes",
+          "s": 7805,
+          "e": 8386
+        },
+        {
+          "w": "onunla",
+          "s": 8415,
+          "e": 8851
+        },
+        {
+          "w": "tekrarlar.",
+          "s": 8851,
+          "e": 9664
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "voyage_sons/tr/audio/p07.mp3",
+      "durationMs": 8307,
+      "matchRatio": 1.0,
+      "text": "Çalgılar vadisinde trompet \"Tüt\" der, keman \"Vın vın\". Her şeyin kendi sesi vardır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çalgılar",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "vadisinde",
+          "s": 704,
+          "e": 1416
+        },
+        {
+          "w": "trompet",
+          "s": 1430,
+          "e": 1996
+        },
+        {
+          "w": "\"Tüt\"",
+          "s": 2012,
+          "e": 2259
+        },
+        {
+          "w": "der,",
+          "s": 2259,
+          "e": 2593
+        },
+        {
+          "w": "keman",
+          "s": 2768,
+          "e": 3218
+        },
+        {
+          "w": "\"Vın",
+          "s": 3218,
+          "e": 3421
+        },
+        {
+          "w": "vın\".",
+          "s": 3436,
+          "e": 3726
+        },
+        {
+          "w": "Her",
+          "s": 4956,
+          "e": 5261
+        },
+        {
+          "w": "şeyin",
+          "s": 5276,
+          "e": 5668
+        },
+        {
+          "w": "kendi",
+          "s": 5668,
+          "e": 6074
+        },
+        {
+          "w": "sesi",
+          "s": 6075,
+          "e": 6438
+        },
+        {
+          "w": "vardır.",
+          "s": 6438,
+          "e": 7019
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "voyage_sons/tr/audio/p08.mp3",
+      "durationMs": 7784,
+      "matchRatio": 1.0,
+      "text": "Yolculuk bitmek üzeredir. Minik tren kulübeye \"La la la…\" diye mırıldanarak döner.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yolculuk",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "bitmek",
+          "s": 704,
+          "e": 1125
+        },
+        {
+          "w": "üzeredir.",
+          "s": 1125,
+          "e": 1779
+        },
+        {
+          "w": "Minik",
+          "s": 2979,
+          "e": 3298
+        },
+        {
+          "w": "tren",
+          "s": 3313,
+          "e": 3676
+        },
+        {
+          "w": "kulübeye",
+          "s": 3677,
+          "e": 4200
+        },
+        {
+          "w": "\"La",
+          "s": 4200,
+          "e": 4359
+        },
+        {
+          "w": "la",
+          "s": 4360,
+          "e": 4519
+        },
+        {
+          "w": "la…\"",
+          "s": 4520,
+          "e": 4752
+        },
+        {
+          "w": "diye",
+          "s": 4941,
+          "e": 5304
+        },
+        {
+          "w": "mırıldanarak",
+          "s": 5305,
+          "e": 6017
+        },
+        {
+          "w": "döner.",
+          "s": 6046,
+          "e": 6496
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "voyage_sons/tr/audio/p09.mp3",
+      "durationMs": 8620,
+      "matchRatio": 1.0,
+      "text": "Sesler ayın altında uyur. Ama yarın seninle yeni bir müzik macerası için geri gelecekler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sesler",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "ayın",
+          "s": 704,
+          "e": 965
+        },
+        {
+          "w": "altında",
+          "s": 980,
+          "e": 1561
+        },
+        {
+          "w": "uyur.",
+          "s": 1561,
+          "e": 1982
+        },
+        {
+          "w": "Ama",
+          "s": 3212,
+          "e": 3459
+        },
+        {
+          "w": "yarın",
+          "s": 3459,
+          "e": 3807
+        },
+        {
+          "w": "seninle",
+          "s": 3808,
+          "e": 4374
+        },
+        {
+          "w": "yeni",
+          "s": 4389,
+          "e": 4679
+        },
+        {
+          "w": "bir",
+          "s": 4680,
+          "e": 4854
+        },
+        {
+          "w": "müzik",
+          "s": 4854,
+          "e": 5173
+        },
+        {
+          "w": "macerası",
+          "s": 5188,
+          "e": 5943
+        },
+        {
+          "w": "için",
+          "s": 5944,
+          "e": 6249
+        },
+        {
+          "w": "geri",
+          "s": 6250,
+          "e": 6497
+        },
+        {
+          "w": "gelecekler.",
+          "s": 6497,
+          "e": 7325
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "voyage_sons/tr/audio/p10.mp3",
+      "durationMs": 13009,
+      "matchRatio": 1.0,
+      "text": "İyi geceler, minik müzisyen! Seslerin sihri rüyanda parlar. En sevdiğin kelimeyi usulca söyle… Sihirli kelime…",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İyi",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "geceler,",
+          "s": 398,
+          "e": 1037
+        },
+        {
+          "w": "minik",
+          "s": 1183,
+          "e": 1546
+        },
+        {
+          "w": "müzisyen!",
+          "s": 1561,
+          "e": 2316
+        },
+        {
+          "w": "Seslerin",
+          "s": 3502,
+          "e": 4185
+        },
+        {
+          "w": "sihri",
+          "s": 4186,
+          "e": 4592
+        },
+        {
+          "w": "rüyanda",
+          "s": 4593,
+          "e": 5174
+        },
+        {
+          "w": "parlar.",
+          "s": 5174,
+          "e": 5740
+        },
+        {
+          "w": "En",
+          "s": 7020,
+          "e": 7194
+        },
+        {
+          "w": "sevdiğin",
+          "s": 7252,
+          "e": 7818
+        },
+        {
+          "w": "kelimeyi",
+          "s": 7819,
+          "e": 8327
+        },
+        {
+          "w": "usulca",
+          "s": 8328,
+          "e": 8851
+        },
+        {
+          "w": "söyle…",
+          "s": 8851,
+          "e": 9359
+        },
+        {
+          "w": "Sihirli",
+          "s": 10552,
+          "e": 11118
+        },
+        {
+          "w": "kelime…",
+          "s": 11119,
+          "e": 11671
+        }
+      ]
+    }
+  ]
+}

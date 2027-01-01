@@ -1,0 +1,2144 @@
+{
+  "bookId": "gs_sacha_ocean",
+  "language": "en",
+  "title": "Sacha’s Ocean Odyssey",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "sacha_ocean/en/audio/p01.mp3",
+      "durationMs": 12617,
+      "matchRatio": 1.0,
+      "text": "Sacha lives by the sea. Today he dives to explore the coral with his mask. The water is as clear as crystal. He cannot wait to see the wonders of the blue ocean.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sacha",
+          "s": 100,
+          "e": 681
+        },
+        {
+          "w": "lives",
+          "s": 695,
+          "e": 1058
+        },
+        {
+          "w": "by",
+          "s": 1073,
+          "e": 1232
+        },
+        {
+          "w": "the",
+          "s": 1248,
+          "e": 1349
+        },
+        {
+          "w": "sea.",
+          "s": 1364,
+          "e": 1829
+        },
+        {
+          "w": "Today",
+          "s": 2259,
+          "e": 2753
+        },
+        {
+          "w": "he",
+          "s": 2768,
+          "e": 2942
+        },
+        {
+          "w": "dives",
+          "s": 2956,
+          "e": 3406
+        },
+        {
+          "w": "to",
+          "s": 3422,
+          "e": 3538
+        },
+        {
+          "w": "explore",
+          "s": 3552,
+          "e": 4147
+        },
+        {
+          "w": "the",
+          "s": 4163,
+          "e": 4279
+        },
+        {
+          "w": "coral",
+          "s": 4294,
+          "e": 4788
+        },
+        {
+          "w": "with",
+          "s": 4802,
+          "e": 4932
+        },
+        {
+          "w": "his",
+          "s": 4948,
+          "e": 5107
+        },
+        {
+          "w": "mask.",
+          "s": 5122,
+          "e": 5805
+        },
+        {
+          "w": "The",
+          "s": 6227,
+          "e": 6445
+        },
+        {
+          "w": "water",
+          "s": 6459,
+          "e": 6924
+        },
+        {
+          "w": "is",
+          "s": 6939,
+          "e": 7113
+        },
+        {
+          "w": "as",
+          "s": 7128,
+          "e": 7316
+        },
+        {
+          "w": "clear",
+          "s": 7331,
+          "e": 7781
+        },
+        {
+          "w": "as",
+          "s": 7797,
+          "e": 7942
+        },
+        {
+          "w": "crystal.",
+          "s": 7956,
+          "e": 8595
+        },
+        {
+          "w": "He",
+          "s": 9018,
+          "e": 9250
+        },
+        {
+          "w": "cannot",
+          "s": 9265,
+          "e": 9701
+        },
+        {
+          "w": "wait",
+          "s": 9715,
+          "e": 9947
+        },
+        {
+          "w": "to",
+          "s": 9962,
+          "e": 10063
+        },
+        {
+          "w": "see",
+          "s": 10079,
+          "e": 10311
+        },
+        {
+          "w": "the",
+          "s": 10326,
+          "e": 10471
+        },
+        {
+          "w": "wonders",
+          "s": 10486,
+          "e": 10994
+        },
+        {
+          "w": "of",
+          "s": 11009,
+          "e": 11110
+        },
+        {
+          "w": "the",
+          "s": 11125,
+          "e": 11241
+        },
+        {
+          "w": "blue",
+          "s": 11256,
+          "e": 11517
+        },
+        {
+          "w": "ocean.",
+          "s": 11532,
+          "e": 12142
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "sacha_ocean/en/audio/p02.mp3",
+      "durationMs": 15073,
+      "matchRatio": 1.0,
+      "text": "Underwater it is a festival of colours. Yellow and blue fish swim everywhere. Sacha feels light, as if he had fins. It is a silent, magnificent world. He moves very gently.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Underwater",
+          "s": 100,
+          "e": 768
+        },
+        {
+          "w": "it",
+          "s": 783,
+          "e": 870
+        },
+        {
+          "w": "is",
+          "s": 884,
+          "e": 971
+        },
+        {
+          "w": "a",
+          "s": 986,
+          "e": 1087
+        },
+        {
+          "w": "festival",
+          "s": 1102,
+          "e": 1756
+        },
+        {
+          "w": "of",
+          "s": 1771,
+          "e": 1901
+        },
+        {
+          "w": "colours.",
+          "s": 1916,
+          "e": 2570
+        },
+        {
+          "w": "Yellow",
+          "s": 3000,
+          "e": 3668
+        },
+        {
+          "w": "and",
+          "s": 3683,
+          "e": 3930
+        },
+        {
+          "w": "blue",
+          "s": 3945,
+          "e": 4279
+        },
+        {
+          "w": "fish",
+          "s": 4294,
+          "e": 4700
+        },
+        {
+          "w": "swim",
+          "s": 4715,
+          "e": 5107
+        },
+        {
+          "w": "everywhere.",
+          "s": 5224,
+          "e": 5965
+        },
+        {
+          "w": "Sacha",
+          "s": 6387,
+          "e": 7026
+        },
+        {
+          "w": "feels",
+          "s": 7041,
+          "e": 7418
+        },
+        {
+          "w": "light,",
+          "s": 7433,
+          "e": 7781
+        },
+        {
+          "w": "as",
+          "s": 7956,
+          "e": 8174
+        },
+        {
+          "w": "if",
+          "s": 8189,
+          "e": 8276
+        },
+        {
+          "w": "he",
+          "s": 8291,
+          "e": 8407
+        },
+        {
+          "w": "had",
+          "s": 8422,
+          "e": 8596
+        },
+        {
+          "w": "fins.",
+          "s": 8611,
+          "e": 9250
+        },
+        {
+          "w": "It",
+          "s": 9672,
+          "e": 9860
+        },
+        {
+          "w": "is",
+          "s": 9875,
+          "e": 9991
+        },
+        {
+          "w": "a",
+          "s": 10006,
+          "e": 10078
+        },
+        {
+          "w": "silent,",
+          "s": 10093,
+          "e": 10834
+        },
+        {
+          "w": "magnificent",
+          "s": 10951,
+          "e": 11881
+        },
+        {
+          "w": "world.",
+          "s": 11895,
+          "e": 12476
+        },
+        {
+          "w": "He",
+          "s": 12898,
+          "e": 13130
+        },
+        {
+          "w": "moves",
+          "s": 13145,
+          "e": 13551
+        },
+        {
+          "w": "very",
+          "s": 13567,
+          "e": 13959
+        },
+        {
+          "w": "gently.",
+          "s": 13974,
+          "e": 14584
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "sacha_ocean/en/audio/p03.mp3",
+      "durationMs": 15047,
+      "matchRatio": 1.0,
+      "text": "A giant turtle passes in front of him with great elegance. Sacha decides to follow her. She seems to want to show him a secret, hidden between rocks and sea plants. Where will she take him?",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "A",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "giant",
+          "s": 332,
+          "e": 869
+        },
+        {
+          "w": "turtle",
+          "s": 884,
+          "e": 1261
+        },
+        {
+          "w": "passes",
+          "s": 1277,
+          "e": 1902
+        },
+        {
+          "w": "in",
+          "s": 1916,
+          "e": 2148
+        },
+        {
+          "w": "front",
+          "s": 2163,
+          "e": 2540
+        },
+        {
+          "w": "of",
+          "s": 2556,
+          "e": 2643
+        },
+        {
+          "w": "him",
+          "s": 2658,
+          "e": 2919
+        },
+        {
+          "w": "with",
+          "s": 2977,
+          "e": 3209
+        },
+        {
+          "w": "great",
+          "s": 3225,
+          "e": 3719
+        },
+        {
+          "w": "elegance.",
+          "s": 3806,
+          "e": 4619
+        },
+        {
+          "w": "Sacha",
+          "s": 5050,
+          "e": 5645
+        },
+        {
+          "w": "decides",
+          "s": 5660,
+          "e": 6241
+        },
+        {
+          "w": "to",
+          "s": 6256,
+          "e": 6372
+        },
+        {
+          "w": "follow",
+          "s": 6387,
+          "e": 6764
+        },
+        {
+          "w": "her.",
+          "s": 6779,
+          "e": 7171
+        },
+        {
+          "w": "She",
+          "s": 7593,
+          "e": 7912
+        },
+        {
+          "w": "seems",
+          "s": 7927,
+          "e": 8304
+        },
+        {
+          "w": "to",
+          "s": 8320,
+          "e": 8436
+        },
+        {
+          "w": "want",
+          "s": 8451,
+          "e": 8596
+        },
+        {
+          "w": "to",
+          "s": 8611,
+          "e": 8671
+        },
+        {
+          "w": "show",
+          "s": 8669,
+          "e": 8901
+        },
+        {
+          "w": "him",
+          "s": 8916,
+          "e": 9061
+        },
+        {
+          "w": "a",
+          "s": 9076,
+          "e": 9148
+        },
+        {
+          "w": "secret,",
+          "s": 9163,
+          "e": 9744
+        },
+        {
+          "w": "hidden",
+          "s": 10268,
+          "e": 10558
+        },
+        {
+          "w": "between",
+          "s": 10573,
+          "e": 11038
+        },
+        {
+          "w": "rocks",
+          "s": 11052,
+          "e": 11546
+        },
+        {
+          "w": "and",
+          "s": 11561,
+          "e": 11851
+        },
+        {
+          "w": "sea",
+          "s": 11866,
+          "e": 12127
+        },
+        {
+          "w": "plants.",
+          "s": 12143,
+          "e": 12884
+        },
+        {
+          "w": "Where",
+          "s": 13305,
+          "e": 13610
+        },
+        {
+          "w": "will",
+          "s": 13625,
+          "e": 13770
+        },
+        {
+          "w": "she",
+          "s": 13785,
+          "e": 13930
+        },
+        {
+          "w": "take",
+          "s": 13945,
+          "e": 14235
+        },
+        {
+          "w": "him?",
+          "s": 14250,
+          "e": 14555
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "sacha_ocean/en/audio/p04.mp3",
+      "durationMs": 15647,
+      "matchRatio": 1.0,
+      "text": "Oh no! There is a plastic bag stuck in the coral. The turtle wants to eat it! Quickly, Sacha must remove it to protect his friend. The ocean must stay clean for the animals. Every action counts.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Oh",
+          "s": 100,
+          "e": 347
+        },
+        {
+          "w": "no!",
+          "s": 361,
+          "e": 884
+        },
+        {
+          "w": "There",
+          "s": 1314,
+          "e": 1590
+        },
+        {
+          "w": "is",
+          "s": 1605,
+          "e": 1721
+        },
+        {
+          "w": "a",
+          "s": 1736,
+          "e": 1823
+        },
+        {
+          "w": "plastic",
+          "s": 1837,
+          "e": 2447
+        },
+        {
+          "w": "bag",
+          "s": 2462,
+          "e": 2767
+        },
+        {
+          "w": "stuck",
+          "s": 2782,
+          "e": 3087
+        },
+        {
+          "w": "in",
+          "s": 3102,
+          "e": 3174
+        },
+        {
+          "w": "the",
+          "s": 3189,
+          "e": 3276
+        },
+        {
+          "w": "coral.",
+          "s": 3291,
+          "e": 3843
+        },
+        {
+          "w": "The",
+          "s": 4265,
+          "e": 4453
+        },
+        {
+          "w": "turtle",
+          "s": 4468,
+          "e": 4860
+        },
+        {
+          "w": "wants",
+          "s": 4875,
+          "e": 5078
+        },
+        {
+          "w": "to",
+          "s": 5093,
+          "e": 5209
+        },
+        {
+          "w": "eat",
+          "s": 5238,
+          "e": 5485
+        },
+        {
+          "w": "it!",
+          "s": 5500,
+          "e": 5790
+        },
+        {
+          "w": "Quickly,",
+          "s": 6212,
+          "e": 6866
+        },
+        {
+          "w": "Sacha",
+          "s": 7186,
+          "e": 7709
+        },
+        {
+          "w": "must",
+          "s": 7724,
+          "e": 8101
+        },
+        {
+          "w": "remove",
+          "s": 8116,
+          "e": 8479
+        },
+        {
+          "w": "it",
+          "s": 8494,
+          "e": 8682
+        },
+        {
+          "w": "to",
+          "s": 8698,
+          "e": 8828
+        },
+        {
+          "w": "protect",
+          "s": 8843,
+          "e": 9337
+        },
+        {
+          "w": "his",
+          "s": 9352,
+          "e": 9540
+        },
+        {
+          "w": "friend.",
+          "s": 9555,
+          "e": 10150
+        },
+        {
+          "w": "The",
+          "s": 10573,
+          "e": 10805
+        },
+        {
+          "w": "ocean",
+          "s": 10820,
+          "e": 11285
+        },
+        {
+          "w": "must",
+          "s": 11300,
+          "e": 11576
+        },
+        {
+          "w": "stay",
+          "s": 11590,
+          "e": 11822
+        },
+        {
+          "w": "clean",
+          "s": 11837,
+          "e": 12258
+        },
+        {
+          "w": "for",
+          "s": 12273,
+          "e": 12389
+        },
+        {
+          "w": "the",
+          "s": 12404,
+          "e": 12505
+        },
+        {
+          "w": "animals.",
+          "s": 12520,
+          "e": 13217
+        },
+        {
+          "w": "Every",
+          "s": 13640,
+          "e": 14061
+        },
+        {
+          "w": "action",
+          "s": 14076,
+          "e": 14497
+        },
+        {
+          "w": "counts.",
+          "s": 14512,
+          "e": 15151
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "sacha_ocean/en/audio/p05.mp3",
+      "durationMs": 14002,
+      "matchRatio": 1.0,
+      "text": "Sacha picks up all the rubbish. He wants to become the “Guardian of the Sea”. The fish seem to thank him by flicking around him. What pride to protect wild nature! His heart beats with joy.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sacha",
+          "s": 100,
+          "e": 725
+        },
+        {
+          "w": "picks",
+          "s": 739,
+          "e": 1102
+        },
+        {
+          "w": "up",
+          "s": 1117,
+          "e": 1349
+        },
+        {
+          "w": "all",
+          "s": 1408,
+          "e": 1596
+        },
+        {
+          "w": "the",
+          "s": 1611,
+          "e": 1727
+        },
+        {
+          "w": "rubbish.",
+          "s": 1742,
+          "e": 2367
+        },
+        {
+          "w": "He",
+          "s": 2797,
+          "e": 3029
+        },
+        {
+          "w": "wants",
+          "s": 3044,
+          "e": 3305
+        },
+        {
+          "w": "to",
+          "s": 3320,
+          "e": 3407
+        },
+        {
+          "w": "become",
+          "s": 3422,
+          "e": 3814
+        },
+        {
+          "w": "the",
+          "s": 3829,
+          "e": 3945
+        },
+        {
+          "w": "“Guardian",
+          "s": 3959,
+          "e": 4467
+        },
+        {
+          "w": "of",
+          "s": 4483,
+          "e": 4570
+        },
+        {
+          "w": "the",
+          "s": 4584,
+          "e": 4685
+        },
+        {
+          "w": "Sea”.",
+          "s": 4701,
+          "e": 5209
+        },
+        {
+          "w": "The",
+          "s": 5631,
+          "e": 5849
+        },
+        {
+          "w": "fish",
+          "s": 5863,
+          "e": 6299
+        },
+        {
+          "w": "seem",
+          "s": 6314,
+          "e": 6590
+        },
+        {
+          "w": "to",
+          "s": 6605,
+          "e": 6706
+        },
+        {
+          "w": "thank",
+          "s": 6721,
+          "e": 7011
+        },
+        {
+          "w": "him",
+          "s": 7026,
+          "e": 7258
+        },
+        {
+          "w": "by",
+          "s": 7273,
+          "e": 7491
+        },
+        {
+          "w": "flicking",
+          "s": 7506,
+          "e": 8029
+        },
+        {
+          "w": "around",
+          "s": 8044,
+          "e": 8421
+        },
+        {
+          "w": "him.",
+          "s": 8436,
+          "e": 8828
+        },
+        {
+          "w": "What",
+          "s": 9250,
+          "e": 9540
+        },
+        {
+          "w": "pride",
+          "s": 9555,
+          "e": 9831
+        },
+        {
+          "w": "to",
+          "s": 9846,
+          "e": 9933
+        },
+        {
+          "w": "protect",
+          "s": 9948,
+          "e": 10398
+        },
+        {
+          "w": "wild",
+          "s": 10413,
+          "e": 10790
+        },
+        {
+          "w": "nature!",
+          "s": 10805,
+          "e": 11415
+        },
+        {
+          "w": "His",
+          "s": 11837,
+          "e": 12098
+        },
+        {
+          "w": "heart",
+          "s": 12113,
+          "e": 12505
+        },
+        {
+          "w": "beats",
+          "s": 12520,
+          "e": 12839
+        },
+        {
+          "w": "with",
+          "s": 12855,
+          "e": 13043
+        },
+        {
+          "w": "joy.",
+          "s": 13058,
+          "e": 13523
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "sacha_ocean/en/audio/p06.mp3",
+      "durationMs": 15073,
+      "matchRatio": 1.0,
+      "text": "He arrives in a shining cave. A red starfish rests there. It is a wonder of nature! Sacha looks without touching, to respect marine life and its beauty. He smiles behind his mask.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "He",
+          "s": 100,
+          "e": 332
+        },
+        {
+          "w": "arrives",
+          "s": 347,
+          "e": 841
+        },
+        {
+          "w": "in",
+          "s": 855,
+          "e": 927
+        },
+        {
+          "w": "a",
+          "s": 943,
+          "e": 1003
+        },
+        {
+          "w": "shining",
+          "s": 1015,
+          "e": 1523
+        },
+        {
+          "w": "cave.",
+          "s": 1538,
+          "e": 2119
+        },
+        {
+          "w": "A",
+          "s": 2550,
+          "e": 2797
+        },
+        {
+          "w": "red",
+          "s": 2811,
+          "e": 3145
+        },
+        {
+          "w": "starfish",
+          "s": 3160,
+          "e": 3799
+        },
+        {
+          "w": "rests",
+          "s": 3814,
+          "e": 4177
+        },
+        {
+          "w": "there.",
+          "s": 4192,
+          "e": 4613
+        },
+        {
+          "w": "It",
+          "s": 5035,
+          "e": 5253
+        },
+        {
+          "w": "is",
+          "s": 5282,
+          "e": 5383
+        },
+        {
+          "w": "a",
+          "s": 5398,
+          "e": 5499
+        },
+        {
+          "w": "wonder",
+          "s": 5515,
+          "e": 5878
+        },
+        {
+          "w": "of",
+          "s": 5893,
+          "e": 5994
+        },
+        {
+          "w": "nature!",
+          "s": 6009,
+          "e": 6619
+        },
+        {
+          "w": "Sacha",
+          "s": 7041,
+          "e": 7622
+        },
+        {
+          "w": "looks",
+          "s": 7637,
+          "e": 7942
+        },
+        {
+          "w": "without",
+          "s": 7956,
+          "e": 8290
+        },
+        {
+          "w": "touching,",
+          "s": 8305,
+          "e": 8828
+        },
+        {
+          "w": "to",
+          "s": 9105,
+          "e": 9250
+        },
+        {
+          "w": "respect",
+          "s": 9265,
+          "e": 9875
+        },
+        {
+          "w": "marine",
+          "s": 9890,
+          "e": 10413
+        },
+        {
+          "w": "life",
+          "s": 10427,
+          "e": 10863
+        },
+        {
+          "w": "and",
+          "s": 11009,
+          "e": 11154
+        },
+        {
+          "w": "its",
+          "s": 11169,
+          "e": 11343
+        },
+        {
+          "w": "beauty.",
+          "s": 11358,
+          "e": 11881
+        },
+        {
+          "w": "He",
+          "s": 12302,
+          "e": 12534
+        },
+        {
+          "w": "smiles",
+          "s": 12550,
+          "e": 13175
+        },
+        {
+          "w": "behind",
+          "s": 13204,
+          "e": 13712
+        },
+        {
+          "w": "his",
+          "s": 13727,
+          "e": 13886
+        },
+        {
+          "w": "mask.",
+          "s": 13901,
+          "e": 14598
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "sacha_ocean/en/audio/p07.mp3",
+      "durationMs": 15073,
+      "matchRatio": 1.0,
+      "text": "Sacha rises to the surface. Dolphins jump out of the water far away. “They’re having a party!” Sacha laughs. He swims with them in the joyful waves. What an incredible, memorable moment!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sacha",
+          "s": 100,
+          "e": 695
+        },
+        {
+          "w": "rises",
+          "s": 710,
+          "e": 1218
+        },
+        {
+          "w": "to",
+          "s": 1233,
+          "e": 1334
+        },
+        {
+          "w": "the",
+          "s": 1350,
+          "e": 1451
+        },
+        {
+          "w": "surface.",
+          "s": 1466,
+          "e": 2265
+        },
+        {
+          "w": "Dolphins",
+          "s": 2695,
+          "e": 3392
+        },
+        {
+          "w": "jump",
+          "s": 3407,
+          "e": 3755
+        },
+        {
+          "w": "out",
+          "s": 3800,
+          "e": 3945
+        },
+        {
+          "w": "of",
+          "s": 3959,
+          "e": 4060
+        },
+        {
+          "w": "the",
+          "s": 4076,
+          "e": 4206
+        },
+        {
+          "w": "water",
+          "s": 4221,
+          "e": 4642
+        },
+        {
+          "w": "far",
+          "s": 4657,
+          "e": 4933
+        },
+        {
+          "w": "away.",
+          "s": 4948,
+          "e": 5456
+        },
+        {
+          "w": "“They’re",
+          "s": 5878,
+          "e": 6125
+        },
+        {
+          "w": "having",
+          "s": 6140,
+          "e": 6430
+        },
+        {
+          "w": "a",
+          "s": 6445,
+          "e": 6517
+        },
+        {
+          "w": "party!”",
+          "s": 6532,
+          "e": 7040
+        },
+        {
+          "w": "Sacha",
+          "s": 7462,
+          "e": 8014
+        },
+        {
+          "w": "laughs.",
+          "s": 8029,
+          "e": 8654
+        },
+        {
+          "w": "He",
+          "s": 9076,
+          "e": 9308
+        },
+        {
+          "w": "swims",
+          "s": 9323,
+          "e": 9759
+        },
+        {
+          "w": "with",
+          "s": 9773,
+          "e": 9889
+        },
+        {
+          "w": "them",
+          "s": 9904,
+          "e": 10151
+        },
+        {
+          "w": "in",
+          "s": 10166,
+          "e": 10267
+        },
+        {
+          "w": "the",
+          "s": 10282,
+          "e": 10369
+        },
+        {
+          "w": "joyful",
+          "s": 10384,
+          "e": 10834
+        },
+        {
+          "w": "waves.",
+          "s": 10849,
+          "e": 11503
+        },
+        {
+          "w": "What",
+          "s": 11925,
+          "e": 12244
+        },
+        {
+          "w": "an",
+          "s": 12259,
+          "e": 12346
+        },
+        {
+          "w": "incredible,",
+          "s": 12361,
+          "e": 13233
+        },
+        {
+          "w": "memorable",
+          "s": 13363,
+          "e": 13988
+        },
+        {
+          "w": "moment!",
+          "s": 14003,
+          "e": 14598
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "sacha_ocean/en/audio/p08.mp3",
+      "durationMs": 12669,
+      "matchRatio": 1.0,
+      "text": "The dolphin goes: “Click, click!” It is a friendly greeting. Sacha feels like a fish in water. He will never forget this dolphin song in the middle of the blue immensity.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "dolphin",
+          "s": 318,
+          "e": 841
+        },
+        {
+          "w": "goes:",
+          "s": 855,
+          "e": 1378
+        },
+        {
+          "w": "“Click,",
+          "s": 1524,
+          "e": 1887
+        },
+        {
+          "w": "click!”",
+          "s": 2004,
+          "e": 2512
+        },
+        {
+          "w": "It",
+          "s": 2942,
+          "e": 3189
+        },
+        {
+          "w": "is",
+          "s": 3204,
+          "e": 3291
+        },
+        {
+          "w": "a",
+          "s": 3305,
+          "e": 3421
+        },
+        {
+          "w": "friendly",
+          "s": 3436,
+          "e": 3959
+        },
+        {
+          "w": "greeting.",
+          "s": 3974,
+          "e": 4628
+        },
+        {
+          "w": "Sacha",
+          "s": 5050,
+          "e": 5616
+        },
+        {
+          "w": "feels",
+          "s": 5631,
+          "e": 6008
+        },
+        {
+          "w": "like",
+          "s": 6023,
+          "e": 6168
+        },
+        {
+          "w": "a",
+          "s": 6183,
+          "e": 6270
+        },
+        {
+          "w": "fish",
+          "s": 6285,
+          "e": 6619
+        },
+        {
+          "w": "in",
+          "s": 6634,
+          "e": 6750
+        },
+        {
+          "w": "water.",
+          "s": 6765,
+          "e": 7244
+        },
+        {
+          "w": "He",
+          "s": 7666,
+          "e": 7898
+        },
+        {
+          "w": "will",
+          "s": 7913,
+          "e": 8131
+        },
+        {
+          "w": "never",
+          "s": 8145,
+          "e": 8537
+        },
+        {
+          "w": "forget",
+          "s": 8552,
+          "e": 8988
+        },
+        {
+          "w": "this",
+          "s": 9003,
+          "e": 9221
+        },
+        {
+          "w": "dolphin",
+          "s": 9236,
+          "e": 9744
+        },
+        {
+          "w": "song",
+          "s": 9759,
+          "e": 10180
+        },
+        {
+          "w": "in",
+          "s": 10195,
+          "e": 10282
+        },
+        {
+          "w": "the",
+          "s": 10297,
+          "e": 10384
+        },
+        {
+          "w": "middle",
+          "s": 10398,
+          "e": 10848
+        },
+        {
+          "w": "of",
+          "s": 10863,
+          "e": 10979
+        },
+        {
+          "w": "the",
+          "s": 10994,
+          "e": 11124
+        },
+        {
+          "w": "blue",
+          "s": 11140,
+          "e": 11401
+        },
+        {
+          "w": "immensity.",
+          "s": 11416,
+          "e": 12186
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "sacha_ocean/en/audio/p09.mp3",
+      "durationMs": 14106,
+      "matchRatio": 1.0,
+      "text": "A giant humpback whale passes very close! She is immense and sings a very deep melody. Sacha listens with his whole body to the song of this ocean giant. Time seems to stop.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "A",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "giant",
+          "s": 332,
+          "e": 826
+        },
+        {
+          "w": "humpback",
+          "s": 841,
+          "e": 1407
+        },
+        {
+          "w": "whale",
+          "s": 1422,
+          "e": 1785
+        },
+        {
+          "w": "passes",
+          "s": 1800,
+          "e": 2395
+        },
+        {
+          "w": "very",
+          "s": 2411,
+          "e": 2861
+        },
+        {
+          "w": "close!",
+          "s": 2876,
+          "e": 3530
+        },
+        {
+          "w": "She",
+          "s": 3959,
+          "e": 4264
+        },
+        {
+          "w": "is",
+          "s": 4279,
+          "e": 4395
+        },
+        {
+          "w": "immense",
+          "s": 4410,
+          "e": 4947
+        },
+        {
+          "w": "and",
+          "s": 4962,
+          "e": 5194
+        },
+        {
+          "w": "sings",
+          "s": 5209,
+          "e": 5659
+        },
+        {
+          "w": "a",
+          "s": 5689,
+          "e": 5761
+        },
+        {
+          "w": "very",
+          "s": 5776,
+          "e": 6313
+        },
+        {
+          "w": "deep",
+          "s": 6329,
+          "e": 6590
+        },
+        {
+          "w": "melody.",
+          "s": 6605,
+          "e": 7230
+        },
+        {
+          "w": "Sacha",
+          "s": 7651,
+          "e": 8246
+        },
+        {
+          "w": "listens",
+          "s": 8262,
+          "e": 8799
+        },
+        {
+          "w": "with",
+          "s": 8814,
+          "e": 8944
+        },
+        {
+          "w": "his",
+          "s": 8959,
+          "e": 9104
+        },
+        {
+          "w": "whole",
+          "s": 9119,
+          "e": 9395
+        },
+        {
+          "w": "body",
+          "s": 9410,
+          "e": 9831
+        },
+        {
+          "w": "to",
+          "s": 9846,
+          "e": 9947
+        },
+        {
+          "w": "the",
+          "s": 9962,
+          "e": 10078
+        },
+        {
+          "w": "song",
+          "s": 10093,
+          "e": 10543
+        },
+        {
+          "w": "of",
+          "s": 10558,
+          "e": 10659
+        },
+        {
+          "w": "this",
+          "s": 10675,
+          "e": 10834
+        },
+        {
+          "w": "ocean",
+          "s": 10849,
+          "e": 11226
+        },
+        {
+          "w": "giant.",
+          "s": 11241,
+          "e": 11851
+        },
+        {
+          "w": "Time",
+          "s": 12273,
+          "e": 12636
+        },
+        {
+          "w": "seems",
+          "s": 12651,
+          "e": 12970
+        },
+        {
+          "w": "to",
+          "s": 12986,
+          "e": 13087
+        },
+        {
+          "w": "stop.",
+          "s": 13102,
+          "e": 13639
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "sacha_ocean/en/audio/p10.mp3",
+      "durationMs": 14263,
+      "matchRatio": 1.0,
+      "text": "The whale beats her tail and sends a great jet of water. Sacha is amazed by so much power and calm. He knows he is lucky. The ocean is a precious treasure for the whole Earth.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "whale",
+          "s": 332,
+          "e": 651
+        },
+        {
+          "w": "beats",
+          "s": 666,
+          "e": 884
+        },
+        {
+          "w": "her",
+          "s": 899,
+          "e": 1058
+        },
+        {
+          "w": "tail",
+          "s": 1073,
+          "e": 1654
+        },
+        {
+          "w": "and",
+          "s": 1756,
+          "e": 1886
+        },
+        {
+          "w": "sends",
+          "s": 1902,
+          "e": 2221
+        },
+        {
+          "w": "a",
+          "s": 2236,
+          "e": 2308
+        },
+        {
+          "w": "great",
+          "s": 2323,
+          "e": 2802
+        },
+        {
+          "w": "jet",
+          "s": 2818,
+          "e": 3079
+        },
+        {
+          "w": "of",
+          "s": 3094,
+          "e": 3195
+        },
+        {
+          "w": "water.",
+          "s": 3210,
+          "e": 3747
+        },
+        {
+          "w": "Sacha",
+          "s": 4177,
+          "e": 4976
+        },
+        {
+          "w": "is",
+          "s": 4991,
+          "e": 5136
+        },
+        {
+          "w": "amazed",
+          "s": 5151,
+          "e": 5717
+        },
+        {
+          "w": "by",
+          "s": 5733,
+          "e": 5965
+        },
+        {
+          "w": "so",
+          "s": 5980,
+          "e": 6372
+        },
+        {
+          "w": "much",
+          "s": 6387,
+          "e": 6721
+        },
+        {
+          "w": "power",
+          "s": 6736,
+          "e": 7331
+        },
+        {
+          "w": "and",
+          "s": 7346,
+          "e": 7491
+        },
+        {
+          "w": "calm.",
+          "s": 7506,
+          "e": 8058
+        },
+        {
+          "w": "He",
+          "s": 8480,
+          "e": 8727
+        },
+        {
+          "w": "knows",
+          "s": 8741,
+          "e": 9075
+        },
+        {
+          "w": "he",
+          "s": 9090,
+          "e": 9220
+        },
+        {
+          "w": "is",
+          "s": 9236,
+          "e": 9381
+        },
+        {
+          "w": "lucky.",
+          "s": 9395,
+          "e": 9932
+        },
+        {
+          "w": "The",
+          "s": 10355,
+          "e": 10602
+        },
+        {
+          "w": "ocean",
+          "s": 10616,
+          "e": 11168
+        },
+        {
+          "w": "is",
+          "s": 11183,
+          "e": 11357
+        },
+        {
+          "w": "a",
+          "s": 11372,
+          "e": 11473
+        },
+        {
+          "w": "precious",
+          "s": 11488,
+          "e": 12040
+        },
+        {
+          "w": "treasure",
+          "s": 12055,
+          "e": 12578
+        },
+        {
+          "w": "for",
+          "s": 12593,
+          "e": 12723
+        },
+        {
+          "w": "the",
+          "s": 12738,
+          "e": 12839
+        },
+        {
+          "w": "whole",
+          "s": 12855,
+          "e": 13232
+        },
+        {
+          "w": "Earth.",
+          "s": 13247,
+          "e": 13799
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "sacha_ocean/en/audio/p11.mp3",
+      "durationMs": 13401,
+      "matchRatio": 1.0,
+      "text": "The day ends. Sacha comes out of the water. He throws his rubbish in the bin. His eyes still shine with all he saw in the blue depths. He feels bigger, more responsible.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 288
+        },
+        {
+          "w": "day",
+          "s": 303,
+          "e": 521
+        },
+        {
+          "w": "ends.",
+          "s": 536,
+          "e": 1117
+        },
+        {
+          "w": "Sacha",
+          "s": 1547,
+          "e": 2201
+        },
+        {
+          "w": "comes",
+          "s": 2215,
+          "e": 2549
+        },
+        {
+          "w": "out",
+          "s": 2564,
+          "e": 2680
+        },
+        {
+          "w": "of",
+          "s": 2695,
+          "e": 2755
+        },
+        {
+          "w": "the",
+          "s": 2768,
+          "e": 2855
+        },
+        {
+          "w": "water.",
+          "s": 2869,
+          "e": 3363
+        },
+        {
+          "w": "He",
+          "s": 3785,
+          "e": 4017
+        },
+        {
+          "w": "throws",
+          "s": 4032,
+          "e": 4540
+        },
+        {
+          "w": "his",
+          "s": 4555,
+          "e": 4743
+        },
+        {
+          "w": "rubbish",
+          "s": 4759,
+          "e": 5238
+        },
+        {
+          "w": "in",
+          "s": 5253,
+          "e": 5354
+        },
+        {
+          "w": "the",
+          "s": 5369,
+          "e": 5456
+        },
+        {
+          "w": "bin.",
+          "s": 5471,
+          "e": 5921
+        },
+        {
+          "w": "His",
+          "s": 6343,
+          "e": 6662
+        },
+        {
+          "w": "eyes",
+          "s": 6677,
+          "e": 7098
+        },
+        {
+          "w": "still",
+          "s": 7128,
+          "e": 7476
+        },
+        {
+          "w": "shine",
+          "s": 7491,
+          "e": 7868
+        },
+        {
+          "w": "with",
+          "s": 7884,
+          "e": 8043
+        },
+        {
+          "w": "all",
+          "s": 8131,
+          "e": 8363
+        },
+        {
+          "w": "he",
+          "s": 8378,
+          "e": 8523
+        },
+        {
+          "w": "saw",
+          "s": 8538,
+          "e": 8843
+        },
+        {
+          "w": "in",
+          "s": 8858,
+          "e": 8945
+        },
+        {
+          "w": "the",
+          "s": 8959,
+          "e": 9046
+        },
+        {
+          "w": "blue",
+          "s": 9061,
+          "e": 9308
+        },
+        {
+          "w": "depths.",
+          "s": 9323,
+          "e": 9962
+        },
+        {
+          "w": "He",
+          "s": 10384,
+          "e": 10631
+        },
+        {
+          "w": "feels",
+          "s": 10645,
+          "e": 11022
+        },
+        {
+          "w": "bigger,",
+          "s": 11038,
+          "e": 11648
+        },
+        {
+          "w": "more",
+          "s": 11750,
+          "e": 11997
+        },
+        {
+          "w": "responsible.",
+          "s": 12012,
+          "e": 12942
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "sacha_ocean/en/audio/p12.mp3",
+      "durationMs": 13218,
+      "matchRatio": 1.0,
+      "text": "In the evening Sacha watches the moon on the waves. He promises to come back every day to watch over his marine animal friends. Sleep well, little guardian of the magic ocean.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "the",
+          "s": 332,
+          "e": 404
+        },
+        {
+          "w": "evening",
+          "s": 419,
+          "e": 811
+        },
+        {
+          "w": "Sacha",
+          "s": 826,
+          "e": 1407
+        },
+        {
+          "w": "watches",
+          "s": 1466,
+          "e": 1902
+        },
+        {
+          "w": "the",
+          "s": 1916,
+          "e": 2032
+        },
+        {
+          "w": "moon",
+          "s": 2047,
+          "e": 2337
+        },
+        {
+          "w": "on",
+          "s": 2352,
+          "e": 2482
+        },
+        {
+          "w": "the",
+          "s": 2498,
+          "e": 2585
+        },
+        {
+          "w": "waves.",
+          "s": 2600,
+          "e": 3239
+        },
+        {
+          "w": "He",
+          "s": 3669,
+          "e": 3916
+        },
+        {
+          "w": "promises",
+          "s": 3930,
+          "e": 4584
+        },
+        {
+          "w": "to",
+          "s": 4599,
+          "e": 4715
+        },
+        {
+          "w": "come",
+          "s": 4730,
+          "e": 4977
+        },
+        {
+          "w": "back",
+          "s": 4991,
+          "e": 5354
+        },
+        {
+          "w": "every",
+          "s": 5587,
+          "e": 5863
+        },
+        {
+          "w": "day",
+          "s": 5878,
+          "e": 6168
+        },
+        {
+          "w": "to",
+          "s": 6183,
+          "e": 6371
+        },
+        {
+          "w": "watch",
+          "s": 6387,
+          "e": 6721
+        },
+        {
+          "w": "over",
+          "s": 6736,
+          "e": 7012
+        },
+        {
+          "w": "his",
+          "s": 7026,
+          "e": 7244
+        },
+        {
+          "w": "marine",
+          "s": 7259,
+          "e": 7811
+        },
+        {
+          "w": "animal",
+          "s": 7826,
+          "e": 8203
+        },
+        {
+          "w": "friends.",
+          "s": 8218,
+          "e": 8872
+        },
+        {
+          "w": "Sleep",
+          "s": 9294,
+          "e": 9773
+        },
+        {
+          "w": "well,",
+          "s": 9788,
+          "e": 10282
+        },
+        {
+          "w": "little",
+          "s": 10427,
+          "e": 10732
+        },
+        {
+          "w": "guardian",
+          "s": 10747,
+          "e": 11342
+        },
+        {
+          "w": "of",
+          "s": 11358,
+          "e": 11488
+        },
+        {
+          "w": "the",
+          "s": 11503,
+          "e": 11604
+        },
+        {
+          "w": "magic",
+          "s": 11619,
+          "e": 12142
+        },
+        {
+          "w": "ocean.",
+          "s": 12157,
+          "e": 12738
+        }
+      ]
+    }
+  ]
+}

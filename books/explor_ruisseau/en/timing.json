@@ -1,0 +1,774 @@
+{
+  "bookId": "gs_explor_ruisseau",
+  "language": "en",
+  "title": "The Secret of the Stream",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "explor_ruisseau/en/audio/p01.mp3",
+      "durationMs": 8150,
+      "matchRatio": 1.0,
+      "text": "The club arrives at the stream. The water sings on the pebbles. Léa asks: “Where does all this water go?”",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 288
+        },
+        {
+          "w": "club",
+          "s": 303,
+          "e": 637
+        },
+        {
+          "w": "arrives",
+          "s": 695,
+          "e": 1247
+        },
+        {
+          "w": "at",
+          "s": 1262,
+          "e": 1349
+        },
+        {
+          "w": "the",
+          "s": 1364,
+          "e": 1436
+        },
+        {
+          "w": "stream.",
+          "s": 1451,
+          "e": 2105
+        },
+        {
+          "w": "The",
+          "s": 2535,
+          "e": 2753
+        },
+        {
+          "w": "water",
+          "s": 2768,
+          "e": 3131
+        },
+        {
+          "w": "sings",
+          "s": 3145,
+          "e": 3522
+        },
+        {
+          "w": "on",
+          "s": 3538,
+          "e": 3654
+        },
+        {
+          "w": "the",
+          "s": 3669,
+          "e": 3756
+        },
+        {
+          "w": "pebbles.",
+          "s": 3770,
+          "e": 4424
+        },
+        {
+          "w": "Léa",
+          "s": 4846,
+          "e": 5282
+        },
+        {
+          "w": "asks:",
+          "s": 5297,
+          "e": 5805
+        },
+        {
+          "w": "“Where",
+          "s": 6198,
+          "e": 6401
+        },
+        {
+          "w": "does",
+          "s": 6416,
+          "e": 6590
+        },
+        {
+          "w": "all",
+          "s": 6605,
+          "e": 6721
+        },
+        {
+          "w": "this",
+          "s": 6736,
+          "e": 6924
+        },
+        {
+          "w": "water",
+          "s": 6939,
+          "e": 7258
+        },
+        {
+          "w": "go?”",
+          "s": 7273,
+          "e": 7679
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "explor_ruisseau/en/audio/p02.mp3",
+      "durationMs": 6844,
+      "matchRatio": 1.0,
+      "text": "Sam touches a stone warm in the sun. “Water rises as vapour when it is hot… maybe?”",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sam",
+          "s": 100,
+          "e": 550
+        },
+        {
+          "w": "touches",
+          "s": 565,
+          "e": 1015
+        },
+        {
+          "w": "a",
+          "s": 1030,
+          "e": 1117
+        },
+        {
+          "w": "stone",
+          "s": 1131,
+          "e": 1639
+        },
+        {
+          "w": "warm",
+          "s": 1655,
+          "e": 2003
+        },
+        {
+          "w": "in",
+          "s": 2018,
+          "e": 2090
+        },
+        {
+          "w": "the",
+          "s": 2105,
+          "e": 2192
+        },
+        {
+          "w": "sun.",
+          "s": 2207,
+          "e": 2730
+        },
+        {
+          "w": "“Water",
+          "s": 3160,
+          "e": 3639
+        },
+        {
+          "w": "rises",
+          "s": 3654,
+          "e": 4104
+        },
+        {
+          "w": "as",
+          "s": 4119,
+          "e": 4307
+        },
+        {
+          "w": "vapour",
+          "s": 4323,
+          "e": 4744
+        },
+        {
+          "w": "when",
+          "s": 4759,
+          "e": 4889
+        },
+        {
+          "w": "it",
+          "s": 4904,
+          "e": 4991
+        },
+        {
+          "w": "is",
+          "s": 5006,
+          "e": 5107
+        },
+        {
+          "w": "hot…",
+          "s": 5122,
+          "e": 5528
+        },
+        {
+          "w": "maybe?”",
+          "s": 5863,
+          "e": 6386
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "explor_ruisseau/en/audio/p03.mp3",
+      "durationMs": 10214,
+      "matchRatio": 1.0,
+      "text": "Noé points to the clouds. “Water becomes cloud, then comes down as rain.” Léa draws a circle: earth, sky, rain.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Noé",
+          "s": 100,
+          "e": 434
+        },
+        {
+          "w": "points",
+          "s": 448,
+          "e": 913
+        },
+        {
+          "w": "to",
+          "s": 928,
+          "e": 1044
+        },
+        {
+          "w": "the",
+          "s": 1059,
+          "e": 1160
+        },
+        {
+          "w": "clouds.",
+          "s": 1175,
+          "e": 1829
+        },
+        {
+          "w": "“Water",
+          "s": 2259,
+          "e": 2753
+        },
+        {
+          "w": "becomes",
+          "s": 2768,
+          "e": 3276
+        },
+        {
+          "w": "cloud,",
+          "s": 3291,
+          "e": 3785
+        },
+        {
+          "w": "then",
+          "s": 4163,
+          "e": 4410
+        },
+        {
+          "w": "comes",
+          "s": 4425,
+          "e": 4846
+        },
+        {
+          "w": "down",
+          "s": 4861,
+          "e": 5151
+        },
+        {
+          "w": "as",
+          "s": 5166,
+          "e": 5325
+        },
+        {
+          "w": "rain.”",
+          "s": 5340,
+          "e": 5834
+        },
+        {
+          "w": "Léa",
+          "s": 6256,
+          "e": 6677
+        },
+        {
+          "w": "draws",
+          "s": 6692,
+          "e": 7026
+        },
+        {
+          "w": "a",
+          "s": 7041,
+          "e": 7113
+        },
+        {
+          "w": "circle:",
+          "s": 7128,
+          "e": 7694
+        },
+        {
+          "w": "earth,",
+          "s": 8073,
+          "e": 8509
+        },
+        {
+          "w": "sky,",
+          "s": 8756,
+          "e": 9177
+        },
+        {
+          "w": "rain.",
+          "s": 9250,
+          "e": 9744
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "explor_ruisseau/en/audio/p04.mp3",
+      "durationMs": 9012,
+      "matchRatio": 1.0,
+      "text": "They follow the current: little algae, a tadpole, a reflection. Observe without disturbing — club rule.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "They",
+          "s": 100,
+          "e": 361
+        },
+        {
+          "w": "follow",
+          "s": 376,
+          "e": 768
+        },
+        {
+          "w": "the",
+          "s": 783,
+          "e": 899
+        },
+        {
+          "w": "current:",
+          "s": 913,
+          "e": 1494
+        },
+        {
+          "w": "little",
+          "s": 2018,
+          "e": 2337
+        },
+        {
+          "w": "algae,",
+          "s": 2352,
+          "e": 2875
+        },
+        {
+          "w": "a",
+          "s": 3326,
+          "e": 3386
+        },
+        {
+          "w": "tadpole,",
+          "s": 3399,
+          "e": 4212
+        },
+        {
+          "w": "a",
+          "s": 4329,
+          "e": 4416
+        },
+        {
+          "w": "reflection.",
+          "s": 4460,
+          "e": 5375
+        },
+        {
+          "w": "Observe",
+          "s": 5805,
+          "e": 6473
+        },
+        {
+          "w": "without",
+          "s": 6488,
+          "e": 6894
+        },
+        {
+          "w": "disturbing",
+          "s": 6910,
+          "e": 7665
+        },
+        {
+          "w": "—",
+          "s": 7665,
+          "e": 7725
+        },
+        {
+          "w": "club",
+          "s": 7709,
+          "e": 8072
+        },
+        {
+          "w": "rule.",
+          "s": 8087,
+          "e": 8537
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "explor_ruisseau/en/audio/p05.mp3",
+      "durationMs": 9665,
+      "matchRatio": 1.0,
+      "text": "A simple experiment: a drop of water on a stone in the sun. It disappears… “Evaporation!” they cry.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "A",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "simple",
+          "s": 318,
+          "e": 724
+        },
+        {
+          "w": "experiment:",
+          "s": 739,
+          "e": 1640
+        },
+        {
+          "w": "a",
+          "s": 2178,
+          "e": 2265
+        },
+        {
+          "w": "drop",
+          "s": 2280,
+          "e": 2643
+        },
+        {
+          "w": "of",
+          "s": 2658,
+          "e": 2788
+        },
+        {
+          "w": "water",
+          "s": 2803,
+          "e": 3355
+        },
+        {
+          "w": "on",
+          "s": 3370,
+          "e": 3500
+        },
+        {
+          "w": "a",
+          "s": 3515,
+          "e": 3575
+        },
+        {
+          "w": "stone",
+          "s": 3588,
+          "e": 4096
+        },
+        {
+          "w": "in",
+          "s": 4111,
+          "e": 4183
+        },
+        {
+          "w": "the",
+          "s": 4198,
+          "e": 4285
+        },
+        {
+          "w": "sun.",
+          "s": 4300,
+          "e": 4837
+        },
+        {
+          "w": "It",
+          "s": 5268,
+          "e": 5486
+        },
+        {
+          "w": "disappears…",
+          "s": 5500,
+          "e": 6444
+        },
+        {
+          "w": "“Evaporation!”",
+          "s": 6881,
+          "e": 7956
+        },
+        {
+          "w": "they",
+          "s": 8378,
+          "e": 8639
+        },
+        {
+          "w": "cry.",
+          "s": 8654,
+          "e": 9191
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "explor_ruisseau/en/audio/p06.mp3",
+      "durationMs": 8751,
+      "matchRatio": 1.0,
+      "text": "In the notebook: sun, vapour, cloud, rain, stream. The secret is no longer a secret.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "the",
+          "s": 318,
+          "e": 390
+        },
+        {
+          "w": "notebook:",
+          "s": 405,
+          "e": 1030
+        },
+        {
+          "w": "sun,",
+          "s": 1364,
+          "e": 1858
+        },
+        {
+          "w": "vapour,",
+          "s": 2236,
+          "e": 2788
+        },
+        {
+          "w": "cloud,",
+          "s": 3094,
+          "e": 3631
+        },
+        {
+          "w": "rain,",
+          "s": 3980,
+          "e": 4430
+        },
+        {
+          "w": "stream.",
+          "s": 4475,
+          "e": 5114
+        },
+        {
+          "w": "The",
+          "s": 5544,
+          "e": 5732
+        },
+        {
+          "w": "secret",
+          "s": 5747,
+          "e": 6313
+        },
+        {
+          "w": "is",
+          "s": 6459,
+          "e": 6633
+        },
+        {
+          "w": "no",
+          "s": 6648,
+          "e": 7025
+        },
+        {
+          "w": "longer",
+          "s": 7041,
+          "e": 7447
+        },
+        {
+          "w": "a",
+          "s": 7462,
+          "e": 7534
+        },
+        {
+          "w": "secret.",
+          "s": 7550,
+          "e": 8276
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "explor_ruisseau/en/audio/p07.mp3",
+      "durationMs": 8960,
+      "matchRatio": 1.0,
+      "text": "In front of the class they show their drawing. A classmate asks: “And snow?” — “Also water!” answers Sam.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 361
+        },
+        {
+          "w": "front",
+          "s": 376,
+          "e": 710
+        },
+        {
+          "w": "of",
+          "s": 725,
+          "e": 797
+        },
+        {
+          "w": "the",
+          "s": 812,
+          "e": 913
+        },
+        {
+          "w": "class",
+          "s": 928,
+          "e": 1436
+        },
+        {
+          "w": "they",
+          "s": 1451,
+          "e": 1596
+        },
+        {
+          "w": "show",
+          "s": 1611,
+          "e": 1988
+        },
+        {
+          "w": "their",
+          "s": 2004,
+          "e": 2192
+        },
+        {
+          "w": "drawing.",
+          "s": 2207,
+          "e": 2875
+        },
+        {
+          "w": "A",
+          "s": 3305,
+          "e": 3508
+        },
+        {
+          "w": "classmate",
+          "s": 3523,
+          "e": 4118
+        },
+        {
+          "w": "asks:",
+          "s": 4134,
+          "e": 4628
+        },
+        {
+          "w": "“And",
+          "s": 4802,
+          "e": 5107
+        },
+        {
+          "w": "snow?”",
+          "s": 5122,
+          "e": 5630
+        },
+        {
+          "w": "—",
+          "s": 5630,
+          "e": 6052
+        },
+        {
+          "w": "“Also",
+          "s": 6052,
+          "e": 6502
+        },
+        {
+          "w": "water!”",
+          "s": 6518,
+          "e": 7012
+        },
+        {
+          "w": "answers",
+          "s": 7433,
+          "e": 7970
+        },
+        {
+          "w": "Sam.",
+          "s": 7986,
+          "e": 8494
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "explor_ruisseau/en/audio/p08.mp3",
+      "durationMs": 6452,
+      "matchRatio": 1.0,
+      "text": "The club puts away the boots. Tomorrow: the night sky. Magic word…",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 288
+        },
+        {
+          "w": "club",
+          "s": 303,
+          "e": 637
+        },
+        {
+          "w": "puts",
+          "s": 652,
+          "e": 884
+        },
+        {
+          "w": "away",
+          "s": 899,
+          "e": 1131
+        },
+        {
+          "w": "the",
+          "s": 1146,
+          "e": 1247
+        },
+        {
+          "w": "boots.",
+          "s": 1262,
+          "e": 1857
+        },
+        {
+          "w": "Tomorrow:",
+          "s": 2288,
+          "e": 3087
+        },
+        {
+          "w": "the",
+          "s": 3451,
+          "e": 3567
+        },
+        {
+          "w": "night",
+          "s": 3581,
+          "e": 3886
+        },
+        {
+          "w": "sky.",
+          "s": 3901,
+          "e": 4438
+        },
+        {
+          "w": "Magic",
+          "s": 4861,
+          "e": 5471
+        },
+        {
+          "w": "word…",
+          "s": 5486,
+          "e": 5965
+        }
+      ]
+    }
+  ]
+}

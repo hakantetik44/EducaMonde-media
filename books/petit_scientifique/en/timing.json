@@ -1,0 +1,1144 @@
+{
+  "bookId": "gs_petit_scientifique",
+  "language": "en",
+  "title": "The Little Scientist",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "petit_scientifique/en/audio/p01.mp3",
+      "durationMs": 9012,
+      "matchRatio": 1.0,
+      "text": "Leo puts on his apron and his magnifying glass. Today the whole day is outdoors: a real science day in the garden!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Leo",
+          "s": 100,
+          "e": 521
+        },
+        {
+          "w": "puts",
+          "s": 536,
+          "e": 797
+        },
+        {
+          "w": "on",
+          "s": 812,
+          "e": 942
+        },
+        {
+          "w": "his",
+          "s": 957,
+          "e": 1116
+        },
+        {
+          "w": "apron",
+          "s": 1131,
+          "e": 1697
+        },
+        {
+          "w": "and",
+          "s": 1713,
+          "e": 1829
+        },
+        {
+          "w": "his",
+          "s": 1844,
+          "e": 2018
+        },
+        {
+          "w": "magnifying",
+          "s": 2033,
+          "e": 2759
+        },
+        {
+          "w": "glass.",
+          "s": 2774,
+          "e": 3428
+        },
+        {
+          "w": "Today",
+          "s": 3858,
+          "e": 4250
+        },
+        {
+          "w": "the",
+          "s": 4265,
+          "e": 4395
+        },
+        {
+          "w": "whole",
+          "s": 4410,
+          "e": 4729
+        },
+        {
+          "w": "day",
+          "s": 4744,
+          "e": 5121
+        },
+        {
+          "w": "is",
+          "s": 5137,
+          "e": 5340
+        },
+        {
+          "w": "outdoors:",
+          "s": 5355,
+          "e": 6110
+        },
+        {
+          "w": "a",
+          "s": 6459,
+          "e": 6531
+        },
+        {
+          "w": "real",
+          "s": 6547,
+          "e": 6968
+        },
+        {
+          "w": "science",
+          "s": 6983,
+          "e": 7491
+        },
+        {
+          "w": "day",
+          "s": 7506,
+          "e": 7709
+        },
+        {
+          "w": "in",
+          "s": 7724,
+          "e": 7825
+        },
+        {
+          "w": "the",
+          "s": 7840,
+          "e": 7927
+        },
+        {
+          "w": "garden!",
+          "s": 7942,
+          "e": 8552
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "petit_scientifique/en/audio/p02.mp3",
+      "durationMs": 9195,
+      "matchRatio": 1.0,
+      "text": "First experiment, by the vegetable patch: why do plants need water? Leo watches a dry seedling and a watered one.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "First",
+          "s": 100,
+          "e": 536
+        },
+        {
+          "w": "experiment,",
+          "s": 550,
+          "e": 1393
+        },
+        {
+          "w": "by",
+          "s": 1611,
+          "e": 1799
+        },
+        {
+          "w": "the",
+          "s": 1815,
+          "e": 1960
+        },
+        {
+          "w": "vegetable",
+          "s": 1975,
+          "e": 2570
+        },
+        {
+          "w": "patch:",
+          "s": 2585,
+          "e": 3108
+        },
+        {
+          "w": "why",
+          "s": 3501,
+          "e": 3748
+        },
+        {
+          "w": "do",
+          "s": 3762,
+          "e": 3936
+        },
+        {
+          "w": "plants",
+          "s": 3951,
+          "e": 4343
+        },
+        {
+          "w": "need",
+          "s": 4358,
+          "e": 4590
+        },
+        {
+          "w": "water?",
+          "s": 4605,
+          "e": 5070
+        },
+        {
+          "w": "Leo",
+          "s": 5500,
+          "e": 5936
+        },
+        {
+          "w": "watches",
+          "s": 5951,
+          "e": 6387
+        },
+        {
+          "w": "a",
+          "s": 6401,
+          "e": 6502
+        },
+        {
+          "w": "dry",
+          "s": 6518,
+          "e": 6823
+        },
+        {
+          "w": "seedling",
+          "s": 6837,
+          "e": 7621
+        },
+        {
+          "w": "and",
+          "s": 7651,
+          "e": 7825
+        },
+        {
+          "w": "a",
+          "s": 7840,
+          "e": 7912
+        },
+        {
+          "w": "watered",
+          "s": 7927,
+          "e": 8290
+        },
+        {
+          "w": "one.",
+          "s": 8305,
+          "e": 8711
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "petit_scientifique/en/audio/p03.mp3",
+      "durationMs": 8255,
+      "matchRatio": 1.0,
+      "text": "“What if I mix this and that, outside on the table?” Leo pours two liquids into a flask: bubbles rise!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "“What",
+          "s": 100,
+          "e": 347
+        },
+        {
+          "w": "if",
+          "s": 361,
+          "e": 448
+        },
+        {
+          "w": "I",
+          "s": 463,
+          "e": 535
+        },
+        {
+          "w": "mix",
+          "s": 550,
+          "e": 855
+        },
+        {
+          "w": "this",
+          "s": 870,
+          "e": 1146
+        },
+        {
+          "w": "and",
+          "s": 1161,
+          "e": 1277
+        },
+        {
+          "w": "that,",
+          "s": 1291,
+          "e": 1654
+        },
+        {
+          "w": "outside",
+          "s": 1960,
+          "e": 2425
+        },
+        {
+          "w": "on",
+          "s": 2440,
+          "e": 2556
+        },
+        {
+          "w": "the",
+          "s": 2570,
+          "e": 2657
+        },
+        {
+          "w": "table?”",
+          "s": 2672,
+          "e": 3180
+        },
+        {
+          "w": "Leo",
+          "s": 3611,
+          "e": 4076
+        },
+        {
+          "w": "pours",
+          "s": 4090,
+          "e": 4685
+        },
+        {
+          "w": "two",
+          "s": 4701,
+          "e": 4948
+        },
+        {
+          "w": "liquids",
+          "s": 4962,
+          "e": 5427
+        },
+        {
+          "w": "into",
+          "s": 5442,
+          "e": 5703
+        },
+        {
+          "w": "a",
+          "s": 5718,
+          "e": 5805
+        },
+        {
+          "w": "flask:",
+          "s": 5820,
+          "e": 6561
+        },
+        {
+          "w": "bubbles",
+          "s": 6721,
+          "e": 7142
+        },
+        {
+          "w": "rise!",
+          "s": 7157,
+          "e": 7767
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "petit_scientifique/en/audio/p04.mp3",
+      "durationMs": 8908,
+      "matchRatio": 1.0,
+      "text": "Another question! Near the flask Leo spots an anthill. “How organised they are!” He draws the line of ants.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Another",
+          "s": 100,
+          "e": 521
+        },
+        {
+          "w": "question!",
+          "s": 536,
+          "e": 1175
+        },
+        {
+          "w": "Near",
+          "s": 1605,
+          "e": 1939
+        },
+        {
+          "w": "the",
+          "s": 1954,
+          "e": 2055
+        },
+        {
+          "w": "flask",
+          "s": 2070,
+          "e": 2607
+        },
+        {
+          "w": "Leo",
+          "s": 2622,
+          "e": 2999
+        },
+        {
+          "w": "spots",
+          "s": 3015,
+          "e": 3494
+        },
+        {
+          "w": "an",
+          "s": 3523,
+          "e": 3682
+        },
+        {
+          "w": "anthill.",
+          "s": 3712,
+          "e": 4278
+        },
+        {
+          "w": "“How",
+          "s": 4701,
+          "e": 5064
+        },
+        {
+          "w": "organised",
+          "s": 5093,
+          "e": 5659
+        },
+        {
+          "w": "they",
+          "s": 5675,
+          "e": 5820
+        },
+        {
+          "w": "are!”",
+          "s": 5834,
+          "e": 6197
+        },
+        {
+          "w": "He",
+          "s": 6619,
+          "e": 6866
+        },
+        {
+          "w": "draws",
+          "s": 6881,
+          "e": 7331
+        },
+        {
+          "w": "the",
+          "s": 7346,
+          "e": 7491
+        },
+        {
+          "w": "line",
+          "s": 7506,
+          "e": 7753
+        },
+        {
+          "w": "of",
+          "s": 7768,
+          "e": 7869
+        },
+        {
+          "w": "ants.",
+          "s": 7884,
+          "e": 8421
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "petit_scientifique/en/audio/p05.mp3",
+      "durationMs": 8385,
+      "matchRatio": 1.0,
+      "text": "The sky turns grey over the garden. “Where does the rain that waters my seeds come from?” he wonders, looking up.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 288
+        },
+        {
+          "w": "sky",
+          "s": 303,
+          "e": 680
+        },
+        {
+          "w": "turns",
+          "s": 695,
+          "e": 1145
+        },
+        {
+          "w": "grey",
+          "s": 1161,
+          "e": 1553
+        },
+        {
+          "w": "over",
+          "s": 1568,
+          "e": 1829
+        },
+        {
+          "w": "the",
+          "s": 1844,
+          "e": 1945
+        },
+        {
+          "w": "garden.",
+          "s": 1960,
+          "e": 2541
+        },
+        {
+          "w": "“Where",
+          "s": 2971,
+          "e": 3232
+        },
+        {
+          "w": "does",
+          "s": 3247,
+          "e": 3406
+        },
+        {
+          "w": "the",
+          "s": 3422,
+          "e": 3538
+        },
+        {
+          "w": "rain",
+          "s": 3552,
+          "e": 3784
+        },
+        {
+          "w": "that",
+          "s": 3800,
+          "e": 3988
+        },
+        {
+          "w": "waters",
+          "s": 4003,
+          "e": 4439
+        },
+        {
+          "w": "my",
+          "s": 4454,
+          "e": 4613
+        },
+        {
+          "w": "seeds",
+          "s": 4628,
+          "e": 5005
+        },
+        {
+          "w": "come",
+          "s": 5020,
+          "e": 5267
+        },
+        {
+          "w": "from?”",
+          "s": 5282,
+          "e": 5703
+        },
+        {
+          "w": "he",
+          "s": 6125,
+          "e": 6372
+        },
+        {
+          "w": "wonders,",
+          "s": 6387,
+          "e": 7113
+        },
+        {
+          "w": "looking",
+          "s": 7230,
+          "e": 7564
+        },
+        {
+          "w": "up.",
+          "s": 7579,
+          "e": 7927
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "petit_scientifique/en/audio/p06.mp3",
+      "durationMs": 10188,
+      "matchRatio": 1.0,
+      "text": "The rain stops. Another question, on the bench: Leo takes out a magnet. The iron nail sticks; the wooden stick does not.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 288
+        },
+        {
+          "w": "rain",
+          "s": 303,
+          "e": 593
+        },
+        {
+          "w": "stops.",
+          "s": 608,
+          "e": 1276
+        },
+        {
+          "w": "Another",
+          "s": 1706,
+          "e": 2214
+        },
+        {
+          "w": "question,",
+          "s": 2230,
+          "e": 2898
+        },
+        {
+          "w": "on",
+          "s": 2986,
+          "e": 3131
+        },
+        {
+          "w": "the",
+          "s": 3145,
+          "e": 3246
+        },
+        {
+          "w": "bench:",
+          "s": 3262,
+          "e": 3712
+        },
+        {
+          "w": "Leo",
+          "s": 4148,
+          "e": 4482
+        },
+        {
+          "w": "takes",
+          "s": 4497,
+          "e": 4874
+        },
+        {
+          "w": "out",
+          "s": 4890,
+          "e": 5064
+        },
+        {
+          "w": "a",
+          "s": 5079,
+          "e": 5139
+        },
+        {
+          "w": "magnet.",
+          "s": 5137,
+          "e": 5849
+        },
+        {
+          "w": "The",
+          "s": 6270,
+          "e": 6502
+        },
+        {
+          "w": "iron",
+          "s": 6532,
+          "e": 6895
+        },
+        {
+          "w": "nail",
+          "s": 6910,
+          "e": 7215
+        },
+        {
+          "w": "sticks;",
+          "s": 7230,
+          "e": 7811
+        },
+        {
+          "w": "the",
+          "s": 8102,
+          "e": 8247
+        },
+        {
+          "w": "wooden",
+          "s": 8262,
+          "e": 8596
+        },
+        {
+          "w": "stick",
+          "s": 8611,
+          "e": 9017
+        },
+        {
+          "w": "does",
+          "s": 9032,
+          "e": 9220
+        },
+        {
+          "w": "not.",
+          "s": 9236,
+          "e": 9715
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "petit_scientifique/en/audio/p07.mp3",
+      "durationMs": 9535,
+      "matchRatio": 1.0,
+      "text": "Evening falls on the same day. Leo sets his telescope on the terrace. “The Moon is so close!” He draws a crater.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Evening",
+          "s": 100,
+          "e": 565
+        },
+        {
+          "w": "falls",
+          "s": 579,
+          "e": 942
+        },
+        {
+          "w": "on",
+          "s": 957,
+          "e": 1058
+        },
+        {
+          "w": "the",
+          "s": 1073,
+          "e": 1160
+        },
+        {
+          "w": "same",
+          "s": 1175,
+          "e": 1581
+        },
+        {
+          "w": "day.",
+          "s": 1597,
+          "e": 2062
+        },
+        {
+          "w": "Leo",
+          "s": 2491,
+          "e": 2927
+        },
+        {
+          "w": "sets",
+          "s": 2942,
+          "e": 3261
+        },
+        {
+          "w": "his",
+          "s": 3276,
+          "e": 3435
+        },
+        {
+          "w": "telescope",
+          "s": 3451,
+          "e": 4090
+        },
+        {
+          "w": "on",
+          "s": 4119,
+          "e": 4235
+        },
+        {
+          "w": "the",
+          "s": 4250,
+          "e": 4337
+        },
+        {
+          "w": "terrace.",
+          "s": 4352,
+          "e": 5078
+        },
+        {
+          "w": "“The",
+          "s": 5500,
+          "e": 5659
+        },
+        {
+          "w": "Moon",
+          "s": 5675,
+          "e": 5994
+        },
+        {
+          "w": "is",
+          "s": 6009,
+          "e": 6168
+        },
+        {
+          "w": "so",
+          "s": 6183,
+          "e": 6604
+        },
+        {
+          "w": "close!”",
+          "s": 6619,
+          "e": 7273
+        },
+        {
+          "w": "He",
+          "s": 7695,
+          "e": 7956
+        },
+        {
+          "w": "draws",
+          "s": 7971,
+          "e": 8348
+        },
+        {
+          "w": "a",
+          "s": 8363,
+          "e": 8423
+        },
+        {
+          "w": "crater.",
+          "s": 8436,
+          "e": 9075
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "petit_scientifique/en/audio/p08.mp3",
+      "durationMs": 11233,
+      "matchRatio": 1.0,
+      "text": "The outdoor day is over. Leo puts magnifying glass, magnet and flask in his explorer crate. He has learned: ask, try, note.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 288
+        },
+        {
+          "w": "outdoor",
+          "s": 303,
+          "e": 782
+        },
+        {
+          "w": "day",
+          "s": 797,
+          "e": 1087
+        },
+        {
+          "w": "is",
+          "s": 1102,
+          "e": 1261
+        },
+        {
+          "w": "over.",
+          "s": 1277,
+          "e": 1713
+        },
+        {
+          "w": "Leo",
+          "s": 2143,
+          "e": 2608
+        },
+        {
+          "w": "puts",
+          "s": 2622,
+          "e": 2941
+        },
+        {
+          "w": "magnifying",
+          "s": 2956,
+          "e": 3740
+        },
+        {
+          "w": "glass,",
+          "s": 3756,
+          "e": 4381
+        },
+        {
+          "w": "magnet",
+          "s": 4526,
+          "e": 5209
+        },
+        {
+          "w": "and",
+          "s": 5311,
+          "e": 5499
+        },
+        {
+          "w": "flask",
+          "s": 5515,
+          "e": 6169
+        },
+        {
+          "w": "in",
+          "s": 6183,
+          "e": 6328
+        },
+        {
+          "w": "his",
+          "s": 6343,
+          "e": 6488
+        },
+        {
+          "w": "explorer",
+          "s": 6503,
+          "e": 7128
+        },
+        {
+          "w": "crate.",
+          "s": 7143,
+          "e": 7637
+        },
+        {
+          "w": "He",
+          "s": 8058,
+          "e": 8290
+        },
+        {
+          "w": "has",
+          "s": 8305,
+          "e": 8508
+        },
+        {
+          "w": "learned:",
+          "s": 8523,
+          "e": 9017
+        },
+        {
+          "w": "ask,",
+          "s": 9323,
+          "e": 9817
+        },
+        {
+          "w": "try,",
+          "s": 9919,
+          "e": 10253
+        },
+        {
+          "w": "note.",
+          "s": 10282,
+          "e": 10761
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "petit_scientifique/en/audio/p09.mp3",
+      "durationMs": 11050,
+      "matchRatio": 1.0,
+      "text": "Before sleep he writes his whole science day: seeds, bubbles, ants, rain, magnet, Moon. The notebook is full of arrows.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Before",
+          "s": 100,
+          "e": 579
+        },
+        {
+          "w": "sleep",
+          "s": 594,
+          "e": 957
+        },
+        {
+          "w": "he",
+          "s": 972,
+          "e": 1146
+        },
+        {
+          "w": "writes",
+          "s": 1161,
+          "e": 1466
+        },
+        {
+          "w": "his",
+          "s": 1480,
+          "e": 1625
+        },
+        {
+          "w": "whole",
+          "s": 1640,
+          "e": 1916
+        },
+        {
+          "w": "science",
+          "s": 1931,
+          "e": 2468
+        },
+        {
+          "w": "day:",
+          "s": 2483,
+          "e": 2773
+        },
+        {
+          "w": "seeds,",
+          "s": 3137,
+          "e": 3776
+        },
+        {
+          "w": "bubbles,",
+          "s": 4111,
+          "e": 4721
+        },
+        {
+          "w": "ants,",
+          "s": 4896,
+          "e": 5332
+        },
+        {
+          "w": "rain,",
+          "s": 5710,
+          "e": 6189
+        },
+        {
+          "w": "magnet,",
+          "s": 6538,
+          "e": 7192
+        },
+        {
+          "w": "Moon.",
+          "s": 7222,
+          "e": 7774
+        },
+        {
+          "w": "The",
+          "s": 8204,
+          "e": 8392
+        },
+        {
+          "w": "notebook",
+          "s": 8407,
+          "e": 9046
+        },
+        {
+          "w": "is",
+          "s": 9061,
+          "e": 9293
+        },
+        {
+          "w": "full",
+          "s": 9308,
+          "e": 9729
+        },
+        {
+          "w": "of",
+          "s": 9744,
+          "e": 9874
+        },
+        {
+          "w": "arrows.",
+          "s": 9904,
+          "e": 10587
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "petit_scientifique/en/audio/p10.mp3",
+      "durationMs": 8411,
+      "matchRatio": 1.0,
+      "text": "One day, many linked questions: that is science! And you — what will your next question be? Magic word…",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "One",
+          "s": 100,
+          "e": 463
+        },
+        {
+          "w": "day,",
+          "s": 477,
+          "e": 854
+        },
+        {
+          "w": "many",
+          "s": 943,
+          "e": 1262
+        },
+        {
+          "w": "linked",
+          "s": 1277,
+          "e": 1524
+        },
+        {
+          "w": "questions:",
+          "s": 1538,
+          "e": 2293
+        },
+        {
+          "w": "that",
+          "s": 2585,
+          "e": 2788
+        },
+        {
+          "w": "is",
+          "s": 2803,
+          "e": 2933
+        },
+        {
+          "w": "science!",
+          "s": 2948,
+          "e": 3703
+        },
+        {
+          "w": "And",
+          "s": 4134,
+          "e": 4410
+        },
+        {
+          "w": "you",
+          "s": 4439,
+          "e": 4686
+        },
+        {
+          "w": "—",
+          "s": 4686,
+          "e": 4948
+        },
+        {
+          "w": "what",
+          "s": 4948,
+          "e": 5078
+        },
+        {
+          "w": "will",
+          "s": 5093,
+          "e": 5209
+        },
+        {
+          "w": "your",
+          "s": 5224,
+          "e": 5340
+        },
+        {
+          "w": "next",
+          "s": 5355,
+          "e": 5602
+        },
+        {
+          "w": "question",
+          "s": 5616,
+          "e": 6066
+        },
+        {
+          "w": "be?",
+          "s": 6081,
+          "e": 6400
+        },
+        {
+          "w": "Magic",
+          "s": 6823,
+          "e": 7433
+        },
+        {
+          "w": "word…",
+          "s": 7448,
+          "e": 7927
+        }
+      ]
+    }
+  ]
+}

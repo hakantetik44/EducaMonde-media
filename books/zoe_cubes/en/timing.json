@@ -1,0 +1,5394 @@
+{
+  "bookId": "gs_zoe_cubes",
+  "language": "en",
+  "title": "Zoé and the Cubes",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "zoe_cubes/en/audio/p01.mp3",
+      "durationMs": 24451,
+      "matchRatio": 1.0,
+      "text": "That morning Zoé enters the classroom with stars in her eyes. On the big table hundreds of colourful cubes await her: red, blue, green and yellow. The teacher smiles and announces: “Today we are architects!” Zoé clenches her fists with joy. She already knows what she wants to do: build the tallest tower in the world.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "That",
+          "s": 100,
+          "e": 376
+        },
+        {
+          "w": "morning",
+          "s": 390,
+          "e": 811
+        },
+        {
+          "w": "Zoé",
+          "s": 826,
+          "e": 1203
+        },
+        {
+          "w": "enters",
+          "s": 1248,
+          "e": 1684
+        },
+        {
+          "w": "the",
+          "s": 1698,
+          "e": 1814
+        },
+        {
+          "w": "classroom",
+          "s": 1829,
+          "e": 2468
+        },
+        {
+          "w": "with",
+          "s": 2483,
+          "e": 2657
+        },
+        {
+          "w": "stars",
+          "s": 2672,
+          "e": 3209
+        },
+        {
+          "w": "in",
+          "s": 3225,
+          "e": 3297
+        },
+        {
+          "w": "her",
+          "s": 3312,
+          "e": 3457
+        },
+        {
+          "w": "eyes.",
+          "s": 3472,
+          "e": 4024
+        },
+        {
+          "w": "On",
+          "s": 4454,
+          "e": 4686
+        },
+        {
+          "w": "the",
+          "s": 4701,
+          "e": 4802
+        },
+        {
+          "w": "big",
+          "s": 4817,
+          "e": 5093
+        },
+        {
+          "w": "table",
+          "s": 5108,
+          "e": 5485
+        },
+        {
+          "w": "hundreds",
+          "s": 5500,
+          "e": 6066
+        },
+        {
+          "w": "of",
+          "s": 6081,
+          "e": 6197
+        },
+        {
+          "w": "colourful",
+          "s": 6212,
+          "e": 6764
+        },
+        {
+          "w": "cubes",
+          "s": 6779,
+          "e": 7171
+        },
+        {
+          "w": "await",
+          "s": 7186,
+          "e": 7520
+        },
+        {
+          "w": "her:",
+          "s": 7535,
+          "e": 7811
+        },
+        {
+          "w": "red,",
+          "s": 8320,
+          "e": 8697
+        },
+        {
+          "w": "blue,",
+          "s": 9090,
+          "e": 9496
+        },
+        {
+          "w": "green",
+          "s": 9948,
+          "e": 10471
+        },
+        {
+          "w": "and",
+          "s": 10486,
+          "e": 10631
+        },
+        {
+          "w": "yellow.",
+          "s": 10645,
+          "e": 11211
+        },
+        {
+          "w": "The",
+          "s": 11634,
+          "e": 11822
+        },
+        {
+          "w": "teacher",
+          "s": 11837,
+          "e": 12258
+        },
+        {
+          "w": "smiles",
+          "s": 12273,
+          "e": 12927
+        },
+        {
+          "w": "and",
+          "s": 12942,
+          "e": 13101
+        },
+        {
+          "w": "announces:",
+          "s": 13116,
+          "e": 13871
+        },
+        {
+          "w": "“Today",
+          "s": 14221,
+          "e": 14569
+        },
+        {
+          "w": "we",
+          "s": 14584,
+          "e": 14758
+        },
+        {
+          "w": "are",
+          "s": 14773,
+          "e": 14947
+        },
+        {
+          "w": "architects!”",
+          "s": 14962,
+          "e": 15775
+        },
+        {
+          "w": "Zoé",
+          "s": 16198,
+          "e": 16721
+        },
+        {
+          "w": "clenches",
+          "s": 16736,
+          "e": 17259
+        },
+        {
+          "w": "her",
+          "s": 17273,
+          "e": 17461
+        },
+        {
+          "w": "fists",
+          "s": 17477,
+          "e": 17971
+        },
+        {
+          "w": "with",
+          "s": 17986,
+          "e": 18174
+        },
+        {
+          "w": "joy.",
+          "s": 18189,
+          "e": 18683
+        },
+        {
+          "w": "She",
+          "s": 19105,
+          "e": 19468
+        },
+        {
+          "w": "already",
+          "s": 19497,
+          "e": 19874
+        },
+        {
+          "w": "knows",
+          "s": 19890,
+          "e": 20253
+        },
+        {
+          "w": "what",
+          "s": 20268,
+          "e": 20442
+        },
+        {
+          "w": "she",
+          "s": 20456,
+          "e": 20630
+        },
+        {
+          "w": "wants",
+          "s": 20645,
+          "e": 20877
+        },
+        {
+          "w": "to",
+          "s": 20893,
+          "e": 20980
+        },
+        {
+          "w": "do:",
+          "s": 20994,
+          "e": 21386
+        },
+        {
+          "w": "build",
+          "s": 21779,
+          "e": 22026
+        },
+        {
+          "w": "the",
+          "s": 22041,
+          "e": 22128
+        },
+        {
+          "w": "tallest",
+          "s": 22143,
+          "e": 22768
+        },
+        {
+          "w": "tower",
+          "s": 22782,
+          "e": 23188
+        },
+        {
+          "w": "in",
+          "s": 23204,
+          "e": 23291
+        },
+        {
+          "w": "the",
+          "s": 23305,
+          "e": 23406
+        },
+        {
+          "w": "world.",
+          "s": 23422,
+          "e": 23974
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "zoe_cubes/en/audio/p02.mp3",
+      "durationMs": 24947,
+      "matchRatio": 1.0,
+      "text": "Zoé places the first red cube right in the centre of the table. Then a second, a third, always one on top of the other. Her tower grows like a little skyscraper. Elias, sitting beside her, watches it rise and whispers: “Careful — it will wobble.” Zoé does not listen yet: she wants to go higher, always higher.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Zoé",
+          "s": 100,
+          "e": 594
+        },
+        {
+          "w": "places",
+          "s": 608,
+          "e": 1160
+        },
+        {
+          "w": "the",
+          "s": 1175,
+          "e": 1305
+        },
+        {
+          "w": "first",
+          "s": 1320,
+          "e": 1770
+        },
+        {
+          "w": "red",
+          "s": 1786,
+          "e": 2018
+        },
+        {
+          "w": "cube",
+          "s": 2033,
+          "e": 2439
+        },
+        {
+          "w": "right",
+          "s": 2498,
+          "e": 2817
+        },
+        {
+          "w": "in",
+          "s": 2832,
+          "e": 2962
+        },
+        {
+          "w": "the",
+          "s": 2977,
+          "e": 3064
+        },
+        {
+          "w": "centre",
+          "s": 3079,
+          "e": 3544
+        },
+        {
+          "w": "of",
+          "s": 3559,
+          "e": 3646
+        },
+        {
+          "w": "the",
+          "s": 3661,
+          "e": 3748
+        },
+        {
+          "w": "table.",
+          "s": 3762,
+          "e": 4299
+        },
+        {
+          "w": "Then",
+          "s": 4730,
+          "e": 4991
+        },
+        {
+          "w": "a",
+          "s": 5006,
+          "e": 5078
+        },
+        {
+          "w": "second,",
+          "s": 5093,
+          "e": 5659
+        },
+        {
+          "w": "a",
+          "s": 5747,
+          "e": 5834
+        },
+        {
+          "w": "third,",
+          "s": 5863,
+          "e": 6400
+        },
+        {
+          "w": "always",
+          "s": 6677,
+          "e": 7127
+        },
+        {
+          "w": "one",
+          "s": 7143,
+          "e": 7361
+        },
+        {
+          "w": "on",
+          "s": 7375,
+          "e": 7563
+        },
+        {
+          "w": "top",
+          "s": 7579,
+          "e": 7898
+        },
+        {
+          "w": "of",
+          "s": 7913,
+          "e": 8014
+        },
+        {
+          "w": "the",
+          "s": 8029,
+          "e": 8159
+        },
+        {
+          "w": "other.",
+          "s": 8175,
+          "e": 8625
+        },
+        {
+          "w": "Her",
+          "s": 9047,
+          "e": 9323
+        },
+        {
+          "w": "tower",
+          "s": 9337,
+          "e": 9802
+        },
+        {
+          "w": "grows",
+          "s": 9817,
+          "e": 10282
+        },
+        {
+          "w": "like",
+          "s": 10297,
+          "e": 10544
+        },
+        {
+          "w": "a",
+          "s": 10616,
+          "e": 10703
+        },
+        {
+          "w": "little",
+          "s": 10718,
+          "e": 11139
+        },
+        {
+          "w": "skyscraper.",
+          "s": 11154,
+          "e": 12127
+        },
+        {
+          "w": "Elias,",
+          "s": 12550,
+          "e": 13465
+        },
+        {
+          "w": "sitting",
+          "s": 13814,
+          "e": 14191
+        },
+        {
+          "w": "beside",
+          "s": 14206,
+          "e": 14656
+        },
+        {
+          "w": "her,",
+          "s": 14672,
+          "e": 14948
+        },
+        {
+          "w": "watches",
+          "s": 15297,
+          "e": 15747
+        },
+        {
+          "w": "it",
+          "s": 15762,
+          "e": 15907
+        },
+        {
+          "w": "rise",
+          "s": 15922,
+          "e": 16459
+        },
+        {
+          "w": "and",
+          "s": 16474,
+          "e": 16735
+        },
+        {
+          "w": "whispers:",
+          "s": 16750,
+          "e": 17476
+        },
+        {
+          "w": "“Careful",
+          "s": 17797,
+          "e": 18334
+        },
+        {
+          "w": "—",
+          "s": 18334,
+          "e": 18436
+        },
+        {
+          "w": "it",
+          "s": 18436,
+          "e": 18537
+        },
+        {
+          "w": "will",
+          "s": 18552,
+          "e": 18682
+        },
+        {
+          "w": "wobble.”",
+          "s": 18698,
+          "e": 19235
+        },
+        {
+          "w": "Zoé",
+          "s": 19657,
+          "e": 20165
+        },
+        {
+          "w": "does",
+          "s": 20180,
+          "e": 20383
+        },
+        {
+          "w": "not",
+          "s": 20398,
+          "e": 20659
+        },
+        {
+          "w": "listen",
+          "s": 20675,
+          "e": 21009
+        },
+        {
+          "w": "yet:",
+          "s": 21023,
+          "e": 21342
+        },
+        {
+          "w": "she",
+          "s": 21750,
+          "e": 21968
+        },
+        {
+          "w": "wants",
+          "s": 21983,
+          "e": 22215
+        },
+        {
+          "w": "to",
+          "s": 22230,
+          "e": 22346
+        },
+        {
+          "w": "go",
+          "s": 22361,
+          "e": 22549
+        },
+        {
+          "w": "higher,",
+          "s": 22564,
+          "e": 23159
+        },
+        {
+          "w": "always",
+          "s": 23494,
+          "e": 23900
+        },
+        {
+          "w": "higher.",
+          "s": 23916,
+          "e": 24468
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "zoe_cubes/en/audio/p03.mp3",
+      "durationMs": 24346,
+      "matchRatio": 1.0,
+      "text": "At ten cubes high the tower starts to shake. Puff! Everything collapses on the table with a sharp noise. Zoé opens her mouth wide, a little disappointed. The teacher comes over gently: “A tower needs a solid base. Try widening the bottom.” Zoé nods. She understands you must think before you build.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "At",
+          "s": 100,
+          "e": 376
+        },
+        {
+          "w": "ten",
+          "s": 390,
+          "e": 724
+        },
+        {
+          "w": "cubes",
+          "s": 739,
+          "e": 1087
+        },
+        {
+          "w": "high",
+          "s": 1102,
+          "e": 1320
+        },
+        {
+          "w": "the",
+          "s": 1335,
+          "e": 1451
+        },
+        {
+          "w": "tower",
+          "s": 1466,
+          "e": 1902
+        },
+        {
+          "w": "starts",
+          "s": 1916,
+          "e": 2322
+        },
+        {
+          "w": "to",
+          "s": 2338,
+          "e": 2439
+        },
+        {
+          "w": "shake.",
+          "s": 2454,
+          "e": 2991
+        },
+        {
+          "w": "Puff!",
+          "s": 3422,
+          "e": 4047
+        },
+        {
+          "w": "Everything",
+          "s": 4468,
+          "e": 5078
+        },
+        {
+          "w": "collapses",
+          "s": 5093,
+          "e": 5805
+        },
+        {
+          "w": "on",
+          "s": 5820,
+          "e": 5965
+        },
+        {
+          "w": "the",
+          "s": 5980,
+          "e": 6067
+        },
+        {
+          "w": "table",
+          "s": 6081,
+          "e": 6560
+        },
+        {
+          "w": "with",
+          "s": 6576,
+          "e": 6735
+        },
+        {
+          "w": "a",
+          "s": 6750,
+          "e": 6810
+        },
+        {
+          "w": "sharp",
+          "s": 6808,
+          "e": 7214
+        },
+        {
+          "w": "noise.",
+          "s": 7230,
+          "e": 7869
+        },
+        {
+          "w": "Zoé",
+          "s": 8291,
+          "e": 8843
+        },
+        {
+          "w": "opens",
+          "s": 8858,
+          "e": 9294
+        },
+        {
+          "w": "her",
+          "s": 9308,
+          "e": 9453
+        },
+        {
+          "w": "mouth",
+          "s": 9468,
+          "e": 9860
+        },
+        {
+          "w": "wide,",
+          "s": 9875,
+          "e": 10383
+        },
+        {
+          "w": "a",
+          "s": 10893,
+          "e": 10953
+        },
+        {
+          "w": "little",
+          "s": 10965,
+          "e": 11342
+        },
+        {
+          "w": "disappointed.",
+          "s": 11358,
+          "e": 12317
+        },
+        {
+          "w": "The",
+          "s": 12738,
+          "e": 12926
+        },
+        {
+          "w": "teacher",
+          "s": 12942,
+          "e": 13421
+        },
+        {
+          "w": "comes",
+          "s": 13436,
+          "e": 13828
+        },
+        {
+          "w": "over",
+          "s": 13843,
+          "e": 14133
+        },
+        {
+          "w": "gently:",
+          "s": 14148,
+          "e": 14671
+        },
+        {
+          "w": "“A",
+          "s": 15122,
+          "e": 15182
+        },
+        {
+          "w": "tower",
+          "s": 15195,
+          "e": 15747
+        },
+        {
+          "w": "needs",
+          "s": 15762,
+          "e": 16009
+        },
+        {
+          "w": "a",
+          "s": 16023,
+          "e": 16095
+        },
+        {
+          "w": "solid",
+          "s": 16111,
+          "e": 16605
+        },
+        {
+          "w": "base.",
+          "s": 16619,
+          "e": 17185
+        },
+        {
+          "w": "Try",
+          "s": 17608,
+          "e": 18029
+        },
+        {
+          "w": "widening",
+          "s": 18044,
+          "e": 18581
+        },
+        {
+          "w": "the",
+          "s": 18596,
+          "e": 18697
+        },
+        {
+          "w": "bottom.”",
+          "s": 18712,
+          "e": 19337
+        },
+        {
+          "w": "Zoé",
+          "s": 19759,
+          "e": 20180
+        },
+        {
+          "w": "nods.",
+          "s": 20195,
+          "e": 20834
+        },
+        {
+          "w": "She",
+          "s": 21256,
+          "e": 21590
+        },
+        {
+          "w": "understands",
+          "s": 21605,
+          "e": 22302
+        },
+        {
+          "w": "you",
+          "s": 22317,
+          "e": 22389
+        },
+        {
+          "w": "must",
+          "s": 22404,
+          "e": 22680
+        },
+        {
+          "w": "think",
+          "s": 22695,
+          "e": 22898
+        },
+        {
+          "w": "before",
+          "s": 22913,
+          "e": 23261
+        },
+        {
+          "w": "you",
+          "s": 23276,
+          "e": 23377
+        },
+        {
+          "w": "build.",
+          "s": 23393,
+          "e": 23872
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "zoe_cubes/en/audio/p04.mp3",
+      "durationMs": 19958,
+      "matchRatio": 1.0,
+      "text": "This time Zoé places four blue cubes side by side to make a big square. Then she adds a smaller layer on top, then another. Her tower looks like a soft pyramid. Elias smiles: “Now it doesn’t move!” Zoé is proud: she has found the secret of balance.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "This",
+          "s": 100,
+          "e": 419
+        },
+        {
+          "w": "time",
+          "s": 434,
+          "e": 768
+        },
+        {
+          "w": "Zoé",
+          "s": 783,
+          "e": 1131
+        },
+        {
+          "w": "places",
+          "s": 1146,
+          "e": 1800
+        },
+        {
+          "w": "four",
+          "s": 1815,
+          "e": 2221
+        },
+        {
+          "w": "blue",
+          "s": 2236,
+          "e": 2454
+        },
+        {
+          "w": "cubes",
+          "s": 2469,
+          "e": 2905
+        },
+        {
+          "w": "side",
+          "s": 2919,
+          "e": 3325
+        },
+        {
+          "w": "by",
+          "s": 3341,
+          "e": 3500
+        },
+        {
+          "w": "side",
+          "s": 3515,
+          "e": 3921
+        },
+        {
+          "w": "to",
+          "s": 3937,
+          "e": 4024
+        },
+        {
+          "w": "make",
+          "s": 4038,
+          "e": 4241
+        },
+        {
+          "w": "a",
+          "s": 4256,
+          "e": 4343
+        },
+        {
+          "w": "big",
+          "s": 4358,
+          "e": 4648
+        },
+        {
+          "w": "square.",
+          "s": 4663,
+          "e": 5258
+        },
+        {
+          "w": "Then",
+          "s": 5689,
+          "e": 6008
+        },
+        {
+          "w": "she",
+          "s": 6023,
+          "e": 6255
+        },
+        {
+          "w": "adds",
+          "s": 6270,
+          "e": 6488
+        },
+        {
+          "w": "a",
+          "s": 6503,
+          "e": 6575
+        },
+        {
+          "w": "smaller",
+          "s": 6590,
+          "e": 7098
+        },
+        {
+          "w": "layer",
+          "s": 7113,
+          "e": 7345
+        },
+        {
+          "w": "on",
+          "s": 7361,
+          "e": 7506
+        },
+        {
+          "w": "top,",
+          "s": 7520,
+          "e": 7941
+        },
+        {
+          "w": "then",
+          "s": 8175,
+          "e": 8320
+        },
+        {
+          "w": "another.",
+          "s": 8334,
+          "e": 8857
+        },
+        {
+          "w": "Her",
+          "s": 9279,
+          "e": 9555
+        },
+        {
+          "w": "tower",
+          "s": 9570,
+          "e": 10049
+        },
+        {
+          "w": "looks",
+          "s": 10064,
+          "e": 10311
+        },
+        {
+          "w": "like",
+          "s": 10326,
+          "e": 10514
+        },
+        {
+          "w": "a",
+          "s": 10529,
+          "e": 10601
+        },
+        {
+          "w": "soft",
+          "s": 10616,
+          "e": 11066
+        },
+        {
+          "w": "pyramid.",
+          "s": 11081,
+          "e": 11706
+        },
+        {
+          "w": "Elias",
+          "s": 12128,
+          "e": 12796
+        },
+        {
+          "w": "smiles:",
+          "s": 12811,
+          "e": 13436
+        },
+        {
+          "w": "“Now",
+          "s": 13625,
+          "e": 13886
+        },
+        {
+          "w": "it",
+          "s": 13901,
+          "e": 13988
+        },
+        {
+          "w": "doesn’t",
+          "s": 14003,
+          "e": 14322
+        },
+        {
+          "w": "move!”",
+          "s": 14337,
+          "e": 14903
+        },
+        {
+          "w": "Zoé",
+          "s": 15326,
+          "e": 15892
+        },
+        {
+          "w": "is",
+          "s": 15907,
+          "e": 16081
+        },
+        {
+          "w": "proud:",
+          "s": 16096,
+          "e": 16677
+        },
+        {
+          "w": "she",
+          "s": 17099,
+          "e": 17287
+        },
+        {
+          "w": "has",
+          "s": 17302,
+          "e": 17505
+        },
+        {
+          "w": "found",
+          "s": 17520,
+          "e": 17912
+        },
+        {
+          "w": "the",
+          "s": 17927,
+          "e": 18043
+        },
+        {
+          "w": "secret",
+          "s": 18058,
+          "e": 18581
+        },
+        {
+          "w": "of",
+          "s": 18596,
+          "e": 18726
+        },
+        {
+          "w": "balance.",
+          "s": 18741,
+          "e": 19482
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "zoe_cubes/en/audio/p05.mp3",
+      "durationMs": 20349,
+      "matchRatio": 1.0,
+      "text": "The teacher shows wooden triangles next to the cubes. “Look,” she says, “a house roof often looks like a triangle.” Zoé slides two red triangles on top of her tower. Suddenly her castle comes alive in her imagination. She whispers: “Welcome to Zoé’s castle!”",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 274
+        },
+        {
+          "w": "teacher",
+          "s": 288,
+          "e": 753
+        },
+        {
+          "w": "shows",
+          "s": 768,
+          "e": 1145
+        },
+        {
+          "w": "wooden",
+          "s": 1161,
+          "e": 1451
+        },
+        {
+          "w": "triangles",
+          "s": 1466,
+          "e": 2134
+        },
+        {
+          "w": "next",
+          "s": 2163,
+          "e": 2511
+        },
+        {
+          "w": "to",
+          "s": 2527,
+          "e": 2599
+        },
+        {
+          "w": "the",
+          "s": 2614,
+          "e": 2730
+        },
+        {
+          "w": "cubes.",
+          "s": 2745,
+          "e": 3399
+        },
+        {
+          "w": "“Look,”",
+          "s": 3829,
+          "e": 4221
+        },
+        {
+          "w": "she",
+          "s": 4294,
+          "e": 4482
+        },
+        {
+          "w": "says,",
+          "s": 4497,
+          "e": 4962
+        },
+        {
+          "w": "“a",
+          "s": 5137,
+          "e": 5209
+        },
+        {
+          "w": "house",
+          "s": 5224,
+          "e": 5616
+        },
+        {
+          "w": "roof",
+          "s": 5631,
+          "e": 5907
+        },
+        {
+          "w": "often",
+          "s": 5936,
+          "e": 6357
+        },
+        {
+          "w": "looks",
+          "s": 6372,
+          "e": 6619
+        },
+        {
+          "w": "like",
+          "s": 6634,
+          "e": 6837
+        },
+        {
+          "w": "a",
+          "s": 6852,
+          "e": 6924
+        },
+        {
+          "w": "triangle.”",
+          "s": 6939,
+          "e": 7709
+        },
+        {
+          "w": "Zoé",
+          "s": 8131,
+          "e": 8639
+        },
+        {
+          "w": "slides",
+          "s": 8654,
+          "e": 9264
+        },
+        {
+          "w": "two",
+          "s": 9279,
+          "e": 9598
+        },
+        {
+          "w": "red",
+          "s": 9613,
+          "e": 9831
+        },
+        {
+          "w": "triangles",
+          "s": 9846,
+          "e": 10529
+        },
+        {
+          "w": "on",
+          "s": 10544,
+          "e": 10776
+        },
+        {
+          "w": "top",
+          "s": 10791,
+          "e": 11096
+        },
+        {
+          "w": "of",
+          "s": 11111,
+          "e": 11198
+        },
+        {
+          "w": "her",
+          "s": 11212,
+          "e": 11357
+        },
+        {
+          "w": "tower.",
+          "s": 11372,
+          "e": 11938
+        },
+        {
+          "w": "Suddenly",
+          "s": 12361,
+          "e": 12986
+        },
+        {
+          "w": "her",
+          "s": 13000,
+          "e": 13203
+        },
+        {
+          "w": "castle",
+          "s": 13218,
+          "e": 13857
+        },
+        {
+          "w": "comes",
+          "s": 13872,
+          "e": 14278
+        },
+        {
+          "w": "alive",
+          "s": 14294,
+          "e": 14875
+        },
+        {
+          "w": "in",
+          "s": 14890,
+          "e": 14962
+        },
+        {
+          "w": "her",
+          "s": 14977,
+          "e": 15136
+        },
+        {
+          "w": "imagination.",
+          "s": 15151,
+          "e": 16241
+        },
+        {
+          "w": "She",
+          "s": 16663,
+          "e": 16982
+        },
+        {
+          "w": "whispers:",
+          "s": 16997,
+          "e": 17752
+        },
+        {
+          "w": "“Welcome",
+          "s": 18102,
+          "e": 18596
+        },
+        {
+          "w": "to",
+          "s": 18611,
+          "e": 18727
+        },
+        {
+          "w": "Zoé’s",
+          "s": 18741,
+          "e": 19191
+        },
+        {
+          "w": "castle!”",
+          "s": 19206,
+          "e": 19860
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "zoe_cubes/en/audio/p06.mp3",
+      "durationMs": 21342,
+      "matchRatio": 1.0,
+      "text": "After playtime Zoé and Elias sort the cubes by colour. Red with red, blue with blue, green with green. “If we alternate the colours, the tower will be even prettier,” Elias suggests. Zoé agrees with enthusiasm. Together they build a striped tower like a rainbow.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "After",
+          "s": 100,
+          "e": 550
+        },
+        {
+          "w": "playtime",
+          "s": 565,
+          "e": 1160
+        },
+        {
+          "w": "Zoé",
+          "s": 1175,
+          "e": 1698
+        },
+        {
+          "w": "and",
+          "s": 1713,
+          "e": 1901
+        },
+        {
+          "w": "Elias",
+          "s": 1916,
+          "e": 2599
+        },
+        {
+          "w": "sort",
+          "s": 2643,
+          "e": 2991
+        },
+        {
+          "w": "the",
+          "s": 3006,
+          "e": 3107
+        },
+        {
+          "w": "cubes",
+          "s": 3123,
+          "e": 3660
+        },
+        {
+          "w": "by",
+          "s": 3675,
+          "e": 3849
+        },
+        {
+          "w": "colour.",
+          "s": 3864,
+          "e": 4416
+        },
+        {
+          "w": "Red",
+          "s": 4846,
+          "e": 5194
+        },
+        {
+          "w": "with",
+          "s": 5209,
+          "e": 5397
+        },
+        {
+          "w": "red,",
+          "s": 5413,
+          "e": 5805
+        },
+        {
+          "w": "blue",
+          "s": 6154,
+          "e": 6488
+        },
+        {
+          "w": "with",
+          "s": 6503,
+          "e": 6691
+        },
+        {
+          "w": "blue,",
+          "s": 6706,
+          "e": 7171
+        },
+        {
+          "w": "green",
+          "s": 7608,
+          "e": 8000
+        },
+        {
+          "w": "with",
+          "s": 8015,
+          "e": 8203
+        },
+        {
+          "w": "green.",
+          "s": 8218,
+          "e": 8784
+        },
+        {
+          "w": "“If",
+          "s": 9206,
+          "e": 9453
+        },
+        {
+          "w": "we",
+          "s": 9468,
+          "e": 9598
+        },
+        {
+          "w": "alternate",
+          "s": 9613,
+          "e": 10121
+        },
+        {
+          "w": "the",
+          "s": 10137,
+          "e": 10224
+        },
+        {
+          "w": "colours,",
+          "s": 10238,
+          "e": 10775
+        },
+        {
+          "w": "the",
+          "s": 11154,
+          "e": 11270
+        },
+        {
+          "w": "tower",
+          "s": 11285,
+          "e": 11793
+        },
+        {
+          "w": "will",
+          "s": 11808,
+          "e": 11953
+        },
+        {
+          "w": "be",
+          "s": 11968,
+          "e": 12186
+        },
+        {
+          "w": "even",
+          "s": 12230,
+          "e": 12564
+        },
+        {
+          "w": "prettier,”",
+          "s": 12579,
+          "e": 13174
+        },
+        {
+          "w": "Elias",
+          "s": 13349,
+          "e": 13988
+        },
+        {
+          "w": "suggests.",
+          "s": 14003,
+          "e": 14802
+        },
+        {
+          "w": "Zoé",
+          "s": 15224,
+          "e": 15674
+        },
+        {
+          "w": "agrees",
+          "s": 15689,
+          "e": 16241
+        },
+        {
+          "w": "with",
+          "s": 16256,
+          "e": 16401
+        },
+        {
+          "w": "enthusiasm.",
+          "s": 16416,
+          "e": 17433
+        },
+        {
+          "w": "Together",
+          "s": 17855,
+          "e": 18436
+        },
+        {
+          "w": "they",
+          "s": 18451,
+          "e": 18596
+        },
+        {
+          "w": "build",
+          "s": 18611,
+          "e": 18916
+        },
+        {
+          "w": "a",
+          "s": 18930,
+          "e": 18990
+        },
+        {
+          "w": "striped",
+          "s": 19003,
+          "e": 19453
+        },
+        {
+          "w": "tower",
+          "s": 19468,
+          "e": 19904
+        },
+        {
+          "w": "like",
+          "s": 19919,
+          "e": 20151
+        },
+        {
+          "w": "a",
+          "s": 20180,
+          "e": 20240
+        },
+        {
+          "w": "rainbow.",
+          "s": 20253,
+          "e": 20878
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "zoe_cubes/en/audio/p07.mp3",
+      "durationMs": 22204,
+      "matchRatio": 1.0,
+      "text": "Zoé decides not to make a simple tower anymore, but a real castle. She places cubes in a line to make thick walls. Two round towers guard the entrance, and in the centre an imaginary courtyard. Elias adds a door with a cube lying down. The teacher applauds: “What a lovely space you invented!”",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Zoé",
+          "s": 100,
+          "e": 550
+        },
+        {
+          "w": "decides",
+          "s": 565,
+          "e": 1131
+        },
+        {
+          "w": "not",
+          "s": 1146,
+          "e": 1364
+        },
+        {
+          "w": "to",
+          "s": 1379,
+          "e": 1451
+        },
+        {
+          "w": "make",
+          "s": 1466,
+          "e": 1640
+        },
+        {
+          "w": "a",
+          "s": 1655,
+          "e": 1727
+        },
+        {
+          "w": "simple",
+          "s": 1742,
+          "e": 2178
+        },
+        {
+          "w": "tower",
+          "s": 2193,
+          "e": 2643
+        },
+        {
+          "w": "anymore,",
+          "s": 2658,
+          "e": 3253
+        },
+        {
+          "w": "but",
+          "s": 3486,
+          "e": 3689
+        },
+        {
+          "w": "a",
+          "s": 3704,
+          "e": 3764
+        },
+        {
+          "w": "real",
+          "s": 3762,
+          "e": 4125
+        },
+        {
+          "w": "castle.",
+          "s": 4140,
+          "e": 4750
+        },
+        {
+          "w": "She",
+          "s": 5180,
+          "e": 5456
+        },
+        {
+          "w": "places",
+          "s": 5471,
+          "e": 5950
+        },
+        {
+          "w": "cubes",
+          "s": 5965,
+          "e": 6459
+        },
+        {
+          "w": "in",
+          "s": 6474,
+          "e": 6604
+        },
+        {
+          "w": "a",
+          "s": 6619,
+          "e": 6691
+        },
+        {
+          "w": "line",
+          "s": 6706,
+          "e": 7098
+        },
+        {
+          "w": "to",
+          "s": 7113,
+          "e": 7214
+        },
+        {
+          "w": "make",
+          "s": 7230,
+          "e": 7520
+        },
+        {
+          "w": "thick",
+          "s": 7535,
+          "e": 7767
+        },
+        {
+          "w": "walls.",
+          "s": 7782,
+          "e": 8377
+        },
+        {
+          "w": "Two",
+          "s": 8800,
+          "e": 9163
+        },
+        {
+          "w": "round",
+          "s": 9177,
+          "e": 9438
+        },
+        {
+          "w": "towers",
+          "s": 9454,
+          "e": 9933
+        },
+        {
+          "w": "guard",
+          "s": 9948,
+          "e": 10238
+        },
+        {
+          "w": "the",
+          "s": 10253,
+          "e": 10325
+        },
+        {
+          "w": "entrance,",
+          "s": 10340,
+          "e": 10950
+        },
+        {
+          "w": "and",
+          "s": 11241,
+          "e": 11488
+        },
+        {
+          "w": "in",
+          "s": 11518,
+          "e": 11634
+        },
+        {
+          "w": "the",
+          "s": 11648,
+          "e": 11735
+        },
+        {
+          "w": "centre",
+          "s": 11750,
+          "e": 12302
+        },
+        {
+          "w": "an",
+          "s": 12346,
+          "e": 12447
+        },
+        {
+          "w": "imaginary",
+          "s": 12462,
+          "e": 13232
+        },
+        {
+          "w": "courtyard.",
+          "s": 13247,
+          "e": 14031
+        },
+        {
+          "w": "Elias",
+          "s": 14454,
+          "e": 15122
+        },
+        {
+          "w": "adds",
+          "s": 15151,
+          "e": 15383
+        },
+        {
+          "w": "a",
+          "s": 15398,
+          "e": 15514
+        },
+        {
+          "w": "door",
+          "s": 15529,
+          "e": 15906
+        },
+        {
+          "w": "with",
+          "s": 15922,
+          "e": 16096
+        },
+        {
+          "w": "a",
+          "s": 16111,
+          "e": 16171
+        },
+        {
+          "w": "cube",
+          "s": 16183,
+          "e": 16633
+        },
+        {
+          "w": "lying",
+          "s": 16648,
+          "e": 16953
+        },
+        {
+          "w": "down.",
+          "s": 16968,
+          "e": 17447
+        },
+        {
+          "w": "The",
+          "s": 17869,
+          "e": 18057
+        },
+        {
+          "w": "teacher",
+          "s": 18073,
+          "e": 18494
+        },
+        {
+          "w": "applauds:",
+          "s": 18509,
+          "e": 19119
+        },
+        {
+          "w": "“What",
+          "s": 19541,
+          "e": 19729
+        },
+        {
+          "w": "a",
+          "s": 19759,
+          "e": 19831
+        },
+        {
+          "w": "lovely",
+          "s": 19846,
+          "e": 20441
+        },
+        {
+          "w": "space",
+          "s": 20456,
+          "e": 20892
+        },
+        {
+          "w": "you",
+          "s": 20907,
+          "e": 21008
+        },
+        {
+          "w": "invented!”",
+          "s": 21023,
+          "e": 21720
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "zoe_cubes/en/audio/p08.mp3",
+      "durationMs": 23066,
+      "matchRatio": 1.0,
+      "text": "The teacher takes out a plastic ruler and measures Zoé’s tower. “Twenty centimetres! That’s today’s record,” she announces. Zoé compares her tower with Nina’s, a little smaller. “Mine is taller, but yours is wider,” Nina says without being upset. Zoé answers: “We could merge them tomorrow!”",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "teacher",
+          "s": 318,
+          "e": 812
+        },
+        {
+          "w": "takes",
+          "s": 826,
+          "e": 1174
+        },
+        {
+          "w": "out",
+          "s": 1190,
+          "e": 1364
+        },
+        {
+          "w": "a",
+          "s": 1379,
+          "e": 1451
+        },
+        {
+          "w": "plastic",
+          "s": 1466,
+          "e": 2047
+        },
+        {
+          "w": "ruler",
+          "s": 2062,
+          "e": 2657
+        },
+        {
+          "w": "and",
+          "s": 2672,
+          "e": 2817
+        },
+        {
+          "w": "measures",
+          "s": 2832,
+          "e": 3311
+        },
+        {
+          "w": "Zoé’s",
+          "s": 3326,
+          "e": 3762
+        },
+        {
+          "w": "tower.",
+          "s": 3777,
+          "e": 4343
+        },
+        {
+          "w": "“Twenty",
+          "s": 4773,
+          "e": 5238
+        },
+        {
+          "w": "centimetres!",
+          "s": 5253,
+          "e": 6125
+        },
+        {
+          "w": "That’s",
+          "s": 6547,
+          "e": 6953
+        },
+        {
+          "w": "today’s",
+          "s": 6968,
+          "e": 7404
+        },
+        {
+          "w": "record,”",
+          "s": 7419,
+          "e": 8000
+        },
+        {
+          "w": "she",
+          "s": 8102,
+          "e": 8305
+        },
+        {
+          "w": "announces.",
+          "s": 8320,
+          "e": 9148
+        },
+        {
+          "w": "Zoé",
+          "s": 9570,
+          "e": 10064
+        },
+        {
+          "w": "compares",
+          "s": 10079,
+          "e": 10631
+        },
+        {
+          "w": "her",
+          "s": 10645,
+          "e": 10819
+        },
+        {
+          "w": "tower",
+          "s": 10834,
+          "e": 11342
+        },
+        {
+          "w": "with",
+          "s": 11358,
+          "e": 11546
+        },
+        {
+          "w": "Nina’s,",
+          "s": 11561,
+          "e": 12215
+        },
+        {
+          "w": "a",
+          "s": 12462,
+          "e": 12549
+        },
+        {
+          "w": "little",
+          "s": 12564,
+          "e": 12985
+        },
+        {
+          "w": "smaller.",
+          "s": 13000,
+          "e": 13654
+        },
+        {
+          "w": "“Mine",
+          "s": 14076,
+          "e": 14439
+        },
+        {
+          "w": "is",
+          "s": 14454,
+          "e": 14584
+        },
+        {
+          "w": "taller,",
+          "s": 14599,
+          "e": 15165
+        },
+        {
+          "w": "but",
+          "s": 15311,
+          "e": 15529
+        },
+        {
+          "w": "yours",
+          "s": 15544,
+          "e": 15921
+        },
+        {
+          "w": "is",
+          "s": 15936,
+          "e": 16081
+        },
+        {
+          "w": "wider,”",
+          "s": 16096,
+          "e": 16648
+        },
+        {
+          "w": "Nina",
+          "s": 16794,
+          "e": 17200
+        },
+        {
+          "w": "says",
+          "s": 17215,
+          "e": 17665
+        },
+        {
+          "w": "without",
+          "s": 17680,
+          "e": 18057
+        },
+        {
+          "w": "being",
+          "s": 18073,
+          "e": 18349
+        },
+        {
+          "w": "upset.",
+          "s": 18363,
+          "e": 18988
+        },
+        {
+          "w": "Zoé",
+          "s": 19410,
+          "e": 19860
+        },
+        {
+          "w": "answers:",
+          "s": 19875,
+          "e": 20514
+        },
+        {
+          "w": "“We",
+          "s": 20863,
+          "e": 21008
+        },
+        {
+          "w": "could",
+          "s": 21023,
+          "e": 21197
+        },
+        {
+          "w": "merge",
+          "s": 21212,
+          "e": 21575
+        },
+        {
+          "w": "them",
+          "s": 21590,
+          "e": 21808
+        },
+        {
+          "w": "tomorrow!”",
+          "s": 21823,
+          "e": 22578
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "zoe_cubes/en/audio/p09.mp3",
+      "durationMs": 26096,
+      "matchRatio": 1.0,
+      "text": "On the classroom wall the teacher hangs photos of real buildings. A cathedral, a white house, a big stone bridge. Zoé comes closer and observes the shapes: squares, rectangles, triangles everywhere. “Architects use the same shapes as our cubes,” the teacher explains. Zoé feels as if the whole world is a huge building game.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "On",
+          "s": 100,
+          "e": 347
+        },
+        {
+          "w": "the",
+          "s": 361,
+          "e": 448
+        },
+        {
+          "w": "classroom",
+          "s": 463,
+          "e": 1117
+        },
+        {
+          "w": "wall",
+          "s": 1131,
+          "e": 1392
+        },
+        {
+          "w": "the",
+          "s": 1408,
+          "e": 1524
+        },
+        {
+          "w": "teacher",
+          "s": 1538,
+          "e": 2003
+        },
+        {
+          "w": "hangs",
+          "s": 2018,
+          "e": 2410
+        },
+        {
+          "w": "photos",
+          "s": 2425,
+          "e": 2904
+        },
+        {
+          "w": "of",
+          "s": 2919,
+          "e": 3049
+        },
+        {
+          "w": "real",
+          "s": 3065,
+          "e": 3355
+        },
+        {
+          "w": "buildings.",
+          "s": 3370,
+          "e": 4125
+        },
+        {
+          "w": "A",
+          "s": 4555,
+          "e": 4773
+        },
+        {
+          "w": "cathedral,",
+          "s": 4788,
+          "e": 5587
+        },
+        {
+          "w": "a",
+          "s": 5718,
+          "e": 5819
+        },
+        {
+          "w": "white",
+          "s": 5834,
+          "e": 6153
+        },
+        {
+          "w": "house,",
+          "s": 6169,
+          "e": 6648
+        },
+        {
+          "w": "a",
+          "s": 6750,
+          "e": 6880
+        },
+        {
+          "w": "big",
+          "s": 6910,
+          "e": 7258
+        },
+        {
+          "w": "stone",
+          "s": 7273,
+          "e": 7738
+        },
+        {
+          "w": "bridge.",
+          "s": 7753,
+          "e": 8276
+        },
+        {
+          "w": "Zoé",
+          "s": 8698,
+          "e": 9206
+        },
+        {
+          "w": "comes",
+          "s": 9221,
+          "e": 9613
+        },
+        {
+          "w": "closer",
+          "s": 9628,
+          "e": 10456
+        },
+        {
+          "w": "and",
+          "s": 10500,
+          "e": 10645
+        },
+        {
+          "w": "observes",
+          "s": 10660,
+          "e": 11168
+        },
+        {
+          "w": "the",
+          "s": 11183,
+          "e": 11284
+        },
+        {
+          "w": "shapes:",
+          "s": 11300,
+          "e": 11852
+        },
+        {
+          "w": "squares,",
+          "s": 12215,
+          "e": 12985
+        },
+        {
+          "w": "rectangles,",
+          "s": 13378,
+          "e": 14221
+        },
+        {
+          "w": "triangles",
+          "s": 14395,
+          "e": 15179
+        },
+        {
+          "w": "everywhere.",
+          "s": 15209,
+          "e": 15964
+        },
+        {
+          "w": "“Architects",
+          "s": 16387,
+          "e": 17157
+        },
+        {
+          "w": "use",
+          "s": 17172,
+          "e": 17390
+        },
+        {
+          "w": "the",
+          "s": 17404,
+          "e": 17520
+        },
+        {
+          "w": "same",
+          "s": 17535,
+          "e": 18014
+        },
+        {
+          "w": "shapes",
+          "s": 18029,
+          "e": 18435
+        },
+        {
+          "w": "as",
+          "s": 18451,
+          "e": 18581
+        },
+        {
+          "w": "our",
+          "s": 18596,
+          "e": 18755
+        },
+        {
+          "w": "cubes,”",
+          "s": 18770,
+          "e": 19365
+        },
+        {
+          "w": "the",
+          "s": 19686,
+          "e": 19802
+        },
+        {
+          "w": "teacher",
+          "s": 19817,
+          "e": 20223
+        },
+        {
+          "w": "explains.",
+          "s": 20238,
+          "e": 21124
+        },
+        {
+          "w": "Zoé",
+          "s": 21547,
+          "e": 22012
+        },
+        {
+          "w": "feels",
+          "s": 22026,
+          "e": 22563
+        },
+        {
+          "w": "as",
+          "s": 22579,
+          "e": 22767
+        },
+        {
+          "w": "if",
+          "s": 22782,
+          "e": 22912
+        },
+        {
+          "w": "the",
+          "s": 22927,
+          "e": 23028
+        },
+        {
+          "w": "whole",
+          "s": 23044,
+          "e": 23363
+        },
+        {
+          "w": "world",
+          "s": 23378,
+          "e": 23814
+        },
+        {
+          "w": "is",
+          "s": 23858,
+          "e": 24003
+        },
+        {
+          "w": "a",
+          "s": 24018,
+          "e": 24090
+        },
+        {
+          "w": "huge",
+          "s": 24105,
+          "e": 24715
+        },
+        {
+          "w": "building",
+          "s": 24730,
+          "e": 25122
+        },
+        {
+          "w": "game.",
+          "s": 25137,
+          "e": 25631
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "zoe_cubes/en/audio/p10.mp3",
+      "durationMs": 21394,
+      "matchRatio": 1.0,
+      "text": "In her notebook Zoé draws the building of her dreams. It has ten floors, a garden on the roof and a blue door. She adds arrows to show where to place the cubes tomorrow. Elias looks over her shoulder: “You should put a guard tower here.” Zoé laughs and adds a little turret in orange pencil.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "her",
+          "s": 318,
+          "e": 477
+        },
+        {
+          "w": "notebook",
+          "s": 492,
+          "e": 1029
+        },
+        {
+          "w": "Zoé",
+          "s": 1059,
+          "e": 1538
+        },
+        {
+          "w": "draws",
+          "s": 1611,
+          "e": 2061
+        },
+        {
+          "w": "the",
+          "s": 2076,
+          "e": 2206
+        },
+        {
+          "w": "building",
+          "s": 2222,
+          "e": 2745
+        },
+        {
+          "w": "of",
+          "s": 2759,
+          "e": 2860
+        },
+        {
+          "w": "her",
+          "s": 2876,
+          "e": 3035
+        },
+        {
+          "w": "dreams.",
+          "s": 3050,
+          "e": 3863
+        },
+        {
+          "w": "It",
+          "s": 4294,
+          "e": 4468
+        },
+        {
+          "w": "has",
+          "s": 4483,
+          "e": 4730
+        },
+        {
+          "w": "ten",
+          "s": 4744,
+          "e": 5107
+        },
+        {
+          "w": "floors,",
+          "s": 5122,
+          "e": 5717
+        },
+        {
+          "w": "a",
+          "s": 5863,
+          "e": 5964
+        },
+        {
+          "w": "garden",
+          "s": 5980,
+          "e": 6372
+        },
+        {
+          "w": "on",
+          "s": 6387,
+          "e": 6517
+        },
+        {
+          "w": "the",
+          "s": 6532,
+          "e": 6648
+        },
+        {
+          "w": "roof",
+          "s": 6663,
+          "e": 7069
+        },
+        {
+          "w": "and",
+          "s": 7186,
+          "e": 7331
+        },
+        {
+          "w": "a",
+          "s": 7346,
+          "e": 7406
+        },
+        {
+          "w": "blue",
+          "s": 7419,
+          "e": 7753
+        },
+        {
+          "w": "door.",
+          "s": 7768,
+          "e": 8276
+        },
+        {
+          "w": "She",
+          "s": 8698,
+          "e": 9032
+        },
+        {
+          "w": "adds",
+          "s": 9047,
+          "e": 9323
+        },
+        {
+          "w": "arrows",
+          "s": 9410,
+          "e": 9831
+        },
+        {
+          "w": "to",
+          "s": 9846,
+          "e": 9947
+        },
+        {
+          "w": "show",
+          "s": 9962,
+          "e": 10281
+        },
+        {
+          "w": "where",
+          "s": 10297,
+          "e": 10485
+        },
+        {
+          "w": "to",
+          "s": 10500,
+          "e": 10587
+        },
+        {
+          "w": "place",
+          "s": 10602,
+          "e": 10936
+        },
+        {
+          "w": "the",
+          "s": 10951,
+          "e": 11067
+        },
+        {
+          "w": "cubes",
+          "s": 11081,
+          "e": 11546
+        },
+        {
+          "w": "tomorrow.",
+          "s": 11561,
+          "e": 12186
+        },
+        {
+          "w": "Elias",
+          "s": 12608,
+          "e": 13262
+        },
+        {
+          "w": "looks",
+          "s": 13276,
+          "e": 13552
+        },
+        {
+          "w": "over",
+          "s": 13567,
+          "e": 13828
+        },
+        {
+          "w": "her",
+          "s": 13843,
+          "e": 14002
+        },
+        {
+          "w": "shoulder:",
+          "s": 14018,
+          "e": 14526
+        },
+        {
+          "w": "“You",
+          "s": 14948,
+          "e": 15008
+        },
+        {
+          "w": "should",
+          "s": 15020,
+          "e": 15223
+        },
+        {
+          "w": "put",
+          "s": 15238,
+          "e": 15397
+        },
+        {
+          "w": "a",
+          "s": 15413,
+          "e": 15485
+        },
+        {
+          "w": "guard",
+          "s": 15500,
+          "e": 15819
+        },
+        {
+          "w": "tower",
+          "s": 15834,
+          "e": 16255
+        },
+        {
+          "w": "here.”",
+          "s": 16270,
+          "e": 16647
+        },
+        {
+          "w": "Zoé",
+          "s": 17070,
+          "e": 17520
+        },
+        {
+          "w": "laughs",
+          "s": 17535,
+          "e": 18072
+        },
+        {
+          "w": "and",
+          "s": 18087,
+          "e": 18377
+        },
+        {
+          "w": "adds",
+          "s": 18407,
+          "e": 18639
+        },
+        {
+          "w": "a",
+          "s": 18669,
+          "e": 18756
+        },
+        {
+          "w": "little",
+          "s": 18770,
+          "e": 19176
+        },
+        {
+          "w": "turret",
+          "s": 19192,
+          "e": 19657
+        },
+        {
+          "w": "in",
+          "s": 19686,
+          "e": 19889
+        },
+        {
+          "w": "orange",
+          "s": 19904,
+          "e": 20281
+        },
+        {
+          "w": "pencil.",
+          "s": 20297,
+          "e": 20922
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "zoe_cubes/en/audio/p11.mp3",
+      "durationMs": 22021,
+      "matchRatio": 1.0,
+      "text": "To link two castles Zoé lays a row of cubes as a bridge. But the bridge bends in the middle and cubes roll on the table. “Something is missing underneath,” Nina says thoughtfully. Zoé stands a cube under the centre of the bridge. Miracle: the bridge holds at last! She keeps this tip for later.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "To",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "link",
+          "s": 332,
+          "e": 666
+        },
+        {
+          "w": "two",
+          "s": 681,
+          "e": 913
+        },
+        {
+          "w": "castles",
+          "s": 928,
+          "e": 1494
+        },
+        {
+          "w": "Zoé",
+          "s": 1524,
+          "e": 1960
+        },
+        {
+          "w": "lays",
+          "s": 1975,
+          "e": 2294
+        },
+        {
+          "w": "a",
+          "s": 2309,
+          "e": 2369
+        },
+        {
+          "w": "row",
+          "s": 2367,
+          "e": 2715
+        },
+        {
+          "w": "of",
+          "s": 2730,
+          "e": 2860
+        },
+        {
+          "w": "cubes",
+          "s": 2876,
+          "e": 3370
+        },
+        {
+          "w": "as",
+          "s": 3384,
+          "e": 3529
+        },
+        {
+          "w": "a",
+          "s": 3544,
+          "e": 3616
+        },
+        {
+          "w": "bridge.",
+          "s": 3631,
+          "e": 4154
+        },
+        {
+          "w": "But",
+          "s": 4584,
+          "e": 4831
+        },
+        {
+          "w": "the",
+          "s": 4846,
+          "e": 4962
+        },
+        {
+          "w": "bridge",
+          "s": 4977,
+          "e": 5340
+        },
+        {
+          "w": "bends",
+          "s": 5355,
+          "e": 5718
+        },
+        {
+          "w": "in",
+          "s": 5733,
+          "e": 5849
+        },
+        {
+          "w": "the",
+          "s": 5863,
+          "e": 5935
+        },
+        {
+          "w": "middle",
+          "s": 5951,
+          "e": 6401
+        },
+        {
+          "w": "and",
+          "s": 6416,
+          "e": 6561
+        },
+        {
+          "w": "cubes",
+          "s": 6576,
+          "e": 7026
+        },
+        {
+          "w": "roll",
+          "s": 7041,
+          "e": 7389
+        },
+        {
+          "w": "on",
+          "s": 7404,
+          "e": 7534
+        },
+        {
+          "w": "the",
+          "s": 7550,
+          "e": 7637
+        },
+        {
+          "w": "table.",
+          "s": 7651,
+          "e": 8246
+        },
+        {
+          "w": "“Something",
+          "s": 8669,
+          "e": 9250
+        },
+        {
+          "w": "is",
+          "s": 9265,
+          "e": 9410
+        },
+        {
+          "w": "missing",
+          "s": 9425,
+          "e": 9831
+        },
+        {
+          "w": "underneath,”",
+          "s": 9846,
+          "e": 10529
+        },
+        {
+          "w": "Nina",
+          "s": 10907,
+          "e": 11343
+        },
+        {
+          "w": "says",
+          "s": 11358,
+          "e": 11735
+        },
+        {
+          "w": "thoughtfully.",
+          "s": 11750,
+          "e": 12462
+        },
+        {
+          "w": "Zoé",
+          "s": 12884,
+          "e": 13392
+        },
+        {
+          "w": "stands",
+          "s": 13407,
+          "e": 13901
+        },
+        {
+          "w": "a",
+          "s": 13916,
+          "e": 13976
+        },
+        {
+          "w": "cube",
+          "s": 13988,
+          "e": 14511
+        },
+        {
+          "w": "under",
+          "s": 14555,
+          "e": 14802
+        },
+        {
+          "w": "the",
+          "s": 14817,
+          "e": 14918
+        },
+        {
+          "w": "centre",
+          "s": 14933,
+          "e": 15369
+        },
+        {
+          "w": "of",
+          "s": 15384,
+          "e": 15485
+        },
+        {
+          "w": "the",
+          "s": 15500,
+          "e": 15601
+        },
+        {
+          "w": "bridge.",
+          "s": 15616,
+          "e": 16124
+        },
+        {
+          "w": "Miracle:",
+          "s": 16547,
+          "e": 17317
+        },
+        {
+          "w": "the",
+          "s": 17651,
+          "e": 17781
+        },
+        {
+          "w": "bridge",
+          "s": 17797,
+          "e": 18160
+        },
+        {
+          "w": "holds",
+          "s": 18175,
+          "e": 18567
+        },
+        {
+          "w": "at",
+          "s": 18581,
+          "e": 18726
+        },
+        {
+          "w": "last!",
+          "s": 18741,
+          "e": 19322
+        },
+        {
+          "w": "She",
+          "s": 19744,
+          "e": 20049
+        },
+        {
+          "w": "keeps",
+          "s": 20064,
+          "e": 20369
+        },
+        {
+          "w": "this",
+          "s": 20384,
+          "e": 20631
+        },
+        {
+          "w": "tip",
+          "s": 20645,
+          "e": 20892
+        },
+        {
+          "w": "for",
+          "s": 20907,
+          "e": 21037
+        },
+        {
+          "w": "later.",
+          "s": 21052,
+          "e": 21546
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "zoe_cubes/en/audio/p12.mp3",
+      "durationMs": 22936,
+      "matchRatio": 1.0,
+      "text": "The teacher sets a challenge: build something that does not fall when you blow on it. Zoé blows hard on her first tower: it wobbles. She widens the base again and crosses the cubes like bricks. This time the tower barely moves. “I understand,” says Zoé: “the wider at the bottom, the stronger!”",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "teacher",
+          "s": 318,
+          "e": 783
+        },
+        {
+          "w": "sets",
+          "s": 797,
+          "e": 1102
+        },
+        {
+          "w": "a",
+          "s": 1117,
+          "e": 1177
+        },
+        {
+          "w": "challenge:",
+          "s": 1190,
+          "e": 1902
+        },
+        {
+          "w": "build",
+          "s": 2367,
+          "e": 2628
+        },
+        {
+          "w": "something",
+          "s": 2643,
+          "e": 3049
+        },
+        {
+          "w": "that",
+          "s": 3065,
+          "e": 3224
+        },
+        {
+          "w": "does",
+          "s": 3239,
+          "e": 3427
+        },
+        {
+          "w": "not",
+          "s": 3443,
+          "e": 3733
+        },
+        {
+          "w": "fall",
+          "s": 3748,
+          "e": 4111
+        },
+        {
+          "w": "when",
+          "s": 4126,
+          "e": 4256
+        },
+        {
+          "w": "you",
+          "s": 4271,
+          "e": 4387
+        },
+        {
+          "w": "blow",
+          "s": 4402,
+          "e": 4736
+        },
+        {
+          "w": "on",
+          "s": 4751,
+          "e": 4910
+        },
+        {
+          "w": "it.",
+          "s": 4925,
+          "e": 5186
+        },
+        {
+          "w": "Zoé",
+          "s": 5616,
+          "e": 6110
+        },
+        {
+          "w": "blows",
+          "s": 6125,
+          "e": 6561
+        },
+        {
+          "w": "hard",
+          "s": 6576,
+          "e": 7012
+        },
+        {
+          "w": "on",
+          "s": 7026,
+          "e": 7156
+        },
+        {
+          "w": "her",
+          "s": 7172,
+          "e": 7346
+        },
+        {
+          "w": "first",
+          "s": 7361,
+          "e": 7753
+        },
+        {
+          "w": "tower:",
+          "s": 7768,
+          "e": 8276
+        },
+        {
+          "w": "it",
+          "s": 8596,
+          "e": 8697
+        },
+        {
+          "w": "wobbles.",
+          "s": 8712,
+          "e": 9366
+        },
+        {
+          "w": "She",
+          "s": 9788,
+          "e": 10122
+        },
+        {
+          "w": "widens",
+          "s": 10137,
+          "e": 10587
+        },
+        {
+          "w": "the",
+          "s": 10602,
+          "e": 10718
+        },
+        {
+          "w": "base",
+          "s": 10733,
+          "e": 11038
+        },
+        {
+          "w": "again",
+          "s": 11052,
+          "e": 11546
+        },
+        {
+          "w": "and",
+          "s": 11648,
+          "e": 11880
+        },
+        {
+          "w": "crosses",
+          "s": 11895,
+          "e": 12520
+        },
+        {
+          "w": "the",
+          "s": 12535,
+          "e": 12665
+        },
+        {
+          "w": "cubes",
+          "s": 12680,
+          "e": 13290
+        },
+        {
+          "w": "like",
+          "s": 13305,
+          "e": 13639
+        },
+        {
+          "w": "bricks.",
+          "s": 13654,
+          "e": 14293
+        },
+        {
+          "w": "This",
+          "s": 14715,
+          "e": 15049
+        },
+        {
+          "w": "time",
+          "s": 15064,
+          "e": 15412
+        },
+        {
+          "w": "the",
+          "s": 15427,
+          "e": 15528
+        },
+        {
+          "w": "tower",
+          "s": 15544,
+          "e": 16096
+        },
+        {
+          "w": "barely",
+          "s": 16111,
+          "e": 16445
+        },
+        {
+          "w": "moves.",
+          "s": 16459,
+          "e": 17156
+        },
+        {
+          "w": "“I",
+          "s": 17579,
+          "e": 17840
+        },
+        {
+          "w": "understand,”",
+          "s": 17855,
+          "e": 18668
+        },
+        {
+          "w": "says",
+          "s": 18770,
+          "e": 19104
+        },
+        {
+          "w": "Zoé:",
+          "s": 19119,
+          "e": 19598
+        },
+        {
+          "w": "“the",
+          "s": 20035,
+          "e": 20165
+        },
+        {
+          "w": "wider",
+          "s": 20180,
+          "e": 20630
+        },
+        {
+          "w": "at",
+          "s": 20645,
+          "e": 20732
+        },
+        {
+          "w": "the",
+          "s": 20747,
+          "e": 20848
+        },
+        {
+          "w": "bottom,",
+          "s": 20863,
+          "e": 21444
+        },
+        {
+          "w": "the",
+          "s": 21547,
+          "e": 21663
+        },
+        {
+          "w": "stronger!”",
+          "s": 21677,
+          "e": 22461
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "zoe_cubes/en/audio/p13.mp3",
+      "durationMs": 20480,
+      "matchRatio": 1.0,
+      "text": "Nina shows a symmetrical tower: the same number of cubes left and right. “It’s like a mirror,” she explains. Zoé tries too and finds it very beautiful. She places a green cube in the centre, like a heart. Her creation looks like a giant flower made of cubes.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Nina",
+          "s": 100,
+          "e": 594
+        },
+        {
+          "w": "shows",
+          "s": 608,
+          "e": 985
+        },
+        {
+          "w": "a",
+          "s": 1001,
+          "e": 1073
+        },
+        {
+          "w": "symmetrical",
+          "s": 1088,
+          "e": 1800
+        },
+        {
+          "w": "tower:",
+          "s": 1815,
+          "e": 2294
+        },
+        {
+          "w": "the",
+          "s": 2818,
+          "e": 2919
+        },
+        {
+          "w": "same",
+          "s": 2934,
+          "e": 3355
+        },
+        {
+          "w": "number",
+          "s": 3370,
+          "e": 3689
+        },
+        {
+          "w": "of",
+          "s": 3704,
+          "e": 3834
+        },
+        {
+          "w": "cubes",
+          "s": 3850,
+          "e": 4387
+        },
+        {
+          "w": "left",
+          "s": 4402,
+          "e": 4896
+        },
+        {
+          "w": "and",
+          "s": 4969,
+          "e": 5114
+        },
+        {
+          "w": "right.",
+          "s": 5129,
+          "e": 5477
+        },
+        {
+          "w": "“It’s",
+          "s": 5907,
+          "e": 6183
+        },
+        {
+          "w": "like",
+          "s": 6198,
+          "e": 6445
+        },
+        {
+          "w": "a",
+          "s": 6459,
+          "e": 6531
+        },
+        {
+          "w": "mirror,”",
+          "s": 6547,
+          "e": 7128
+        },
+        {
+          "w": "she",
+          "s": 7215,
+          "e": 7403
+        },
+        {
+          "w": "explains.",
+          "s": 7419,
+          "e": 8378
+        },
+        {
+          "w": "Zoé",
+          "s": 8800,
+          "e": 9221
+        },
+        {
+          "w": "tries",
+          "s": 9236,
+          "e": 9701
+        },
+        {
+          "w": "too",
+          "s": 9715,
+          "e": 10151
+        },
+        {
+          "w": "and",
+          "s": 10195,
+          "e": 10543
+        },
+        {
+          "w": "finds",
+          "s": 10558,
+          "e": 10979
+        },
+        {
+          "w": "it",
+          "s": 10994,
+          "e": 11124
+        },
+        {
+          "w": "very",
+          "s": 11140,
+          "e": 11459
+        },
+        {
+          "w": "beautiful.",
+          "s": 11474,
+          "e": 12142
+        },
+        {
+          "w": "She",
+          "s": 12564,
+          "e": 12854
+        },
+        {
+          "w": "places",
+          "s": 12869,
+          "e": 13363
+        },
+        {
+          "w": "a",
+          "s": 13378,
+          "e": 13450
+        },
+        {
+          "w": "green",
+          "s": 13465,
+          "e": 13871
+        },
+        {
+          "w": "cube",
+          "s": 13887,
+          "e": 14279
+        },
+        {
+          "w": "in",
+          "s": 14294,
+          "e": 14395
+        },
+        {
+          "w": "the",
+          "s": 14410,
+          "e": 14511
+        },
+        {
+          "w": "centre,",
+          "s": 14526,
+          "e": 15136
+        },
+        {
+          "w": "like",
+          "s": 15268,
+          "e": 15471
+        },
+        {
+          "w": "a",
+          "s": 15486,
+          "e": 15546
+        },
+        {
+          "w": "heart.",
+          "s": 15544,
+          "e": 16038
+        },
+        {
+          "w": "Her",
+          "s": 16459,
+          "e": 16749
+        },
+        {
+          "w": "creation",
+          "s": 16765,
+          "e": 17433
+        },
+        {
+          "w": "looks",
+          "s": 17448,
+          "e": 17680
+        },
+        {
+          "w": "like",
+          "s": 17695,
+          "e": 17883
+        },
+        {
+          "w": "a",
+          "s": 17898,
+          "e": 17985
+        },
+        {
+          "w": "giant",
+          "s": 18000,
+          "e": 18450
+        },
+        {
+          "w": "flower",
+          "s": 18465,
+          "e": 18915
+        },
+        {
+          "w": "made",
+          "s": 18930,
+          "e": 19177
+        },
+        {
+          "w": "of",
+          "s": 19192,
+          "e": 19308
+        },
+        {
+          "w": "cubes.",
+          "s": 19323,
+          "e": 20006
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "zoe_cubes/en/audio/p14.mp3",
+      "durationMs": 21891,
+      "matchRatio": 1.0,
+      "text": "At the end of the morning each group presents its construction to the class. Zoé explains calmly: “First my tower fell, then I widened the base.” Her classmates listen carefully. When she finishes, everyone applauds. Zoé blushes a little, but her heart is light as a feather.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "At",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "the",
+          "s": 318,
+          "e": 419
+        },
+        {
+          "w": "end",
+          "s": 434,
+          "e": 695
+        },
+        {
+          "w": "of",
+          "s": 710,
+          "e": 797
+        },
+        {
+          "w": "the",
+          "s": 812,
+          "e": 899
+        },
+        {
+          "w": "morning",
+          "s": 913,
+          "e": 1407
+        },
+        {
+          "w": "each",
+          "s": 1422,
+          "e": 1683
+        },
+        {
+          "w": "group",
+          "s": 1698,
+          "e": 2104
+        },
+        {
+          "w": "presents",
+          "s": 2134,
+          "e": 2599
+        },
+        {
+          "w": "its",
+          "s": 2614,
+          "e": 2788
+        },
+        {
+          "w": "construction",
+          "s": 2803,
+          "e": 3602
+        },
+        {
+          "w": "to",
+          "s": 3617,
+          "e": 3718
+        },
+        {
+          "w": "the",
+          "s": 3733,
+          "e": 3849
+        },
+        {
+          "w": "class.",
+          "s": 3864,
+          "e": 4518
+        },
+        {
+          "w": "Zoé",
+          "s": 4948,
+          "e": 5340
+        },
+        {
+          "w": "explains",
+          "s": 5355,
+          "e": 5936
+        },
+        {
+          "w": "calmly:",
+          "s": 5951,
+          "e": 6561
+        },
+        {
+          "w": "“First",
+          "s": 7012,
+          "e": 7389
+        },
+        {
+          "w": "my",
+          "s": 7404,
+          "e": 7534
+        },
+        {
+          "w": "tower",
+          "s": 7550,
+          "e": 8044
+        },
+        {
+          "w": "fell,",
+          "s": 8058,
+          "e": 8508
+        },
+        {
+          "w": "then",
+          "s": 8814,
+          "e": 8988
+        },
+        {
+          "w": "I",
+          "s": 9003,
+          "e": 9104
+        },
+        {
+          "w": "widened",
+          "s": 9119,
+          "e": 9613
+        },
+        {
+          "w": "the",
+          "s": 9628,
+          "e": 9729
+        },
+        {
+          "w": "base.”",
+          "s": 9744,
+          "e": 10310
+        },
+        {
+          "w": "Her",
+          "s": 10733,
+          "e": 11038
+        },
+        {
+          "w": "classmates",
+          "s": 11052,
+          "e": 11938
+        },
+        {
+          "w": "listen",
+          "s": 11954,
+          "e": 12462
+        },
+        {
+          "w": "carefully.",
+          "s": 12477,
+          "e": 13174
+        },
+        {
+          "w": "When",
+          "s": 13596,
+          "e": 13857
+        },
+        {
+          "w": "she",
+          "s": 13872,
+          "e": 14090
+        },
+        {
+          "w": "finishes,",
+          "s": 14105,
+          "e": 14962
+        },
+        {
+          "w": "everyone",
+          "s": 15209,
+          "e": 15674
+        },
+        {
+          "w": "applauds.",
+          "s": 15689,
+          "e": 16459
+        },
+        {
+          "w": "Zoé",
+          "s": 16881,
+          "e": 17404
+        },
+        {
+          "w": "blushes",
+          "s": 17419,
+          "e": 17971
+        },
+        {
+          "w": "a",
+          "s": 17986,
+          "e": 18046
+        },
+        {
+          "w": "little,",
+          "s": 18058,
+          "e": 18523
+        },
+        {
+          "w": "but",
+          "s": 18887,
+          "e": 19032
+        },
+        {
+          "w": "her",
+          "s": 19047,
+          "e": 19265
+        },
+        {
+          "w": "heart",
+          "s": 19279,
+          "e": 19729
+        },
+        {
+          "w": "is",
+          "s": 19861,
+          "e": 20035
+        },
+        {
+          "w": "light",
+          "s": 20050,
+          "e": 20602
+        },
+        {
+          "w": "as",
+          "s": 20631,
+          "e": 20776
+        },
+        {
+          "w": "a",
+          "s": 20791,
+          "e": 20863
+        },
+        {
+          "w": "feather.",
+          "s": 20878,
+          "e": 21401
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "zoe_cubes/en/audio/p15.mp3",
+      "durationMs": 20715,
+      "matchRatio": 1.0,
+      "text": "Coming back from playtime Zoé looks at the yard with new eyes. The staircase steps look like stacked cubes. The windows are rectangles; the canteen roof forms a triangle. “Shapes are everywhere!” she exclaims to Elias. Elias nods: “You’ve become a real architect.”",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Coming",
+          "s": 100,
+          "e": 506
+        },
+        {
+          "w": "back",
+          "s": 521,
+          "e": 811
+        },
+        {
+          "w": "from",
+          "s": 826,
+          "e": 1029
+        },
+        {
+          "w": "playtime",
+          "s": 1044,
+          "e": 1669
+        },
+        {
+          "w": "Zoé",
+          "s": 1684,
+          "e": 2090
+        },
+        {
+          "w": "looks",
+          "s": 2163,
+          "e": 2439
+        },
+        {
+          "w": "at",
+          "s": 2454,
+          "e": 2541
+        },
+        {
+          "w": "the",
+          "s": 2556,
+          "e": 2628
+        },
+        {
+          "w": "yard",
+          "s": 2643,
+          "e": 3064
+        },
+        {
+          "w": "with",
+          "s": 3079,
+          "e": 3253
+        },
+        {
+          "w": "new",
+          "s": 3268,
+          "e": 3544
+        },
+        {
+          "w": "eyes.",
+          "s": 3559,
+          "e": 4053
+        },
+        {
+          "w": "The",
+          "s": 4483,
+          "e": 4671
+        },
+        {
+          "w": "staircase",
+          "s": 4686,
+          "e": 5281
+        },
+        {
+          "w": "steps",
+          "s": 5297,
+          "e": 5660
+        },
+        {
+          "w": "look",
+          "s": 5675,
+          "e": 5849
+        },
+        {
+          "w": "like",
+          "s": 5863,
+          "e": 6095
+        },
+        {
+          "w": "stacked",
+          "s": 6140,
+          "e": 6532
+        },
+        {
+          "w": "cubes.",
+          "s": 6547,
+          "e": 7113
+        },
+        {
+          "w": "The",
+          "s": 7535,
+          "e": 7767
+        },
+        {
+          "w": "windows",
+          "s": 7782,
+          "e": 8276
+        },
+        {
+          "w": "are",
+          "s": 8291,
+          "e": 8450
+        },
+        {
+          "w": "rectangles;",
+          "s": 8465,
+          "e": 9264
+        },
+        {
+          "w": "the",
+          "s": 9628,
+          "e": 9744
+        },
+        {
+          "w": "canteen",
+          "s": 9759,
+          "e": 10456
+        },
+        {
+          "w": "roof",
+          "s": 10471,
+          "e": 10776
+        },
+        {
+          "w": "forms",
+          "s": 10791,
+          "e": 11299
+        },
+        {
+          "w": "a",
+          "s": 11314,
+          "e": 11374
+        },
+        {
+          "w": "triangle.",
+          "s": 11387,
+          "e": 12171
+        },
+        {
+          "w": "“Shapes",
+          "s": 12593,
+          "e": 13043
+        },
+        {
+          "w": "are",
+          "s": 13058,
+          "e": 13232
+        },
+        {
+          "w": "everywhere!”",
+          "s": 13262,
+          "e": 13945
+        },
+        {
+          "w": "she",
+          "s": 14366,
+          "e": 14671
+        },
+        {
+          "w": "exclaims",
+          "s": 14686,
+          "e": 15441
+        },
+        {
+          "w": "to",
+          "s": 15456,
+          "e": 15615
+        },
+        {
+          "w": "Elias.",
+          "s": 15631,
+          "e": 16474
+        },
+        {
+          "w": "Elias",
+          "s": 16895,
+          "e": 17505
+        },
+        {
+          "w": "nods:",
+          "s": 17520,
+          "e": 18043
+        },
+        {
+          "w": "“You’ve",
+          "s": 18334,
+          "e": 18508
+        },
+        {
+          "w": "become",
+          "s": 18523,
+          "e": 18871
+        },
+        {
+          "w": "a",
+          "s": 18887,
+          "e": 18959
+        },
+        {
+          "w": "real",
+          "s": 18974,
+          "e": 19410
+        },
+        {
+          "w": "architect.”",
+          "s": 19425,
+          "e": 20224
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "zoe_cubes/en/audio/p16.mp3",
+      "durationMs": 21891,
+      "matchRatio": 1.0,
+      "text": "Before leaving, the teacher lets Zoé draw a plan on a sheet. She notes the colours, heights and ideas for tomorrow. Zoé slips the sheet carefully into her school bag. “I’ll come back to build even higher,” she promises her cubes. Outside the sun shines on the school walls like a great castle.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Before",
+          "s": 100,
+          "e": 550
+        },
+        {
+          "w": "leaving,",
+          "s": 565,
+          "e": 1001
+        },
+        {
+          "w": "the",
+          "s": 1350,
+          "e": 1466
+        },
+        {
+          "w": "teacher",
+          "s": 1480,
+          "e": 1945
+        },
+        {
+          "w": "lets",
+          "s": 1960,
+          "e": 2250
+        },
+        {
+          "w": "Zoé",
+          "s": 2265,
+          "e": 2686
+        },
+        {
+          "w": "draw",
+          "s": 2701,
+          "e": 3006
+        },
+        {
+          "w": "a",
+          "s": 3021,
+          "e": 3108
+        },
+        {
+          "w": "plan",
+          "s": 3123,
+          "e": 3471
+        },
+        {
+          "w": "on",
+          "s": 3486,
+          "e": 3616
+        },
+        {
+          "w": "a",
+          "s": 3631,
+          "e": 3691
+        },
+        {
+          "w": "sheet.",
+          "s": 3690,
+          "e": 4227
+        },
+        {
+          "w": "She",
+          "s": 4657,
+          "e": 4962
+        },
+        {
+          "w": "notes",
+          "s": 4977,
+          "e": 5325
+        },
+        {
+          "w": "the",
+          "s": 5340,
+          "e": 5456
+        },
+        {
+          "w": "colours,",
+          "s": 5471,
+          "e": 6096
+        },
+        {
+          "w": "heights",
+          "s": 6343,
+          "e": 6764
+        },
+        {
+          "w": "and",
+          "s": 6779,
+          "e": 6997
+        },
+        {
+          "w": "ideas",
+          "s": 7012,
+          "e": 7666
+        },
+        {
+          "w": "for",
+          "s": 7680,
+          "e": 7854
+        },
+        {
+          "w": "tomorrow.",
+          "s": 7869,
+          "e": 8537
+        },
+        {
+          "w": "Zoé",
+          "s": 8959,
+          "e": 9511
+        },
+        {
+          "w": "slips",
+          "s": 9526,
+          "e": 9962
+        },
+        {
+          "w": "the",
+          "s": 9977,
+          "e": 10078
+        },
+        {
+          "w": "sheet",
+          "s": 10093,
+          "e": 10499
+        },
+        {
+          "w": "carefully",
+          "s": 10515,
+          "e": 11096
+        },
+        {
+          "w": "into",
+          "s": 11111,
+          "e": 11343
+        },
+        {
+          "w": "her",
+          "s": 11358,
+          "e": 11503
+        },
+        {
+          "w": "school",
+          "s": 11518,
+          "e": 11881
+        },
+        {
+          "w": "bag.",
+          "s": 11895,
+          "e": 12345
+        },
+        {
+          "w": "“I’ll",
+          "s": 12768,
+          "e": 13087
+        },
+        {
+          "w": "come",
+          "s": 13102,
+          "e": 13320
+        },
+        {
+          "w": "back",
+          "s": 13334,
+          "e": 13624
+        },
+        {
+          "w": "to",
+          "s": 13640,
+          "e": 13770
+        },
+        {
+          "w": "build",
+          "s": 13785,
+          "e": 14119
+        },
+        {
+          "w": "even",
+          "s": 14134,
+          "e": 14381
+        },
+        {
+          "w": "higher,”",
+          "s": 14395,
+          "e": 14976
+        },
+        {
+          "w": "she",
+          "s": 15384,
+          "e": 15572
+        },
+        {
+          "w": "promises",
+          "s": 15587,
+          "e": 16226
+        },
+        {
+          "w": "her",
+          "s": 16241,
+          "e": 16400
+        },
+        {
+          "w": "cubes.",
+          "s": 16416,
+          "e": 17099
+        },
+        {
+          "w": "Outside",
+          "s": 17520,
+          "e": 18072
+        },
+        {
+          "w": "the",
+          "s": 18087,
+          "e": 18188
+        },
+        {
+          "w": "sun",
+          "s": 18204,
+          "e": 18523
+        },
+        {
+          "w": "shines",
+          "s": 18538,
+          "e": 19003
+        },
+        {
+          "w": "on",
+          "s": 19018,
+          "e": 19134
+        },
+        {
+          "w": "the",
+          "s": 19148,
+          "e": 19235
+        },
+        {
+          "w": "school",
+          "s": 19250,
+          "e": 19642
+        },
+        {
+          "w": "walls",
+          "s": 19657,
+          "e": 20093
+        },
+        {
+          "w": "like",
+          "s": 20108,
+          "e": 20296
+        },
+        {
+          "w": "a",
+          "s": 20311,
+          "e": 20398
+        },
+        {
+          "w": "great",
+          "s": 20413,
+          "e": 20776
+        },
+        {
+          "w": "castle.",
+          "s": 20791,
+          "e": 21416
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "zoe_cubes/en/audio/p17.mp3",
+      "durationMs": 24633,
+      "matchRatio": 1.0,
+      "text": "In the evening, in her bedroom, Zoé stacks books to imitate a tower. She counts the floors and compares with her construction of the day. Mum comes in and sits beside her: “Tell me about your castle.” Zoé talks for a long time, her hands drawing in the air. When she falls asleep she dreams of cubes rising to the stars.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 332
+        },
+        {
+          "w": "the",
+          "s": 347,
+          "e": 448
+        },
+        {
+          "w": "evening,",
+          "s": 463,
+          "e": 1058
+        },
+        {
+          "w": "in",
+          "s": 1146,
+          "e": 1262
+        },
+        {
+          "w": "her",
+          "s": 1277,
+          "e": 1465
+        },
+        {
+          "w": "bedroom,",
+          "s": 1480,
+          "e": 2134
+        },
+        {
+          "w": "Zoé",
+          "s": 2730,
+          "e": 3078
+        },
+        {
+          "w": "stacks",
+          "s": 3094,
+          "e": 3704
+        },
+        {
+          "w": "books",
+          "s": 3719,
+          "e": 4140
+        },
+        {
+          "w": "to",
+          "s": 4155,
+          "e": 4300
+        },
+        {
+          "w": "imitate",
+          "s": 4315,
+          "e": 4881
+        },
+        {
+          "w": "a",
+          "s": 4896,
+          "e": 4956
+        },
+        {
+          "w": "tower.",
+          "s": 4969,
+          "e": 5608
+        },
+        {
+          "w": "She",
+          "s": 6038,
+          "e": 6299
+        },
+        {
+          "w": "counts",
+          "s": 6314,
+          "e": 6648
+        },
+        {
+          "w": "the",
+          "s": 6663,
+          "e": 6779
+        },
+        {
+          "w": "floors",
+          "s": 6794,
+          "e": 7375
+        },
+        {
+          "w": "and",
+          "s": 7390,
+          "e": 7564
+        },
+        {
+          "w": "compares",
+          "s": 7579,
+          "e": 8218
+        },
+        {
+          "w": "with",
+          "s": 8233,
+          "e": 8363
+        },
+        {
+          "w": "her",
+          "s": 8378,
+          "e": 8537
+        },
+        {
+          "w": "construction",
+          "s": 8552,
+          "e": 9220
+        },
+        {
+          "w": "of",
+          "s": 9236,
+          "e": 9337
+        },
+        {
+          "w": "the",
+          "s": 9352,
+          "e": 9453
+        },
+        {
+          "w": "day.",
+          "s": 9468,
+          "e": 9918
+        },
+        {
+          "w": "Mum",
+          "s": 10340,
+          "e": 10688
+        },
+        {
+          "w": "comes",
+          "s": 10704,
+          "e": 11052
+        },
+        {
+          "w": "in",
+          "s": 11067,
+          "e": 11328
+        },
+        {
+          "w": "and",
+          "s": 11387,
+          "e": 11619
+        },
+        {
+          "w": "sits",
+          "s": 11634,
+          "e": 11953
+        },
+        {
+          "w": "beside",
+          "s": 11968,
+          "e": 12418
+        },
+        {
+          "w": "her:",
+          "s": 12433,
+          "e": 12723
+        },
+        {
+          "w": "“Tell",
+          "s": 13073,
+          "e": 13291
+        },
+        {
+          "w": "me",
+          "s": 13305,
+          "e": 13435
+        },
+        {
+          "w": "about",
+          "s": 13451,
+          "e": 13698
+        },
+        {
+          "w": "your",
+          "s": 13712,
+          "e": 13842
+        },
+        {
+          "w": "castle.”",
+          "s": 13858,
+          "e": 14497
+        },
+        {
+          "w": "Zoé",
+          "s": 14919,
+          "e": 15398
+        },
+        {
+          "w": "talks",
+          "s": 15413,
+          "e": 15849
+        },
+        {
+          "w": "for",
+          "s": 15863,
+          "e": 16008
+        },
+        {
+          "w": "a",
+          "s": 16023,
+          "e": 16095
+        },
+        {
+          "w": "long",
+          "s": 16111,
+          "e": 16488
+        },
+        {
+          "w": "time,",
+          "s": 16503,
+          "e": 16997
+        },
+        {
+          "w": "her",
+          "s": 17448,
+          "e": 17578
+        },
+        {
+          "w": "hands",
+          "s": 17593,
+          "e": 18145
+        },
+        {
+          "w": "drawing",
+          "s": 18160,
+          "e": 18610
+        },
+        {
+          "w": "in",
+          "s": 18625,
+          "e": 18697
+        },
+        {
+          "w": "the",
+          "s": 18712,
+          "e": 18799
+        },
+        {
+          "w": "air.",
+          "s": 18814,
+          "e": 19220
+        },
+        {
+          "w": "When",
+          "s": 19643,
+          "e": 19890
+        },
+        {
+          "w": "she",
+          "s": 19904,
+          "e": 20078
+        },
+        {
+          "w": "falls",
+          "s": 20093,
+          "e": 20485
+        },
+        {
+          "w": "asleep",
+          "s": 20500,
+          "e": 21037
+        },
+        {
+          "w": "she",
+          "s": 21198,
+          "e": 21416
+        },
+        {
+          "w": "dreams",
+          "s": 21430,
+          "e": 21880
+        },
+        {
+          "w": "of",
+          "s": 21895,
+          "e": 21996
+        },
+        {
+          "w": "cubes",
+          "s": 22012,
+          "e": 22637
+        },
+        {
+          "w": "rising",
+          "s": 22651,
+          "e": 23145
+        },
+        {
+          "w": "to",
+          "s": 23160,
+          "e": 23261
+        },
+        {
+          "w": "the",
+          "s": 23276,
+          "e": 23377
+        },
+        {
+          "w": "stars.",
+          "s": 23393,
+          "e": 24163
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "zoe_cubes/en/audio/p18.mp3",
+      "durationMs": 22936,
+      "matchRatio": 1.0,
+      "text": "The next morning Zoé arrives first at the cube table. She does not wait to be alone: she invites Elias and Nina at once. “Today we build together the biggest castle in the class!” The three friends set to work, each with their favourite colour. Zoé understands that sharing ideas makes building even more joyful.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 259
+        },
+        {
+          "w": "next",
+          "s": 274,
+          "e": 622
+        },
+        {
+          "w": "morning",
+          "s": 637,
+          "e": 1014
+        },
+        {
+          "w": "Zoé",
+          "s": 1030,
+          "e": 1378
+        },
+        {
+          "w": "arrives",
+          "s": 1408,
+          "e": 1960
+        },
+        {
+          "w": "first",
+          "s": 1975,
+          "e": 2411
+        },
+        {
+          "w": "at",
+          "s": 2425,
+          "e": 2497
+        },
+        {
+          "w": "the",
+          "s": 2512,
+          "e": 2599
+        },
+        {
+          "w": "cube",
+          "s": 2614,
+          "e": 2933
+        },
+        {
+          "w": "table.",
+          "s": 2948,
+          "e": 3485
+        },
+        {
+          "w": "She",
+          "s": 3916,
+          "e": 4206
+        },
+        {
+          "w": "does",
+          "s": 4221,
+          "e": 4380
+        },
+        {
+          "w": "not",
+          "s": 4395,
+          "e": 4642
+        },
+        {
+          "w": "wait",
+          "s": 4657,
+          "e": 4904
+        },
+        {
+          "w": "to",
+          "s": 4919,
+          "e": 5006
+        },
+        {
+          "w": "be",
+          "s": 5020,
+          "e": 5150
+        },
+        {
+          "w": "alone:",
+          "s": 5166,
+          "e": 5631
+        },
+        {
+          "w": "she",
+          "s": 6038,
+          "e": 6226
+        },
+        {
+          "w": "invites",
+          "s": 6241,
+          "e": 6749
+        },
+        {
+          "w": "Elias",
+          "s": 6765,
+          "e": 7433
+        },
+        {
+          "w": "and",
+          "s": 7448,
+          "e": 7811
+        },
+        {
+          "w": "Nina",
+          "s": 7826,
+          "e": 8189
+        },
+        {
+          "w": "at",
+          "s": 8204,
+          "e": 8334
+        },
+        {
+          "w": "once.",
+          "s": 8349,
+          "e": 8901
+        },
+        {
+          "w": "“Today",
+          "s": 9323,
+          "e": 9773
+        },
+        {
+          "w": "we",
+          "s": 9788,
+          "e": 9947
+        },
+        {
+          "w": "build",
+          "s": 9962,
+          "e": 10252
+        },
+        {
+          "w": "together",
+          "s": 10268,
+          "e": 10689
+        },
+        {
+          "w": "the",
+          "s": 10704,
+          "e": 10849
+        },
+        {
+          "w": "biggest",
+          "s": 10863,
+          "e": 11371
+        },
+        {
+          "w": "castle",
+          "s": 11387,
+          "e": 11852
+        },
+        {
+          "w": "in",
+          "s": 11866,
+          "e": 11953
+        },
+        {
+          "w": "the",
+          "s": 11968,
+          "e": 12055
+        },
+        {
+          "w": "class!”",
+          "s": 12070,
+          "e": 12665
+        },
+        {
+          "w": "The",
+          "s": 13087,
+          "e": 13305
+        },
+        {
+          "w": "three",
+          "s": 13320,
+          "e": 13712
+        },
+        {
+          "w": "friends",
+          "s": 13727,
+          "e": 14192
+        },
+        {
+          "w": "set",
+          "s": 14206,
+          "e": 14453
+        },
+        {
+          "w": "to",
+          "s": 14468,
+          "e": 14584
+        },
+        {
+          "w": "work,",
+          "s": 14599,
+          "e": 14991
+        },
+        {
+          "w": "each",
+          "s": 15515,
+          "e": 15747
+        },
+        {
+          "w": "with",
+          "s": 15762,
+          "e": 15907
+        },
+        {
+          "w": "their",
+          "s": 15922,
+          "e": 16140
+        },
+        {
+          "w": "favourite",
+          "s": 16154,
+          "e": 16691
+        },
+        {
+          "w": "colour.",
+          "s": 16706,
+          "e": 17243
+        },
+        {
+          "w": "Zoé",
+          "s": 17666,
+          "e": 18102
+        },
+        {
+          "w": "understands",
+          "s": 18116,
+          "e": 18871
+        },
+        {
+          "w": "that",
+          "s": 18887,
+          "e": 19075
+        },
+        {
+          "w": "sharing",
+          "s": 19090,
+          "e": 19613
+        },
+        {
+          "w": "ideas",
+          "s": 19628,
+          "e": 20267
+        },
+        {
+          "w": "makes",
+          "s": 20282,
+          "e": 20601
+        },
+        {
+          "w": "building",
+          "s": 20616,
+          "e": 21153
+        },
+        {
+          "w": "even",
+          "s": 21212,
+          "e": 21502
+        },
+        {
+          "w": "more",
+          "s": 21518,
+          "e": 21765
+        },
+        {
+          "w": "joyful.",
+          "s": 21779,
+          "e": 22462
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "zoe_cubes/en/audio/p19.mp3",
+      "durationMs": 23380,
+      "matchRatio": 1.0,
+      "text": "Together they build an immense castle that fills the whole table. Towers, walls, a bridge between two parts, and even a garden of green cubes. The teacher takes a photo for the classroom wall. Zoé looks at the lens and smiles: she has never been so proud. Yet what makes her happiest is having built with her friends.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Together",
+          "s": 100,
+          "e": 725
+        },
+        {
+          "w": "they",
+          "s": 739,
+          "e": 884
+        },
+        {
+          "w": "build",
+          "s": 899,
+          "e": 1262
+        },
+        {
+          "w": "an",
+          "s": 1291,
+          "e": 1363
+        },
+        {
+          "w": "immense",
+          "s": 1379,
+          "e": 1785
+        },
+        {
+          "w": "castle",
+          "s": 1800,
+          "e": 2337
+        },
+        {
+          "w": "that",
+          "s": 2352,
+          "e": 2584
+        },
+        {
+          "w": "fills",
+          "s": 2600,
+          "e": 3021
+        },
+        {
+          "w": "the",
+          "s": 3036,
+          "e": 3166
+        },
+        {
+          "w": "whole",
+          "s": 3181,
+          "e": 3471
+        },
+        {
+          "w": "table.",
+          "s": 3486,
+          "e": 4096
+        },
+        {
+          "w": "Towers,",
+          "s": 4526,
+          "e": 5296
+        },
+        {
+          "w": "walls,",
+          "s": 5355,
+          "e": 6009
+        },
+        {
+          "w": "a",
+          "s": 6140,
+          "e": 6241
+        },
+        {
+          "w": "bridge",
+          "s": 6256,
+          "e": 6677
+        },
+        {
+          "w": "between",
+          "s": 6692,
+          "e": 7128
+        },
+        {
+          "w": "two",
+          "s": 7143,
+          "e": 7433
+        },
+        {
+          "w": "parts,",
+          "s": 7448,
+          "e": 8029
+        },
+        {
+          "w": "and",
+          "s": 8073,
+          "e": 8407
+        },
+        {
+          "w": "even",
+          "s": 8669,
+          "e": 8916
+        },
+        {
+          "w": "a",
+          "s": 8930,
+          "e": 9002
+        },
+        {
+          "w": "garden",
+          "s": 9018,
+          "e": 9439
+        },
+        {
+          "w": "of",
+          "s": 9454,
+          "e": 9613
+        },
+        {
+          "w": "green",
+          "s": 9628,
+          "e": 9962
+        },
+        {
+          "w": "cubes.",
+          "s": 9977,
+          "e": 10572
+        },
+        {
+          "w": "The",
+          "s": 10994,
+          "e": 11182
+        },
+        {
+          "w": "teacher",
+          "s": 11198,
+          "e": 11648
+        },
+        {
+          "w": "takes",
+          "s": 11663,
+          "e": 11953
+        },
+        {
+          "w": "a",
+          "s": 11968,
+          "e": 12040
+        },
+        {
+          "w": "photo",
+          "s": 12055,
+          "e": 12534
+        },
+        {
+          "w": "for",
+          "s": 12550,
+          "e": 12695
+        },
+        {
+          "w": "the",
+          "s": 12709,
+          "e": 12825
+        },
+        {
+          "w": "classroom",
+          "s": 12840,
+          "e": 13392
+        },
+        {
+          "w": "wall.",
+          "s": 13407,
+          "e": 13784
+        },
+        {
+          "w": "Zoé",
+          "s": 14206,
+          "e": 14671
+        },
+        {
+          "w": "looks",
+          "s": 14686,
+          "e": 14976
+        },
+        {
+          "w": "at",
+          "s": 14991,
+          "e": 15092
+        },
+        {
+          "w": "the",
+          "s": 15108,
+          "e": 15224
+        },
+        {
+          "w": "lens",
+          "s": 15238,
+          "e": 15615
+        },
+        {
+          "w": "and",
+          "s": 15631,
+          "e": 15776
+        },
+        {
+          "w": "smiles:",
+          "s": 15791,
+          "e": 16517
+        },
+        {
+          "w": "she",
+          "s": 16823,
+          "e": 17026
+        },
+        {
+          "w": "has",
+          "s": 17041,
+          "e": 17259
+        },
+        {
+          "w": "never",
+          "s": 17273,
+          "e": 17723
+        },
+        {
+          "w": "been",
+          "s": 17738,
+          "e": 17999
+        },
+        {
+          "w": "so",
+          "s": 18015,
+          "e": 18320
+        },
+        {
+          "w": "proud.",
+          "s": 18334,
+          "e": 18929
+        },
+        {
+          "w": "Yet",
+          "s": 19352,
+          "e": 19657
+        },
+        {
+          "w": "what",
+          "s": 19672,
+          "e": 19817
+        },
+        {
+          "w": "makes",
+          "s": 19831,
+          "e": 20092
+        },
+        {
+          "w": "her",
+          "s": 20108,
+          "e": 20238
+        },
+        {
+          "w": "happiest",
+          "s": 20253,
+          "e": 20892
+        },
+        {
+          "w": "is",
+          "s": 21009,
+          "e": 21154
+        },
+        {
+          "w": "having",
+          "s": 21169,
+          "e": 21575
+        },
+        {
+          "w": "built",
+          "s": 21590,
+          "e": 21866
+        },
+        {
+          "w": "with",
+          "s": 21881,
+          "e": 21997
+        },
+        {
+          "w": "her",
+          "s": 22012,
+          "e": 22171
+        },
+        {
+          "w": "friends.",
+          "s": 22186,
+          "e": 22883
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "zoe_cubes/en/audio/p20.mp3",
+      "durationMs": 19252,
+      "matchRatio": 1.0,
+      "text": "At the end of the day Zoé gently takes the castle apart cube by cube. It is not sad: tomorrow there will be new shapes to invent. She puts the last cubes in their box saying thank you. The teacher whispers: “You have the soul of an architect, Zoé.” Magic word…",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "At",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "the",
+          "s": 318,
+          "e": 419
+        },
+        {
+          "w": "end",
+          "s": 434,
+          "e": 695
+        },
+        {
+          "w": "of",
+          "s": 710,
+          "e": 797
+        },
+        {
+          "w": "the",
+          "s": 812,
+          "e": 913
+        },
+        {
+          "w": "day",
+          "s": 928,
+          "e": 1175
+        },
+        {
+          "w": "Zoé",
+          "s": 1190,
+          "e": 1684
+        },
+        {
+          "w": "gently",
+          "s": 1698,
+          "e": 2163
+        },
+        {
+          "w": "takes",
+          "s": 2178,
+          "e": 2541
+        },
+        {
+          "w": "the",
+          "s": 2556,
+          "e": 2686
+        },
+        {
+          "w": "castle",
+          "s": 2701,
+          "e": 3180
+        },
+        {
+          "w": "apart",
+          "s": 3195,
+          "e": 3558
+        },
+        {
+          "w": "cube",
+          "s": 3573,
+          "e": 3892
+        },
+        {
+          "w": "by",
+          "s": 3908,
+          "e": 4096
+        },
+        {
+          "w": "cube.",
+          "s": 4111,
+          "e": 4619
+        },
+        {
+          "w": "It",
+          "s": 5050,
+          "e": 5253
+        },
+        {
+          "w": "is",
+          "s": 5268,
+          "e": 5442
+        },
+        {
+          "w": "not",
+          "s": 5456,
+          "e": 5819
+        },
+        {
+          "w": "sad:",
+          "s": 5834,
+          "e": 6270
+        },
+        {
+          "w": "tomorrow",
+          "s": 6619,
+          "e": 7098
+        },
+        {
+          "w": "there",
+          "s": 7113,
+          "e": 7287
+        },
+        {
+          "w": "will",
+          "s": 7302,
+          "e": 7432
+        },
+        {
+          "w": "be",
+          "s": 7448,
+          "e": 7636
+        },
+        {
+          "w": "new",
+          "s": 7651,
+          "e": 7970
+        },
+        {
+          "w": "shapes",
+          "s": 7986,
+          "e": 8509
+        },
+        {
+          "w": "to",
+          "s": 8523,
+          "e": 8639
+        },
+        {
+          "w": "invent.",
+          "s": 8654,
+          "e": 9264
+        },
+        {
+          "w": "She",
+          "s": 9686,
+          "e": 9976
+        },
+        {
+          "w": "puts",
+          "s": 9991,
+          "e": 10252
+        },
+        {
+          "w": "the",
+          "s": 10268,
+          "e": 10384
+        },
+        {
+          "w": "last",
+          "s": 10398,
+          "e": 10790
+        },
+        {
+          "w": "cubes",
+          "s": 10805,
+          "e": 11211
+        },
+        {
+          "w": "in",
+          "s": 11227,
+          "e": 11328
+        },
+        {
+          "w": "their",
+          "s": 11343,
+          "e": 11517
+        },
+        {
+          "w": "box",
+          "s": 11532,
+          "e": 11924
+        },
+        {
+          "w": "saying",
+          "s": 11939,
+          "e": 12302
+        },
+        {
+          "w": "thank",
+          "s": 12317,
+          "e": 12593
+        },
+        {
+          "w": "you.",
+          "s": 12608,
+          "e": 12971
+        },
+        {
+          "w": "The",
+          "s": 13393,
+          "e": 13581
+        },
+        {
+          "w": "teacher",
+          "s": 13596,
+          "e": 14032
+        },
+        {
+          "w": "whispers:",
+          "s": 14047,
+          "e": 14715
+        },
+        {
+          "w": "“You",
+          "s": 15006,
+          "e": 15078
+        },
+        {
+          "w": "have",
+          "s": 15093,
+          "e": 15238
+        },
+        {
+          "w": "the",
+          "s": 15253,
+          "e": 15369
+        },
+        {
+          "w": "soul",
+          "s": 15384,
+          "e": 15805
+        },
+        {
+          "w": "of",
+          "s": 15820,
+          "e": 15936
+        },
+        {
+          "w": "an",
+          "s": 15951,
+          "e": 16081
+        },
+        {
+          "w": "architect,",
+          "s": 16096,
+          "e": 16721
+        },
+        {
+          "w": "Zoé.”",
+          "s": 16765,
+          "e": 17259
+        },
+        {
+          "w": "Magic",
+          "s": 17680,
+          "e": 18290
+        },
+        {
+          "w": "word…",
+          "s": 18305,
+          "e": 18784
+        }
+      ]
+    }
+  ]
+}

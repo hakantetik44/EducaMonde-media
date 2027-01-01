@@ -1,0 +1,953 @@
+{
+  "bookId": "gs_alma_foret",
+  "language": "fr",
+  "title": "Alma observe la forêt",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "alma_foret/audio/p01.mp3",
+      "durationMs": 10867,
+      "matchRatio": 0.966,
+      "precision": 0.903,
+      "missing": [
+        "lace"
+      ],
+      "extra": [
+        "et",
+        "de",
+        "aujourd"
+      ],
+      "transcript": "Almalès et ses baskets rouges, le carnet tient dans la poche du cardigan de moutarde. Aujourd'hui, j'observe, dit-elle, ses deux tresses noires, nouées de jaune, ne bougent pas.",
+      "words": [
+        {
+          "w": "Alma",
+          "s": 0,
+          "e": 580
+        },
+        {
+          "w": "lace",
+          "s": 580,
+          "e": 700
+        },
+        {
+          "w": "ses",
+          "s": 700,
+          "e": 860
+        },
+        {
+          "w": "baskets",
+          "s": 860,
+          "e": 1140
+        },
+        {
+          "w": "rouges.",
+          "s": 1140,
+          "e": 1640
+        },
+        {
+          "w": "Le",
+          "s": 1820,
+          "e": 2320
+        },
+        {
+          "w": "carnet",
+          "s": 2320,
+          "e": 2640
+        },
+        {
+          "w": "tient",
+          "s": 2640,
+          "e": 2900
+        },
+        {
+          "w": "dans",
+          "s": 2900,
+          "e": 3040
+        },
+        {
+          "w": "la",
+          "s": 3040,
+          "e": 3160
+        },
+        {
+          "w": "poche",
+          "s": 3160,
+          "e": 3440
+        },
+        {
+          "w": "du",
+          "s": 3440,
+          "e": 3560
+        },
+        {
+          "w": "cardigan",
+          "s": 3560,
+          "e": 3980
+        },
+        {
+          "w": "moutarde.",
+          "s": 4120,
+          "e": 4420
+        },
+        {
+          "w": "«",
+          "s": 4420,
+          "e": 5280
+        },
+        {
+          "w": "Aujourd'hui,",
+          "s": 5280,
+          "e": 5620
+        },
+        {
+          "w": "j'observe",
+          "s": 5840,
+          "e": 6520
+        },
+        {
+          "w": "»,",
+          "s": 6520,
+          "e": 6620
+        },
+        {
+          "w": "dit-elle.",
+          "s": 6620,
+          "e": 6960
+        },
+        {
+          "w": "Ses",
+          "s": 7460,
+          "e": 7600
+        },
+        {
+          "w": "deux",
+          "s": 7600,
+          "e": 7740
+        },
+        {
+          "w": "tresses",
+          "s": 7740,
+          "e": 8020
+        },
+        {
+          "w": "noires,",
+          "s": 8020,
+          "e": 8480
+        },
+        {
+          "w": "nouées",
+          "s": 8780,
+          "e": 9060
+        },
+        {
+          "w": "de",
+          "s": 9060,
+          "e": 9160
+        },
+        {
+          "w": "jaune,",
+          "s": 9160,
+          "e": 9560
+        },
+        {
+          "w": "ne",
+          "s": 9760,
+          "e": 10040
+        },
+        {
+          "w": "bougent",
+          "s": 10040,
+          "e": 10340
+        },
+        {
+          "w": "pas.",
+          "s": 10340,
+          "e": 10540
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "alma_foret/audio/p02.mp3",
+      "durationMs": 7497,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Sous les arbres, elle s'arrête. Elle entend un pic-pic. Elle ne court pas. Elle cherche l'oiseau avec les yeux seulement.",
+      "words": [
+        {
+          "w": "Sous",
+          "s": 0,
+          "e": 220
+        },
+        {
+          "w": "les",
+          "s": 220,
+          "e": 380
+        },
+        {
+          "w": "arbres,",
+          "s": 380,
+          "e": 820
+        },
+        {
+          "w": "elle",
+          "s": 1020,
+          "e": 1140
+        },
+        {
+          "w": "s'arrête.",
+          "s": 1140,
+          "e": 1640
+        },
+        {
+          "w": "Elle",
+          "s": 1900,
+          "e": 2300
+        },
+        {
+          "w": "entend",
+          "s": 2300,
+          "e": 2560
+        },
+        {
+          "w": "un",
+          "s": 2560,
+          "e": 2740
+        },
+        {
+          "w": "pic-pic.",
+          "s": 2740,
+          "e": 3160
+        },
+        {
+          "w": "Elle",
+          "s": 3400,
+          "e": 3840
+        },
+        {
+          "w": "ne",
+          "s": 3840,
+          "e": 4000
+        },
+        {
+          "w": "court",
+          "s": 4000,
+          "e": 4260
+        },
+        {
+          "w": "pas.",
+          "s": 4260,
+          "e": 4540
+        },
+        {
+          "w": "Elle",
+          "s": 4820,
+          "e": 5220
+        },
+        {
+          "w": "cherche",
+          "s": 5220,
+          "e": 5640
+        },
+        {
+          "w": "l'oiseau",
+          "s": 5640,
+          "e": 6140
+        },
+        {
+          "w": "avec",
+          "s": 6140,
+          "e": 6460
+        },
+        {
+          "w": "les",
+          "s": 6460,
+          "e": 6640
+        },
+        {
+          "w": "yeux",
+          "s": 6640,
+          "e": 6840
+        },
+        {
+          "w": "seulement.",
+          "s": 6840,
+          "e": 7180
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "alma_foret/audio/p03.mp3",
+      "durationMs": 8934,
+      "matchRatio": 0.96,
+      "precision": 0.96,
+      "missing": [
+        "pin"
+      ],
+      "extra": [
+        "pain"
+      ],
+      "transcript": "Une pomme de pain est ouverte. Alma la dessine. Les écailles, l'ombre. Elle écrit le mot « pin » en grandes lettres, comme à l'école.",
+      "words": [
+        {
+          "w": "Une",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "pomme",
+          "s": 160,
+          "e": 400
+        },
+        {
+          "w": "de",
+          "s": 400,
+          "e": 540
+        },
+        {
+          "w": "pin",
+          "s": 540,
+          "e": 780
+        },
+        {
+          "w": "est",
+          "s": 780,
+          "e": 1060
+        },
+        {
+          "w": "ouverte.",
+          "s": 1060,
+          "e": 1580
+        },
+        {
+          "w": "Alma",
+          "s": 2180,
+          "e": 2660
+        },
+        {
+          "w": "la",
+          "s": 2660,
+          "e": 2880
+        },
+        {
+          "w": "dessine",
+          "s": 2880,
+          "e": 3300
+        },
+        {
+          "w": ":",
+          "s": 3300,
+          "e": 3640
+        },
+        {
+          "w": "les",
+          "s": 3640,
+          "e": 4120
+        },
+        {
+          "w": "écailles,",
+          "s": 4120,
+          "e": 4560
+        },
+        {
+          "w": "l'ombre.",
+          "s": 4740,
+          "e": 5180
+        },
+        {
+          "w": "Elle",
+          "s": 5400,
+          "e": 5720
+        },
+        {
+          "w": "écrit",
+          "s": 5720,
+          "e": 6020
+        },
+        {
+          "w": "le",
+          "s": 6020,
+          "e": 6240
+        },
+        {
+          "w": "mot",
+          "s": 6240,
+          "e": 6460
+        },
+        {
+          "w": "PIN",
+          "s": 6600,
+          "e": 6820
+        },
+        {
+          "w": "en",
+          "s": 6940,
+          "e": 7180
+        },
+        {
+          "w": "grandes",
+          "s": 7180,
+          "e": 7460
+        },
+        {
+          "w": "lettres,",
+          "s": 7460,
+          "e": 7880
+        },
+        {
+          "w": "comme",
+          "s": 7980,
+          "e": 8300
+        },
+        {
+          "w": "à",
+          "s": 8300,
+          "e": 8380
+        },
+        {
+          "w": "l'école.",
+          "s": 8380,
+          "e": 8700
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "alma_foret/audio/p04.mp3",
+      "durationMs": 6687,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Une file de fourmis porte des miettes. Alma compte jusqu'à dix, puis la file continue. Elles travaillent ensemble, note-t-elle ?",
+      "words": [
+        {
+          "w": "Une",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "file",
+          "s": 140,
+          "e": 380
+        },
+        {
+          "w": "de",
+          "s": 380,
+          "e": 520
+        },
+        {
+          "w": "fourmis",
+          "s": 520,
+          "e": 920
+        },
+        {
+          "w": "porte",
+          "s": 920,
+          "e": 1240
+        },
+        {
+          "w": "des",
+          "s": 1240,
+          "e": 1440
+        },
+        {
+          "w": "miettes.",
+          "s": 1440,
+          "e": 1800
+        },
+        {
+          "w": "Alma",
+          "s": 2160,
+          "e": 2440
+        },
+        {
+          "w": "compte",
+          "s": 2440,
+          "e": 2760
+        },
+        {
+          "w": "jusqu'à",
+          "s": 2760,
+          "e": 3160
+        },
+        {
+          "w": "dix,",
+          "s": 3160,
+          "e": 3420
+        },
+        {
+          "w": "puis",
+          "s": 3540,
+          "e": 3660
+        },
+        {
+          "w": "la",
+          "s": 3660,
+          "e": 3820
+        },
+        {
+          "w": "file",
+          "s": 3820,
+          "e": 4000
+        },
+        {
+          "w": "continue.",
+          "s": 4000,
+          "e": 4460
+        },
+        {
+          "w": "«",
+          "s": 4460,
+          "e": 4840
+        },
+        {
+          "w": "Elles",
+          "s": 4840,
+          "e": 5160
+        },
+        {
+          "w": "travaillent",
+          "s": 5160,
+          "e": 5520
+        },
+        {
+          "w": "ensemble",
+          "s": 5520,
+          "e": 5860
+        },
+        {
+          "w": "»,",
+          "s": 5860,
+          "e": 5980
+        },
+        {
+          "w": "note-t-elle.",
+          "s": 5980,
+          "e": 6400
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "alma_foret/audio/p05.mp3",
+      "durationMs": 7654,
+      "matchRatio": 0.957,
+      "precision": 0.957,
+      "missing": [
+        "est"
+      ],
+      "extra": [
+        "et"
+      ],
+      "transcript": "Un champignon rouge et joli. Alma ne le touche pas. Maman le lui a dit. Beau ne veut pas dire bon à manger.",
+      "words": [
+        {
+          "w": "Un",
+          "s": 0,
+          "e": 240
+        },
+        {
+          "w": "champignon",
+          "s": 240,
+          "e": 860
+        },
+        {
+          "w": "rouge",
+          "s": 860,
+          "e": 1440
+        },
+        {
+          "w": "est",
+          "s": 1440,
+          "e": 1700
+        },
+        {
+          "w": "joli.",
+          "s": 1700,
+          "e": 2020
+        },
+        {
+          "w": "Alma",
+          "s": 2280,
+          "e": 2720
+        },
+        {
+          "w": "ne",
+          "s": 2720,
+          "e": 2940
+        },
+        {
+          "w": "le",
+          "s": 2940,
+          "e": 3080
+        },
+        {
+          "w": "touche",
+          "s": 3080,
+          "e": 3300
+        },
+        {
+          "w": "pas.",
+          "s": 3300,
+          "e": 3480
+        },
+        {
+          "w": "Maman",
+          "s": 3780,
+          "e": 4280
+        },
+        {
+          "w": "le",
+          "s": 4280,
+          "e": 4500
+        },
+        {
+          "w": "lui",
+          "s": 4500,
+          "e": 4760
+        },
+        {
+          "w": "a",
+          "s": 4760,
+          "e": 5000
+        },
+        {
+          "w": "dit",
+          "s": 5000,
+          "e": 5220
+        },
+        {
+          "w": ":",
+          "s": 5220,
+          "e": 5540
+        },
+        {
+          "w": "beau",
+          "s": 5540,
+          "e": 5740
+        },
+        {
+          "w": "ne",
+          "s": 5740,
+          "e": 5940
+        },
+        {
+          "w": "veut",
+          "s": 5940,
+          "e": 6100
+        },
+        {
+          "w": "pas",
+          "s": 6100,
+          "e": 6280
+        },
+        {
+          "w": "dire",
+          "s": 6280,
+          "e": 6540
+        },
+        {
+          "w": "bon",
+          "s": 6540,
+          "e": 6800
+        },
+        {
+          "w": "à",
+          "s": 6800,
+          "e": 6960
+        },
+        {
+          "w": "manger.",
+          "s": 6960,
+          "e": 7300
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "alma_foret/audio/p06.mp3",
+      "durationMs": 7967,
+      "matchRatio": 0.947,
+      "precision": 0.947,
+      "missing": [
+        "pin"
+      ],
+      "extra": [
+        "pain"
+      ],
+      "transcript": "Dans le carnet, un oiseau, une pomme de pain, des fourmis, trois observations, Alma relit. Les mots tiennent debout.",
+      "words": [
+        {
+          "w": "Dans",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "le",
+          "s": 140,
+          "e": 300
+        },
+        {
+          "w": "carnet",
+          "s": 300,
+          "e": 720
+        },
+        {
+          "w": ":",
+          "s": 720,
+          "e": 920
+        },
+        {
+          "w": "un",
+          "s": 920,
+          "e": 1320
+        },
+        {
+          "w": "oiseau,",
+          "s": 1320,
+          "e": 1740
+        },
+        {
+          "w": "une",
+          "s": 1940,
+          "e": 2080
+        },
+        {
+          "w": "pomme",
+          "s": 2080,
+          "e": 2320
+        },
+        {
+          "w": "de",
+          "s": 2320,
+          "e": 2460
+        },
+        {
+          "w": "pin,",
+          "s": 2460,
+          "e": 3100
+        },
+        {
+          "w": "des",
+          "s": 3100,
+          "e": 3220
+        },
+        {
+          "w": "fourmis.",
+          "s": 3220,
+          "e": 3640
+        },
+        {
+          "w": "Trois",
+          "s": 4080,
+          "e": 4240
+        },
+        {
+          "w": "observations.",
+          "s": 4240,
+          "e": 4840
+        },
+        {
+          "w": "Alma",
+          "s": 5460,
+          "e": 5760
+        },
+        {
+          "w": "relit.",
+          "s": 5760,
+          "e": 6280
+        },
+        {
+          "w": "Les",
+          "s": 6480,
+          "e": 6780
+        },
+        {
+          "w": "mots",
+          "s": 6780,
+          "e": 6960
+        },
+        {
+          "w": "tiennent",
+          "s": 6960,
+          "e": 7380
+        },
+        {
+          "w": "debout.",
+          "s": 7380,
+          "e": 7720
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "alma_foret/audio/p07.mp3",
+      "durationMs": 8464,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Au retour, elle raconte à maman, même peau brune dorée, chignon noir, pull terracotta. Alma ne change pas d'histoire en la disant.",
+      "words": [
+        {
+          "w": "Au",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "retour,",
+          "s": 100,
+          "e": 460
+        },
+        {
+          "w": "elle",
+          "s": 760,
+          "e": 900
+        },
+        {
+          "w": "raconte",
+          "s": 900,
+          "e": 1400
+        },
+        {
+          "w": "à",
+          "s": 1400,
+          "e": 1520
+        },
+        {
+          "w": "maman",
+          "s": 1520,
+          "e": 1900
+        },
+        {
+          "w": ":",
+          "s": 1900,
+          "e": 1960
+        },
+        {
+          "w": "même",
+          "s": 1940,
+          "e": 2500
+        },
+        {
+          "w": "peau",
+          "s": 2500,
+          "e": 2800
+        },
+        {
+          "w": "brune",
+          "s": 2800,
+          "e": 3060
+        },
+        {
+          "w": "dorée,",
+          "s": 3060,
+          "e": 3420
+        },
+        {
+          "w": "chignon",
+          "s": 3440,
+          "e": 3900
+        },
+        {
+          "w": "noir,",
+          "s": 3900,
+          "e": 4160
+        },
+        {
+          "w": "pull",
+          "s": 4380,
+          "e": 4620
+        },
+        {
+          "w": "terracotta.",
+          "s": 4620,
+          "e": 5240
+        },
+        {
+          "w": "Alma",
+          "s": 5360,
+          "e": 5820
+        },
+        {
+          "w": "ne",
+          "s": 5820,
+          "e": 6160
+        },
+        {
+          "w": "change",
+          "s": 6160,
+          "e": 6520
+        },
+        {
+          "w": "pas",
+          "s": 6520,
+          "e": 6800
+        },
+        {
+          "w": "d'histoire",
+          "s": 6800,
+          "e": 7200
+        },
+        {
+          "w": "en",
+          "s": 7200,
+          "e": 7720
+        },
+        {
+          "w": "la",
+          "s": 7720,
+          "e": 7840
+        },
+        {
+          "w": "disant.",
+          "s": 7840,
+          "e": 8320
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "alma_foret/audio/p08.mp3",
+      "durationMs": 3553,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Observer c'est respecter, mot magique.",
+      "words": [
+        {
+          "w": "Observer,",
+          "s": 0,
+          "e": 660
+        },
+        {
+          "w": "c'est",
+          "s": 660,
+          "e": 1500
+        },
+        {
+          "w": "respecter.",
+          "s": 1500,
+          "e": 2060
+        },
+        {
+          "w": "Mot",
+          "s": 2580,
+          "e": 2780
+        },
+        {
+          "w": "magique…",
+          "s": 2780,
+          "e": 3300
+        }
+      ]
+    }
+  ]
+}

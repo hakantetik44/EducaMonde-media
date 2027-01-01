@@ -1,0 +1,2277 @@
+{
+  "bookId": "gs_sacha_ocean",
+  "language": "fr",
+  "title": "L'Odyssée de Sacha",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "sacha_ocean/audio/p01.mp3",
+      "durationMs": 10214,
+      "matchRatio": 0.971,
+      "precision": 0.944,
+      "missing": [
+        "habite"
+      ],
+      "extra": [
+        "habitait",
+        "aujourd"
+      ],
+      "transcript": "Sacha habitait au bord de la mer. Aujourd'hui, il plonge pour explorer le corail avec son masque. L'eau est transparente comme du cristal. Il a hâte de voir les merveilles de l'océan bleu.",
+      "words": [
+        {
+          "w": "Sacha",
+          "s": 0,
+          "e": 500
+        },
+        {
+          "w": "habite",
+          "s": 500,
+          "e": 900
+        },
+        {
+          "w": "au",
+          "s": 900,
+          "e": 1000
+        },
+        {
+          "w": "bord",
+          "s": 1000,
+          "e": 1140
+        },
+        {
+          "w": "de",
+          "s": 1140,
+          "e": 1240
+        },
+        {
+          "w": "la",
+          "s": 1240,
+          "e": 1380
+        },
+        {
+          "w": "mer.",
+          "s": 1380,
+          "e": 1600
+        },
+        {
+          "w": "Aujourd'hui,",
+          "s": 2180,
+          "e": 2480
+        },
+        {
+          "w": "il",
+          "s": 2600,
+          "e": 2760
+        },
+        {
+          "w": "plonge",
+          "s": 2760,
+          "e": 3080
+        },
+        {
+          "w": "pour",
+          "s": 3080,
+          "e": 3280
+        },
+        {
+          "w": "explorer",
+          "s": 3280,
+          "e": 3640
+        },
+        {
+          "w": "le",
+          "s": 3640,
+          "e": 3800
+        },
+        {
+          "w": "corail",
+          "s": 3800,
+          "e": 4200
+        },
+        {
+          "w": "avec",
+          "s": 4200,
+          "e": 4560
+        },
+        {
+          "w": "son",
+          "s": 4560,
+          "e": 4740
+        },
+        {
+          "w": "masque.",
+          "s": 4740,
+          "e": 5060
+        },
+        {
+          "w": "L'eau",
+          "s": 5380,
+          "e": 5740
+        },
+        {
+          "w": "est",
+          "s": 5740,
+          "e": 5900
+        },
+        {
+          "w": "transparente",
+          "s": 5900,
+          "e": 6560
+        },
+        {
+          "w": "comme",
+          "s": 6560,
+          "e": 6680
+        },
+        {
+          "w": "du",
+          "s": 6680,
+          "e": 6840
+        },
+        {
+          "w": "cristal.",
+          "s": 6840,
+          "e": 7360
+        },
+        {
+          "w": "Il",
+          "s": 7560,
+          "e": 7920
+        },
+        {
+          "w": "a",
+          "s": 7920,
+          "e": 8020
+        },
+        {
+          "w": "hâte",
+          "s": 8020,
+          "e": 8280
+        },
+        {
+          "w": "de",
+          "s": 8280,
+          "e": 8420
+        },
+        {
+          "w": "voir",
+          "s": 8420,
+          "e": 8620
+        },
+        {
+          "w": "les",
+          "s": 8620,
+          "e": 8780
+        },
+        {
+          "w": "merveilles",
+          "s": 8780,
+          "e": 9220
+        },
+        {
+          "w": "de",
+          "s": 9220,
+          "e": 9340
+        },
+        {
+          "w": "l'océan",
+          "s": 9340,
+          "e": 9780
+        },
+        {
+          "w": "bleu.",
+          "s": 9780,
+          "e": 10020
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "sacha_ocean/audio/p02.mp3",
+      "durationMs": 13192,
+      "matchRatio": 0.973,
+      "precision": 0.947,
+      "missing": [
+        "nagent"
+      ],
+      "extra": [
+        "nageant",
+        "est"
+      ],
+      "transcript": "Sous l'eau, c'est un festival de couleurs, des poissons jaunes et bleus nageant partout. Sacha s'est sent léger, comme s'il avait des nageoires. C'est un monde silencieux et magnifique. Il avance tout doucement.",
+      "words": [
+        {
+          "w": "Sous",
+          "s": 0,
+          "e": 320
+        },
+        {
+          "w": "l'eau,",
+          "s": 320,
+          "e": 480
+        },
+        {
+          "w": "c'est",
+          "s": 660,
+          "e": 820
+        },
+        {
+          "w": "un",
+          "s": 820,
+          "e": 940
+        },
+        {
+          "w": "festival",
+          "s": 940,
+          "e": 1460
+        },
+        {
+          "w": "de",
+          "s": 1460,
+          "e": 1700
+        },
+        {
+          "w": "couleurs.",
+          "s": 1700,
+          "e": 2200
+        },
+        {
+          "w": "Des",
+          "s": 2380,
+          "e": 2820
+        },
+        {
+          "w": "poissons",
+          "s": 2820,
+          "e": 3400
+        },
+        {
+          "w": "jaunes",
+          "s": 3400,
+          "e": 3740
+        },
+        {
+          "w": "et",
+          "s": 3740,
+          "e": 3880
+        },
+        {
+          "w": "bleus",
+          "s": 3880,
+          "e": 4220
+        },
+        {
+          "w": "nagent",
+          "s": 4220,
+          "e": 4920
+        },
+        {
+          "w": "partout.",
+          "s": 4920,
+          "e": 5420
+        },
+        {
+          "w": "Sacha",
+          "s": 5920,
+          "e": 6320
+        },
+        {
+          "w": "se",
+          "s": 6320,
+          "e": 6440
+        },
+        {
+          "w": "sent",
+          "s": 6520,
+          "e": 6680
+        },
+        {
+          "w": "léger,",
+          "s": 6680,
+          "e": 7000
+        },
+        {
+          "w": "comme",
+          "s": 7260,
+          "e": 7600
+        },
+        {
+          "w": "s'il",
+          "s": 7600,
+          "e": 7780
+        },
+        {
+          "w": "avait",
+          "s": 7780,
+          "e": 7960
+        },
+        {
+          "w": "des",
+          "s": 7960,
+          "e": 8140
+        },
+        {
+          "w": "nageoires.",
+          "s": 8140,
+          "e": 8560
+        },
+        {
+          "w": "C'est",
+          "s": 8860,
+          "e": 9220
+        },
+        {
+          "w": "un",
+          "s": 9220,
+          "e": 9340
+        },
+        {
+          "w": "monde",
+          "s": 9340,
+          "e": 9540
+        },
+        {
+          "w": "silencieux",
+          "s": 9540,
+          "e": 10160
+        },
+        {
+          "w": "et",
+          "s": 10160,
+          "e": 10300
+        },
+        {
+          "w": "magnifique.",
+          "s": 10300,
+          "e": 10800
+        },
+        {
+          "w": "Il",
+          "s": 11060,
+          "e": 11440
+        },
+        {
+          "w": "avance",
+          "s": 11440,
+          "e": 12000
+        },
+        {
+          "w": "tout",
+          "s": 12000,
+          "e": 12400
+        },
+        {
+          "w": "doucement.",
+          "s": 12400,
+          "e": 12960
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "sacha_ocean/audio/p03.mp3",
+      "durationMs": 12722,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Une tortue géante passe devant lui avec beaucoup d'élégance. Sacha décide de la suivre. Elle semble vouloir lui montrer un secret caché entre les rochers et les plantes marines. Où va-t-elle l'emmener ?",
+      "words": [
+        {
+          "w": "Une",
+          "s": 0,
+          "e": 220
+        },
+        {
+          "w": "tortue",
+          "s": 220,
+          "e": 700
+        },
+        {
+          "w": "géante",
+          "s": 700,
+          "e": 1140
+        },
+        {
+          "w": "passe",
+          "s": 1140,
+          "e": 1800
+        },
+        {
+          "w": "devant",
+          "s": 1800,
+          "e": 2100
+        },
+        {
+          "w": "lui",
+          "s": 2100,
+          "e": 2360
+        },
+        {
+          "w": "avec",
+          "s": 2360,
+          "e": 3000
+        },
+        {
+          "w": "beaucoup",
+          "s": 3000,
+          "e": 3400
+        },
+        {
+          "w": "d'élégance.",
+          "s": 3400,
+          "e": 4020
+        },
+        {
+          "w": "Sacha",
+          "s": 4440,
+          "e": 4880
+        },
+        {
+          "w": "décide",
+          "s": 4880,
+          "e": 5360
+        },
+        {
+          "w": "de",
+          "s": 5360,
+          "e": 5460
+        },
+        {
+          "w": "la",
+          "s": 5460,
+          "e": 5600
+        },
+        {
+          "w": "suivre.",
+          "s": 5600,
+          "e": 5900
+        },
+        {
+          "w": "Elle",
+          "s": 6120,
+          "e": 6500
+        },
+        {
+          "w": "semble",
+          "s": 6500,
+          "e": 6840
+        },
+        {
+          "w": "vouloir",
+          "s": 6840,
+          "e": 7260
+        },
+        {
+          "w": "lui",
+          "s": 7260,
+          "e": 7420
+        },
+        {
+          "w": "montrer",
+          "s": 7420,
+          "e": 7720
+        },
+        {
+          "w": "un",
+          "s": 7720,
+          "e": 7940
+        },
+        {
+          "w": "secret,",
+          "s": 7940,
+          "e": 8300
+        },
+        {
+          "w": "caché",
+          "s": 8300,
+          "e": 9140
+        },
+        {
+          "w": "entre",
+          "s": 9140,
+          "e": 9340
+        },
+        {
+          "w": "les",
+          "s": 9340,
+          "e": 9520
+        },
+        {
+          "w": "rochers",
+          "s": 9520,
+          "e": 9940
+        },
+        {
+          "w": "et",
+          "s": 9940,
+          "e": 10100
+        },
+        {
+          "w": "les",
+          "s": 10100,
+          "e": 10220
+        },
+        {
+          "w": "plantes",
+          "s": 10220,
+          "e": 10600
+        },
+        {
+          "w": "marines.",
+          "s": 10600,
+          "e": 10920
+        },
+        {
+          "w": "Où",
+          "s": 11220,
+          "e": 11620
+        },
+        {
+          "w": "va-t-elle",
+          "s": 11620,
+          "e": 12060
+        },
+        {
+          "w": "l'emmener",
+          "s": 12060,
+          "e": 12460
+        },
+        {
+          "w": "?",
+          "s": 12460,
+          "e": 12722
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "sacha_ocean/audio/p04.mp3",
+      "durationMs": 13035,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Oh non ! Il y a un sac en plastique coincé dans le corail ! La tortue veut le manger ! Vite ! Sacha doit l'enlever pour protéger son ami. L'océan doit rester propre pour les animaux. Chaque geste compte.",
+      "words": [
+        {
+          "w": "Oh",
+          "s": 0,
+          "e": 380
+        },
+        {
+          "w": "non",
+          "s": 380,
+          "e": 640
+        },
+        {
+          "w": "!",
+          "s": 640,
+          "e": 1100
+        },
+        {
+          "w": "Il",
+          "s": 1100,
+          "e": 1340
+        },
+        {
+          "w": "y",
+          "s": 1340,
+          "e": 1420
+        },
+        {
+          "w": "a",
+          "s": 1420,
+          "e": 1480
+        },
+        {
+          "w": "un",
+          "s": 1460,
+          "e": 1600
+        },
+        {
+          "w": "sac",
+          "s": 1600,
+          "e": 1740
+        },
+        {
+          "w": "en",
+          "s": 1740,
+          "e": 1900
+        },
+        {
+          "w": "plastique",
+          "s": 1900,
+          "e": 2260
+        },
+        {
+          "w": "coincé",
+          "s": 2260,
+          "e": 2720
+        },
+        {
+          "w": "dans",
+          "s": 2720,
+          "e": 2820
+        },
+        {
+          "w": "le",
+          "s": 2820,
+          "e": 2940
+        },
+        {
+          "w": "corail.",
+          "s": 2940,
+          "e": 3380
+        },
+        {
+          "w": "La",
+          "s": 3640,
+          "e": 4100
+        },
+        {
+          "w": "tortue",
+          "s": 4100,
+          "e": 4680
+        },
+        {
+          "w": "veut",
+          "s": 4680,
+          "e": 4880
+        },
+        {
+          "w": "le",
+          "s": 4880,
+          "e": 5040
+        },
+        {
+          "w": "manger",
+          "s": 5040,
+          "e": 5360
+        },
+        {
+          "w": "!",
+          "s": 5360,
+          "e": 5840
+        },
+        {
+          "w": "Vite,",
+          "s": 5840,
+          "e": 6420
+        },
+        {
+          "w": "Sacha",
+          "s": 6720,
+          "e": 7180
+        },
+        {
+          "w": "doit",
+          "s": 7180,
+          "e": 7340
+        },
+        {
+          "w": "l'enlever",
+          "s": 7340,
+          "e": 7660
+        },
+        {
+          "w": "pour",
+          "s": 7660,
+          "e": 7860
+        },
+        {
+          "w": "protéger",
+          "s": 7860,
+          "e": 8260
+        },
+        {
+          "w": "son",
+          "s": 8260,
+          "e": 8480
+        },
+        {
+          "w": "amie.",
+          "s": 8480,
+          "e": 8700
+        },
+        {
+          "w": "L'océan",
+          "s": 8980,
+          "e": 9640
+        },
+        {
+          "w": "doit",
+          "s": 9640,
+          "e": 9820
+        },
+        {
+          "w": "rester",
+          "s": 9820,
+          "e": 10160
+        },
+        {
+          "w": "propre",
+          "s": 10160,
+          "e": 10520
+        },
+        {
+          "w": "pour",
+          "s": 10520,
+          "e": 10760
+        },
+        {
+          "w": "les",
+          "s": 10760,
+          "e": 10940
+        },
+        {
+          "w": "animaux.",
+          "s": 10940,
+          "e": 11340
+        },
+        {
+          "w": "Chaque",
+          "s": 11640,
+          "e": 12100
+        },
+        {
+          "w": "geste",
+          "s": 12100,
+          "e": 12540
+        },
+        {
+          "w": "compte.",
+          "s": 12540,
+          "e": 12780
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "sacha_ocean/audio/p05.mp3",
+      "durationMs": 11598,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Sacha ramasse tous les déchets, il veut devenir le garde de la mer. Les poissons semblent le remercier en frétillant autour de lui. Quelle fierté de protéger la nature sauvage, son cœur bat fort de joie.",
+      "words": [
+        {
+          "w": "Sacha",
+          "s": 0,
+          "e": 400
+        },
+        {
+          "w": "ramasse",
+          "s": 400,
+          "e": 760
+        },
+        {
+          "w": "tous",
+          "s": 760,
+          "e": 940
+        },
+        {
+          "w": "les",
+          "s": 940,
+          "e": 1080
+        },
+        {
+          "w": "déchets.",
+          "s": 1080,
+          "e": 1420
+        },
+        {
+          "w": "Il",
+          "s": 1560,
+          "e": 1860
+        },
+        {
+          "w": "veut",
+          "s": 1860,
+          "e": 2040
+        },
+        {
+          "w": "devenir",
+          "s": 2040,
+          "e": 2400
+        },
+        {
+          "w": "le",
+          "s": 2400,
+          "e": 2660
+        },
+        {
+          "w": "«",
+          "s": 2660,
+          "e": 2720
+        },
+        {
+          "w": "Garde",
+          "s": 2660,
+          "e": 2880
+        },
+        {
+          "w": "de",
+          "s": 2880,
+          "e": 3080
+        },
+        {
+          "w": "la",
+          "s": 3080,
+          "e": 3180
+        },
+        {
+          "w": "Mer",
+          "s": 3180,
+          "e": 3420
+        },
+        {
+          "w": "».",
+          "s": 3420,
+          "e": 3620
+        },
+        {
+          "w": "Les",
+          "s": 3620,
+          "e": 4000
+        },
+        {
+          "w": "poissons",
+          "s": 4000,
+          "e": 4640
+        },
+        {
+          "w": "semblent",
+          "s": 4640,
+          "e": 5120
+        },
+        {
+          "w": "le",
+          "s": 5120,
+          "e": 5280
+        },
+        {
+          "w": "remercier",
+          "s": 5280,
+          "e": 5840
+        },
+        {
+          "w": "en",
+          "s": 5840,
+          "e": 6060
+        },
+        {
+          "w": "frétillant",
+          "s": 6060,
+          "e": 6580
+        },
+        {
+          "w": "autour",
+          "s": 6580,
+          "e": 6980
+        },
+        {
+          "w": "de",
+          "s": 6980,
+          "e": 7220
+        },
+        {
+          "w": "lui.",
+          "s": 7220,
+          "e": 7500
+        },
+        {
+          "w": "Quelle",
+          "s": 7840,
+          "e": 8120
+        },
+        {
+          "w": "fierté",
+          "s": 8120,
+          "e": 8440
+        },
+        {
+          "w": "de",
+          "s": 8440,
+          "e": 8580
+        },
+        {
+          "w": "protéger",
+          "s": 8580,
+          "e": 9000
+        },
+        {
+          "w": "la",
+          "s": 9000,
+          "e": 9160
+        },
+        {
+          "w": "nature",
+          "s": 9160,
+          "e": 9500
+        },
+        {
+          "w": "sauvage",
+          "s": 9500,
+          "e": 10000
+        },
+        {
+          "w": "!",
+          "s": 10000,
+          "e": 10160
+        },
+        {
+          "w": "Son",
+          "s": 10160,
+          "e": 10400
+        },
+        {
+          "w": "cœur",
+          "s": 10400,
+          "e": 10620
+        },
+        {
+          "w": "bat",
+          "s": 10620,
+          "e": 10840
+        },
+        {
+          "w": "fort",
+          "s": 10840,
+          "e": 11080
+        },
+        {
+          "w": "de",
+          "s": 11080,
+          "e": 11240
+        },
+        {
+          "w": "joie.",
+          "s": 11240,
+          "e": 11480
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "sacha_ocean/audio/p06.mp3",
+      "durationMs": 13349,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Il arrive dans une grotte qui brille. Une étoile de mer rouge se repose là. C'est une merveille de la nature ! Sacha regarde sans toucher pour respecter la vie marine et sa beauté. Il sourit derrière son masque.",
+      "words": [
+        {
+          "w": "Il",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "arrive",
+          "s": 160,
+          "e": 540
+        },
+        {
+          "w": "dans",
+          "s": 540,
+          "e": 740
+        },
+        {
+          "w": "une",
+          "s": 740,
+          "e": 1020
+        },
+        {
+          "w": "grotte",
+          "s": 1020,
+          "e": 1380
+        },
+        {
+          "w": "qui",
+          "s": 1380,
+          "e": 1620
+        },
+        {
+          "w": "brille.",
+          "s": 1620,
+          "e": 1980
+        },
+        {
+          "w": "Une",
+          "s": 2420,
+          "e": 3000
+        },
+        {
+          "w": "étoile",
+          "s": 3000,
+          "e": 3360
+        },
+        {
+          "w": "de",
+          "s": 3360,
+          "e": 3500
+        },
+        {
+          "w": "mer",
+          "s": 3500,
+          "e": 3680
+        },
+        {
+          "w": "rouge",
+          "s": 3680,
+          "e": 4020
+        },
+        {
+          "w": "se",
+          "s": 4020,
+          "e": 4300
+        },
+        {
+          "w": "repose",
+          "s": 4300,
+          "e": 4740
+        },
+        {
+          "w": "là.",
+          "s": 4740,
+          "e": 4920
+        },
+        {
+          "w": "C'est",
+          "s": 5220,
+          "e": 5620
+        },
+        {
+          "w": "une",
+          "s": 5620,
+          "e": 5800
+        },
+        {
+          "w": "merveille",
+          "s": 5800,
+          "e": 6200
+        },
+        {
+          "w": "de",
+          "s": 6200,
+          "e": 6320
+        },
+        {
+          "w": "la",
+          "s": 6320,
+          "e": 6460
+        },
+        {
+          "w": "nature",
+          "s": 6460,
+          "e": 6880
+        },
+        {
+          "w": "!",
+          "s": 6880,
+          "e": 7160
+        },
+        {
+          "w": "Sacha",
+          "s": 7160,
+          "e": 7860
+        },
+        {
+          "w": "regarde",
+          "s": 7860,
+          "e": 8180
+        },
+        {
+          "w": "sans",
+          "s": 8180,
+          "e": 8360
+        },
+        {
+          "w": "toucher,",
+          "s": 8360,
+          "e": 8760
+        },
+        {
+          "w": "pour",
+          "s": 8760,
+          "e": 9400
+        },
+        {
+          "w": "respecter",
+          "s": 9400,
+          "e": 9880
+        },
+        {
+          "w": "la",
+          "s": 9880,
+          "e": 10020
+        },
+        {
+          "w": "vie",
+          "s": 10020,
+          "e": 10180
+        },
+        {
+          "w": "marine",
+          "s": 10180,
+          "e": 10520
+        },
+        {
+          "w": "et",
+          "s": 10520,
+          "e": 10780
+        },
+        {
+          "w": "sa",
+          "s": 10780,
+          "e": 10960
+        },
+        {
+          "w": "beauté.",
+          "s": 10960,
+          "e": 11260
+        },
+        {
+          "w": "Il",
+          "s": 11560,
+          "e": 12000
+        },
+        {
+          "w": "sourit",
+          "s": 12000,
+          "e": 12300
+        },
+        {
+          "w": "derrière",
+          "s": 12300,
+          "e": 12520
+        },
+        {
+          "w": "son",
+          "s": 12520,
+          "e": 12780
+        },
+        {
+          "w": "masque.",
+          "s": 12780,
+          "e": 13140
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "sacha_ocean/audio/p07.mp3",
+      "durationMs": 12408,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Sacha remonté à la surface. Des dauphins sautent hors de l'eau au loin. « Ils font une fête ? » rit Sacha. Ils nagent avec eux dans les vagues joyeuses. Quel moment incroyable et mémorable.",
+      "words": [
+        {
+          "w": "Sacha",
+          "s": 0,
+          "e": 400
+        },
+        {
+          "w": "remonte",
+          "s": 400,
+          "e": 880
+        },
+        {
+          "w": "à",
+          "s": 880,
+          "e": 980
+        },
+        {
+          "w": "la",
+          "s": 980,
+          "e": 1100
+        },
+        {
+          "w": "surface.",
+          "s": 1100,
+          "e": 1540
+        },
+        {
+          "w": "Des",
+          "s": 1800,
+          "e": 2160
+        },
+        {
+          "w": "dauphins",
+          "s": 2160,
+          "e": 2520
+        },
+        {
+          "w": "sautent",
+          "s": 2520,
+          "e": 2900
+        },
+        {
+          "w": "hors",
+          "s": 2900,
+          "e": 3160
+        },
+        {
+          "w": "de",
+          "s": 3160,
+          "e": 3300
+        },
+        {
+          "w": "l'eau",
+          "s": 3300,
+          "e": 3520
+        },
+        {
+          "w": "au",
+          "s": 3520,
+          "e": 3740
+        },
+        {
+          "w": "loin.",
+          "s": 3740,
+          "e": 3960
+        },
+        {
+          "w": "«",
+          "s": 3960,
+          "e": 4440
+        },
+        {
+          "w": "Ils",
+          "s": 4440,
+          "e": 4540
+        },
+        {
+          "w": "font",
+          "s": 4540,
+          "e": 4720
+        },
+        {
+          "w": "une",
+          "s": 4720,
+          "e": 4860
+        },
+        {
+          "w": "fête",
+          "s": 4860,
+          "e": 5240
+        },
+        {
+          "w": "!",
+          "s": 5240,
+          "e": 5470
+        },
+        {
+          "w": "»",
+          "s": 5470,
+          "e": 5700
+        },
+        {
+          "w": "rit",
+          "s": 5700,
+          "e": 5860
+        },
+        {
+          "w": "Sacha.",
+          "s": 5860,
+          "e": 6320
+        },
+        {
+          "w": "Il",
+          "s": 6600,
+          "e": 7000
+        },
+        {
+          "w": "nage",
+          "s": 7000,
+          "e": 7300
+        },
+        {
+          "w": "avec",
+          "s": 7300,
+          "e": 7440
+        },
+        {
+          "w": "eux",
+          "s": 7440,
+          "e": 7660
+        },
+        {
+          "w": "dans",
+          "s": 7660,
+          "e": 7800
+        },
+        {
+          "w": "les",
+          "s": 7800,
+          "e": 7940
+        },
+        {
+          "w": "vagues",
+          "s": 7940,
+          "e": 8100
+        },
+        {
+          "w": "joyeuses.",
+          "s": 8100,
+          "e": 8600
+        },
+        {
+          "w": "Quel",
+          "s": 9020,
+          "e": 9240
+        },
+        {
+          "w": "moment",
+          "s": 9240,
+          "e": 9640
+        },
+        {
+          "w": "incroyable",
+          "s": 9640,
+          "e": 10800
+        },
+        {
+          "w": "et",
+          "s": 10800,
+          "e": 11500
+        },
+        {
+          "w": "mémorable",
+          "s": 11500,
+          "e": 12140
+        },
+        {
+          "w": "!",
+          "s": 12140,
+          "e": 12408
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "sacha_ocean/audio/p08.mp3",
+      "durationMs": 11755,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le dauphin fait « clic, clic », c'est un salut amical. « Sacha se sente comme un poisson dans l'eau. » Il n'oubliera jamais ce chant des dauphins au milieu de l'immensité bleue.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "dauphin",
+          "s": 160,
+          "e": 520
+        },
+        {
+          "w": "fait",
+          "s": 520,
+          "e": 780
+        },
+        {
+          "w": ":",
+          "s": 780,
+          "e": 910
+        },
+        {
+          "w": "«",
+          "s": 910,
+          "e": 1040
+        },
+        {
+          "w": "Clic,",
+          "s": 1040,
+          "e": 1500
+        },
+        {
+          "w": "clic",
+          "s": 1860,
+          "e": 2220
+        },
+        {
+          "w": "!",
+          "s": 2220,
+          "e": 2380
+        },
+        {
+          "w": "»",
+          "s": 2380,
+          "e": 2540
+        },
+        {
+          "w": "C'est",
+          "s": 2540,
+          "e": 3100
+        },
+        {
+          "w": "un",
+          "s": 3100,
+          "e": 3220
+        },
+        {
+          "w": "salut",
+          "s": 3220,
+          "e": 3480
+        },
+        {
+          "w": "amical.",
+          "s": 3480,
+          "e": 3960
+        },
+        {
+          "w": "Sacha",
+          "s": 4460,
+          "e": 5180
+        },
+        {
+          "w": "se",
+          "s": 5180,
+          "e": 5380
+        },
+        {
+          "w": "sent",
+          "s": 5380,
+          "e": 5860
+        },
+        {
+          "w": "comme",
+          "s": 5860,
+          "e": 6180
+        },
+        {
+          "w": "un",
+          "s": 6180,
+          "e": 6340
+        },
+        {
+          "w": "poisson",
+          "s": 6340,
+          "e": 6800
+        },
+        {
+          "w": "dans",
+          "s": 6800,
+          "e": 7040
+        },
+        {
+          "w": "l'eau.",
+          "s": 7040,
+          "e": 7400
+        },
+        {
+          "w": "Il",
+          "s": 7940,
+          "e": 8000
+        },
+        {
+          "w": "n'oubliera",
+          "s": 8000,
+          "e": 8520
+        },
+        {
+          "w": "jamais",
+          "s": 8520,
+          "e": 8940
+        },
+        {
+          "w": "ce",
+          "s": 8940,
+          "e": 9200
+        },
+        {
+          "w": "chant",
+          "s": 9200,
+          "e": 9340
+        },
+        {
+          "w": "des",
+          "s": 9340,
+          "e": 9480
+        },
+        {
+          "w": "dauphins",
+          "s": 9480,
+          "e": 9860
+        },
+        {
+          "w": "au",
+          "s": 9860,
+          "e": 10340
+        },
+        {
+          "w": "milieu",
+          "s": 10340,
+          "e": 10580
+        },
+        {
+          "w": "de",
+          "s": 10580,
+          "e": 10720
+        },
+        {
+          "w": "l'immensité",
+          "s": 10720,
+          "e": 11220
+        },
+        {
+          "w": "bleue.",
+          "s": 11220,
+          "e": 11500
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "sacha_ocean/audio/p09.mp3",
+      "durationMs": 10971,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Une baleine à bosse géante passe tout près. Elle est immense et chante une mélodie très profonde. Sacha écoute avec tout son corps le chant de ce géant de l'océan. Le temps semble s'arrêter.",
+      "words": [
+        {
+          "w": "Une",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "baleine",
+          "s": 140,
+          "e": 460
+        },
+        {
+          "w": "à",
+          "s": 460,
+          "e": 600
+        },
+        {
+          "w": "bosse",
+          "s": 600,
+          "e": 800
+        },
+        {
+          "w": "géante",
+          "s": 800,
+          "e": 1180
+        },
+        {
+          "w": "passe",
+          "s": 1180,
+          "e": 1380
+        },
+        {
+          "w": "tout",
+          "s": 1380,
+          "e": 1520
+        },
+        {
+          "w": "près",
+          "s": 1520,
+          "e": 1720
+        },
+        {
+          "w": "!",
+          "s": 1720,
+          "e": 1980
+        },
+        {
+          "w": "Elle",
+          "s": 1980,
+          "e": 2240
+        },
+        {
+          "w": "est",
+          "s": 2240,
+          "e": 2380
+        },
+        {
+          "w": "immense",
+          "s": 2380,
+          "e": 2840
+        },
+        {
+          "w": "et",
+          "s": 2840,
+          "e": 3260
+        },
+        {
+          "w": "chante",
+          "s": 3260,
+          "e": 3680
+        },
+        {
+          "w": "une",
+          "s": 3680,
+          "e": 3920
+        },
+        {
+          "w": "mélodie",
+          "s": 3920,
+          "e": 4340
+        },
+        {
+          "w": "très",
+          "s": 4340,
+          "e": 4620
+        },
+        {
+          "w": "profonde.",
+          "s": 4620,
+          "e": 5220
+        },
+        {
+          "w": "Sacha",
+          "s": 5700,
+          "e": 6020
+        },
+        {
+          "w": "écoute",
+          "s": 6020,
+          "e": 6360
+        },
+        {
+          "w": "avec",
+          "s": 6360,
+          "e": 6600
+        },
+        {
+          "w": "tout",
+          "s": 6600,
+          "e": 6760
+        },
+        {
+          "w": "son",
+          "s": 6760,
+          "e": 7000
+        },
+        {
+          "w": "corps",
+          "s": 7000,
+          "e": 7240
+        },
+        {
+          "w": "le",
+          "s": 7240,
+          "e": 7440
+        },
+        {
+          "w": "chant",
+          "s": 7440,
+          "e": 7640
+        },
+        {
+          "w": "de",
+          "s": 7640,
+          "e": 7800
+        },
+        {
+          "w": "ce",
+          "s": 7800,
+          "e": 8000
+        },
+        {
+          "w": "géant",
+          "s": 8000,
+          "e": 8320
+        },
+        {
+          "w": "de",
+          "s": 8320,
+          "e": 8420
+        },
+        {
+          "w": "l'océan.",
+          "s": 8420,
+          "e": 8880
+        },
+        {
+          "w": "Le",
+          "s": 9080,
+          "e": 9500
+        },
+        {
+          "w": "temps",
+          "s": 9500,
+          "e": 9740
+        },
+        {
+          "w": "semble",
+          "s": 9740,
+          "e": 10140
+        },
+        {
+          "w": "s'arrêter.",
+          "s": 10140,
+          "e": 10600
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "sacha_ocean/audio/p10.mp3",
+      "durationMs": 11598,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "La baleine bat de la queue et envoie un grand jet d'eau. Sacha est émerveillé par tant de puissance et de calme. Il sait qu'il a de la chance. L'océan est un trésor précieux pour toute la Terre.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "baleine",
+          "s": 140,
+          "e": 560
+        },
+        {
+          "w": "bat",
+          "s": 560,
+          "e": 740
+        },
+        {
+          "w": "de",
+          "s": 740,
+          "e": 880
+        },
+        {
+          "w": "la",
+          "s": 880,
+          "e": 1060
+        },
+        {
+          "w": "queue",
+          "s": 1060,
+          "e": 1260
+        },
+        {
+          "w": "et",
+          "s": 1260,
+          "e": 1640
+        },
+        {
+          "w": "envoie",
+          "s": 1640,
+          "e": 1920
+        },
+        {
+          "w": "un",
+          "s": 1920,
+          "e": 2020
+        },
+        {
+          "w": "grand",
+          "s": 2020,
+          "e": 2240
+        },
+        {
+          "w": "jet",
+          "s": 2240,
+          "e": 2380
+        },
+        {
+          "w": "d'eau.",
+          "s": 2380,
+          "e": 2600
+        },
+        {
+          "w": "Sacha",
+          "s": 3020,
+          "e": 3360
+        },
+        {
+          "w": "est",
+          "s": 3360,
+          "e": 3520
+        },
+        {
+          "w": "émerveillé",
+          "s": 3520,
+          "e": 4140
+        },
+        {
+          "w": "par",
+          "s": 4140,
+          "e": 4560
+        },
+        {
+          "w": "tant",
+          "s": 4560,
+          "e": 4680
+        },
+        {
+          "w": "de",
+          "s": 4680,
+          "e": 4860
+        },
+        {
+          "w": "puissance",
+          "s": 4860,
+          "e": 5320
+        },
+        {
+          "w": "et",
+          "s": 5320,
+          "e": 5480
+        },
+        {
+          "w": "de",
+          "s": 5480,
+          "e": 5620
+        },
+        {
+          "w": "calme.",
+          "s": 5620,
+          "e": 6040
+        },
+        {
+          "w": "Il",
+          "s": 6260,
+          "e": 6660
+        },
+        {
+          "w": "sait",
+          "s": 6660,
+          "e": 6840
+        },
+        {
+          "w": "qu'il",
+          "s": 6840,
+          "e": 7040
+        },
+        {
+          "w": "a",
+          "s": 7040,
+          "e": 7140
+        },
+        {
+          "w": "de",
+          "s": 7140,
+          "e": 7220
+        },
+        {
+          "w": "la",
+          "s": 7220,
+          "e": 7360
+        },
+        {
+          "w": "chance.",
+          "s": 7360,
+          "e": 7720
+        },
+        {
+          "w": "L'océan",
+          "s": 7940,
+          "e": 8740
+        },
+        {
+          "w": "est",
+          "s": 8740,
+          "e": 8940
+        },
+        {
+          "w": "un",
+          "s": 8940,
+          "e": 9100
+        },
+        {
+          "w": "trésor",
+          "s": 9100,
+          "e": 9720
+        },
+        {
+          "w": "précieux",
+          "s": 9720,
+          "e": 10280
+        },
+        {
+          "w": "pour",
+          "s": 10280,
+          "e": 10520
+        },
+        {
+          "w": "toute",
+          "s": 10520,
+          "e": 10800
+        },
+        {
+          "w": "la",
+          "s": 10800,
+          "e": 11000
+        },
+        {
+          "w": "Terre.",
+          "s": 11000,
+          "e": 11180
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "sacha_ocean/audio/p11.mp3",
+      "durationMs": 10789,
+      "matchRatio": 0.973,
+      "precision": 0.973,
+      "missing": [
+        "brillent"
+      ],
+      "extra": [
+        "brinent"
+      ],
+      "transcript": "La journée finit. Sacha sort de l'eau. Il jette ses déchets à la poubelle. Ses yeux brinent encore de tout ce qu'il a vu dans les profondeurs bleues. Il se sent plus grand, plus responsable.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "journée",
+          "s": 180,
+          "e": 460
+        },
+        {
+          "w": "finit.",
+          "s": 460,
+          "e": 960
+        },
+        {
+          "w": "Sacha",
+          "s": 1360,
+          "e": 1760
+        },
+        {
+          "w": "sort",
+          "s": 1760,
+          "e": 1920
+        },
+        {
+          "w": "de",
+          "s": 1920,
+          "e": 2060
+        },
+        {
+          "w": "l'eau.",
+          "s": 2060,
+          "e": 2280
+        },
+        {
+          "w": "Il",
+          "s": 2480,
+          "e": 2840
+        },
+        {
+          "w": "jette",
+          "s": 2840,
+          "e": 3060
+        },
+        {
+          "w": "ses",
+          "s": 3060,
+          "e": 3220
+        },
+        {
+          "w": "déchets",
+          "s": 3220,
+          "e": 3520
+        },
+        {
+          "w": "à",
+          "s": 3520,
+          "e": 3600
+        },
+        {
+          "w": "la",
+          "s": 3600,
+          "e": 3700
+        },
+        {
+          "w": "poubelle.",
+          "s": 3700,
+          "e": 4120
+        },
+        {
+          "w": "Ses",
+          "s": 4580,
+          "e": 4800
+        },
+        {
+          "w": "yeux",
+          "s": 4800,
+          "e": 4980
+        },
+        {
+          "w": "brillent",
+          "s": 4980,
+          "e": 5320
+        },
+        {
+          "w": "encore",
+          "s": 5320,
+          "e": 5700
+        },
+        {
+          "w": "de",
+          "s": 5700,
+          "e": 5880
+        },
+        {
+          "w": "tout",
+          "s": 5880,
+          "e": 6000
+        },
+        {
+          "w": "ce",
+          "s": 6000,
+          "e": 6080
+        },
+        {
+          "w": "qu'il",
+          "s": 6080,
+          "e": 6220
+        },
+        {
+          "w": "a",
+          "s": 6220,
+          "e": 6320
+        },
+        {
+          "w": "vu",
+          "s": 6320,
+          "e": 6460
+        },
+        {
+          "w": "dans",
+          "s": 6460,
+          "e": 6580
+        },
+        {
+          "w": "les",
+          "s": 6580,
+          "e": 6720
+        },
+        {
+          "w": "profondeurs",
+          "s": 6720,
+          "e": 7280
+        },
+        {
+          "w": "bleues.",
+          "s": 7280,
+          "e": 7540
+        },
+        {
+          "w": "Il",
+          "s": 7720,
+          "e": 8040
+        },
+        {
+          "w": "se",
+          "s": 8040,
+          "e": 8300
+        },
+        {
+          "w": "sent",
+          "s": 8300,
+          "e": 8860
+        },
+        {
+          "w": "plus",
+          "s": 8860,
+          "e": 9060
+        },
+        {
+          "w": "grand,",
+          "s": 9060,
+          "e": 9300
+        },
+        {
+          "w": "plus",
+          "s": 9760,
+          "e": 9940
+        },
+        {
+          "w": "responsable.",
+          "s": 9940,
+          "e": 10620
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "sacha_ocean/audio/p12.mp3",
+      "durationMs": 10475,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le soir, Sacha regarde la lune sur les vagues. Il promet de revenir chaque jour pour veiller sur ses amis les animaux marins. Dors bien, petit garde de l'océan magique.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "soir,",
+          "s": 120,
+          "e": 520
+        },
+        {
+          "w": "Sacha",
+          "s": 960,
+          "e": 1320
+        },
+        {
+          "w": "regarde",
+          "s": 1320,
+          "e": 1620
+        },
+        {
+          "w": "la",
+          "s": 1620,
+          "e": 1800
+        },
+        {
+          "w": "lune",
+          "s": 1800,
+          "e": 2020
+        },
+        {
+          "w": "sur",
+          "s": 2020,
+          "e": 2220
+        },
+        {
+          "w": "les",
+          "s": 2220,
+          "e": 2380
+        },
+        {
+          "w": "vagues.",
+          "s": 2380,
+          "e": 2700
+        },
+        {
+          "w": "Il",
+          "s": 2740,
+          "e": 3300
+        },
+        {
+          "w": "promet",
+          "s": 3300,
+          "e": 3640
+        },
+        {
+          "w": "de",
+          "s": 3640,
+          "e": 3820
+        },
+        {
+          "w": "revenir",
+          "s": 3820,
+          "e": 4160
+        },
+        {
+          "w": "chaque",
+          "s": 4160,
+          "e": 4440
+        },
+        {
+          "w": "jour",
+          "s": 4440,
+          "e": 4780
+        },
+        {
+          "w": "pour",
+          "s": 4780,
+          "e": 5360
+        },
+        {
+          "w": "veiller",
+          "s": 5360,
+          "e": 5680
+        },
+        {
+          "w": "sur",
+          "s": 5680,
+          "e": 5900
+        },
+        {
+          "w": "ses",
+          "s": 5900,
+          "e": 6100
+        },
+        {
+          "w": "amis",
+          "s": 6100,
+          "e": 6360
+        },
+        {
+          "w": "les",
+          "s": 6360,
+          "e": 6600
+        },
+        {
+          "w": "animaux",
+          "s": 6600,
+          "e": 7020
+        },
+        {
+          "w": "marins.",
+          "s": 7020,
+          "e": 7340
+        },
+        {
+          "w": "Dors",
+          "s": 7800,
+          "e": 8020
+        },
+        {
+          "w": "bien,",
+          "s": 8020,
+          "e": 8260
+        },
+        {
+          "w": "petit",
+          "s": 8600,
+          "e": 8800
+        },
+        {
+          "w": "garde",
+          "s": 8800,
+          "e": 9120
+        },
+        {
+          "w": "de",
+          "s": 9120,
+          "e": 9320
+        },
+        {
+          "w": "l'océan",
+          "s": 9320,
+          "e": 9760
+        },
+        {
+          "w": "magique.",
+          "s": 9760,
+          "e": 10220
+        }
+      ]
+    }
+  ]
+}

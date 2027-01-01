@@ -1,0 +1,907 @@
+{
+  "bookId": "gs_alma_histoire",
+  "language": "fr",
+  "title": "Alma raconte une histoire",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "alma_histoire/audio/p01.mp3",
+      "durationMs": 7497,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Alma ouvre un album. L'héroïne a un manteau rouge du début à la fin. « Elle ne devient pas un autre enfant », remarque Alma.",
+      "words": [
+        {
+          "w": "Alma",
+          "s": 0,
+          "e": 220
+        },
+        {
+          "w": "ouvre",
+          "s": 220,
+          "e": 660
+        },
+        {
+          "w": "un",
+          "s": 660,
+          "e": 800
+        },
+        {
+          "w": "album.",
+          "s": 800,
+          "e": 1100
+        },
+        {
+          "w": "L'héroïne",
+          "s": 1380,
+          "e": 2180
+        },
+        {
+          "w": "a",
+          "s": 2180,
+          "e": 2280
+        },
+        {
+          "w": "un",
+          "s": 2280,
+          "e": 2400
+        },
+        {
+          "w": "manteau",
+          "s": 2400,
+          "e": 2760
+        },
+        {
+          "w": "rouge",
+          "s": 2760,
+          "e": 2980
+        },
+        {
+          "w": "du",
+          "s": 2980,
+          "e": 3140
+        },
+        {
+          "w": "début",
+          "s": 3140,
+          "e": 3420
+        },
+        {
+          "w": "à",
+          "s": 3420,
+          "e": 3560
+        },
+        {
+          "w": "la",
+          "s": 3560,
+          "e": 3720
+        },
+        {
+          "w": "fin.",
+          "s": 3720,
+          "e": 3880
+        },
+        {
+          "w": "«",
+          "s": 3880,
+          "e": 4700
+        },
+        {
+          "w": "Elle",
+          "s": 4700,
+          "e": 4840
+        },
+        {
+          "w": "ne",
+          "s": 4840,
+          "e": 5020
+        },
+        {
+          "w": "devient",
+          "s": 5020,
+          "e": 5320
+        },
+        {
+          "w": "pas",
+          "s": 5320,
+          "e": 5520
+        },
+        {
+          "w": "un",
+          "s": 5520,
+          "e": 5700
+        },
+        {
+          "w": "autre",
+          "s": 5700,
+          "e": 5900
+        },
+        {
+          "w": "enfant",
+          "s": 5900,
+          "e": 6260
+        },
+        {
+          "w": "»,",
+          "s": 6260,
+          "e": 6520
+        },
+        {
+          "w": "remarque",
+          "s": 6520,
+          "e": 7000
+        },
+        {
+          "w": "Alma.",
+          "s": 7000,
+          "e": 7300
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "alma_histoire/audio/p02.mp3",
+      "durationMs": 8777,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Elle veut sa propre histoire. Personnage, un renardeau au gilet vert. Elle le dessine une fois et elle garde le même dessin.",
+      "words": [
+        {
+          "w": "Elle",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "veut",
+          "s": 160,
+          "e": 320
+        },
+        {
+          "w": "sa",
+          "s": 320,
+          "e": 500
+        },
+        {
+          "w": "propre",
+          "s": 500,
+          "e": 780
+        },
+        {
+          "w": "histoire.",
+          "s": 780,
+          "e": 1220
+        },
+        {
+          "w": "Personnage",
+          "s": 2760,
+          "e": 3280
+        },
+        {
+          "w": ":",
+          "s": 3280,
+          "e": 3600
+        },
+        {
+          "w": "un",
+          "s": 3600,
+          "e": 4080
+        },
+        {
+          "w": "renardeau",
+          "s": 4080,
+          "e": 4620
+        },
+        {
+          "w": "au",
+          "s": 4620,
+          "e": 4760
+        },
+        {
+          "w": "gilet",
+          "s": 4760,
+          "e": 5000
+        },
+        {
+          "w": "vert.",
+          "s": 5000,
+          "e": 5240
+        },
+        {
+          "w": "Elle",
+          "s": 5520,
+          "e": 6040
+        },
+        {
+          "w": "le",
+          "s": 6040,
+          "e": 6240
+        },
+        {
+          "w": "dessine",
+          "s": 6240,
+          "e": 6600
+        },
+        {
+          "w": "une",
+          "s": 6600,
+          "e": 6720
+        },
+        {
+          "w": "fois,",
+          "s": 6720,
+          "e": 6980
+        },
+        {
+          "w": "et",
+          "s": 6980,
+          "e": 7560
+        },
+        {
+          "w": "elle",
+          "s": 7560,
+          "e": 7700
+        },
+        {
+          "w": "garde",
+          "s": 7700,
+          "e": 7960
+        },
+        {
+          "w": "le",
+          "s": 7960,
+          "e": 8100
+        },
+        {
+          "w": "même",
+          "s": 8100,
+          "e": 8240
+        },
+        {
+          "w": "dessin.",
+          "s": 8240,
+          "e": 8620
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "alma_histoire/audio/p03.mp3",
+      "durationMs": 7967,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Début, le renardeau trouve une graine. Milieu, il l'arrose. Fin, une fleur pousse. Trois imagés, un seul renardeau.",
+      "words": [
+        {
+          "w": "Début",
+          "s": 0,
+          "e": 380
+        },
+        {
+          "w": ":",
+          "s": 380,
+          "e": 580
+        },
+        {
+          "w": "le",
+          "s": 580,
+          "e": 840
+        },
+        {
+          "w": "renardeau",
+          "s": 840,
+          "e": 1280
+        },
+        {
+          "w": "trouve",
+          "s": 1280,
+          "e": 1520
+        },
+        {
+          "w": "une",
+          "s": 1520,
+          "e": 1700
+        },
+        {
+          "w": "graine.",
+          "s": 1700,
+          "e": 2040
+        },
+        {
+          "w": "Milieu",
+          "s": 2300,
+          "e": 2780
+        },
+        {
+          "w": ":",
+          "s": 2780,
+          "e": 2960
+        },
+        {
+          "w": "il",
+          "s": 2960,
+          "e": 3160
+        },
+        {
+          "w": "l'arrose.",
+          "s": 3160,
+          "e": 3640
+        },
+        {
+          "w": "Fin",
+          "s": 3960,
+          "e": 4200
+        },
+        {
+          "w": ":",
+          "s": 4200,
+          "e": 4440
+        },
+        {
+          "w": "une",
+          "s": 4440,
+          "e": 4700
+        },
+        {
+          "w": "fleur",
+          "s": 4700,
+          "e": 5040
+        },
+        {
+          "w": "pousse.",
+          "s": 5040,
+          "e": 5380
+        },
+        {
+          "w": "Trois",
+          "s": 5880,
+          "e": 6200
+        },
+        {
+          "w": "images,",
+          "s": 6200,
+          "e": 6640
+        },
+        {
+          "w": "un",
+          "s": 6820,
+          "e": 7000
+        },
+        {
+          "w": "seul",
+          "s": 7000,
+          "e": 7220
+        },
+        {
+          "w": "renardeau.",
+          "s": 7220,
+          "e": 7720
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "alma_histoire/audio/p04.mp3",
+      "durationMs": 7184,
+      "matchRatio": 0.95,
+      "precision": 0.905,
+      "missing": [
+        "l"
+      ],
+      "extra": [
+        "elle",
+        "m"
+      ],
+      "transcript": "Elle m'a raconté à maman. Elle ne dit pas, puis c'était un autre animal. Maman suit. Histoire est claire.",
+      "words": [
+        {
+          "w": "Alma",
+          "s": 280,
+          "e": 360
+        },
+        {
+          "w": "raconte",
+          "s": 360,
+          "e": 820
+        },
+        {
+          "w": "à",
+          "s": 820,
+          "e": 920
+        },
+        {
+          "w": "maman.",
+          "s": 920,
+          "e": 1200
+        },
+        {
+          "w": "Elle",
+          "s": 1460,
+          "e": 1840
+        },
+        {
+          "w": "ne",
+          "s": 1840,
+          "e": 1980
+        },
+        {
+          "w": "dit",
+          "s": 1980,
+          "e": 2140
+        },
+        {
+          "w": "pas",
+          "s": 2140,
+          "e": 2420
+        },
+        {
+          "w": "«",
+          "s": 2420,
+          "e": 2500
+        },
+        {
+          "w": "puis",
+          "s": 2500,
+          "e": 2720
+        },
+        {
+          "w": "c'était",
+          "s": 2720,
+          "e": 3040
+        },
+        {
+          "w": "un",
+          "s": 3040,
+          "e": 3340
+        },
+        {
+          "w": "autre",
+          "s": 3340,
+          "e": 3540
+        },
+        {
+          "w": "animal",
+          "s": 3540,
+          "e": 3940
+        },
+        {
+          "w": "».",
+          "s": 3940,
+          "e": 4520
+        },
+        {
+          "w": "Maman",
+          "s": 4520,
+          "e": 4900
+        },
+        {
+          "w": "suit.",
+          "s": 4900,
+          "e": 5220
+        },
+        {
+          "w": "L'histoire",
+          "s": 5700,
+          "e": 6240
+        },
+        {
+          "w": "est",
+          "s": 6240,
+          "e": 6660
+        },
+        {
+          "w": "claire.",
+          "s": 6660,
+          "e": 7000
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "alma_histoire/audio/p05.mp3",
+      "durationMs": 7497,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Maman demande, et s'il oublie d'arroser. Alma réfléchit. Elle ajoute une case, pas un nouveau héros.",
+      "words": [
+        {
+          "w": "Maman",
+          "s": 0,
+          "e": 260
+        },
+        {
+          "w": "demande",
+          "s": 260,
+          "e": 740
+        },
+        {
+          "w": ":",
+          "s": 740,
+          "e": 840
+        },
+        {
+          "w": "«",
+          "s": 840,
+          "e": 940
+        },
+        {
+          "w": "Et",
+          "s": 940,
+          "e": 1340
+        },
+        {
+          "w": "s'il",
+          "s": 1340,
+          "e": 1580
+        },
+        {
+          "w": "oublie",
+          "s": 1580,
+          "e": 1880
+        },
+        {
+          "w": "d'arroser",
+          "s": 1880,
+          "e": 2260
+        },
+        {
+          "w": "?",
+          "s": 2260,
+          "e": 2630
+        },
+        {
+          "w": "»",
+          "s": 2630,
+          "e": 3000
+        },
+        {
+          "w": "Alma",
+          "s": 3000,
+          "e": 3600
+        },
+        {
+          "w": "réfléchit.",
+          "s": 3600,
+          "e": 4200
+        },
+        {
+          "w": "Elle",
+          "s": 4420,
+          "e": 4720
+        },
+        {
+          "w": "ajoute",
+          "s": 4720,
+          "e": 5080
+        },
+        {
+          "w": "une",
+          "s": 5080,
+          "e": 5260
+        },
+        {
+          "w": "case,",
+          "s": 5260,
+          "e": 5700
+        },
+        {
+          "w": "pas",
+          "s": 5920,
+          "e": 6420
+        },
+        {
+          "w": "un",
+          "s": 6420,
+          "e": 6620
+        },
+        {
+          "w": "nouveau",
+          "s": 6620,
+          "e": 6840
+        },
+        {
+          "w": "héros.",
+          "s": 6840,
+          "e": 7180
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "alma_histoire/audio/p06.mp3",
+      "durationMs": 7967,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "« À l'école, elle montre les images, elle parle lentement. » Les camarades voient le même gilet vert à chaque page.",
+      "words": [
+        {
+          "w": "À",
+          "s": 80,
+          "e": 240
+        },
+        {
+          "w": "l'école,",
+          "s": 240,
+          "e": 880
+        },
+        {
+          "w": "elle",
+          "s": 1540,
+          "e": 1780
+        },
+        {
+          "w": "montre",
+          "s": 1780,
+          "e": 2280
+        },
+        {
+          "w": "les",
+          "s": 2280,
+          "e": 2600
+        },
+        {
+          "w": "images.",
+          "s": 2600,
+          "e": 3280
+        },
+        {
+          "w": "Elle",
+          "s": 3480,
+          "e": 3780
+        },
+        {
+          "w": "parle",
+          "s": 3780,
+          "e": 4300
+        },
+        {
+          "w": "lentement.",
+          "s": 4300,
+          "e": 5040
+        },
+        {
+          "w": "Les",
+          "s": 5740,
+          "e": 5840
+        },
+        {
+          "w": "camarades",
+          "s": 5840,
+          "e": 6240
+        },
+        {
+          "w": "voient",
+          "s": 6240,
+          "e": 6400
+        },
+        {
+          "w": "le",
+          "s": 6400,
+          "e": 6500
+        },
+        {
+          "w": "même",
+          "s": 6500,
+          "e": 6680
+        },
+        {
+          "w": "gilet",
+          "s": 6680,
+          "e": 6960
+        },
+        {
+          "w": "vert",
+          "s": 6960,
+          "e": 7140
+        },
+        {
+          "w": "à",
+          "s": 7140,
+          "e": 7240
+        },
+        {
+          "w": "chaque",
+          "s": 7240,
+          "e": 7420
+        },
+        {
+          "w": "page.",
+          "s": 7420,
+          "e": 7760
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "alma_histoire/audio/p07.mp3",
+      "durationMs": 6060,
+      "matchRatio": 0.95,
+      "precision": 1.0,
+      "missing": [
+        "le"
+      ],
+      "extra": [],
+      "transcript": "La maîtresse dit « Ton personnage est fidèle ». Alma comprend. Fidèle, c'est rester le même pour qu'on reconnaisse.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "maîtresse",
+          "s": 120,
+          "e": 460
+        },
+        {
+          "w": "dit",
+          "s": 460,
+          "e": 620
+        },
+        {
+          "w": ":",
+          "s": 620,
+          "e": 710
+        },
+        {
+          "w": "«",
+          "s": 710,
+          "e": 800
+        },
+        {
+          "w": "Ton",
+          "s": 800,
+          "e": 1180
+        },
+        {
+          "w": "personnage",
+          "s": 1180,
+          "e": 1620
+        },
+        {
+          "w": "est",
+          "s": 1620,
+          "e": 1780
+        },
+        {
+          "w": "fidèle.",
+          "s": 1780,
+          "e": 2160
+        },
+        {
+          "w": "»",
+          "s": 2160,
+          "e": 2360
+        },
+        {
+          "w": "Alma",
+          "s": 2360,
+          "e": 2680
+        },
+        {
+          "w": "comprend",
+          "s": 2680,
+          "e": 3060
+        },
+        {
+          "w": ":",
+          "s": 3060,
+          "e": 3600
+        },
+        {
+          "w": "fidèle,",
+          "s": 3600,
+          "e": 4000
+        },
+        {
+          "w": "c'est",
+          "s": 4140,
+          "e": 4460
+        },
+        {
+          "w": "rester",
+          "s": 4460,
+          "e": 4700
+        },
+        {
+          "w": "le",
+          "s": 4700,
+          "e": 4860
+        },
+        {
+          "w": "même",
+          "s": 4860,
+          "e": 5000
+        },
+        {
+          "w": "pour",
+          "s": 5000,
+          "e": 5160
+        },
+        {
+          "w": "qu'on",
+          "s": 5160,
+          "e": 5280
+        },
+        {
+          "w": "le",
+          "s": 5280,
+          "e": 5340
+        },
+        {
+          "w": "reconnaisse.",
+          "s": 5280,
+          "e": 5800
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "alma_histoire/audio/p08.mp3",
+      "durationMs": 3553,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Une histoire tient si le héros tient. Mot magique.",
+      "words": [
+        {
+          "w": "Une",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "histoire",
+          "s": 120,
+          "e": 440
+        },
+        {
+          "w": "tient",
+          "s": 440,
+          "e": 860
+        },
+        {
+          "w": "si",
+          "s": 860,
+          "e": 1240
+        },
+        {
+          "w": "le",
+          "s": 1240,
+          "e": 1400
+        },
+        {
+          "w": "héros",
+          "s": 1400,
+          "e": 1740
+        },
+        {
+          "w": "tient.",
+          "s": 1740,
+          "e": 2020
+        },
+        {
+          "w": "Mot",
+          "s": 2400,
+          "e": 2760
+        },
+        {
+          "w": "magique…",
+          "s": 2760,
+          "e": 3240
+        }
+      ]
+    }
+  ]
+}

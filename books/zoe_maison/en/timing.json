@@ -1,0 +1,5409 @@
+{
+  "bookId": "gs_zoe_maison",
+  "language": "en",
+  "title": "Zoé and the Friends’ House",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "zoe_maison/en/audio/p01.mp3",
+      "durationMs": 25078,
+      "matchRatio": 1.0,
+      "text": "In the last year of preschool the teacher announces a big project: “Build a house where everyone can play.” Zoé raises her hand at once: “I can draw the plan!” Elias, Nina and Tom gather round her, eyes shining. “It won’t be my house alone,” says Zoé, “it will be the friends’ house.” Everyone agrees in chorus, eager to begin.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "the",
+          "s": 332,
+          "e": 448
+        },
+        {
+          "w": "last",
+          "s": 463,
+          "e": 840
+        },
+        {
+          "w": "year",
+          "s": 855,
+          "e": 1058
+        },
+        {
+          "w": "of",
+          "s": 1073,
+          "e": 1218
+        },
+        {
+          "w": "preschool",
+          "s": 1233,
+          "e": 1872
+        },
+        {
+          "w": "the",
+          "s": 1887,
+          "e": 2003
+        },
+        {
+          "w": "teacher",
+          "s": 2018,
+          "e": 2483
+        },
+        {
+          "w": "announces",
+          "s": 2498,
+          "e": 3050
+        },
+        {
+          "w": "a",
+          "s": 3065,
+          "e": 3166
+        },
+        {
+          "w": "big",
+          "s": 3181,
+          "e": 3544
+        },
+        {
+          "w": "project:",
+          "s": 3559,
+          "e": 4227
+        },
+        {
+          "w": "“Build",
+          "s": 4736,
+          "e": 4983
+        },
+        {
+          "w": "a",
+          "s": 4998,
+          "e": 5058
+        },
+        {
+          "w": "house",
+          "s": 5056,
+          "e": 5579
+        },
+        {
+          "w": "where",
+          "s": 5594,
+          "e": 5913
+        },
+        {
+          "w": "everyone",
+          "s": 6059,
+          "e": 6567
+        },
+        {
+          "w": "can",
+          "s": 6582,
+          "e": 6741
+        },
+        {
+          "w": "play.”",
+          "s": 6756,
+          "e": 7235
+        },
+        {
+          "w": "Zoé",
+          "s": 7666,
+          "e": 8174
+        },
+        {
+          "w": "raises",
+          "s": 8189,
+          "e": 8610
+        },
+        {
+          "w": "her",
+          "s": 8625,
+          "e": 8784
+        },
+        {
+          "w": "hand",
+          "s": 8800,
+          "e": 9177
+        },
+        {
+          "w": "at",
+          "s": 9192,
+          "e": 9322
+        },
+        {
+          "w": "once:",
+          "s": 9337,
+          "e": 9845
+        },
+        {
+          "w": "“I",
+          "s": 10195,
+          "e": 10282
+        },
+        {
+          "w": "can",
+          "s": 10297,
+          "e": 10485
+        },
+        {
+          "w": "draw",
+          "s": 10500,
+          "e": 10805
+        },
+        {
+          "w": "the",
+          "s": 10820,
+          "e": 10936
+        },
+        {
+          "w": "plan!”",
+          "s": 10951,
+          "e": 11546
+        },
+        {
+          "w": "Elias,",
+          "s": 11968,
+          "e": 12811
+        },
+        {
+          "w": "Nina",
+          "s": 12956,
+          "e": 13595
+        },
+        {
+          "w": "and",
+          "s": 13611,
+          "e": 13785
+        },
+        {
+          "w": "Tom",
+          "s": 13800,
+          "e": 14148
+        },
+        {
+          "w": "gather",
+          "s": 14163,
+          "e": 14540
+        },
+        {
+          "w": "round",
+          "s": 14555,
+          "e": 14831
+        },
+        {
+          "w": "her,",
+          "s": 14846,
+          "e": 15165
+        },
+        {
+          "w": "eyes",
+          "s": 15282,
+          "e": 15529
+        },
+        {
+          "w": "shining.",
+          "s": 15544,
+          "e": 16198
+        },
+        {
+          "w": "“It",
+          "s": 16619,
+          "e": 16837
+        },
+        {
+          "w": "won’t",
+          "s": 16852,
+          "e": 17070
+        },
+        {
+          "w": "be",
+          "s": 17084,
+          "e": 17185
+        },
+        {
+          "w": "my",
+          "s": 17201,
+          "e": 17360
+        },
+        {
+          "w": "house",
+          "s": 17375,
+          "e": 17680
+        },
+        {
+          "w": "alone,”",
+          "s": 17695,
+          "e": 18160
+        },
+        {
+          "w": "says",
+          "s": 18189,
+          "e": 18494
+        },
+        {
+          "w": "Zoé,",
+          "s": 18509,
+          "e": 19032
+        },
+        {
+          "w": "“it",
+          "s": 19221,
+          "e": 19322
+        },
+        {
+          "w": "will",
+          "s": 19337,
+          "e": 19467
+        },
+        {
+          "w": "be",
+          "s": 19483,
+          "e": 19613
+        },
+        {
+          "w": "the",
+          "s": 19628,
+          "e": 19758
+        },
+        {
+          "w": "friends’",
+          "s": 19773,
+          "e": 20179
+        },
+        {
+          "w": "house.”",
+          "s": 20195,
+          "e": 20790
+        },
+        {
+          "w": "Everyone",
+          "s": 21212,
+          "e": 21764
+        },
+        {
+          "w": "agrees",
+          "s": 21779,
+          "e": 22287
+        },
+        {
+          "w": "in",
+          "s": 22302,
+          "e": 22432
+        },
+        {
+          "w": "chorus,",
+          "s": 22448,
+          "e": 23145
+        },
+        {
+          "w": "eager",
+          "s": 23523,
+          "e": 23842
+        },
+        {
+          "w": "to",
+          "s": 23858,
+          "e": 23959
+        },
+        {
+          "w": "begin.",
+          "s": 23974,
+          "e": 24599
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "zoe_maison/en/audio/p02.mp3",
+      "durationMs": 19827,
+      "matchRatio": 1.0,
+      "text": "Around the table each friend offers an idea. Nina wants a big window to see outside. Tom dreams of a flag on the roof. Elias wants a door wide enough for two people. Zoé listens to everyone without interrupting, then says: “Let’s put all your ideas on the plan.”",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Around",
+          "s": 100,
+          "e": 565
+        },
+        {
+          "w": "the",
+          "s": 579,
+          "e": 651
+        },
+        {
+          "w": "table",
+          "s": 666,
+          "e": 1087
+        },
+        {
+          "w": "each",
+          "s": 1131,
+          "e": 1378
+        },
+        {
+          "w": "friend",
+          "s": 1393,
+          "e": 1843
+        },
+        {
+          "w": "offers",
+          "s": 1858,
+          "e": 2294
+        },
+        {
+          "w": "an",
+          "s": 2309,
+          "e": 2410
+        },
+        {
+          "w": "idea.",
+          "s": 2425,
+          "e": 3006
+        },
+        {
+          "w": "Nina",
+          "s": 3436,
+          "e": 3857
+        },
+        {
+          "w": "wants",
+          "s": 3872,
+          "e": 4090
+        },
+        {
+          "w": "a",
+          "s": 4105,
+          "e": 4192
+        },
+        {
+          "w": "big",
+          "s": 4206,
+          "e": 4482
+        },
+        {
+          "w": "window",
+          "s": 4497,
+          "e": 4860
+        },
+        {
+          "w": "to",
+          "s": 4875,
+          "e": 5020
+        },
+        {
+          "w": "see",
+          "s": 5035,
+          "e": 5238
+        },
+        {
+          "w": "outside.",
+          "s": 5253,
+          "e": 5892
+        },
+        {
+          "w": "Tom",
+          "s": 6314,
+          "e": 6720
+        },
+        {
+          "w": "dreams",
+          "s": 6736,
+          "e": 7273
+        },
+        {
+          "w": "of",
+          "s": 7288,
+          "e": 7360
+        },
+        {
+          "w": "a",
+          "s": 7375,
+          "e": 7476
+        },
+        {
+          "w": "flag",
+          "s": 7491,
+          "e": 8057
+        },
+        {
+          "w": "on",
+          "s": 8073,
+          "e": 8218
+        },
+        {
+          "w": "the",
+          "s": 8233,
+          "e": 8334
+        },
+        {
+          "w": "roof.",
+          "s": 8349,
+          "e": 8901
+        },
+        {
+          "w": "Elias",
+          "s": 9323,
+          "e": 10006
+        },
+        {
+          "w": "wants",
+          "s": 10020,
+          "e": 10267
+        },
+        {
+          "w": "a",
+          "s": 10282,
+          "e": 10383
+        },
+        {
+          "w": "door",
+          "s": 10398,
+          "e": 10775
+        },
+        {
+          "w": "wide",
+          "s": 10791,
+          "e": 11067
+        },
+        {
+          "w": "enough",
+          "s": 11081,
+          "e": 11357
+        },
+        {
+          "w": "for",
+          "s": 11372,
+          "e": 11531
+        },
+        {
+          "w": "two",
+          "s": 11547,
+          "e": 11750
+        },
+        {
+          "w": "people.",
+          "s": 11765,
+          "e": 12390
+        },
+        {
+          "w": "Zoé",
+          "s": 12811,
+          "e": 13232
+        },
+        {
+          "w": "listens",
+          "s": 13247,
+          "e": 13741
+        },
+        {
+          "w": "to",
+          "s": 13756,
+          "e": 13901
+        },
+        {
+          "w": "everyone",
+          "s": 13916,
+          "e": 14468
+        },
+        {
+          "w": "without",
+          "s": 14483,
+          "e": 14831
+        },
+        {
+          "w": "interrupting,",
+          "s": 14846,
+          "e": 15572
+        },
+        {
+          "w": "then",
+          "s": 15878,
+          "e": 16110
+        },
+        {
+          "w": "says:",
+          "s": 16125,
+          "e": 16590
+        },
+        {
+          "w": "“Let’s",
+          "s": 17070,
+          "e": 17331
+        },
+        {
+          "w": "put",
+          "s": 17346,
+          "e": 17549
+        },
+        {
+          "w": "all",
+          "s": 17564,
+          "e": 17767
+        },
+        {
+          "w": "your",
+          "s": 17782,
+          "e": 17912
+        },
+        {
+          "w": "ideas",
+          "s": 17927,
+          "e": 18566
+        },
+        {
+          "w": "on",
+          "s": 18581,
+          "e": 18697
+        },
+        {
+          "w": "the",
+          "s": 18712,
+          "e": 18799
+        },
+        {
+          "w": "plan.”",
+          "s": 18814,
+          "e": 19366
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "zoe_maison/en/audio/p03.mp3",
+      "durationMs": 24398,
+      "matchRatio": 1.0,
+      "text": "Zoé draws the house from the front on a big sheet. She traces the walls, the double door, the round windows and the pointed roof. Each friend adds their detail in coloured pencil. The teacher approves the plan and writes the measurements in the margin. “Tomorrow we build for real,” Zoé announces, rolling the sheet carefully.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Zoé",
+          "s": 100,
+          "e": 637
+        },
+        {
+          "w": "draws",
+          "s": 652,
+          "e": 986
+        },
+        {
+          "w": "the",
+          "s": 1001,
+          "e": 1102
+        },
+        {
+          "w": "house",
+          "s": 1117,
+          "e": 1567
+        },
+        {
+          "w": "from",
+          "s": 1582,
+          "e": 1756
+        },
+        {
+          "w": "the",
+          "s": 1771,
+          "e": 1872
+        },
+        {
+          "w": "front",
+          "s": 1887,
+          "e": 2235
+        },
+        {
+          "w": "on",
+          "s": 2251,
+          "e": 2396
+        },
+        {
+          "w": "a",
+          "s": 2411,
+          "e": 2483
+        },
+        {
+          "w": "big",
+          "s": 2498,
+          "e": 2817
+        },
+        {
+          "w": "sheet.",
+          "s": 2832,
+          "e": 3369
+        },
+        {
+          "w": "She",
+          "s": 3800,
+          "e": 4119
+        },
+        {
+          "w": "traces",
+          "s": 4134,
+          "e": 4642
+        },
+        {
+          "w": "the",
+          "s": 4657,
+          "e": 4773
+        },
+        {
+          "w": "walls,",
+          "s": 4788,
+          "e": 5354
+        },
+        {
+          "w": "the",
+          "s": 5660,
+          "e": 5790
+        },
+        {
+          "w": "double",
+          "s": 5805,
+          "e": 6182
+        },
+        {
+          "w": "door,",
+          "s": 6198,
+          "e": 6692
+        },
+        {
+          "w": "the",
+          "s": 7172,
+          "e": 7317
+        },
+        {
+          "w": "round",
+          "s": 7331,
+          "e": 7737
+        },
+        {
+          "w": "windows",
+          "s": 7753,
+          "e": 8450
+        },
+        {
+          "w": "and",
+          "s": 8465,
+          "e": 8784
+        },
+        {
+          "w": "the",
+          "s": 8800,
+          "e": 8916
+        },
+        {
+          "w": "pointed",
+          "s": 8930,
+          "e": 9438
+        },
+        {
+          "w": "roof.",
+          "s": 9454,
+          "e": 10049
+        },
+        {
+          "w": "Each",
+          "s": 10471,
+          "e": 10834
+        },
+        {
+          "w": "friend",
+          "s": 10849,
+          "e": 11226
+        },
+        {
+          "w": "adds",
+          "s": 11241,
+          "e": 11531
+        },
+        {
+          "w": "their",
+          "s": 11547,
+          "e": 11735
+        },
+        {
+          "w": "detail",
+          "s": 11750,
+          "e": 12345
+        },
+        {
+          "w": "in",
+          "s": 12375,
+          "e": 12549
+        },
+        {
+          "w": "coloured",
+          "s": 12564,
+          "e": 12985
+        },
+        {
+          "w": "pencil.",
+          "s": 13000,
+          "e": 13625
+        },
+        {
+          "w": "The",
+          "s": 14047,
+          "e": 14250
+        },
+        {
+          "w": "teacher",
+          "s": 14265,
+          "e": 14686
+        },
+        {
+          "w": "approves",
+          "s": 14701,
+          "e": 15195
+        },
+        {
+          "w": "the",
+          "s": 15209,
+          "e": 15325
+        },
+        {
+          "w": "plan",
+          "s": 15340,
+          "e": 15906
+        },
+        {
+          "w": "and",
+          "s": 15922,
+          "e": 16169
+        },
+        {
+          "w": "writes",
+          "s": 16198,
+          "e": 16561
+        },
+        {
+          "w": "the",
+          "s": 16576,
+          "e": 16692
+        },
+        {
+          "w": "measurements",
+          "s": 16706,
+          "e": 17316
+        },
+        {
+          "w": "in",
+          "s": 17331,
+          "e": 17418
+        },
+        {
+          "w": "the",
+          "s": 17433,
+          "e": 17505
+        },
+        {
+          "w": "margin.",
+          "s": 17520,
+          "e": 18159
+        },
+        {
+          "w": "“Tomorrow",
+          "s": 18581,
+          "e": 19220
+        },
+        {
+          "w": "we",
+          "s": 19236,
+          "e": 19366
+        },
+        {
+          "w": "build",
+          "s": 19381,
+          "e": 19700
+        },
+        {
+          "w": "for",
+          "s": 19715,
+          "e": 19918
+        },
+        {
+          "w": "real,”",
+          "s": 19933,
+          "e": 20456
+        },
+        {
+          "w": "Zoé",
+          "s": 20805,
+          "e": 21110
+        },
+        {
+          "w": "announces,",
+          "s": 21125,
+          "e": 21880
+        },
+        {
+          "w": "rolling",
+          "s": 22259,
+          "e": 22695
+        },
+        {
+          "w": "the",
+          "s": 22709,
+          "e": 22796
+        },
+        {
+          "w": "sheet",
+          "s": 22811,
+          "e": 23217
+        },
+        {
+          "w": "carefully.",
+          "s": 23233,
+          "e": 23916
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "zoe_maison/en/audio/p04.mp3",
+      "durationMs": 15882,
+      "matchRatio": 1.0,
+      "text": "The next day they share the tasks like a real team. Zoé directs the wall structure. Elias looks after the cardboard roof. Nina prepares the windows in coloured paper. Tom makes the flag and the welcome sign.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 274
+        },
+        {
+          "w": "next",
+          "s": 288,
+          "e": 607
+        },
+        {
+          "w": "day",
+          "s": 623,
+          "e": 797
+        },
+        {
+          "w": "they",
+          "s": 812,
+          "e": 957
+        },
+        {
+          "w": "share",
+          "s": 972,
+          "e": 1277
+        },
+        {
+          "w": "the",
+          "s": 1291,
+          "e": 1407
+        },
+        {
+          "w": "tasks",
+          "s": 1422,
+          "e": 2047
+        },
+        {
+          "w": "like",
+          "s": 2062,
+          "e": 2323
+        },
+        {
+          "w": "a",
+          "s": 2440,
+          "e": 2512
+        },
+        {
+          "w": "real",
+          "s": 2527,
+          "e": 2861
+        },
+        {
+          "w": "team.",
+          "s": 2876,
+          "e": 3355
+        },
+        {
+          "w": "Zoé",
+          "s": 3785,
+          "e": 4264
+        },
+        {
+          "w": "directs",
+          "s": 4294,
+          "e": 4715
+        },
+        {
+          "w": "the",
+          "s": 4730,
+          "e": 4860
+        },
+        {
+          "w": "wall",
+          "s": 4875,
+          "e": 5151
+        },
+        {
+          "w": "structure.",
+          "s": 5166,
+          "e": 5805
+        },
+        {
+          "w": "Elias",
+          "s": 6227,
+          "e": 6895
+        },
+        {
+          "w": "looks",
+          "s": 6910,
+          "e": 7200
+        },
+        {
+          "w": "after",
+          "s": 7215,
+          "e": 7534
+        },
+        {
+          "w": "the",
+          "s": 7550,
+          "e": 7651
+        },
+        {
+          "w": "cardboard",
+          "s": 7666,
+          "e": 8276
+        },
+        {
+          "w": "roof.",
+          "s": 8291,
+          "e": 8872
+        },
+        {
+          "w": "Nina",
+          "s": 9294,
+          "e": 9773
+        },
+        {
+          "w": "prepares",
+          "s": 9788,
+          "e": 10296
+        },
+        {
+          "w": "the",
+          "s": 10311,
+          "e": 10441
+        },
+        {
+          "w": "windows",
+          "s": 10456,
+          "e": 10921
+        },
+        {
+          "w": "in",
+          "s": 10936,
+          "e": 11066
+        },
+        {
+          "w": "coloured",
+          "s": 11081,
+          "e": 11473
+        },
+        {
+          "w": "paper.",
+          "s": 11488,
+          "e": 12040
+        },
+        {
+          "w": "Tom",
+          "s": 12462,
+          "e": 12898
+        },
+        {
+          "w": "makes",
+          "s": 12913,
+          "e": 13174
+        },
+        {
+          "w": "the",
+          "s": 13189,
+          "e": 13305
+        },
+        {
+          "w": "flag",
+          "s": 13320,
+          "e": 14003
+        },
+        {
+          "w": "and",
+          "s": 14221,
+          "e": 14395
+        },
+        {
+          "w": "the",
+          "s": 14410,
+          "e": 14511
+        },
+        {
+          "w": "welcome",
+          "s": 14526,
+          "e": 14903
+        },
+        {
+          "w": "sign.",
+          "s": 14919,
+          "e": 15413
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "zoe_maison/en/audio/p05.mp3",
+      "durationMs": 24633,
+      "matchRatio": 1.0,
+      "text": "The boxes arrive from the store room, big and flat. With the teacher’s help Elias cuts the openings for the door and windows. Zoé checks the walls are the same height by comparing them side by side. “If one wall is smaller, the roof will lean,” she explains calmly. Nina measures with string to be sure everything is equal.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "boxes",
+          "s": 332,
+          "e": 811
+        },
+        {
+          "w": "arrive",
+          "s": 826,
+          "e": 1276
+        },
+        {
+          "w": "from",
+          "s": 1291,
+          "e": 1465
+        },
+        {
+          "w": "the",
+          "s": 1480,
+          "e": 1567
+        },
+        {
+          "w": "store",
+          "s": 1582,
+          "e": 2003
+        },
+        {
+          "w": "room,",
+          "s": 2018,
+          "e": 2410
+        },
+        {
+          "w": "big",
+          "s": 2745,
+          "e": 3035
+        },
+        {
+          "w": "and",
+          "s": 3123,
+          "e": 3282
+        },
+        {
+          "w": "flat.",
+          "s": 3297,
+          "e": 3863
+        },
+        {
+          "w": "With",
+          "s": 4294,
+          "e": 4512
+        },
+        {
+          "w": "the",
+          "s": 4526,
+          "e": 4627
+        },
+        {
+          "w": "teacher’s",
+          "s": 4643,
+          "e": 5195
+        },
+        {
+          "w": "help",
+          "s": 5209,
+          "e": 5456
+        },
+        {
+          "w": "Elias",
+          "s": 5471,
+          "e": 6096
+        },
+        {
+          "w": "cuts",
+          "s": 6111,
+          "e": 6488
+        },
+        {
+          "w": "the",
+          "s": 6503,
+          "e": 6648
+        },
+        {
+          "w": "openings",
+          "s": 6663,
+          "e": 7244
+        },
+        {
+          "w": "for",
+          "s": 7259,
+          "e": 7389
+        },
+        {
+          "w": "the",
+          "s": 7404,
+          "e": 7563
+        },
+        {
+          "w": "door",
+          "s": 7579,
+          "e": 8029
+        },
+        {
+          "w": "and",
+          "s": 8044,
+          "e": 8203
+        },
+        {
+          "w": "windows.",
+          "s": 8218,
+          "e": 8915
+        },
+        {
+          "w": "Zoé",
+          "s": 9337,
+          "e": 9816
+        },
+        {
+          "w": "checks",
+          "s": 9831,
+          "e": 10165
+        },
+        {
+          "w": "the",
+          "s": 10180,
+          "e": 10296
+        },
+        {
+          "w": "walls",
+          "s": 10311,
+          "e": 10674
+        },
+        {
+          "w": "are",
+          "s": 10689,
+          "e": 10907
+        },
+        {
+          "w": "the",
+          "s": 10922,
+          "e": 11038
+        },
+        {
+          "w": "same",
+          "s": 11052,
+          "e": 11502
+        },
+        {
+          "w": "height",
+          "s": 11518,
+          "e": 11881
+        },
+        {
+          "w": "by",
+          "s": 11968,
+          "e": 12156
+        },
+        {
+          "w": "comparing",
+          "s": 12172,
+          "e": 12797
+        },
+        {
+          "w": "them",
+          "s": 12811,
+          "e": 12999
+        },
+        {
+          "w": "side",
+          "s": 13015,
+          "e": 13349
+        },
+        {
+          "w": "by",
+          "s": 13363,
+          "e": 13508
+        },
+        {
+          "w": "side.",
+          "s": 13523,
+          "e": 14031
+        },
+        {
+          "w": "“If",
+          "s": 14454,
+          "e": 14744
+        },
+        {
+          "w": "one",
+          "s": 14759,
+          "e": 15078
+        },
+        {
+          "w": "wall",
+          "s": 15093,
+          "e": 15441
+        },
+        {
+          "w": "is",
+          "s": 15456,
+          "e": 15586
+        },
+        {
+          "w": "smaller,",
+          "s": 15602,
+          "e": 16197
+        },
+        {
+          "w": "the",
+          "s": 16474,
+          "e": 16604
+        },
+        {
+          "w": "roof",
+          "s": 16619,
+          "e": 16996
+        },
+        {
+          "w": "will",
+          "s": 17012,
+          "e": 17186
+        },
+        {
+          "w": "lean,”",
+          "s": 17201,
+          "e": 17593
+        },
+        {
+          "w": "she",
+          "s": 18058,
+          "e": 18261
+        },
+        {
+          "w": "explains",
+          "s": 18276,
+          "e": 18988
+        },
+        {
+          "w": "calmly.",
+          "s": 19003,
+          "e": 19686
+        },
+        {
+          "w": "Nina",
+          "s": 20108,
+          "e": 20544
+        },
+        {
+          "w": "measures",
+          "s": 20558,
+          "e": 21139
+        },
+        {
+          "w": "with",
+          "s": 21154,
+          "e": 21342
+        },
+        {
+          "w": "string",
+          "s": 21358,
+          "e": 21837
+        },
+        {
+          "w": "to",
+          "s": 21852,
+          "e": 21939
+        },
+        {
+          "w": "be",
+          "s": 21954,
+          "e": 22099
+        },
+        {
+          "w": "sure",
+          "s": 22113,
+          "e": 22636
+        },
+        {
+          "w": "everything",
+          "s": 22811,
+          "e": 23436
+        },
+        {
+          "w": "is",
+          "s": 23451,
+          "e": 23567
+        },
+        {
+          "w": "equal.",
+          "s": 23596,
+          "e": 24162
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "zoe_maison/en/audio/p06.mp3",
+      "durationMs": 22779,
+      "matchRatio": 1.0,
+      "text": "Nina paints the windows sunny yellow on transparent paper. When they stick them on the openings, light passes through as in a real house. Tom draws flowers around the door with sturdy felt-tips. Elias tapes the red triangular roof above the walls. The friends’ house begins to look like a welcoming little chalet.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Nina",
+          "s": 100,
+          "e": 579
+        },
+        {
+          "w": "paints",
+          "s": 594,
+          "e": 957
+        },
+        {
+          "w": "the",
+          "s": 972,
+          "e": 1102
+        },
+        {
+          "w": "windows",
+          "s": 1117,
+          "e": 1567
+        },
+        {
+          "w": "sunny",
+          "s": 1582,
+          "e": 1930
+        },
+        {
+          "w": "yellow",
+          "s": 1945,
+          "e": 2439
+        },
+        {
+          "w": "on",
+          "s": 2454,
+          "e": 2628
+        },
+        {
+          "w": "transparent",
+          "s": 2643,
+          "e": 3442
+        },
+        {
+          "w": "paper.",
+          "s": 3457,
+          "e": 4009
+        },
+        {
+          "w": "When",
+          "s": 4439,
+          "e": 4671
+        },
+        {
+          "w": "they",
+          "s": 4686,
+          "e": 4802
+        },
+        {
+          "w": "stick",
+          "s": 4817,
+          "e": 5107
+        },
+        {
+          "w": "them",
+          "s": 5122,
+          "e": 5296
+        },
+        {
+          "w": "on",
+          "s": 5311,
+          "e": 5427
+        },
+        {
+          "w": "the",
+          "s": 5442,
+          "e": 5558
+        },
+        {
+          "w": "openings,",
+          "s": 5573,
+          "e": 6227
+        },
+        {
+          "w": "light",
+          "s": 6561,
+          "e": 6866
+        },
+        {
+          "w": "passes",
+          "s": 6881,
+          "e": 7549
+        },
+        {
+          "w": "through",
+          "s": 7564,
+          "e": 7898
+        },
+        {
+          "w": "as",
+          "s": 7913,
+          "e": 8131
+        },
+        {
+          "w": "in",
+          "s": 8145,
+          "e": 8246
+        },
+        {
+          "w": "a",
+          "s": 8262,
+          "e": 8334
+        },
+        {
+          "w": "real",
+          "s": 8349,
+          "e": 8712
+        },
+        {
+          "w": "house.",
+          "s": 8727,
+          "e": 9308
+        },
+        {
+          "w": "Tom",
+          "s": 9730,
+          "e": 10195
+        },
+        {
+          "w": "draws",
+          "s": 10209,
+          "e": 10615
+        },
+        {
+          "w": "flowers",
+          "s": 10631,
+          "e": 11212
+        },
+        {
+          "w": "around",
+          "s": 11256,
+          "e": 11590
+        },
+        {
+          "w": "the",
+          "s": 11605,
+          "e": 11706
+        },
+        {
+          "w": "door",
+          "s": 11721,
+          "e": 12127
+        },
+        {
+          "w": "with",
+          "s": 12143,
+          "e": 12361
+        },
+        {
+          "w": "sturdy",
+          "s": 12375,
+          "e": 12869
+        },
+        {
+          "w": "felt-tips.",
+          "s": 12884,
+          "e": 13697
+        },
+        {
+          "w": "Elias",
+          "s": 14119,
+          "e": 14845
+        },
+        {
+          "w": "tapes",
+          "s": 14861,
+          "e": 15209
+        },
+        {
+          "w": "the",
+          "s": 15224,
+          "e": 15354
+        },
+        {
+          "w": "red",
+          "s": 15369,
+          "e": 15659
+        },
+        {
+          "w": "triangular",
+          "s": 15675,
+          "e": 16343
+        },
+        {
+          "w": "roof",
+          "s": 16358,
+          "e": 16677
+        },
+        {
+          "w": "above",
+          "s": 16721,
+          "e": 16968
+        },
+        {
+          "w": "the",
+          "s": 16983,
+          "e": 17099
+        },
+        {
+          "w": "walls.",
+          "s": 17113,
+          "e": 17752
+        },
+        {
+          "w": "The",
+          "s": 18175,
+          "e": 18393
+        },
+        {
+          "w": "friends’",
+          "s": 18407,
+          "e": 18828
+        },
+        {
+          "w": "house",
+          "s": 18843,
+          "e": 19293
+        },
+        {
+          "w": "begins",
+          "s": 19308,
+          "e": 19816
+        },
+        {
+          "w": "to",
+          "s": 19831,
+          "e": 19961
+        },
+        {
+          "w": "look",
+          "s": 19977,
+          "e": 20224
+        },
+        {
+          "w": "like",
+          "s": 20238,
+          "e": 20470
+        },
+        {
+          "w": "a",
+          "s": 20544,
+          "e": 20631
+        },
+        {
+          "w": "welcoming",
+          "s": 20645,
+          "e": 21342
+        },
+        {
+          "w": "little",
+          "s": 21358,
+          "e": 21634
+        },
+        {
+          "w": "chalet.",
+          "s": 21648,
+          "e": 22316
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "zoe_maison/en/audio/p07.mp3",
+      "durationMs": 22491,
+      "matchRatio": 1.0,
+      "text": "Tom proudly plants his flag on the roof peak with a straw and tape. He has drawn a sun and three little people holding hands. “It’s the friendship flag,” he announces. Zoé applauds and suggests reading the sign aloud: “Welcome to our place!” The wind makes the flag flutter, and everyone smiles.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Tom",
+          "s": 100,
+          "e": 565
+        },
+        {
+          "w": "proudly",
+          "s": 579,
+          "e": 1116
+        },
+        {
+          "w": "plants",
+          "s": 1131,
+          "e": 1537
+        },
+        {
+          "w": "his",
+          "s": 1553,
+          "e": 1756
+        },
+        {
+          "w": "flag",
+          "s": 1771,
+          "e": 2221
+        },
+        {
+          "w": "on",
+          "s": 2251,
+          "e": 2381
+        },
+        {
+          "w": "the",
+          "s": 2396,
+          "e": 2497
+        },
+        {
+          "w": "roof",
+          "s": 2512,
+          "e": 2817
+        },
+        {
+          "w": "peak",
+          "s": 2832,
+          "e": 3151
+        },
+        {
+          "w": "with",
+          "s": 3166,
+          "e": 3340
+        },
+        {
+          "w": "a",
+          "s": 3355,
+          "e": 3415
+        },
+        {
+          "w": "straw",
+          "s": 3428,
+          "e": 4009
+        },
+        {
+          "w": "and",
+          "s": 4024,
+          "e": 4227
+        },
+        {
+          "w": "tape.",
+          "s": 4242,
+          "e": 4736
+        },
+        {
+          "w": "He",
+          "s": 5166,
+          "e": 5398
+        },
+        {
+          "w": "has",
+          "s": 5413,
+          "e": 5572
+        },
+        {
+          "w": "drawn",
+          "s": 5587,
+          "e": 5877
+        },
+        {
+          "w": "a",
+          "s": 5893,
+          "e": 5965
+        },
+        {
+          "w": "sun",
+          "s": 5980,
+          "e": 6532
+        },
+        {
+          "w": "and",
+          "s": 6561,
+          "e": 6793
+        },
+        {
+          "w": "three",
+          "s": 6837,
+          "e": 7142
+        },
+        {
+          "w": "little",
+          "s": 7157,
+          "e": 7433
+        },
+        {
+          "w": "people",
+          "s": 7448,
+          "e": 7825
+        },
+        {
+          "w": "holding",
+          "s": 7840,
+          "e": 8232
+        },
+        {
+          "w": "hands.",
+          "s": 8247,
+          "e": 8901
+        },
+        {
+          "w": "“It’s",
+          "s": 9323,
+          "e": 9613
+        },
+        {
+          "w": "the",
+          "s": 9628,
+          "e": 9758
+        },
+        {
+          "w": "friendship",
+          "s": 9773,
+          "e": 10368
+        },
+        {
+          "w": "flag,”",
+          "s": 10384,
+          "e": 10907
+        },
+        {
+          "w": "he",
+          "s": 11023,
+          "e": 11197
+        },
+        {
+          "w": "announces.",
+          "s": 11212,
+          "e": 11996
+        },
+        {
+          "w": "Zoé",
+          "s": 12419,
+          "e": 12869
+        },
+        {
+          "w": "applauds",
+          "s": 12884,
+          "e": 13479
+        },
+        {
+          "w": "and",
+          "s": 13494,
+          "e": 13770
+        },
+        {
+          "w": "suggests",
+          "s": 13785,
+          "e": 14497
+        },
+        {
+          "w": "reading",
+          "s": 14526,
+          "e": 14845
+        },
+        {
+          "w": "the",
+          "s": 14861,
+          "e": 14948
+        },
+        {
+          "w": "sign",
+          "s": 14962,
+          "e": 15296
+        },
+        {
+          "w": "aloud:",
+          "s": 15311,
+          "e": 15848
+        },
+        {
+          "w": "“Welcome",
+          "s": 16241,
+          "e": 16706
+        },
+        {
+          "w": "to",
+          "s": 16721,
+          "e": 16880
+        },
+        {
+          "w": "our",
+          "s": 16895,
+          "e": 17069
+        },
+        {
+          "w": "place!”",
+          "s": 17084,
+          "e": 17709
+        },
+        {
+          "w": "The",
+          "s": 18131,
+          "e": 18363
+        },
+        {
+          "w": "wind",
+          "s": 18378,
+          "e": 18726
+        },
+        {
+          "w": "makes",
+          "s": 18741,
+          "e": 18988
+        },
+        {
+          "w": "the",
+          "s": 19003,
+          "e": 19133
+        },
+        {
+          "w": "flag",
+          "s": 19148,
+          "e": 19613
+        },
+        {
+          "w": "flutter,",
+          "s": 19628,
+          "e": 20122
+        },
+        {
+          "w": "and",
+          "s": 20340,
+          "e": 20528
+        },
+        {
+          "w": "everyone",
+          "s": 20762,
+          "e": 21256
+        },
+        {
+          "w": "smiles.",
+          "s": 21270,
+          "e": 22025
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "zoe_maison/en/audio/p08.mp3",
+      "durationMs": 21656,
+      "matchRatio": 1.0,
+      "text": "When they try to join the walls, one corner does not fit. Two centimetres are missing, and the door rubs on the floor. Nina frowns: “This won’t work.” Zoé takes a deep breath and says: “We measure again and cut cleanly.” Nobody shouts: they start again calmly, together.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "When",
+          "s": 100,
+          "e": 347
+        },
+        {
+          "w": "they",
+          "s": 361,
+          "e": 462
+        },
+        {
+          "w": "try",
+          "s": 477,
+          "e": 767
+        },
+        {
+          "w": "to",
+          "s": 783,
+          "e": 913
+        },
+        {
+          "w": "join",
+          "s": 928,
+          "e": 1262
+        },
+        {
+          "w": "the",
+          "s": 1277,
+          "e": 1378
+        },
+        {
+          "w": "walls,",
+          "s": 1393,
+          "e": 1930
+        },
+        {
+          "w": "one",
+          "s": 2338,
+          "e": 2643
+        },
+        {
+          "w": "corner",
+          "s": 2658,
+          "e": 3181
+        },
+        {
+          "w": "does",
+          "s": 3195,
+          "e": 3413
+        },
+        {
+          "w": "not",
+          "s": 3428,
+          "e": 3675
+        },
+        {
+          "w": "fit.",
+          "s": 3690,
+          "e": 4155
+        },
+        {
+          "w": "Two",
+          "s": 4584,
+          "e": 4860
+        },
+        {
+          "w": "centimetres",
+          "s": 4875,
+          "e": 5572
+        },
+        {
+          "w": "are",
+          "s": 5587,
+          "e": 5703
+        },
+        {
+          "w": "missing,",
+          "s": 5718,
+          "e": 6226
+        },
+        {
+          "w": "and",
+          "s": 6343,
+          "e": 6459
+        },
+        {
+          "w": "the",
+          "s": 6474,
+          "e": 6604
+        },
+        {
+          "w": "door",
+          "s": 6619,
+          "e": 7011
+        },
+        {
+          "w": "rubs",
+          "s": 7026,
+          "e": 7418
+        },
+        {
+          "w": "on",
+          "s": 7433,
+          "e": 7534
+        },
+        {
+          "w": "the",
+          "s": 7550,
+          "e": 7637
+        },
+        {
+          "w": "floor.",
+          "s": 7651,
+          "e": 8203
+        },
+        {
+          "w": "Nina",
+          "s": 8625,
+          "e": 9133
+        },
+        {
+          "w": "frowns:",
+          "s": 9148,
+          "e": 9802
+        },
+        {
+          "w": "“This",
+          "s": 10166,
+          "e": 10398
+        },
+        {
+          "w": "won’t",
+          "s": 10413,
+          "e": 10645
+        },
+        {
+          "w": "work.”",
+          "s": 10660,
+          "e": 11139
+        },
+        {
+          "w": "Zoé",
+          "s": 11561,
+          "e": 12113
+        },
+        {
+          "w": "takes",
+          "s": 12128,
+          "e": 12447
+        },
+        {
+          "w": "a",
+          "s": 12462,
+          "e": 12592
+        },
+        {
+          "w": "deep",
+          "s": 12608,
+          "e": 12913
+        },
+        {
+          "w": "breath",
+          "s": 12927,
+          "e": 13319
+        },
+        {
+          "w": "and",
+          "s": 13334,
+          "e": 13479
+        },
+        {
+          "w": "says:",
+          "s": 13494,
+          "e": 13973
+        },
+        {
+          "w": "“We",
+          "s": 14512,
+          "e": 14730
+        },
+        {
+          "w": "measure",
+          "s": 14744,
+          "e": 15165
+        },
+        {
+          "w": "again",
+          "s": 15180,
+          "e": 15746
+        },
+        {
+          "w": "and",
+          "s": 15820,
+          "e": 16081
+        },
+        {
+          "w": "cut",
+          "s": 16096,
+          "e": 16459
+        },
+        {
+          "w": "cleanly.”",
+          "s": 16474,
+          "e": 17142
+        },
+        {
+          "w": "Nobody",
+          "s": 17564,
+          "e": 18145
+        },
+        {
+          "w": "shouts:",
+          "s": 18160,
+          "e": 18785
+        },
+        {
+          "w": "they",
+          "s": 19148,
+          "e": 19278
+        },
+        {
+          "w": "start",
+          "s": 19294,
+          "e": 19628
+        },
+        {
+          "w": "again",
+          "s": 19643,
+          "e": 20006
+        },
+        {
+          "w": "calmly,",
+          "s": 20020,
+          "e": 20543
+        },
+        {
+          "w": "together.",
+          "s": 20587,
+          "e": 21197
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "zoe_maison/en/audio/p09.mp3",
+      "durationMs": 21734,
+      "matchRatio": 1.0,
+      "text": "Elias draws a new line with the ruler while Zoé holds the cardboard flat. The teacher helps them cut the extra strip. This time the walls fit perfectly, like puzzle pieces. Tom cheers “Hooray!” when the door opens without rubbing. Zoé says: “See — mistakes teach us to do better.”",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Elias",
+          "s": 100,
+          "e": 826
+        },
+        {
+          "w": "draws",
+          "s": 841,
+          "e": 1175
+        },
+        {
+          "w": "a",
+          "s": 1190,
+          "e": 1250
+        },
+        {
+          "w": "new",
+          "s": 1248,
+          "e": 1524
+        },
+        {
+          "w": "line",
+          "s": 1538,
+          "e": 1857
+        },
+        {
+          "w": "with",
+          "s": 1873,
+          "e": 2003
+        },
+        {
+          "w": "the",
+          "s": 2018,
+          "e": 2119
+        },
+        {
+          "w": "ruler",
+          "s": 2134,
+          "e": 2700
+        },
+        {
+          "w": "while",
+          "s": 2745,
+          "e": 3035
+        },
+        {
+          "w": "Zoé",
+          "s": 3050,
+          "e": 3544
+        },
+        {
+          "w": "holds",
+          "s": 3559,
+          "e": 3936
+        },
+        {
+          "w": "the",
+          "s": 3951,
+          "e": 4067
+        },
+        {
+          "w": "cardboard",
+          "s": 4082,
+          "e": 4736
+        },
+        {
+          "w": "flat.",
+          "s": 4751,
+          "e": 5274
+        },
+        {
+          "w": "The",
+          "s": 5704,
+          "e": 5907
+        },
+        {
+          "w": "teacher",
+          "s": 5922,
+          "e": 6387
+        },
+        {
+          "w": "helps",
+          "s": 6401,
+          "e": 6691
+        },
+        {
+          "w": "them",
+          "s": 6706,
+          "e": 6938
+        },
+        {
+          "w": "cut",
+          "s": 6954,
+          "e": 7273
+        },
+        {
+          "w": "the",
+          "s": 7288,
+          "e": 7360
+        },
+        {
+          "w": "extra",
+          "s": 7375,
+          "e": 7811
+        },
+        {
+          "w": "strip.",
+          "s": 7826,
+          "e": 8320
+        },
+        {
+          "w": "This",
+          "s": 8741,
+          "e": 9075
+        },
+        {
+          "w": "time",
+          "s": 9090,
+          "e": 9424
+        },
+        {
+          "w": "the",
+          "s": 9439,
+          "e": 9584
+        },
+        {
+          "w": "walls",
+          "s": 9599,
+          "e": 10093
+        },
+        {
+          "w": "fit",
+          "s": 10108,
+          "e": 10398
+        },
+        {
+          "w": "perfectly,",
+          "s": 10413,
+          "e": 11139
+        },
+        {
+          "w": "like",
+          "s": 11270,
+          "e": 11589
+        },
+        {
+          "w": "puzzle",
+          "s": 11605,
+          "e": 11997
+        },
+        {
+          "w": "pieces.",
+          "s": 12012,
+          "e": 12724
+        },
+        {
+          "w": "Tom",
+          "s": 13145,
+          "e": 13566
+        },
+        {
+          "w": "cheers",
+          "s": 13581,
+          "e": 13958
+        },
+        {
+          "w": "“Hooray!”",
+          "s": 13974,
+          "e": 14511
+        },
+        {
+          "w": "when",
+          "s": 14933,
+          "e": 15194
+        },
+        {
+          "w": "the",
+          "s": 15209,
+          "e": 15354
+        },
+        {
+          "w": "door",
+          "s": 15369,
+          "e": 15659
+        },
+        {
+          "w": "opens",
+          "s": 15675,
+          "e": 16183
+        },
+        {
+          "w": "without",
+          "s": 16198,
+          "e": 16604
+        },
+        {
+          "w": "rubbing.",
+          "s": 16619,
+          "e": 17171
+        },
+        {
+          "w": "Zoé",
+          "s": 17593,
+          "e": 18058
+        },
+        {
+          "w": "says:",
+          "s": 18073,
+          "e": 18596
+        },
+        {
+          "w": "“See",
+          "s": 18945,
+          "e": 19322
+        },
+        {
+          "w": "—",
+          "s": 19322,
+          "e": 19382
+        },
+        {
+          "w": "mistakes",
+          "s": 19352,
+          "e": 19947
+        },
+        {
+          "w": "teach",
+          "s": 19962,
+          "e": 20281
+        },
+        {
+          "w": "us",
+          "s": 20297,
+          "e": 20485
+        },
+        {
+          "w": "to",
+          "s": 20500,
+          "e": 20616
+        },
+        {
+          "w": "do",
+          "s": 20631,
+          "e": 20776
+        },
+        {
+          "w": "better.”",
+          "s": 20791,
+          "e": 21256
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "zoe_maison/en/audio/p10.mp3",
+      "durationMs": 21368,
+      "matchRatio": 1.0,
+      "text": "The inside of the house must be comfortable for play. Nina brings soft cushions and a little folded blanket. Elias installs a cardboard shelf for books and soft toys. Zoé places a box in the centre: “Here we put game ideas.” The house smells of new paper and children’s excitement.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 274
+        },
+        {
+          "w": "inside",
+          "s": 288,
+          "e": 694
+        },
+        {
+          "w": "of",
+          "s": 710,
+          "e": 797
+        },
+        {
+          "w": "the",
+          "s": 812,
+          "e": 884
+        },
+        {
+          "w": "house",
+          "s": 899,
+          "e": 1407
+        },
+        {
+          "w": "must",
+          "s": 1422,
+          "e": 1756
+        },
+        {
+          "w": "be",
+          "s": 1771,
+          "e": 1901
+        },
+        {
+          "w": "comfortable",
+          "s": 1916,
+          "e": 2555
+        },
+        {
+          "w": "for",
+          "s": 2570,
+          "e": 2729
+        },
+        {
+          "w": "play.",
+          "s": 2745,
+          "e": 3195
+        },
+        {
+          "w": "Nina",
+          "s": 3625,
+          "e": 4104
+        },
+        {
+          "w": "brings",
+          "s": 4119,
+          "e": 4453
+        },
+        {
+          "w": "soft",
+          "s": 4468,
+          "e": 4816
+        },
+        {
+          "w": "cushions",
+          "s": 4831,
+          "e": 5426
+        },
+        {
+          "w": "and",
+          "s": 5471,
+          "e": 5776
+        },
+        {
+          "w": "a",
+          "s": 5834,
+          "e": 5906
+        },
+        {
+          "w": "little",
+          "s": 5922,
+          "e": 6343
+        },
+        {
+          "w": "folded",
+          "s": 6358,
+          "e": 6852
+        },
+        {
+          "w": "blanket.",
+          "s": 6866,
+          "e": 7505
+        },
+        {
+          "w": "Elias",
+          "s": 7927,
+          "e": 8552
+        },
+        {
+          "w": "installs",
+          "s": 8567,
+          "e": 9148
+        },
+        {
+          "w": "a",
+          "s": 9163,
+          "e": 9223
+        },
+        {
+          "w": "cardboard",
+          "s": 9236,
+          "e": 9890
+        },
+        {
+          "w": "shelf",
+          "s": 9904,
+          "e": 10325
+        },
+        {
+          "w": "for",
+          "s": 10340,
+          "e": 10514
+        },
+        {
+          "w": "books",
+          "s": 10529,
+          "e": 10935
+        },
+        {
+          "w": "and",
+          "s": 10951,
+          "e": 11183
+        },
+        {
+          "w": "soft",
+          "s": 11198,
+          "e": 11575
+        },
+        {
+          "w": "toys.",
+          "s": 11590,
+          "e": 12185
+        },
+        {
+          "w": "Zoé",
+          "s": 12608,
+          "e": 13044
+        },
+        {
+          "w": "places",
+          "s": 13058,
+          "e": 13523
+        },
+        {
+          "w": "a",
+          "s": 13538,
+          "e": 13610
+        },
+        {
+          "w": "box",
+          "s": 13625,
+          "e": 14017
+        },
+        {
+          "w": "in",
+          "s": 14032,
+          "e": 14119
+        },
+        {
+          "w": "the",
+          "s": 14134,
+          "e": 14221
+        },
+        {
+          "w": "centre:",
+          "s": 14236,
+          "e": 14744
+        },
+        {
+          "w": "“Here",
+          "s": 15166,
+          "e": 15369
+        },
+        {
+          "w": "we",
+          "s": 15384,
+          "e": 15514
+        },
+        {
+          "w": "put",
+          "s": 15529,
+          "e": 15776
+        },
+        {
+          "w": "game",
+          "s": 15791,
+          "e": 16023
+        },
+        {
+          "w": "ideas.”",
+          "s": 16038,
+          "e": 16735
+        },
+        {
+          "w": "The",
+          "s": 17157,
+          "e": 17331
+        },
+        {
+          "w": "house",
+          "s": 17346,
+          "e": 17738
+        },
+        {
+          "w": "smells",
+          "s": 17753,
+          "e": 18203
+        },
+        {
+          "w": "of",
+          "s": 18218,
+          "e": 18334
+        },
+        {
+          "w": "new",
+          "s": 18349,
+          "e": 18596
+        },
+        {
+          "w": "paper",
+          "s": 18611,
+          "e": 19236
+        },
+        {
+          "w": "and",
+          "s": 19279,
+          "e": 19497
+        },
+        {
+          "w": "children’s",
+          "s": 19512,
+          "e": 20049
+        },
+        {
+          "w": "excitement.",
+          "s": 20064,
+          "e": 20907
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "zoe_maison/en/audio/p11.mp3",
+      "durationMs": 21264,
+      "matchRatio": 1.0,
+      "text": "Together they write three rules on a colourful sheet. “We enter gently, we share games, we tidy after playing.” Tom illustrates each rule with a funny little drawing. The sheet is taped inside, near the door. Zoé says: “A friends’ house also means rules for respecting each other.”",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Together",
+          "s": 100,
+          "e": 710
+        },
+        {
+          "w": "they",
+          "s": 725,
+          "e": 913
+        },
+        {
+          "w": "write",
+          "s": 928,
+          "e": 1291
+        },
+        {
+          "w": "three",
+          "s": 1306,
+          "e": 1654
+        },
+        {
+          "w": "rules",
+          "s": 1669,
+          "e": 2105
+        },
+        {
+          "w": "on",
+          "s": 2134,
+          "e": 2264
+        },
+        {
+          "w": "a",
+          "s": 2280,
+          "e": 2340
+        },
+        {
+          "w": "colourful",
+          "s": 2352,
+          "e": 2947
+        },
+        {
+          "w": "sheet.",
+          "s": 2963,
+          "e": 3515
+        },
+        {
+          "w": "“We",
+          "s": 3945,
+          "e": 4192
+        },
+        {
+          "w": "enter",
+          "s": 4206,
+          "e": 4554
+        },
+        {
+          "w": "gently,",
+          "s": 4570,
+          "e": 5078
+        },
+        {
+          "w": "we",
+          "s": 5151,
+          "e": 5310
+        },
+        {
+          "w": "share",
+          "s": 5326,
+          "e": 5674
+        },
+        {
+          "w": "games,",
+          "s": 5689,
+          "e": 6241
+        },
+        {
+          "w": "we",
+          "s": 6285,
+          "e": 6473
+        },
+        {
+          "w": "tidy",
+          "s": 6488,
+          "e": 6938
+        },
+        {
+          "w": "after",
+          "s": 6954,
+          "e": 7331
+        },
+        {
+          "w": "playing.”",
+          "s": 7346,
+          "e": 7869
+        },
+        {
+          "w": "Tom",
+          "s": 8291,
+          "e": 8770
+        },
+        {
+          "w": "illustrates",
+          "s": 8887,
+          "e": 9512
+        },
+        {
+          "w": "each",
+          "s": 9643,
+          "e": 9890
+        },
+        {
+          "w": "rule",
+          "s": 9904,
+          "e": 10340
+        },
+        {
+          "w": "with",
+          "s": 10355,
+          "e": 10543
+        },
+        {
+          "w": "a",
+          "s": 10558,
+          "e": 10659
+        },
+        {
+          "w": "funny",
+          "s": 10675,
+          "e": 11081
+        },
+        {
+          "w": "little",
+          "s": 11096,
+          "e": 11430
+        },
+        {
+          "w": "drawing.",
+          "s": 11445,
+          "e": 12084
+        },
+        {
+          "w": "The",
+          "s": 12506,
+          "e": 12665
+        },
+        {
+          "w": "sheet",
+          "s": 12680,
+          "e": 13145
+        },
+        {
+          "w": "is",
+          "s": 13189,
+          "e": 13377
+        },
+        {
+          "w": "taped",
+          "s": 13393,
+          "e": 13741
+        },
+        {
+          "w": "inside,",
+          "s": 13756,
+          "e": 14381
+        },
+        {
+          "w": "near",
+          "s": 14555,
+          "e": 14773
+        },
+        {
+          "w": "the",
+          "s": 14788,
+          "e": 14918
+        },
+        {
+          "w": "door.",
+          "s": 14933,
+          "e": 15427
+        },
+        {
+          "w": "Zoé",
+          "s": 15849,
+          "e": 16343
+        },
+        {
+          "w": "says:",
+          "s": 16358,
+          "e": 16881
+        },
+        {
+          "w": "“A",
+          "s": 17143,
+          "e": 17230
+        },
+        {
+          "w": "friends’",
+          "s": 17244,
+          "e": 17650
+        },
+        {
+          "w": "house",
+          "s": 17666,
+          "e": 18043
+        },
+        {
+          "w": "also",
+          "s": 18131,
+          "e": 18537
+        },
+        {
+          "w": "means",
+          "s": 18552,
+          "e": 18900
+        },
+        {
+          "w": "rules",
+          "s": 18916,
+          "e": 19410
+        },
+        {
+          "w": "for",
+          "s": 19425,
+          "e": 19570
+        },
+        {
+          "w": "respecting",
+          "s": 19584,
+          "e": 20194
+        },
+        {
+          "w": "each",
+          "s": 20209,
+          "e": 20368
+        },
+        {
+          "w": "other.”",
+          "s": 20384,
+          "e": 20790
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "zoe_maison/en/audio/p12.mp3",
+      "durationMs": 20793,
+      "matchRatio": 1.0,
+      "text": "For the opening Nina brings plastic cups and paper napkins. They organise an imaginary snack with pebbles standing in for cakes. Zoé serves the “tea” saying: “Sit down, my dear guests!” Everyone laughs and settles on the cushions. The friends’ house rings with joyful voices.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "For",
+          "s": 100,
+          "e": 347
+        },
+        {
+          "w": "the",
+          "s": 361,
+          "e": 477
+        },
+        {
+          "w": "opening",
+          "s": 492,
+          "e": 928
+        },
+        {
+          "w": "Nina",
+          "s": 943,
+          "e": 1291
+        },
+        {
+          "w": "brings",
+          "s": 1306,
+          "e": 1683
+        },
+        {
+          "w": "plastic",
+          "s": 1698,
+          "e": 2308
+        },
+        {
+          "w": "cups",
+          "s": 2323,
+          "e": 2773
+        },
+        {
+          "w": "and",
+          "s": 2788,
+          "e": 2991
+        },
+        {
+          "w": "paper",
+          "s": 3006,
+          "e": 3398
+        },
+        {
+          "w": "napkins.",
+          "s": 3413,
+          "e": 4168
+        },
+        {
+          "w": "They",
+          "s": 4599,
+          "e": 4846
+        },
+        {
+          "w": "organise",
+          "s": 4861,
+          "e": 5456
+        },
+        {
+          "w": "an",
+          "s": 5471,
+          "e": 5558
+        },
+        {
+          "w": "imaginary",
+          "s": 5573,
+          "e": 6328
+        },
+        {
+          "w": "snack",
+          "s": 6343,
+          "e": 6822
+        },
+        {
+          "w": "with",
+          "s": 6983,
+          "e": 7186
+        },
+        {
+          "w": "pebbles",
+          "s": 7201,
+          "e": 7651
+        },
+        {
+          "w": "standing",
+          "s": 7666,
+          "e": 8145
+        },
+        {
+          "w": "in",
+          "s": 8160,
+          "e": 8334
+        },
+        {
+          "w": "for",
+          "s": 8349,
+          "e": 8494
+        },
+        {
+          "w": "cakes.",
+          "s": 8509,
+          "e": 9119
+        },
+        {
+          "w": "Zoé",
+          "s": 9541,
+          "e": 10049
+        },
+        {
+          "w": "serves",
+          "s": 10064,
+          "e": 10441
+        },
+        {
+          "w": "the",
+          "s": 10456,
+          "e": 10557
+        },
+        {
+          "w": "“tea”",
+          "s": 10573,
+          "e": 10776
+        },
+        {
+          "w": "saying:",
+          "s": 10791,
+          "e": 11314
+        },
+        {
+          "w": "“Sit",
+          "s": 11677,
+          "e": 11967
+        },
+        {
+          "w": "down,",
+          "s": 11983,
+          "e": 12448
+        },
+        {
+          "w": "my",
+          "s": 12593,
+          "e": 12811
+        },
+        {
+          "w": "dear",
+          "s": 12826,
+          "e": 13203
+        },
+        {
+          "w": "guests!”",
+          "s": 13218,
+          "e": 13828
+        },
+        {
+          "w": "Everyone",
+          "s": 14250,
+          "e": 14831
+        },
+        {
+          "w": "laughs",
+          "s": 14846,
+          "e": 15325
+        },
+        {
+          "w": "and",
+          "s": 15340,
+          "e": 15587
+        },
+        {
+          "w": "settles",
+          "s": 15602,
+          "e": 16038
+        },
+        {
+          "w": "on",
+          "s": 16052,
+          "e": 16168
+        },
+        {
+          "w": "the",
+          "s": 16183,
+          "e": 16270
+        },
+        {
+          "w": "cushions.",
+          "s": 16285,
+          "e": 16982
+        },
+        {
+          "w": "The",
+          "s": 17404,
+          "e": 17622
+        },
+        {
+          "w": "friends’",
+          "s": 17637,
+          "e": 18043
+        },
+        {
+          "w": "house",
+          "s": 18058,
+          "e": 18421
+        },
+        {
+          "w": "rings",
+          "s": 18436,
+          "e": 18813
+        },
+        {
+          "w": "with",
+          "s": 18829,
+          "e": 19047
+        },
+        {
+          "w": "joyful",
+          "s": 19061,
+          "e": 19526
+        },
+        {
+          "w": "voices.",
+          "s": 19541,
+          "e": 20325
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "zoe_maison/en/audio/p13.mp3",
+      "durationMs": 20976,
+      "matchRatio": 1.0,
+      "text": "In the afternoon a few raindrops drum on the cardboard roof. Zoé looks worried: “What if the house sags?” Elias suggests reinforcing the corners with wide tape. Tom holds the walls from inside while Nina tapes. When the rain stops the house is still standing, solid and proud.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "the",
+          "s": 318,
+          "e": 405
+        },
+        {
+          "w": "afternoon",
+          "s": 419,
+          "e": 971
+        },
+        {
+          "w": "a",
+          "s": 1015,
+          "e": 1087
+        },
+        {
+          "w": "few",
+          "s": 1102,
+          "e": 1450
+        },
+        {
+          "w": "raindrops",
+          "s": 1466,
+          "e": 2105
+        },
+        {
+          "w": "drum",
+          "s": 2120,
+          "e": 2483
+        },
+        {
+          "w": "on",
+          "s": 2512,
+          "e": 2642
+        },
+        {
+          "w": "the",
+          "s": 2658,
+          "e": 2759
+        },
+        {
+          "w": "cardboard",
+          "s": 2774,
+          "e": 3399
+        },
+        {
+          "w": "roof.",
+          "s": 3413,
+          "e": 4008
+        },
+        {
+          "w": "Zoé",
+          "s": 4439,
+          "e": 4875
+        },
+        {
+          "w": "looks",
+          "s": 4890,
+          "e": 5151
+        },
+        {
+          "w": "worried:",
+          "s": 5166,
+          "e": 5689
+        },
+        {
+          "w": "“What",
+          "s": 6038,
+          "e": 6197
+        },
+        {
+          "w": "if",
+          "s": 6212,
+          "e": 6313
+        },
+        {
+          "w": "the",
+          "s": 6329,
+          "e": 6416
+        },
+        {
+          "w": "house",
+          "s": 6430,
+          "e": 6749
+        },
+        {
+          "w": "sags?”",
+          "s": 6765,
+          "e": 7419
+        },
+        {
+          "w": "Elias",
+          "s": 7840,
+          "e": 8508
+        },
+        {
+          "w": "suggests",
+          "s": 8523,
+          "e": 9249
+        },
+        {
+          "w": "reinforcing",
+          "s": 9265,
+          "e": 10078
+        },
+        {
+          "w": "the",
+          "s": 10093,
+          "e": 10180
+        },
+        {
+          "w": "corners",
+          "s": 10195,
+          "e": 10820
+        },
+        {
+          "w": "with",
+          "s": 10834,
+          "e": 11008
+        },
+        {
+          "w": "wide",
+          "s": 11023,
+          "e": 11400
+        },
+        {
+          "w": "tape.",
+          "s": 11416,
+          "e": 11881
+        },
+        {
+          "w": "Tom",
+          "s": 12302,
+          "e": 12694
+        },
+        {
+          "w": "holds",
+          "s": 12709,
+          "e": 13028
+        },
+        {
+          "w": "the",
+          "s": 13044,
+          "e": 13174
+        },
+        {
+          "w": "walls",
+          "s": 13189,
+          "e": 13581
+        },
+        {
+          "w": "from",
+          "s": 13596,
+          "e": 13799
+        },
+        {
+          "w": "inside",
+          "s": 13814,
+          "e": 14424
+        },
+        {
+          "w": "while",
+          "s": 14439,
+          "e": 14671
+        },
+        {
+          "w": "Nina",
+          "s": 14686,
+          "e": 14962
+        },
+        {
+          "w": "tapes.",
+          "s": 14977,
+          "e": 15572
+        },
+        {
+          "w": "When",
+          "s": 15994,
+          "e": 16226
+        },
+        {
+          "w": "the",
+          "s": 16241,
+          "e": 16342
+        },
+        {
+          "w": "rain",
+          "s": 16358,
+          "e": 16634
+        },
+        {
+          "w": "stops",
+          "s": 16648,
+          "e": 17113
+        },
+        {
+          "w": "the",
+          "s": 17128,
+          "e": 17229
+        },
+        {
+          "w": "house",
+          "s": 17244,
+          "e": 17694
+        },
+        {
+          "w": "is",
+          "s": 17709,
+          "e": 17854
+        },
+        {
+          "w": "still",
+          "s": 17869,
+          "e": 18203
+        },
+        {
+          "w": "standing,",
+          "s": 18218,
+          "e": 18915
+        },
+        {
+          "w": "solid",
+          "s": 19090,
+          "e": 19700
+        },
+        {
+          "w": "and",
+          "s": 19715,
+          "e": 19889
+        },
+        {
+          "w": "proud.",
+          "s": 19904,
+          "e": 20499
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "zoe_maison/en/audio/p14.mp3",
+      "durationMs": 23458,
+      "matchRatio": 1.0,
+      "text": "The teacher knocks gently on the door: “May I visit your house?” Zoé lets her in with a big smile and presents every detail. “Nina made the windows, Tom the flag, Elias the roof,” she explains. The teacher sits on a cushion and listens a long time. “You built much more than a house: a real friendship,” she says.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "teacher",
+          "s": 332,
+          "e": 724
+        },
+        {
+          "w": "knocks",
+          "s": 739,
+          "e": 1058
+        },
+        {
+          "w": "gently",
+          "s": 1073,
+          "e": 1465
+        },
+        {
+          "w": "on",
+          "s": 1480,
+          "e": 1610
+        },
+        {
+          "w": "the",
+          "s": 1626,
+          "e": 1727
+        },
+        {
+          "w": "door:",
+          "s": 1742,
+          "e": 2178
+        },
+        {
+          "w": "“May",
+          "s": 2629,
+          "e": 2788
+        },
+        {
+          "w": "I",
+          "s": 2803,
+          "e": 2919
+        },
+        {
+          "w": "visit",
+          "s": 2934,
+          "e": 3253
+        },
+        {
+          "w": "your",
+          "s": 3268,
+          "e": 3398
+        },
+        {
+          "w": "house?”",
+          "s": 3413,
+          "e": 3979
+        },
+        {
+          "w": "Zoé",
+          "s": 4410,
+          "e": 4860
+        },
+        {
+          "w": "lets",
+          "s": 4875,
+          "e": 5122
+        },
+        {
+          "w": "her",
+          "s": 5137,
+          "e": 5282
+        },
+        {
+          "w": "in",
+          "s": 5297,
+          "e": 5485
+        },
+        {
+          "w": "with",
+          "s": 5500,
+          "e": 5659
+        },
+        {
+          "w": "a",
+          "s": 5675,
+          "e": 5776
+        },
+        {
+          "w": "big",
+          "s": 5791,
+          "e": 6139
+        },
+        {
+          "w": "smile",
+          "s": 6154,
+          "e": 6851
+        },
+        {
+          "w": "and",
+          "s": 6910,
+          "e": 7040
+        },
+        {
+          "w": "presents",
+          "s": 7070,
+          "e": 7622
+        },
+        {
+          "w": "every",
+          "s": 7709,
+          "e": 7999
+        },
+        {
+          "w": "detail.",
+          "s": 8015,
+          "e": 8683
+        },
+        {
+          "w": "“Nina",
+          "s": 9105,
+          "e": 9628
+        },
+        {
+          "w": "made",
+          "s": 9643,
+          "e": 9875
+        },
+        {
+          "w": "the",
+          "s": 9890,
+          "e": 9991
+        },
+        {
+          "w": "windows,",
+          "s": 10006,
+          "e": 10660
+        },
+        {
+          "w": "Tom",
+          "s": 11067,
+          "e": 11386
+        },
+        {
+          "w": "the",
+          "s": 11401,
+          "e": 11517
+        },
+        {
+          "w": "flag,",
+          "s": 11532,
+          "e": 12200
+        },
+        {
+          "w": "Elias",
+          "s": 12419,
+          "e": 12971
+        },
+        {
+          "w": "the",
+          "s": 12986,
+          "e": 13102
+        },
+        {
+          "w": "roof,”",
+          "s": 13116,
+          "e": 13639
+        },
+        {
+          "w": "she",
+          "s": 13785,
+          "e": 13973
+        },
+        {
+          "w": "explains.",
+          "s": 13988,
+          "e": 14932
+        },
+        {
+          "w": "The",
+          "s": 15355,
+          "e": 15543
+        },
+        {
+          "w": "teacher",
+          "s": 15558,
+          "e": 15994
+        },
+        {
+          "w": "sits",
+          "s": 16009,
+          "e": 16270
+        },
+        {
+          "w": "on",
+          "s": 16285,
+          "e": 16430
+        },
+        {
+          "w": "a",
+          "s": 16445,
+          "e": 16517
+        },
+        {
+          "w": "cushion",
+          "s": 16532,
+          "e": 17215
+        },
+        {
+          "w": "and",
+          "s": 17244,
+          "e": 17476
+        },
+        {
+          "w": "listens",
+          "s": 17491,
+          "e": 17941
+        },
+        {
+          "w": "a",
+          "s": 17956,
+          "e": 18028
+        },
+        {
+          "w": "long",
+          "s": 18044,
+          "e": 18392
+        },
+        {
+          "w": "time.",
+          "s": 18407,
+          "e": 18959
+        },
+        {
+          "w": "“You",
+          "s": 19381,
+          "e": 19628
+        },
+        {
+          "w": "built",
+          "s": 19643,
+          "e": 19875
+        },
+        {
+          "w": "much",
+          "s": 19890,
+          "e": 20122
+        },
+        {
+          "w": "more",
+          "s": 20137,
+          "e": 20384
+        },
+        {
+          "w": "than",
+          "s": 20398,
+          "e": 20528
+        },
+        {
+          "w": "a",
+          "s": 20544,
+          "e": 20604
+        },
+        {
+          "w": "house:",
+          "s": 20602,
+          "e": 21110
+        },
+        {
+          "w": "a",
+          "s": 21227,
+          "e": 21287
+        },
+        {
+          "w": "real",
+          "s": 21358,
+          "e": 21706
+        },
+        {
+          "w": "friendship,”",
+          "s": 21721,
+          "e": 22273
+        },
+        {
+          "w": "she",
+          "s": 22317,
+          "e": 22491
+        },
+        {
+          "w": "says.",
+          "s": 22506,
+          "e": 22985
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "zoe_maison/en/audio/p15.mp3",
+      "durationMs": 22727,
+      "matchRatio": 1.0,
+      "text": "In front of the whole class each friend tells their part of the work. Nina talks about the bright windows. Elias explains the triangle roof. Tom shows the flag and Zoé concludes: “Nobody could have done all this alone.” The other children applaud loudly, and Zoé feels a soft warmth in her chest.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 376
+        },
+        {
+          "w": "front",
+          "s": 390,
+          "e": 724
+        },
+        {
+          "w": "of",
+          "s": 739,
+          "e": 826
+        },
+        {
+          "w": "the",
+          "s": 841,
+          "e": 928
+        },
+        {
+          "w": "whole",
+          "s": 943,
+          "e": 1219
+        },
+        {
+          "w": "class",
+          "s": 1233,
+          "e": 1756
+        },
+        {
+          "w": "each",
+          "s": 1887,
+          "e": 2163
+        },
+        {
+          "w": "friend",
+          "s": 2178,
+          "e": 2643
+        },
+        {
+          "w": "tells",
+          "s": 2745,
+          "e": 3050
+        },
+        {
+          "w": "their",
+          "s": 3065,
+          "e": 3268
+        },
+        {
+          "w": "part",
+          "s": 3283,
+          "e": 3559
+        },
+        {
+          "w": "of",
+          "s": 3573,
+          "e": 3645
+        },
+        {
+          "w": "the",
+          "s": 3661,
+          "e": 3762
+        },
+        {
+          "w": "work.",
+          "s": 3777,
+          "e": 4285
+        },
+        {
+          "w": "Nina",
+          "s": 4715,
+          "e": 5151
+        },
+        {
+          "w": "talks",
+          "s": 5166,
+          "e": 5543
+        },
+        {
+          "w": "about",
+          "s": 5558,
+          "e": 5834
+        },
+        {
+          "w": "the",
+          "s": 5849,
+          "e": 5950
+        },
+        {
+          "w": "bright",
+          "s": 5965,
+          "e": 6284
+        },
+        {
+          "w": "windows.",
+          "s": 6300,
+          "e": 7012
+        },
+        {
+          "w": "Elias",
+          "s": 7433,
+          "e": 8116
+        },
+        {
+          "w": "explains",
+          "s": 8131,
+          "e": 8799
+        },
+        {
+          "w": "the",
+          "s": 8814,
+          "e": 8930
+        },
+        {
+          "w": "triangle",
+          "s": 8945,
+          "e": 9613
+        },
+        {
+          "w": "roof.",
+          "s": 9628,
+          "e": 10194
+        },
+        {
+          "w": "Tom",
+          "s": 10616,
+          "e": 11052
+        },
+        {
+          "w": "shows",
+          "s": 11067,
+          "e": 11386
+        },
+        {
+          "w": "the",
+          "s": 11401,
+          "e": 11517
+        },
+        {
+          "w": "flag",
+          "s": 11532,
+          "e": 12215
+        },
+        {
+          "w": "and",
+          "s": 12302,
+          "e": 12447
+        },
+        {
+          "w": "Zoé",
+          "s": 12462,
+          "e": 12796
+        },
+        {
+          "w": "concludes:",
+          "s": 12811,
+          "e": 13523
+        },
+        {
+          "w": "“Nobody",
+          "s": 13916,
+          "e": 14424
+        },
+        {
+          "w": "could",
+          "s": 14439,
+          "e": 14613
+        },
+        {
+          "w": "have",
+          "s": 14628,
+          "e": 14773
+        },
+        {
+          "w": "done",
+          "s": 14788,
+          "e": 15122
+        },
+        {
+          "w": "all",
+          "s": 15195,
+          "e": 15398
+        },
+        {
+          "w": "this",
+          "s": 15413,
+          "e": 15587
+        },
+        {
+          "w": "alone.”",
+          "s": 15602,
+          "e": 16183
+        },
+        {
+          "w": "The",
+          "s": 16605,
+          "e": 16808
+        },
+        {
+          "w": "other",
+          "s": 16823,
+          "e": 17157
+        },
+        {
+          "w": "children",
+          "s": 17172,
+          "e": 17622
+        },
+        {
+          "w": "applaud",
+          "s": 17637,
+          "e": 18058
+        },
+        {
+          "w": "loudly,",
+          "s": 18073,
+          "e": 18654
+        },
+        {
+          "w": "and",
+          "s": 18974,
+          "e": 19162
+        },
+        {
+          "w": "Zoé",
+          "s": 19206,
+          "e": 19685
+        },
+        {
+          "w": "feels",
+          "s": 19701,
+          "e": 20137
+        },
+        {
+          "w": "a",
+          "s": 20151,
+          "e": 20223
+        },
+        {
+          "w": "soft",
+          "s": 20238,
+          "e": 20804
+        },
+        {
+          "w": "warmth",
+          "s": 20820,
+          "e": 21343
+        },
+        {
+          "w": "in",
+          "s": 21358,
+          "e": 21474
+        },
+        {
+          "w": "her",
+          "s": 21488,
+          "e": 21633
+        },
+        {
+          "w": "chest.",
+          "s": 21648,
+          "e": 22243
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "zoe_maison/en/audio/p16.mp3",
+      "durationMs": 23510,
+      "matchRatio": 1.0,
+      "text": "The house becomes headquarters of the builders’ club. Each day a different pair watches, tidies and welcomes visitors. Zoé posts a schedule at the entrance with sun and moon drawings. Even the younger middle-preschool children come to play calmly inside. The friends’ house belongs to everyone, and that is exactly what Zoé wanted.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 288
+        },
+        {
+          "w": "house",
+          "s": 303,
+          "e": 753
+        },
+        {
+          "w": "becomes",
+          "s": 768,
+          "e": 1233
+        },
+        {
+          "w": "headquarters",
+          "s": 1248,
+          "e": 2018
+        },
+        {
+          "w": "of",
+          "s": 2033,
+          "e": 2134
+        },
+        {
+          "w": "the",
+          "s": 2149,
+          "e": 2250
+        },
+        {
+          "w": "builders’",
+          "s": 2265,
+          "e": 2730
+        },
+        {
+          "w": "club.",
+          "s": 2745,
+          "e": 3181
+        },
+        {
+          "w": "Each",
+          "s": 3611,
+          "e": 3988
+        },
+        {
+          "w": "day",
+          "s": 4003,
+          "e": 4250
+        },
+        {
+          "w": "a",
+          "s": 4265,
+          "e": 4381
+        },
+        {
+          "w": "different",
+          "s": 4395,
+          "e": 4772
+        },
+        {
+          "w": "pair",
+          "s": 4788,
+          "e": 5035
+        },
+        {
+          "w": "watches,",
+          "s": 5050,
+          "e": 5689
+        },
+        {
+          "w": "tidies",
+          "s": 5805,
+          "e": 6400
+        },
+        {
+          "w": "and",
+          "s": 6416,
+          "e": 6692
+        },
+        {
+          "w": "welcomes",
+          "s": 6706,
+          "e": 7185
+        },
+        {
+          "w": "visitors.",
+          "s": 7201,
+          "e": 7869
+        },
+        {
+          "w": "Zoé",
+          "s": 8291,
+          "e": 8756
+        },
+        {
+          "w": "posts",
+          "s": 8770,
+          "e": 9191
+        },
+        {
+          "w": "a",
+          "s": 9206,
+          "e": 9278
+        },
+        {
+          "w": "schedule",
+          "s": 9294,
+          "e": 9802
+        },
+        {
+          "w": "at",
+          "s": 9817,
+          "e": 9904
+        },
+        {
+          "w": "the",
+          "s": 9919,
+          "e": 10006
+        },
+        {
+          "w": "entrance",
+          "s": 10020,
+          "e": 10601
+        },
+        {
+          "w": "with",
+          "s": 10631,
+          "e": 10849
+        },
+        {
+          "w": "sun",
+          "s": 10863,
+          "e": 11429
+        },
+        {
+          "w": "and",
+          "s": 11474,
+          "e": 11648
+        },
+        {
+          "w": "moon",
+          "s": 11663,
+          "e": 11939
+        },
+        {
+          "w": "drawings.",
+          "s": 11954,
+          "e": 12680
+        },
+        {
+          "w": "Even",
+          "s": 13102,
+          "e": 13494
+        },
+        {
+          "w": "the",
+          "s": 13509,
+          "e": 13581
+        },
+        {
+          "w": "younger",
+          "s": 13596,
+          "e": 14090
+        },
+        {
+          "w": "middle-preschool",
+          "s": 14105,
+          "e": 14977
+        },
+        {
+          "w": "children",
+          "s": 14991,
+          "e": 15572
+        },
+        {
+          "w": "come",
+          "s": 15587,
+          "e": 15877
+        },
+        {
+          "w": "to",
+          "s": 15893,
+          "e": 16009
+        },
+        {
+          "w": "play",
+          "s": 16023,
+          "e": 16371
+        },
+        {
+          "w": "calmly",
+          "s": 16387,
+          "e": 16866
+        },
+        {
+          "w": "inside.",
+          "s": 16881,
+          "e": 17520
+        },
+        {
+          "w": "The",
+          "s": 17942,
+          "e": 18160
+        },
+        {
+          "w": "friends’",
+          "s": 18175,
+          "e": 18567
+        },
+        {
+          "w": "house",
+          "s": 18581,
+          "e": 18973
+        },
+        {
+          "w": "belongs",
+          "s": 18988,
+          "e": 19525
+        },
+        {
+          "w": "to",
+          "s": 19541,
+          "e": 19657
+        },
+        {
+          "w": "everyone,",
+          "s": 19672,
+          "e": 20413
+        },
+        {
+          "w": "and",
+          "s": 20733,
+          "e": 20863
+        },
+        {
+          "w": "that",
+          "s": 20878,
+          "e": 21023
+        },
+        {
+          "w": "is",
+          "s": 21038,
+          "e": 21139
+        },
+        {
+          "w": "exactly",
+          "s": 21154,
+          "e": 21808
+        },
+        {
+          "w": "what",
+          "s": 21823,
+          "e": 22070
+        },
+        {
+          "w": "Zoé",
+          "s": 22084,
+          "e": 22447
+        },
+        {
+          "w": "wanted.",
+          "s": 22462,
+          "e": 23043
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "zoe_maison/en/audio/p17.mp3",
+      "durationMs": 20976,
+      "matchRatio": 1.0,
+      "text": "One Saturday the school holds a party in the yard. Parents come to see the friends’ house and take photos. Zoé’s dad crouches to enter and says: “It’s solid and welcoming.” Mum adds: “You really listened to your friends to build this.” Zoé squeezes their hands, eyes moist with pride.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "One",
+          "s": 100,
+          "e": 463
+        },
+        {
+          "w": "Saturday",
+          "s": 477,
+          "e": 1014
+        },
+        {
+          "w": "the",
+          "s": 1030,
+          "e": 1146
+        },
+        {
+          "w": "school",
+          "s": 1161,
+          "e": 1597
+        },
+        {
+          "w": "holds",
+          "s": 1611,
+          "e": 1887
+        },
+        {
+          "w": "a",
+          "s": 1902,
+          "e": 1962
+        },
+        {
+          "w": "party",
+          "s": 1975,
+          "e": 2338
+        },
+        {
+          "w": "in",
+          "s": 2352,
+          "e": 2439
+        },
+        {
+          "w": "the",
+          "s": 2454,
+          "e": 2514
+        },
+        {
+          "w": "yard.",
+          "s": 2527,
+          "e": 3035
+        },
+        {
+          "w": "Parents",
+          "s": 3465,
+          "e": 4002
+        },
+        {
+          "w": "come",
+          "s": 4018,
+          "e": 4236
+        },
+        {
+          "w": "to",
+          "s": 4250,
+          "e": 4322
+        },
+        {
+          "w": "see",
+          "s": 4337,
+          "e": 4569
+        },
+        {
+          "w": "the",
+          "s": 4584,
+          "e": 4714
+        },
+        {
+          "w": "friends’",
+          "s": 4730,
+          "e": 5166
+        },
+        {
+          "w": "house",
+          "s": 5180,
+          "e": 5601
+        },
+        {
+          "w": "and",
+          "s": 5616,
+          "e": 5790
+        },
+        {
+          "w": "take",
+          "s": 5805,
+          "e": 6081
+        },
+        {
+          "w": "photos.",
+          "s": 6096,
+          "e": 6735
+        },
+        {
+          "w": "Zoé’s",
+          "s": 7157,
+          "e": 7767
+        },
+        {
+          "w": "dad",
+          "s": 7782,
+          "e": 8101
+        },
+        {
+          "w": "crouches",
+          "s": 8116,
+          "e": 8697
+        },
+        {
+          "w": "to",
+          "s": 8712,
+          "e": 8842
+        },
+        {
+          "w": "enter",
+          "s": 8858,
+          "e": 9308
+        },
+        {
+          "w": "and",
+          "s": 9323,
+          "e": 9439
+        },
+        {
+          "w": "says:",
+          "s": 9454,
+          "e": 9919
+        },
+        {
+          "w": "“It’s",
+          "s": 10369,
+          "e": 10616
+        },
+        {
+          "w": "solid",
+          "s": 10631,
+          "e": 11197
+        },
+        {
+          "w": "and",
+          "s": 11212,
+          "e": 11459
+        },
+        {
+          "w": "welcoming.”",
+          "s": 11474,
+          "e": 12142
+        },
+        {
+          "w": "Mum",
+          "s": 12564,
+          "e": 12898
+        },
+        {
+          "w": "adds:",
+          "s": 12913,
+          "e": 13363
+        },
+        {
+          "w": "“You",
+          "s": 13683,
+          "e": 13857
+        },
+        {
+          "w": "really",
+          "s": 13887,
+          "e": 14192
+        },
+        {
+          "w": "listened",
+          "s": 14206,
+          "e": 14598
+        },
+        {
+          "w": "to",
+          "s": 14613,
+          "e": 14685
+        },
+        {
+          "w": "your",
+          "s": 14701,
+          "e": 14831
+        },
+        {
+          "w": "friends",
+          "s": 14846,
+          "e": 15209
+        },
+        {
+          "w": "to",
+          "s": 15224,
+          "e": 15325
+        },
+        {
+          "w": "build",
+          "s": 15340,
+          "e": 15572
+        },
+        {
+          "w": "this.”",
+          "s": 15587,
+          "e": 16066
+        },
+        {
+          "w": "Zoé",
+          "s": 16488,
+          "e": 16982
+        },
+        {
+          "w": "squeezes",
+          "s": 16997,
+          "e": 17622
+        },
+        {
+          "w": "their",
+          "s": 17637,
+          "e": 17825
+        },
+        {
+          "w": "hands,",
+          "s": 17840,
+          "e": 18479
+        },
+        {
+          "w": "eyes",
+          "s": 18858,
+          "e": 19177
+        },
+        {
+          "w": "moist",
+          "s": 19192,
+          "e": 19671
+        },
+        {
+          "w": "with",
+          "s": 19686,
+          "e": 19874
+        },
+        {
+          "w": "pride.",
+          "s": 19890,
+          "e": 20500
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "zoe_maison/en/audio/p18.mp3",
+      "durationMs": 23667,
+      "matchRatio": 1.0,
+      "text": "In the evening Zoé writes in her notebook what she learned. “A plan helps you see far. Listening is building. Mistakes are not the end.” She draws a little house with four little people inside. Outside the moon lights her room like a golden window. Zoé knows she will always want to build places where everyone has a spot.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "the",
+          "s": 332,
+          "e": 419
+        },
+        {
+          "w": "evening",
+          "s": 434,
+          "e": 884
+        },
+        {
+          "w": "Zoé",
+          "s": 899,
+          "e": 1276
+        },
+        {
+          "w": "writes",
+          "s": 1291,
+          "e": 1683
+        },
+        {
+          "w": "in",
+          "s": 1698,
+          "e": 1799
+        },
+        {
+          "w": "her",
+          "s": 1815,
+          "e": 1974
+        },
+        {
+          "w": "notebook",
+          "s": 1989,
+          "e": 2599
+        },
+        {
+          "w": "what",
+          "s": 2643,
+          "e": 2817
+        },
+        {
+          "w": "she",
+          "s": 2832,
+          "e": 3050
+        },
+        {
+          "w": "learned.",
+          "s": 3065,
+          "e": 3762
+        },
+        {
+          "w": "“A",
+          "s": 4192,
+          "e": 4395
+        },
+        {
+          "w": "plan",
+          "s": 4410,
+          "e": 4787
+        },
+        {
+          "w": "helps",
+          "s": 4802,
+          "e": 5107
+        },
+        {
+          "w": "you",
+          "s": 5122,
+          "e": 5238
+        },
+        {
+          "w": "see",
+          "s": 5253,
+          "e": 5500
+        },
+        {
+          "w": "far.",
+          "s": 5515,
+          "e": 6052
+        },
+        {
+          "w": "Listening",
+          "s": 6474,
+          "e": 7069
+        },
+        {
+          "w": "is",
+          "s": 7084,
+          "e": 7214
+        },
+        {
+          "w": "building.",
+          "s": 7230,
+          "e": 7884
+        },
+        {
+          "w": "Mistakes",
+          "s": 8305,
+          "e": 8959
+        },
+        {
+          "w": "are",
+          "s": 8974,
+          "e": 9090
+        },
+        {
+          "w": "not",
+          "s": 9105,
+          "e": 9352
+        },
+        {
+          "w": "the",
+          "s": 9366,
+          "e": 9453
+        },
+        {
+          "w": "end.”",
+          "s": 9468,
+          "e": 10063
+        },
+        {
+          "w": "She",
+          "s": 10486,
+          "e": 10791
+        },
+        {
+          "w": "draws",
+          "s": 10805,
+          "e": 11124
+        },
+        {
+          "w": "a",
+          "s": 11140,
+          "e": 11227
+        },
+        {
+          "w": "little",
+          "s": 11241,
+          "e": 11575
+        },
+        {
+          "w": "house",
+          "s": 11590,
+          "e": 12084
+        },
+        {
+          "w": "with",
+          "s": 12113,
+          "e": 12316
+        },
+        {
+          "w": "four",
+          "s": 12331,
+          "e": 12781
+        },
+        {
+          "w": "little",
+          "s": 12797,
+          "e": 13087
+        },
+        {
+          "w": "people",
+          "s": 13102,
+          "e": 13465
+        },
+        {
+          "w": "inside.",
+          "s": 13480,
+          "e": 14134
+        },
+        {
+          "w": "Outside",
+          "s": 14555,
+          "e": 15150
+        },
+        {
+          "w": "the",
+          "s": 15166,
+          "e": 15253
+        },
+        {
+          "w": "moon",
+          "s": 15268,
+          "e": 15704
+        },
+        {
+          "w": "lights",
+          "s": 15718,
+          "e": 16066
+        },
+        {
+          "w": "her",
+          "s": 16081,
+          "e": 16240
+        },
+        {
+          "w": "room",
+          "s": 16256,
+          "e": 16575
+        },
+        {
+          "w": "like",
+          "s": 16619,
+          "e": 16851
+        },
+        {
+          "w": "a",
+          "s": 16881,
+          "e": 16968
+        },
+        {
+          "w": "golden",
+          "s": 16983,
+          "e": 17462
+        },
+        {
+          "w": "window.",
+          "s": 17477,
+          "e": 18043
+        },
+        {
+          "w": "Zoé",
+          "s": 18465,
+          "e": 18901
+        },
+        {
+          "w": "knows",
+          "s": 18916,
+          "e": 19293
+        },
+        {
+          "w": "she",
+          "s": 19308,
+          "e": 19496
+        },
+        {
+          "w": "will",
+          "s": 19512,
+          "e": 19715
+        },
+        {
+          "w": "always",
+          "s": 19831,
+          "e": 20237
+        },
+        {
+          "w": "want",
+          "s": 20253,
+          "e": 20398
+        },
+        {
+          "w": "to",
+          "s": 20413,
+          "e": 20473
+        },
+        {
+          "w": "build",
+          "s": 20486,
+          "e": 20762
+        },
+        {
+          "w": "places",
+          "s": 20776,
+          "e": 21401
+        },
+        {
+          "w": "where",
+          "s": 21416,
+          "e": 21706
+        },
+        {
+          "w": "everyone",
+          "s": 21895,
+          "e": 22345
+        },
+        {
+          "w": "has",
+          "s": 22361,
+          "e": 22535
+        },
+        {
+          "w": "a",
+          "s": 22550,
+          "e": 22610
+        },
+        {
+          "w": "spot.",
+          "s": 22622,
+          "e": 23203
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "zoe_maison/en/audio/p19.mp3",
+      "durationMs": 23301,
+      "matchRatio": 1.0,
+      "text": "On Monday morning a new pupil arrives shyly in class. Zoé takes him straight to the friends’ house. “Here you can play with us,” she says, opening the door. Nina, Elias and Tom welcome the new friend with cushions and a smile. Zoé then understands the finest meaning of building: offering a roof to friendship.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "On",
+          "s": 100,
+          "e": 376
+        },
+        {
+          "w": "Monday",
+          "s": 390,
+          "e": 826
+        },
+        {
+          "w": "morning",
+          "s": 884,
+          "e": 1378
+        },
+        {
+          "w": "a",
+          "s": 1466,
+          "e": 1526
+        },
+        {
+          "w": "new",
+          "s": 1538,
+          "e": 1828
+        },
+        {
+          "w": "pupil",
+          "s": 1844,
+          "e": 2309
+        },
+        {
+          "w": "arrives",
+          "s": 2323,
+          "e": 2817
+        },
+        {
+          "w": "shyly",
+          "s": 2832,
+          "e": 3427
+        },
+        {
+          "w": "in",
+          "s": 3443,
+          "e": 3573
+        },
+        {
+          "w": "class.",
+          "s": 3588,
+          "e": 4183
+        },
+        {
+          "w": "Zoé",
+          "s": 4613,
+          "e": 5150
+        },
+        {
+          "w": "takes",
+          "s": 5166,
+          "e": 5500
+        },
+        {
+          "w": "him",
+          "s": 5515,
+          "e": 5674
+        },
+        {
+          "w": "straight",
+          "s": 5689,
+          "e": 6139
+        },
+        {
+          "w": "to",
+          "s": 6154,
+          "e": 6241
+        },
+        {
+          "w": "the",
+          "s": 6256,
+          "e": 6372
+        },
+        {
+          "w": "friends’",
+          "s": 6387,
+          "e": 6735
+        },
+        {
+          "w": "house.",
+          "s": 6750,
+          "e": 7302
+        },
+        {
+          "w": "“Here",
+          "s": 7724,
+          "e": 8043
+        },
+        {
+          "w": "you",
+          "s": 8058,
+          "e": 8159
+        },
+        {
+          "w": "can",
+          "s": 8175,
+          "e": 8320
+        },
+        {
+          "w": "play",
+          "s": 8334,
+          "e": 8522
+        },
+        {
+          "w": "with",
+          "s": 8538,
+          "e": 8697
+        },
+        {
+          "w": "us,”",
+          "s": 8712,
+          "e": 9002
+        },
+        {
+          "w": "she",
+          "s": 9047,
+          "e": 9235
+        },
+        {
+          "w": "says,",
+          "s": 9250,
+          "e": 9729
+        },
+        {
+          "w": "opening",
+          "s": 10079,
+          "e": 10427
+        },
+        {
+          "w": "the",
+          "s": 10442,
+          "e": 10543
+        },
+        {
+          "w": "door.",
+          "s": 10558,
+          "e": 11037
+        },
+        {
+          "w": "Nina,",
+          "s": 11459,
+          "e": 12113
+        },
+        {
+          "w": "Elias",
+          "s": 12244,
+          "e": 12854
+        },
+        {
+          "w": "and",
+          "s": 12869,
+          "e": 13116
+        },
+        {
+          "w": "Tom",
+          "s": 13131,
+          "e": 13581
+        },
+        {
+          "w": "welcome",
+          "s": 13625,
+          "e": 14090
+        },
+        {
+          "w": "the",
+          "s": 14105,
+          "e": 14206
+        },
+        {
+          "w": "new",
+          "s": 14221,
+          "e": 14453
+        },
+        {
+          "w": "friend",
+          "s": 14468,
+          "e": 14845
+        },
+        {
+          "w": "with",
+          "s": 14861,
+          "e": 15049
+        },
+        {
+          "w": "cushions",
+          "s": 15064,
+          "e": 15659
+        },
+        {
+          "w": "and",
+          "s": 15675,
+          "e": 15907
+        },
+        {
+          "w": "a",
+          "s": 15922,
+          "e": 15982
+        },
+        {
+          "w": "smile.",
+          "s": 15994,
+          "e": 16648
+        },
+        {
+          "w": "Zoé",
+          "s": 17070,
+          "e": 17593
+        },
+        {
+          "w": "then",
+          "s": 17622,
+          "e": 17840
+        },
+        {
+          "w": "understands",
+          "s": 17869,
+          "e": 18668
+        },
+        {
+          "w": "the",
+          "s": 18683,
+          "e": 18813
+        },
+        {
+          "w": "finest",
+          "s": 18829,
+          "e": 19424
+        },
+        {
+          "w": "meaning",
+          "s": 19439,
+          "e": 19773
+        },
+        {
+          "w": "of",
+          "s": 19788,
+          "e": 19904
+        },
+        {
+          "w": "building:",
+          "s": 19919,
+          "e": 20456
+        },
+        {
+          "w": "offering",
+          "s": 20907,
+          "e": 21357
+        },
+        {
+          "w": "a",
+          "s": 21372,
+          "e": 21444
+        },
+        {
+          "w": "roof",
+          "s": 21459,
+          "e": 21865
+        },
+        {
+          "w": "to",
+          "s": 21881,
+          "e": 21997
+        },
+        {
+          "w": "friendship.",
+          "s": 22012,
+          "e": 22825
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "zoe_maison/en/audio/p20.mp3",
+      "durationMs": 25182,
+      "matchRatio": 1.0,
+      "text": "At the end of the year the friends’ house is still standing, a little worn but full of memories. Zoé puts her hand on the cardboard wall and whispers thank you. Tomorrow, in big school, she will carry the same spirit: draw, listen, build together. Elias hands her a painted stone: “To remember us.” Magic word…",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "At",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "the",
+          "s": 318,
+          "e": 434
+        },
+        {
+          "w": "end",
+          "s": 463,
+          "e": 724
+        },
+        {
+          "w": "of",
+          "s": 739,
+          "e": 826
+        },
+        {
+          "w": "the",
+          "s": 841,
+          "e": 913
+        },
+        {
+          "w": "year",
+          "s": 928,
+          "e": 1291
+        },
+        {
+          "w": "the",
+          "s": 1306,
+          "e": 1422
+        },
+        {
+          "w": "friends’",
+          "s": 1437,
+          "e": 1843
+        },
+        {
+          "w": "house",
+          "s": 1858,
+          "e": 2308
+        },
+        {
+          "w": "is",
+          "s": 2338,
+          "e": 2483
+        },
+        {
+          "w": "still",
+          "s": 2498,
+          "e": 2861
+        },
+        {
+          "w": "standing,",
+          "s": 2876,
+          "e": 3515
+        },
+        {
+          "w": "a",
+          "s": 3850,
+          "e": 3910
+        },
+        {
+          "w": "little",
+          "s": 3908,
+          "e": 4329
+        },
+        {
+          "w": "worn",
+          "s": 4344,
+          "e": 4736
+        },
+        {
+          "w": "but",
+          "s": 4751,
+          "e": 4954
+        },
+        {
+          "w": "full",
+          "s": 4969,
+          "e": 5346
+        },
+        {
+          "w": "of",
+          "s": 5361,
+          "e": 5491
+        },
+        {
+          "w": "memories.",
+          "s": 5506,
+          "e": 6276
+        },
+        {
+          "w": "Zoé",
+          "s": 6706,
+          "e": 7156
+        },
+        {
+          "w": "puts",
+          "s": 7172,
+          "e": 7448
+        },
+        {
+          "w": "her",
+          "s": 7462,
+          "e": 7592
+        },
+        {
+          "w": "hand",
+          "s": 7608,
+          "e": 7985
+        },
+        {
+          "w": "on",
+          "s": 8000,
+          "e": 8116
+        },
+        {
+          "w": "the",
+          "s": 8131,
+          "e": 8218
+        },
+        {
+          "w": "cardboard",
+          "s": 8233,
+          "e": 8858
+        },
+        {
+          "w": "wall",
+          "s": 8872,
+          "e": 9351
+        },
+        {
+          "w": "and",
+          "s": 9395,
+          "e": 9540
+        },
+        {
+          "w": "whispers",
+          "s": 9570,
+          "e": 10165
+        },
+        {
+          "w": "thank",
+          "s": 10180,
+          "e": 10456
+        },
+        {
+          "w": "you.",
+          "s": 10471,
+          "e": 10848
+        },
+        {
+          "w": "Tomorrow,",
+          "s": 11270,
+          "e": 12040
+        },
+        {
+          "w": "in",
+          "s": 12113,
+          "e": 12360
+        },
+        {
+          "w": "big",
+          "s": 12375,
+          "e": 12651
+        },
+        {
+          "w": "school,",
+          "s": 12666,
+          "e": 13218
+        },
+        {
+          "w": "she",
+          "s": 13669,
+          "e": 13857
+        },
+        {
+          "w": "will",
+          "s": 13872,
+          "e": 14031
+        },
+        {
+          "w": "carry",
+          "s": 14047,
+          "e": 14483
+        },
+        {
+          "w": "the",
+          "s": 14497,
+          "e": 14613
+        },
+        {
+          "w": "same",
+          "s": 14628,
+          "e": 15078
+        },
+        {
+          "w": "spirit:",
+          "s": 15093,
+          "e": 15703
+        },
+        {
+          "w": "draw,",
+          "s": 16198,
+          "e": 16546
+        },
+        {
+          "w": "listen,",
+          "s": 17041,
+          "e": 17593
+        },
+        {
+          "w": "build",
+          "s": 17884,
+          "e": 18174
+        },
+        {
+          "w": "together.",
+          "s": 18189,
+          "e": 18828
+        },
+        {
+          "w": "Elias",
+          "s": 19250,
+          "e": 19933
+        },
+        {
+          "w": "hands",
+          "s": 19948,
+          "e": 20398
+        },
+        {
+          "w": "her",
+          "s": 20413,
+          "e": 20572
+        },
+        {
+          "w": "a",
+          "s": 20587,
+          "e": 20659
+        },
+        {
+          "w": "painted",
+          "s": 20675,
+          "e": 21140
+        },
+        {
+          "w": "stone:",
+          "s": 21154,
+          "e": 21633
+        },
+        {
+          "w": "“To",
+          "s": 22041,
+          "e": 22200
+        },
+        {
+          "w": "remember",
+          "s": 22215,
+          "e": 22738
+        },
+        {
+          "w": "us.”",
+          "s": 22753,
+          "e": 23189
+        },
+        {
+          "w": "Magic",
+          "s": 23611,
+          "e": 24221
+        },
+        {
+          "w": "word…",
+          "s": 24236,
+          "e": 24715
+        }
+      ]
+    }
+  ]
+}

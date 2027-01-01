@@ -1,0 +1,654 @@
+{
+  "bookId": "gs_alma_eau",
+  "language": "tr",
+  "title": "Alma ve Su Damlası",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "alma_eau/tr/audio/p01.mp3",
+      "durationMs": 15909,
+      "matchRatio": 1.0,
+      "text": "Alma'nın eline bir damla düşer. Soğuktur. \"Nereden geliyorsun?\" diye sorar. Damla cevap vermez. Alma öğrenmeye karar verir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Alma'nın",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "eline",
+          "s": 675,
+          "e": 1067
+        },
+        {
+          "w": "bir",
+          "s": 1067,
+          "e": 1226
+        },
+        {
+          "w": "damla",
+          "s": 1227,
+          "e": 1648
+        },
+        {
+          "w": "düşer.",
+          "s": 1648,
+          "e": 2171
+        },
+        {
+          "w": "Soğuktur.",
+          "s": 3401,
+          "e": 4127
+        },
+        {
+          "w": "\"Nereden",
+          "s": 5290,
+          "e": 5842
+        },
+        {
+          "w": "geliyorsun?\"",
+          "s": 5843,
+          "e": 6642
+        },
+        {
+          "w": "diye",
+          "s": 7848,
+          "e": 8196
+        },
+        {
+          "w": "sorar.",
+          "s": 8197,
+          "e": 8720
+        },
+        {
+          "w": "Damla",
+          "s": 9970,
+          "e": 10435
+        },
+        {
+          "w": "cevap",
+          "s": 10450,
+          "e": 10871
+        },
+        {
+          "w": "vermez.",
+          "s": 10886,
+          "e": 11540
+        },
+        {
+          "w": "Alma",
+          "s": 12761,
+          "e": 13109
+        },
+        {
+          "w": "öğrenmeye",
+          "s": 13110,
+          "e": 13807
+        },
+        {
+          "w": "karar",
+          "s": 13822,
+          "e": 14228
+        },
+        {
+          "w": "verir.",
+          "s": 14229,
+          "e": 14665
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "alma_eau/tr/audio/p02.mp3",
+      "durationMs": 12199,
+      "matchRatio": 1.0,
+      "text": "Anne buluta işaret eder. \"Gökten gelen su önce havadaydı.\" Alma gri buluta, sonra ayaklarındaki su birikintisine bakar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Anne",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "buluta",
+          "s": 427,
+          "e": 848
+        },
+        {
+          "w": "işaret",
+          "s": 849,
+          "e": 1459
+        },
+        {
+          "w": "eder.",
+          "s": 1459,
+          "e": 1895
+        },
+        {
+          "w": "\"Gökten",
+          "s": 3110,
+          "e": 3662
+        },
+        {
+          "w": "gelen",
+          "s": 3662,
+          "e": 4083
+        },
+        {
+          "w": "su",
+          "s": 4084,
+          "e": 4331
+        },
+        {
+          "w": "önce",
+          "s": 4345,
+          "e": 4737
+        },
+        {
+          "w": "havadaydı.\"",
+          "s": 4738,
+          "e": 5493
+        },
+        {
+          "w": "Alma",
+          "s": 6773,
+          "e": 7078
+        },
+        {
+          "w": "gri",
+          "s": 7078,
+          "e": 7397
+        },
+        {
+          "w": "buluta,",
+          "s": 7398,
+          "e": 7848
+        },
+        {
+          "w": "sonra",
+          "s": 7965,
+          "e": 8386
+        },
+        {
+          "w": "ayaklarındaki",
+          "s": 8386,
+          "e": 9287
+        },
+        {
+          "w": "su",
+          "s": 9287,
+          "e": 9490
+        },
+        {
+          "w": "birikintisine",
+          "s": 9491,
+          "e": 10319
+        },
+        {
+          "w": "bakar.",
+          "s": 10319,
+          "e": 10784
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "alma_eau/tr/audio/p03.mp3",
+      "durationMs": 11102,
+      "matchRatio": 1.0,
+      "text": "Ertesi gün su birikintisi küçülür. Güneş suyu yukarı çekmiş. Alma ok çizer: birikinti, hava, bulut.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ertesi",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "gün",
+          "s": 689,
+          "e": 965
+        },
+        {
+          "w": "su",
+          "s": 965,
+          "e": 1197
+        },
+        {
+          "w": "birikintisi",
+          "s": 1198,
+          "e": 1895
+        },
+        {
+          "w": "küçülür.",
+          "s": 1895,
+          "e": 2461
+        },
+        {
+          "w": "Güneş",
+          "s": 3662,
+          "e": 4068
+        },
+        {
+          "w": "suyu",
+          "s": 4069,
+          "e": 4417
+        },
+        {
+          "w": "yukarı",
+          "s": 4418,
+          "e": 4810
+        },
+        {
+          "w": "çekmiş.",
+          "s": 4811,
+          "e": 5465
+        },
+        {
+          "w": "Alma",
+          "s": 6598,
+          "e": 6975
+        },
+        {
+          "w": "ok",
+          "s": 7005,
+          "e": 7208
+        },
+        {
+          "w": "çizer:",
+          "s": 7238,
+          "e": 7732
+        },
+        {
+          "w": "birikinti,",
+          "s": 7936,
+          "e": 8749
+        },
+        {
+          "w": "hava,",
+          "s": 8909,
+          "e": 9286
+        },
+        {
+          "w": "bulut.",
+          "s": 9404,
+          "e": 9810
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "alma_eau/tr/audio/p04.mp3",
+      "durationMs": 11363,
+      "matchRatio": 1.0,
+      "text": "Alma fesleğeni sular. \"Bu su da yolculuk edecek,\" der. Bitki içer. Alma kalanını boşa dökmez.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Alma",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "fesleğeni",
+          "s": 456,
+          "e": 1081
+        },
+        {
+          "w": "sular.",
+          "s": 1081,
+          "e": 1560
+        },
+        {
+          "w": "\"Bu",
+          "s": 2848,
+          "e": 3051
+        },
+        {
+          "w": "su",
+          "s": 3052,
+          "e": 3255
+        },
+        {
+          "w": "da",
+          "s": 3255,
+          "e": 3400
+        },
+        {
+          "w": "yolculuk",
+          "s": 3401,
+          "e": 3953
+        },
+        {
+          "w": "edecek,\"",
+          "s": 3953,
+          "e": 4447
+        },
+        {
+          "w": "der.",
+          "s": 4578,
+          "e": 5014
+        },
+        {
+          "w": "Bitki",
+          "s": 6206,
+          "e": 6612
+        },
+        {
+          "w": "içer.",
+          "s": 6613,
+          "e": 7078
+        },
+        {
+          "w": "Alma",
+          "s": 8284,
+          "e": 8603
+        },
+        {
+          "w": "kalanını",
+          "s": 8619,
+          "e": 9171
+        },
+        {
+          "w": "boşa",
+          "s": 9171,
+          "e": 9490
+        },
+        {
+          "w": "dökmez.",
+          "s": 9491,
+          "e": 10101
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "alma_eau/tr/audio/p05.mp3",
+      "durationMs": 8882,
+      "matchRatio": 1.0,
+      "text": "Musluğu iyice kapatır. Fazla bir damla kimseye yaramaz. Beziyle siler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Musluğu",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "iyice",
+          "s": 602,
+          "e": 1023
+        },
+        {
+          "w": "kapatır.",
+          "s": 1023,
+          "e": 1648
+        },
+        {
+          "w": "Fazla",
+          "s": 2877,
+          "e": 3356
+        },
+        {
+          "w": "bir",
+          "s": 3357,
+          "e": 3560
+        },
+        {
+          "w": "damla",
+          "s": 3561,
+          "e": 3967
+        },
+        {
+          "w": "kimseye",
+          "s": 3982,
+          "e": 4592
+        },
+        {
+          "w": "yaramaz.",
+          "s": 4593,
+          "e": 5218
+        },
+        {
+          "w": "Beziyle",
+          "s": 6453,
+          "e": 7063
+        },
+        {
+          "w": "siler.",
+          "s": 7063,
+          "e": 7600
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "alma_eau/tr/audio/p06.mp3",
+      "durationMs": 9874,
+      "matchRatio": 1.0,
+      "text": "Defterinde üç kutu: düşer, yükselir, döner. Alma döngüyü yüksek sesle anlatır; küçük bir öğretmen gibi.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Defterinde",
+          "s": 108,
+          "e": 805
+        },
+        {
+          "w": "üç",
+          "s": 820,
+          "e": 1008
+        },
+        {
+          "w": "kutu:",
+          "s": 1052,
+          "e": 1444
+        },
+        {
+          "w": "düşer,",
+          "s": 1605,
+          "e": 2157
+        },
+        {
+          "w": "yükselir,",
+          "s": 2230,
+          "e": 2840
+        },
+        {
+          "w": "döner.",
+          "s": 3000,
+          "e": 3494
+        },
+        {
+          "w": "Alma",
+          "s": 4723,
+          "e": 5028
+        },
+        {
+          "w": "döngüyü",
+          "s": 5029,
+          "e": 5537
+        },
+        {
+          "w": "yüksek",
+          "s": 5537,
+          "e": 5958
+        },
+        {
+          "w": "sesle",
+          "s": 5959,
+          "e": 6395
+        },
+        {
+          "w": "anlatır;",
+          "s": 6395,
+          "e": 7005
+        },
+        {
+          "w": "küçük",
+          "s": 7180,
+          "e": 7543
+        },
+        {
+          "w": "bir",
+          "s": 7543,
+          "e": 7673
+        },
+        {
+          "w": "öğretmen",
+          "s": 7674,
+          "e": 8255
+        },
+        {
+          "w": "gibi.",
+          "s": 8255,
+          "e": 8618
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "alma_eau/tr/audio/p07.mp3",
+      "durationMs": 10658,
+      "matchRatio": 1.0,
+      "text": "Yeni bir yağmur gelir. Alma gülümser. Bu başka bir sihirli su değil: aynı hikâye yeniden başlıyor.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yeni",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "bir",
+          "s": 427,
+          "e": 630
+        },
+        {
+          "w": "yağmur",
+          "s": 631,
+          "e": 1110
+        },
+        {
+          "w": "gelir.",
+          "s": 1111,
+          "e": 1590
+        },
+        {
+          "w": "Alma",
+          "s": 2776,
+          "e": 3110
+        },
+        {
+          "w": "gülümser.",
+          "s": 3110,
+          "e": 3836
+        },
+        {
+          "w": "Bu",
+          "s": 5087,
+          "e": 5261
+        },
+        {
+          "w": "başka",
+          "s": 5261,
+          "e": 5667
+        },
+        {
+          "w": "bir",
+          "s": 5683,
+          "e": 5901
+        },
+        {
+          "w": "sihirli",
+          "s": 5901,
+          "e": 6395
+        },
+        {
+          "w": "su",
+          "s": 6395,
+          "e": 6583
+        },
+        {
+          "w": "değil:",
+          "s": 6584,
+          "e": 7049
+        },
+        {
+          "w": "aynı",
+          "s": 7311,
+          "e": 7645
+        },
+        {
+          "w": "hikâye",
+          "s": 7645,
+          "e": 8197
+        },
+        {
+          "w": "yeniden",
+          "s": 8197,
+          "e": 8676
+        },
+        {
+          "w": "başlıyor.",
+          "s": 8677,
+          "e": 9360
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "alma_eau/tr/audio/p08.mp3",
+      "durationMs": 7549,
+      "matchRatio": 1.0,
+      "text": "Su yolculuk eder. Biz onu koruruz. Sihirli kelime…",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Su",
+          "s": 108,
+          "e": 340
+        },
+        {
+          "w": "yolculuk",
+          "s": 355,
+          "e": 921
+        },
+        {
+          "w": "eder.",
+          "s": 922,
+          "e": 1401
+        },
+        {
+          "w": "Biz",
+          "s": 2601,
+          "e": 2993
+        },
+        {
+          "w": "onu",
+          "s": 3008,
+          "e": 3269
+        },
+        {
+          "w": "koruruz.",
+          "s": 3270,
+          "e": 3909
+        },
+        {
+          "w": "Sihirli",
+          "s": 5101,
+          "e": 5667
+        },
+        {
+          "w": "kelime…",
+          "s": 5668,
+          "e": 6220
+        }
+      ]
+    }
+  ]
+}

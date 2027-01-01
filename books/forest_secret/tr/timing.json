@@ -1,0 +1,1439 @@
+{
+  "bookId": "gs_forest_secret",
+  "language": "tr",
+  "title": "Ormanın Sırrı",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "forest_secret/tr/audio/p01.mp3",
+      "durationMs": 19644,
+      "matchRatio": 1.0,
+      "text": "Thomas, Sarah ve Léa kulübenin yanında oynar. Sarah kumda gizli, altın renkli bir metal kutu bulur. İçinde çok eski bir parşömen vardır. \"Harita gibi!\" diye haykırır. Macera başlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Thomas,",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "Sarah",
+          "s": 645,
+          "e": 1008
+        },
+        {
+          "w": "ve",
+          "s": 1023,
+          "e": 1197
+        },
+        {
+          "w": "Léa",
+          "s": 1198,
+          "e": 1401
+        },
+        {
+          "w": "kulübenin",
+          "s": 1416,
+          "e": 1968
+        },
+        {
+          "w": "yanında",
+          "s": 1968,
+          "e": 2447
+        },
+        {
+          "w": "oynar.",
+          "s": 2448,
+          "e": 2971
+        },
+        {
+          "w": "Sarah",
+          "s": 4273,
+          "e": 4621
+        },
+        {
+          "w": "kumda",
+          "s": 4636,
+          "e": 4999
+        },
+        {
+          "w": "gizli,",
+          "s": 5000,
+          "e": 5566
+        },
+        {
+          "w": "altın",
+          "s": 5857,
+          "e": 6249
+        },
+        {
+          "w": "renkli",
+          "s": 6250,
+          "e": 6656
+        },
+        {
+          "w": "bir",
+          "s": 6656,
+          "e": 6772
+        },
+        {
+          "w": "metal",
+          "s": 6773,
+          "e": 7194
+        },
+        {
+          "w": "kutu",
+          "s": 7194,
+          "e": 7455
+        },
+        {
+          "w": "bulur.",
+          "s": 7456,
+          "e": 7833
+        },
+        {
+          "w": "İçinde",
+          "s": 9069,
+          "e": 9534
+        },
+        {
+          "w": "çok",
+          "s": 9549,
+          "e": 9796
+        },
+        {
+          "w": "eski",
+          "s": 9796,
+          "e": 10159
+        },
+        {
+          "w": "bir",
+          "s": 10159,
+          "e": 10289
+        },
+        {
+          "w": "parşömen",
+          "s": 10305,
+          "e": 10959
+        },
+        {
+          "w": "vardır.",
+          "s": 10959,
+          "e": 11540
+        },
+        {
+          "w": "\"Harita",
+          "s": 12718,
+          "e": 13241
+        },
+        {
+          "w": "gibi!\"",
+          "s": 13241,
+          "e": 13647
+        },
+        {
+          "w": "diye",
+          "s": 14840,
+          "e": 15188
+        },
+        {
+          "w": "haykırır.",
+          "s": 15188,
+          "e": 15856
+        },
+        {
+          "w": "Macera",
+          "s": 17049,
+          "e": 17717
+        },
+        {
+          "w": "başlar.",
+          "s": 17747,
+          "e": 18328
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "forest_secret/tr/audio/p02.mp3",
+      "durationMs": 16797,
+      "matchRatio": 1.0,
+      "text": "Bu bir hazine haritasıdır! Büyülü Orman'a götürür; orada ağaçlar dev gibidir. Çocuklar gizemli ipuçlarını izlemeye karar verir. Uzun süredir saklanan sırrı keşfetmek isterler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bu",
+          "s": 108,
+          "e": 267
+        },
+        {
+          "w": "bir",
+          "s": 311,
+          "e": 499
+        },
+        {
+          "w": "hazine",
+          "s": 500,
+          "e": 1052
+        },
+        {
+          "w": "haritasıdır!",
+          "s": 1052,
+          "e": 1924
+        },
+        {
+          "w": "Büyülü",
+          "s": 3110,
+          "e": 3516
+        },
+        {
+          "w": "Orman'a",
+          "s": 3531,
+          "e": 4010
+        },
+        {
+          "w": "götürür;",
+          "s": 4011,
+          "e": 4548
+        },
+        {
+          "w": "orada",
+          "s": 4854,
+          "e": 5217
+        },
+        {
+          "w": "ağaçlar",
+          "s": 5218,
+          "e": 5813
+        },
+        {
+          "w": "dev",
+          "s": 5813,
+          "e": 6045
+        },
+        {
+          "w": "gibidir.",
+          "s": 6046,
+          "e": 6627
+        },
+        {
+          "w": "Çocuklar",
+          "s": 7892,
+          "e": 8487
+        },
+        {
+          "w": "gizemli",
+          "s": 8488,
+          "e": 8967
+        },
+        {
+          "w": "ipuçlarını",
+          "s": 8968,
+          "e": 9636
+        },
+        {
+          "w": "izlemeye",
+          "s": 9636,
+          "e": 10188
+        },
+        {
+          "w": "karar",
+          "s": 10188,
+          "e": 10594
+        },
+        {
+          "w": "verir.",
+          "s": 10595,
+          "e": 11016
+        },
+        {
+          "w": "Uzun",
+          "s": 12238,
+          "e": 12586
+        },
+        {
+          "w": "süredir",
+          "s": 12587,
+          "e": 13081
+        },
+        {
+          "w": "saklanan",
+          "s": 13081,
+          "e": 13764
+        },
+        {
+          "w": "sırrı",
+          "s": 13764,
+          "e": 14098
+        },
+        {
+          "w": "keşfetmek",
+          "s": 14098,
+          "e": 14766
+        },
+        {
+          "w": "isterler.",
+          "s": 14767,
+          "e": 15522
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "forest_secret/tr/audio/p03.mp3",
+      "durationMs": 16614,
+      "matchRatio": 1.0,
+      "text": "Orman havası serindir, yosun kokar. \"İlk durak: eski Konuşan Meşe,\" diye okur Léa. Dikkatle yürürler, dalların çıtırtısını dinlerler. Gerçek kaşifler gibi hissederler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Orman",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "havası",
+          "s": 500,
+          "e": 921
+        },
+        {
+          "w": "serindir,",
+          "s": 922,
+          "e": 1576
+        },
+        {
+          "w": "yosun",
+          "s": 1765,
+          "e": 2171
+        },
+        {
+          "w": "kokar.",
+          "s": 2172,
+          "e": 2695
+        },
+        {
+          "w": "\"İlk",
+          "s": 3953,
+          "e": 4156
+        },
+        {
+          "w": "durak:",
+          "s": 4215,
+          "e": 4607
+        },
+        {
+          "w": "eski",
+          "s": 4883,
+          "e": 5231
+        },
+        {
+          "w": "Konuşan",
+          "s": 5232,
+          "e": 5769
+        },
+        {
+          "w": "Meşe,\"",
+          "s": 5770,
+          "e": 6191
+        },
+        {
+          "w": "diye",
+          "s": 6293,
+          "e": 6656
+        },
+        {
+          "w": "okur",
+          "s": 6656,
+          "e": 6975
+        },
+        {
+          "w": "Léa.",
+          "s": 6976,
+          "e": 7237
+        },
+        {
+          "w": "Dikkatle",
+          "s": 8459,
+          "e": 9011
+        },
+        {
+          "w": "yürürler,",
+          "s": 9011,
+          "e": 9606
+        },
+        {
+          "w": "dalların",
+          "s": 9752,
+          "e": 10333
+        },
+        {
+          "w": "çıtırtısını",
+          "s": 10334,
+          "e": 11002
+        },
+        {
+          "w": "dinlerler.",
+          "s": 11002,
+          "e": 11772
+        },
+        {
+          "w": "Gerçek",
+          "s": 12979,
+          "e": 13473
+        },
+        {
+          "w": "kaşifler",
+          "s": 13473,
+          "e": 14199
+        },
+        {
+          "w": "gibi",
+          "s": 14200,
+          "e": 14447
+        },
+        {
+          "w": "hissederler.",
+          "s": 14447,
+          "e": 15348
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "forest_secret/tr/audio/p04.mp3",
+      "durationMs": 16509,
+      "matchRatio": 1.0,
+      "text": "Devasa bir ağaca varırlar. Gövdesi komik bir yüze benzer. Rüzgâr yapraklarda mırıldanır. Konuşan Meşe! Minik mavi bir kuş yolu göstermek için uçar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Devasa",
+          "s": 108,
+          "e": 805
+        },
+        {
+          "w": "bir",
+          "s": 863,
+          "e": 1095
+        },
+        {
+          "w": "ağaca",
+          "s": 1096,
+          "e": 1473
+        },
+        {
+          "w": "varırlar.",
+          "s": 1474,
+          "e": 2128
+        },
+        {
+          "w": "Gövdesi",
+          "s": 3386,
+          "e": 4011
+        },
+        {
+          "w": "komik",
+          "s": 4011,
+          "e": 4388
+        },
+        {
+          "w": "bir",
+          "s": 4404,
+          "e": 4534
+        },
+        {
+          "w": "yüze",
+          "s": 4534,
+          "e": 4839
+        },
+        {
+          "w": "benzer.",
+          "s": 4840,
+          "e": 5465
+        },
+        {
+          "w": "Rüzgâr",
+          "s": 6686,
+          "e": 7238
+        },
+        {
+          "w": "yapraklarda",
+          "s": 7238,
+          "e": 8110
+        },
+        {
+          "w": "mırıldanır.",
+          "s": 8110,
+          "e": 8851
+        },
+        {
+          "w": "Konuşan",
+          "s": 10072,
+          "e": 10653
+        },
+        {
+          "w": "Meşe!",
+          "s": 10654,
+          "e": 11075
+        },
+        {
+          "w": "Minik",
+          "s": 12281,
+          "e": 12644
+        },
+        {
+          "w": "mavi",
+          "s": 12688,
+          "e": 13080
+        },
+        {
+          "w": "bir",
+          "s": 13081,
+          "e": 13240
+        },
+        {
+          "w": "kuş",
+          "s": 13255,
+          "e": 13574
+        },
+        {
+          "w": "yolu",
+          "s": 13575,
+          "e": 13807
+        },
+        {
+          "w": "göstermek",
+          "s": 13808,
+          "e": 14505
+        },
+        {
+          "w": "için",
+          "s": 14505,
+          "e": 14824
+        },
+        {
+          "w": "uçar.",
+          "s": 14825,
+          "e": 15231
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "forest_secret/tr/audio/p05.mp3",
+      "durationMs": 14681,
+      "matchRatio": 1.0,
+      "text": "Güneşte parlayan bir nehre gelirler. Su çok berraktır! Geçmek için büyük düz taşlara zıplamalıdırlar. Biraz zordur ama üçü birbirine yardım eder.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Güneşte",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "parlayan",
+          "s": 675,
+          "e": 1285
+        },
+        {
+          "w": "bir",
+          "s": 1285,
+          "e": 1444
+        },
+        {
+          "w": "nehre",
+          "s": 1445,
+          "e": 1837
+        },
+        {
+          "w": "gelirler.",
+          "s": 1837,
+          "e": 2505
+        },
+        {
+          "w": "Su",
+          "s": 3720,
+          "e": 3923
+        },
+        {
+          "w": "çok",
+          "s": 3938,
+          "e": 4199
+        },
+        {
+          "w": "berraktır!",
+          "s": 4200,
+          "e": 4955
+        },
+        {
+          "w": "Geçmek",
+          "s": 6133,
+          "e": 6583
+        },
+        {
+          "w": "için",
+          "s": 6584,
+          "e": 6932
+        },
+        {
+          "w": "büyük",
+          "s": 6933,
+          "e": 7281
+        },
+        {
+          "w": "düz",
+          "s": 7296,
+          "e": 7543
+        },
+        {
+          "w": "taşlara",
+          "s": 7543,
+          "e": 8051
+        },
+        {
+          "w": "zıplamalıdırlar.",
+          "s": 8052,
+          "e": 9127
+        },
+        {
+          "w": "Biraz",
+          "s": 10392,
+          "e": 10857
+        },
+        {
+          "w": "zordur",
+          "s": 10857,
+          "e": 11365
+        },
+        {
+          "w": "ama",
+          "s": 11468,
+          "e": 11729
+        },
+        {
+          "w": "üçü",
+          "s": 11729,
+          "e": 12019
+        },
+        {
+          "w": "birbirine",
+          "s": 12020,
+          "e": 12572
+        },
+        {
+          "w": "yardım",
+          "s": 12572,
+          "e": 13022
+        },
+        {
+          "w": "eder.",
+          "s": 13023,
+          "e": 13429
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "forest_secret/tr/audio/p06.mp3",
+      "durationMs": 17998,
+      "matchRatio": 1.0,
+      "text": "\"Hoppa! Başardık!\" der Sarah. Işık muhteşem yeşildir. Buradaki çiçekler büyük ve parlaktır. Vahşi doğanın kalbinde gizli, sihirli bir dünyadasın sanırsın.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "\"Hoppa!",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "Başardık!\"",
+          "s": 1816,
+          "e": 2499
+        },
+        {
+          "w": "der",
+          "s": 3750,
+          "e": 4127
+        },
+        {
+          "w": "Sarah.",
+          "s": 4127,
+          "e": 4592
+        },
+        {
+          "w": "Işık",
+          "s": 5813,
+          "e": 6161
+        },
+        {
+          "w": "muhteşem",
+          "s": 6177,
+          "e": 6816
+        },
+        {
+          "w": "yeşildir.",
+          "s": 6816,
+          "e": 7499
+        },
+        {
+          "w": "Buradaki",
+          "s": 8677,
+          "e": 9200
+        },
+        {
+          "w": "çiçekler",
+          "s": 9200,
+          "e": 9883
+        },
+        {
+          "w": "büyük",
+          "s": 9883,
+          "e": 10217
+        },
+        {
+          "w": "ve",
+          "s": 10232,
+          "e": 10391
+        },
+        {
+          "w": "parlaktır.",
+          "s": 10406,
+          "e": 11176
+        },
+        {
+          "w": "Vahşi",
+          "s": 12383,
+          "e": 12833
+        },
+        {
+          "w": "doğanın",
+          "s": 12863,
+          "e": 13313
+        },
+        {
+          "w": "kalbinde",
+          "s": 13313,
+          "e": 13923
+        },
+        {
+          "w": "gizli,",
+          "s": 13924,
+          "e": 14461
+        },
+        {
+          "w": "sihirli",
+          "s": 14665,
+          "e": 15173
+        },
+        {
+          "w": "bir",
+          "s": 15174,
+          "e": 15275
+        },
+        {
+          "w": "dünyadasın",
+          "s": 15276,
+          "e": 16017
+        },
+        {
+          "w": "sanırsın.",
+          "s": 16017,
+          "e": 16700
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "forest_secret/tr/audio/p07.mp3",
+      "durationMs": 17319,
+      "matchRatio": 1.0,
+      "text": "Haritada daire halinde kırmızı mantarlar vardır. \"Peri halkası!\" diye fısıldar Léa. Ortada oyma mesajlı bir taş vardır. Gizem gittikçe daha heyecan verici olur!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Haritada",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "daire",
+          "s": 689,
+          "e": 1183
+        },
+        {
+          "w": "halinde",
+          "s": 1183,
+          "e": 1764
+        },
+        {
+          "w": "kırmızı",
+          "s": 1794,
+          "e": 2259
+        },
+        {
+          "w": "mantarlar",
+          "s": 2259,
+          "e": 2971
+        },
+        {
+          "w": "vardır.",
+          "s": 2971,
+          "e": 3537
+        },
+        {
+          "w": "\"Peri",
+          "s": 5072,
+          "e": 5391
+        },
+        {
+          "w": "halkası!\"",
+          "s": 5392,
+          "e": 6060
+        },
+        {
+          "w": "diye",
+          "s": 7267,
+          "e": 7586
+        },
+        {
+          "w": "fısıldar",
+          "s": 7587,
+          "e": 8226
+        },
+        {
+          "w": "Léa.",
+          "s": 8226,
+          "e": 8516
+        },
+        {
+          "w": "Ortada",
+          "s": 9752,
+          "e": 10289
+        },
+        {
+          "w": "oyma",
+          "s": 10305,
+          "e": 10682
+        },
+        {
+          "w": "mesajlı",
+          "s": 10683,
+          "e": 11293
+        },
+        {
+          "w": "bir",
+          "s": 11293,
+          "e": 11409
+        },
+        {
+          "w": "taş",
+          "s": 11424,
+          "e": 11758
+        },
+        {
+          "w": "vardır.",
+          "s": 11758,
+          "e": 12324
+        },
+        {
+          "w": "Gizem",
+          "s": 13531,
+          "e": 13908
+        },
+        {
+          "w": "gittikçe",
+          "s": 13909,
+          "e": 14475
+        },
+        {
+          "w": "daha",
+          "s": 14476,
+          "e": 14824
+        },
+        {
+          "w": "heyecan",
+          "s": 14825,
+          "e": 15319
+        },
+        {
+          "w": "verici",
+          "s": 15319,
+          "e": 15696
+        },
+        {
+          "w": "olur!",
+          "s": 15697,
+          "e": 16045
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "forest_secret/tr/audio/p08.mp3",
+      "durationMs": 16640,
+      "matchRatio": 1.0,
+      "text": "\"Gerçek hazine altın değil,\" diye okur Thomas. Çocuklar henüz anlamaz. Birdenbire kırmızı bir sincap haritayı kapar ve hızla kaçar! Eğrelti otları arasında onu kovalarlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "\"Gerçek",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "hazine",
+          "s": 602,
+          "e": 1096
+        },
+        {
+          "w": "altın",
+          "s": 1096,
+          "e": 1517
+        },
+        {
+          "w": "değil,\"",
+          "s": 1518,
+          "e": 1939
+        },
+        {
+          "w": "diye",
+          "s": 2041,
+          "e": 2389
+        },
+        {
+          "w": "okur",
+          "s": 2404,
+          "e": 2694
+        },
+        {
+          "w": "Thomas.",
+          "s": 2695,
+          "e": 3174
+        },
+        {
+          "w": "Çocuklar",
+          "s": 4389,
+          "e": 5028
+        },
+        {
+          "w": "henüz",
+          "s": 5029,
+          "e": 5435
+        },
+        {
+          "w": "anlamaz.",
+          "s": 5436,
+          "e": 6148
+        },
+        {
+          "w": "Birdenbire",
+          "s": 7340,
+          "e": 8066
+        },
+        {
+          "w": "kırmızı",
+          "s": 8095,
+          "e": 8589
+        },
+        {
+          "w": "bir",
+          "s": 8590,
+          "e": 8793
+        },
+        {
+          "w": "sincap",
+          "s": 8793,
+          "e": 9243
+        },
+        {
+          "w": "haritayı",
+          "s": 9244,
+          "e": 9781
+        },
+        {
+          "w": "kapar",
+          "s": 9796,
+          "e": 10261
+        },
+        {
+          "w": "ve",
+          "s": 10290,
+          "e": 10449
+        },
+        {
+          "w": "hızla",
+          "s": 10450,
+          "e": 10856
+        },
+        {
+          "w": "kaçar!",
+          "s": 10857,
+          "e": 11322
+        },
+        {
+          "w": "Eğrelti",
+          "s": 12601,
+          "e": 13153
+        },
+        {
+          "w": "otları",
+          "s": 13168,
+          "e": 13589
+        },
+        {
+          "w": "arasında",
+          "s": 13590,
+          "e": 14244
+        },
+        {
+          "w": "onu",
+          "s": 14273,
+          "e": 14520
+        },
+        {
+          "w": "kovalarlar.",
+          "s": 14520,
+          "e": 15319
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "forest_secret/tr/audio/p09.mp3",
+      "durationMs": 14237,
+      "matchRatio": 1.0,
+      "text": "Sincap sarmaşıkla gizlenmiş eski ahşap bir kapının önünde durur. Kapı açıktır. İçeri girerler… binlerce muhteşem renkli kitapla dolu bir oda keşfederler!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sincap",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "sarmaşıkla",
+          "s": 645,
+          "e": 1400
+        },
+        {
+          "w": "gizlenmiş",
+          "s": 1401,
+          "e": 2142
+        },
+        {
+          "w": "eski",
+          "s": 2172,
+          "e": 2520
+        },
+        {
+          "w": "ahşap",
+          "s": 2520,
+          "e": 2999
+        },
+        {
+          "w": "bir",
+          "s": 3000,
+          "e": 3145
+        },
+        {
+          "w": "kapının",
+          "s": 3145,
+          "e": 3595
+        },
+        {
+          "w": "önünde",
+          "s": 3611,
+          "e": 4003
+        },
+        {
+          "w": "durur.",
+          "s": 4003,
+          "e": 4409
+        },
+        {
+          "w": "Kapı",
+          "s": 5639,
+          "e": 5944
+        },
+        {
+          "w": "açıktır.",
+          "s": 5959,
+          "e": 6598
+        },
+        {
+          "w": "İçeri",
+          "s": 7747,
+          "e": 8095
+        },
+        {
+          "w": "girerler…",
+          "s": 8095,
+          "e": 8749
+        },
+        {
+          "w": "binlerce",
+          "s": 8982,
+          "e": 9665
+        },
+        {
+          "w": "muhteşem",
+          "s": 9665,
+          "e": 10260
+        },
+        {
+          "w": "renkli",
+          "s": 10261,
+          "e": 10653
+        },
+        {
+          "w": "kitapla",
+          "s": 10654,
+          "e": 11177
+        },
+        {
+          "w": "dolu",
+          "s": 11177,
+          "e": 11453
+        },
+        {
+          "w": "bir",
+          "s": 11453,
+          "e": 11612
+        },
+        {
+          "w": "oda",
+          "s": 11613,
+          "e": 11816
+        },
+        {
+          "w": "keşfederler!",
+          "s": 11816,
+          "e": 12746
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "forest_secret/tr/audio/p10.mp3",
+      "durationMs": 15334,
+      "matchRatio": 1.0,
+      "text": "Ormanın Gizli Kütüphanesi! \"Harika!\" diye haykırır Sarah. Kitap açarak her yere gidebilirsin. Raflar oyma ahşap tavana neredeyse dokunur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ormanın",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "Gizli",
+          "s": 602,
+          "e": 1008
+        },
+        {
+          "w": "Kütüphanesi!",
+          "s": 1009,
+          "e": 1910
+        },
+        {
+          "w": "\"Harika!\"",
+          "s": 3095,
+          "e": 3749
+        },
+        {
+          "w": "diye",
+          "s": 4956,
+          "e": 5304
+        },
+        {
+          "w": "haykırır",
+          "s": 5305,
+          "e": 5886
+        },
+        {
+          "w": "Sarah.",
+          "s": 5886,
+          "e": 6322
+        },
+        {
+          "w": "Kitap",
+          "s": 7558,
+          "e": 7935
+        },
+        {
+          "w": "açarak",
+          "s": 7950,
+          "e": 8415
+        },
+        {
+          "w": "her",
+          "s": 8430,
+          "e": 8778
+        },
+        {
+          "w": "yere",
+          "s": 8779,
+          "e": 9055
+        },
+        {
+          "w": "gidebilirsin.",
+          "s": 9055,
+          "e": 9970
+        },
+        {
+          "w": "Raflar",
+          "s": 11148,
+          "e": 11642
+        },
+        {
+          "w": "oyma",
+          "s": 11642,
+          "e": 11976
+        },
+        {
+          "w": "ahşap",
+          "s": 11976,
+          "e": 12441
+        },
+        {
+          "w": "tavana",
+          "s": 12470,
+          "e": 12847
+        },
+        {
+          "w": "neredeyse",
+          "s": 12848,
+          "e": 13502
+        },
+        {
+          "w": "dokunur.",
+          "s": 13502,
+          "e": 14039
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "forest_secret/tr/audio/p11.mp3",
+      "durationMs": 13740,
+      "matchRatio": 1.0,
+      "text": "Rahatça oturup sihirli hikâyeler okurlar. Sonunda anlarlar: bilgi en değerli hazinedir. Okumak, dünyanın bütün kapılarını açan anahtar gibidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Rahatça",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "oturup",
+          "s": 675,
+          "e": 1125
+        },
+        {
+          "w": "sihirli",
+          "s": 1140,
+          "e": 1663
+        },
+        {
+          "w": "hikâyeler",
+          "s": 1663,
+          "e": 2375
+        },
+        {
+          "w": "okurlar.",
+          "s": 2375,
+          "e": 2941
+        },
+        {
+          "w": "Sonunda",
+          "s": 4200,
+          "e": 4737
+        },
+        {
+          "w": "anlarlar:",
+          "s": 4738,
+          "e": 5464
+        },
+        {
+          "w": "bilgi",
+          "s": 5726,
+          "e": 6176
+        },
+        {
+          "w": "en",
+          "s": 6177,
+          "e": 6438
+        },
+        {
+          "w": "değerli",
+          "s": 6438,
+          "e": 6815
+        },
+        {
+          "w": "hazinedir.",
+          "s": 6816,
+          "e": 7542
+        },
+        {
+          "w": "Okumak,",
+          "s": 8764,
+          "e": 9258
+        },
+        {
+          "w": "dünyanın",
+          "s": 9389,
+          "e": 10028
+        },
+        {
+          "w": "bütün",
+          "s": 10029,
+          "e": 10363
+        },
+        {
+          "w": "kapılarını",
+          "s": 10363,
+          "e": 10944
+        },
+        {
+          "w": "açan",
+          "s": 10944,
+          "e": 11307
+        },
+        {
+          "w": "anahtar",
+          "s": 11308,
+          "e": 11874
+        },
+        {
+          "w": "gibidir.",
+          "s": 11875,
+          "e": 12412
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "forest_secret/tr/audio/p12.mp3",
+      "durationMs": 17450,
+      "matchRatio": 1.0,
+      "text": "Gökyüzü pembeye döner. Eve dönme zamanıdır. Thomas, Sarah ve Léa'nın kafaları görüntülerle doludur. Gizli sığınaklarında yeni maceralar okumak için çok yakında döneceklerdir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gökyüzü",
+          "s": 108,
+          "e": 762
+        },
+        {
+          "w": "pembeye",
+          "s": 762,
+          "e": 1314
+        },
+        {
+          "w": "döner.",
+          "s": 1314,
+          "e": 1779
+        },
+        {
+          "w": "Eve",
+          "s": 3037,
+          "e": 3327
+        },
+        {
+          "w": "dönme",
+          "s": 3328,
+          "e": 3720
+        },
+        {
+          "w": "zamanıdır.",
+          "s": 3720,
+          "e": 4519
+        },
+        {
+          "w": "Thomas,",
+          "s": 5755,
+          "e": 6205
+        },
+        {
+          "w": "Sarah",
+          "s": 6264,
+          "e": 6627
+        },
+        {
+          "w": "ve",
+          "s": 6627,
+          "e": 6801
+        },
+        {
+          "w": "Léa'nın",
+          "s": 6802,
+          "e": 7165
+        },
+        {
+          "w": "kafaları",
+          "s": 7165,
+          "e": 7688
+        },
+        {
+          "w": "görüntülerle",
+          "s": 7688,
+          "e": 8472
+        },
+        {
+          "w": "doludur.",
+          "s": 8473,
+          "e": 8996
+        },
+        {
+          "w": "Gizli",
+          "s": 10218,
+          "e": 10654
+        },
+        {
+          "w": "sığınaklarında",
+          "s": 10654,
+          "e": 11555
+        },
+        {
+          "w": "yeni",
+          "s": 11555,
+          "e": 11860
+        },
+        {
+          "w": "maceralar",
+          "s": 11860,
+          "e": 12630
+        },
+        {
+          "w": "okumak",
+          "s": 12630,
+          "e": 13036
+        },
+        {
+          "w": "için",
+          "s": 13052,
+          "e": 13386
+        },
+        {
+          "w": "çok",
+          "s": 13386,
+          "e": 13618
+        },
+        {
+          "w": "yakında",
+          "s": 13619,
+          "e": 14025
+        },
+        {
+          "w": "döneceklerdir.",
+          "s": 14026,
+          "e": 15072
+        }
+      ]
+    }
+  ]
+}

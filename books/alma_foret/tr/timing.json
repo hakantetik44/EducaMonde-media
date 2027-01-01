@@ -1,0 +1,649 @@
+{
+  "bookId": "gs_alma_foret",
+  "language": "tr",
+  "title": "Alma Ormanı İzliyor",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "alma_foret/tr/audio/p01.mp3",
+      "durationMs": 15804,
+      "matchRatio": 1.0,
+      "text": "Alma kırmızı spor ayakkabılarını bağlar. Defter, hardal hırkasının cebine sığar. \"Bugün dikkatle bakacağım,\" der. Sarı kurdeleli iki siyah örgüsü kıpırdamaz.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Alma",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "kırmızı",
+          "s": 427,
+          "e": 921
+        },
+        {
+          "w": "spor",
+          "s": 922,
+          "e": 1343
+        },
+        {
+          "w": "ayakkabılarını",
+          "s": 1343,
+          "e": 2142
+        },
+        {
+          "w": "bağlar.",
+          "s": 2143,
+          "e": 2680
+        },
+        {
+          "w": "Defter,",
+          "s": 3982,
+          "e": 4607
+        },
+        {
+          "w": "hardal",
+          "s": 4738,
+          "e": 5246
+        },
+        {
+          "w": "hırkasının",
+          "s": 5247,
+          "e": 5872
+        },
+        {
+          "w": "cebine",
+          "s": 5872,
+          "e": 6322
+        },
+        {
+          "w": "sığar.",
+          "s": 6322,
+          "e": 6801
+        },
+        {
+          "w": "\"Bugün",
+          "s": 8081,
+          "e": 8487
+        },
+        {
+          "w": "dikkatle",
+          "s": 8502,
+          "e": 9025
+        },
+        {
+          "w": "bakacağım,\"",
+          "s": 9026,
+          "e": 9694
+        },
+        {
+          "w": "der.",
+          "s": 9854,
+          "e": 10275
+        },
+        {
+          "w": "Sarı",
+          "s": 11482,
+          "e": 11801
+        },
+        {
+          "w": "kurdeleli",
+          "s": 11802,
+          "e": 12485
+        },
+        {
+          "w": "iki",
+          "s": 12500,
+          "e": 12761
+        },
+        {
+          "w": "siyah",
+          "s": 12776,
+          "e": 13182
+        },
+        {
+          "w": "örgüsü",
+          "s": 13183,
+          "e": 13662
+        },
+        {
+          "w": "kıpırdamaz.",
+          "s": 13662,
+          "e": 14534
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "alma_foret/tr/audio/p02.mp3",
+      "durationMs": 10240,
+      "matchRatio": 1.0,
+      "text": "Ağaçların altında durur. Tık tık duyar. Koşmaz. Kuşu yalnız gözleriyle arar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ağaçların",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "altında",
+          "s": 689,
+          "e": 1255
+        },
+        {
+          "w": "durur.",
+          "s": 1256,
+          "e": 1662
+        },
+        {
+          "w": "Tık",
+          "s": 2892,
+          "e": 3110
+        },
+        {
+          "w": "tık",
+          "s": 3139,
+          "e": 3371
+        },
+        {
+          "w": "duyar.",
+          "s": 3401,
+          "e": 3837
+        },
+        {
+          "w": "Koşmaz.",
+          "s": 5058,
+          "e": 5712
+        },
+        {
+          "w": "Kuşu",
+          "s": 6904,
+          "e": 7267
+        },
+        {
+          "w": "yalnız",
+          "s": 7267,
+          "e": 7775
+        },
+        {
+          "w": "gözleriyle",
+          "s": 7776,
+          "e": 8502
+        },
+        {
+          "w": "arar.",
+          "s": 8502,
+          "e": 8938
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "alma_foret/tr/audio/p03.mp3",
+      "durationMs": 10240,
+      "matchRatio": 1.0,
+      "text": "Açık bir kozalak var. Alma çizer: pulları, gölgeyi. Okuldaki gibi büyük harflerle ÇAM yazar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Açık",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "bir",
+          "s": 427,
+          "e": 601
+        },
+        {
+          "w": "kozalak",
+          "s": 602,
+          "e": 1154
+        },
+        {
+          "w": "var.",
+          "s": 1169,
+          "e": 1488
+        },
+        {
+          "w": "Alma",
+          "s": 2718,
+          "e": 3052
+        },
+        {
+          "w": "çizer:",
+          "s": 3052,
+          "e": 3546
+        },
+        {
+          "w": "pulları,",
+          "s": 3793,
+          "e": 4330
+        },
+        {
+          "w": "gölgeyi.",
+          "s": 4418,
+          "e": 5115
+        },
+        {
+          "w": "Okuldaki",
+          "s": 6293,
+          "e": 6874
+        },
+        {
+          "w": "gibi",
+          "s": 6875,
+          "e": 7180
+        },
+        {
+          "w": "büyük",
+          "s": 7180,
+          "e": 7485
+        },
+        {
+          "w": "harflerle",
+          "s": 7485,
+          "e": 8139
+        },
+        {
+          "w": "ÇAM",
+          "s": 8154,
+          "e": 8444
+        },
+        {
+          "w": "yazar.",
+          "s": 8459,
+          "e": 8938
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "alma_foret/tr/audio/p04.mp3",
+      "durationMs": 11468,
+      "matchRatio": 1.0,
+      "text": "Bir karınca sırası kırıntı taşır. Alma ona kadar sayar, sıra devam eder. \"Birlikte çalışıyorlar,\" diye not eder.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bir",
+          "s": 108,
+          "e": 340
+        },
+        {
+          "w": "karınca",
+          "s": 340,
+          "e": 877
+        },
+        {
+          "w": "sırası",
+          "s": 878,
+          "e": 1343
+        },
+        {
+          "w": "kırıntı",
+          "s": 1343,
+          "e": 1764
+        },
+        {
+          "w": "taşır.",
+          "s": 1765,
+          "e": 2259
+        },
+        {
+          "w": "Alma",
+          "s": 3488,
+          "e": 3851
+        },
+        {
+          "w": "ona",
+          "s": 3866,
+          "e": 4142
+        },
+        {
+          "w": "kadar",
+          "s": 4142,
+          "e": 4578
+        },
+        {
+          "w": "sayar,",
+          "s": 4578,
+          "e": 5072
+        },
+        {
+          "w": "sıra",
+          "s": 5203,
+          "e": 5551
+        },
+        {
+          "w": "devam",
+          "s": 5552,
+          "e": 5958
+        },
+        {
+          "w": "eder.",
+          "s": 5988,
+          "e": 6365
+        },
+        {
+          "w": "\"Birlikte",
+          "s": 7601,
+          "e": 8138
+        },
+        {
+          "w": "çalışıyorlar,\"",
+          "s": 8139,
+          "e": 9040
+        },
+        {
+          "w": "diye",
+          "s": 9186,
+          "e": 9549
+        },
+        {
+          "w": "not",
+          "s": 9549,
+          "e": 9796
+        },
+        {
+          "w": "eder.",
+          "s": 9796,
+          "e": 10217
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "alma_foret/tr/audio/p05.mp3",
+      "durationMs": 10998,
+      "matchRatio": 1.0,
+      "text": "Kırmızı bir mantar çok güzel. Alma dokunmaz. Annesi söylemişti: güzel olmak, yenilir demek değildir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kırmızı",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "bir",
+          "s": 616,
+          "e": 790
+        },
+        {
+          "w": "mantar",
+          "s": 791,
+          "e": 1328
+        },
+        {
+          "w": "çok",
+          "s": 1343,
+          "e": 1604
+        },
+        {
+          "w": "güzel.",
+          "s": 1605,
+          "e": 2142
+        },
+        {
+          "w": "Alma",
+          "s": 3313,
+          "e": 3676
+        },
+        {
+          "w": "dokunmaz.",
+          "s": 3677,
+          "e": 4461
+        },
+        {
+          "w": "Annesi",
+          "s": 5654,
+          "e": 6075
+        },
+        {
+          "w": "söylemişti:",
+          "s": 6075,
+          "e": 6903
+        },
+        {
+          "w": "güzel",
+          "s": 7093,
+          "e": 7470
+        },
+        {
+          "w": "olmak,",
+          "s": 7470,
+          "e": 7876
+        },
+        {
+          "w": "yenilir",
+          "s": 8052,
+          "e": 8502
+        },
+        {
+          "w": "demek",
+          "s": 8502,
+          "e": 8836
+        },
+        {
+          "w": "değildir.",
+          "s": 8837,
+          "e": 9491
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "alma_foret/tr/audio/p06.mp3",
+      "durationMs": 12382,
+      "matchRatio": 1.0,
+      "text": "Defterde: bir kuş, bir kozalak, karıncalar. Üç gözlem. Alma yeniden okur. Kelimeler sayfada net durur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Defterde:",
+          "s": 108,
+          "e": 849
+        },
+        {
+          "w": "bir",
+          "s": 994,
+          "e": 1255
+        },
+        {
+          "w": "kuş,",
+          "s": 1285,
+          "e": 1648
+        },
+        {
+          "w": "bir",
+          "s": 1692,
+          "e": 1880
+        },
+        {
+          "w": "kozalak,",
+          "s": 1881,
+          "e": 2418
+        },
+        {
+          "w": "karıncalar.",
+          "s": 2535,
+          "e": 3348
+        },
+        {
+          "w": "Üç",
+          "s": 4593,
+          "e": 4752
+        },
+        {
+          "w": "gözlem.",
+          "s": 4854,
+          "e": 5464
+        },
+        {
+          "w": "Alma",
+          "s": 6671,
+          "e": 7034
+        },
+        {
+          "w": "yeniden",
+          "s": 7049,
+          "e": 7586
+        },
+        {
+          "w": "okur.",
+          "s": 7601,
+          "e": 8007
+        },
+        {
+          "w": "Kelimeler",
+          "s": 9244,
+          "e": 9883
+        },
+        {
+          "w": "sayfada",
+          "s": 9883,
+          "e": 10464
+        },
+        {
+          "w": "net",
+          "s": 10465,
+          "e": 10741
+        },
+        {
+          "w": "durur.",
+          "s": 10741,
+          "e": 11133
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "alma_foret/tr/audio/p07.mp3",
+      "durationMs": 11207,
+      "matchRatio": 1.0,
+      "text": "Eve dönünce anneye anlatır. Annesi onu dinler. Alma hikâyeyi değiştirmez; her şeyi olduğu gibi söyler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eve",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "dönünce",
+          "s": 384,
+          "e": 921
+        },
+        {
+          "w": "anneye",
+          "s": 922,
+          "e": 1459
+        },
+        {
+          "w": "anlatır.",
+          "s": 1459,
+          "e": 2113
+        },
+        {
+          "w": "Annesi",
+          "s": 3357,
+          "e": 3923
+        },
+        {
+          "w": "onu",
+          "s": 3968,
+          "e": 4244
+        },
+        {
+          "w": "dinler.",
+          "s": 4244,
+          "e": 4825
+        },
+        {
+          "w": "Alma",
+          "s": 6075,
+          "e": 6409
+        },
+        {
+          "w": "hikâyeyi",
+          "s": 6409,
+          "e": 6975
+        },
+        {
+          "w": "değiştirmez;",
+          "s": 6976,
+          "e": 7848
+        },
+        {
+          "w": "her",
+          "s": 8110,
+          "e": 8386
+        },
+        {
+          "w": "şeyi",
+          "s": 8386,
+          "e": 8691
+        },
+        {
+          "w": "olduğu",
+          "s": 8706,
+          "e": 9069
+        },
+        {
+          "w": "gibi",
+          "s": 9084,
+          "e": 9331
+        },
+        {
+          "w": "söyler.",
+          "s": 9331,
+          "e": 9912
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "alma_foret/tr/audio/p08.mp3",
+      "durationMs": 6243,
+      "matchRatio": 1.0,
+      "text": "Gözlemlemek, saygı duymak demektir. Sihirli kelime…",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gözlemlemek,",
+          "s": 108,
+          "e": 936
+        },
+        {
+          "w": "saygı",
+          "s": 1052,
+          "e": 1473
+        },
+        {
+          "w": "duymak",
+          "s": 1474,
+          "e": 1866
+        },
+        {
+          "w": "demektir.",
+          "s": 1881,
+          "e": 2578
+        },
+        {
+          "w": "Sihirli",
+          "s": 3808,
+          "e": 4374
+        },
+        {
+          "w": "kelime…",
+          "s": 4375,
+          "e": 4927
+        }
+      ]
+    }
+  ]
+}

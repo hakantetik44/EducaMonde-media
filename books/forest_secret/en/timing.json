@@ -1,0 +1,2089 @@
+{
+  "bookId": "gs_forest_secret",
+  "language": "en",
+  "title": "The Secret of the Forest",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "forest_secret/en/audio/p01.mp3",
+      "durationMs": 15726,
+      "matchRatio": 1.0,
+      "text": "Thomas, Sarah and Léa play near the cabin. Sarah finds a golden metal box hidden in the sand. Inside is a very old parchment. “It looks like a map!” she cries. The adventure begins.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Thomas,",
+          "s": 100,
+          "e": 783
+        },
+        {
+          "w": "Sarah",
+          "s": 812,
+          "e": 1349
+        },
+        {
+          "w": "and",
+          "s": 1364,
+          "e": 1567
+        },
+        {
+          "w": "Léa",
+          "s": 1582,
+          "e": 1858
+        },
+        {
+          "w": "play",
+          "s": 1873,
+          "e": 2120
+        },
+        {
+          "w": "near",
+          "s": 2134,
+          "e": 2352
+        },
+        {
+          "w": "the",
+          "s": 2367,
+          "e": 2468
+        },
+        {
+          "w": "cabin.",
+          "s": 2483,
+          "e": 3093
+        },
+        {
+          "w": "Sarah",
+          "s": 3523,
+          "e": 4031
+        },
+        {
+          "w": "finds",
+          "s": 4047,
+          "e": 4453
+        },
+        {
+          "w": "a",
+          "s": 4468,
+          "e": 4540
+        },
+        {
+          "w": "golden",
+          "s": 4555,
+          "e": 5063
+        },
+        {
+          "w": "metal",
+          "s": 5079,
+          "e": 5355
+        },
+        {
+          "w": "box",
+          "s": 5369,
+          "e": 5717
+        },
+        {
+          "w": "hidden",
+          "s": 5733,
+          "e": 6081
+        },
+        {
+          "w": "in",
+          "s": 6096,
+          "e": 6168
+        },
+        {
+          "w": "the",
+          "s": 6183,
+          "e": 6270
+        },
+        {
+          "w": "sand.",
+          "s": 6285,
+          "e": 6895
+        },
+        {
+          "w": "Inside",
+          "s": 7317,
+          "e": 8116
+        },
+        {
+          "w": "is",
+          "s": 8262,
+          "e": 8392
+        },
+        {
+          "w": "a",
+          "s": 8407,
+          "e": 8494
+        },
+        {
+          "w": "very",
+          "s": 8509,
+          "e": 9046
+        },
+        {
+          "w": "old",
+          "s": 9061,
+          "e": 9293
+        },
+        {
+          "w": "parchment.",
+          "s": 9308,
+          "e": 10078
+        },
+        {
+          "w": "“It",
+          "s": 10500,
+          "e": 10732
+        },
+        {
+          "w": "looks",
+          "s": 10747,
+          "e": 10994
+        },
+        {
+          "w": "like",
+          "s": 11009,
+          "e": 11183
+        },
+        {
+          "w": "a",
+          "s": 11198,
+          "e": 11258
+        },
+        {
+          "w": "map!”",
+          "s": 11270,
+          "e": 11764
+        },
+        {
+          "w": "she",
+          "s": 12186,
+          "e": 12505
+        },
+        {
+          "w": "cries.",
+          "s": 12520,
+          "e": 13246
+        },
+        {
+          "w": "The",
+          "s": 13669,
+          "e": 13843
+        },
+        {
+          "w": "adventure",
+          "s": 13858,
+          "e": 14512
+        },
+        {
+          "w": "begins.",
+          "s": 14526,
+          "e": 15267
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "forest_secret/en/audio/p02.mp3",
+      "durationMs": 14602,
+      "matchRatio": 1.0,
+      "text": "It is a treasure map! It leads to the Enchanted Forest, where the trees are giants. The children decide to follow the mysterious clues. They want to discover this secret hidden for a long time.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "It",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "is",
+          "s": 318,
+          "e": 405
+        },
+        {
+          "w": "a",
+          "s": 419,
+          "e": 491
+        },
+        {
+          "w": "treasure",
+          "s": 506,
+          "e": 956
+        },
+        {
+          "w": "map!",
+          "s": 972,
+          "e": 1408
+        },
+        {
+          "w": "It",
+          "s": 1837,
+          "e": 2084
+        },
+        {
+          "w": "leads",
+          "s": 2099,
+          "e": 2418
+        },
+        {
+          "w": "to",
+          "s": 2433,
+          "e": 2534
+        },
+        {
+          "w": "the",
+          "s": 2550,
+          "e": 2651
+        },
+        {
+          "w": "Enchanted",
+          "s": 2666,
+          "e": 3349
+        },
+        {
+          "w": "Forest,",
+          "s": 3363,
+          "e": 4075
+        },
+        {
+          "w": "where",
+          "s": 4206,
+          "e": 4453
+        },
+        {
+          "w": "the",
+          "s": 4468,
+          "e": 4613
+        },
+        {
+          "w": "trees",
+          "s": 4628,
+          "e": 5253
+        },
+        {
+          "w": "are",
+          "s": 5268,
+          "e": 5413
+        },
+        {
+          "w": "giants.",
+          "s": 5427,
+          "e": 6182
+        },
+        {
+          "w": "The",
+          "s": 6605,
+          "e": 6793
+        },
+        {
+          "w": "children",
+          "s": 6808,
+          "e": 7316
+        },
+        {
+          "w": "decide",
+          "s": 7331,
+          "e": 7912
+        },
+        {
+          "w": "to",
+          "s": 7942,
+          "e": 8043
+        },
+        {
+          "w": "follow",
+          "s": 8058,
+          "e": 8537
+        },
+        {
+          "w": "the",
+          "s": 8552,
+          "e": 8668
+        },
+        {
+          "w": "mysterious",
+          "s": 8683,
+          "e": 9555
+        },
+        {
+          "w": "clues.",
+          "s": 9570,
+          "e": 10253
+        },
+        {
+          "w": "They",
+          "s": 10675,
+          "e": 10936
+        },
+        {
+          "w": "want",
+          "s": 10951,
+          "e": 11110
+        },
+        {
+          "w": "to",
+          "s": 11125,
+          "e": 11185
+        },
+        {
+          "w": "discover",
+          "s": 11183,
+          "e": 11778
+        },
+        {
+          "w": "this",
+          "s": 11794,
+          "e": 11997
+        },
+        {
+          "w": "secret",
+          "s": 12012,
+          "e": 12477
+        },
+        {
+          "w": "hidden",
+          "s": 12491,
+          "e": 12927
+        },
+        {
+          "w": "for",
+          "s": 12942,
+          "e": 13116
+        },
+        {
+          "w": "a",
+          "s": 13131,
+          "e": 13203
+        },
+        {
+          "w": "long",
+          "s": 13218,
+          "e": 13566
+        },
+        {
+          "w": "time.",
+          "s": 13581,
+          "e": 14133
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "forest_secret/en/audio/p03.mp3",
+      "durationMs": 13819,
+      "matchRatio": 1.0,
+      "text": "The forest air is cool and smells of moss. “First stop: the old Talking Oak,” Léa reads. They walk carefully, listening to branches crack. They feel like real explorers.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 288
+        },
+        {
+          "w": "forest",
+          "s": 303,
+          "e": 869
+        },
+        {
+          "w": "air",
+          "s": 928,
+          "e": 1116
+        },
+        {
+          "w": "is",
+          "s": 1131,
+          "e": 1349
+        },
+        {
+          "w": "cool",
+          "s": 1364,
+          "e": 2032
+        },
+        {
+          "w": "and",
+          "s": 2047,
+          "e": 2206
+        },
+        {
+          "w": "smells",
+          "s": 2222,
+          "e": 2658
+        },
+        {
+          "w": "of",
+          "s": 2672,
+          "e": 2759
+        },
+        {
+          "w": "moss.",
+          "s": 2774,
+          "e": 3326
+        },
+        {
+          "w": "“First",
+          "s": 3756,
+          "e": 4177
+        },
+        {
+          "w": "stop:",
+          "s": 4192,
+          "e": 4671
+        },
+        {
+          "w": "the",
+          "s": 4962,
+          "e": 5078
+        },
+        {
+          "w": "old",
+          "s": 5122,
+          "e": 5427
+        },
+        {
+          "w": "Talking",
+          "s": 5442,
+          "e": 5907
+        },
+        {
+          "w": "Oak,”",
+          "s": 5922,
+          "e": 6212
+        },
+        {
+          "w": "Léa",
+          "s": 6343,
+          "e": 6633
+        },
+        {
+          "w": "reads.",
+          "s": 6648,
+          "e": 7258
+        },
+        {
+          "w": "They",
+          "s": 7680,
+          "e": 7927
+        },
+        {
+          "w": "walk",
+          "s": 7942,
+          "e": 8232
+        },
+        {
+          "w": "carefully,",
+          "s": 8247,
+          "e": 8944
+        },
+        {
+          "w": "listening",
+          "s": 9090,
+          "e": 9540
+        },
+        {
+          "w": "to",
+          "s": 9555,
+          "e": 9671
+        },
+        {
+          "w": "branches",
+          "s": 9686,
+          "e": 10252
+        },
+        {
+          "w": "crack.",
+          "s": 10268,
+          "e": 10805
+        },
+        {
+          "w": "They",
+          "s": 11227,
+          "e": 11517
+        },
+        {
+          "w": "feel",
+          "s": 11532,
+          "e": 11851
+        },
+        {
+          "w": "like",
+          "s": 11866,
+          "e": 12142
+        },
+        {
+          "w": "real",
+          "s": 12186,
+          "e": 12447
+        },
+        {
+          "w": "explorers.",
+          "s": 12462,
+          "e": 13348
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "forest_secret/en/audio/p04.mp3",
+      "durationMs": 12800,
+      "matchRatio": 1.0,
+      "text": "They arrive at an immense tree. Its trunk looks like a funny face. The wind murmurs in its leaves. It is the Talking Oak! A little blue bird flies off to show them the way.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "They",
+          "s": 100,
+          "e": 332
+        },
+        {
+          "w": "arrive",
+          "s": 347,
+          "e": 855
+        },
+        {
+          "w": "at",
+          "s": 884,
+          "e": 1014
+        },
+        {
+          "w": "an",
+          "s": 1030,
+          "e": 1102
+        },
+        {
+          "w": "immense",
+          "s": 1117,
+          "e": 1494
+        },
+        {
+          "w": "tree.",
+          "s": 1509,
+          "e": 1915
+        },
+        {
+          "w": "Its",
+          "s": 2346,
+          "e": 2607
+        },
+        {
+          "w": "trunk",
+          "s": 2622,
+          "e": 2956
+        },
+        {
+          "w": "looks",
+          "s": 2971,
+          "e": 3218
+        },
+        {
+          "w": "like",
+          "s": 3233,
+          "e": 3407
+        },
+        {
+          "w": "a",
+          "s": 3422,
+          "e": 3509
+        },
+        {
+          "w": "funny",
+          "s": 3523,
+          "e": 3842
+        },
+        {
+          "w": "face.",
+          "s": 3858,
+          "e": 4410
+        },
+        {
+          "w": "The",
+          "s": 4831,
+          "e": 5034
+        },
+        {
+          "w": "wind",
+          "s": 5050,
+          "e": 5384
+        },
+        {
+          "w": "murmurs",
+          "s": 5398,
+          "e": 5921
+        },
+        {
+          "w": "in",
+          "s": 5936,
+          "e": 6037
+        },
+        {
+          "w": "its",
+          "s": 6052,
+          "e": 6211
+        },
+        {
+          "w": "leaves.",
+          "s": 6227,
+          "e": 7011
+        },
+        {
+          "w": "It",
+          "s": 7433,
+          "e": 7636
+        },
+        {
+          "w": "is",
+          "s": 7651,
+          "e": 7767
+        },
+        {
+          "w": "the",
+          "s": 7782,
+          "e": 7898
+        },
+        {
+          "w": "Talking",
+          "s": 7913,
+          "e": 8363
+        },
+        {
+          "w": "Oak!",
+          "s": 8378,
+          "e": 8712
+        },
+        {
+          "w": "A",
+          "s": 9134,
+          "e": 9366
+        },
+        {
+          "w": "little",
+          "s": 9381,
+          "e": 9787
+        },
+        {
+          "w": "blue",
+          "s": 9802,
+          "e": 10078
+        },
+        {
+          "w": "bird",
+          "s": 10093,
+          "e": 10441
+        },
+        {
+          "w": "flies",
+          "s": 10456,
+          "e": 10848
+        },
+        {
+          "w": "off",
+          "s": 10863,
+          "e": 11168
+        },
+        {
+          "w": "to",
+          "s": 11183,
+          "e": 11284
+        },
+        {
+          "w": "show",
+          "s": 11300,
+          "e": 11576
+        },
+        {
+          "w": "them",
+          "s": 11590,
+          "e": 11778
+        },
+        {
+          "w": "the",
+          "s": 11794,
+          "e": 11895
+        },
+        {
+          "w": "way.",
+          "s": 11910,
+          "e": 12331
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "forest_secret/en/audio/p05.mp3",
+      "durationMs": 13479,
+      "matchRatio": 1.0,
+      "text": "They arrive near a river that sparkles in the sun. The water is so clear! To cross, they must jump on big flat stones. It is a bit hard, but all three help each other.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "They",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "arrive",
+          "s": 332,
+          "e": 738
+        },
+        {
+          "w": "near",
+          "s": 754,
+          "e": 942
+        },
+        {
+          "w": "a",
+          "s": 957,
+          "e": 1044
+        },
+        {
+          "w": "river",
+          "s": 1059,
+          "e": 1407
+        },
+        {
+          "w": "that",
+          "s": 1422,
+          "e": 1610
+        },
+        {
+          "w": "sparkles",
+          "s": 1626,
+          "e": 2251
+        },
+        {
+          "w": "in",
+          "s": 2265,
+          "e": 2337
+        },
+        {
+          "w": "the",
+          "s": 2352,
+          "e": 2439
+        },
+        {
+          "w": "sun.",
+          "s": 2454,
+          "e": 2948
+        },
+        {
+          "w": "The",
+          "s": 3378,
+          "e": 3581
+        },
+        {
+          "w": "water",
+          "s": 3596,
+          "e": 4032
+        },
+        {
+          "w": "is",
+          "s": 4047,
+          "e": 4235
+        },
+        {
+          "w": "so",
+          "s": 4250,
+          "e": 4671
+        },
+        {
+          "w": "clear!",
+          "s": 4686,
+          "e": 5252
+        },
+        {
+          "w": "To",
+          "s": 5675,
+          "e": 5907
+        },
+        {
+          "w": "cross,",
+          "s": 5922,
+          "e": 6547
+        },
+        {
+          "w": "they",
+          "s": 6866,
+          "e": 7011
+        },
+        {
+          "w": "must",
+          "s": 7026,
+          "e": 7374
+        },
+        {
+          "w": "jump",
+          "s": 7390,
+          "e": 7680
+        },
+        {
+          "w": "on",
+          "s": 7753,
+          "e": 7985
+        },
+        {
+          "w": "big",
+          "s": 8000,
+          "e": 8334
+        },
+        {
+          "w": "flat",
+          "s": 8349,
+          "e": 8726
+        },
+        {
+          "w": "stones.",
+          "s": 8741,
+          "e": 9409
+        },
+        {
+          "w": "It",
+          "s": 9831,
+          "e": 10019
+        },
+        {
+          "w": "is",
+          "s": 10035,
+          "e": 10136
+        },
+        {
+          "w": "a",
+          "s": 10151,
+          "e": 10238
+        },
+        {
+          "w": "bit",
+          "s": 10253,
+          "e": 10485
+        },
+        {
+          "w": "hard,",
+          "s": 10500,
+          "e": 11008
+        },
+        {
+          "w": "but",
+          "s": 11256,
+          "e": 11503
+        },
+        {
+          "w": "all",
+          "s": 11576,
+          "e": 11852
+        },
+        {
+          "w": "three",
+          "s": 11866,
+          "e": 12156
+        },
+        {
+          "w": "help",
+          "s": 12172,
+          "e": 12404
+        },
+        {
+          "w": "each",
+          "s": 12419,
+          "e": 12578
+        },
+        {
+          "w": "other.",
+          "s": 12593,
+          "e": 12999
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "forest_secret/en/audio/p06.mp3",
+      "durationMs": 15203,
+      "matchRatio": 1.0,
+      "text": "“Heave! We did it!” says Sarah. The light is a magnificent green. The flowers here are giant and bright. You would think you were in a magic world, hidden in the heart of wild nature.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "“Heave!",
+          "s": 100,
+          "e": 754
+        },
+        {
+          "w": "We",
+          "s": 1183,
+          "e": 1415
+        },
+        {
+          "w": "did",
+          "s": 1430,
+          "e": 1604
+        },
+        {
+          "w": "it!”",
+          "s": 1619,
+          "e": 1895
+        },
+        {
+          "w": "says",
+          "s": 2317,
+          "e": 2825
+        },
+        {
+          "w": "Sarah.",
+          "s": 2840,
+          "e": 3348
+        },
+        {
+          "w": "The",
+          "s": 3770,
+          "e": 3973
+        },
+        {
+          "w": "light",
+          "s": 3988,
+          "e": 4424
+        },
+        {
+          "w": "is",
+          "s": 4541,
+          "e": 4642
+        },
+        {
+          "w": "a",
+          "s": 4657,
+          "e": 4717
+        },
+        {
+          "w": "magnificent",
+          "s": 4730,
+          "e": 5674
+        },
+        {
+          "w": "green.",
+          "s": 5689,
+          "e": 6212
+        },
+        {
+          "w": "The",
+          "s": 6634,
+          "e": 6837
+        },
+        {
+          "w": "flowers",
+          "s": 6852,
+          "e": 7535
+        },
+        {
+          "w": "here",
+          "s": 7550,
+          "e": 7782
+        },
+        {
+          "w": "are",
+          "s": 7797,
+          "e": 7942
+        },
+        {
+          "w": "giant",
+          "s": 7956,
+          "e": 8537
+        },
+        {
+          "w": "and",
+          "s": 8654,
+          "e": 8813
+        },
+        {
+          "w": "bright.",
+          "s": 8829,
+          "e": 9308
+        },
+        {
+          "w": "You",
+          "s": 9730,
+          "e": 9948
+        },
+        {
+          "w": "would",
+          "s": 9962,
+          "e": 10107
+        },
+        {
+          "w": "think",
+          "s": 10122,
+          "e": 10354
+        },
+        {
+          "w": "you",
+          "s": 10369,
+          "e": 10514
+        },
+        {
+          "w": "were",
+          "s": 10529,
+          "e": 10659
+        },
+        {
+          "w": "in",
+          "s": 10675,
+          "e": 10791
+        },
+        {
+          "w": "a",
+          "s": 10805,
+          "e": 10865
+        },
+        {
+          "w": "magic",
+          "s": 10878,
+          "e": 11459
+        },
+        {
+          "w": "world,",
+          "s": 11474,
+          "e": 11953
+        },
+        {
+          "w": "hidden",
+          "s": 12390,
+          "e": 12680
+        },
+        {
+          "w": "in",
+          "s": 12695,
+          "e": 12782
+        },
+        {
+          "w": "the",
+          "s": 12797,
+          "e": 12884
+        },
+        {
+          "w": "heart",
+          "s": 12898,
+          "e": 13406
+        },
+        {
+          "w": "of",
+          "s": 13436,
+          "e": 13581
+        },
+        {
+          "w": "wild",
+          "s": 13596,
+          "e": 14104
+        },
+        {
+          "w": "nature.",
+          "s": 14119,
+          "e": 14729
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "forest_secret/en/audio/p07.mp3",
+      "durationMs": 13453,
+      "matchRatio": 1.0,
+      "text": "On the map there are red mushrooms in a circle. “The fairy circle!” Léa whispers. In the middle is a stone with a carved message. The mystery grows more and more exciting!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "On",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "the",
+          "s": 332,
+          "e": 404
+        },
+        {
+          "w": "map",
+          "s": 419,
+          "e": 753
+        },
+        {
+          "w": "there",
+          "s": 768,
+          "e": 927
+        },
+        {
+          "w": "are",
+          "s": 943,
+          "e": 1117
+        },
+        {
+          "w": "red",
+          "s": 1131,
+          "e": 1421
+        },
+        {
+          "w": "mushrooms",
+          "s": 1437,
+          "e": 2047
+        },
+        {
+          "w": "in",
+          "s": 2062,
+          "e": 2163
+        },
+        {
+          "w": "a",
+          "s": 2178,
+          "e": 2238
+        },
+        {
+          "w": "circle.",
+          "s": 2251,
+          "e": 2832
+        },
+        {
+          "w": "“The",
+          "s": 3262,
+          "e": 3480
+        },
+        {
+          "w": "fairy",
+          "s": 3494,
+          "e": 3915
+        },
+        {
+          "w": "circle!”",
+          "s": 3930,
+          "e": 4569
+        },
+        {
+          "w": "Léa",
+          "s": 4991,
+          "e": 5383
+        },
+        {
+          "w": "whispers.",
+          "s": 5398,
+          "e": 6197
+        },
+        {
+          "w": "In",
+          "s": 6619,
+          "e": 6837
+        },
+        {
+          "w": "the",
+          "s": 6852,
+          "e": 6924
+        },
+        {
+          "w": "middle",
+          "s": 6939,
+          "e": 7360
+        },
+        {
+          "w": "is",
+          "s": 7375,
+          "e": 7505
+        },
+        {
+          "w": "a",
+          "s": 7520,
+          "e": 7592
+        },
+        {
+          "w": "stone",
+          "s": 7608,
+          "e": 8160
+        },
+        {
+          "w": "with",
+          "s": 8175,
+          "e": 8334
+        },
+        {
+          "w": "a",
+          "s": 8349,
+          "e": 8421
+        },
+        {
+          "w": "carved",
+          "s": 8436,
+          "e": 8930
+        },
+        {
+          "w": "message.",
+          "s": 8945,
+          "e": 9628
+        },
+        {
+          "w": "The",
+          "s": 10050,
+          "e": 10224
+        },
+        {
+          "w": "mystery",
+          "s": 10238,
+          "e": 10819
+        },
+        {
+          "w": "grows",
+          "s": 10834,
+          "e": 11313
+        },
+        {
+          "w": "more",
+          "s": 11329,
+          "e": 11808
+        },
+        {
+          "w": "and",
+          "s": 11823,
+          "e": 11968
+        },
+        {
+          "w": "more",
+          "s": 11997,
+          "e": 12244
+        },
+        {
+          "w": "exciting!",
+          "s": 12259,
+          "e": 12985
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "forest_secret/en/audio/p08.mp3",
+      "durationMs": 15047,
+      "matchRatio": 1.0,
+      "text": "“The true treasure is not gold,” Thomas reads. The children do not understand yet. Suddenly a red squirrel grabs the map and runs away very fast! They race after him through the ferns.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "“The",
+          "s": 100,
+          "e": 274
+        },
+        {
+          "w": "true",
+          "s": 288,
+          "e": 593
+        },
+        {
+          "w": "treasure",
+          "s": 608,
+          "e": 1189
+        },
+        {
+          "w": "is",
+          "s": 1204,
+          "e": 1407
+        },
+        {
+          "w": "not",
+          "s": 1422,
+          "e": 1814
+        },
+        {
+          "w": "gold,”",
+          "s": 1829,
+          "e": 2294
+        },
+        {
+          "w": "Thomas",
+          "s": 2454,
+          "e": 2948
+        },
+        {
+          "w": "reads.",
+          "s": 2963,
+          "e": 3558
+        },
+        {
+          "w": "The",
+          "s": 3988,
+          "e": 4162
+        },
+        {
+          "w": "children",
+          "s": 4177,
+          "e": 4787
+        },
+        {
+          "w": "do",
+          "s": 4802,
+          "e": 4961
+        },
+        {
+          "w": "not",
+          "s": 4977,
+          "e": 5253
+        },
+        {
+          "w": "understand",
+          "s": 5268,
+          "e": 5907
+        },
+        {
+          "w": "yet.",
+          "s": 5922,
+          "e": 6227
+        },
+        {
+          "w": "Suddenly",
+          "s": 6648,
+          "e": 7287
+        },
+        {
+          "w": "a",
+          "s": 7302,
+          "e": 7389
+        },
+        {
+          "w": "red",
+          "s": 7404,
+          "e": 7738
+        },
+        {
+          "w": "squirrel",
+          "s": 7753,
+          "e": 8319
+        },
+        {
+          "w": "grabs",
+          "s": 8334,
+          "e": 8726
+        },
+        {
+          "w": "the",
+          "s": 8741,
+          "e": 8857
+        },
+        {
+          "w": "map",
+          "s": 8872,
+          "e": 9293
+        },
+        {
+          "w": "and",
+          "s": 9570,
+          "e": 9802
+        },
+        {
+          "w": "runs",
+          "s": 9831,
+          "e": 10165
+        },
+        {
+          "w": "away",
+          "s": 10180,
+          "e": 10499
+        },
+        {
+          "w": "very",
+          "s": 10515,
+          "e": 10907
+        },
+        {
+          "w": "fast!",
+          "s": 10922,
+          "e": 11590
+        },
+        {
+          "w": "They",
+          "s": 12012,
+          "e": 12317
+        },
+        {
+          "w": "race",
+          "s": 12331,
+          "e": 12708
+        },
+        {
+          "w": "after",
+          "s": 12811,
+          "e": 13159
+        },
+        {
+          "w": "him",
+          "s": 13175,
+          "e": 13451
+        },
+        {
+          "w": "through",
+          "s": 13465,
+          "e": 13697
+        },
+        {
+          "w": "the",
+          "s": 13712,
+          "e": 13842
+        },
+        {
+          "w": "ferns.",
+          "s": 13858,
+          "e": 14555
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "forest_secret/en/audio/p09.mp3",
+      "durationMs": 13479,
+      "matchRatio": 1.0,
+      "text": "The squirrel stops in front of an old wooden door, hidden by ivy. The door is open. The children go in… and discover a room filled with thousands of magnificent colourful books!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 288
+        },
+        {
+          "w": "squirrel",
+          "s": 303,
+          "e": 840
+        },
+        {
+          "w": "stops",
+          "s": 855,
+          "e": 1320
+        },
+        {
+          "w": "in",
+          "s": 1335,
+          "e": 1509
+        },
+        {
+          "w": "front",
+          "s": 1524,
+          "e": 1887
+        },
+        {
+          "w": "of",
+          "s": 1916,
+          "e": 1988
+        },
+        {
+          "w": "an",
+          "s": 2004,
+          "e": 2163
+        },
+        {
+          "w": "old",
+          "s": 2193,
+          "e": 2425
+        },
+        {
+          "w": "wooden",
+          "s": 2440,
+          "e": 2730
+        },
+        {
+          "w": "door,",
+          "s": 2745,
+          "e": 3166
+        },
+        {
+          "w": "hidden",
+          "s": 3573,
+          "e": 3849
+        },
+        {
+          "w": "by",
+          "s": 3864,
+          "e": 4023
+        },
+        {
+          "w": "ivy.",
+          "s": 4038,
+          "e": 4561
+        },
+        {
+          "w": "The",
+          "s": 4991,
+          "e": 5209
+        },
+        {
+          "w": "door",
+          "s": 5224,
+          "e": 5616
+        },
+        {
+          "w": "is",
+          "s": 5631,
+          "e": 5834
+        },
+        {
+          "w": "open.",
+          "s": 5849,
+          "e": 6415
+        },
+        {
+          "w": "The",
+          "s": 6837,
+          "e": 7011
+        },
+        {
+          "w": "children",
+          "s": 7026,
+          "e": 7462
+        },
+        {
+          "w": "go",
+          "s": 7477,
+          "e": 7695
+        },
+        {
+          "w": "in…",
+          "s": 7709,
+          "e": 7970
+        },
+        {
+          "w": "and",
+          "s": 8276,
+          "e": 8406
+        },
+        {
+          "w": "discover",
+          "s": 8422,
+          "e": 9003
+        },
+        {
+          "w": "a",
+          "s": 9018,
+          "e": 9090
+        },
+        {
+          "w": "room",
+          "s": 9105,
+          "e": 9526
+        },
+        {
+          "w": "filled",
+          "s": 9541,
+          "e": 9889
+        },
+        {
+          "w": "with",
+          "s": 9904,
+          "e": 10063
+        },
+        {
+          "w": "thousands",
+          "s": 10079,
+          "e": 10762
+        },
+        {
+          "w": "of",
+          "s": 10776,
+          "e": 10935
+        },
+        {
+          "w": "magnificent",
+          "s": 10951,
+          "e": 11866
+        },
+        {
+          "w": "colourful",
+          "s": 11881,
+          "e": 12404
+        },
+        {
+          "w": "books!",
+          "s": 12419,
+          "e": 13014
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "forest_secret/en/audio/p10.mp3",
+      "durationMs": 13871,
+      "matchRatio": 1.0,
+      "text": "It is the Secret Library of the Forest! “It’s wonderful!” Sarah exclaims. You can travel everywhere just by opening a book. The shelves almost touch the carved wooden ceiling.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "It",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "is",
+          "s": 347,
+          "e": 506
+        },
+        {
+          "w": "the",
+          "s": 521,
+          "e": 651
+        },
+        {
+          "w": "Secret",
+          "s": 666,
+          "e": 1247
+        },
+        {
+          "w": "Library",
+          "s": 1262,
+          "e": 1945
+        },
+        {
+          "w": "of",
+          "s": 1960,
+          "e": 2032
+        },
+        {
+          "w": "the",
+          "s": 2047,
+          "e": 2148
+        },
+        {
+          "w": "Forest!",
+          "s": 2163,
+          "e": 2889
+        },
+        {
+          "w": "“It’s",
+          "s": 3320,
+          "e": 3567
+        },
+        {
+          "w": "wonderful!”",
+          "s": 3581,
+          "e": 4409
+        },
+        {
+          "w": "Sarah",
+          "s": 4831,
+          "e": 5339
+        },
+        {
+          "w": "exclaims.",
+          "s": 5355,
+          "e": 6299
+        },
+        {
+          "w": "You",
+          "s": 6721,
+          "e": 6953
+        },
+        {
+          "w": "can",
+          "s": 6968,
+          "e": 7098
+        },
+        {
+          "w": "travel",
+          "s": 7113,
+          "e": 7621
+        },
+        {
+          "w": "everywhere",
+          "s": 7637,
+          "e": 8276
+        },
+        {
+          "w": "just",
+          "s": 8291,
+          "e": 8610
+        },
+        {
+          "w": "by",
+          "s": 8625,
+          "e": 8784
+        },
+        {
+          "w": "opening",
+          "s": 8800,
+          "e": 9192
+        },
+        {
+          "w": "a",
+          "s": 9206,
+          "e": 9266
+        },
+        {
+          "w": "book.",
+          "s": 9279,
+          "e": 9715
+        },
+        {
+          "w": "The",
+          "s": 10137,
+          "e": 10325
+        },
+        {
+          "w": "shelves",
+          "s": 10340,
+          "e": 10863
+        },
+        {
+          "w": "almost",
+          "s": 10893,
+          "e": 11343
+        },
+        {
+          "w": "touch",
+          "s": 11358,
+          "e": 11706
+        },
+        {
+          "w": "the",
+          "s": 11721,
+          "e": 11866
+        },
+        {
+          "w": "carved",
+          "s": 11881,
+          "e": 12404
+        },
+        {
+          "w": "wooden",
+          "s": 12419,
+          "e": 12724
+        },
+        {
+          "w": "ceiling.",
+          "s": 12738,
+          "e": 13392
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "forest_secret/en/audio/p11.mp3",
+      "durationMs": 13740,
+      "matchRatio": 1.0,
+      "text": "They settle comfortably to read magic stories. They finally understand: knowledge is the most precious treasure. Reading is like having a key to open all the doors of the world.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "They",
+          "s": 100,
+          "e": 332
+        },
+        {
+          "w": "settle",
+          "s": 347,
+          "e": 768
+        },
+        {
+          "w": "comfortably",
+          "s": 783,
+          "e": 1466
+        },
+        {
+          "w": "to",
+          "s": 1480,
+          "e": 1683
+        },
+        {
+          "w": "read",
+          "s": 1713,
+          "e": 2047
+        },
+        {
+          "w": "magic",
+          "s": 2062,
+          "e": 2527
+        },
+        {
+          "w": "stories.",
+          "s": 2541,
+          "e": 3325
+        },
+        {
+          "w": "They",
+          "s": 3756,
+          "e": 4017
+        },
+        {
+          "w": "finally",
+          "s": 4032,
+          "e": 4671
+        },
+        {
+          "w": "understand:",
+          "s": 4686,
+          "e": 5499
+        },
+        {
+          "w": "knowledge",
+          "s": 5994,
+          "e": 6677
+        },
+        {
+          "w": "is",
+          "s": 6808,
+          "e": 6953
+        },
+        {
+          "w": "the",
+          "s": 6968,
+          "e": 7084
+        },
+        {
+          "w": "most",
+          "s": 7099,
+          "e": 7564
+        },
+        {
+          "w": "precious",
+          "s": 7579,
+          "e": 8320
+        },
+        {
+          "w": "treasure.",
+          "s": 8334,
+          "e": 8973
+        },
+        {
+          "w": "Reading",
+          "s": 9395,
+          "e": 9874
+        },
+        {
+          "w": "is",
+          "s": 9890,
+          "e": 10064
+        },
+        {
+          "w": "like",
+          "s": 10079,
+          "e": 10282
+        },
+        {
+          "w": "having",
+          "s": 10297,
+          "e": 10602
+        },
+        {
+          "w": "a",
+          "s": 10616,
+          "e": 10676
+        },
+        {
+          "w": "key",
+          "s": 10689,
+          "e": 11008
+        },
+        {
+          "w": "to",
+          "s": 11023,
+          "e": 11168
+        },
+        {
+          "w": "open",
+          "s": 11183,
+          "e": 11677
+        },
+        {
+          "w": "all",
+          "s": 11750,
+          "e": 11938
+        },
+        {
+          "w": "the",
+          "s": 11954,
+          "e": 12113
+        },
+        {
+          "w": "doors",
+          "s": 12128,
+          "e": 12462
+        },
+        {
+          "w": "of",
+          "s": 12477,
+          "e": 12564
+        },
+        {
+          "w": "the",
+          "s": 12579,
+          "e": 12695
+        },
+        {
+          "w": "world.",
+          "s": 12709,
+          "e": 13275
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "forest_secret/en/audio/p12.mp3",
+      "durationMs": 13322,
+      "matchRatio": 1.0,
+      "text": "The sky turns pink. It is time to go home. Thomas, Sarah and Léa have heads full of images. They will come back very soon to read new adventures in their secret hideaway.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 288
+        },
+        {
+          "w": "sky",
+          "s": 303,
+          "e": 680
+        },
+        {
+          "w": "turns",
+          "s": 695,
+          "e": 1203
+        },
+        {
+          "w": "pink.",
+          "s": 1219,
+          "e": 1771
+        },
+        {
+          "w": "It",
+          "s": 2201,
+          "e": 2389
+        },
+        {
+          "w": "is",
+          "s": 2404,
+          "e": 2549
+        },
+        {
+          "w": "time",
+          "s": 2564,
+          "e": 2869
+        },
+        {
+          "w": "to",
+          "s": 2884,
+          "e": 2971
+        },
+        {
+          "w": "go",
+          "s": 2986,
+          "e": 3174
+        },
+        {
+          "w": "home.",
+          "s": 3189,
+          "e": 3697
+        },
+        {
+          "w": "Thomas,",
+          "s": 4119,
+          "e": 4874
+        },
+        {
+          "w": "Sarah",
+          "s": 4948,
+          "e": 5485
+        },
+        {
+          "w": "and",
+          "s": 5500,
+          "e": 5703
+        },
+        {
+          "w": "Léa",
+          "s": 5718,
+          "e": 6037
+        },
+        {
+          "w": "have",
+          "s": 6052,
+          "e": 6284
+        },
+        {
+          "w": "heads",
+          "s": 6300,
+          "e": 6706
+        },
+        {
+          "w": "full",
+          "s": 6721,
+          "e": 6982
+        },
+        {
+          "w": "of",
+          "s": 6997,
+          "e": 7098
+        },
+        {
+          "w": "images.",
+          "s": 7113,
+          "e": 7825
+        },
+        {
+          "w": "They",
+          "s": 8247,
+          "e": 8465
+        },
+        {
+          "w": "will",
+          "s": 8480,
+          "e": 8639
+        },
+        {
+          "w": "come",
+          "s": 8654,
+          "e": 8901
+        },
+        {
+          "w": "back",
+          "s": 8916,
+          "e": 9264
+        },
+        {
+          "w": "very",
+          "s": 9294,
+          "e": 9628
+        },
+        {
+          "w": "soon",
+          "s": 9643,
+          "e": 9977
+        },
+        {
+          "w": "to",
+          "s": 9991,
+          "e": 10165
+        },
+        {
+          "w": "read",
+          "s": 10180,
+          "e": 10412
+        },
+        {
+          "w": "new",
+          "s": 10427,
+          "e": 10601
+        },
+        {
+          "w": "adventures",
+          "s": 10616,
+          "e": 11299
+        },
+        {
+          "w": "in",
+          "s": 11314,
+          "e": 11459
+        },
+        {
+          "w": "their",
+          "s": 11474,
+          "e": 11648
+        },
+        {
+          "w": "secret",
+          "s": 11663,
+          "e": 12157
+        },
+        {
+          "w": "hideaway.",
+          "s": 12172,
+          "e": 12840
+        }
+      ]
+    }
+  ]
+}

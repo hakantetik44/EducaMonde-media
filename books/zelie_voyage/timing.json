@@ -1,0 +1,2408 @@
+{
+  "bookId": "gs_zelie_voyage",
+  "language": "fr",
+  "title": "Le Tour du Monde de Zélie",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "zelie_voyage/audio/p01.mp3",
+      "durationMs": 12878,
+      "matchRatio": 0.946,
+      "precision": 0.921,
+      "missing": [
+        "froutt",
+        "demande"
+      ],
+      "extra": [
+        "l",
+        "froute",
+        "hui"
+      ],
+      "transcript": "Zélie est une petite filleFBE très curieuse. Dans son grenier, elle a trouvé une boussole magique. Dès qu'elle l'a fait tourner, froute, elle s'envole vers un nouveau pays. « Où allons-nous aujourd'hui ? » demandait-elle.",
+      "words": [
+        {
+          "w": "Zélie",
+          "s": 0,
+          "e": 360
+        },
+        {
+          "w": "est",
+          "s": 360,
+          "e": 520
+        },
+        {
+          "w": "une",
+          "s": 520,
+          "e": 680
+        },
+        {
+          "w": "petite",
+          "s": 680,
+          "e": 960
+        },
+        {
+          "w": "fille",
+          "s": 960,
+          "e": 1480
+        },
+        {
+          "w": "très",
+          "s": 1480,
+          "e": 1580
+        },
+        {
+          "w": "curieuse.",
+          "s": 1580,
+          "e": 2200
+        },
+        {
+          "w": "Dans",
+          "s": 2360,
+          "e": 2720
+        },
+        {
+          "w": "son",
+          "s": 2720,
+          "e": 3020
+        },
+        {
+          "w": "grenier,",
+          "s": 3020,
+          "e": 3440
+        },
+        {
+          "w": "elle",
+          "s": 3620,
+          "e": 3680
+        },
+        {
+          "w": "a",
+          "s": 3680,
+          "e": 3800
+        },
+        {
+          "w": "trouvé",
+          "s": 3800,
+          "e": 4060
+        },
+        {
+          "w": "une",
+          "s": 4060,
+          "e": 4360
+        },
+        {
+          "w": "boussole",
+          "s": 4360,
+          "e": 4800
+        },
+        {
+          "w": "magique.",
+          "s": 4800,
+          "e": 5380
+        },
+        {
+          "w": "Dès",
+          "s": 5600,
+          "e": 6020
+        },
+        {
+          "w": "qu'elle",
+          "s": 6020,
+          "e": 6180
+        },
+        {
+          "w": "la",
+          "s": 6260,
+          "e": 6320
+        },
+        {
+          "w": "fait",
+          "s": 6300,
+          "e": 6460
+        },
+        {
+          "w": "tourner,",
+          "s": 6460,
+          "e": 6880
+        },
+        {
+          "w": "«",
+          "s": 6880,
+          "e": 7180
+        },
+        {
+          "w": "Froutt",
+          "s": 7180,
+          "e": 7480
+        },
+        {
+          "w": "!",
+          "s": 7480,
+          "e": 7780
+        },
+        {
+          "w": "»,",
+          "s": 7780,
+          "e": 8080
+        },
+        {
+          "w": "elle",
+          "s": 8080,
+          "e": 8200
+        },
+        {
+          "w": "s'envole",
+          "s": 8200,
+          "e": 8620
+        },
+        {
+          "w": "vers",
+          "s": 8620,
+          "e": 8740
+        },
+        {
+          "w": "un",
+          "s": 8740,
+          "e": 8900
+        },
+        {
+          "w": "nouveau",
+          "s": 8900,
+          "e": 9120
+        },
+        {
+          "w": "pays.",
+          "s": 9120,
+          "e": 9460
+        },
+        {
+          "w": "«",
+          "s": 9460,
+          "e": 10080
+        },
+        {
+          "w": "Où",
+          "s": 10080,
+          "e": 10160
+        },
+        {
+          "w": "allons-nous",
+          "s": 10160,
+          "e": 10540
+        },
+        {
+          "w": "aujourd'hui",
+          "s": 10540,
+          "e": 10760
+        },
+        {
+          "w": "?",
+          "s": 10760,
+          "e": 11190
+        },
+        {
+          "w": "»",
+          "s": 11190,
+          "e": 11620
+        },
+        {
+          "w": "demande-t-elle.",
+          "s": 11620,
+          "e": 12540
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "zelie_voyage/audio/p02.mp3",
+      "durationMs": 12565,
+      "matchRatio": 0.842,
+      "precision": 0.97,
+      "missing": [
+        "premier",
+        "arret",
+        "gens",
+        "qui",
+        "disent",
+        "lumiere"
+      ],
+      "extra": [
+        "oeil"
+      ],
+      "transcript": "Paris, en France, Zélie voit la tour Eiffel qui touche presque les nuages. On entend des bonjours en marchant. C'est la ville de l'oeil et des délicieux croissants. Zélie respire fort.",
+      "words": [
+        {
+          "w": "Premier",
+          "s": 0,
+          "e": 0
+        },
+        {
+          "w": "arrêt",
+          "s": 0,
+          "e": 50
+        },
+        {
+          "w": ":",
+          "s": 0,
+          "e": 50
+        },
+        {
+          "w": "Paris,",
+          "s": 0,
+          "e": 1080
+        },
+        {
+          "w": "en",
+          "s": 1260,
+          "e": 1320
+        },
+        {
+          "w": "FRANCE",
+          "s": 1260,
+          "e": 1600
+        },
+        {
+          "w": "!",
+          "s": 1600,
+          "e": 1880
+        },
+        {
+          "w": "Zélie",
+          "s": 1880,
+          "e": 2140
+        },
+        {
+          "w": "voit",
+          "s": 2140,
+          "e": 2300
+        },
+        {
+          "w": "la",
+          "s": 2300,
+          "e": 2440
+        },
+        {
+          "w": "Tour",
+          "s": 2440,
+          "e": 2540
+        },
+        {
+          "w": "Eiffel",
+          "s": 2540,
+          "e": 2840
+        },
+        {
+          "w": "qui",
+          "s": 2840,
+          "e": 2960
+        },
+        {
+          "w": "touche",
+          "s": 2960,
+          "e": 3200
+        },
+        {
+          "w": "presque",
+          "s": 3200,
+          "e": 3480
+        },
+        {
+          "w": "les",
+          "s": 3480,
+          "e": 3640
+        },
+        {
+          "w": "nuages.",
+          "s": 3640,
+          "e": 4020
+        },
+        {
+          "w": "On",
+          "s": 4260,
+          "e": 4620
+        },
+        {
+          "w": "entend",
+          "s": 4620,
+          "e": 4940
+        },
+        {
+          "w": "des",
+          "s": 4940,
+          "e": 5120
+        },
+        {
+          "w": "gens",
+          "s": 5120,
+          "e": 5180
+        },
+        {
+          "w": "qui",
+          "s": 5180,
+          "e": 5240
+        },
+        {
+          "w": "disent",
+          "s": 5240,
+          "e": 5300
+        },
+        {
+          "w": "«",
+          "s": 5300,
+          "e": 5360
+        },
+        {
+          "w": "Bonjour",
+          "s": 5300,
+          "e": 6180
+        },
+        {
+          "w": "!",
+          "s": 6180,
+          "e": 6240
+        },
+        {
+          "w": "»",
+          "s": 6240,
+          "e": 6300
+        },
+        {
+          "w": "en",
+          "s": 6240,
+          "e": 6620
+        },
+        {
+          "w": "marchant.",
+          "s": 6620,
+          "e": 7100
+        },
+        {
+          "w": "C'est",
+          "s": 7360,
+          "e": 7780
+        },
+        {
+          "w": "la",
+          "s": 7780,
+          "e": 7880
+        },
+        {
+          "w": "ville",
+          "s": 7880,
+          "e": 8180
+        },
+        {
+          "w": "de",
+          "s": 8180,
+          "e": 8340
+        },
+        {
+          "w": "la",
+          "s": 8340,
+          "e": 8420
+        },
+        {
+          "w": "lumière",
+          "s": 8420,
+          "e": 8820
+        },
+        {
+          "w": "et",
+          "s": 8820,
+          "e": 9180
+        },
+        {
+          "w": "des",
+          "s": 9180,
+          "e": 9620
+        },
+        {
+          "w": "délicieux",
+          "s": 9620,
+          "e": 10160
+        },
+        {
+          "w": "croissants.",
+          "s": 10160,
+          "e": 10700
+        },
+        {
+          "w": "Zélie",
+          "s": 10840,
+          "e": 11300
+        },
+        {
+          "w": "respire",
+          "s": 11300,
+          "e": 11860
+        },
+        {
+          "w": "fort.",
+          "s": 11860,
+          "e": 12260
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "zelie_voyage/audio/p03.mp3",
+      "durationMs": 15125,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "La boussole tourne. Nous voici au Japon. Zélie admire les cerisiers en fleurs tout roses. Les enfants portent des kimonos colorés et disent konnichiwa. C'est un pays où la tradition et le futur se rencontrent.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "boussole",
+          "s": 120,
+          "e": 520
+        },
+        {
+          "w": "tourne…",
+          "s": 520,
+          "e": 1100
+        },
+        {
+          "w": "Nous",
+          "s": 1120,
+          "e": 1660
+        },
+        {
+          "w": "voici",
+          "s": 1660,
+          "e": 2040
+        },
+        {
+          "w": "au",
+          "s": 2040,
+          "e": 2180
+        },
+        {
+          "w": "JAPON",
+          "s": 2180,
+          "e": 2580
+        },
+        {
+          "w": "!",
+          "s": 2580,
+          "e": 2800
+        },
+        {
+          "w": "Zélie",
+          "s": 2800,
+          "e": 3300
+        },
+        {
+          "w": "admire",
+          "s": 3300,
+          "e": 3760
+        },
+        {
+          "w": "les",
+          "s": 3760,
+          "e": 4080
+        },
+        {
+          "w": "cerisiers",
+          "s": 4080,
+          "e": 4600
+        },
+        {
+          "w": "en",
+          "s": 4600,
+          "e": 4720
+        },
+        {
+          "w": "fleurs",
+          "s": 4720,
+          "e": 5120
+        },
+        {
+          "w": "tout",
+          "s": 5120,
+          "e": 5240
+        },
+        {
+          "w": "roses.",
+          "s": 5240,
+          "e": 5620
+        },
+        {
+          "w": "Les",
+          "s": 5860,
+          "e": 6260
+        },
+        {
+          "w": "enfants",
+          "s": 6260,
+          "e": 6640
+        },
+        {
+          "w": "portent",
+          "s": 6640,
+          "e": 7280
+        },
+        {
+          "w": "des",
+          "s": 7280,
+          "e": 7400
+        },
+        {
+          "w": "kimonos",
+          "s": 7400,
+          "e": 7920
+        },
+        {
+          "w": "colorés",
+          "s": 7920,
+          "e": 8500
+        },
+        {
+          "w": "et",
+          "s": 8500,
+          "e": 8900
+        },
+        {
+          "w": "disent",
+          "s": 8900,
+          "e": 9220
+        },
+        {
+          "w": "«",
+          "s": 9220,
+          "e": 9280
+        },
+        {
+          "w": "Konnichiwa",
+          "s": 9220,
+          "e": 9780
+        },
+        {
+          "w": "».",
+          "s": 9780,
+          "e": 9960
+        },
+        {
+          "w": "C'est",
+          "s": 9960,
+          "e": 10640
+        },
+        {
+          "w": "un",
+          "s": 10640,
+          "e": 10780
+        },
+        {
+          "w": "pays",
+          "s": 10780,
+          "e": 11240
+        },
+        {
+          "w": "où",
+          "s": 11240,
+          "e": 11700
+        },
+        {
+          "w": "la",
+          "s": 11700,
+          "e": 12220
+        },
+        {
+          "w": "tradition",
+          "s": 12220,
+          "e": 12840
+        },
+        {
+          "w": "et",
+          "s": 12840,
+          "e": 13320
+        },
+        {
+          "w": "le",
+          "s": 13320,
+          "e": 13440
+        },
+        {
+          "w": "futur",
+          "s": 13440,
+          "e": 13820
+        },
+        {
+          "w": "se",
+          "s": 13820,
+          "e": 14160
+        },
+        {
+          "w": "rencontrent.",
+          "s": 14160,
+          "e": 14880
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "zelie_voyage/audio/p04.mp3",
+      "durationMs": 15125,
+      "matchRatio": 0.912,
+      "precision": 0.969,
+      "missing": [
+        "au",
+        "kenya",
+        "jambo"
+      ],
+      "extra": [
+        "jumbo"
+      ],
+      "transcript": "Zélie arrive maintenant, en Afrique. La savane est immense et dorée. Elle aperçoit des éléphants et des girafes. Les guerriers Massaï l'accueillent en disant « Jumbo, la nature est vraiment puissante ici. »",
+      "words": [
+        {
+          "w": "Zélie",
+          "s": 0,
+          "e": 400
+        },
+        {
+          "w": "arrive",
+          "s": 400,
+          "e": 900
+        },
+        {
+          "w": "maintenant",
+          "s": 900,
+          "e": 1180
+        },
+        {
+          "w": "au",
+          "s": 1180,
+          "e": 1570
+        },
+        {
+          "w": "KENYA,",
+          "s": 1570,
+          "e": 1960
+        },
+        {
+          "w": "en",
+          "s": 1960,
+          "e": 2360
+        },
+        {
+          "w": "Afrique.",
+          "s": 2360,
+          "e": 2840
+        },
+        {
+          "w": "La",
+          "s": 3060,
+          "e": 3380
+        },
+        {
+          "w": "savane",
+          "s": 3380,
+          "e": 3780
+        },
+        {
+          "w": "est",
+          "s": 3780,
+          "e": 3960
+        },
+        {
+          "w": "immense",
+          "s": 3960,
+          "e": 4420
+        },
+        {
+          "w": "et",
+          "s": 4420,
+          "e": 4620
+        },
+        {
+          "w": "dorée.",
+          "s": 4620,
+          "e": 4960
+        },
+        {
+          "w": "Elle",
+          "s": 5260,
+          "e": 5660
+        },
+        {
+          "w": "aperçoit",
+          "s": 5660,
+          "e": 6500
+        },
+        {
+          "w": "des",
+          "s": 6500,
+          "e": 6700
+        },
+        {
+          "w": "éléphants",
+          "s": 6700,
+          "e": 7120
+        },
+        {
+          "w": "et",
+          "s": 7120,
+          "e": 7440
+        },
+        {
+          "w": "des",
+          "s": 7440,
+          "e": 7660
+        },
+        {
+          "w": "girafes.",
+          "s": 7660,
+          "e": 8240
+        },
+        {
+          "w": "Les",
+          "s": 8360,
+          "e": 8800
+        },
+        {
+          "w": "guerriers",
+          "s": 8800,
+          "e": 9140
+        },
+        {
+          "w": "Massaï",
+          "s": 9140,
+          "e": 9600
+        },
+        {
+          "w": "l'accueillent",
+          "s": 9600,
+          "e": 10260
+        },
+        {
+          "w": "en",
+          "s": 10260,
+          "e": 10340
+        },
+        {
+          "w": "disant",
+          "s": 10340,
+          "e": 10700
+        },
+        {
+          "w": "«",
+          "s": 10700,
+          "e": 11120
+        },
+        {
+          "w": "Jambo",
+          "s": 11120,
+          "e": 11540
+        },
+        {
+          "w": "!",
+          "s": 11540,
+          "e": 11960
+        },
+        {
+          "w": "».",
+          "s": 11960,
+          "e": 12380
+        },
+        {
+          "w": "La",
+          "s": 12380,
+          "e": 12600
+        },
+        {
+          "w": "nature",
+          "s": 12600,
+          "e": 13100
+        },
+        {
+          "w": "est",
+          "s": 13100,
+          "e": 13660
+        },
+        {
+          "w": "vraiment",
+          "s": 13660,
+          "e": 14000
+        },
+        {
+          "w": "puissante",
+          "s": 14000,
+          "e": 14520
+        },
+        {
+          "w": "ici.",
+          "s": 14520,
+          "e": 14800
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "zelie_voyage/audio/p05.mp3",
+      "durationMs": 13192,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "« La boussole l'emmène en Chine ! » Zélie marche sur la grande muraille, un dragon de pierre qui traverse les montagnes. Dans le ciel, un cerf-volant rouge danse avec le vent. « Ni hao ! » disent les promeneurs.",
+      "words": [
+        {
+          "w": "La",
+          "s": 100,
+          "e": 300
+        },
+        {
+          "w": "boussole",
+          "s": 300,
+          "e": 1140
+        },
+        {
+          "w": "l'emmène",
+          "s": 1140,
+          "e": 1980
+        },
+        {
+          "w": "en",
+          "s": 1980,
+          "e": 2460
+        },
+        {
+          "w": "CHINE",
+          "s": 2460,
+          "e": 3120
+        },
+        {
+          "w": "!",
+          "s": 3120,
+          "e": 3600
+        },
+        {
+          "w": "Zélie",
+          "s": 3600,
+          "e": 3960
+        },
+        {
+          "w": "marche",
+          "s": 3960,
+          "e": 4200
+        },
+        {
+          "w": "sur",
+          "s": 4200,
+          "e": 4420
+        },
+        {
+          "w": "la",
+          "s": 4420,
+          "e": 4540
+        },
+        {
+          "w": "Grande",
+          "s": 4540,
+          "e": 4780
+        },
+        {
+          "w": "Muraille,",
+          "s": 4780,
+          "e": 5300
+        },
+        {
+          "w": "un",
+          "s": 5400,
+          "e": 5520
+        },
+        {
+          "w": "dragon",
+          "s": 5520,
+          "e": 5800
+        },
+        {
+          "w": "de",
+          "s": 5800,
+          "e": 5960
+        },
+        {
+          "w": "pierre",
+          "s": 5960,
+          "e": 6340
+        },
+        {
+          "w": "qui",
+          "s": 6340,
+          "e": 6460
+        },
+        {
+          "w": "traverse",
+          "s": 6460,
+          "e": 6820
+        },
+        {
+          "w": "les",
+          "s": 6820,
+          "e": 6980
+        },
+        {
+          "w": "montagnes.",
+          "s": 6980,
+          "e": 7460
+        },
+        {
+          "w": "Dans",
+          "s": 7740,
+          "e": 8020
+        },
+        {
+          "w": "le",
+          "s": 8020,
+          "e": 8180
+        },
+        {
+          "w": "ciel,",
+          "s": 8180,
+          "e": 8520
+        },
+        {
+          "w": "un",
+          "s": 8920,
+          "e": 9360
+        },
+        {
+          "w": "cerf-volant",
+          "s": 9360,
+          "e": 9800
+        },
+        {
+          "w": "rouge",
+          "s": 9800,
+          "e": 10040
+        },
+        {
+          "w": "danse",
+          "s": 10040,
+          "e": 10400
+        },
+        {
+          "w": "avec",
+          "s": 10400,
+          "e": 10580
+        },
+        {
+          "w": "le",
+          "s": 10580,
+          "e": 10720
+        },
+        {
+          "w": "vent.",
+          "s": 10720,
+          "e": 10900
+        },
+        {
+          "w": "«",
+          "s": 10900,
+          "e": 11640
+        },
+        {
+          "w": "Ni",
+          "s": 11640,
+          "e": 11720
+        },
+        {
+          "w": "hao",
+          "s": 11720,
+          "e": 12160
+        },
+        {
+          "w": "!",
+          "s": 12160,
+          "e": 12220
+        },
+        {
+          "w": "»",
+          "s": 12220,
+          "e": 12280
+        },
+        {
+          "w": "disent",
+          "s": 12220,
+          "e": 12320
+        },
+        {
+          "w": "les",
+          "s": 12320,
+          "e": 12480
+        },
+        {
+          "w": "promeneurs.",
+          "s": 12480,
+          "e": 12980
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "zelie_voyage/audio/p06.mp3",
+      "durationMs": 15752,
+      "matchRatio": 0.914,
+      "precision": 0.865,
+      "missing": [
+        "bresil",
+        "volent",
+        "sous"
+      ],
+      "extra": [
+        "bressil",
+        "volant",
+        "et",
+        "c",
+        "est"
+      ],
+      "transcript": "Changement de décor, direction le Bressil, Zélie se retrouve au cœur de la forêt amazonienne. Tout est vert et plein de vie, des perroquets multicolores volant partout. On dit « Bom dia » et c'est la pluie tropicale.",
+      "words": [
+        {
+          "w": "Changement",
+          "s": 0,
+          "e": 760
+        },
+        {
+          "w": "de",
+          "s": 760,
+          "e": 980
+        },
+        {
+          "w": "décor",
+          "s": 980,
+          "e": 1900
+        },
+        {
+          "w": "!",
+          "s": 1900,
+          "e": 2200
+        },
+        {
+          "w": "Direction",
+          "s": 2200,
+          "e": 2940
+        },
+        {
+          "w": "le",
+          "s": 2940,
+          "e": 3380
+        },
+        {
+          "w": "BRÉSIL.",
+          "s": 3380,
+          "e": 4300
+        },
+        {
+          "w": "Zélie",
+          "s": 4300,
+          "e": 4740
+        },
+        {
+          "w": "se",
+          "s": 4740,
+          "e": 4980
+        },
+        {
+          "w": "retrouve",
+          "s": 4980,
+          "e": 5360
+        },
+        {
+          "w": "au",
+          "s": 5360,
+          "e": 5600
+        },
+        {
+          "w": "cœur",
+          "s": 5600,
+          "e": 5820
+        },
+        {
+          "w": "de",
+          "s": 5820,
+          "e": 5980
+        },
+        {
+          "w": "la",
+          "s": 5980,
+          "e": 6140
+        },
+        {
+          "w": "forêt",
+          "s": 6140,
+          "e": 6560
+        },
+        {
+          "w": "amazonienne.",
+          "s": 6560,
+          "e": 7280
+        },
+        {
+          "w": "Tout",
+          "s": 7520,
+          "e": 7980
+        },
+        {
+          "w": "est",
+          "s": 7980,
+          "e": 8200
+        },
+        {
+          "w": "vert",
+          "s": 8200,
+          "e": 8420
+        },
+        {
+          "w": "et",
+          "s": 8420,
+          "e": 8640
+        },
+        {
+          "w": "plein",
+          "s": 8640,
+          "e": 8920
+        },
+        {
+          "w": "de",
+          "s": 8920,
+          "e": 9100
+        },
+        {
+          "w": "vie.",
+          "s": 9100,
+          "e": 9320
+        },
+        {
+          "w": "Des",
+          "s": 9660,
+          "e": 10000
+        },
+        {
+          "w": "perroquets",
+          "s": 10000,
+          "e": 10460
+        },
+        {
+          "w": "multicolores",
+          "s": 10460,
+          "e": 11180
+        },
+        {
+          "w": "volent",
+          "s": 11180,
+          "e": 11520
+        },
+        {
+          "w": "partout.",
+          "s": 11520,
+          "e": 11980
+        },
+        {
+          "w": "On",
+          "s": 12260,
+          "e": 12600
+        },
+        {
+          "w": "dit",
+          "s": 12600,
+          "e": 12800
+        },
+        {
+          "w": "«",
+          "s": 12800,
+          "e": 12960
+        },
+        {
+          "w": "Bom",
+          "s": 12960,
+          "e": 13100
+        },
+        {
+          "w": "dia",
+          "s": 13100,
+          "e": 13400
+        },
+        {
+          "w": "!",
+          "s": 13400,
+          "e": 13760
+        },
+        {
+          "w": "»",
+          "s": 13760,
+          "e": 14120
+        },
+        {
+          "w": "sous",
+          "s": 14120,
+          "e": 14480
+        },
+        {
+          "w": "la",
+          "s": 14480,
+          "e": 14560
+        },
+        {
+          "w": "pluie",
+          "s": 14560,
+          "e": 14840
+        },
+        {
+          "w": "tropicale.",
+          "s": 14840,
+          "e": 15340
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "zelie_voyage/audio/p07.mp3",
+      "durationMs": 12408,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "La boussole s'emballe vers l'Indé. Zélie voit le magnifique Taj Mahal qui brille comme une perle. Elle sent l'odeur des épices et entend de la musique entraînante. Les gens se saluent en disant Namasté.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "boussole",
+          "s": 160,
+          "e": 660
+        },
+        {
+          "w": "s'emballe",
+          "s": 660,
+          "e": 1460
+        },
+        {
+          "w": "vers",
+          "s": 1460,
+          "e": 1620
+        },
+        {
+          "w": "l'INDE.",
+          "s": 1620,
+          "e": 2060
+        },
+        {
+          "w": "Zélie",
+          "s": 2380,
+          "e": 2740
+        },
+        {
+          "w": "voit",
+          "s": 2740,
+          "e": 2960
+        },
+        {
+          "w": "le",
+          "s": 2960,
+          "e": 3120
+        },
+        {
+          "w": "magnifique",
+          "s": 3120,
+          "e": 3660
+        },
+        {
+          "w": "Taj",
+          "s": 3660,
+          "e": 3860
+        },
+        {
+          "w": "Mahal",
+          "s": 3860,
+          "e": 4340
+        },
+        {
+          "w": "qui",
+          "s": 4340,
+          "e": 4600
+        },
+        {
+          "w": "brille",
+          "s": 4600,
+          "e": 5000
+        },
+        {
+          "w": "comme",
+          "s": 5000,
+          "e": 5260
+        },
+        {
+          "w": "une",
+          "s": 5260,
+          "e": 5460
+        },
+        {
+          "w": "perle.",
+          "s": 5460,
+          "e": 5900
+        },
+        {
+          "w": "Elle",
+          "s": 6180,
+          "e": 6500
+        },
+        {
+          "w": "sent",
+          "s": 6500,
+          "e": 6700
+        },
+        {
+          "w": "l'odeur",
+          "s": 6700,
+          "e": 7160
+        },
+        {
+          "w": "des",
+          "s": 7160,
+          "e": 7340
+        },
+        {
+          "w": "épices",
+          "s": 7340,
+          "e": 7800
+        },
+        {
+          "w": "et",
+          "s": 7800,
+          "e": 8020
+        },
+        {
+          "w": "entend",
+          "s": 8020,
+          "e": 8300
+        },
+        {
+          "w": "de",
+          "s": 8300,
+          "e": 8460
+        },
+        {
+          "w": "la",
+          "s": 8460,
+          "e": 8580
+        },
+        {
+          "w": "musique",
+          "s": 8580,
+          "e": 8860
+        },
+        {
+          "w": "entraînante.",
+          "s": 8860,
+          "e": 9460
+        },
+        {
+          "w": "Les",
+          "s": 9700,
+          "e": 10080
+        },
+        {
+          "w": "gens",
+          "s": 10080,
+          "e": 10240
+        },
+        {
+          "w": "se",
+          "s": 10240,
+          "e": 10460
+        },
+        {
+          "w": "saluent",
+          "s": 10460,
+          "e": 10760
+        },
+        {
+          "w": "en",
+          "s": 10760,
+          "e": 10920
+        },
+        {
+          "w": "disant",
+          "s": 10920,
+          "e": 11200
+        },
+        {
+          "w": "«",
+          "s": 11200,
+          "e": 11260
+        },
+        {
+          "w": "Namasté",
+          "s": 11200,
+          "e": 12120
+        },
+        {
+          "w": "».",
+          "s": 12120,
+          "e": 12408
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "zelie_voyage/audio/p08.mp3",
+      "durationMs": 10318,
+      "matchRatio": 0.944,
+      "precision": 0.971,
+      "missing": [
+        "pays",
+        "des"
+      ],
+      "extra": [
+        "la"
+      ],
+      "transcript": "Hop, nous voici en Australie-là. C'est le kangourou qui saute partout. Le sol est rouge et le soleil brille fort. Zélie rit en voyant un bébé kangourou dans la poche de sa maman.",
+      "words": [
+        {
+          "w": "Hop",
+          "s": 0,
+          "e": 300
+        },
+        {
+          "w": "!",
+          "s": 300,
+          "e": 580
+        },
+        {
+          "w": "Nous",
+          "s": 580,
+          "e": 700
+        },
+        {
+          "w": "voici",
+          "s": 700,
+          "e": 1060
+        },
+        {
+          "w": "en",
+          "s": 1060,
+          "e": 1240
+        },
+        {
+          "w": "AUSTRALIE.",
+          "s": 1240,
+          "e": 1720
+        },
+        {
+          "w": "C'est",
+          "s": 1720,
+          "e": 2180
+        },
+        {
+          "w": "le",
+          "s": 2180,
+          "e": 3000
+        },
+        {
+          "w": "pays",
+          "s": 3000,
+          "e": 3060
+        },
+        {
+          "w": "des",
+          "s": 3060,
+          "e": 3120
+        },
+        {
+          "w": "kangourous",
+          "s": 3060,
+          "e": 3260
+        },
+        {
+          "w": "qui",
+          "s": 3260,
+          "e": 3420
+        },
+        {
+          "w": "sautent",
+          "s": 3420,
+          "e": 3680
+        },
+        {
+          "w": "partout",
+          "s": 3680,
+          "e": 4140
+        },
+        {
+          "w": "!",
+          "s": 4140,
+          "e": 4360
+        },
+        {
+          "w": "Le",
+          "s": 4360,
+          "e": 4720
+        },
+        {
+          "w": "sol",
+          "s": 4720,
+          "e": 4940
+        },
+        {
+          "w": "est",
+          "s": 4940,
+          "e": 5060
+        },
+        {
+          "w": "rouge",
+          "s": 5060,
+          "e": 5380
+        },
+        {
+          "w": "et",
+          "s": 5380,
+          "e": 5660
+        },
+        {
+          "w": "le",
+          "s": 5660,
+          "e": 5780
+        },
+        {
+          "w": "soleil",
+          "s": 5780,
+          "e": 6140
+        },
+        {
+          "w": "brille",
+          "s": 6140,
+          "e": 6400
+        },
+        {
+          "w": "fort.",
+          "s": 6400,
+          "e": 6680
+        },
+        {
+          "w": "Zélie",
+          "s": 7120,
+          "e": 7540
+        },
+        {
+          "w": "rit",
+          "s": 7540,
+          "e": 7700
+        },
+        {
+          "w": "en",
+          "s": 7700,
+          "e": 7860
+        },
+        {
+          "w": "voyant",
+          "s": 7860,
+          "e": 8100
+        },
+        {
+          "w": "un",
+          "s": 8100,
+          "e": 8220
+        },
+        {
+          "w": "bébé",
+          "s": 8220,
+          "e": 8480
+        },
+        {
+          "w": "kangourou",
+          "s": 8480,
+          "e": 9040
+        },
+        {
+          "w": "dans",
+          "s": 9040,
+          "e": 9160
+        },
+        {
+          "w": "la",
+          "s": 9160,
+          "e": 9300
+        },
+        {
+          "w": "poche",
+          "s": 9300,
+          "e": 9580
+        },
+        {
+          "w": "de",
+          "s": 9580,
+          "e": 9680
+        },
+        {
+          "w": "sa",
+          "s": 9680,
+          "e": 9860
+        },
+        {
+          "w": "maman.",
+          "s": 9860,
+          "e": 10160
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "zelie_voyage/audio/p09.mp3",
+      "durationMs": 12617,
+      "matchRatio": 0.969,
+      "precision": 0.939,
+      "missing": [
+        "marchent"
+      ],
+      "extra": [
+        "marchaient",
+        "en"
+      ],
+      "transcript": "Brr, il fait froid. Zélie est en Antarctique. Tout est blanc et glacé. Des pingouins élégants marchaient en dandinant. Zélie s'en mitoufle dans son manteau. C'est le royaume des glaces éternelles.",
+      "words": [
+        {
+          "w": "Brrr,",
+          "s": 0,
+          "e": 360
+        },
+        {
+          "w": "il",
+          "s": 420,
+          "e": 540
+        },
+        {
+          "w": "fait",
+          "s": 540,
+          "e": 740
+        },
+        {
+          "w": "froid",
+          "s": 740,
+          "e": 1120
+        },
+        {
+          "w": "!",
+          "s": 1120,
+          "e": 1780
+        },
+        {
+          "w": "Zélie",
+          "s": 1780,
+          "e": 2280
+        },
+        {
+          "w": "est",
+          "s": 2280,
+          "e": 2500
+        },
+        {
+          "w": "en",
+          "s": 2500,
+          "e": 2680
+        },
+        {
+          "w": "ANTARCTIQUE.",
+          "s": 2680,
+          "e": 3540
+        },
+        {
+          "w": "Tout",
+          "s": 3760,
+          "e": 4160
+        },
+        {
+          "w": "est",
+          "s": 4160,
+          "e": 4360
+        },
+        {
+          "w": "blanc",
+          "s": 4360,
+          "e": 4640
+        },
+        {
+          "w": "et",
+          "s": 4640,
+          "e": 4820
+        },
+        {
+          "w": "glacé.",
+          "s": 4820,
+          "e": 5320
+        },
+        {
+          "w": "Des",
+          "s": 5540,
+          "e": 5860
+        },
+        {
+          "w": "pingouins",
+          "s": 5860,
+          "e": 6400
+        },
+        {
+          "w": "élégants",
+          "s": 6400,
+          "e": 6880
+        },
+        {
+          "w": "marchent",
+          "s": 6880,
+          "e": 7340
+        },
+        {
+          "w": "en",
+          "s": 7340,
+          "e": 7500
+        },
+        {
+          "w": "dandinant.",
+          "s": 7500,
+          "e": 8040
+        },
+        {
+          "w": "Zélie",
+          "s": 8200,
+          "e": 8700
+        },
+        {
+          "w": "s'emmitoufle",
+          "s": 8700,
+          "e": 9380
+        },
+        {
+          "w": "dans",
+          "s": 9380,
+          "e": 9580
+        },
+        {
+          "w": "son",
+          "s": 9580,
+          "e": 9780
+        },
+        {
+          "w": "manteau.",
+          "s": 9780,
+          "e": 10200
+        },
+        {
+          "w": "C'est",
+          "s": 10360,
+          "e": 10720
+        },
+        {
+          "w": "le",
+          "s": 10720,
+          "e": 10840
+        },
+        {
+          "w": "royaume",
+          "s": 10840,
+          "e": 11280
+        },
+        {
+          "w": "des",
+          "s": 11280,
+          "e": 11420
+        },
+        {
+          "w": "glaces",
+          "s": 11420,
+          "e": 11700
+        },
+        {
+          "w": "éternelles.",
+          "s": 11700,
+          "e": 12380
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "zelie_voyage/audio/p10.mp3",
+      "durationMs": 10789,
+      "matchRatio": 0.971,
+      "precision": 0.971,
+      "missing": [
+        "klaxonnent"
+      ],
+      "extra": [
+        "klaxonnant"
+      ],
+      "transcript": "La boussole pointe vers une grande ville. New York ! Zélie voit la statue de la liberté qui éclaire le port. Les taxis jaunes klaxonnant dans les rues, c'est une ville qui ne dort jamais.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "boussole",
+          "s": 160,
+          "e": 540
+        },
+        {
+          "w": "pointe",
+          "s": 540,
+          "e": 1060
+        },
+        {
+          "w": "vers",
+          "s": 1060,
+          "e": 1420
+        },
+        {
+          "w": "une",
+          "s": 1420,
+          "e": 1580
+        },
+        {
+          "w": "grande",
+          "s": 1580,
+          "e": 1820
+        },
+        {
+          "w": "ville",
+          "s": 1820,
+          "e": 2120
+        },
+        {
+          "w": ":",
+          "s": 2120,
+          "e": 2480
+        },
+        {
+          "w": "NEW",
+          "s": 2480,
+          "e": 2920
+        },
+        {
+          "w": "YORK",
+          "s": 2920,
+          "e": 3420
+        },
+        {
+          "w": "!",
+          "s": 3420,
+          "e": 3660
+        },
+        {
+          "w": "Zélie",
+          "s": 3660,
+          "e": 4340
+        },
+        {
+          "w": "voit",
+          "s": 4340,
+          "e": 4500
+        },
+        {
+          "w": "la",
+          "s": 4500,
+          "e": 4660
+        },
+        {
+          "w": "Statue",
+          "s": 4660,
+          "e": 4960
+        },
+        {
+          "w": "de",
+          "s": 4960,
+          "e": 5100
+        },
+        {
+          "w": "la",
+          "s": 5100,
+          "e": 5220
+        },
+        {
+          "w": "Liberté",
+          "s": 5220,
+          "e": 5680
+        },
+        {
+          "w": "qui",
+          "s": 5680,
+          "e": 6000
+        },
+        {
+          "w": "éclaire",
+          "s": 6000,
+          "e": 6360
+        },
+        {
+          "w": "le",
+          "s": 6360,
+          "e": 6540
+        },
+        {
+          "w": "port.",
+          "s": 6540,
+          "e": 6820
+        },
+        {
+          "w": "Les",
+          "s": 7080,
+          "e": 7360
+        },
+        {
+          "w": "taxis",
+          "s": 7360,
+          "e": 7740
+        },
+        {
+          "w": "jaunes",
+          "s": 7740,
+          "e": 7920
+        },
+        {
+          "w": "klaxonnent",
+          "s": 7920,
+          "e": 8480
+        },
+        {
+          "w": "dans",
+          "s": 8480,
+          "e": 8600
+        },
+        {
+          "w": "les",
+          "s": 8600,
+          "e": 8740
+        },
+        {
+          "w": "rues.",
+          "s": 8740,
+          "e": 8940
+        },
+        {
+          "w": "C'est",
+          "s": 9120,
+          "e": 9480
+        },
+        {
+          "w": "une",
+          "s": 9480,
+          "e": 9620
+        },
+        {
+          "w": "ville",
+          "s": 9620,
+          "e": 9820
+        },
+        {
+          "w": "qui",
+          "s": 9820,
+          "e": 9960
+        },
+        {
+          "w": "ne",
+          "s": 9960,
+          "e": 10100
+        },
+        {
+          "w": "dort",
+          "s": 10100,
+          "e": 10280
+        },
+        {
+          "w": "jamais",
+          "s": 10280,
+          "e": 10580
+        },
+        {
+          "w": "!",
+          "s": 10580,
+          "e": 10789
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "zelie_voyage/audio/p11.mp3",
+      "durationMs": 11285,
+      "matchRatio": 0.931,
+      "precision": 0.964,
+      "missing": [
+        "crie",
+        "zelie"
+      ],
+      "extra": [
+        "crisely"
+      ],
+      "transcript": "Dernière fête au Mexique, le village est décoré de papier coloré. Les musiciens jouent de la guitare et tout le monde danse. Hola ! Crisely joyeusement. Quelle ambiance festive !",
+      "words": [
+        {
+          "w": "Dernière",
+          "s": 0,
+          "e": 560
+        },
+        {
+          "w": "fête",
+          "s": 560,
+          "e": 900
+        },
+        {
+          "w": "au",
+          "s": 900,
+          "e": 1060
+        },
+        {
+          "w": "MEXIQUE",
+          "s": 1060,
+          "e": 1520
+        },
+        {
+          "w": "!",
+          "s": 1520,
+          "e": 1720
+        },
+        {
+          "w": "Le",
+          "s": 1720,
+          "e": 2080
+        },
+        {
+          "w": "village",
+          "s": 2080,
+          "e": 2460
+        },
+        {
+          "w": "est",
+          "s": 2460,
+          "e": 2640
+        },
+        {
+          "w": "décoré",
+          "s": 2640,
+          "e": 3060
+        },
+        {
+          "w": "de",
+          "s": 3060,
+          "e": 3200
+        },
+        {
+          "w": "papiers",
+          "s": 3200,
+          "e": 3600
+        },
+        {
+          "w": "colorés.",
+          "s": 3600,
+          "e": 4080
+        },
+        {
+          "w": "Les",
+          "s": 4240,
+          "e": 4560
+        },
+        {
+          "w": "musiciens",
+          "s": 4560,
+          "e": 5060
+        },
+        {
+          "w": "jouent",
+          "s": 5060,
+          "e": 5280
+        },
+        {
+          "w": "de",
+          "s": 5280,
+          "e": 5360
+        },
+        {
+          "w": "la",
+          "s": 5360,
+          "e": 5500
+        },
+        {
+          "w": "guitare",
+          "s": 5500,
+          "e": 5920
+        },
+        {
+          "w": "et",
+          "s": 5920,
+          "e": 6160
+        },
+        {
+          "w": "tout",
+          "s": 6160,
+          "e": 6340
+        },
+        {
+          "w": "le",
+          "s": 6340,
+          "e": 6440
+        },
+        {
+          "w": "monde",
+          "s": 6440,
+          "e": 6600
+        },
+        {
+          "w": "danse.",
+          "s": 6600,
+          "e": 7020
+        },
+        {
+          "w": "«",
+          "s": 7020,
+          "e": 7500
+        },
+        {
+          "w": "Hola",
+          "s": 7500,
+          "e": 7760
+        },
+        {
+          "w": "!",
+          "s": 7760,
+          "e": 7985
+        },
+        {
+          "w": "»",
+          "s": 7985,
+          "e": 8210
+        },
+        {
+          "w": "crie",
+          "s": 8210,
+          "e": 8435
+        },
+        {
+          "w": "Zélie",
+          "s": 8435,
+          "e": 8660
+        },
+        {
+          "w": "joyeusement.",
+          "s": 8660,
+          "e": 9220
+        },
+        {
+          "w": "Quelle",
+          "s": 9500,
+          "e": 9920
+        },
+        {
+          "w": "ambiance",
+          "s": 9920,
+          "e": 10300
+        },
+        {
+          "w": "festive",
+          "s": 10300,
+          "e": 10660
+        },
+        {
+          "w": "!",
+          "s": 10660,
+          "e": 11285
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "zelie_voyage/audio/p12.mp3",
+      "durationMs": 11912,
+      "matchRatio": 0.97,
+      "precision": 0.97,
+      "missing": [
+        "froutt"
+      ],
+      "extra": [
+        "fruit"
+      ],
+      "transcript": "La boussole s'arrête. Fruit ! Zélie est de retour dans sa chambre. Elle regarde sa carte du monde. Voyager, c'est apprendre à aimer la terre entière. Et toi, où aimerais-tu aller ?",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "boussole",
+          "s": 160,
+          "e": 640
+        },
+        {
+          "w": "s'arrête.",
+          "s": 640,
+          "e": 1120
+        },
+        {
+          "w": "«",
+          "s": 1120,
+          "e": 1490
+        },
+        {
+          "w": "Froutt",
+          "s": 1490,
+          "e": 1860
+        },
+        {
+          "w": "!",
+          "s": 1860,
+          "e": 2230
+        },
+        {
+          "w": "»,",
+          "s": 2230,
+          "e": 2600
+        },
+        {
+          "w": "Zélie",
+          "s": 2600,
+          "e": 3340
+        },
+        {
+          "w": "est",
+          "s": 3340,
+          "e": 3480
+        },
+        {
+          "w": "de",
+          "s": 3480,
+          "e": 3600
+        },
+        {
+          "w": "retour",
+          "s": 3600,
+          "e": 3920
+        },
+        {
+          "w": "dans",
+          "s": 3920,
+          "e": 4060
+        },
+        {
+          "w": "sa",
+          "s": 4060,
+          "e": 4280
+        },
+        {
+          "w": "chambre.",
+          "s": 4280,
+          "e": 4680
+        },
+        {
+          "w": "Elle",
+          "s": 4860,
+          "e": 5180
+        },
+        {
+          "w": "regarde",
+          "s": 5180,
+          "e": 5620
+        },
+        {
+          "w": "sa",
+          "s": 5620,
+          "e": 5820
+        },
+        {
+          "w": "carte",
+          "s": 5820,
+          "e": 6060
+        },
+        {
+          "w": "du",
+          "s": 6060,
+          "e": 6260
+        },
+        {
+          "w": "monde.",
+          "s": 6260,
+          "e": 6580
+        },
+        {
+          "w": "Voyager,",
+          "s": 7180,
+          "e": 7740
+        },
+        {
+          "w": "c'est",
+          "s": 8060,
+          "e": 8480
+        },
+        {
+          "w": "apprendre",
+          "s": 8480,
+          "e": 8760
+        },
+        {
+          "w": "à",
+          "s": 8760,
+          "e": 8980
+        },
+        {
+          "w": "aimer",
+          "s": 8980,
+          "e": 9260
+        },
+        {
+          "w": "la",
+          "s": 9260,
+          "e": 9400
+        },
+        {
+          "w": "Terre",
+          "s": 9400,
+          "e": 9560
+        },
+        {
+          "w": "entière.",
+          "s": 9560,
+          "e": 10020
+        },
+        {
+          "w": "Et",
+          "s": 10300,
+          "e": 10580
+        },
+        {
+          "w": "toi,",
+          "s": 10580,
+          "e": 10780
+        },
+        {
+          "w": "où",
+          "s": 10940,
+          "e": 11040
+        },
+        {
+          "w": "aimerais-tu",
+          "s": 11040,
+          "e": 11460
+        },
+        {
+          "w": "aller",
+          "s": 11460,
+          "e": 11660
+        },
+        {
+          "w": "?",
+          "s": 11660,
+          "e": 11912
+        }
+      ]
+    }
+  ]
+}

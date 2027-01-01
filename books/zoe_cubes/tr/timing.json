@@ -1,0 +1,3579 @@
+{
+  "bookId": "gs_zoe_cubes",
+  "language": "tr",
+  "title": "Zoé ve Küpler",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "zoe_cubes/tr/audio/p01.mp3",
+      "durationMs": 23719,
+      "matchRatio": 1.0,
+      "text": "O sabah Zoé, gözleri parlayarak sınıfa girer. Büyük masada yüzlerce renkli küp onu bekler: kırmızı, mavi, yeşil, sarı. Öğretmen gülümser: \"Bugün mimarız!\" Zoé sevinçle yumruklarını sıkar. Dünyanın en yüksek kulesini yapmak istediğini çoktan bilir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "O",
+          "s": 108,
+          "e": 180
+        },
+        {
+          "w": "sabah",
+          "s": 238,
+          "e": 630
+        },
+        {
+          "w": "Zoé,",
+          "s": 631,
+          "e": 965
+        },
+        {
+          "w": "gözleri",
+          "s": 1096,
+          "e": 1662
+        },
+        {
+          "w": "parlayarak",
+          "s": 1677,
+          "e": 2360
+        },
+        {
+          "w": "sınıfa",
+          "s": 2361,
+          "e": 2782
+        },
+        {
+          "w": "girer.",
+          "s": 2782,
+          "e": 3247
+        },
+        {
+          "w": "Büyük",
+          "s": 4462,
+          "e": 4767
+        },
+        {
+          "w": "masada",
+          "s": 4781,
+          "e": 5217
+        },
+        {
+          "w": "yüzlerce",
+          "s": 5218,
+          "e": 5857
+        },
+        {
+          "w": "renkli",
+          "s": 5857,
+          "e": 6278
+        },
+        {
+          "w": "küp",
+          "s": 6293,
+          "e": 6511
+        },
+        {
+          "w": "onu",
+          "s": 6526,
+          "e": 6744
+        },
+        {
+          "w": "bekler:",
+          "s": 6744,
+          "e": 7267
+        },
+        {
+          "w": "kırmızı,",
+          "s": 7529,
+          "e": 8124
+        },
+        {
+          "w": "mavi,",
+          "s": 8284,
+          "e": 8836
+        },
+        {
+          "w": "yeşil,",
+          "s": 8997,
+          "e": 9462
+        },
+        {
+          "w": "sarı.",
+          "s": 9578,
+          "e": 9984
+        },
+        {
+          "w": "Öğretmen",
+          "s": 11264,
+          "e": 11859
+        },
+        {
+          "w": "gülümser:",
+          "s": 11860,
+          "e": 12514
+        },
+        {
+          "w": "\"Bugün",
+          "s": 12718,
+          "e": 13168
+        },
+        {
+          "w": "mimarız!\"",
+          "s": 13168,
+          "e": 13923
+        },
+        {
+          "w": "Zoé",
+          "s": 15145,
+          "e": 15421
+        },
+        {
+          "w": "sevinçle",
+          "s": 15436,
+          "e": 16104
+        },
+        {
+          "w": "yumruklarını",
+          "s": 16119,
+          "e": 16889
+        },
+        {
+          "w": "sıkar.",
+          "s": 16889,
+          "e": 17368
+        },
+        {
+          "w": "Dünyanın",
+          "s": 18633,
+          "e": 19243
+        },
+        {
+          "w": "en",
+          "s": 19273,
+          "e": 19520
+        },
+        {
+          "w": "yüksek",
+          "s": 19520,
+          "e": 19912
+        },
+        {
+          "w": "kulesini",
+          "s": 19912,
+          "e": 20420
+        },
+        {
+          "w": "yapmak",
+          "s": 20421,
+          "e": 20813
+        },
+        {
+          "w": "istediğini",
+          "s": 20843,
+          "e": 21438
+        },
+        {
+          "w": "çoktan",
+          "s": 21438,
+          "e": 21932
+        },
+        {
+          "w": "bilir.",
+          "s": 21933,
+          "e": 22383
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "zoe_cubes/tr/audio/p02.mp3",
+      "durationMs": 23719,
+      "matchRatio": 1.0,
+      "text": "Zoé ilk kırmızı küpü masanın tam ortasına koyar. Sonra ikinci, üçüncü, hep üst üste. Kulesi minik bir gökdelen gibi yükselir. Yanındaki Elias yükselişi izler ve fısıldar: \"Dikkat — sallanacak.\" Zoé henüz dinlemez: daha yükseğe, hep daha yükseğe.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Zoé",
+          "s": 108,
+          "e": 340
+        },
+        {
+          "w": "ilk",
+          "s": 384,
+          "e": 645
+        },
+        {
+          "w": "kırmızı",
+          "s": 660,
+          "e": 1139
+        },
+        {
+          "w": "küpü",
+          "s": 1140,
+          "e": 1430
+        },
+        {
+          "w": "masanın",
+          "s": 1430,
+          "e": 1938
+        },
+        {
+          "w": "tam",
+          "s": 1939,
+          "e": 2258
+        },
+        {
+          "w": "ortasına",
+          "s": 2273,
+          "e": 2825
+        },
+        {
+          "w": "koyar.",
+          "s": 2826,
+          "e": 3276
+        },
+        {
+          "w": "Sonra",
+          "s": 4549,
+          "e": 4999
+        },
+        {
+          "w": "ikinci,",
+          "s": 5014,
+          "e": 5639
+        },
+        {
+          "w": "üçüncü,",
+          "s": 5683,
+          "e": 6264
+        },
+        {
+          "w": "hep",
+          "s": 6395,
+          "e": 6656
+        },
+        {
+          "w": "üst",
+          "s": 6715,
+          "e": 6991
+        },
+        {
+          "w": "üste.",
+          "s": 6991,
+          "e": 7412
+        },
+        {
+          "w": "Kulesi",
+          "s": 8604,
+          "e": 9083
+        },
+        {
+          "w": "minik",
+          "s": 9084,
+          "e": 9403
+        },
+        {
+          "w": "bir",
+          "s": 9418,
+          "e": 9563
+        },
+        {
+          "w": "gökdelen",
+          "s": 9563,
+          "e": 10188
+        },
+        {
+          "w": "gibi",
+          "s": 10188,
+          "e": 10449
+        },
+        {
+          "w": "yükselir.",
+          "s": 10450,
+          "e": 11089
+        },
+        {
+          "w": "Yanındaki",
+          "s": 12281,
+          "e": 12891
+        },
+        {
+          "w": "Elias",
+          "s": 12892,
+          "e": 13342
+        },
+        {
+          "w": "yükselişi",
+          "s": 13343,
+          "e": 13924
+        },
+        {
+          "w": "izler",
+          "s": 13924,
+          "e": 14432
+        },
+        {
+          "w": "ve",
+          "s": 14433,
+          "e": 14563
+        },
+        {
+          "w": "fısıldar:",
+          "s": 14563,
+          "e": 15231
+        },
+        {
+          "w": "\"Dikkat",
+          "s": 15406,
+          "e": 15885
+        },
+        {
+          "w": "—",
+          "s": 15885,
+          "e": 15973
+        },
+        {
+          "w": "sallanacak.\"",
+          "s": 15973,
+          "e": 16786
+        },
+        {
+          "w": "Zoé",
+          "s": 18720,
+          "e": 18981
+        },
+        {
+          "w": "henüz",
+          "s": 19011,
+          "e": 19403
+        },
+        {
+          "w": "dinlemez:",
+          "s": 19404,
+          "e": 20130
+        },
+        {
+          "w": "daha",
+          "s": 20290,
+          "e": 20667
+        },
+        {
+          "w": "yükseğe,",
+          "s": 20668,
+          "e": 21176
+        },
+        {
+          "w": "hep",
+          "s": 21409,
+          "e": 21597
+        },
+        {
+          "w": "daha",
+          "s": 21656,
+          "e": 21961
+        },
+        {
+          "w": "yükseğe.",
+          "s": 21962,
+          "e": 22485
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "zoe_cubes/tr/audio/p03.mp3",
+      "durationMs": 26619,
+      "matchRatio": 1.0,
+      "text": "On küpte kule sallanmaya başlar. Puf! Keskin bir sesle masaya yığılır. Zoé ağzını açık bırakır, biraz hayal kırıklığı. Öğretmen nazikçe gelir: \"Kule sağlam bir tabana ihtiyaç duyar. Alttan genişlet.\" Zoé başını sallar. Yapmadan önce düşünmek gerekir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "On",
+          "s": 108,
+          "e": 282
+        },
+        {
+          "w": "küpte",
+          "s": 326,
+          "e": 732
+        },
+        {
+          "w": "kule",
+          "s": 762,
+          "e": 1038
+        },
+        {
+          "w": "sallanmaya",
+          "s": 1038,
+          "e": 1764
+        },
+        {
+          "w": "başlar.",
+          "s": 1765,
+          "e": 2317
+        },
+        {
+          "w": "Puf!",
+          "s": 3590,
+          "e": 3866
+        },
+        {
+          "w": "Keskin",
+          "s": 4956,
+          "e": 5493
+        },
+        {
+          "w": "bir",
+          "s": 5508,
+          "e": 5726
+        },
+        {
+          "w": "sesle",
+          "s": 5726,
+          "e": 6220
+        },
+        {
+          "w": "masaya",
+          "s": 6220,
+          "e": 6699
+        },
+        {
+          "w": "yığılır.",
+          "s": 6700,
+          "e": 7223
+        },
+        {
+          "w": "Zoé",
+          "s": 8430,
+          "e": 8691
+        },
+        {
+          "w": "ağzını",
+          "s": 8735,
+          "e": 9243
+        },
+        {
+          "w": "açık",
+          "s": 9244,
+          "e": 9563
+        },
+        {
+          "w": "bırakır,",
+          "s": 9563,
+          "e": 10086
+        },
+        {
+          "w": "biraz",
+          "s": 10203,
+          "e": 10682
+        },
+        {
+          "w": "hayal",
+          "s": 10683,
+          "e": 11060
+        },
+        {
+          "w": "kırıklığı.",
+          "s": 11061,
+          "e": 11656
+        },
+        {
+          "w": "Öğretmen",
+          "s": 12892,
+          "e": 13487
+        },
+        {
+          "w": "nazikçe",
+          "s": 13488,
+          "e": 13996
+        },
+        {
+          "w": "gelir:",
+          "s": 13997,
+          "e": 14403
+        },
+        {
+          "w": "\"Kule",
+          "s": 14680,
+          "e": 14970
+        },
+        {
+          "w": "sağlam",
+          "s": 14970,
+          "e": 15449
+        },
+        {
+          "w": "bir",
+          "s": 15450,
+          "e": 15580
+        },
+        {
+          "w": "tabana",
+          "s": 15581,
+          "e": 15987
+        },
+        {
+          "w": "ihtiyaç",
+          "s": 15988,
+          "e": 16482
+        },
+        {
+          "w": "duyar.",
+          "s": 16526,
+          "e": 16947
+        },
+        {
+          "w": "Alttan",
+          "s": 18197,
+          "e": 18705
+        },
+        {
+          "w": "genişlet.\"",
+          "s": 18706,
+          "e": 19331
+        },
+        {
+          "w": "Zoé",
+          "s": 20595,
+          "e": 20827
+        },
+        {
+          "w": "başını",
+          "s": 20857,
+          "e": 21307
+        },
+        {
+          "w": "sallar.",
+          "s": 21308,
+          "e": 21918
+        },
+        {
+          "w": "Yapmadan",
+          "s": 23183,
+          "e": 23822
+        },
+        {
+          "w": "önce",
+          "s": 23837,
+          "e": 24142
+        },
+        {
+          "w": "düşünmek",
+          "s": 24142,
+          "e": 24708
+        },
+        {
+          "w": "gerekir.",
+          "s": 24709,
+          "e": 25334
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "zoe_cubes/tr/audio/p04.mp3",
+      "durationMs": 19931,
+      "matchRatio": 1.0,
+      "text": "Bu kez Zoé dört mavi küpü yan yana büyük kare yapar. Üstüne daha küçük kat, sonra bir kat daha. Kulesi yumuşak piramit gibi. Elias gülümser: \"Artık kıpırdamıyor!\" Zoé gururlu: dengenin sırrını buldu.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bu",
+          "s": 108,
+          "e": 253
+        },
+        {
+          "w": "kez",
+          "s": 268,
+          "e": 602
+        },
+        {
+          "w": "Zoé",
+          "s": 602,
+          "e": 849
+        },
+        {
+          "w": "dört",
+          "s": 863,
+          "e": 1153
+        },
+        {
+          "w": "mavi",
+          "s": 1169,
+          "e": 1561
+        },
+        {
+          "w": "küpü",
+          "s": 1576,
+          "e": 1997
+        },
+        {
+          "w": "yan",
+          "s": 2055,
+          "e": 2360
+        },
+        {
+          "w": "yana",
+          "s": 2361,
+          "e": 2651
+        },
+        {
+          "w": "büyük",
+          "s": 2651,
+          "e": 2941
+        },
+        {
+          "w": "kare",
+          "s": 2956,
+          "e": 3217
+        },
+        {
+          "w": "yapar.",
+          "s": 3218,
+          "e": 3668
+        },
+        {
+          "w": "Üstüne",
+          "s": 4927,
+          "e": 5421
+        },
+        {
+          "w": "daha",
+          "s": 5421,
+          "e": 5697
+        },
+        {
+          "w": "küçük",
+          "s": 5697,
+          "e": 6074
+        },
+        {
+          "w": "kat,",
+          "s": 6090,
+          "e": 6409
+        },
+        {
+          "w": "sonra",
+          "s": 6569,
+          "e": 7005
+        },
+        {
+          "w": "bir",
+          "s": 7005,
+          "e": 7164
+        },
+        {
+          "w": "kat",
+          "s": 7180,
+          "e": 7441
+        },
+        {
+          "w": "daha.",
+          "s": 7441,
+          "e": 7804
+        },
+        {
+          "w": "Kulesi",
+          "s": 9011,
+          "e": 9534
+        },
+        {
+          "w": "yumuşak",
+          "s": 9534,
+          "e": 10057
+        },
+        {
+          "w": "piramit",
+          "s": 10072,
+          "e": 10609
+        },
+        {
+          "w": "gibi.",
+          "s": 10610,
+          "e": 10973
+        },
+        {
+          "w": "Elias",
+          "s": 12180,
+          "e": 12674
+        },
+        {
+          "w": "gülümser:",
+          "s": 12674,
+          "e": 13342
+        },
+        {
+          "w": "\"Artık",
+          "s": 13575,
+          "e": 13981
+        },
+        {
+          "w": "kıpırdamıyor!\"",
+          "s": 13997,
+          "e": 14825
+        },
+        {
+          "w": "Zoé",
+          "s": 16061,
+          "e": 16293
+        },
+        {
+          "w": "gururlu:",
+          "s": 16308,
+          "e": 16903
+        },
+        {
+          "w": "dengenin",
+          "s": 17093,
+          "e": 17688
+        },
+        {
+          "w": "sırrını",
+          "s": 17688,
+          "e": 18153
+        },
+        {
+          "w": "buldu.",
+          "s": 18154,
+          "e": 18633
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "zoe_cubes/tr/audio/p05.mp3",
+      "durationMs": 21864,
+      "matchRatio": 1.0,
+      "text": "Öğretmen küplerin yanında ahşap üçgenler gösterir. \"Bak,\" der, \"ev çatısı çoğu zaman üçgen gibidir.\" Zoé kulesinin üstüne iki kırmızı üçgen kaydırır. Birdenbire hayalinde kale canlanır. Fısıldar: \"Zoé'nin kalesine hoş geldiniz!\"",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "küplerin",
+          "s": 704,
+          "e": 1256
+        },
+        {
+          "w": "yanında",
+          "s": 1256,
+          "e": 1721
+        },
+        {
+          "w": "ahşap",
+          "s": 1736,
+          "e": 2215
+        },
+        {
+          "w": "üçgenler",
+          "s": 2244,
+          "e": 2927
+        },
+        {
+          "w": "gösterir.",
+          "s": 2927,
+          "e": 3610
+        },
+        {
+          "w": "\"Bak,\"",
+          "s": 4840,
+          "e": 5159
+        },
+        {
+          "w": "der,",
+          "s": 5232,
+          "e": 5653
+        },
+        {
+          "w": "\"ev",
+          "s": 5770,
+          "e": 5929
+        },
+        {
+          "w": "çatısı",
+          "s": 5973,
+          "e": 6438
+        },
+        {
+          "w": "çoğu",
+          "s": 6438,
+          "e": 6714
+        },
+        {
+          "w": "zaman",
+          "s": 6715,
+          "e": 7092
+        },
+        {
+          "w": "üçgen",
+          "s": 7122,
+          "e": 7572
+        },
+        {
+          "w": "gibidir.\"",
+          "s": 7572,
+          "e": 8124
+        },
+        {
+          "w": "Zoé",
+          "s": 9360,
+          "e": 9578
+        },
+        {
+          "w": "kulesinin",
+          "s": 9607,
+          "e": 10217
+        },
+        {
+          "w": "üstüne",
+          "s": 10247,
+          "e": 10755
+        },
+        {
+          "w": "iki",
+          "s": 10770,
+          "e": 11046
+        },
+        {
+          "w": "kırmızı",
+          "s": 11061,
+          "e": 11511
+        },
+        {
+          "w": "üçgen",
+          "s": 11511,
+          "e": 12019
+        },
+        {
+          "w": "kaydırır.",
+          "s": 12020,
+          "e": 12703
+        },
+        {
+          "w": "Birdenbire",
+          "s": 13909,
+          "e": 14635
+        },
+        {
+          "w": "hayalinde",
+          "s": 14636,
+          "e": 15391
+        },
+        {
+          "w": "kale",
+          "s": 15406,
+          "e": 15696
+        },
+        {
+          "w": "canlanır.",
+          "s": 15697,
+          "e": 16423
+        },
+        {
+          "w": "Fısıldar:",
+          "s": 17659,
+          "e": 18313
+        },
+        {
+          "w": "\"Zoé'nin",
+          "s": 18517,
+          "e": 19011
+        },
+        {
+          "w": "kalesine",
+          "s": 19011,
+          "e": 19563
+        },
+        {
+          "w": "hoş",
+          "s": 19563,
+          "e": 19882
+        },
+        {
+          "w": "geldiniz!\"",
+          "s": 19883,
+          "e": 20580
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "zoe_cubes/tr/audio/p06.mp3",
+      "durationMs": 21159,
+      "matchRatio": 1.0,
+      "text": "Teneffüsten sonra Zoé ve Elias küpleri renge göre ayırır. Kırmızı kırmızıya, mavi maviye… \"Renkleri sırayla koyarsak kule daha güzel olur,\" der Elias. Zoé coşkuyla kabul eder. Birlikte gökkuşağı gibi çizgili kule yaparlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Teneffüsten",
+          "s": 108,
+          "e": 892
+        },
+        {
+          "w": "sonra",
+          "s": 893,
+          "e": 1314
+        },
+        {
+          "w": "Zoé",
+          "s": 1314,
+          "e": 1633
+        },
+        {
+          "w": "ve",
+          "s": 1634,
+          "e": 1793
+        },
+        {
+          "w": "Elias",
+          "s": 1808,
+          "e": 2258
+        },
+        {
+          "w": "küpleri",
+          "s": 2259,
+          "e": 2724
+        },
+        {
+          "w": "renge",
+          "s": 2724,
+          "e": 3130
+        },
+        {
+          "w": "göre",
+          "s": 3131,
+          "e": 3378
+        },
+        {
+          "w": "ayırır.",
+          "s": 3378,
+          "e": 3915
+        },
+        {
+          "w": "Kırmızı",
+          "s": 5145,
+          "e": 5639
+        },
+        {
+          "w": "kırmızıya,",
+          "s": 5639,
+          "e": 6380
+        },
+        {
+          "w": "mavi",
+          "s": 6540,
+          "e": 7005
+        },
+        {
+          "w": "maviye…",
+          "s": 7005,
+          "e": 7630
+        },
+        {
+          "w": "\"Renkleri",
+          "s": 8750,
+          "e": 9316
+        },
+        {
+          "w": "sırayla",
+          "s": 9316,
+          "e": 9810
+        },
+        {
+          "w": "koyarsak",
+          "s": 9825,
+          "e": 10450
+        },
+        {
+          "w": "kule",
+          "s": 10465,
+          "e": 10726
+        },
+        {
+          "w": "daha",
+          "s": 10726,
+          "e": 11002
+        },
+        {
+          "w": "güzel",
+          "s": 11002,
+          "e": 11365
+        },
+        {
+          "w": "olur,\"",
+          "s": 11366,
+          "e": 11685
+        },
+        {
+          "w": "der",
+          "s": 11875,
+          "e": 12180
+        },
+        {
+          "w": "Elias.",
+          "s": 12180,
+          "e": 12732
+        },
+        {
+          "w": "Zoé",
+          "s": 14084,
+          "e": 14331
+        },
+        {
+          "w": "coşkuyla",
+          "s": 14360,
+          "e": 14999
+        },
+        {
+          "w": "kabul",
+          "s": 15014,
+          "e": 15406
+        },
+        {
+          "w": "eder.",
+          "s": 15406,
+          "e": 15812
+        },
+        {
+          "w": "Birlikte",
+          "s": 17020,
+          "e": 17528
+        },
+        {
+          "w": "gökkuşağı",
+          "s": 17529,
+          "e": 18197
+        },
+        {
+          "w": "gibi",
+          "s": 18197,
+          "e": 18458
+        },
+        {
+          "w": "çizgili",
+          "s": 18459,
+          "e": 18953
+        },
+        {
+          "w": "kule",
+          "s": 18968,
+          "e": 19229
+        },
+        {
+          "w": "yaparlar.",
+          "s": 19229,
+          "e": 19854
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "zoe_cubes/tr/audio/p07.mp3",
+      "durationMs": 21656,
+      "matchRatio": 1.0,
+      "text": "Zoé artık basit kule değil gerçek kale yapmak ister. Küpleri sıra halinde kalın duvar yapar. Girişi koruyan iki yuvarlak kule, ortada hayali avlu. Elias yatık küple kapı ekler. Öğretmen alkışlar: \"Ne güzel bir mekân uydurdunuz!\"",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Zoé",
+          "s": 108,
+          "e": 355
+        },
+        {
+          "w": "artık",
+          "s": 384,
+          "e": 834
+        },
+        {
+          "w": "basit",
+          "s": 849,
+          "e": 1226
+        },
+        {
+          "w": "kule",
+          "s": 1241,
+          "e": 1488
+        },
+        {
+          "w": "değil",
+          "s": 1488,
+          "e": 1836
+        },
+        {
+          "w": "gerçek",
+          "s": 1837,
+          "e": 2302
+        },
+        {
+          "w": "kale",
+          "s": 2302,
+          "e": 2563
+        },
+        {
+          "w": "yapmak",
+          "s": 2564,
+          "e": 2956
+        },
+        {
+          "w": "ister.",
+          "s": 2971,
+          "e": 3523
+        },
+        {
+          "w": "Küpleri",
+          "s": 4752,
+          "e": 5217
+        },
+        {
+          "w": "sıra",
+          "s": 5218,
+          "e": 5537
+        },
+        {
+          "w": "halinde",
+          "s": 5537,
+          "e": 6118
+        },
+        {
+          "w": "kalın",
+          "s": 6133,
+          "e": 6496
+        },
+        {
+          "w": "duvar",
+          "s": 6497,
+          "e": 6889
+        },
+        {
+          "w": "yapar.",
+          "s": 6889,
+          "e": 7339
+        },
+        {
+          "w": "Girişi",
+          "s": 8619,
+          "e": 9084
+        },
+        {
+          "w": "koruyan",
+          "s": 9084,
+          "e": 9621
+        },
+        {
+          "w": "iki",
+          "s": 9651,
+          "e": 9941
+        },
+        {
+          "w": "yuvarlak",
+          "s": 9941,
+          "e": 10449
+        },
+        {
+          "w": "kule,",
+          "s": 10465,
+          "e": 10813
+        },
+        {
+          "w": "ortada",
+          "s": 11046,
+          "e": 11496
+        },
+        {
+          "w": "hayali",
+          "s": 11497,
+          "e": 11991
+        },
+        {
+          "w": "avlu.",
+          "s": 11991,
+          "e": 12456
+        },
+        {
+          "w": "Elias",
+          "s": 13691,
+          "e": 14199
+        },
+        {
+          "w": "yatık",
+          "s": 14200,
+          "e": 14534
+        },
+        {
+          "w": "küple",
+          "s": 14549,
+          "e": 14926
+        },
+        {
+          "w": "kapı",
+          "s": 14927,
+          "e": 15217
+        },
+        {
+          "w": "ekler.",
+          "s": 15218,
+          "e": 15741
+        },
+        {
+          "w": "Öğretmen",
+          "s": 16962,
+          "e": 17499
+        },
+        {
+          "w": "alkışlar:",
+          "s": 17500,
+          "e": 18212
+        },
+        {
+          "w": "\"Ne",
+          "s": 18459,
+          "e": 18662
+        },
+        {
+          "w": "güzel",
+          "s": 18677,
+          "e": 19083
+        },
+        {
+          "w": "bir",
+          "s": 19084,
+          "e": 19200
+        },
+        {
+          "w": "mekân",
+          "s": 19200,
+          "e": 19621
+        },
+        {
+          "w": "uydurdunuz!\"",
+          "s": 19636,
+          "e": 20420
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "zoe_cubes/tr/audio/p08.mp3",
+      "durationMs": 24686,
+      "matchRatio": 1.0,
+      "text": "Öğretmen plastik cetvel çıkarır, Zoé'nin kulesini ölçer. \"Yirmi santimetre! Bugünün rekoru,\" der. Zoé kulesini Nina'nın biraz daha küçük kulesiyle karşılaştırır. \"Benimki daha yüksek ama seninki daha geniş,\" der Nina kızmadan. Zoé: \"Yarın birleştirebiliriz!\"",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "plastik",
+          "s": 704,
+          "e": 1212
+        },
+        {
+          "w": "cetvel",
+          "s": 1212,
+          "e": 1691
+        },
+        {
+          "w": "çıkarır,",
+          "s": 1692,
+          "e": 2171
+        },
+        {
+          "w": "Zoé'nin",
+          "s": 2375,
+          "e": 2840
+        },
+        {
+          "w": "kulesini",
+          "s": 2840,
+          "e": 3363
+        },
+        {
+          "w": "ölçer.",
+          "s": 3363,
+          "e": 3900
+        },
+        {
+          "w": "\"Yirmi",
+          "s": 5145,
+          "e": 5522
+        },
+        {
+          "w": "santimetre!",
+          "s": 5523,
+          "e": 6438
+        },
+        {
+          "w": "Bugünün",
+          "s": 7645,
+          "e": 8153
+        },
+        {
+          "w": "rekoru,\"",
+          "s": 8154,
+          "e": 8706
+        },
+        {
+          "w": "der.",
+          "s": 8837,
+          "e": 9273
+        },
+        {
+          "w": "Zoé",
+          "s": 10494,
+          "e": 10697
+        },
+        {
+          "w": "kulesini",
+          "s": 10726,
+          "e": 11278
+        },
+        {
+          "w": "Nina'nın",
+          "s": 11279,
+          "e": 11933
+        },
+        {
+          "w": "biraz",
+          "s": 11933,
+          "e": 12369
+        },
+        {
+          "w": "daha",
+          "s": 12369,
+          "e": 12645
+        },
+        {
+          "w": "küçük",
+          "s": 12645,
+          "e": 13008
+        },
+        {
+          "w": "kulesiyle",
+          "s": 13008,
+          "e": 13545
+        },
+        {
+          "w": "karşılaştırır.",
+          "s": 13546,
+          "e": 14563
+        },
+        {
+          "w": "\"Benimki",
+          "s": 15770,
+          "e": 16249
+        },
+        {
+          "w": "daha",
+          "s": 16264,
+          "e": 16554
+        },
+        {
+          "w": "yüksek",
+          "s": 16555,
+          "e": 17005
+        },
+        {
+          "w": "ama",
+          "s": 17078,
+          "e": 17296
+        },
+        {
+          "w": "seninki",
+          "s": 17296,
+          "e": 17761
+        },
+        {
+          "w": "daha",
+          "s": 17761,
+          "e": 18051
+        },
+        {
+          "w": "geniş,\"",
+          "s": 18052,
+          "e": 18517
+        },
+        {
+          "w": "der",
+          "s": 18677,
+          "e": 19011
+        },
+        {
+          "w": "Nina",
+          "s": 19011,
+          "e": 19388
+        },
+        {
+          "w": "kızmadan.",
+          "s": 19418,
+          "e": 20086
+        },
+        {
+          "w": "Zoé:",
+          "s": 21322,
+          "e": 21627
+        },
+        {
+          "w": "\"Yarın",
+          "s": 21787,
+          "e": 22164
+        },
+        {
+          "w": "birleştirebiliriz!\"",
+          "s": 22165,
+          "e": 23429
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "zoe_cubes/tr/audio/p09.mp3",
+      "durationMs": 24424,
+      "matchRatio": 1.0,
+      "text": "Sınıf duvarına gerçek binaların fotoğrafları asılır. Katedral, beyaz ev, büyük taş köprü. Zoé yaklaşır, şekillere bakar: her yerde kare, dikdörtgen, üçgen. \"Mimarlar küplerimizle aynı şekilleri kullanır,\" der öğretmen. Zoé'ye bütün dünya dev bir yapı oyunu gibi gelir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sınıf",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "duvarına",
+          "s": 500,
+          "e": 994
+        },
+        {
+          "w": "gerçek",
+          "s": 994,
+          "e": 1502
+        },
+        {
+          "w": "binaların",
+          "s": 1503,
+          "e": 2157
+        },
+        {
+          "w": "fotoğrafları",
+          "s": 2157,
+          "e": 2927
+        },
+        {
+          "w": "asılır.",
+          "s": 2927,
+          "e": 3479
+        },
+        {
+          "w": "Katedral,",
+          "s": 4738,
+          "e": 5493
+        },
+        {
+          "w": "beyaz",
+          "s": 5552,
+          "e": 6060
+        },
+        {
+          "w": "ev,",
+          "s": 6075,
+          "e": 6351
+        },
+        {
+          "w": "büyük",
+          "s": 6424,
+          "e": 6801
+        },
+        {
+          "w": "taş",
+          "s": 6831,
+          "e": 7092
+        },
+        {
+          "w": "köprü.",
+          "s": 7093,
+          "e": 7572
+        },
+        {
+          "w": "Zoé",
+          "s": 8779,
+          "e": 8997
+        },
+        {
+          "w": "yaklaşır,",
+          "s": 9040,
+          "e": 9635
+        },
+        {
+          "w": "şekillere",
+          "s": 9738,
+          "e": 10377
+        },
+        {
+          "w": "bakar:",
+          "s": 10377,
+          "e": 10856
+        },
+        {
+          "w": "her",
+          "s": 11191,
+          "e": 11467
+        },
+        {
+          "w": "yerde",
+          "s": 11468,
+          "e": 11831
+        },
+        {
+          "w": "kare,",
+          "s": 11845,
+          "e": 12208
+        },
+        {
+          "w": "dikdörtgen,",
+          "s": 12281,
+          "e": 13109
+        },
+        {
+          "w": "üçgen.",
+          "s": 13212,
+          "e": 13778
+        },
+        {
+          "w": "\"Mimarlar",
+          "s": 14927,
+          "e": 15537
+        },
+        {
+          "w": "küplerimizle",
+          "s": 15537,
+          "e": 16350
+        },
+        {
+          "w": "aynı",
+          "s": 16351,
+          "e": 16714
+        },
+        {
+          "w": "şekilleri",
+          "s": 16715,
+          "e": 17296
+        },
+        {
+          "w": "kullanır,\"",
+          "s": 17311,
+          "e": 17877
+        },
+        {
+          "w": "der",
+          "s": 18037,
+          "e": 18313
+        },
+        {
+          "w": "öğretmen.",
+          "s": 18313,
+          "e": 18981
+        },
+        {
+          "w": "Zoé'ye",
+          "s": 20159,
+          "e": 20595
+        },
+        {
+          "w": "bütün",
+          "s": 20595,
+          "e": 20972
+        },
+        {
+          "w": "dünya",
+          "s": 20973,
+          "e": 21365
+        },
+        {
+          "w": "dev",
+          "s": 21380,
+          "e": 21641
+        },
+        {
+          "w": "bir",
+          "s": 21642,
+          "e": 21801
+        },
+        {
+          "w": "yapı",
+          "s": 21802,
+          "e": 22063
+        },
+        {
+          "w": "oyunu",
+          "s": 22063,
+          "e": 22426
+        },
+        {
+          "w": "gibi",
+          "s": 22427,
+          "e": 22703
+        },
+        {
+          "w": "gelir.",
+          "s": 22703,
+          "e": 23182
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "zoe_cubes/tr/audio/p10.mp3",
+      "durationMs": 21551,
+      "matchRatio": 1.0,
+      "text": "Defterine hayalindeki binayı çizer. On kat, çatıda bahçe, mavi kapı. Yarın küpleri nereye koyacağını oklarla gösterir. Elias omzunun üstünden bakar: \"Buraya bir nöbet kulesi koy.\" Zoé güler, turuncu kalemle minik burç ekler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Defterine",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "hayalindeki",
+          "s": 733,
+          "e": 1532
+        },
+        {
+          "w": "binayı",
+          "s": 1532,
+          "e": 2026
+        },
+        {
+          "w": "çizer.",
+          "s": 2026,
+          "e": 2549
+        },
+        {
+          "w": "On",
+          "s": 3793,
+          "e": 3952
+        },
+        {
+          "w": "kat,",
+          "s": 4026,
+          "e": 4360
+        },
+        {
+          "w": "çatıda",
+          "s": 4462,
+          "e": 4927
+        },
+        {
+          "w": "bahçe,",
+          "s": 4927,
+          "e": 5421
+        },
+        {
+          "w": "mavi",
+          "s": 5494,
+          "e": 5944
+        },
+        {
+          "w": "kapı.",
+          "s": 5944,
+          "e": 6350
+        },
+        {
+          "w": "Yarın",
+          "s": 7572,
+          "e": 7935
+        },
+        {
+          "w": "küpleri",
+          "s": 7950,
+          "e": 8444
+        },
+        {
+          "w": "nereye",
+          "s": 8444,
+          "e": 8865
+        },
+        {
+          "w": "koyacağını",
+          "s": 8880,
+          "e": 9548
+        },
+        {
+          "w": "oklarla",
+          "s": 9549,
+          "e": 10086
+        },
+        {
+          "w": "gösterir.",
+          "s": 10087,
+          "e": 10770
+        },
+        {
+          "w": "Elias",
+          "s": 11991,
+          "e": 12441
+        },
+        {
+          "w": "omzunun",
+          "s": 12456,
+          "e": 12993
+        },
+        {
+          "w": "üstünden",
+          "s": 13023,
+          "e": 13633
+        },
+        {
+          "w": "bakar:",
+          "s": 13633,
+          "e": 14112
+        },
+        {
+          "w": "\"Buraya",
+          "s": 14389,
+          "e": 14825
+        },
+        {
+          "w": "bir",
+          "s": 14825,
+          "e": 14941
+        },
+        {
+          "w": "nöbet",
+          "s": 14941,
+          "e": 15275
+        },
+        {
+          "w": "kulesi",
+          "s": 15290,
+          "e": 15667
+        },
+        {
+          "w": "koy.\"",
+          "s": 15668,
+          "e": 16045
+        },
+        {
+          "w": "Zoé",
+          "s": 17281,
+          "e": 17513
+        },
+        {
+          "w": "güler,",
+          "s": 17543,
+          "e": 18022
+        },
+        {
+          "w": "turuncu",
+          "s": 18139,
+          "e": 18604
+        },
+        {
+          "w": "kalemle",
+          "s": 18604,
+          "e": 19170
+        },
+        {
+          "w": "minik",
+          "s": 19171,
+          "e": 19490
+        },
+        {
+          "w": "burç",
+          "s": 19505,
+          "e": 19752
+        },
+        {
+          "w": "ekler.",
+          "s": 19796,
+          "e": 20275
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "zoe_cubes/tr/audio/p11.mp3",
+      "durationMs": 22936,
+      "matchRatio": 1.0,
+      "text": "İki kaleyi birleştirmek için küp sırası köprü yapar. Ama köprü ortada eğilir, küpler masaya yuvarlanır. \"Altta bir şey eksik,\" der Nina düşünceli. Zoé köprünün ortasına bir küp diker. Mucize: köprü sonunda durur! Bu ipucunu saklar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İki",
+          "s": 108,
+          "e": 355
+        },
+        {
+          "w": "kaleyi",
+          "s": 355,
+          "e": 747
+        },
+        {
+          "w": "birleştirmek",
+          "s": 747,
+          "e": 1560
+        },
+        {
+          "w": "için",
+          "s": 1561,
+          "e": 1909
+        },
+        {
+          "w": "küp",
+          "s": 1925,
+          "e": 2172
+        },
+        {
+          "w": "sırası",
+          "s": 2186,
+          "e": 2607
+        },
+        {
+          "w": "köprü",
+          "s": 2608,
+          "e": 2985
+        },
+        {
+          "w": "yapar.",
+          "s": 2986,
+          "e": 3465
+        },
+        {
+          "w": "Ama",
+          "s": 4723,
+          "e": 4941
+        },
+        {
+          "w": "köprü",
+          "s": 4941,
+          "e": 5333
+        },
+        {
+          "w": "ortada",
+          "s": 5334,
+          "e": 5813
+        },
+        {
+          "w": "eğilir,",
+          "s": 5813,
+          "e": 6321
+        },
+        {
+          "w": "küpler",
+          "s": 6468,
+          "e": 6933
+        },
+        {
+          "w": "masaya",
+          "s": 6933,
+          "e": 7369
+        },
+        {
+          "w": "yuvarlanır.",
+          "s": 7369,
+          "e": 8124
+        },
+        {
+          "w": "\"Altta",
+          "s": 9316,
+          "e": 9708
+        },
+        {
+          "w": "bir",
+          "s": 9723,
+          "e": 9853
+        },
+        {
+          "w": "şey",
+          "s": 9854,
+          "e": 10086
+        },
+        {
+          "w": "eksik,\"",
+          "s": 10087,
+          "e": 10537
+        },
+        {
+          "w": "der",
+          "s": 10654,
+          "e": 10988
+        },
+        {
+          "w": "Nina",
+          "s": 10988,
+          "e": 11365
+        },
+        {
+          "w": "düşünceli.",
+          "s": 11395,
+          "e": 12107
+        },
+        {
+          "w": "Zoé",
+          "s": 13328,
+          "e": 13560
+        },
+        {
+          "w": "köprünün",
+          "s": 13575,
+          "e": 14185
+        },
+        {
+          "w": "ortasına",
+          "s": 14215,
+          "e": 14810
+        },
+        {
+          "w": "bir",
+          "s": 14811,
+          "e": 14985
+        },
+        {
+          "w": "küp",
+          "s": 15000,
+          "e": 15232
+        },
+        {
+          "w": "diker.",
+          "s": 15247,
+          "e": 15755
+        },
+        {
+          "w": "Mucize:",
+          "s": 16933,
+          "e": 17572
+        },
+        {
+          "w": "köprü",
+          "s": 17718,
+          "e": 18139
+        },
+        {
+          "w": "sonunda",
+          "s": 18139,
+          "e": 18633
+        },
+        {
+          "w": "durur!",
+          "s": 18633,
+          "e": 19054
+        },
+        {
+          "w": "Bu",
+          "s": 20276,
+          "e": 20464
+        },
+        {
+          "w": "ipucunu",
+          "s": 20494,
+          "e": 21031
+        },
+        {
+          "w": "saklar.",
+          "s": 21031,
+          "e": 21626
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "zoe_cubes/tr/audio/p12.mp3",
+      "durationMs": 22413,
+      "matchRatio": 1.0,
+      "text": "Öğretmen meydan okur: üfleyince düşmeyen bir şey yapın. Zoé kulesine sert üfler: sallanır. Tabanı yine genişletir, küpleri tuğla gibi çapraz dizer. Bu kez kule neredeyse kıpırdamaz. \"Anladım,\" der Zoé: \"Altta ne kadar geniş, o kadar güçlü!\"",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "meydan",
+          "s": 689,
+          "e": 1125
+        },
+        {
+          "w": "okur:",
+          "s": 1140,
+          "e": 1532
+        },
+        {
+          "w": "üfleyince",
+          "s": 1794,
+          "e": 2360
+        },
+        {
+          "w": "düşmeyen",
+          "s": 2361,
+          "e": 2927
+        },
+        {
+          "w": "bir",
+          "s": 2927,
+          "e": 3028
+        },
+        {
+          "w": "şey",
+          "s": 3029,
+          "e": 3276
+        },
+        {
+          "w": "yapın.",
+          "s": 3276,
+          "e": 3682
+        },
+        {
+          "w": "Zoé",
+          "s": 4883,
+          "e": 5086
+        },
+        {
+          "w": "kulesine",
+          "s": 5116,
+          "e": 5697
+        },
+        {
+          "w": "sert",
+          "s": 5697,
+          "e": 6060
+        },
+        {
+          "w": "üfler:",
+          "s": 6075,
+          "e": 6598
+        },
+        {
+          "w": "sallanır.",
+          "s": 6802,
+          "e": 7543
+        },
+        {
+          "w": "Tabanı",
+          "s": 8720,
+          "e": 9112
+        },
+        {
+          "w": "yine",
+          "s": 9113,
+          "e": 9418
+        },
+        {
+          "w": "genişletir,",
+          "s": 9418,
+          "e": 10159
+        },
+        {
+          "w": "küpleri",
+          "s": 10377,
+          "e": 10856
+        },
+        {
+          "w": "tuğla",
+          "s": 10857,
+          "e": 11176
+        },
+        {
+          "w": "gibi",
+          "s": 11177,
+          "e": 11424
+        },
+        {
+          "w": "çapraz",
+          "s": 11424,
+          "e": 11961
+        },
+        {
+          "w": "dizer.",
+          "s": 11962,
+          "e": 12441
+        },
+        {
+          "w": "Bu",
+          "s": 13648,
+          "e": 13807
+        },
+        {
+          "w": "kez",
+          "s": 13822,
+          "e": 14185
+        },
+        {
+          "w": "kule",
+          "s": 14186,
+          "e": 14476
+        },
+        {
+          "w": "neredeyse",
+          "s": 14476,
+          "e": 15217
+        },
+        {
+          "w": "kıpırdamaz.",
+          "s": 15232,
+          "e": 16089
+        },
+        {
+          "w": "\"Anladım,\"",
+          "s": 17281,
+          "e": 17818
+        },
+        {
+          "w": "der",
+          "s": 17877,
+          "e": 18196
+        },
+        {
+          "w": "Zoé:",
+          "s": 18197,
+          "e": 18502
+        },
+        {
+          "w": "\"Altta",
+          "s": 18735,
+          "e": 19083
+        },
+        {
+          "w": "ne",
+          "s": 19084,
+          "e": 19229
+        },
+        {
+          "w": "kadar",
+          "s": 19229,
+          "e": 19635
+        },
+        {
+          "w": "geniş,",
+          "s": 19636,
+          "e": 20057
+        },
+        {
+          "w": "o",
+          "s": 20203,
+          "e": 20290
+        },
+        {
+          "w": "kadar",
+          "s": 20305,
+          "e": 20711
+        },
+        {
+          "w": "güçlü!\"",
+          "s": 20712,
+          "e": 21206
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "zoe_cubes/tr/audio/p13.mp3",
+      "durationMs": 18051,
+      "matchRatio": 1.0,
+      "text": "Nina simetrik kule gösterir: solda ve sağda aynı küp sayısı. \"Ayna gibi,\" der. Zoé dener, çok güzel bulur. Ortaya yeşil küp, kalp gibi. Yaratımı dev küp çiçeğe benzer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Nina",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "simetrik",
+          "s": 587,
+          "e": 1095
+        },
+        {
+          "w": "kule",
+          "s": 1111,
+          "e": 1343
+        },
+        {
+          "w": "gösterir:",
+          "s": 1343,
+          "e": 1968
+        },
+        {
+          "w": "solda",
+          "s": 2244,
+          "e": 2709
+        },
+        {
+          "w": "ve",
+          "s": 2709,
+          "e": 2883
+        },
+        {
+          "w": "sağda",
+          "s": 2884,
+          "e": 3305
+        },
+        {
+          "w": "aynı",
+          "s": 3305,
+          "e": 3653
+        },
+        {
+          "w": "küp",
+          "s": 3654,
+          "e": 3857
+        },
+        {
+          "w": "sayısı.",
+          "s": 3872,
+          "e": 4438
+        },
+        {
+          "w": "\"Ayna",
+          "s": 5683,
+          "e": 6046
+        },
+        {
+          "w": "gibi,\"",
+          "s": 6046,
+          "e": 6452
+        },
+        {
+          "w": "der.",
+          "s": 6598,
+          "e": 7034
+        },
+        {
+          "w": "Zoé",
+          "s": 8197,
+          "e": 8444
+        },
+        {
+          "w": "dener,",
+          "s": 8473,
+          "e": 8967
+        },
+        {
+          "w": "çok",
+          "s": 9084,
+          "e": 9360
+        },
+        {
+          "w": "güzel",
+          "s": 9360,
+          "e": 9781
+        },
+        {
+          "w": "bulur.",
+          "s": 9781,
+          "e": 10144
+        },
+        {
+          "w": "Ortaya",
+          "s": 11351,
+          "e": 11845
+        },
+        {
+          "w": "yeşil",
+          "s": 11845,
+          "e": 12251
+        },
+        {
+          "w": "küp,",
+          "s": 12267,
+          "e": 12543
+        },
+        {
+          "w": "kalp",
+          "s": 12674,
+          "e": 13008
+        },
+        {
+          "w": "gibi.",
+          "s": 13023,
+          "e": 13400
+        },
+        {
+          "w": "Yaratımı",
+          "s": 14593,
+          "e": 15188
+        },
+        {
+          "w": "dev",
+          "s": 15188,
+          "e": 15478
+        },
+        {
+          "w": "küp",
+          "s": 15508,
+          "e": 15740
+        },
+        {
+          "w": "çiçeğe",
+          "s": 15799,
+          "e": 16162
+        },
+        {
+          "w": "benzer.",
+          "s": 16162,
+          "e": 16772
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "zoe_cubes/tr/audio/p14.mp3",
+      "durationMs": 20376,
+      "matchRatio": 1.0,
+      "text": "Sabah sonunda her grup yapısını sunar. Zoé sakince anlatır: \"Önce kulem düştü, sonra tabanı genişlettim.\" Sınıf dikkatle dinler. Bitince herkes alkışlar. Zoé biraz kızarır ama kalbi tüy kadar hafif.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sabah",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "sonunda",
+          "s": 558,
+          "e": 1081
+        },
+        {
+          "w": "her",
+          "s": 1081,
+          "e": 1429
+        },
+        {
+          "w": "grup",
+          "s": 1430,
+          "e": 1706
+        },
+        {
+          "w": "yapısını",
+          "s": 1736,
+          "e": 2244
+        },
+        {
+          "w": "sunar.",
+          "s": 2244,
+          "e": 2709
+        },
+        {
+          "w": "Zoé",
+          "s": 3997,
+          "e": 4229
+        },
+        {
+          "w": "sakince",
+          "s": 4244,
+          "e": 4796
+        },
+        {
+          "w": "anlatır:",
+          "s": 4796,
+          "e": 5450
+        },
+        {
+          "w": "\"Önce",
+          "s": 5784,
+          "e": 6132
+        },
+        {
+          "w": "kulem",
+          "s": 6148,
+          "e": 6511
+        },
+        {
+          "w": "düştü,",
+          "s": 6526,
+          "e": 6991
+        },
+        {
+          "w": "sonra",
+          "s": 7165,
+          "e": 7557
+        },
+        {
+          "w": "tabanı",
+          "s": 7558,
+          "e": 7950
+        },
+        {
+          "w": "genişlettim.\"",
+          "s": 7950,
+          "e": 8778
+        },
+        {
+          "w": "Sınıf",
+          "s": 10145,
+          "e": 10537
+        },
+        {
+          "w": "dikkatle",
+          "s": 10552,
+          "e": 11133
+        },
+        {
+          "w": "dinler.",
+          "s": 11133,
+          "e": 11699
+        },
+        {
+          "w": "Bitince",
+          "s": 12936,
+          "e": 13561
+        },
+        {
+          "w": "herkes",
+          "s": 13561,
+          "e": 14098
+        },
+        {
+          "w": "alkışlar.",
+          "s": 14098,
+          "e": 14824
+        },
+        {
+          "w": "Zoé",
+          "s": 16090,
+          "e": 16337
+        },
+        {
+          "w": "biraz",
+          "s": 16351,
+          "e": 16801
+        },
+        {
+          "w": "kızarır",
+          "s": 16816,
+          "e": 17310
+        },
+        {
+          "w": "ama",
+          "s": 17398,
+          "e": 17659
+        },
+        {
+          "w": "kalbi",
+          "s": 17674,
+          "e": 18066
+        },
+        {
+          "w": "tüy",
+          "s": 18081,
+          "e": 18328
+        },
+        {
+          "w": "kadar",
+          "s": 18328,
+          "e": 18691
+        },
+        {
+          "w": "hafif.",
+          "s": 18691,
+          "e": 19170
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "zoe_cubes/tr/audio/p15.mp3",
+      "durationMs": 23092,
+      "matchRatio": 1.0,
+      "text": "Teneffüsten dönünce Zoé avluya yeni gözle bakar. Merdiven basamakları üst üste küp gibi. Pencereler dikdörtgen; yemekhane çatısı üçgen. \"Şekiller her yerde!\" diye haykırır Elias'a. Elias başını sallar: \"Gerçek bir mimar oldun.\"",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Teneffüsten",
+          "s": 108,
+          "e": 921
+        },
+        {
+          "w": "dönünce",
+          "s": 922,
+          "e": 1401
+        },
+        {
+          "w": "Zoé",
+          "s": 1401,
+          "e": 1648
+        },
+        {
+          "w": "avluya",
+          "s": 1663,
+          "e": 2171
+        },
+        {
+          "w": "yeni",
+          "s": 2186,
+          "e": 2476
+        },
+        {
+          "w": "gözle",
+          "s": 2477,
+          "e": 2869
+        },
+        {
+          "w": "bakar.",
+          "s": 2869,
+          "e": 3377
+        },
+        {
+          "w": "Merdiven",
+          "s": 4665,
+          "e": 5304
+        },
+        {
+          "w": "basamakları",
+          "s": 5305,
+          "e": 6075
+        },
+        {
+          "w": "üst",
+          "s": 6090,
+          "e": 6409
+        },
+        {
+          "w": "üste",
+          "s": 6409,
+          "e": 6743
+        },
+        {
+          "w": "küp",
+          "s": 6744,
+          "e": 6991
+        },
+        {
+          "w": "gibi.",
+          "s": 7020,
+          "e": 7354
+        },
+        {
+          "w": "Pencereler",
+          "s": 8546,
+          "e": 9258
+        },
+        {
+          "w": "dikdörtgen;",
+          "s": 9258,
+          "e": 10086
+        },
+        {
+          "w": "yemekhane",
+          "s": 10218,
+          "e": 10828
+        },
+        {
+          "w": "çatısı",
+          "s": 10828,
+          "e": 11234
+        },
+        {
+          "w": "üçgen.",
+          "s": 11235,
+          "e": 11860
+        },
+        {
+          "w": "\"Şekiller",
+          "s": 13023,
+          "e": 13749
+        },
+        {
+          "w": "her",
+          "s": 13750,
+          "e": 14084
+        },
+        {
+          "w": "yerde!\"",
+          "s": 14084,
+          "e": 14621
+        },
+        {
+          "w": "diye",
+          "s": 15828,
+          "e": 16162
+        },
+        {
+          "w": "haykırır",
+          "s": 16162,
+          "e": 16787
+        },
+        {
+          "w": "Elias'a.",
+          "s": 16787,
+          "e": 17455
+        },
+        {
+          "w": "Elias",
+          "s": 18677,
+          "e": 19113
+        },
+        {
+          "w": "başını",
+          "s": 19113,
+          "e": 19519
+        },
+        {
+          "w": "sallar:",
+          "s": 19520,
+          "e": 20086
+        },
+        {
+          "w": "\"Gerçek",
+          "s": 20261,
+          "e": 20798
+        },
+        {
+          "w": "bir",
+          "s": 20799,
+          "e": 20958
+        },
+        {
+          "w": "mimar",
+          "s": 20959,
+          "e": 21351
+        },
+        {
+          "w": "oldun.\"",
+          "s": 21351,
+          "e": 21830
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "zoe_cubes/tr/audio/p16.mp3",
+      "durationMs": 23380,
+      "matchRatio": 1.0,
+      "text": "Ayrılmadan önce öğretmen Zoé'ye bir kağıda plan çizdirir. Renkleri, yükseklikleri, yarınki fikirleri not eder. Zoé kağıdı özenle çantaya koyar. \"Daha yüksek yapmak için döneceğim,\" diye küplere söz verir. Dışarıda güneş okul duvarlarında büyük bir kale gibi parlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ayrılmadan",
+          "s": 108,
+          "e": 849
+        },
+        {
+          "w": "önce",
+          "s": 863,
+          "e": 1182
+        },
+        {
+          "w": "öğretmen",
+          "s": 1183,
+          "e": 1808
+        },
+        {
+          "w": "Zoé'ye",
+          "s": 1808,
+          "e": 2185
+        },
+        {
+          "w": "bir",
+          "s": 2186,
+          "e": 2302
+        },
+        {
+          "w": "kağıda",
+          "s": 2317,
+          "e": 2767
+        },
+        {
+          "w": "plan",
+          "s": 2768,
+          "e": 3145
+        },
+        {
+          "w": "çizdirir.",
+          "s": 3145,
+          "e": 3828
+        },
+        {
+          "w": "Renkleri,",
+          "s": 5029,
+          "e": 5668
+        },
+        {
+          "w": "yükseklikleri,",
+          "s": 5712,
+          "e": 6627
+        },
+        {
+          "w": "yarınki",
+          "s": 6758,
+          "e": 7194
+        },
+        {
+          "w": "fikirleri",
+          "s": 7194,
+          "e": 7746
+        },
+        {
+          "w": "not",
+          "s": 7747,
+          "e": 8023
+        },
+        {
+          "w": "eder.",
+          "s": 8023,
+          "e": 8444
+        },
+        {
+          "w": "Zoé",
+          "s": 9665,
+          "e": 9897
+        },
+        {
+          "w": "kağıdı",
+          "s": 9927,
+          "e": 10406
+        },
+        {
+          "w": "özenle",
+          "s": 10421,
+          "e": 11002
+        },
+        {
+          "w": "çantaya",
+          "s": 11017,
+          "e": 11540
+        },
+        {
+          "w": "koyar.",
+          "s": 11555,
+          "e": 12005
+        },
+        {
+          "w": "\"Daha",
+          "s": 13284,
+          "e": 13589
+        },
+        {
+          "w": "yüksek",
+          "s": 13590,
+          "e": 14011
+        },
+        {
+          "w": "yapmak",
+          "s": 14011,
+          "e": 14403
+        },
+        {
+          "w": "için",
+          "s": 14418,
+          "e": 14708
+        },
+        {
+          "w": "döneceğim,\"",
+          "s": 14709,
+          "e": 15406
+        },
+        {
+          "w": "diye",
+          "s": 15595,
+          "e": 15943
+        },
+        {
+          "w": "küplere",
+          "s": 15959,
+          "e": 16424
+        },
+        {
+          "w": "söz",
+          "s": 16424,
+          "e": 16729
+        },
+        {
+          "w": "verir.",
+          "s": 16729,
+          "e": 17135
+        },
+        {
+          "w": "Dışarıda",
+          "s": 18401,
+          "e": 18967
+        },
+        {
+          "w": "güneş",
+          "s": 18968,
+          "e": 19389
+        },
+        {
+          "w": "okul",
+          "s": 19389,
+          "e": 19679
+        },
+        {
+          "w": "duvarlarında",
+          "s": 19680,
+          "e": 20508
+        },
+        {
+          "w": "büyük",
+          "s": 20508,
+          "e": 20856
+        },
+        {
+          "w": "bir",
+          "s": 20857,
+          "e": 20958
+        },
+        {
+          "w": "kale",
+          "s": 20959,
+          "e": 21278
+        },
+        {
+          "w": "gibi",
+          "s": 21279,
+          "e": 21511
+        },
+        {
+          "w": "parlar.",
+          "s": 21511,
+          "e": 22048
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "zoe_cubes/tr/audio/p17.mp3",
+      "durationMs": 22909,
+      "matchRatio": 1.0,
+      "text": "Akşam yatak odasında Zoé kule taklit etmek için kitap yığar. Katları sayar, günkü yapısıyla karşılaştırır. Anne gelir yanına oturur: \"Kaleni anlat.\" Zoé uzun uzun anlatır, elleri havada çizer. Uyurken küplerin yıldızlara yükseldiğini rüyasında görür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Akşam",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "yatak",
+          "s": 616,
+          "e": 979
+        },
+        {
+          "w": "odasında",
+          "s": 980,
+          "e": 1575
+        },
+        {
+          "w": "Zoé",
+          "s": 1576,
+          "e": 1794
+        },
+        {
+          "w": "kule",
+          "s": 1808,
+          "e": 2069
+        },
+        {
+          "w": "taklit",
+          "s": 2084,
+          "e": 2520
+        },
+        {
+          "w": "etmek",
+          "s": 2520,
+          "e": 2854
+        },
+        {
+          "w": "için",
+          "s": 2855,
+          "e": 3131
+        },
+        {
+          "w": "kitap",
+          "s": 3131,
+          "e": 3537
+        },
+        {
+          "w": "yığar.",
+          "s": 3552,
+          "e": 3973
+        },
+        {
+          "w": "Katları",
+          "s": 5305,
+          "e": 5784
+        },
+        {
+          "w": "sayar,",
+          "s": 5784,
+          "e": 6249
+        },
+        {
+          "w": "günkü",
+          "s": 6380,
+          "e": 6845
+        },
+        {
+          "w": "yapısıyla",
+          "s": 6845,
+          "e": 7382
+        },
+        {
+          "w": "karşılaştırır.",
+          "s": 7383,
+          "e": 8400
+        },
+        {
+          "w": "Anne",
+          "s": 9578,
+          "e": 9912
+        },
+        {
+          "w": "gelir",
+          "s": 9912,
+          "e": 10260
+        },
+        {
+          "w": "yanına",
+          "s": 10261,
+          "e": 10638
+        },
+        {
+          "w": "oturur:",
+          "s": 10639,
+          "e": 11133
+        },
+        {
+          "w": "\"Kaleni",
+          "s": 11308,
+          "e": 11802
+        },
+        {
+          "w": "anlat.\"",
+          "s": 11802,
+          "e": 12238
+        },
+        {
+          "w": "Zoé",
+          "s": 13546,
+          "e": 13822
+        },
+        {
+          "w": "uzun",
+          "s": 13851,
+          "e": 14228
+        },
+        {
+          "w": "uzun",
+          "s": 14244,
+          "e": 14563
+        },
+        {
+          "w": "anlatır,",
+          "s": 14563,
+          "e": 15144
+        },
+        {
+          "w": "elleri",
+          "s": 15348,
+          "e": 15769
+        },
+        {
+          "w": "havada",
+          "s": 15770,
+          "e": 16176
+        },
+        {
+          "w": "çizer.",
+          "s": 16177,
+          "e": 16685
+        },
+        {
+          "w": "Uyurken",
+          "s": 17906,
+          "e": 18516
+        },
+        {
+          "w": "küplerin",
+          "s": 18531,
+          "e": 19097
+        },
+        {
+          "w": "yıldızlara",
+          "s": 19098,
+          "e": 19737
+        },
+        {
+          "w": "yükseldiğini",
+          "s": 19738,
+          "e": 20551
+        },
+        {
+          "w": "rüyasında",
+          "s": 20552,
+          "e": 21249
+        },
+        {
+          "w": "görür.",
+          "s": 21250,
+          "e": 21686
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "zoe_cubes/tr/audio/p18.mp3",
+      "durationMs": 23040,
+      "matchRatio": 1.0,
+      "text": "Ertesi sabah Zoé küp masasına ilk gelir. Yalnız beklemez: hemen Elias ve Nina'yı davet eder. \"Bugün sınıfın en büyük kalesini birlikte yapacağız!\" Üç arkadaş en sevdikleri renkle işe koyulur. Zoé fikir paylaşmanın yapmayı daha neşeli yaptığını anlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ertesi",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "sabah",
+          "s": 631,
+          "e": 1067
+        },
+        {
+          "w": "Zoé",
+          "s": 1081,
+          "e": 1313
+        },
+        {
+          "w": "küp",
+          "s": 1314,
+          "e": 1561
+        },
+        {
+          "w": "masasına",
+          "s": 1576,
+          "e": 2128
+        },
+        {
+          "w": "ilk",
+          "s": 2128,
+          "e": 2404
+        },
+        {
+          "w": "gelir.",
+          "s": 2419,
+          "e": 2869
+        },
+        {
+          "w": "Yalnız",
+          "s": 4069,
+          "e": 4563
+        },
+        {
+          "w": "beklemez:",
+          "s": 4563,
+          "e": 5275
+        },
+        {
+          "w": "hemen",
+          "s": 5523,
+          "e": 5973
+        },
+        {
+          "w": "Elias",
+          "s": 5988,
+          "e": 6467
+        },
+        {
+          "w": "ve",
+          "s": 6482,
+          "e": 6641
+        },
+        {
+          "w": "Nina'yı",
+          "s": 6642,
+          "e": 7165
+        },
+        {
+          "w": "davet",
+          "s": 7165,
+          "e": 7586
+        },
+        {
+          "w": "eder.",
+          "s": 7587,
+          "e": 8008
+        },
+        {
+          "w": "\"Bugün",
+          "s": 9302,
+          "e": 9679
+        },
+        {
+          "w": "sınıfın",
+          "s": 9680,
+          "e": 10188
+        },
+        {
+          "w": "en",
+          "s": 10247,
+          "e": 10479
+        },
+        {
+          "w": "büyük",
+          "s": 10494,
+          "e": 10799
+        },
+        {
+          "w": "kalesini",
+          "s": 10813,
+          "e": 11307
+        },
+        {
+          "w": "birlikte",
+          "s": 11308,
+          "e": 11802
+        },
+        {
+          "w": "yapacağız!\"",
+          "s": 11802,
+          "e": 12528
+        },
+        {
+          "w": "Üç",
+          "s": 13764,
+          "e": 13909
+        },
+        {
+          "w": "arkadaş",
+          "s": 13997,
+          "e": 14651
+        },
+        {
+          "w": "en",
+          "s": 14665,
+          "e": 14883
+        },
+        {
+          "w": "sevdikleri",
+          "s": 14883,
+          "e": 15595
+        },
+        {
+          "w": "renkle",
+          "s": 15595,
+          "e": 16031
+        },
+        {
+          "w": "işe",
+          "s": 16031,
+          "e": 16278
+        },
+        {
+          "w": "koyulur.",
+          "s": 16279,
+          "e": 16831
+        },
+        {
+          "w": "Zoé",
+          "s": 18052,
+          "e": 18299
+        },
+        {
+          "w": "fikir",
+          "s": 18313,
+          "e": 18661
+        },
+        {
+          "w": "paylaşmanın",
+          "s": 18691,
+          "e": 19461
+        },
+        {
+          "w": "yapmayı",
+          "s": 19462,
+          "e": 19985
+        },
+        {
+          "w": "daha",
+          "s": 19985,
+          "e": 20275
+        },
+        {
+          "w": "neşeli",
+          "s": 20276,
+          "e": 20712
+        },
+        {
+          "w": "yaptığını",
+          "s": 20712,
+          "e": 21235
+        },
+        {
+          "w": "anlar.",
+          "s": 21235,
+          "e": 21685
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "zoe_cubes/tr/audio/p19.mp3",
+      "durationMs": 25600,
+      "matchRatio": 1.0,
+      "text": "Birlikte bütün masayı dolduran dev kale yaparlar. Kuleler, duvarlar, iki parça arası köprü, hatta yeşil küplerden bahçe. Öğretmen sınıf duvarı için fotoğraf çeker. Zoé objektife bakıp gülümser: hiç bu kadar gururlu olmamıştı. En mutlu eden ise arkadaşlarıyla birlikte inşa etmek.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Birlikte",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "bütün",
+          "s": 675,
+          "e": 1038
+        },
+        {
+          "w": "masayı",
+          "s": 1038,
+          "e": 1474
+        },
+        {
+          "w": "dolduran",
+          "s": 1474,
+          "e": 2099
+        },
+        {
+          "w": "dev",
+          "s": 2099,
+          "e": 2331
+        },
+        {
+          "w": "kale",
+          "s": 2346,
+          "e": 2636
+        },
+        {
+          "w": "yaparlar.",
+          "s": 2637,
+          "e": 3276
+        },
+        {
+          "w": "Kuleler,",
+          "s": 4578,
+          "e": 5086
+        },
+        {
+          "w": "duvarlar,",
+          "s": 5145,
+          "e": 5813
+        },
+        {
+          "w": "iki",
+          "s": 5944,
+          "e": 6176
+        },
+        {
+          "w": "parça",
+          "s": 6206,
+          "e": 6583
+        },
+        {
+          "w": "arası",
+          "s": 6584,
+          "e": 6947
+        },
+        {
+          "w": "köprü,",
+          "s": 6947,
+          "e": 7441
+        },
+        {
+          "w": "hatta",
+          "s": 7630,
+          "e": 8066
+        },
+        {
+          "w": "yeşil",
+          "s": 8081,
+          "e": 8458
+        },
+        {
+          "w": "küplerden",
+          "s": 8459,
+          "e": 9156
+        },
+        {
+          "w": "bahçe.",
+          "s": 9156,
+          "e": 9664
+        },
+        {
+          "w": "Öğretmen",
+          "s": 10828,
+          "e": 11467
+        },
+        {
+          "w": "sınıf",
+          "s": 11468,
+          "e": 11831
+        },
+        {
+          "w": "duvarı",
+          "s": 11845,
+          "e": 12237
+        },
+        {
+          "w": "için",
+          "s": 12238,
+          "e": 12601
+        },
+        {
+          "w": "fotoğraf",
+          "s": 12601,
+          "e": 13153
+        },
+        {
+          "w": "çeker.",
+          "s": 13168,
+          "e": 13662
+        },
+        {
+          "w": "Zoé",
+          "s": 14883,
+          "e": 15115
+        },
+        {
+          "w": "objektife",
+          "s": 15174,
+          "e": 15900
+        },
+        {
+          "w": "bakıp",
+          "s": 15901,
+          "e": 16264
+        },
+        {
+          "w": "gülümser:",
+          "s": 16279,
+          "e": 16904
+        },
+        {
+          "w": "hiç",
+          "s": 17238,
+          "e": 17456
+        },
+        {
+          "w": "bu",
+          "s": 17514,
+          "e": 17644
+        },
+        {
+          "w": "kadar",
+          "s": 17645,
+          "e": 18066
+        },
+        {
+          "w": "gururlu",
+          "s": 18066,
+          "e": 18472
+        },
+        {
+          "w": "olmamıştı.",
+          "s": 18473,
+          "e": 19185
+        },
+        {
+          "w": "En",
+          "s": 20392,
+          "e": 20537
+        },
+        {
+          "w": "mutlu",
+          "s": 20610,
+          "e": 20958
+        },
+        {
+          "w": "eden",
+          "s": 20959,
+          "e": 21278
+        },
+        {
+          "w": "ise",
+          "s": 21279,
+          "e": 21613
+        },
+        {
+          "w": "arkadaşlarıyla",
+          "s": 21656,
+          "e": 22702
+        },
+        {
+          "w": "birlikte",
+          "s": 22703,
+          "e": 23211
+        },
+        {
+          "w": "inşa",
+          "s": 23212,
+          "e": 23618
+        },
+        {
+          "w": "etmek.",
+          "s": 23619,
+          "e": 24069
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "zoe_cubes/tr/audio/p20.mp3",
+      "durationMs": 20167,
+      "matchRatio": 1.0,
+      "text": "Gün sonunda Zoé kaleyi küp küp nazikçe söker. Bu üzücü değildir: yarın yeni şekiller uydurulacaktır. Son küpleri kutuya koyarken teşekkür eder. Öğretmen fısıldar: \"Mimar ruhun var Zoé.\" Sihirli kelime…",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gün",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "sonunda",
+          "s": 384,
+          "e": 892
+        },
+        {
+          "w": "Zoé",
+          "s": 893,
+          "e": 1111
+        },
+        {
+          "w": "kaleyi",
+          "s": 1125,
+          "e": 1531
+        },
+        {
+          "w": "küp",
+          "s": 1561,
+          "e": 1793
+        },
+        {
+          "w": "küp",
+          "s": 1837,
+          "e": 2040
+        },
+        {
+          "w": "nazikçe",
+          "s": 2070,
+          "e": 2578
+        },
+        {
+          "w": "söker.",
+          "s": 2579,
+          "e": 3131
+        },
+        {
+          "w": "Bu",
+          "s": 4360,
+          "e": 4548
+        },
+        {
+          "w": "üzücü",
+          "s": 4549,
+          "e": 4955
+        },
+        {
+          "w": "değildir:",
+          "s": 4956,
+          "e": 5581
+        },
+        {
+          "w": "yarın",
+          "s": 5901,
+          "e": 6264
+        },
+        {
+          "w": "yeni",
+          "s": 6264,
+          "e": 6496
+        },
+        {
+          "w": "şekiller",
+          "s": 6497,
+          "e": 7122
+        },
+        {
+          "w": "uydurulacaktır.",
+          "s": 7122,
+          "e": 8183
+        },
+        {
+          "w": "Son",
+          "s": 9418,
+          "e": 9723
+        },
+        {
+          "w": "küpleri",
+          "s": 9738,
+          "e": 10203
+        },
+        {
+          "w": "kutuya",
+          "s": 10203,
+          "e": 10609
+        },
+        {
+          "w": "koyarken",
+          "s": 10625,
+          "e": 11293
+        },
+        {
+          "w": "teşekkür",
+          "s": 11293,
+          "e": 11859
+        },
+        {
+          "w": "eder.",
+          "s": 11860,
+          "e": 12266
+        },
+        {
+          "w": "Öğretmen",
+          "s": 13488,
+          "e": 14069
+        },
+        {
+          "w": "fısıldar:",
+          "s": 14069,
+          "e": 14752
+        },
+        {
+          "w": "\"Mimar",
+          "s": 14941,
+          "e": 15522
+        },
+        {
+          "w": "ruhun",
+          "s": 15523,
+          "e": 15886
+        },
+        {
+          "w": "var",
+          "s": 15901,
+          "e": 16191
+        },
+        {
+          "w": "Zoé.\"",
+          "s": 16191,
+          "e": 16510
+        },
+        {
+          "w": "Sihirli",
+          "s": 17732,
+          "e": 18298
+        },
+        {
+          "w": "kelime…",
+          "s": 18299,
+          "e": 18851
+        }
+      ]
+    }
+  ]
+}

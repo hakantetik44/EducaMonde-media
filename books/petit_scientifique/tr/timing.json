@@ -1,0 +1,859 @@
+{
+  "bookId": "gs_petit_scientifique",
+  "language": "tr",
+  "title": "Minik Bilim İnsanı",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "petit_scientifique/tr/audio/p01.mp3",
+      "durationMs": 8673,
+      "matchRatio": 1.0,
+      "text": "Leo önlüğünü ve büyüteci takar. Bugün bütün gün dışarıda: bahçede gerçek bir bilim günü!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Leo",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "önlüğünü",
+          "s": 471,
+          "e": 1139
+        },
+        {
+          "w": "ve",
+          "s": 1154,
+          "e": 1342
+        },
+        {
+          "w": "büyüteci",
+          "s": 1343,
+          "e": 1895
+        },
+        {
+          "w": "takar.",
+          "s": 1895,
+          "e": 2389
+        },
+        {
+          "w": "Bugün",
+          "s": 3662,
+          "e": 4054
+        },
+        {
+          "w": "bütün",
+          "s": 4069,
+          "e": 4446
+        },
+        {
+          "w": "gün",
+          "s": 4462,
+          "e": 4709
+        },
+        {
+          "w": "dışarıda:",
+          "s": 4709,
+          "e": 5348
+        },
+        {
+          "w": "bahçede",
+          "s": 5595,
+          "e": 6161
+        },
+        {
+          "w": "gerçek",
+          "s": 6162,
+          "e": 6656
+        },
+        {
+          "w": "bir",
+          "s": 6656,
+          "e": 6801
+        },
+        {
+          "w": "bilim",
+          "s": 6802,
+          "e": 7092
+        },
+        {
+          "w": "günü!",
+          "s": 7107,
+          "e": 7441
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "petit_scientifique/tr/audio/p02.mp3",
+      "durationMs": 10214,
+      "matchRatio": 1.0,
+      "text": "İlk deney sebze tarlasında: bitkiler neden suya ihtiyaç duyar? Leo kuru bir fide ile suladığı fideyi karşılaştırır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İlk",
+          "s": 108,
+          "e": 311
+        },
+        {
+          "w": "deney",
+          "s": 369,
+          "e": 717
+        },
+        {
+          "w": "sebze",
+          "s": 718,
+          "e": 1124
+        },
+        {
+          "w": "tarlasında:",
+          "s": 1125,
+          "e": 1924
+        },
+        {
+          "w": "bitkiler",
+          "s": 2201,
+          "e": 2796
+        },
+        {
+          "w": "neden",
+          "s": 2797,
+          "e": 3174
+        },
+        {
+          "w": "suya",
+          "s": 3175,
+          "e": 3465
+        },
+        {
+          "w": "ihtiyaç",
+          "s": 3465,
+          "e": 3959
+        },
+        {
+          "w": "duyar?",
+          "s": 4003,
+          "e": 4424
+        },
+        {
+          "w": "Leo",
+          "s": 5697,
+          "e": 6016
+        },
+        {
+          "w": "kuru",
+          "s": 6031,
+          "e": 6292
+        },
+        {
+          "w": "bir",
+          "s": 6293,
+          "e": 6496
+        },
+        {
+          "w": "fide",
+          "s": 6497,
+          "e": 6802
+        },
+        {
+          "w": "ile",
+          "s": 6802,
+          "e": 7063
+        },
+        {
+          "w": "suladığı",
+          "s": 7063,
+          "e": 7571
+        },
+        {
+          "w": "fideyi",
+          "s": 7572,
+          "e": 7935
+        },
+        {
+          "w": "karşılaştırır.",
+          "s": 7936,
+          "e": 8997
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "petit_scientifique/tr/audio/p03.mp3",
+      "durationMs": 8934,
+      "matchRatio": 1.0,
+      "text": "\"Dışarıdaki masada bunu ve şunu karıştırsam?\" Leo iki sıvıyı şişeye döker: kabarcıklar yükselir!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "\"Dışarıdaki",
+          "s": 108,
+          "e": 762
+        },
+        {
+          "w": "masada",
+          "s": 762,
+          "e": 1212
+        },
+        {
+          "w": "bunu",
+          "s": 1212,
+          "e": 1575
+        },
+        {
+          "w": "ve",
+          "s": 1576,
+          "e": 1735
+        },
+        {
+          "w": "şunu",
+          "s": 1736,
+          "e": 2026
+        },
+        {
+          "w": "karıştırsam?\"",
+          "s": 2026,
+          "e": 2883
+        },
+        {
+          "w": "Leo",
+          "s": 4113,
+          "e": 4476
+        },
+        {
+          "w": "iki",
+          "s": 4505,
+          "e": 4737
+        },
+        {
+          "w": "sıvıyı",
+          "s": 4752,
+          "e": 5144
+        },
+        {
+          "w": "şişeye",
+          "s": 5145,
+          "e": 5581
+        },
+        {
+          "w": "döker:",
+          "s": 5581,
+          "e": 6046
+        },
+        {
+          "w": "kabarcıklar",
+          "s": 6279,
+          "e": 7122
+        },
+        {
+          "w": "yükselir!",
+          "s": 7122,
+          "e": 7732
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "petit_scientifique/tr/audio/p04.mp3",
+      "durationMs": 10998,
+      "matchRatio": 1.0,
+      "text": "Başka soru! Şişenin yanında karınca yuvası görür. \"Ne düzenliler!\" Karınca sırasını çizer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Başka",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "soru!",
+          "s": 573,
+          "e": 994
+        },
+        {
+          "w": "Şişenin",
+          "s": 2194,
+          "e": 2760
+        },
+        {
+          "w": "yanında",
+          "s": 2761,
+          "e": 3226
+        },
+        {
+          "w": "karınca",
+          "s": 3241,
+          "e": 3778
+        },
+        {
+          "w": "yuvası",
+          "s": 3779,
+          "e": 4215
+        },
+        {
+          "w": "görür.",
+          "s": 4215,
+          "e": 4636
+        },
+        {
+          "w": "\"Ne",
+          "s": 5843,
+          "e": 6017
+        },
+        {
+          "w": "düzenliler!\"",
+          "s": 6017,
+          "e": 6845
+        },
+        {
+          "w": "Karınca",
+          "s": 8066,
+          "e": 8618
+        },
+        {
+          "w": "sırasını",
+          "s": 8619,
+          "e": 9214
+        },
+        {
+          "w": "çizer.",
+          "s": 9215,
+          "e": 9738
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "petit_scientifique/tr/audio/p05.mp3",
+      "durationMs": 11363,
+      "matchRatio": 1.0,
+      "text": "Gökyüzü bahçenin üstünde grileşir. \"Tohumlarımı sulayan yağmur nereden geliyor?\" diye merak eder; yukarı bakar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gökyüzü",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "bahçenin",
+          "s": 718,
+          "e": 1343
+        },
+        {
+          "w": "üstünde",
+          "s": 1372,
+          "e": 1909
+        },
+        {
+          "w": "grileşir.",
+          "s": 1910,
+          "e": 2622
+        },
+        {
+          "w": "\"Tohumlarımı",
+          "s": 3895,
+          "e": 4549
+        },
+        {
+          "w": "sulayan",
+          "s": 4549,
+          "e": 5101
+        },
+        {
+          "w": "yağmur",
+          "s": 5101,
+          "e": 5551
+        },
+        {
+          "w": "nereden",
+          "s": 5552,
+          "e": 6060
+        },
+        {
+          "w": "geliyor?\"",
+          "s": 6061,
+          "e": 6584
+        },
+        {
+          "w": "diye",
+          "s": 7834,
+          "e": 8139
+        },
+        {
+          "w": "merak",
+          "s": 8139,
+          "e": 8531
+        },
+        {
+          "w": "eder;",
+          "s": 8546,
+          "e": 8982
+        },
+        {
+          "w": "yukarı",
+          "s": 9215,
+          "e": 9607
+        },
+        {
+          "w": "bakar.",
+          "s": 9607,
+          "e": 10072
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "petit_scientifique/tr/audio/p06.mp3",
+      "durationMs": 11128,
+      "matchRatio": 1.0,
+      "text": "Yağmur durur. Bankta başka bir soru gelir: Leo mıknatıs çıkarır. Demir çivi yapışır; tahta çubuk yapışmaz.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yağmur",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "durur.",
+          "s": 675,
+          "e": 1081
+        },
+        {
+          "w": "Bankta",
+          "s": 2281,
+          "e": 2731
+        },
+        {
+          "w": "başka",
+          "s": 2732,
+          "e": 3124
+        },
+        {
+          "w": "bir",
+          "s": 3125,
+          "e": 3328
+        },
+        {
+          "w": "soru",
+          "s": 3328,
+          "e": 3604
+        },
+        {
+          "w": "gelir:",
+          "s": 3604,
+          "e": 4040
+        },
+        {
+          "w": "Leo",
+          "s": 4287,
+          "e": 4635
+        },
+        {
+          "w": "mıknatıs",
+          "s": 4636,
+          "e": 5188
+        },
+        {
+          "w": "çıkarır.",
+          "s": 5188,
+          "e": 5740
+        },
+        {
+          "w": "Demir",
+          "s": 6933,
+          "e": 7339
+        },
+        {
+          "w": "çivi",
+          "s": 7354,
+          "e": 7659
+        },
+        {
+          "w": "yapışır;",
+          "s": 7659,
+          "e": 8196
+        },
+        {
+          "w": "tahta",
+          "s": 8415,
+          "e": 8836
+        },
+        {
+          "w": "çubuk",
+          "s": 8851,
+          "e": 9185
+        },
+        {
+          "w": "yapışmaz.",
+          "s": 9200,
+          "e": 9912
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "petit_scientifique/tr/audio/p07.mp3",
+      "durationMs": 12826,
+      "matchRatio": 1.0,
+      "text": "Aynı gün akşam olur. Leo terasta teleskopunu kurar. \"Ay çok yakın!\" diye haykırır. Krater çizer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Aynı",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "gün",
+          "s": 471,
+          "e": 732
+        },
+        {
+          "w": "akşam",
+          "s": 762,
+          "e": 1241
+        },
+        {
+          "w": "olur.",
+          "s": 1241,
+          "e": 1546
+        },
+        {
+          "w": "Leo",
+          "s": 2761,
+          "e": 3109
+        },
+        {
+          "w": "terasta",
+          "s": 3110,
+          "e": 3676
+        },
+        {
+          "w": "teleskopunu",
+          "s": 3677,
+          "e": 4432
+        },
+        {
+          "w": "kurar.",
+          "s": 4433,
+          "e": 4854
+        },
+        {
+          "w": "\"Ay",
+          "s": 6119,
+          "e": 6322
+        },
+        {
+          "w": "çok",
+          "s": 6351,
+          "e": 6627
+        },
+        {
+          "w": "yakın!\"",
+          "s": 6642,
+          "e": 7092
+        },
+        {
+          "w": "diye",
+          "s": 8255,
+          "e": 8603
+        },
+        {
+          "w": "haykırır.",
+          "s": 8604,
+          "e": 9272
+        },
+        {
+          "w": "Krater",
+          "s": 10465,
+          "e": 11046
+        },
+        {
+          "w": "çizer.",
+          "s": 11046,
+          "e": 11554
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "petit_scientifique/tr/audio/p08.mp3",
+      "durationMs": 12147,
+      "matchRatio": 1.0,
+      "text": "Açık hava günü biter. Leo büyüteç, mıknatıs ve şişeyi kaşif sandığına koyar. Öğrenmiştir: sor, dene, not al.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Açık",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "hava",
+          "s": 442,
+          "e": 761
+        },
+        {
+          "w": "günü",
+          "s": 762,
+          "e": 1067
+        },
+        {
+          "w": "biter.",
+          "s": 1067,
+          "e": 1575
+        },
+        {
+          "w": "Leo",
+          "s": 2805,
+          "e": 3124
+        },
+        {
+          "w": "büyüteç,",
+          "s": 3125,
+          "e": 3677
+        },
+        {
+          "w": "mıknatıs",
+          "s": 3866,
+          "e": 4534
+        },
+        {
+          "w": "ve",
+          "s": 4534,
+          "e": 4679
+        },
+        {
+          "w": "şişeyi",
+          "s": 4680,
+          "e": 5145
+        },
+        {
+          "w": "kaşif",
+          "s": 5145,
+          "e": 5581
+        },
+        {
+          "w": "sandığına",
+          "s": 5581,
+          "e": 6191
+        },
+        {
+          "w": "koyar.",
+          "s": 6191,
+          "e": 6641
+        },
+        {
+          "w": "Öğrenmiştir:",
+          "s": 7906,
+          "e": 8821
+        },
+        {
+          "w": "sor,",
+          "s": 9055,
+          "e": 9534
+        },
+        {
+          "w": "dene,",
+          "s": 9636,
+          "e": 10086
+        },
+        {
+          "w": "not",
+          "s": 10261,
+          "e": 10580
+        },
+        {
+          "w": "al.",
+          "s": 10610,
+          "e": 10900
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "petit_scientifique/tr/audio/p09.mp3",
+      "durationMs": 11076,
+      "matchRatio": 1.0,
+      "text": "Uyumadan bütün bilim gününü yazar: tohumlar, kabarcıklar, karıncalar, yağmur, mıknatıs, Ay. Defter oklarla doludur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Uyumadan",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "bütün",
+          "s": 675,
+          "e": 1023
+        },
+        {
+          "w": "bilim",
+          "s": 1023,
+          "e": 1313
+        },
+        {
+          "w": "gününü",
+          "s": 1329,
+          "e": 1692
+        },
+        {
+          "w": "yazar:",
+          "s": 1692,
+          "e": 2171
+        },
+        {
+          "w": "tohumlar,",
+          "s": 2404,
+          "e": 3058
+        },
+        {
+          "w": "kabarcıklar,",
+          "s": 3175,
+          "e": 4047
+        },
+        {
+          "w": "karıncalar,",
+          "s": 4221,
+          "e": 5020
+        },
+        {
+          "w": "yağmur,",
+          "s": 5224,
+          "e": 5819
+        },
+        {
+          "w": "mıknatıs,",
+          "s": 5965,
+          "e": 6648
+        },
+        {
+          "w": "Ay.",
+          "s": 6736,
+          "e": 7041
+        },
+        {
+          "w": "Defter",
+          "s": 8270,
+          "e": 8749
+        },
+        {
+          "w": "oklarla",
+          "s": 8750,
+          "e": 9287
+        },
+        {
+          "w": "doludur.",
+          "s": 9287,
+          "e": 9839
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "petit_scientifique/tr/audio/p10.mp3",
+      "durationMs": 10998,
+      "matchRatio": 1.0,
+      "text": "Bir gün, birbirine bağlı birçok soru: bilim budur! Peki sen — bir sonraki sorun ne olacak? Sihirli kelime…",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bir",
+          "s": 108,
+          "e": 355
+        },
+        {
+          "w": "gün,",
+          "s": 355,
+          "e": 660
+        },
+        {
+          "w": "birbirine",
+          "s": 733,
+          "e": 1343
+        },
+        {
+          "w": "bağlı",
+          "s": 1343,
+          "e": 1691
+        },
+        {
+          "w": "birçok",
+          "s": 1692,
+          "e": 2113
+        },
+        {
+          "w": "soru:",
+          "s": 2113,
+          "e": 2505
+        },
+        {
+          "w": "bilim",
+          "s": 2666,
+          "e": 3029
+        },
+        {
+          "w": "budur!",
+          "s": 3029,
+          "e": 3465
+        },
+        {
+          "w": "Peki",
+          "s": 4665,
+          "e": 4955
+        },
+        {
+          "w": "sen",
+          "s": 4956,
+          "e": 5333
+        },
+        {
+          "w": "—",
+          "s": 5333,
+          "e": 5436
+        },
+        {
+          "w": "bir",
+          "s": 5436,
+          "e": 5683
+        },
+        {
+          "w": "sonraki",
+          "s": 5683,
+          "e": 6220
+        },
+        {
+          "w": "sorun",
+          "s": 6220,
+          "e": 6597
+        },
+        {
+          "w": "ne",
+          "s": 6598,
+          "e": 6757
+        },
+        {
+          "w": "olacak?",
+          "s": 6773,
+          "e": 7296
+        },
+        {
+          "w": "Sihirli",
+          "s": 8575,
+          "e": 9141
+        },
+        {
+          "w": "kelime…",
+          "s": 9142,
+          "e": 9694
+        }
+      ]
+    }
+  ]
+}

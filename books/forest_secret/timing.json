@@ -1,0 +1,2291 @@
+{
+  "bookId": "gs_forest_secret",
+  "language": "fr",
+  "title": "Le Secret de la Forêt",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "forest_secret/audio/p01.mp3",
+      "durationMs": 15125,
+      "matchRatio": 0.976,
+      "precision": 1.0,
+      "missing": [
+        "ecrie"
+      ],
+      "extra": [],
+      "transcript": "Thomas, Sarah et Léa s'amusent près de la cabane. Sarah trouve une boîte en métal doré cachée dans le sable. À l'intérieur, il y a un parchemin très ancien. On dirait une carte, s'écrit-elle. L'aventure commence.",
+      "words": [
+        {
+          "w": "Thomas,",
+          "s": 0,
+          "e": 320
+        },
+        {
+          "w": "Sarah",
+          "s": 600,
+          "e": 880
+        },
+        {
+          "w": "et",
+          "s": 880,
+          "e": 1100
+        },
+        {
+          "w": "Léa",
+          "s": 1100,
+          "e": 1340
+        },
+        {
+          "w": "s'amusent",
+          "s": 1340,
+          "e": 1840
+        },
+        {
+          "w": "près",
+          "s": 1840,
+          "e": 1960
+        },
+        {
+          "w": "de",
+          "s": 1960,
+          "e": 2080
+        },
+        {
+          "w": "la",
+          "s": 2080,
+          "e": 2200
+        },
+        {
+          "w": "cabane.",
+          "s": 2200,
+          "e": 2620
+        },
+        {
+          "w": "Sarah",
+          "s": 3000,
+          "e": 3600
+        },
+        {
+          "w": "trouve",
+          "s": 3600,
+          "e": 4140
+        },
+        {
+          "w": "une",
+          "s": 4140,
+          "e": 4400
+        },
+        {
+          "w": "boîte",
+          "s": 4400,
+          "e": 4920
+        },
+        {
+          "w": "en",
+          "s": 4920,
+          "e": 5480
+        },
+        {
+          "w": "métal",
+          "s": 5480,
+          "e": 5980
+        },
+        {
+          "w": "doré",
+          "s": 5980,
+          "e": 6440
+        },
+        {
+          "w": "cachée",
+          "s": 6440,
+          "e": 6960
+        },
+        {
+          "w": "dans",
+          "s": 6960,
+          "e": 7080
+        },
+        {
+          "w": "le",
+          "s": 7080,
+          "e": 7240
+        },
+        {
+          "w": "sable.",
+          "s": 7240,
+          "e": 7600
+        },
+        {
+          "w": "À",
+          "s": 7920,
+          "e": 8140
+        },
+        {
+          "w": "l'intérieur,",
+          "s": 8140,
+          "e": 8600
+        },
+        {
+          "w": "il",
+          "s": 8900,
+          "e": 9260
+        },
+        {
+          "w": "y",
+          "s": 9260,
+          "e": 9360
+        },
+        {
+          "w": "a",
+          "s": 9360,
+          "e": 9440
+        },
+        {
+          "w": "un",
+          "s": 9440,
+          "e": 9620
+        },
+        {
+          "w": "parchemin",
+          "s": 9620,
+          "e": 10140
+        },
+        {
+          "w": "très",
+          "s": 10140,
+          "e": 10320
+        },
+        {
+          "w": "ancien.",
+          "s": 10320,
+          "e": 10780
+        },
+        {
+          "w": "«",
+          "s": 10780,
+          "e": 10980
+        },
+        {
+          "w": "On",
+          "s": 10980,
+          "e": 11420
+        },
+        {
+          "w": "dirait",
+          "s": 11420,
+          "e": 11740
+        },
+        {
+          "w": "une",
+          "s": 11740,
+          "e": 12040
+        },
+        {
+          "w": "carte",
+          "s": 12040,
+          "e": 12460
+        },
+        {
+          "w": "!",
+          "s": 12460,
+          "e": 12560
+        },
+        {
+          "w": "»",
+          "s": 12560,
+          "e": 12660
+        },
+        {
+          "w": "s'écrie-t-elle.",
+          "s": 12660,
+          "e": 13280
+        },
+        {
+          "w": "L'aventure",
+          "s": 13580,
+          "e": 14300
+        },
+        {
+          "w": "commence.",
+          "s": 14300,
+          "e": 14760
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "forest_secret/audio/p02.mp3",
+      "durationMs": 12722,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "C'est une carte au trésor. Elle mène vers la forêt enchantée, là où les arbres sont géants. Les enfants décident de suivre les indices mystérieux. Ils veulent découvrir ce secret caché depuis longtemps.",
+      "words": [
+        {
+          "w": "C'est",
+          "s": 0,
+          "e": 320
+        },
+        {
+          "w": "une",
+          "s": 320,
+          "e": 500
+        },
+        {
+          "w": "carte",
+          "s": 500,
+          "e": 920
+        },
+        {
+          "w": "aux",
+          "s": 920,
+          "e": 1120
+        },
+        {
+          "w": "trésors",
+          "s": 1120,
+          "e": 1900
+        },
+        {
+          "w": "!",
+          "s": 1900,
+          "e": 2060
+        },
+        {
+          "w": "Elle",
+          "s": 2060,
+          "e": 2560
+        },
+        {
+          "w": "mène",
+          "s": 2560,
+          "e": 2920
+        },
+        {
+          "w": "vers",
+          "s": 2920,
+          "e": 3120
+        },
+        {
+          "w": "la",
+          "s": 3120,
+          "e": 3260
+        },
+        {
+          "w": "Forêt",
+          "s": 3260,
+          "e": 3540
+        },
+        {
+          "w": "Enchantée,",
+          "s": 3540,
+          "e": 4140
+        },
+        {
+          "w": "là",
+          "s": 4320,
+          "e": 4720
+        },
+        {
+          "w": "où",
+          "s": 4720,
+          "e": 4860
+        },
+        {
+          "w": "les",
+          "s": 4860,
+          "e": 5000
+        },
+        {
+          "w": "arbres",
+          "s": 5000,
+          "e": 5280
+        },
+        {
+          "w": "sont",
+          "s": 5280,
+          "e": 5500
+        },
+        {
+          "w": "géants.",
+          "s": 5500,
+          "e": 5800
+        },
+        {
+          "w": "Les",
+          "s": 5960,
+          "e": 6300
+        },
+        {
+          "w": "enfants",
+          "s": 6300,
+          "e": 6640
+        },
+        {
+          "w": "décident",
+          "s": 6640,
+          "e": 7160
+        },
+        {
+          "w": "de",
+          "s": 7160,
+          "e": 7300
+        },
+        {
+          "w": "suivre",
+          "s": 7300,
+          "e": 7580
+        },
+        {
+          "w": "les",
+          "s": 7580,
+          "e": 7840
+        },
+        {
+          "w": "indices",
+          "s": 7840,
+          "e": 8160
+        },
+        {
+          "w": "mystérieux.",
+          "s": 8160,
+          "e": 8780
+        },
+        {
+          "w": "Ils",
+          "s": 9540,
+          "e": 10100
+        },
+        {
+          "w": "veulent",
+          "s": 10100,
+          "e": 10300
+        },
+        {
+          "w": "découvrir",
+          "s": 10300,
+          "e": 10760
+        },
+        {
+          "w": "ce",
+          "s": 10760,
+          "e": 11080
+        },
+        {
+          "w": "secret",
+          "s": 11080,
+          "e": 11420
+        },
+        {
+          "w": "caché",
+          "s": 11420,
+          "e": 11860
+        },
+        {
+          "w": "depuis",
+          "s": 11860,
+          "e": 12080
+        },
+        {
+          "w": "longtemps.",
+          "s": 12080,
+          "e": 12420
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "forest_secret/audio/p03.mp3",
+      "durationMs": 13349,
+      "matchRatio": 1.0,
+      "precision": 0.946,
+      "missing": [],
+      "extra": [
+        "ile",
+        "et"
+      ],
+      "transcript": "L'air de la forêt est frais et sent la mousse. Première étape, le vieux chêne qui parle, l'île et a. Il marche prudemment en écoutant les branches craquer. Ils se sentent comme de vrais explorateurs.",
+      "words": [
+        {
+          "w": "L'air",
+          "s": 0,
+          "e": 420
+        },
+        {
+          "w": "de",
+          "s": 420,
+          "e": 600
+        },
+        {
+          "w": "la",
+          "s": 600,
+          "e": 760
+        },
+        {
+          "w": "forêt",
+          "s": 760,
+          "e": 1200
+        },
+        {
+          "w": "est",
+          "s": 1200,
+          "e": 1480
+        },
+        {
+          "w": "frais",
+          "s": 1480,
+          "e": 1900
+        },
+        {
+          "w": "et",
+          "s": 1900,
+          "e": 2200
+        },
+        {
+          "w": "sent",
+          "s": 2200,
+          "e": 2520
+        },
+        {
+          "w": "la",
+          "s": 2520,
+          "e": 2680
+        },
+        {
+          "w": "mousse.",
+          "s": 2680,
+          "e": 3080
+        },
+        {
+          "w": "«",
+          "s": 3080,
+          "e": 3580
+        },
+        {
+          "w": "Première",
+          "s": 3580,
+          "e": 4120
+        },
+        {
+          "w": "étape",
+          "s": 4120,
+          "e": 4620
+        },
+        {
+          "w": ":",
+          "s": 4620,
+          "e": 4800
+        },
+        {
+          "w": "le",
+          "s": 4800,
+          "e": 5240
+        },
+        {
+          "w": "vieux",
+          "s": 5240,
+          "e": 5660
+        },
+        {
+          "w": "Chêne",
+          "s": 5660,
+          "e": 5960
+        },
+        {
+          "w": "qui",
+          "s": 5960,
+          "e": 6140
+        },
+        {
+          "w": "parle,",
+          "s": 6140,
+          "e": 6560
+        },
+        {
+          "w": "»",
+          "s": 6560,
+          "e": 7160
+        },
+        {
+          "w": "lit",
+          "s": 7160,
+          "e": 7260
+        },
+        {
+          "w": "Léa.",
+          "s": 7580,
+          "e": 7720
+        },
+        {
+          "w": "Ils",
+          "s": 8180,
+          "e": 8380
+        },
+        {
+          "w": "marchent",
+          "s": 8380,
+          "e": 8660
+        },
+        {
+          "w": "prudemment",
+          "s": 8660,
+          "e": 9240
+        },
+        {
+          "w": "en",
+          "s": 9240,
+          "e": 9540
+        },
+        {
+          "w": "écoutant",
+          "s": 9540,
+          "e": 9920
+        },
+        {
+          "w": "les",
+          "s": 9920,
+          "e": 10060
+        },
+        {
+          "w": "branches",
+          "s": 10060,
+          "e": 10340
+        },
+        {
+          "w": "craquer.",
+          "s": 10340,
+          "e": 10760
+        },
+        {
+          "w": "Ils",
+          "s": 10980,
+          "e": 11500
+        },
+        {
+          "w": "se",
+          "s": 11500,
+          "e": 11680
+        },
+        {
+          "w": "sentent",
+          "s": 11680,
+          "e": 11940
+        },
+        {
+          "w": "comme",
+          "s": 11940,
+          "e": 12060
+        },
+        {
+          "w": "de",
+          "s": 12060,
+          "e": 12220
+        },
+        {
+          "w": "vrais",
+          "s": 12220,
+          "e": 12500
+        },
+        {
+          "w": "explorateurs.",
+          "s": 12500,
+          "e": 13060
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "forest_secret/audio/p04.mp3",
+      "durationMs": 13192,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Ils arrivent devant un arbre immense. Son tronc ressemble à un visage rigolo. Le vent murmure dans ses feuilles. C'est le chêne parlant ! Un petit oiseau bleu s'envole pour leur montrer le chemin.",
+      "words": [
+        {
+          "w": "Ils",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "arrivent",
+          "s": 180,
+          "e": 700
+        },
+        {
+          "w": "devant",
+          "s": 700,
+          "e": 1040
+        },
+        {
+          "w": "un",
+          "s": 1040,
+          "e": 1340
+        },
+        {
+          "w": "arbre",
+          "s": 1340,
+          "e": 1720
+        },
+        {
+          "w": "immense.",
+          "s": 1720,
+          "e": 2380
+        },
+        {
+          "w": "Son",
+          "s": 2580,
+          "e": 2920
+        },
+        {
+          "w": "tronc",
+          "s": 2920,
+          "e": 3360
+        },
+        {
+          "w": "ressemble",
+          "s": 3360,
+          "e": 4160
+        },
+        {
+          "w": "à",
+          "s": 4160,
+          "e": 4260
+        },
+        {
+          "w": "un",
+          "s": 4260,
+          "e": 4400
+        },
+        {
+          "w": "visage",
+          "s": 4400,
+          "e": 4840
+        },
+        {
+          "w": "rigolo.",
+          "s": 4840,
+          "e": 5360
+        },
+        {
+          "w": "Le",
+          "s": 5640,
+          "e": 6040
+        },
+        {
+          "w": "vent",
+          "s": 6040,
+          "e": 6260
+        },
+        {
+          "w": "murmure",
+          "s": 6260,
+          "e": 6860
+        },
+        {
+          "w": "dans",
+          "s": 6860,
+          "e": 7020
+        },
+        {
+          "w": "ses",
+          "s": 7020,
+          "e": 7220
+        },
+        {
+          "w": "feuilles.",
+          "s": 7220,
+          "e": 7580
+        },
+        {
+          "w": "C'est",
+          "s": 7720,
+          "e": 8100
+        },
+        {
+          "w": "le",
+          "s": 8100,
+          "e": 8220
+        },
+        {
+          "w": "Chêne",
+          "s": 8220,
+          "e": 8520
+        },
+        {
+          "w": "Parlant",
+          "s": 8520,
+          "e": 9060
+        },
+        {
+          "w": "!",
+          "s": 9060,
+          "e": 9240
+        },
+        {
+          "w": "Un",
+          "s": 9240,
+          "e": 9640
+        },
+        {
+          "w": "petit",
+          "s": 9640,
+          "e": 9980
+        },
+        {
+          "w": "oiseau",
+          "s": 9980,
+          "e": 10600
+        },
+        {
+          "w": "bleu",
+          "s": 10600,
+          "e": 10920
+        },
+        {
+          "w": "s'envole",
+          "s": 10920,
+          "e": 11500
+        },
+        {
+          "w": "pour",
+          "s": 11500,
+          "e": 11800
+        },
+        {
+          "w": "leur",
+          "s": 11800,
+          "e": 12000
+        },
+        {
+          "w": "montrer",
+          "s": 12000,
+          "e": 12400
+        },
+        {
+          "w": "le",
+          "s": 12400,
+          "e": 12600
+        },
+        {
+          "w": "chemin.",
+          "s": 12600,
+          "e": 12900
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "forest_secret/audio/p05.mp3",
+      "durationMs": 12251,
+      "matchRatio": 0.947,
+      "precision": 1.0,
+      "missing": [
+        "pour",
+        "passer"
+      ],
+      "extra": [],
+      "transcript": "Il arrive près d'une rivière qui scintille sous le soleil. L'eau est si claire, il faut sauter sur de grandes pierres plates. C'est un peu difficile, mais ils s'entraident tous les trois.",
+      "words": [
+        {
+          "w": "Ils",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "arrivent",
+          "s": 160,
+          "e": 500
+        },
+        {
+          "w": "près",
+          "s": 500,
+          "e": 800
+        },
+        {
+          "w": "d'une",
+          "s": 800,
+          "e": 1020
+        },
+        {
+          "w": "rivière",
+          "s": 1020,
+          "e": 1500
+        },
+        {
+          "w": "qui",
+          "s": 1500,
+          "e": 1760
+        },
+        {
+          "w": "scintille",
+          "s": 1760,
+          "e": 2320
+        },
+        {
+          "w": "sous",
+          "s": 2320,
+          "e": 2560
+        },
+        {
+          "w": "le",
+          "s": 2560,
+          "e": 2700
+        },
+        {
+          "w": "soleil.",
+          "s": 2700,
+          "e": 3120
+        },
+        {
+          "w": "L'eau",
+          "s": 3660,
+          "e": 4320
+        },
+        {
+          "w": "est",
+          "s": 4320,
+          "e": 4500
+        },
+        {
+          "w": "si",
+          "s": 4500,
+          "e": 4760
+        },
+        {
+          "w": "claire",
+          "s": 4760,
+          "e": 5180
+        },
+        {
+          "w": "!",
+          "s": 5180,
+          "e": 5266
+        },
+        {
+          "w": "Pour",
+          "s": 5266,
+          "e": 5353
+        },
+        {
+          "w": "passer,",
+          "s": 5353,
+          "e": 5440
+        },
+        {
+          "w": "il",
+          "s": 5440,
+          "e": 6640
+        },
+        {
+          "w": "faut",
+          "s": 6640,
+          "e": 6780
+        },
+        {
+          "w": "sauter",
+          "s": 6780,
+          "e": 7140
+        },
+        {
+          "w": "sur",
+          "s": 7140,
+          "e": 7360
+        },
+        {
+          "w": "de",
+          "s": 7360,
+          "e": 7480
+        },
+        {
+          "w": "grandes",
+          "s": 7480,
+          "e": 7720
+        },
+        {
+          "w": "pierres",
+          "s": 7720,
+          "e": 8040
+        },
+        {
+          "w": "plates.",
+          "s": 8040,
+          "e": 8280
+        },
+        {
+          "w": "C'est",
+          "s": 8660,
+          "e": 9100
+        },
+        {
+          "w": "un",
+          "s": 9100,
+          "e": 9200
+        },
+        {
+          "w": "peu",
+          "s": 9200,
+          "e": 9320
+        },
+        {
+          "w": "difficile,",
+          "s": 9320,
+          "e": 9840
+        },
+        {
+          "w": "mais",
+          "s": 10120,
+          "e": 10600
+        },
+        {
+          "w": "ils",
+          "s": 10600,
+          "e": 10940
+        },
+        {
+          "w": "s'entraident",
+          "s": 10940,
+          "e": 11460
+        },
+        {
+          "w": "tous",
+          "s": 11460,
+          "e": 11660
+        },
+        {
+          "w": "les",
+          "s": 11660,
+          "e": 11820
+        },
+        {
+          "w": "trois.",
+          "s": 11820,
+          "e": 12000
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "forest_secret/audio/p06.mp3",
+      "durationMs": 12722,
+      "matchRatio": 0.941,
+      "precision": 0.941,
+      "missing": [
+        "hisse",
+        "on"
+      ],
+      "extra": [
+        "issez",
+        "un"
+      ],
+      "transcript": "« Issez ! On a réussi ! » dit Sarah. La lumière est d'un vert magnifique. Les fleurs ici sont géantes et brillantes. Un se croirait dans un monde magique, caché au cœur de la nature sauvage.",
+      "words": [
+        {
+          "w": "«",
+          "s": 0,
+          "e": 213
+        },
+        {
+          "w": "Hisse",
+          "s": 213,
+          "e": 426
+        },
+        {
+          "w": "!",
+          "s": 426,
+          "e": 640
+        },
+        {
+          "w": "On",
+          "s": 640,
+          "e": 1060
+        },
+        {
+          "w": "a",
+          "s": 1060,
+          "e": 1280
+        },
+        {
+          "w": "réussi",
+          "s": 1280,
+          "e": 1720
+        },
+        {
+          "w": "!",
+          "s": 1720,
+          "e": 2000
+        },
+        {
+          "w": "»",
+          "s": 2000,
+          "e": 2280
+        },
+        {
+          "w": "dit",
+          "s": 2280,
+          "e": 2560
+        },
+        {
+          "w": "Sarah.",
+          "s": 2560,
+          "e": 2860
+        },
+        {
+          "w": "La",
+          "s": 3200,
+          "e": 3760
+        },
+        {
+          "w": "lumière",
+          "s": 3760,
+          "e": 4120
+        },
+        {
+          "w": "est",
+          "s": 4120,
+          "e": 4460
+        },
+        {
+          "w": "d'un",
+          "s": 4460,
+          "e": 4640
+        },
+        {
+          "w": "vert",
+          "s": 4640,
+          "e": 4860
+        },
+        {
+          "w": "magnifique.",
+          "s": 4860,
+          "e": 5500
+        },
+        {
+          "w": "Les",
+          "s": 5720,
+          "e": 6100
+        },
+        {
+          "w": "fleurs",
+          "s": 6100,
+          "e": 6500
+        },
+        {
+          "w": "ici",
+          "s": 6500,
+          "e": 6720
+        },
+        {
+          "w": "sont",
+          "s": 6720,
+          "e": 7140
+        },
+        {
+          "w": "géantes",
+          "s": 7140,
+          "e": 7620
+        },
+        {
+          "w": "et",
+          "s": 7620,
+          "e": 7760
+        },
+        {
+          "w": "brillantes.",
+          "s": 7760,
+          "e": 8340
+        },
+        {
+          "w": "On",
+          "s": 8340,
+          "e": 8880
+        },
+        {
+          "w": "se",
+          "s": 8880,
+          "e": 9080
+        },
+        {
+          "w": "croirait",
+          "s": 9080,
+          "e": 9500
+        },
+        {
+          "w": "dans",
+          "s": 9500,
+          "e": 9660
+        },
+        {
+          "w": "un",
+          "s": 9660,
+          "e": 9820
+        },
+        {
+          "w": "monde",
+          "s": 9820,
+          "e": 10060
+        },
+        {
+          "w": "magique,",
+          "s": 10060,
+          "e": 10600
+        },
+        {
+          "w": "caché",
+          "s": 10600,
+          "e": 11160
+        },
+        {
+          "w": "au",
+          "s": 11160,
+          "e": 11240
+        },
+        {
+          "w": "cœur",
+          "s": 11240,
+          "e": 11460
+        },
+        {
+          "w": "de",
+          "s": 11460,
+          "e": 11620
+        },
+        {
+          "w": "la",
+          "s": 11620,
+          "e": 11700
+        },
+        {
+          "w": "nature",
+          "s": 11700,
+          "e": 11960
+        },
+        {
+          "w": "sauvage.",
+          "s": 11960,
+          "e": 12480
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "forest_secret/audio/p07.mp3",
+      "durationMs": 11285,
+      "matchRatio": 0.972,
+      "precision": 0.972,
+      "missing": [
+        "chuchote"
+      ],
+      "extra": [
+        "pchut"
+      ],
+      "transcript": "Sur la carte, il y a des champignons rouges en cercle. Le cercle des fées. Pchut, Léa. Au milieu, il y a une pierre avec un message gravé. Le mystère devient de plus en plus passionnant.",
+      "words": [
+        {
+          "w": "Sur",
+          "s": 0,
+          "e": 300
+        },
+        {
+          "w": "la",
+          "s": 300,
+          "e": 500
+        },
+        {
+          "w": "carte,",
+          "s": 500,
+          "e": 800
+        },
+        {
+          "w": "il",
+          "s": 1220,
+          "e": 1280
+        },
+        {
+          "w": "y",
+          "s": 1280,
+          "e": 1340
+        },
+        {
+          "w": "a",
+          "s": 1320,
+          "e": 1380
+        },
+        {
+          "w": "des",
+          "s": 1360,
+          "e": 1460
+        },
+        {
+          "w": "champignons",
+          "s": 1460,
+          "e": 1900
+        },
+        {
+          "w": "rouges",
+          "s": 1900,
+          "e": 2140
+        },
+        {
+          "w": "en",
+          "s": 2140,
+          "e": 2260
+        },
+        {
+          "w": "cercle.",
+          "s": 2260,
+          "e": 2600
+        },
+        {
+          "w": "«",
+          "s": 2600,
+          "e": 2780
+        },
+        {
+          "w": "Le",
+          "s": 2780,
+          "e": 3080
+        },
+        {
+          "w": "cercle",
+          "s": 3080,
+          "e": 3460
+        },
+        {
+          "w": "des",
+          "s": 3460,
+          "e": 3660
+        },
+        {
+          "w": "fées",
+          "s": 3660,
+          "e": 3840
+        },
+        {
+          "w": "!",
+          "s": 3840,
+          "e": 4220
+        },
+        {
+          "w": "»",
+          "s": 4220,
+          "e": 4600
+        },
+        {
+          "w": "chuchote",
+          "s": 4600,
+          "e": 4980
+        },
+        {
+          "w": "Léa.",
+          "s": 4980,
+          "e": 5300
+        },
+        {
+          "w": "Au",
+          "s": 5780,
+          "e": 6180
+        },
+        {
+          "w": "milieu,",
+          "s": 6180,
+          "e": 6500
+        },
+        {
+          "w": "il",
+          "s": 6760,
+          "e": 6920
+        },
+        {
+          "w": "y",
+          "s": 6920,
+          "e": 6980
+        },
+        {
+          "w": "a",
+          "s": 6960,
+          "e": 7020
+        },
+        {
+          "w": "une",
+          "s": 7000,
+          "e": 7120
+        },
+        {
+          "w": "pierre",
+          "s": 7120,
+          "e": 7520
+        },
+        {
+          "w": "avec",
+          "s": 7520,
+          "e": 7720
+        },
+        {
+          "w": "un",
+          "s": 7720,
+          "e": 7860
+        },
+        {
+          "w": "message",
+          "s": 7860,
+          "e": 8240
+        },
+        {
+          "w": "gravé.",
+          "s": 8240,
+          "e": 8720
+        },
+        {
+          "w": "Le",
+          "s": 8920,
+          "e": 9280
+        },
+        {
+          "w": "mystère",
+          "s": 9280,
+          "e": 9760
+        },
+        {
+          "w": "devient",
+          "s": 9760,
+          "e": 10040
+        },
+        {
+          "w": "de",
+          "s": 10040,
+          "e": 10160
+        },
+        {
+          "w": "plus",
+          "s": 10160,
+          "e": 10360
+        },
+        {
+          "w": "en",
+          "s": 10360,
+          "e": 10460
+        },
+        {
+          "w": "plus",
+          "s": 10460,
+          "e": 10620
+        },
+        {
+          "w": "passionnant",
+          "s": 10620,
+          "e": 11140
+        },
+        {
+          "w": "!",
+          "s": 11140,
+          "e": 11285
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "forest_secret/audio/p08.mp3",
+      "durationMs": 11755,
+      "matchRatio": 0.944,
+      "precision": 0.944,
+      "missing": [
+        "roux",
+        "courent"
+      ],
+      "extra": [
+        "roue",
+        "court"
+      ],
+      "transcript": "Le vrai trésor n'est pas en or, lit Thomas. Les enfants ne comprennent pas encore. Soudain, un écureuil roue attrape la carte et s'enfuit très vite. Il court derrière lui à travers les fougères.",
+      "words": [
+        {
+          "w": "«",
+          "s": 0,
+          "e": 0
+        },
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "vrai",
+          "s": 140,
+          "e": 420
+        },
+        {
+          "w": "trésor",
+          "s": 420,
+          "e": 900
+        },
+        {
+          "w": "n'est",
+          "s": 900,
+          "e": 1060
+        },
+        {
+          "w": "pas",
+          "s": 1060,
+          "e": 1240
+        },
+        {
+          "w": "en",
+          "s": 1240,
+          "e": 1440
+        },
+        {
+          "w": "or,",
+          "s": 1440,
+          "e": 1640
+        },
+        {
+          "w": "»",
+          "s": 1640,
+          "e": 1720
+        },
+        {
+          "w": "lit",
+          "s": 1720,
+          "e": 1880
+        },
+        {
+          "w": "Thomas.",
+          "s": 1880,
+          "e": 2120
+        },
+        {
+          "w": "Les",
+          "s": 2380,
+          "e": 2700
+        },
+        {
+          "w": "enfants",
+          "s": 2700,
+          "e": 2960
+        },
+        {
+          "w": "ne",
+          "s": 2960,
+          "e": 3100
+        },
+        {
+          "w": "comprennent",
+          "s": 3100,
+          "e": 3480
+        },
+        {
+          "w": "pas",
+          "s": 3480,
+          "e": 3620
+        },
+        {
+          "w": "encore.",
+          "s": 3620,
+          "e": 4060
+        },
+        {
+          "w": "Soudain,",
+          "s": 4620,
+          "e": 5100
+        },
+        {
+          "w": "un",
+          "s": 5260,
+          "e": 5440
+        },
+        {
+          "w": "écureuil",
+          "s": 5440,
+          "e": 6120
+        },
+        {
+          "w": "roux",
+          "s": 6120,
+          "e": 6460
+        },
+        {
+          "w": "attrape",
+          "s": 6460,
+          "e": 7060
+        },
+        {
+          "w": "la",
+          "s": 7060,
+          "e": 7260
+        },
+        {
+          "w": "carte",
+          "s": 7260,
+          "e": 7640
+        },
+        {
+          "w": "et",
+          "s": 7640,
+          "e": 7840
+        },
+        {
+          "w": "s'enfuit",
+          "s": 7840,
+          "e": 8180
+        },
+        {
+          "w": "très",
+          "s": 8180,
+          "e": 8360
+        },
+        {
+          "w": "vite",
+          "s": 8360,
+          "e": 8640
+        },
+        {
+          "w": "!",
+          "s": 8640,
+          "e": 8880
+        },
+        {
+          "w": "Ils",
+          "s": 8880,
+          "e": 9340
+        },
+        {
+          "w": "courent",
+          "s": 9340,
+          "e": 9660
+        },
+        {
+          "w": "derrière",
+          "s": 9660,
+          "e": 9960
+        },
+        {
+          "w": "lui",
+          "s": 9960,
+          "e": 10380
+        },
+        {
+          "w": "à",
+          "s": 10380,
+          "e": 10600
+        },
+        {
+          "w": "travers",
+          "s": 10600,
+          "e": 10860
+        },
+        {
+          "w": "les",
+          "s": 10860,
+          "e": 11020
+        },
+        {
+          "w": "fougères.",
+          "s": 11020,
+          "e": 11500
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "forest_secret/audio/p09.mp3",
+      "durationMs": 11180,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "L'écureuil s'arrête devant une vieille porte en bois, cachée par du lierre. La porte est ouverte. Les enfants entrent et découvrent une salle remplie de milliers de livres magnifiques et colorés.",
+      "words": [
+        {
+          "w": "L'écureuil",
+          "s": 0,
+          "e": 640
+        },
+        {
+          "w": "s'arrête",
+          "s": 640,
+          "e": 1080
+        },
+        {
+          "w": "devant",
+          "s": 1080,
+          "e": 1340
+        },
+        {
+          "w": "une",
+          "s": 1340,
+          "e": 1560
+        },
+        {
+          "w": "vieille",
+          "s": 1560,
+          "e": 1880
+        },
+        {
+          "w": "porte",
+          "s": 1880,
+          "e": 2160
+        },
+        {
+          "w": "en",
+          "s": 2160,
+          "e": 2360
+        },
+        {
+          "w": "bois,",
+          "s": 2360,
+          "e": 2600
+        },
+        {
+          "w": "cachée",
+          "s": 2880,
+          "e": 3440
+        },
+        {
+          "w": "par",
+          "s": 3440,
+          "e": 3660
+        },
+        {
+          "w": "du",
+          "s": 3660,
+          "e": 3800
+        },
+        {
+          "w": "lierre.",
+          "s": 3800,
+          "e": 4280
+        },
+        {
+          "w": "La",
+          "s": 4540,
+          "e": 4940
+        },
+        {
+          "w": "porte",
+          "s": 4940,
+          "e": 5220
+        },
+        {
+          "w": "est",
+          "s": 5220,
+          "e": 5340
+        },
+        {
+          "w": "ouverte.",
+          "s": 5340,
+          "e": 5840
+        },
+        {
+          "w": "Les",
+          "s": 6060,
+          "e": 6560
+        },
+        {
+          "w": "enfants",
+          "s": 6560,
+          "e": 6920
+        },
+        {
+          "w": "entrent…",
+          "s": 6920,
+          "e": 7440
+        },
+        {
+          "w": "et",
+          "s": 7440,
+          "e": 7720
+        },
+        {
+          "w": "découvrent",
+          "s": 7720,
+          "e": 8140
+        },
+        {
+          "w": "une",
+          "s": 8140,
+          "e": 8280
+        },
+        {
+          "w": "salle",
+          "s": 8280,
+          "e": 8560
+        },
+        {
+          "w": "remplie",
+          "s": 8560,
+          "e": 8940
+        },
+        {
+          "w": "de",
+          "s": 8940,
+          "e": 9060
+        },
+        {
+          "w": "milliers",
+          "s": 9060,
+          "e": 9400
+        },
+        {
+          "w": "de",
+          "s": 9400,
+          "e": 9520
+        },
+        {
+          "w": "livres",
+          "s": 9520,
+          "e": 9780
+        },
+        {
+          "w": "magnifiques",
+          "s": 9780,
+          "e": 10340
+        },
+        {
+          "w": "et",
+          "s": 10340,
+          "e": 10620
+        },
+        {
+          "w": "colorés",
+          "s": 10620,
+          "e": 11020
+        },
+        {
+          "w": "!",
+          "s": 11020,
+          "e": 11180
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "forest_secret/audio/p10.mp3",
+      "durationMs": 11468,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "« C'est la librairie secrète de la forêt, c'est merveilleux ! » s'exclame Sarah. « On peut voyager partout, juste en ouvrant un livre. » Les étagères touchent presque le plafond en bois sculpté.",
+      "words": [
+        {
+          "w": "C'est",
+          "s": 80,
+          "e": 260
+        },
+        {
+          "w": "la",
+          "s": 260,
+          "e": 360
+        },
+        {
+          "w": "Librairie",
+          "s": 360,
+          "e": 880
+        },
+        {
+          "w": "Secrète",
+          "s": 880,
+          "e": 1340
+        },
+        {
+          "w": "de",
+          "s": 1340,
+          "e": 1460
+        },
+        {
+          "w": "la",
+          "s": 1460,
+          "e": 1640
+        },
+        {
+          "w": "Forêt",
+          "s": 1640,
+          "e": 1980
+        },
+        {
+          "w": "!",
+          "s": 1980,
+          "e": 2080
+        },
+        {
+          "w": "«",
+          "s": 2080,
+          "e": 2180
+        },
+        {
+          "w": "C'est",
+          "s": 2180,
+          "e": 2540
+        },
+        {
+          "w": "merveilleux",
+          "s": 2540,
+          "e": 3160
+        },
+        {
+          "w": "!",
+          "s": 3160,
+          "e": 3310
+        },
+        {
+          "w": "»",
+          "s": 3310,
+          "e": 3460
+        },
+        {
+          "w": "s'exclame",
+          "s": 3460,
+          "e": 3980
+        },
+        {
+          "w": "Sarah.",
+          "s": 3980,
+          "e": 4260
+        },
+        {
+          "w": "On",
+          "s": 4740,
+          "e": 4820
+        },
+        {
+          "w": "peut",
+          "s": 4820,
+          "e": 4980
+        },
+        {
+          "w": "voyager",
+          "s": 4980,
+          "e": 5420
+        },
+        {
+          "w": "partout",
+          "s": 5420,
+          "e": 5840
+        },
+        {
+          "w": "juste",
+          "s": 6060,
+          "e": 6540
+        },
+        {
+          "w": "en",
+          "s": 6540,
+          "e": 6700
+        },
+        {
+          "w": "ouvrant",
+          "s": 6700,
+          "e": 6980
+        },
+        {
+          "w": "un",
+          "s": 6980,
+          "e": 7080
+        },
+        {
+          "w": "livre.",
+          "s": 7080,
+          "e": 7340
+        },
+        {
+          "w": "Les",
+          "s": 7960,
+          "e": 8140
+        },
+        {
+          "w": "étagères",
+          "s": 8140,
+          "e": 8780
+        },
+        {
+          "w": "touchent",
+          "s": 8780,
+          "e": 9160
+        },
+        {
+          "w": "presque",
+          "s": 9160,
+          "e": 9400
+        },
+        {
+          "w": "le",
+          "s": 9400,
+          "e": 9700
+        },
+        {
+          "w": "plafond",
+          "s": 9700,
+          "e": 10160
+        },
+        {
+          "w": "en",
+          "s": 10160,
+          "e": 10400
+        },
+        {
+          "w": "bois",
+          "s": 10400,
+          "e": 10600
+        },
+        {
+          "w": "sculpté.",
+          "s": 10600,
+          "e": 11140
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "forest_secret/audio/p11.mp3",
+      "durationMs": 12722,
+      "matchRatio": 0.971,
+      "precision": 0.971,
+      "missing": [
+        "est"
+      ],
+      "extra": [
+        "et"
+      ],
+      "transcript": "Ils s'installent confortablement pour lire des histoires de magie. Ils comprennent enfin le savoir et le plus précieux des trésors. Lire, c'est comme avoir une clé pour ouvrir toutes les portes du monde.",
+      "words": [
+        {
+          "w": "Ils",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "s'installent",
+          "s": 120,
+          "e": 660
+        },
+        {
+          "w": "confortablement",
+          "s": 660,
+          "e": 1480
+        },
+        {
+          "w": "pour",
+          "s": 1480,
+          "e": 2080
+        },
+        {
+          "w": "lire",
+          "s": 2080,
+          "e": 2300
+        },
+        {
+          "w": "des",
+          "s": 2300,
+          "e": 2480
+        },
+        {
+          "w": "histoires",
+          "s": 2480,
+          "e": 2800
+        },
+        {
+          "w": "de",
+          "s": 2800,
+          "e": 2940
+        },
+        {
+          "w": "magie.",
+          "s": 2940,
+          "e": 3320
+        },
+        {
+          "w": "Ils",
+          "s": 3500,
+          "e": 3920
+        },
+        {
+          "w": "comprennent",
+          "s": 3920,
+          "e": 4460
+        },
+        {
+          "w": "enfin",
+          "s": 4460,
+          "e": 5020
+        },
+        {
+          "w": ":",
+          "s": 5020,
+          "e": 5080
+        },
+        {
+          "w": "le",
+          "s": 5020,
+          "e": 5740
+        },
+        {
+          "w": "savoir",
+          "s": 5740,
+          "e": 6200
+        },
+        {
+          "w": "est",
+          "s": 6200,
+          "e": 6540
+        },
+        {
+          "w": "le",
+          "s": 6540,
+          "e": 6680
+        },
+        {
+          "w": "plus",
+          "s": 6680,
+          "e": 6860
+        },
+        {
+          "w": "précieux",
+          "s": 6860,
+          "e": 7420
+        },
+        {
+          "w": "des",
+          "s": 7420,
+          "e": 7560
+        },
+        {
+          "w": "trésors.",
+          "s": 7560,
+          "e": 8100
+        },
+        {
+          "w": "Lire,",
+          "s": 8460,
+          "e": 8840
+        },
+        {
+          "w": "c'est",
+          "s": 9380,
+          "e": 9740
+        },
+        {
+          "w": "comme",
+          "s": 9740,
+          "e": 9900
+        },
+        {
+          "w": "avoir",
+          "s": 9900,
+          "e": 10140
+        },
+        {
+          "w": "une",
+          "s": 10140,
+          "e": 10320
+        },
+        {
+          "w": "clé",
+          "s": 10320,
+          "e": 10660
+        },
+        {
+          "w": "pour",
+          "s": 10660,
+          "e": 10920
+        },
+        {
+          "w": "ouvrir",
+          "s": 10920,
+          "e": 11220
+        },
+        {
+          "w": "toutes",
+          "s": 11220,
+          "e": 11520
+        },
+        {
+          "w": "les",
+          "s": 11520,
+          "e": 11680
+        },
+        {
+          "w": "portes",
+          "s": 11680,
+          "e": 12000
+        },
+        {
+          "w": "du",
+          "s": 12000,
+          "e": 12120
+        },
+        {
+          "w": "monde.",
+          "s": 12120,
+          "e": 12400
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "forest_secret/audio/p12.mp3",
+      "durationMs": 10789,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le ciel devient rose. C'est l'heure de rentrer. Thomas, Sarah et Léa ont des images plein la tête. Ils reviendront très bientôt lire de nouvelles aventures dans leur cachette secrète.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "ciel",
+          "s": 180,
+          "e": 460
+        },
+        {
+          "w": "devient",
+          "s": 460,
+          "e": 880
+        },
+        {
+          "w": "rose.",
+          "s": 880,
+          "e": 1280
+        },
+        {
+          "w": "C'est",
+          "s": 1620,
+          "e": 2140
+        },
+        {
+          "w": "l'heure",
+          "s": 2140,
+          "e": 2360
+        },
+        {
+          "w": "de",
+          "s": 2360,
+          "e": 2500
+        },
+        {
+          "w": "rentrer.",
+          "s": 2500,
+          "e": 2880
+        },
+        {
+          "w": "Thomas,",
+          "s": 3200,
+          "e": 3580
+        },
+        {
+          "w": "Sarah",
+          "s": 3940,
+          "e": 4280
+        },
+        {
+          "w": "et",
+          "s": 4280,
+          "e": 4640
+        },
+        {
+          "w": "Léa",
+          "s": 4640,
+          "e": 5100
+        },
+        {
+          "w": "ont",
+          "s": 5100,
+          "e": 5280
+        },
+        {
+          "w": "des",
+          "s": 5280,
+          "e": 5420
+        },
+        {
+          "w": "images",
+          "s": 5420,
+          "e": 5740
+        },
+        {
+          "w": "plein",
+          "s": 5740,
+          "e": 5920
+        },
+        {
+          "w": "la",
+          "s": 5920,
+          "e": 6120
+        },
+        {
+          "w": "tête.",
+          "s": 6120,
+          "e": 6360
+        },
+        {
+          "w": "Ils",
+          "s": 6640,
+          "e": 7060
+        },
+        {
+          "w": "reviendront",
+          "s": 7060,
+          "e": 7540
+        },
+        {
+          "w": "très",
+          "s": 7540,
+          "e": 7740
+        },
+        {
+          "w": "bientôt",
+          "s": 7740,
+          "e": 8020
+        },
+        {
+          "w": "lire",
+          "s": 8020,
+          "e": 8300
+        },
+        {
+          "w": "de",
+          "s": 8300,
+          "e": 8440
+        },
+        {
+          "w": "nouvelles",
+          "s": 8440,
+          "e": 8720
+        },
+        {
+          "w": "aventures",
+          "s": 8720,
+          "e": 9260
+        },
+        {
+          "w": "dans",
+          "s": 9260,
+          "e": 9400
+        },
+        {
+          "w": "leur",
+          "s": 9400,
+          "e": 9560
+        },
+        {
+          "w": "cachette",
+          "s": 9560,
+          "e": 9960
+        },
+        {
+          "w": "secrète.",
+          "s": 9960,
+          "e": 10480
+        }
+      ]
+    }
+  ]
+}

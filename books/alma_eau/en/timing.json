@@ -1,0 +1,899 @@
+{
+  "bookId": "gs_alma_eau",
+  "language": "en",
+  "title": "Alma and the Drop of Water",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "alma_eau/en/audio/p01.mp3",
+      "durationMs": 11259,
+      "matchRatio": 1.0,
+      "text": "A drop falls on Alma’s hand. It is cold. “Where do you come from?” Alma asks. The drop does not answer. Alma goes to find out.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "A",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "drop",
+          "s": 332,
+          "e": 651
+        },
+        {
+          "w": "falls",
+          "s": 666,
+          "e": 1116
+        },
+        {
+          "w": "on",
+          "s": 1131,
+          "e": 1305
+        },
+        {
+          "w": "Alma’s",
+          "s": 1335,
+          "e": 1712
+        },
+        {
+          "w": "hand.",
+          "s": 1727,
+          "e": 2352
+        },
+        {
+          "w": "It",
+          "s": 2782,
+          "e": 2970
+        },
+        {
+          "w": "is",
+          "s": 2986,
+          "e": 3131
+        },
+        {
+          "w": "cold.",
+          "s": 3145,
+          "e": 3682
+        },
+        {
+          "w": "“Where",
+          "s": 4105,
+          "e": 4366
+        },
+        {
+          "w": "do",
+          "s": 4381,
+          "e": 4441
+        },
+        {
+          "w": "you",
+          "s": 4454,
+          "e": 4526
+        },
+        {
+          "w": "come",
+          "s": 4541,
+          "e": 4788
+        },
+        {
+          "w": "from?”",
+          "s": 4802,
+          "e": 5208
+        },
+        {
+          "w": "Alma",
+          "s": 5631,
+          "e": 6139
+        },
+        {
+          "w": "asks.",
+          "s": 6154,
+          "e": 6749
+        },
+        {
+          "w": "The",
+          "s": 7172,
+          "e": 7360
+        },
+        {
+          "w": "drop",
+          "s": 7375,
+          "e": 7709
+        },
+        {
+          "w": "does",
+          "s": 7724,
+          "e": 7912
+        },
+        {
+          "w": "not",
+          "s": 7927,
+          "e": 8159
+        },
+        {
+          "w": "answer.",
+          "s": 8175,
+          "e": 8698
+        },
+        {
+          "w": "Alma",
+          "s": 9119,
+          "e": 9584
+        },
+        {
+          "w": "goes",
+          "s": 9599,
+          "e": 9947
+        },
+        {
+          "w": "to",
+          "s": 9962,
+          "e": 10078
+        },
+        {
+          "w": "find",
+          "s": 10093,
+          "e": 10441
+        },
+        {
+          "w": "out.",
+          "s": 10456,
+          "e": 10790
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "alma_eau/en/audio/p02.mp3",
+      "durationMs": 9482,
+      "matchRatio": 1.0,
+      "text": "Mum points to the cloud. “The water from the sky was already in the air.” Alma looks at the grey cloud, then the puddle at her feet.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mum",
+          "s": 100,
+          "e": 390
+        },
+        {
+          "w": "points",
+          "s": 405,
+          "e": 797
+        },
+        {
+          "w": "to",
+          "s": 812,
+          "e": 928
+        },
+        {
+          "w": "the",
+          "s": 943,
+          "e": 1059
+        },
+        {
+          "w": "cloud.",
+          "s": 1073,
+          "e": 1639
+        },
+        {
+          "w": "“The",
+          "s": 2070,
+          "e": 2288
+        },
+        {
+          "w": "water",
+          "s": 2302,
+          "e": 2694
+        },
+        {
+          "w": "from",
+          "s": 2709,
+          "e": 2883
+        },
+        {
+          "w": "the",
+          "s": 2898,
+          "e": 2985
+        },
+        {
+          "w": "sky",
+          "s": 3000,
+          "e": 3436
+        },
+        {
+          "w": "was",
+          "s": 3451,
+          "e": 3669
+        },
+        {
+          "w": "already",
+          "s": 3698,
+          "e": 4206
+        },
+        {
+          "w": "in",
+          "s": 4221,
+          "e": 4308
+        },
+        {
+          "w": "the",
+          "s": 4323,
+          "e": 4395
+        },
+        {
+          "w": "air.”",
+          "s": 4410,
+          "e": 4816
+        },
+        {
+          "w": "Alma",
+          "s": 5238,
+          "e": 5659
+        },
+        {
+          "w": "looks",
+          "s": 5675,
+          "e": 5994
+        },
+        {
+          "w": "at",
+          "s": 6009,
+          "e": 6096
+        },
+        {
+          "w": "the",
+          "s": 6111,
+          "e": 6212
+        },
+        {
+          "w": "grey",
+          "s": 6227,
+          "e": 6503
+        },
+        {
+          "w": "cloud,",
+          "s": 6518,
+          "e": 7055
+        },
+        {
+          "w": "then",
+          "s": 7448,
+          "e": 7622
+        },
+        {
+          "w": "the",
+          "s": 7637,
+          "e": 7738
+        },
+        {
+          "w": "puddle",
+          "s": 7753,
+          "e": 8189
+        },
+        {
+          "w": "at",
+          "s": 8204,
+          "e": 8305
+        },
+        {
+          "w": "her",
+          "s": 8320,
+          "e": 8494
+        },
+        {
+          "w": "feet.",
+          "s": 8509,
+          "e": 9003
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "alma_eau/en/audio/p03.mp3",
+      "durationMs": 9064,
+      "matchRatio": 1.0,
+      "text": "The next day, the puddle is smaller. The sun pulled the water up. Alma draws an arrow: puddle, air, cloud.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 259
+        },
+        {
+          "w": "next",
+          "s": 274,
+          "e": 593
+        },
+        {
+          "w": "day,",
+          "s": 608,
+          "e": 942
+        },
+        {
+          "w": "the",
+          "s": 986,
+          "e": 1116
+        },
+        {
+          "w": "puddle",
+          "s": 1131,
+          "e": 1596
+        },
+        {
+          "w": "is",
+          "s": 1611,
+          "e": 1756
+        },
+        {
+          "w": "smaller.",
+          "s": 1771,
+          "e": 2410
+        },
+        {
+          "w": "The",
+          "s": 2840,
+          "e": 3043
+        },
+        {
+          "w": "sun",
+          "s": 3058,
+          "e": 3450
+        },
+        {
+          "w": "pulled",
+          "s": 3465,
+          "e": 3755
+        },
+        {
+          "w": "the",
+          "s": 3770,
+          "e": 3871
+        },
+        {
+          "w": "water",
+          "s": 3887,
+          "e": 4221
+        },
+        {
+          "w": "up.",
+          "s": 4236,
+          "e": 4584
+        },
+        {
+          "w": "Alma",
+          "s": 5006,
+          "e": 5442
+        },
+        {
+          "w": "draws",
+          "s": 5456,
+          "e": 5804
+        },
+        {
+          "w": "an",
+          "s": 5820,
+          "e": 5979
+        },
+        {
+          "w": "arrow:",
+          "s": 5994,
+          "e": 6488
+        },
+        {
+          "w": "puddle,",
+          "s": 6852,
+          "e": 7331
+        },
+        {
+          "w": "air,",
+          "s": 7651,
+          "e": 7956
+        },
+        {
+          "w": "cloud.",
+          "s": 8044,
+          "e": 8596
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "alma_eau/en/audio/p04.mp3",
+      "durationMs": 8908,
+      "matchRatio": 1.0,
+      "text": "Alma waters the basil. “This water will travel too,” she says. The plant drinks. Alma does not waste the rest.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Alma",
+          "s": 100,
+          "e": 565
+        },
+        {
+          "w": "waters",
+          "s": 579,
+          "e": 1029
+        },
+        {
+          "w": "the",
+          "s": 1044,
+          "e": 1174
+        },
+        {
+          "w": "basil.",
+          "s": 1190,
+          "e": 1771
+        },
+        {
+          "w": "“This",
+          "s": 2201,
+          "e": 2506
+        },
+        {
+          "w": "water",
+          "s": 2520,
+          "e": 2897
+        },
+        {
+          "w": "will",
+          "s": 2913,
+          "e": 3043
+        },
+        {
+          "w": "travel",
+          "s": 3058,
+          "e": 3464
+        },
+        {
+          "w": "too,”",
+          "s": 3480,
+          "e": 3698
+        },
+        {
+          "w": "she",
+          "s": 3727,
+          "e": 3886
+        },
+        {
+          "w": "says.",
+          "s": 3901,
+          "e": 4395
+        },
+        {
+          "w": "The",
+          "s": 4817,
+          "e": 4991
+        },
+        {
+          "w": "plant",
+          "s": 5006,
+          "e": 5412
+        },
+        {
+          "w": "drinks.",
+          "s": 5427,
+          "e": 5993
+        },
+        {
+          "w": "Alma",
+          "s": 6416,
+          "e": 6924
+        },
+        {
+          "w": "does",
+          "s": 6939,
+          "e": 7113
+        },
+        {
+          "w": "not",
+          "s": 7128,
+          "e": 7404
+        },
+        {
+          "w": "waste",
+          "s": 7419,
+          "e": 7767
+        },
+        {
+          "w": "the",
+          "s": 7782,
+          "e": 7883
+        },
+        {
+          "w": "rest.",
+          "s": 7898,
+          "e": 8421
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "alma_eau/en/audio/p05.mp3",
+      "durationMs": 9064,
+      "matchRatio": 1.0,
+      "text": "At the tap, she turns it off properly. One drop too many is a drop that helps no one. She wipes it with the tea towel.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "At",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "the",
+          "s": 332,
+          "e": 433
+        },
+        {
+          "w": "tap,",
+          "s": 448,
+          "e": 913
+        },
+        {
+          "w": "she",
+          "s": 1233,
+          "e": 1465
+        },
+        {
+          "w": "turns",
+          "s": 1480,
+          "e": 1799
+        },
+        {
+          "w": "it",
+          "s": 1815,
+          "e": 1902
+        },
+        {
+          "w": "off",
+          "s": 1916,
+          "e": 2192
+        },
+        {
+          "w": "properly.",
+          "s": 2207,
+          "e": 2919
+        },
+        {
+          "w": "One",
+          "s": 3349,
+          "e": 3668
+        },
+        {
+          "w": "drop",
+          "s": 3683,
+          "e": 3959
+        },
+        {
+          "w": "too",
+          "s": 3974,
+          "e": 4133
+        },
+        {
+          "w": "many",
+          "s": 4148,
+          "e": 4554
+        },
+        {
+          "w": "is",
+          "s": 4570,
+          "e": 4773
+        },
+        {
+          "w": "a",
+          "s": 4788,
+          "e": 4875
+        },
+        {
+          "w": "drop",
+          "s": 4890,
+          "e": 5224
+        },
+        {
+          "w": "that",
+          "s": 5238,
+          "e": 5397
+        },
+        {
+          "w": "helps",
+          "s": 5413,
+          "e": 5732
+        },
+        {
+          "w": "no",
+          "s": 5747,
+          "e": 5950
+        },
+        {
+          "w": "one.",
+          "s": 5965,
+          "e": 6342
+        },
+        {
+          "w": "She",
+          "s": 6765,
+          "e": 7084
+        },
+        {
+          "w": "wipes",
+          "s": 7099,
+          "e": 7447
+        },
+        {
+          "w": "it",
+          "s": 7462,
+          "e": 7578
+        },
+        {
+          "w": "with",
+          "s": 7593,
+          "e": 7723
+        },
+        {
+          "w": "the",
+          "s": 7738,
+          "e": 7839
+        },
+        {
+          "w": "tea",
+          "s": 7855,
+          "e": 8102
+        },
+        {
+          "w": "towel.",
+          "s": 8116,
+          "e": 8595
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "alma_eau/en/audio/p06.mp3",
+      "durationMs": 10371,
+      "matchRatio": 1.0,
+      "text": "In her notebook, three boxes: falls, rises, returns. Alma explains the cycle out loud, like a little teacher.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "her",
+          "s": 318,
+          "e": 463
+        },
+        {
+          "w": "notebook,",
+          "s": 477,
+          "e": 1131
+        },
+        {
+          "w": "three",
+          "s": 1422,
+          "e": 1654
+        },
+        {
+          "w": "boxes:",
+          "s": 1669,
+          "e": 2468
+        },
+        {
+          "w": "falls,",
+          "s": 2919,
+          "e": 3573
+        },
+        {
+          "w": "rises,",
+          "s": 3762,
+          "e": 4430
+        },
+        {
+          "w": "returns.",
+          "s": 4460,
+          "e": 5303
+        },
+        {
+          "w": "Alma",
+          "s": 5733,
+          "e": 6212
+        },
+        {
+          "w": "explains",
+          "s": 6227,
+          "e": 6881
+        },
+        {
+          "w": "the",
+          "s": 6895,
+          "e": 7011
+        },
+        {
+          "w": "cycle",
+          "s": 7026,
+          "e": 7520
+        },
+        {
+          "w": "out",
+          "s": 7535,
+          "e": 7709
+        },
+        {
+          "w": "loud,",
+          "s": 7724,
+          "e": 8145
+        },
+        {
+          "w": "like",
+          "s": 8509,
+          "e": 8727
+        },
+        {
+          "w": "a",
+          "s": 8800,
+          "e": 8872
+        },
+        {
+          "w": "little",
+          "s": 8887,
+          "e": 9323
+        },
+        {
+          "w": "teacher.",
+          "s": 9337,
+          "e": 9918
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "alma_eau/en/audio/p07.mp3",
+      "durationMs": 8255,
+      "matchRatio": 1.0,
+      "text": "New rain. Alma smiles. It is not another magic water: it is the same story starting again.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "New",
+          "s": 100,
+          "e": 434
+        },
+        {
+          "w": "rain.",
+          "s": 448,
+          "e": 927
+        },
+        {
+          "w": "Alma",
+          "s": 1358,
+          "e": 1779
+        },
+        {
+          "w": "smiles.",
+          "s": 1794,
+          "e": 2651
+        },
+        {
+          "w": "It",
+          "s": 3073,
+          "e": 3261
+        },
+        {
+          "w": "is",
+          "s": 3276,
+          "e": 3435
+        },
+        {
+          "w": "not",
+          "s": 3451,
+          "e": 3770
+        },
+        {
+          "w": "another",
+          "s": 3785,
+          "e": 4104
+        },
+        {
+          "w": "magic",
+          "s": 4119,
+          "e": 4525
+        },
+        {
+          "w": "water:",
+          "s": 4541,
+          "e": 4947
+        },
+        {
+          "w": "it",
+          "s": 5340,
+          "e": 5427
+        },
+        {
+          "w": "is",
+          "s": 5442,
+          "e": 5572
+        },
+        {
+          "w": "the",
+          "s": 5587,
+          "e": 5717
+        },
+        {
+          "w": "same",
+          "s": 5733,
+          "e": 6227
+        },
+        {
+          "w": "story",
+          "s": 6241,
+          "e": 6720
+        },
+        {
+          "w": "starting",
+          "s": 6736,
+          "e": 7186
+        },
+        {
+          "w": "again.",
+          "s": 7201,
+          "e": 7767
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "alma_eau/en/audio/p08.mp3",
+      "durationMs": 4963,
+      "matchRatio": 1.0,
+      "text": "Water travels. We keep it safe. Magic word…",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Water",
+          "s": 100,
+          "e": 521
+        },
+        {
+          "w": "travels.",
+          "s": 536,
+          "e": 1306
+        },
+        {
+          "w": "We",
+          "s": 1736,
+          "e": 1968
+        },
+        {
+          "w": "keep",
+          "s": 1983,
+          "e": 2215
+        },
+        {
+          "w": "it",
+          "s": 2230,
+          "e": 2360
+        },
+        {
+          "w": "safe.",
+          "s": 2375,
+          "e": 2956
+        },
+        {
+          "w": "Magic",
+          "s": 3378,
+          "e": 3988
+        },
+        {
+          "w": "word…",
+          "s": 4003,
+          "e": 4482
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1509 @@
+{
+  "bookId": "gs_chloe_star",
+  "language": "tr",
+  "title": "Yıldızın Sırrı",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "chloe_star/tr/audio/p01.mp3",
+      "durationMs": 16692,
+      "matchRatio": 1.0,
+      "text": "Chloe uzayı sever. Her akşam pencereden yıldızlara bakar. Bu gece gökyüzünde bir ışık izi vardır: kayan yıldız! \"Onu bulmalıyım!\" diye heyecanla haykırır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Chloe",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "uzayı",
+          "s": 471,
+          "e": 907
+        },
+        {
+          "w": "sever.",
+          "s": 907,
+          "e": 1430
+        },
+        {
+          "w": "Her",
+          "s": 2688,
+          "e": 2949
+        },
+        {
+          "w": "akşam",
+          "s": 2965,
+          "e": 3459
+        },
+        {
+          "w": "pencereden",
+          "s": 3459,
+          "e": 4214
+        },
+        {
+          "w": "yıldızlara",
+          "s": 4215,
+          "e": 4854
+        },
+        {
+          "w": "bakar.",
+          "s": 4854,
+          "e": 5348
+        },
+        {
+          "w": "Bu",
+          "s": 6627,
+          "e": 6786
+        },
+        {
+          "w": "gece",
+          "s": 6802,
+          "e": 7121
+        },
+        {
+          "w": "gökyüzünde",
+          "s": 7122,
+          "e": 7848
+        },
+        {
+          "w": "bir",
+          "s": 7848,
+          "e": 8022
+        },
+        {
+          "w": "ışık",
+          "s": 8023,
+          "e": 8328
+        },
+        {
+          "w": "izi",
+          "s": 8328,
+          "e": 8546
+        },
+        {
+          "w": "vardır:",
+          "s": 8546,
+          "e": 9098
+        },
+        {
+          "w": "kayan",
+          "s": 9302,
+          "e": 9738
+        },
+        {
+          "w": "yıldız!",
+          "s": 9738,
+          "e": 10319
+        },
+        {
+          "w": "\"Onu",
+          "s": 11569,
+          "e": 11816
+        },
+        {
+          "w": "bulmalıyım!\"",
+          "s": 11816,
+          "e": 12484
+        },
+        {
+          "w": "diye",
+          "s": 13735,
+          "e": 14098
+        },
+        {
+          "w": "heyecanla",
+          "s": 14098,
+          "e": 14781
+        },
+        {
+          "w": "haykırır.",
+          "s": 14781,
+          "e": 15435
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "chloe_star/tr/audio/p02.mp3",
+      "durationMs": 15595,
+      "matchRatio": 1.0,
+      "text": "Ertesi gün bahçede parlayan mavi bir taş bulur. Evrenin bir sırrı! Yıldızlara yolculuk için odasını hazırlar. Kedisi Licorice miyavlar: o da gelmek ister.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ertesi",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "gün",
+          "s": 675,
+          "e": 907
+        },
+        {
+          "w": "bahçede",
+          "s": 907,
+          "e": 1444
+        },
+        {
+          "w": "parlayan",
+          "s": 1474,
+          "e": 2069
+        },
+        {
+          "w": "mavi",
+          "s": 2070,
+          "e": 2476
+        },
+        {
+          "w": "bir",
+          "s": 2477,
+          "e": 2593
+        },
+        {
+          "w": "taş",
+          "s": 2593,
+          "e": 2912
+        },
+        {
+          "w": "bulur.",
+          "s": 2913,
+          "e": 3290
+        },
+        {
+          "w": "Evrenin",
+          "s": 4520,
+          "e": 5043
+        },
+        {
+          "w": "bir",
+          "s": 5058,
+          "e": 5319
+        },
+        {
+          "w": "sırrı!",
+          "s": 5319,
+          "e": 5813
+        },
+        {
+          "w": "Yıldızlara",
+          "s": 7034,
+          "e": 7746
+        },
+        {
+          "w": "yolculuk",
+          "s": 7747,
+          "e": 8284
+        },
+        {
+          "w": "için",
+          "s": 8284,
+          "e": 8603
+        },
+        {
+          "w": "odasını",
+          "s": 8619,
+          "e": 9113
+        },
+        {
+          "w": "hazırlar.",
+          "s": 9113,
+          "e": 9752
+        },
+        {
+          "w": "Kedisi",
+          "s": 11046,
+          "e": 11496
+        },
+        {
+          "w": "Licorice",
+          "s": 11497,
+          "e": 12092
+        },
+        {
+          "w": "miyavlar:",
+          "s": 12093,
+          "e": 12761
+        },
+        {
+          "w": "o",
+          "s": 13095,
+          "e": 13196
+        },
+        {
+          "w": "da",
+          "s": 13197,
+          "e": 13342
+        },
+        {
+          "w": "gelmek",
+          "s": 13343,
+          "e": 13779
+        },
+        {
+          "w": "ister.",
+          "s": 13779,
+          "e": 14316
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "chloe_star/tr/audio/p03.mp3",
+      "durationMs": 18991,
+      "matchRatio": 1.0,
+      "text": "Chloe süzgeçten astronot kaskı takar. \"Hazır mısın Licorice?\" Kedi cesurca miyavlar. Yastık roketlerine binerler. Geri sayım: 5, 4, 3, 2, 1… Kalkış!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Chloe",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "süzgeçten",
+          "s": 456,
+          "e": 1240
+        },
+        {
+          "w": "astronot",
+          "s": 1256,
+          "e": 1895
+        },
+        {
+          "w": "kaskı",
+          "s": 1910,
+          "e": 2273
+        },
+        {
+          "w": "takar.",
+          "s": 2273,
+          "e": 2752
+        },
+        {
+          "w": "\"Hazır",
+          "s": 4011,
+          "e": 4432
+        },
+        {
+          "w": "mısın",
+          "s": 4433,
+          "e": 4825
+        },
+        {
+          "w": "Licorice?\"",
+          "s": 4825,
+          "e": 5508
+        },
+        {
+          "w": "Kedi",
+          "s": 6700,
+          "e": 7005
+        },
+        {
+          "w": "cesurca",
+          "s": 7005,
+          "e": 7659
+        },
+        {
+          "w": "miyavlar.",
+          "s": 7659,
+          "e": 8356
+        },
+        {
+          "w": "Yastık",
+          "s": 9636,
+          "e": 10115
+        },
+        {
+          "w": "roketlerine",
+          "s": 10116,
+          "e": 10900
+        },
+        {
+          "w": "binerler.",
+          "s": 10901,
+          "e": 11569
+        },
+        {
+          "w": "Geri",
+          "s": 12776,
+          "e": 13066
+        },
+        {
+          "w": "sayım:",
+          "s": 13066,
+          "e": 13516
+        },
+        {
+          "w": "5,",
+          "s": 13735,
+          "e": 14214
+        },
+        {
+          "w": "4,",
+          "s": 14258,
+          "e": 14694
+        },
+        {
+          "w": "3,",
+          "s": 14869,
+          "e": 15072
+        },
+        {
+          "w": "2,",
+          "s": 15261,
+          "e": 15595
+        },
+        {
+          "w": "1…",
+          "s": 15668,
+          "e": 15987
+        },
+        {
+          "w": "Kalkış!",
+          "s": 17165,
+          "e": 17819
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "chloe_star/tr/audio/p04.mp3",
+      "durationMs": 17058,
+      "matchRatio": 1.0,
+      "text": "Hayalinde yatak odası uçar. Gökyüzü siyah ve derindir, parlak noktalarla doludur. Muhteşem! Yıldız tozu içinde süzülüyormuş gibi hisseder. Chloe nefesini tutar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Hayalinde",
+          "s": 108,
+          "e": 834
+        },
+        {
+          "w": "yatak",
+          "s": 834,
+          "e": 1211
+        },
+        {
+          "w": "odası",
+          "s": 1212,
+          "e": 1589
+        },
+        {
+          "w": "uçar.",
+          "s": 1590,
+          "e": 2055
+        },
+        {
+          "w": "Gökyüzü",
+          "s": 3313,
+          "e": 3894
+        },
+        {
+          "w": "siyah",
+          "s": 3895,
+          "e": 4331
+        },
+        {
+          "w": "ve",
+          "s": 4331,
+          "e": 4505
+        },
+        {
+          "w": "derindir,",
+          "s": 4505,
+          "e": 5115
+        },
+        {
+          "w": "parlak",
+          "s": 5276,
+          "e": 5697
+        },
+        {
+          "w": "noktalarla",
+          "s": 5712,
+          "e": 6380
+        },
+        {
+          "w": "doludur.",
+          "s": 6380,
+          "e": 6917
+        },
+        {
+          "w": "Muhteşem!",
+          "s": 8110,
+          "e": 8836
+        },
+        {
+          "w": "Yıldız",
+          "s": 10043,
+          "e": 10522
+        },
+        {
+          "w": "tozu",
+          "s": 10523,
+          "e": 10842
+        },
+        {
+          "w": "içinde",
+          "s": 10843,
+          "e": 11308
+        },
+        {
+          "w": "süzülüyormuş",
+          "s": 11308,
+          "e": 12209
+        },
+        {
+          "w": "gibi",
+          "s": 12209,
+          "e": 12441
+        },
+        {
+          "w": "hisseder.",
+          "s": 12441,
+          "e": 13124
+        },
+        {
+          "w": "Chloe",
+          "s": 14418,
+          "e": 14723
+        },
+        {
+          "w": "nefesini",
+          "s": 14723,
+          "e": 15289
+        },
+        {
+          "w": "tutar.",
+          "s": 15290,
+          "e": 15769
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "chloe_star/tr/audio/p05.mp3",
+      "durationMs": 16170,
+      "matchRatio": 1.0,
+      "text": "Ay'ın üstünden geçerler; kraterli gri bir top. Chloe çok hafif hisseder. Ay yüzeyinde uzay kangurusu gibi zıplayabileceğini hayal eder. Licorice hayranlıkla miyavlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ay'ın",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "üstünden",
+          "s": 398,
+          "e": 1023
+        },
+        {
+          "w": "geçerler;",
+          "s": 1023,
+          "e": 1706
+        },
+        {
+          "w": "kraterli",
+          "s": 1866,
+          "e": 2491
+        },
+        {
+          "w": "gri",
+          "s": 2491,
+          "e": 2781
+        },
+        {
+          "w": "bir",
+          "s": 2782,
+          "e": 2898
+        },
+        {
+          "w": "top.",
+          "s": 2913,
+          "e": 3218
+        },
+        {
+          "w": "Chloe",
+          "s": 4476,
+          "e": 4839
+        },
+        {
+          "w": "çok",
+          "s": 4854,
+          "e": 5130
+        },
+        {
+          "w": "hafif",
+          "s": 5130,
+          "e": 5464
+        },
+        {
+          "w": "hisseder.",
+          "s": 5465,
+          "e": 6148
+        },
+        {
+          "w": "Ay",
+          "s": 7311,
+          "e": 7499
+        },
+        {
+          "w": "yüzeyinde",
+          "s": 7500,
+          "e": 8110
+        },
+        {
+          "w": "uzay",
+          "s": 8125,
+          "e": 8502
+        },
+        {
+          "w": "kangurusu",
+          "s": 8502,
+          "e": 9141
+        },
+        {
+          "w": "gibi",
+          "s": 9142,
+          "e": 9403
+        },
+        {
+          "w": "zıplayabileceğini",
+          "s": 9404,
+          "e": 10465
+        },
+        {
+          "w": "hayal",
+          "s": 10465,
+          "e": 10828
+        },
+        {
+          "w": "eder.",
+          "s": 10828,
+          "e": 11234
+        },
+        {
+          "w": "Licorice",
+          "s": 12688,
+          "e": 13356
+        },
+        {
+          "w": "hayranlıkla",
+          "s": 13357,
+          "e": 14170
+        },
+        {
+          "w": "miyavlar.",
+          "s": 14171,
+          "e": 14854
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "chloe_star/tr/audio/p06.mp3",
+      "durationMs": 15987,
+      "matchRatio": 1.0,
+      "text": "Yanından buzlu bir kuyruklu yıldız geçer! Uzun, tozlu kuyruğu parlar. Chloe gemisini dikkatle yönlendirir. \"Dev bir dondurma arabası gibi!\" diye güler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yanından",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "buzlu",
+          "s": 704,
+          "e": 1125
+        },
+        {
+          "w": "bir",
+          "s": 1125,
+          "e": 1255
+        },
+        {
+          "w": "kuyruklu",
+          "s": 1270,
+          "e": 1793
+        },
+        {
+          "w": "yıldız",
+          "s": 1794,
+          "e": 2215
+        },
+        {
+          "w": "geçer!",
+          "s": 2215,
+          "e": 2694
+        },
+        {
+          "w": "Uzun,",
+          "s": 3909,
+          "e": 4432
+        },
+        {
+          "w": "tozlu",
+          "s": 4534,
+          "e": 4955
+        },
+        {
+          "w": "kuyruğu",
+          "s": 4970,
+          "e": 5391
+        },
+        {
+          "w": "parlar.",
+          "s": 5406,
+          "e": 5987
+        },
+        {
+          "w": "Chloe",
+          "s": 7209,
+          "e": 7528
+        },
+        {
+          "w": "gemisini",
+          "s": 7529,
+          "e": 8095
+        },
+        {
+          "w": "dikkatle",
+          "s": 8095,
+          "e": 8661
+        },
+        {
+          "w": "yönlendirir.",
+          "s": 8662,
+          "e": 9548
+        },
+        {
+          "w": "\"Dev",
+          "s": 10770,
+          "e": 11046
+        },
+        {
+          "w": "bir",
+          "s": 11061,
+          "e": 11264
+        },
+        {
+          "w": "dondurma",
+          "s": 11264,
+          "e": 11816
+        },
+        {
+          "w": "arabası",
+          "s": 11816,
+          "e": 12310
+        },
+        {
+          "w": "gibi!\"",
+          "s": 12311,
+          "e": 12703
+        },
+        {
+          "w": "diye",
+          "s": 13924,
+          "e": 14258
+        },
+        {
+          "w": "güler.",
+          "s": 14258,
+          "e": 14737
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "chloe_star/tr/audio/p07.mp3",
+      "durationMs": 15464,
+      "matchRatio": 1.0,
+      "text": "Kırmızı gezegen Mars'a varırlar; büyük bir çöl gibidir. Chloe gizem izleri arar. Manzara, uzak yıldızların ışığında sakin ve etkileyicidir. Her şey sessizdir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kırmızı",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "gezegen",
+          "s": 587,
+          "e": 1168
+        },
+        {
+          "w": "Mars'a",
+          "s": 1169,
+          "e": 1619
+        },
+        {
+          "w": "varırlar;",
+          "s": 1619,
+          "e": 2258
+        },
+        {
+          "w": "büyük",
+          "s": 2433,
+          "e": 2810
+        },
+        {
+          "w": "bir",
+          "s": 2811,
+          "e": 2927
+        },
+        {
+          "w": "çöl",
+          "s": 2927,
+          "e": 3217
+        },
+        {
+          "w": "gibidir.",
+          "s": 3218,
+          "e": 3755
+        },
+        {
+          "w": "Chloe",
+          "s": 4941,
+          "e": 5260
+        },
+        {
+          "w": "gizem",
+          "s": 5261,
+          "e": 5653
+        },
+        {
+          "w": "izleri",
+          "s": 5668,
+          "e": 6089
+        },
+        {
+          "w": "arar.",
+          "s": 6090,
+          "e": 6526
+        },
+        {
+          "w": "Manzara,",
+          "s": 7790,
+          "e": 8371
+        },
+        {
+          "w": "uzak",
+          "s": 8488,
+          "e": 8851
+        },
+        {
+          "w": "yıldızların",
+          "s": 8866,
+          "e": 9563
+        },
+        {
+          "w": "ışığında",
+          "s": 9563,
+          "e": 10071
+        },
+        {
+          "w": "sakin",
+          "s": 10072,
+          "e": 10595
+        },
+        {
+          "w": "ve",
+          "s": 10610,
+          "e": 10740
+        },
+        {
+          "w": "etkileyicidir.",
+          "s": 10741,
+          "e": 11700
+        },
+        {
+          "w": "Her",
+          "s": 12921,
+          "e": 13211
+        },
+        {
+          "w": "şey",
+          "s": 13212,
+          "e": 13459
+        },
+        {
+          "w": "sessizdir.",
+          "s": 13459,
+          "e": 14258
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "chloe_star/tr/audio/p08.mp3",
+      "durationMs": 18312,
+      "matchRatio": 1.0,
+      "text": "\"Bak — Satürn'ün halkaları!\" diye haykırır Chloe. Milyonlarca çakıl ve buz gezegenin etrafında döner. Chloe onlardan kaydırak gibi kayacağını hayal eder. Ne çılgın, ne harika bir fikir!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "\"Bak",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "—",
+          "s": 427,
+          "e": 515
+        },
+        {
+          "w": "Satürn'ün",
+          "s": 515,
+          "e": 1154
+        },
+        {
+          "w": "halkaları!\"",
+          "s": 1154,
+          "e": 1866
+        },
+        {
+          "w": "diye",
+          "s": 3095,
+          "e": 3429
+        },
+        {
+          "w": "haykırır",
+          "s": 3430,
+          "e": 3996
+        },
+        {
+          "w": "Chloe.",
+          "s": 4011,
+          "e": 4403
+        },
+        {
+          "w": "Milyonlarca",
+          "s": 5566,
+          "e": 6321
+        },
+        {
+          "w": "çakıl",
+          "s": 6322,
+          "e": 6787
+        },
+        {
+          "w": "ve",
+          "s": 6802,
+          "e": 7005
+        },
+        {
+          "w": "buz",
+          "s": 7005,
+          "e": 7295
+        },
+        {
+          "w": "gezegenin",
+          "s": 7296,
+          "e": 7891
+        },
+        {
+          "w": "etrafında",
+          "s": 7892,
+          "e": 8589
+        },
+        {
+          "w": "döner.",
+          "s": 8590,
+          "e": 9055
+        },
+        {
+          "w": "Chloe",
+          "s": 10319,
+          "e": 10609
+        },
+        {
+          "w": "onlardan",
+          "s": 10625,
+          "e": 11279
+        },
+        {
+          "w": "kaydırak",
+          "s": 11279,
+          "e": 11889
+        },
+        {
+          "w": "gibi",
+          "s": 11889,
+          "e": 12150
+        },
+        {
+          "w": "kayacağını",
+          "s": 12151,
+          "e": 12805
+        },
+        {
+          "w": "hayal",
+          "s": 12805,
+          "e": 13182
+        },
+        {
+          "w": "eder.",
+          "s": 13183,
+          "e": 13589
+        },
+        {
+          "w": "Ne",
+          "s": 14869,
+          "e": 15072
+        },
+        {
+          "w": "çılgın,",
+          "s": 15072,
+          "e": 15624
+        },
+        {
+          "w": "ne",
+          "s": 15741,
+          "e": 15959
+        },
+        {
+          "w": "harika",
+          "s": 15959,
+          "e": 16438
+        },
+        {
+          "w": "bir",
+          "s": 16438,
+          "e": 16597
+        },
+        {
+          "w": "fikir!",
+          "s": 16598,
+          "e": 17077
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "chloe_star/tr/audio/p09.mp3",
+      "durationMs": 17476,
+      "matchRatio": 1.0,
+      "text": "Yeryüzü bu kadar yüksekten çok küçük görünür. Siyah kadife üstünde muhteşem mavi bir mücevherdir. Eve dönme zamanıdır; kafasında güzel anılar vardır. Licorice çoktan mırıldanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yeryüzü",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "bu",
+          "s": 718,
+          "e": 848
+        },
+        {
+          "w": "kadar",
+          "s": 849,
+          "e": 1270
+        },
+        {
+          "w": "yüksekten",
+          "s": 1270,
+          "e": 1967
+        },
+        {
+          "w": "çok",
+          "s": 1968,
+          "e": 2215
+        },
+        {
+          "w": "küçük",
+          "s": 2215,
+          "e": 2563
+        },
+        {
+          "w": "görünür.",
+          "s": 2564,
+          "e": 3087
+        },
+        {
+          "w": "Siyah",
+          "s": 4302,
+          "e": 4723
+        },
+        {
+          "w": "kadife",
+          "s": 4723,
+          "e": 5202
+        },
+        {
+          "w": "üstünde",
+          "s": 5203,
+          "e": 5798
+        },
+        {
+          "w": "muhteşem",
+          "s": 5799,
+          "e": 6394
+        },
+        {
+          "w": "mavi",
+          "s": 6395,
+          "e": 6787
+        },
+        {
+          "w": "bir",
+          "s": 6787,
+          "e": 6932
+        },
+        {
+          "w": "mücevherdir.",
+          "s": 6933,
+          "e": 7863
+        },
+        {
+          "w": "Eve",
+          "s": 9127,
+          "e": 9403
+        },
+        {
+          "w": "dönme",
+          "s": 9404,
+          "e": 9781
+        },
+        {
+          "w": "zamanıdır;",
+          "s": 9781,
+          "e": 10507
+        },
+        {
+          "w": "kafasında",
+          "s": 10683,
+          "e": 11308
+        },
+        {
+          "w": "güzel",
+          "s": 11308,
+          "e": 11714
+        },
+        {
+          "w": "anılar",
+          "s": 11715,
+          "e": 12136
+        },
+        {
+          "w": "vardır.",
+          "s": 12136,
+          "e": 12702
+        },
+        {
+          "w": "Licorice",
+          "s": 14302,
+          "e": 14970
+        },
+        {
+          "w": "çoktan",
+          "s": 14970,
+          "e": 15493
+        },
+        {
+          "w": "mırıldanır.",
+          "s": 15494,
+          "e": 16220
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "chloe_star/tr/audio/p10.mp3",
+      "durationMs": 17110,
+      "matchRatio": 1.0,
+      "text": "Chloe süzgeci çıkarır. Komodinde sihirli taşına bakar. Evren çok geniştir ve sırlarla doludur. Gördüklerini büyük gökbilim defterine çizer. Her sayfa bir gezegendir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Chloe",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "süzgeci",
+          "s": 471,
+          "e": 1052
+        },
+        {
+          "w": "çıkarır.",
+          "s": 1052,
+          "e": 1647
+        },
+        {
+          "w": "Komodinde",
+          "s": 2848,
+          "e": 3545
+        },
+        {
+          "w": "sihirli",
+          "s": 3546,
+          "e": 4040
+        },
+        {
+          "w": "taşına",
+          "s": 4040,
+          "e": 4461
+        },
+        {
+          "w": "bakar.",
+          "s": 4462,
+          "e": 4941
+        },
+        {
+          "w": "Evren",
+          "s": 6220,
+          "e": 6656
+        },
+        {
+          "w": "çok",
+          "s": 6656,
+          "e": 6888
+        },
+        {
+          "w": "geniştir",
+          "s": 6889,
+          "e": 7499
+        },
+        {
+          "w": "ve",
+          "s": 7500,
+          "e": 7674
+        },
+        {
+          "w": "sırlarla",
+          "s": 7674,
+          "e": 8269
+        },
+        {
+          "w": "doludur.",
+          "s": 8270,
+          "e": 8836
+        },
+        {
+          "w": "Gördüklerini",
+          "s": 10058,
+          "e": 10886
+        },
+        {
+          "w": "büyük",
+          "s": 10886,
+          "e": 11205
+        },
+        {
+          "w": "gökbilim",
+          "s": 11206,
+          "e": 11714
+        },
+        {
+          "w": "defterine",
+          "s": 11715,
+          "e": 12310
+        },
+        {
+          "w": "çizer.",
+          "s": 12311,
+          "e": 12834
+        },
+        {
+          "w": "Her",
+          "s": 14040,
+          "e": 14330
+        },
+        {
+          "w": "sayfa",
+          "s": 14345,
+          "e": 14810
+        },
+        {
+          "w": "bir",
+          "s": 14811,
+          "e": 14970
+        },
+        {
+          "w": "gezegendir.",
+          "s": 14970,
+          "e": 15856
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "chloe_star/tr/audio/p11.mp3",
+      "durationMs": 17946,
+      "matchRatio": 1.0,
+      "text": "Anne iyi geceler der. \"Güzel yolculuklar yaptın mı?\" Chloe gülümser. \"Tüm evreni gördüm anne.\" Defterini kaldırır, mavi taşı yastığın yanına koyar, yorganı çenesine çeker.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Anne",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "iyi",
+          "s": 500,
+          "e": 747
+        },
+        {
+          "w": "geceler",
+          "s": 747,
+          "e": 1357
+        },
+        {
+          "w": "der.",
+          "s": 1358,
+          "e": 1692
+        },
+        {
+          "w": "\"Güzel",
+          "s": 2965,
+          "e": 3401
+        },
+        {
+          "w": "yolculuklar",
+          "s": 3401,
+          "e": 4156
+        },
+        {
+          "w": "yaptın",
+          "s": 4156,
+          "e": 4606
+        },
+        {
+          "w": "mı?\"",
+          "s": 4607,
+          "e": 4825
+        },
+        {
+          "w": "Chloe",
+          "s": 6017,
+          "e": 6351
+        },
+        {
+          "w": "gülümser.",
+          "s": 6351,
+          "e": 7034
+        },
+        {
+          "w": "\"Tüm",
+          "s": 8284,
+          "e": 8531
+        },
+        {
+          "w": "evreni",
+          "s": 8575,
+          "e": 9054
+        },
+        {
+          "w": "gördüm",
+          "s": 9055,
+          "e": 9578
+        },
+        {
+          "w": "anne.\"",
+          "s": 9593,
+          "e": 10058
+        },
+        {
+          "w": "Defterini",
+          "s": 11308,
+          "e": 11874
+        },
+        {
+          "w": "kaldırır,",
+          "s": 11875,
+          "e": 12543
+        },
+        {
+          "w": "mavi",
+          "s": 12703,
+          "e": 13139
+        },
+        {
+          "w": "taşı",
+          "s": 13139,
+          "e": 13444
+        },
+        {
+          "w": "yastığın",
+          "s": 13444,
+          "e": 13967
+        },
+        {
+          "w": "yanına",
+          "s": 13968,
+          "e": 14345
+        },
+        {
+          "w": "koyar,",
+          "s": 14360,
+          "e": 14825
+        },
+        {
+          "w": "yorganı",
+          "s": 15058,
+          "e": 15537
+        },
+        {
+          "w": "çenesine",
+          "s": 15537,
+          "e": 16089
+        },
+        {
+          "w": "çeker.",
+          "s": 16090,
+          "e": 16584
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "chloe_star/tr/audio/p12.mp3",
+      "durationMs": 17580,
+      "matchRatio": 1.0,
+      "text": "Chloe minik mavi taşı elinde uyur. Evrenin büyük bir oyun alanı olduğunu bilir. Yarın Licorice ile yine yıldızları izleyecektir. İyi uyu Chloe. Uzay rüyaları usulca sürer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Chloe",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "minik",
+          "s": 442,
+          "e": 776
+        },
+        {
+          "w": "mavi",
+          "s": 820,
+          "e": 1212
+        },
+        {
+          "w": "taşı",
+          "s": 1227,
+          "e": 1575
+        },
+        {
+          "w": "elinde",
+          "s": 1576,
+          "e": 2041
+        },
+        {
+          "w": "uyur.",
+          "s": 2041,
+          "e": 2433
+        },
+        {
+          "w": "Evrenin",
+          "s": 3648,
+          "e": 4142
+        },
+        {
+          "w": "büyük",
+          "s": 4142,
+          "e": 4476
+        },
+        {
+          "w": "bir",
+          "s": 4476,
+          "e": 4621
+        },
+        {
+          "w": "oyun",
+          "s": 4622,
+          "e": 4898
+        },
+        {
+          "w": "alanı",
+          "s": 4912,
+          "e": 5246
+        },
+        {
+          "w": "olduğunu",
+          "s": 5247,
+          "e": 5726
+        },
+        {
+          "w": "bilir.",
+          "s": 5726,
+          "e": 6147
+        },
+        {
+          "w": "Yarın",
+          "s": 7325,
+          "e": 7702
+        },
+        {
+          "w": "Licorice",
+          "s": 7718,
+          "e": 8328
+        },
+        {
+          "w": "ile",
+          "s": 8328,
+          "e": 8647
+        },
+        {
+          "w": "yine",
+          "s": 8662,
+          "e": 9025
+        },
+        {
+          "w": "yıldızları",
+          "s": 9026,
+          "e": 9651
+        },
+        {
+          "w": "izleyecektir.",
+          "s": 9651,
+          "e": 10653
+        },
+        {
+          "w": "İyi",
+          "s": 11962,
+          "e": 12310
+        },
+        {
+          "w": "uyu",
+          "s": 12325,
+          "e": 12615
+        },
+        {
+          "w": "Chloe.",
+          "s": 12616,
+          "e": 13037
+        },
+        {
+          "w": "Uzay",
+          "s": 14186,
+          "e": 14592
+        },
+        {
+          "w": "rüyaları",
+          "s": 14593,
+          "e": 15247
+        },
+        {
+          "w": "usulca",
+          "s": 15261,
+          "e": 15798
+        },
+        {
+          "w": "sürer.",
+          "s": 15799,
+          "e": 16336
+        }
+      ]
+    }
+  ]
+}

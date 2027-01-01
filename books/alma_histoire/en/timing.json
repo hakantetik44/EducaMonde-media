@@ -1,0 +1,829 @@
+{
+  "bookId": "gs_alma_histoire",
+  "language": "en",
+  "title": "Alma Tells a Story",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "alma_histoire/en/audio/p01.mp3",
+      "durationMs": 9979,
+      "matchRatio": 1.0,
+      "text": "Alma opens a picture book. The heroine wears a red coat from start to finish. “She does not become another child,” Alma notices.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Alma",
+          "s": 100,
+          "e": 608
+        },
+        {
+          "w": "opens",
+          "s": 623,
+          "e": 986
+        },
+        {
+          "w": "a",
+          "s": 1001,
+          "e": 1088
+        },
+        {
+          "w": "picture",
+          "s": 1102,
+          "e": 1494
+        },
+        {
+          "w": "book.",
+          "s": 1509,
+          "e": 1901
+        },
+        {
+          "w": "The",
+          "s": 2331,
+          "e": 2519
+        },
+        {
+          "w": "heroine",
+          "s": 2535,
+          "e": 3145
+        },
+        {
+          "w": "wears",
+          "s": 3160,
+          "e": 3436
+        },
+        {
+          "w": "a",
+          "s": 3451,
+          "e": 3511
+        },
+        {
+          "w": "red",
+          "s": 3523,
+          "e": 3857
+        },
+        {
+          "w": "coat",
+          "s": 3872,
+          "e": 4235
+        },
+        {
+          "w": "from",
+          "s": 4250,
+          "e": 4468
+        },
+        {
+          "w": "start",
+          "s": 4483,
+          "e": 4817
+        },
+        {
+          "w": "to",
+          "s": 4831,
+          "e": 4918
+        },
+        {
+          "w": "finish.",
+          "s": 4933,
+          "e": 5572
+        },
+        {
+          "w": "“She",
+          "s": 5994,
+          "e": 6270
+        },
+        {
+          "w": "does",
+          "s": 6285,
+          "e": 6444
+        },
+        {
+          "w": "not",
+          "s": 6459,
+          "e": 6662
+        },
+        {
+          "w": "become",
+          "s": 6677,
+          "e": 6996
+        },
+        {
+          "w": "another",
+          "s": 7012,
+          "e": 7404
+        },
+        {
+          "w": "child,”",
+          "s": 7419,
+          "e": 8044
+        },
+        {
+          "w": "Alma",
+          "s": 8320,
+          "e": 8639
+        },
+        {
+          "w": "notices.",
+          "s": 8654,
+          "e": 9511
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "alma_histoire/en/audio/p02.mp3",
+      "durationMs": 10318,
+      "matchRatio": 1.0,
+      "text": "She wants her own story. Character: a fox cub in a green waistcoat. She draws him once, and she keeps the same drawing.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "She",
+          "s": 100,
+          "e": 405
+        },
+        {
+          "w": "wants",
+          "s": 419,
+          "e": 680
+        },
+        {
+          "w": "her",
+          "s": 695,
+          "e": 869
+        },
+        {
+          "w": "own",
+          "s": 884,
+          "e": 1087
+        },
+        {
+          "w": "story.",
+          "s": 1102,
+          "e": 1741
+        },
+        {
+          "w": "Character:",
+          "s": 2172,
+          "e": 2913
+        },
+        {
+          "w": "a",
+          "s": 3291,
+          "e": 3378
+        },
+        {
+          "w": "fox",
+          "s": 3393,
+          "e": 3858
+        },
+        {
+          "w": "cub",
+          "s": 3872,
+          "e": 4206
+        },
+        {
+          "w": "in",
+          "s": 4265,
+          "e": 4381
+        },
+        {
+          "w": "a",
+          "s": 4395,
+          "e": 4467
+        },
+        {
+          "w": "green",
+          "s": 4483,
+          "e": 4977
+        },
+        {
+          "w": "waistcoat.",
+          "s": 4991,
+          "e": 5688
+        },
+        {
+          "w": "She",
+          "s": 6111,
+          "e": 6430
+        },
+        {
+          "w": "draws",
+          "s": 6445,
+          "e": 6808
+        },
+        {
+          "w": "him",
+          "s": 6823,
+          "e": 6997
+        },
+        {
+          "w": "once,",
+          "s": 7012,
+          "e": 7506
+        },
+        {
+          "w": "and",
+          "s": 7637,
+          "e": 7855
+        },
+        {
+          "w": "she",
+          "s": 7869,
+          "e": 8101
+        },
+        {
+          "w": "keeps",
+          "s": 8116,
+          "e": 8537
+        },
+        {
+          "w": "the",
+          "s": 8552,
+          "e": 8682
+        },
+        {
+          "w": "same",
+          "s": 8698,
+          "e": 9206
+        },
+        {
+          "w": "drawing.",
+          "s": 9221,
+          "e": 9846
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "alma_histoire/en/audio/p03.mp3",
+      "durationMs": 11546,
+      "matchRatio": 1.0,
+      "text": "Beginning: the fox cub finds a seed. Middle: he waters it. End: a flower grows. Three pictures, one fox cub.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Beginning:",
+          "s": 100,
+          "e": 797
+        },
+        {
+          "w": "the",
+          "s": 1190,
+          "e": 1335
+        },
+        {
+          "w": "fox",
+          "s": 1350,
+          "e": 1829
+        },
+        {
+          "w": "cub",
+          "s": 1844,
+          "e": 2192
+        },
+        {
+          "w": "finds",
+          "s": 2207,
+          "e": 2599
+        },
+        {
+          "w": "a",
+          "s": 2614,
+          "e": 2686
+        },
+        {
+          "w": "seed.",
+          "s": 2701,
+          "e": 3238
+        },
+        {
+          "w": "Middle:",
+          "s": 3669,
+          "e": 4192
+        },
+        {
+          "w": "he",
+          "s": 4584,
+          "e": 4714
+        },
+        {
+          "w": "waters",
+          "s": 4730,
+          "e": 5151
+        },
+        {
+          "w": "it.",
+          "s": 5166,
+          "e": 5442
+        },
+        {
+          "w": "End:",
+          "s": 5863,
+          "e": 6473
+        },
+        {
+          "w": "a",
+          "s": 6939,
+          "e": 7011
+        },
+        {
+          "w": "flower",
+          "s": 7026,
+          "e": 7621
+        },
+        {
+          "w": "grows.",
+          "s": 7637,
+          "e": 8262
+        },
+        {
+          "w": "Three",
+          "s": 8683,
+          "e": 9031
+        },
+        {
+          "w": "pictures,",
+          "s": 9047,
+          "e": 9744
+        },
+        {
+          "w": "one",
+          "s": 10035,
+          "e": 10296
+        },
+        {
+          "w": "fox",
+          "s": 10311,
+          "e": 10674
+        },
+        {
+          "w": "cub.",
+          "s": 10689,
+          "e": 11081
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "alma_histoire/en/audio/p04.mp3",
+      "durationMs": 8072,
+      "matchRatio": 1.0,
+      "text": "Alma tells Mum. She does not say “then it was another animal.” Mum follows. The story is clear.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Alma",
+          "s": 100,
+          "e": 521
+        },
+        {
+          "w": "tells",
+          "s": 536,
+          "e": 826
+        },
+        {
+          "w": "Mum.",
+          "s": 841,
+          "e": 1320
+        },
+        {
+          "w": "She",
+          "s": 1750,
+          "e": 2040
+        },
+        {
+          "w": "does",
+          "s": 2055,
+          "e": 2229
+        },
+        {
+          "w": "not",
+          "s": 2244,
+          "e": 2491
+        },
+        {
+          "w": "say",
+          "s": 2506,
+          "e": 2738
+        },
+        {
+          "w": "“then",
+          "s": 2753,
+          "e": 2927
+        },
+        {
+          "w": "it",
+          "s": 2942,
+          "e": 3014
+        },
+        {
+          "w": "was",
+          "s": 3029,
+          "e": 3159
+        },
+        {
+          "w": "another",
+          "s": 3175,
+          "e": 3523
+        },
+        {
+          "w": "animal.”",
+          "s": 3538,
+          "e": 4075
+        },
+        {
+          "w": "Mum",
+          "s": 4497,
+          "e": 4874
+        },
+        {
+          "w": "follows.",
+          "s": 4890,
+          "e": 5689
+        },
+        {
+          "w": "The",
+          "s": 6111,
+          "e": 6299
+        },
+        {
+          "w": "story",
+          "s": 6314,
+          "e": 6837
+        },
+        {
+          "w": "is",
+          "s": 6852,
+          "e": 7026
+        },
+        {
+          "w": "clear.",
+          "s": 7041,
+          "e": 7607
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "alma_histoire/en/audio/p05.mp3",
+      "durationMs": 7811,
+      "matchRatio": 1.0,
+      "text": "Mum asks: “And if he forgets to water?” Alma thinks. She adds a box, not a new hero.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mum",
+          "s": 100,
+          "e": 405
+        },
+        {
+          "w": "asks:",
+          "s": 434,
+          "e": 1015
+        },
+        {
+          "w": "“And",
+          "s": 1219,
+          "e": 1466
+        },
+        {
+          "w": "if",
+          "s": 1524,
+          "e": 1625
+        },
+        {
+          "w": "he",
+          "s": 1640,
+          "e": 1770
+        },
+        {
+          "w": "forgets",
+          "s": 1786,
+          "e": 2192
+        },
+        {
+          "w": "to",
+          "s": 2207,
+          "e": 2337
+        },
+        {
+          "w": "water?”",
+          "s": 2352,
+          "e": 2817
+        },
+        {
+          "w": "Alma",
+          "s": 3247,
+          "e": 3683
+        },
+        {
+          "w": "thinks.",
+          "s": 3698,
+          "e": 4264
+        },
+        {
+          "w": "She",
+          "s": 4686,
+          "e": 5005
+        },
+        {
+          "w": "adds",
+          "s": 5020,
+          "e": 5238
+        },
+        {
+          "w": "a",
+          "s": 5253,
+          "e": 5325
+        },
+        {
+          "w": "box,",
+          "s": 5340,
+          "e": 5935
+        },
+        {
+          "w": "not",
+          "s": 6081,
+          "e": 6400
+        },
+        {
+          "w": "a",
+          "s": 6445,
+          "e": 6505
+        },
+        {
+          "w": "new",
+          "s": 6503,
+          "e": 6706
+        },
+        {
+          "w": "hero.",
+          "s": 6721,
+          "e": 7331
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "alma_histoire/en/audio/p06.mp3",
+      "durationMs": 9874,
+      "matchRatio": 1.0,
+      "text": "At school, she shows the pictures. She speaks slowly. Her classmates see the same green waistcoat on every page.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "At",
+          "s": 100,
+          "e": 390
+        },
+        {
+          "w": "school,",
+          "s": 405,
+          "e": 971
+        },
+        {
+          "w": "she",
+          "s": 1393,
+          "e": 1596
+        },
+        {
+          "w": "shows",
+          "s": 1611,
+          "e": 1974
+        },
+        {
+          "w": "the",
+          "s": 1989,
+          "e": 2090
+        },
+        {
+          "w": "pictures.",
+          "s": 2105,
+          "e": 2817
+        },
+        {
+          "w": "She",
+          "s": 3247,
+          "e": 3581
+        },
+        {
+          "w": "speaks",
+          "s": 3596,
+          "e": 4119
+        },
+        {
+          "w": "slowly.",
+          "s": 4134,
+          "e": 4788
+        },
+        {
+          "w": "Her",
+          "s": 5209,
+          "e": 5528
+        },
+        {
+          "w": "classmates",
+          "s": 5544,
+          "e": 6387
+        },
+        {
+          "w": "see",
+          "s": 6416,
+          "e": 6604
+        },
+        {
+          "w": "the",
+          "s": 6619,
+          "e": 6749
+        },
+        {
+          "w": "same",
+          "s": 6765,
+          "e": 7215
+        },
+        {
+          "w": "green",
+          "s": 7230,
+          "e": 7549
+        },
+        {
+          "w": "waistcoat",
+          "s": 7564,
+          "e": 8174
+        },
+        {
+          "w": "on",
+          "s": 8189,
+          "e": 8407
+        },
+        {
+          "w": "every",
+          "s": 8538,
+          "e": 8857
+        },
+        {
+          "w": "page.",
+          "s": 8872,
+          "e": 9395
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "alma_histoire/en/audio/p07.mp3",
+      "durationMs": 9300,
+      "matchRatio": 1.0,
+      "text": "The teacher says: “Your character is faithful.” Alma understands: faithful means staying the same so we recognise them.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 288
+        },
+        {
+          "w": "teacher",
+          "s": 303,
+          "e": 724
+        },
+        {
+          "w": "says:",
+          "s": 739,
+          "e": 1204
+        },
+        {
+          "w": "“Your",
+          "s": 1495,
+          "e": 1640
+        },
+        {
+          "w": "character",
+          "s": 1655,
+          "e": 2250
+        },
+        {
+          "w": "is",
+          "s": 2265,
+          "e": 2468
+        },
+        {
+          "w": "faithful.”",
+          "s": 2483,
+          "e": 3166
+        },
+        {
+          "w": "Alma",
+          "s": 3596,
+          "e": 4017
+        },
+        {
+          "w": "understands:",
+          "s": 4032,
+          "e": 4904
+        },
+        {
+          "w": "faithful",
+          "s": 5398,
+          "e": 6008
+        },
+        {
+          "w": "means",
+          "s": 6023,
+          "e": 6342
+        },
+        {
+          "w": "staying",
+          "s": 6358,
+          "e": 6721
+        },
+        {
+          "w": "the",
+          "s": 6736,
+          "e": 6852
+        },
+        {
+          "w": "same",
+          "s": 6866,
+          "e": 7403
+        },
+        {
+          "w": "so",
+          "s": 7419,
+          "e": 7666
+        },
+        {
+          "w": "we",
+          "s": 7680,
+          "e": 7825
+        },
+        {
+          "w": "recognise",
+          "s": 7840,
+          "e": 8450
+        },
+        {
+          "w": "them.",
+          "s": 8465,
+          "e": 8842
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "alma_histoire/en/audio/p08.mp3",
+      "durationMs": 4702,
+      "matchRatio": 1.0,
+      "text": "A story holds if the hero holds. Magic word…",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "A",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "story",
+          "s": 332,
+          "e": 840
+        },
+        {
+          "w": "holds",
+          "s": 855,
+          "e": 1276
+        },
+        {
+          "w": "if",
+          "s": 1291,
+          "e": 1450
+        },
+        {
+          "w": "the",
+          "s": 1466,
+          "e": 1538
+        },
+        {
+          "w": "hero",
+          "s": 1553,
+          "e": 2018
+        },
+        {
+          "w": "holds.",
+          "s": 2033,
+          "e": 2687
+        },
+        {
+          "w": "Magic",
+          "s": 3116,
+          "e": 3726
+        },
+        {
+          "w": "word…",
+          "s": 3741,
+          "e": 4220
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1464 @@
+{
+  "bookId": "gs_sacha_ocean",
+  "language": "tr",
+  "title": "Sacha'nın Okyanus Yolculuğu",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "sacha_ocean/tr/audio/p01.mp3",
+      "durationMs": 15804,
+      "matchRatio": 1.0,
+      "text": "Sacha deniz kenarında yaşar. Bugün mercanı keşfetmek için dalış yapacaktır. Su kristal kadar berraktır. Mavi okyanusun harikalarını görmek için sabırsızlanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sacha",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "deniz",
+          "s": 645,
+          "e": 1037
+        },
+        {
+          "w": "kenarında",
+          "s": 1038,
+          "e": 1633
+        },
+        {
+          "w": "yaşar.",
+          "s": 1634,
+          "e": 2157
+        },
+        {
+          "w": "Bugün",
+          "s": 3459,
+          "e": 3836
+        },
+        {
+          "w": "mercanı",
+          "s": 3837,
+          "e": 4360
+        },
+        {
+          "w": "keşfetmek",
+          "s": 4360,
+          "e": 5028
+        },
+        {
+          "w": "için",
+          "s": 5029,
+          "e": 5334
+        },
+        {
+          "w": "dalış",
+          "s": 5334,
+          "e": 5711
+        },
+        {
+          "w": "yapacaktır.",
+          "s": 5712,
+          "e": 6496
+        },
+        {
+          "w": "Su",
+          "s": 7732,
+          "e": 7920
+        },
+        {
+          "w": "kristal",
+          "s": 7936,
+          "e": 8561
+        },
+        {
+          "w": "kadar",
+          "s": 8561,
+          "e": 8967
+        },
+        {
+          "w": "berraktır.",
+          "s": 8968,
+          "e": 9694
+        },
+        {
+          "w": "Mavi",
+          "s": 10915,
+          "e": 11321
+        },
+        {
+          "w": "okyanusun",
+          "s": 11351,
+          "e": 12005
+        },
+        {
+          "w": "harikalarını",
+          "s": 12005,
+          "e": 12833
+        },
+        {
+          "w": "görmek",
+          "s": 12834,
+          "e": 13284
+        },
+        {
+          "w": "için",
+          "s": 13284,
+          "e": 13574
+        },
+        {
+          "w": "sabırsızlanır.",
+          "s": 13575,
+          "e": 14534
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "sacha_ocean/tr/audio/p02.mp3",
+      "durationMs": 18469,
+      "matchRatio": 1.0,
+      "text": "Sualtında bir renk şöleni vardır. Sarı ve mavi balıklar her yerdedir. Sacha hafif hisseder, sanki yüzgeci varmış gibi. Sessiz, muhteşem bir dünyadır. Çok nazik hareket eder.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sualtında",
+          "s": 108,
+          "e": 878
+        },
+        {
+          "w": "bir",
+          "s": 878,
+          "e": 1052
+        },
+        {
+          "w": "renk",
+          "s": 1052,
+          "e": 1357
+        },
+        {
+          "w": "şöleni",
+          "s": 1358,
+          "e": 1779
+        },
+        {
+          "w": "vardır.",
+          "s": 1779,
+          "e": 2360
+        },
+        {
+          "w": "Sarı",
+          "s": 3531,
+          "e": 3894
+        },
+        {
+          "w": "ve",
+          "s": 3895,
+          "e": 4069
+        },
+        {
+          "w": "mavi",
+          "s": 4069,
+          "e": 4505
+        },
+        {
+          "w": "balıklar",
+          "s": 4505,
+          "e": 5071
+        },
+        {
+          "w": "her",
+          "s": 5072,
+          "e": 5406
+        },
+        {
+          "w": "yerdedir.",
+          "s": 5406,
+          "e": 6103
+        },
+        {
+          "w": "Sacha",
+          "s": 7311,
+          "e": 7834
+        },
+        {
+          "w": "hafif",
+          "s": 7834,
+          "e": 8182
+        },
+        {
+          "w": "hisseder,",
+          "s": 8183,
+          "e": 8837
+        },
+        {
+          "w": "sanki",
+          "s": 9069,
+          "e": 9577
+        },
+        {
+          "w": "yüzgeci",
+          "s": 9578,
+          "e": 10072
+        },
+        {
+          "w": "varmış",
+          "s": 10072,
+          "e": 10566
+        },
+        {
+          "w": "gibi.",
+          "s": 10566,
+          "e": 10914
+        },
+        {
+          "w": "Sessiz,",
+          "s": 12093,
+          "e": 12805
+        },
+        {
+          "w": "muhteşem",
+          "s": 12950,
+          "e": 13604
+        },
+        {
+          "w": "bir",
+          "s": 13604,
+          "e": 13734
+        },
+        {
+          "w": "dünyadır.",
+          "s": 13735,
+          "e": 14461
+        },
+        {
+          "w": "Çok",
+          "s": 15625,
+          "e": 15843
+        },
+        {
+          "w": "nazik",
+          "s": 15872,
+          "e": 16351
+        },
+        {
+          "w": "hareket",
+          "s": 16351,
+          "e": 16830
+        },
+        {
+          "w": "eder.",
+          "s": 16831,
+          "e": 17223
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "sacha_ocean/tr/audio/p03.mp3",
+      "durationMs": 17737,
+      "matchRatio": 1.0,
+      "text": "Devasa bir kaplumbağa zarifçe önünden geçer. Sacha onu takip etmeye karar verir. Kayalar ve deniz bitkileri arasında gizli bir şey göstermek istiyor gibidir. Nereye götürecektir?",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Devasa",
+          "s": 108,
+          "e": 776
+        },
+        {
+          "w": "bir",
+          "s": 820,
+          "e": 994
+        },
+        {
+          "w": "kaplumbağa",
+          "s": 1009,
+          "e": 1663
+        },
+        {
+          "w": "zarifçe",
+          "s": 1692,
+          "e": 2215
+        },
+        {
+          "w": "önünden",
+          "s": 2215,
+          "e": 2738
+        },
+        {
+          "w": "geçer.",
+          "s": 2753,
+          "e": 3232
+        },
+        {
+          "w": "Sacha",
+          "s": 4462,
+          "e": 5014
+        },
+        {
+          "w": "onu",
+          "s": 5072,
+          "e": 5319
+        },
+        {
+          "w": "takip",
+          "s": 5319,
+          "e": 5798
+        },
+        {
+          "w": "etmeye",
+          "s": 5799,
+          "e": 6249
+        },
+        {
+          "w": "karar",
+          "s": 6250,
+          "e": 6656
+        },
+        {
+          "w": "verir.",
+          "s": 6656,
+          "e": 7092
+        },
+        {
+          "w": "Kayalar",
+          "s": 8299,
+          "e": 8851
+        },
+        {
+          "w": "ve",
+          "s": 8851,
+          "e": 8996
+        },
+        {
+          "w": "deniz",
+          "s": 8997,
+          "e": 9389
+        },
+        {
+          "w": "bitkileri",
+          "s": 9389,
+          "e": 9955
+        },
+        {
+          "w": "arasında",
+          "s": 9956,
+          "e": 10566
+        },
+        {
+          "w": "gizli",
+          "s": 10566,
+          "e": 10958
+        },
+        {
+          "w": "bir",
+          "s": 10959,
+          "e": 11060
+        },
+        {
+          "w": "şey",
+          "s": 11061,
+          "e": 11279
+        },
+        {
+          "w": "göstermek",
+          "s": 11279,
+          "e": 11947
+        },
+        {
+          "w": "istiyor",
+          "s": 11962,
+          "e": 12499
+        },
+        {
+          "w": "gibidir.",
+          "s": 12500,
+          "e": 13023
+        },
+        {
+          "w": "Nereye",
+          "s": 15058,
+          "e": 15523
+        },
+        {
+          "w": "götürecektir?",
+          "s": 15523,
+          "e": 16482
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "sacha_ocean/tr/audio/p04.mp3",
+      "durationMs": 19304,
+      "matchRatio": 1.0,
+      "text": "Ah hayır! Mercana takılı bir plastik torba vardır. Kaplumbağa onu yiyebilir! Hızla çıkarmalı, arkadaşını korumalıdır. Okyanus hayvanlar için temiz kalmalıdır. Her hareket önemlidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ah",
+          "s": 108,
+          "e": 282
+        },
+        {
+          "w": "hayır!",
+          "s": 326,
+          "e": 776
+        },
+        {
+          "w": "Mercana",
+          "s": 2005,
+          "e": 2557
+        },
+        {
+          "w": "takılı",
+          "s": 2558,
+          "e": 2964
+        },
+        {
+          "w": "bir",
+          "s": 2965,
+          "e": 3139
+        },
+        {
+          "w": "plastik",
+          "s": 3154,
+          "e": 3662
+        },
+        {
+          "w": "torba",
+          "s": 3677,
+          "e": 4040
+        },
+        {
+          "w": "vardır.",
+          "s": 4040,
+          "e": 4606
+        },
+        {
+          "w": "Kaplumbağa",
+          "s": 5770,
+          "e": 6496
+        },
+        {
+          "w": "onu",
+          "s": 6569,
+          "e": 6816
+        },
+        {
+          "w": "yiyebilir!",
+          "s": 6816,
+          "e": 7470
+        },
+        {
+          "w": "Hızla",
+          "s": 8648,
+          "e": 8996
+        },
+        {
+          "w": "çıkarmalı,",
+          "s": 8997,
+          "e": 9752
+        },
+        {
+          "w": "arkadaşını",
+          "s": 9898,
+          "e": 10610
+        },
+        {
+          "w": "korumalıdır.",
+          "s": 10610,
+          "e": 11438
+        },
+        {
+          "w": "Okyanus",
+          "s": 12616,
+          "e": 13153
+        },
+        {
+          "w": "hayvanlar",
+          "s": 13154,
+          "e": 13779
+        },
+        {
+          "w": "için",
+          "s": 13779,
+          "e": 14113
+        },
+        {
+          "w": "temiz",
+          "s": 14113,
+          "e": 14505
+        },
+        {
+          "w": "kalmalıdır.",
+          "s": 14505,
+          "e": 15304
+        },
+        {
+          "w": "Her",
+          "s": 16540,
+          "e": 16845
+        },
+        {
+          "w": "hareket",
+          "s": 16845,
+          "e": 17339
+        },
+        {
+          "w": "önemlidir.",
+          "s": 17354,
+          "e": 18109
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "sacha_ocean/tr/audio/p05.mp3",
+      "durationMs": 18077,
+      "matchRatio": 1.0,
+      "text": "Sacha bütün çöpleri toplar. \"Denizin Koruyucusu\" olmak ister. Balıklar etrafında dans ederek teşekkür ediyor gibidir. Vahşi doğayı korumak ne büyük gururdur! Kalbi sevinçle atar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sacha",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "bütün",
+          "s": 631,
+          "e": 1023
+        },
+        {
+          "w": "çöpleri",
+          "s": 1023,
+          "e": 1517
+        },
+        {
+          "w": "toplar.",
+          "s": 1518,
+          "e": 2055
+        },
+        {
+          "w": "\"Denizin",
+          "s": 3328,
+          "e": 3807
+        },
+        {
+          "w": "Koruyucusu\"",
+          "s": 3808,
+          "e": 4462
+        },
+        {
+          "w": "olmak",
+          "s": 4462,
+          "e": 4839
+        },
+        {
+          "w": "ister.",
+          "s": 4854,
+          "e": 5420
+        },
+        {
+          "w": "Balıklar",
+          "s": 6642,
+          "e": 7194
+        },
+        {
+          "w": "etrafında",
+          "s": 7194,
+          "e": 7891
+        },
+        {
+          "w": "dans",
+          "s": 7892,
+          "e": 8255
+        },
+        {
+          "w": "ederek",
+          "s": 8255,
+          "e": 8632
+        },
+        {
+          "w": "teşekkür",
+          "s": 8648,
+          "e": 9171
+        },
+        {
+          "w": "ediyor",
+          "s": 9171,
+          "e": 9592
+        },
+        {
+          "w": "gibidir.",
+          "s": 9593,
+          "e": 10159
+        },
+        {
+          "w": "Vahşi",
+          "s": 11526,
+          "e": 12020
+        },
+        {
+          "w": "doğayı",
+          "s": 12049,
+          "e": 12441
+        },
+        {
+          "w": "korumak",
+          "s": 12441,
+          "e": 12935
+        },
+        {
+          "w": "ne",
+          "s": 12994,
+          "e": 13182
+        },
+        {
+          "w": "büyük",
+          "s": 13183,
+          "e": 13473
+        },
+        {
+          "w": "gururdur!",
+          "s": 13473,
+          "e": 14068
+        },
+        {
+          "w": "Kalbi",
+          "s": 15276,
+          "e": 15712
+        },
+        {
+          "w": "sevinçle",
+          "s": 15712,
+          "e": 16322
+        },
+        {
+          "w": "atar.",
+          "s": 16322,
+          "e": 16787
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "sacha_ocean/tr/audio/p06.mp3",
+      "durationMs": 17528,
+      "matchRatio": 1.0,
+      "text": "Parlayan bir mağaraya varır. Kırmızı bir denizyıldızı orada dinlenir. Doğanın bir harikasıdır! Dokunmadan bakar, deniz yaşamına saygı duyar. Maskesinin arkasında gülümser.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Parlayan",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "bir",
+          "s": 718,
+          "e": 921
+        },
+        {
+          "w": "mağaraya",
+          "s": 922,
+          "e": 1430
+        },
+        {
+          "w": "varır.",
+          "s": 1430,
+          "e": 1880
+        },
+        {
+          "w": "Kırmızı",
+          "s": 3095,
+          "e": 3603
+        },
+        {
+          "w": "bir",
+          "s": 3604,
+          "e": 3763
+        },
+        {
+          "w": "denizyıldızı",
+          "s": 3764,
+          "e": 4621
+        },
+        {
+          "w": "orada",
+          "s": 4622,
+          "e": 5014
+        },
+        {
+          "w": "dinlenir.",
+          "s": 5014,
+          "e": 5682
+        },
+        {
+          "w": "Doğanın",
+          "s": 6875,
+          "e": 7369
+        },
+        {
+          "w": "bir",
+          "s": 7383,
+          "e": 7615
+        },
+        {
+          "w": "harikasıdır!",
+          "s": 7616,
+          "e": 8560
+        },
+        {
+          "w": "Dokunmadan",
+          "s": 9723,
+          "e": 10420
+        },
+        {
+          "w": "bakar,",
+          "s": 10421,
+          "e": 10886
+        },
+        {
+          "w": "deniz",
+          "s": 11031,
+          "e": 11452
+        },
+        {
+          "w": "yaşamına",
+          "s": 11453,
+          "e": 11976
+        },
+        {
+          "w": "saygı",
+          "s": 11976,
+          "e": 12353
+        },
+        {
+          "w": "duyar.",
+          "s": 12354,
+          "e": 12775
+        },
+        {
+          "w": "Maskesinin",
+          "s": 14055,
+          "e": 14825
+        },
+        {
+          "w": "arkasında",
+          "s": 14840,
+          "e": 15537
+        },
+        {
+          "w": "gülümser.",
+          "s": 15537,
+          "e": 16234
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "sacha_ocean/tr/audio/p07.mp3",
+      "durationMs": 18312,
+      "matchRatio": 1.0,
+      "text": "Sacha yüzeye çıkar. Yunuslar uzakta sudan zıplar. \"Parti veriyorlar!\" diye güler Sacha. Neşeli dalgalarla onlarla yüzer. İnanılmaz, unutulmaz bir andır!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sacha",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "yüzeye",
+          "s": 645,
+          "e": 1124
+        },
+        {
+          "w": "çıkar.",
+          "s": 1140,
+          "e": 1590
+        },
+        {
+          "w": "Yunuslar",
+          "s": 2863,
+          "e": 3473
+        },
+        {
+          "w": "uzakta",
+          "s": 3473,
+          "e": 3996
+        },
+        {
+          "w": "sudan",
+          "s": 3997,
+          "e": 4447
+        },
+        {
+          "w": "zıplar.",
+          "s": 4447,
+          "e": 4984
+        },
+        {
+          "w": "\"Parti",
+          "s": 6235,
+          "e": 6671
+        },
+        {
+          "w": "veriyorlar!\"",
+          "s": 6686,
+          "e": 7470
+        },
+        {
+          "w": "diye",
+          "s": 8706,
+          "e": 9025
+        },
+        {
+          "w": "güler",
+          "s": 9026,
+          "e": 9432
+        },
+        {
+          "w": "Sacha.",
+          "s": 9433,
+          "e": 9999
+        },
+        {
+          "w": "Neşeli",
+          "s": 11206,
+          "e": 11656
+        },
+        {
+          "w": "dalgalarla",
+          "s": 11656,
+          "e": 12455
+        },
+        {
+          "w": "onlarla",
+          "s": 12500,
+          "e": 13066
+        },
+        {
+          "w": "yüzer.",
+          "s": 13066,
+          "e": 13589
+        },
+        {
+          "w": "İnanılmaz,",
+          "s": 14825,
+          "e": 15624
+        },
+        {
+          "w": "unutulmaz",
+          "s": 15755,
+          "e": 16438
+        },
+        {
+          "w": "bir",
+          "s": 16438,
+          "e": 16612
+        },
+        {
+          "w": "andır!",
+          "s": 16613,
+          "e": 17121
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "sacha_ocean/tr/audio/p08.mp3",
+      "durationMs": 15047,
+      "matchRatio": 1.0,
+      "text": "Yunus \"Klik, klik!\" der. Dostça bir selamdır. Sacha suda balık gibi hisseder. Mavi enginlikte bu yunus şarkısını asla unutmaz.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yunus",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "\"Klik,",
+          "s": 529,
+          "e": 935
+        },
+        {
+          "w": "klik!\"",
+          "s": 1067,
+          "e": 1473
+        },
+        {
+          "w": "der.",
+          "s": 2718,
+          "e": 3139
+        },
+        {
+          "w": "Dostça",
+          "s": 4273,
+          "e": 4810
+        },
+        {
+          "w": "bir",
+          "s": 4811,
+          "e": 4999
+        },
+        {
+          "w": "selamdır.",
+          "s": 5000,
+          "e": 5741
+        },
+        {
+          "w": "Sacha",
+          "s": 6933,
+          "e": 7412
+        },
+        {
+          "w": "suda",
+          "s": 7412,
+          "e": 7746
+        },
+        {
+          "w": "balık",
+          "s": 7747,
+          "e": 8066
+        },
+        {
+          "w": "gibi",
+          "s": 8066,
+          "e": 8342
+        },
+        {
+          "w": "hisseder.",
+          "s": 8343,
+          "e": 9040
+        },
+        {
+          "w": "Mavi",
+          "s": 10276,
+          "e": 10682
+        },
+        {
+          "w": "enginlikte",
+          "s": 10683,
+          "e": 11438
+        },
+        {
+          "w": "bu",
+          "s": 11438,
+          "e": 11612
+        },
+        {
+          "w": "yunus",
+          "s": 11627,
+          "e": 11946
+        },
+        {
+          "w": "şarkısını",
+          "s": 11947,
+          "e": 12615
+        },
+        {
+          "w": "asla",
+          "s": 12630,
+          "e": 13080
+        },
+        {
+          "w": "unutmaz.",
+          "s": 13110,
+          "e": 13749
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "sacha_ocean/tr/audio/p09.mp3",
+      "durationMs": 16013,
+      "matchRatio": 1.0,
+      "text": "Dev bir kambur balina çok yakından geçer! Devasa ve çok derin bir melodi söyler. Sacha bu okyanus devinin şarkısını bütün vücuduyla dinler. Zaman duruyormuş gibidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dev",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "bir",
+          "s": 384,
+          "e": 572
+        },
+        {
+          "w": "kambur",
+          "s": 573,
+          "e": 1052
+        },
+        {
+          "w": "balina",
+          "s": 1052,
+          "e": 1488
+        },
+        {
+          "w": "çok",
+          "s": 1503,
+          "e": 1750
+        },
+        {
+          "w": "yakından",
+          "s": 1750,
+          "e": 2316
+        },
+        {
+          "w": "geçer!",
+          "s": 2317,
+          "e": 2825
+        },
+        {
+          "w": "Devasa",
+          "s": 4040,
+          "e": 4766
+        },
+        {
+          "w": "ve",
+          "s": 4811,
+          "e": 4970
+        },
+        {
+          "w": "çok",
+          "s": 4970,
+          "e": 5202
+        },
+        {
+          "w": "derin",
+          "s": 5218,
+          "e": 5566
+        },
+        {
+          "w": "bir",
+          "s": 5566,
+          "e": 5740
+        },
+        {
+          "w": "melodi",
+          "s": 5741,
+          "e": 6133
+        },
+        {
+          "w": "söyler.",
+          "s": 6133,
+          "e": 6714
+        },
+        {
+          "w": "Sacha",
+          "s": 7906,
+          "e": 8414
+        },
+        {
+          "w": "bu",
+          "s": 8430,
+          "e": 8604
+        },
+        {
+          "w": "okyanus",
+          "s": 8619,
+          "e": 9171
+        },
+        {
+          "w": "devinin",
+          "s": 9171,
+          "e": 9621
+        },
+        {
+          "w": "şarkısını",
+          "s": 9622,
+          "e": 10305
+        },
+        {
+          "w": "bütün",
+          "s": 10305,
+          "e": 10653
+        },
+        {
+          "w": "vücuduyla",
+          "s": 10654,
+          "e": 11206
+        },
+        {
+          "w": "dinler.",
+          "s": 11206,
+          "e": 11787
+        },
+        {
+          "w": "Zaman",
+          "s": 13081,
+          "e": 13546
+        },
+        {
+          "w": "duruyormuş",
+          "s": 13546,
+          "e": 14243
+        },
+        {
+          "w": "gibidir.",
+          "s": 14244,
+          "e": 14796
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "sacha_ocean/tr/audio/p10.mp3",
+      "durationMs": 15464,
+      "matchRatio": 1.0,
+      "text": "Balina kuyruğuyla vurur, büyük su fışkırtır. Sacha bu kadar güç ve sakinliğe hayrandır. Şanslı olduğunu bilir. Okyanus tüm Dünya için değerli bir hazinedir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Balina",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "kuyruğuyla",
+          "s": 558,
+          "e": 1168
+        },
+        {
+          "w": "vurur,",
+          "s": 1169,
+          "e": 1575
+        },
+        {
+          "w": "büyük",
+          "s": 1721,
+          "e": 2098
+        },
+        {
+          "w": "su",
+          "s": 2099,
+          "e": 2287
+        },
+        {
+          "w": "fışkırtır.",
+          "s": 2288,
+          "e": 3014
+        },
+        {
+          "w": "Sacha",
+          "s": 4229,
+          "e": 4781
+        },
+        {
+          "w": "bu",
+          "s": 4796,
+          "e": 4941
+        },
+        {
+          "w": "kadar",
+          "s": 4941,
+          "e": 5377
+        },
+        {
+          "w": "güç",
+          "s": 5377,
+          "e": 5624
+        },
+        {
+          "w": "ve",
+          "s": 5712,
+          "e": 5857
+        },
+        {
+          "w": "sakinliğe",
+          "s": 5857,
+          "e": 6554
+        },
+        {
+          "w": "hayrandır.",
+          "s": 6555,
+          "e": 7310
+        },
+        {
+          "w": "Şanslı",
+          "s": 8648,
+          "e": 9185
+        },
+        {
+          "w": "olduğunu",
+          "s": 9186,
+          "e": 9752
+        },
+        {
+          "w": "bilir.",
+          "s": 9752,
+          "e": 10173
+        },
+        {
+          "w": "Okyanus",
+          "s": 11366,
+          "e": 11976
+        },
+        {
+          "w": "tüm",
+          "s": 11991,
+          "e": 12267
+        },
+        {
+          "w": "Dünya",
+          "s": 12296,
+          "e": 12673
+        },
+        {
+          "w": "için",
+          "s": 12674,
+          "e": 13022
+        },
+        {
+          "w": "değerli",
+          "s": 13023,
+          "e": 13429
+        },
+        {
+          "w": "bir",
+          "s": 13430,
+          "e": 13546
+        },
+        {
+          "w": "hazinedir.",
+          "s": 13546,
+          "e": 14272
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "sacha_ocean/tr/audio/p11.mp3",
+      "durationMs": 15804,
+      "matchRatio": 1.0,
+      "text": "Gün biter. Sacha sudan çıkar. Çöpü çöpe atar. Gözleri mavi derinlikte gördükleriyle hâlâ parlar. Daha büyük, daha sorumlu hisseder.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gün",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "biter.",
+          "s": 398,
+          "e": 964
+        },
+        {
+          "w": "Sacha",
+          "s": 2180,
+          "e": 2717
+        },
+        {
+          "w": "sudan",
+          "s": 2732,
+          "e": 3211
+        },
+        {
+          "w": "çıkar.",
+          "s": 3212,
+          "e": 3691
+        },
+        {
+          "w": "Çöpü",
+          "s": 4956,
+          "e": 5290
+        },
+        {
+          "w": "çöpe",
+          "s": 5290,
+          "e": 5667
+        },
+        {
+          "w": "atar.",
+          "s": 5668,
+          "e": 6176
+        },
+        {
+          "w": "Gözleri",
+          "s": 7383,
+          "e": 7935
+        },
+        {
+          "w": "mavi",
+          "s": 7936,
+          "e": 8328
+        },
+        {
+          "w": "derinlikte",
+          "s": 8328,
+          "e": 8967
+        },
+        {
+          "w": "gördükleriyle",
+          "s": 8968,
+          "e": 9854
+        },
+        {
+          "w": "hâlâ",
+          "s": 9854,
+          "e": 10319
+        },
+        {
+          "w": "parlar.",
+          "s": 10363,
+          "e": 10915
+        },
+        {
+          "w": "Daha",
+          "s": 12238,
+          "e": 12572
+        },
+        {
+          "w": "büyük,",
+          "s": 12572,
+          "e": 12949
+        },
+        {
+          "w": "daha",
+          "s": 13066,
+          "e": 13400
+        },
+        {
+          "w": "sorumlu",
+          "s": 13401,
+          "e": 13851
+        },
+        {
+          "w": "hisseder.",
+          "s": 13851,
+          "e": 14534
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "sacha_ocean/tr/audio/p12.mp3",
+      "durationMs": 13923,
+      "matchRatio": 1.0,
+      "text": "Akşam Sacha dalgalar üstündeki aya bakar. Her gün deniz hayvan dostlarına göz kulak olacağına söz verir. İyi uyu, sihirli okyanusun minik koruyucusu.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Akşam",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "Sacha",
+          "s": 602,
+          "e": 1023
+        },
+        {
+          "w": "dalgalar",
+          "s": 1023,
+          "e": 1604
+        },
+        {
+          "w": "üstündeki",
+          "s": 1605,
+          "e": 2230
+        },
+        {
+          "w": "aya",
+          "s": 2230,
+          "e": 2506
+        },
+        {
+          "w": "bakar.",
+          "s": 2506,
+          "e": 3000
+        },
+        {
+          "w": "Her",
+          "s": 4287,
+          "e": 4606
+        },
+        {
+          "w": "gün",
+          "s": 4622,
+          "e": 4840
+        },
+        {
+          "w": "deniz",
+          "s": 4854,
+          "e": 5217
+        },
+        {
+          "w": "hayvan",
+          "s": 5218,
+          "e": 5697
+        },
+        {
+          "w": "dostlarına",
+          "s": 5697,
+          "e": 6336
+        },
+        {
+          "w": "göz",
+          "s": 6337,
+          "e": 6656
+        },
+        {
+          "w": "kulak",
+          "s": 6671,
+          "e": 6961
+        },
+        {
+          "w": "olacağına",
+          "s": 6962,
+          "e": 7557
+        },
+        {
+          "w": "söz",
+          "s": 7558,
+          "e": 7863
+        },
+        {
+          "w": "verir.",
+          "s": 7863,
+          "e": 8284
+        },
+        {
+          "w": "İyi",
+          "s": 9549,
+          "e": 9854
+        },
+        {
+          "w": "uyu,",
+          "s": 9854,
+          "e": 10231
+        },
+        {
+          "w": "sihirli",
+          "s": 10334,
+          "e": 10828
+        },
+        {
+          "w": "okyanusun",
+          "s": 10843,
+          "e": 11555
+        },
+        {
+          "w": "minik",
+          "s": 11569,
+          "e": 11874
+        },
+        {
+          "w": "koruyucusu.",
+          "s": 11875,
+          "e": 12659
+        }
+      ]
+    }
+  ]
+}

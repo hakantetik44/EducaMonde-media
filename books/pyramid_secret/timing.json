@@ -1,0 +1,2291 @@
+{
+  "bookId": "gs_pyramid_secret",
+  "language": "fr",
+  "title": "Le Secret de la Pyramide",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "pyramid_secret/audio/p01.mp3",
+      "durationMs": 11598,
+      "matchRatio": 0.973,
+      "precision": 0.947,
+      "missing": [
+        "dores"
+      ],
+      "extra": [
+        "d",
+        "dorees"
+      ],
+      "transcript": "Ambré et Lucas arrivent en Égypte, au pays des pharaons. Devant d'eux, la grande pyramide brille sous le soleil. Elle est faite de blocs de pierres dorées. C'est le début d'une aventure pleine de mystère.",
+      "words": [
+        {
+          "w": "Ambre",
+          "s": 0,
+          "e": 300
+        },
+        {
+          "w": "et",
+          "s": 300,
+          "e": 440
+        },
+        {
+          "w": "Lucas",
+          "s": 440,
+          "e": 800
+        },
+        {
+          "w": "arrivent",
+          "s": 800,
+          "e": 1180
+        },
+        {
+          "w": "en",
+          "s": 1180,
+          "e": 1300
+        },
+        {
+          "w": "Égypte,",
+          "s": 1300,
+          "e": 1920
+        },
+        {
+          "w": "au",
+          "s": 1920,
+          "e": 2200
+        },
+        {
+          "w": "pays",
+          "s": 2200,
+          "e": 2400
+        },
+        {
+          "w": "des",
+          "s": 2400,
+          "e": 2560
+        },
+        {
+          "w": "pharaons.",
+          "s": 2560,
+          "e": 3000
+        },
+        {
+          "w": "Devant",
+          "s": 3480,
+          "e": 3800
+        },
+        {
+          "w": "eux,",
+          "s": 4020,
+          "e": 4120
+        },
+        {
+          "w": "la",
+          "s": 4260,
+          "e": 4320
+        },
+        {
+          "w": "Grande",
+          "s": 4320,
+          "e": 4640
+        },
+        {
+          "w": "Pyramide",
+          "s": 4640,
+          "e": 5320
+        },
+        {
+          "w": "brille",
+          "s": 5320,
+          "e": 5680
+        },
+        {
+          "w": "sous",
+          "s": 5680,
+          "e": 5840
+        },
+        {
+          "w": "le",
+          "s": 5840,
+          "e": 6000
+        },
+        {
+          "w": "soleil.",
+          "s": 6000,
+          "e": 6440
+        },
+        {
+          "w": "Elle",
+          "s": 6720,
+          "e": 7160
+        },
+        {
+          "w": "est",
+          "s": 7160,
+          "e": 7340
+        },
+        {
+          "w": "faite",
+          "s": 7340,
+          "e": 7500
+        },
+        {
+          "w": "de",
+          "s": 7500,
+          "e": 7660
+        },
+        {
+          "w": "blocs",
+          "s": 7660,
+          "e": 8000
+        },
+        {
+          "w": "de",
+          "s": 8000,
+          "e": 8200
+        },
+        {
+          "w": "pierre",
+          "s": 8200,
+          "e": 8500
+        },
+        {
+          "w": "dorés.",
+          "s": 8500,
+          "e": 9000
+        },
+        {
+          "w": "C'est",
+          "s": 9000,
+          "e": 9320
+        },
+        {
+          "w": "le",
+          "s": 9320,
+          "e": 9420
+        },
+        {
+          "w": "début",
+          "s": 9420,
+          "e": 9660
+        },
+        {
+          "w": "d'une",
+          "s": 9660,
+          "e": 9860
+        },
+        {
+          "w": "aventure",
+          "s": 9860,
+          "e": 10340
+        },
+        {
+          "w": "pleine",
+          "s": 10340,
+          "e": 10740
+        },
+        {
+          "w": "de",
+          "s": 10740,
+          "e": 10900
+        },
+        {
+          "w": "mystères.",
+          "s": 10900,
+          "e": 11300
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "pyramid_secret/audio/p02.mp3",
+      "durationMs": 12774,
+      "matchRatio": 1.0,
+      "precision": 0.943,
+      "missing": [],
+      "extra": [
+        "tout",
+        "carton"
+      ],
+      "transcript": "Ils cherchent la tombe du pharaon tout en carton. Lucas tient une lanterne et Ambre regarde sa carte. Entrons doucement dans le tunnel, dit-elle, ils avancent sur le sable chaud vers l'entrée secrète.",
+      "words": [
+        {
+          "w": "Ils",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "cherchent",
+          "s": 160,
+          "e": 660
+        },
+        {
+          "w": "la",
+          "s": 660,
+          "e": 780
+        },
+        {
+          "w": "tombe",
+          "s": 780,
+          "e": 1040
+        },
+        {
+          "w": "du",
+          "s": 1040,
+          "e": 1160
+        },
+        {
+          "w": "Pharaon",
+          "s": 1160,
+          "e": 1640
+        },
+        {
+          "w": "Toutenkarton.",
+          "s": 1900,
+          "e": 2080
+        },
+        {
+          "w": "Lucas",
+          "s": 3240,
+          "e": 3760
+        },
+        {
+          "w": "tient",
+          "s": 3760,
+          "e": 4200
+        },
+        {
+          "w": "une",
+          "s": 4200,
+          "e": 4380
+        },
+        {
+          "w": "lanterne",
+          "s": 4380,
+          "e": 4960
+        },
+        {
+          "w": "et",
+          "s": 4960,
+          "e": 5160
+        },
+        {
+          "w": "Ambre",
+          "s": 5160,
+          "e": 5560
+        },
+        {
+          "w": "regarde",
+          "s": 5560,
+          "e": 6040
+        },
+        {
+          "w": "sa",
+          "s": 6040,
+          "e": 6280
+        },
+        {
+          "w": "carte.",
+          "s": 6280,
+          "e": 6640
+        },
+        {
+          "w": "«",
+          "s": 6640,
+          "e": 7160
+        },
+        {
+          "w": "Entrons",
+          "s": 7160,
+          "e": 7500
+        },
+        {
+          "w": "doucement",
+          "s": 7500,
+          "e": 8020
+        },
+        {
+          "w": "dans",
+          "s": 8020,
+          "e": 8160
+        },
+        {
+          "w": "le",
+          "s": 8160,
+          "e": 8260
+        },
+        {
+          "w": "tunnel,",
+          "s": 8260,
+          "e": 8600
+        },
+        {
+          "w": "»",
+          "s": 8600,
+          "e": 9240
+        },
+        {
+          "w": "dit-elle.",
+          "s": 9240,
+          "e": 9700
+        },
+        {
+          "w": "Ils",
+          "s": 10120,
+          "e": 10300
+        },
+        {
+          "w": "avancent",
+          "s": 10300,
+          "e": 10740
+        },
+        {
+          "w": "sur",
+          "s": 10740,
+          "e": 10900
+        },
+        {
+          "w": "le",
+          "s": 10900,
+          "e": 11040
+        },
+        {
+          "w": "sable",
+          "s": 11040,
+          "e": 11320
+        },
+        {
+          "w": "chaud",
+          "s": 11320,
+          "e": 11540
+        },
+        {
+          "w": "vers",
+          "s": 11540,
+          "e": 11740
+        },
+        {
+          "w": "l'entrée",
+          "s": 11740,
+          "e": 12040
+        },
+        {
+          "w": "secrète.",
+          "s": 12040,
+          "e": 12520
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "pyramid_secret/audio/p03.mp3",
+      "durationMs": 14629,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "« Les murs sont couverts de dessins bizarres, les hiéroglyphes, il y a des oiseaux et des serpents, c'est comme un rébus géant ! » rit Lucas. Chaque image raconte une histoire d'autrefois. Ils avancent en chuchotant.",
+      "words": [
+        {
+          "w": "Les",
+          "s": 100,
+          "e": 200
+        },
+        {
+          "w": "murs",
+          "s": 200,
+          "e": 680
+        },
+        {
+          "w": "sont",
+          "s": 680,
+          "e": 1040
+        },
+        {
+          "w": "couverts",
+          "s": 1040,
+          "e": 1500
+        },
+        {
+          "w": "de",
+          "s": 1500,
+          "e": 1700
+        },
+        {
+          "w": "dessins",
+          "s": 1700,
+          "e": 2080
+        },
+        {
+          "w": "bizarres",
+          "s": 2080,
+          "e": 2740
+        },
+        {
+          "w": ":",
+          "s": 2740,
+          "e": 2920
+        },
+        {
+          "w": "les",
+          "s": 2920,
+          "e": 3460
+        },
+        {
+          "w": "hiéroglyphes.",
+          "s": 3460,
+          "e": 4360
+        },
+        {
+          "w": "Il",
+          "s": 4540,
+          "e": 4900
+        },
+        {
+          "w": "y",
+          "s": 4900,
+          "e": 5000
+        },
+        {
+          "w": "a",
+          "s": 5000,
+          "e": 5080
+        },
+        {
+          "w": "des",
+          "s": 5080,
+          "e": 5220
+        },
+        {
+          "w": "oiseaux",
+          "s": 5220,
+          "e": 5660
+        },
+        {
+          "w": "et",
+          "s": 5660,
+          "e": 5820
+        },
+        {
+          "w": "des",
+          "s": 5820,
+          "e": 5960
+        },
+        {
+          "w": "serpents.",
+          "s": 5960,
+          "e": 6380
+        },
+        {
+          "w": "«",
+          "s": 6380,
+          "e": 6580
+        },
+        {
+          "w": "C'est",
+          "s": 6580,
+          "e": 7000
+        },
+        {
+          "w": "comme",
+          "s": 7000,
+          "e": 7180
+        },
+        {
+          "w": "un",
+          "s": 7180,
+          "e": 7340
+        },
+        {
+          "w": "rébus",
+          "s": 7340,
+          "e": 7580
+        },
+        {
+          "w": "géant",
+          "s": 7580,
+          "e": 7980
+        },
+        {
+          "w": "!",
+          "s": 7980,
+          "e": 8210
+        },
+        {
+          "w": "»",
+          "s": 8210,
+          "e": 8440
+        },
+        {
+          "w": "rit",
+          "s": 8440,
+          "e": 8620
+        },
+        {
+          "w": "Lucas.",
+          "s": 8620,
+          "e": 8940
+        },
+        {
+          "w": "Chaque",
+          "s": 9480,
+          "e": 9760
+        },
+        {
+          "w": "image",
+          "s": 9760,
+          "e": 10100
+        },
+        {
+          "w": "raconte",
+          "s": 10100,
+          "e": 10620
+        },
+        {
+          "w": "une",
+          "s": 10620,
+          "e": 10820
+        },
+        {
+          "w": "histoire",
+          "s": 10820,
+          "e": 11180
+        },
+        {
+          "w": "d'autrefois.",
+          "s": 11180,
+          "e": 11840
+        },
+        {
+          "w": "Ils",
+          "s": 12780,
+          "e": 13340
+        },
+        {
+          "w": "avancent",
+          "s": 13340,
+          "e": 13740
+        },
+        {
+          "w": "en",
+          "s": 13740,
+          "e": 13920
+        },
+        {
+          "w": "chuchotant.",
+          "s": 13920,
+          "e": 14460
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "pyramid_secret/audio/p04.mp3",
+      "durationMs": 13531,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Soudain, un porte se ferme. Pour sortir, il faut résoudre une énigme. Sur le sol, il y a des dalles avec des chiffres. Ambre doit marcher sur le chiffre 10 pour ouvrir le passage secret. Elle respire fort.",
+      "words": [
+        {
+          "w": "Soudain,",
+          "s": 0,
+          "e": 360
+        },
+        {
+          "w": "une",
+          "s": 440,
+          "e": 660
+        },
+        {
+          "w": "porte",
+          "s": 660,
+          "e": 860
+        },
+        {
+          "w": "se",
+          "s": 860,
+          "e": 1140
+        },
+        {
+          "w": "ferme",
+          "s": 1140,
+          "e": 1480
+        },
+        {
+          "w": "!",
+          "s": 1480,
+          "e": 1600
+        },
+        {
+          "w": "Pour",
+          "s": 1600,
+          "e": 1900
+        },
+        {
+          "w": "sortir,",
+          "s": 1900,
+          "e": 2280
+        },
+        {
+          "w": "il",
+          "s": 2400,
+          "e": 2460
+        },
+        {
+          "w": "faut",
+          "s": 2440,
+          "e": 2540
+        },
+        {
+          "w": "résoudre",
+          "s": 2540,
+          "e": 2900
+        },
+        {
+          "w": "une",
+          "s": 2900,
+          "e": 3020
+        },
+        {
+          "w": "énigme.",
+          "s": 3020,
+          "e": 3420
+        },
+        {
+          "w": "Sur",
+          "s": 3600,
+          "e": 4020
+        },
+        {
+          "w": "le",
+          "s": 4020,
+          "e": 4160
+        },
+        {
+          "w": "sol,",
+          "s": 4160,
+          "e": 4420
+        },
+        {
+          "w": "il",
+          "s": 4660,
+          "e": 5080
+        },
+        {
+          "w": "y",
+          "s": 5080,
+          "e": 5160
+        },
+        {
+          "w": "a",
+          "s": 5160,
+          "e": 5220
+        },
+        {
+          "w": "des",
+          "s": 5200,
+          "e": 5340
+        },
+        {
+          "w": "dalles",
+          "s": 5340,
+          "e": 5600
+        },
+        {
+          "w": "avec",
+          "s": 5600,
+          "e": 5800
+        },
+        {
+          "w": "des",
+          "s": 5800,
+          "e": 5960
+        },
+        {
+          "w": "chiffres.",
+          "s": 5960,
+          "e": 6400
+        },
+        {
+          "w": "Ambre",
+          "s": 6900,
+          "e": 7200
+        },
+        {
+          "w": "doit",
+          "s": 7200,
+          "e": 7320
+        },
+        {
+          "w": "marcher",
+          "s": 7320,
+          "e": 7860
+        },
+        {
+          "w": "sur",
+          "s": 7860,
+          "e": 8020
+        },
+        {
+          "w": "le",
+          "s": 8020,
+          "e": 8180
+        },
+        {
+          "w": "chiffre",
+          "s": 8180,
+          "e": 8620
+        },
+        {
+          "w": "«",
+          "s": 8620,
+          "e": 8680
+        },
+        {
+          "w": "10",
+          "s": 8620,
+          "e": 8820
+        },
+        {
+          "w": "»",
+          "s": 8820,
+          "e": 8880
+        },
+        {
+          "w": "pour",
+          "s": 8820,
+          "e": 9460
+        },
+        {
+          "w": "ouvrir",
+          "s": 9460,
+          "e": 9920
+        },
+        {
+          "w": "le",
+          "s": 9920,
+          "e": 10080
+        },
+        {
+          "w": "passage",
+          "s": 10080,
+          "e": 10480
+        },
+        {
+          "w": "secret.",
+          "s": 10480,
+          "e": 10940
+        },
+        {
+          "w": "Elle",
+          "s": 11820,
+          "e": 12340
+        },
+        {
+          "w": "respire",
+          "s": 12340,
+          "e": 12840
+        },
+        {
+          "w": "fort.",
+          "s": 12840,
+          "e": 13260
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "pyramid_secret/audio/p05.mp3",
+      "durationMs": 12408,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Ambre saute sur les bonnes dalles. Clic ! La porte s'ouvre sur une salle pleine de statues de chats. En Égypte, les chats étaient des animaux sacrés. Ils protégeaient les maisons des mauvais esprits.",
+      "words": [
+        {
+          "w": "Ambre",
+          "s": 0,
+          "e": 380
+        },
+        {
+          "w": "saute",
+          "s": 380,
+          "e": 640
+        },
+        {
+          "w": "sur",
+          "s": 640,
+          "e": 920
+        },
+        {
+          "w": "les",
+          "s": 920,
+          "e": 1080
+        },
+        {
+          "w": "bonnes",
+          "s": 1080,
+          "e": 1360
+        },
+        {
+          "w": "dalles.",
+          "s": 1360,
+          "e": 1520
+        },
+        {
+          "w": "Clic",
+          "s": 2000,
+          "e": 2240
+        },
+        {
+          "w": "!",
+          "s": 2240,
+          "e": 2500
+        },
+        {
+          "w": "La",
+          "s": 2500,
+          "e": 3000
+        },
+        {
+          "w": "porte",
+          "s": 3000,
+          "e": 3520
+        },
+        {
+          "w": "s'ouvre",
+          "s": 3520,
+          "e": 4360
+        },
+        {
+          "w": "sur",
+          "s": 4360,
+          "e": 4780
+        },
+        {
+          "w": "une",
+          "s": 4780,
+          "e": 4940
+        },
+        {
+          "w": "salle",
+          "s": 4940,
+          "e": 5260
+        },
+        {
+          "w": "pleine",
+          "s": 5260,
+          "e": 5700
+        },
+        {
+          "w": "de",
+          "s": 5700,
+          "e": 5960
+        },
+        {
+          "w": "statues",
+          "s": 5960,
+          "e": 6280
+        },
+        {
+          "w": "de",
+          "s": 6280,
+          "e": 6520
+        },
+        {
+          "w": "chats.",
+          "s": 6520,
+          "e": 6740
+        },
+        {
+          "w": "En",
+          "s": 7080,
+          "e": 7360
+        },
+        {
+          "w": "Égypte,",
+          "s": 7360,
+          "e": 8060
+        },
+        {
+          "w": "les",
+          "s": 8060,
+          "e": 8360
+        },
+        {
+          "w": "chats",
+          "s": 8360,
+          "e": 8580
+        },
+        {
+          "w": "étaient",
+          "s": 8580,
+          "e": 8800
+        },
+        {
+          "w": "des",
+          "s": 8800,
+          "e": 9040
+        },
+        {
+          "w": "animaux",
+          "s": 9040,
+          "e": 9420
+        },
+        {
+          "w": "sacrés.",
+          "s": 9420,
+          "e": 9880
+        },
+        {
+          "w": "Ils",
+          "s": 10080,
+          "e": 10420
+        },
+        {
+          "w": "protégeaient",
+          "s": 10420,
+          "e": 10960
+        },
+        {
+          "w": "les",
+          "s": 10960,
+          "e": 11100
+        },
+        {
+          "w": "maisons",
+          "s": 11100,
+          "e": 11380
+        },
+        {
+          "w": "des",
+          "s": 11380,
+          "e": 11520
+        },
+        {
+          "w": "mauvais",
+          "s": 11520,
+          "e": 11760
+        },
+        {
+          "w": "esprits.",
+          "s": 11760,
+          "e": 12260
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "pyramid_secret/audio/p06.mp3",
+      "durationMs": 12251,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Au centre, il y a un grand coffre en pierre. Le sarcophage, un scarabée bleu géant, semble dormir juste devant. Les enfants passent tout doucement sur la pointe des pieds, sans faire de bruit.",
+      "words": [
+        {
+          "w": "Au",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "centre,",
+          "s": 180,
+          "e": 480
+        },
+        {
+          "w": "il",
+          "s": 1200,
+          "e": 1280
+        },
+        {
+          "w": "y",
+          "s": 1280,
+          "e": 1400
+        },
+        {
+          "w": "a",
+          "s": 1400,
+          "e": 1480
+        },
+        {
+          "w": "un",
+          "s": 1480,
+          "e": 1660
+        },
+        {
+          "w": "grand",
+          "s": 1660,
+          "e": 1900
+        },
+        {
+          "w": "coffre",
+          "s": 1900,
+          "e": 2260
+        },
+        {
+          "w": "en",
+          "s": 2260,
+          "e": 2400
+        },
+        {
+          "w": "pierre",
+          "s": 2400,
+          "e": 2760
+        },
+        {
+          "w": ":",
+          "s": 2760,
+          "e": 2980
+        },
+        {
+          "w": "le",
+          "s": 2980,
+          "e": 3420
+        },
+        {
+          "w": "sarcophage.",
+          "s": 3420,
+          "e": 4200
+        },
+        {
+          "w": "Un",
+          "s": 4360,
+          "e": 4720
+        },
+        {
+          "w": "scarabée",
+          "s": 4720,
+          "e": 5240
+        },
+        {
+          "w": "bleu",
+          "s": 5240,
+          "e": 5620
+        },
+        {
+          "w": "géant",
+          "s": 5620,
+          "e": 5940
+        },
+        {
+          "w": "semble",
+          "s": 6260,
+          "e": 6840
+        },
+        {
+          "w": "dormir",
+          "s": 6840,
+          "e": 7200
+        },
+        {
+          "w": "juste",
+          "s": 7200,
+          "e": 7560
+        },
+        {
+          "w": "devant.",
+          "s": 7560,
+          "e": 7880
+        },
+        {
+          "w": "Les",
+          "s": 8180,
+          "e": 8500
+        },
+        {
+          "w": "enfants",
+          "s": 8500,
+          "e": 8860
+        },
+        {
+          "w": "passent",
+          "s": 8860,
+          "e": 9280
+        },
+        {
+          "w": "tout",
+          "s": 9280,
+          "e": 9400
+        },
+        {
+          "w": "doucement",
+          "s": 9400,
+          "e": 9840
+        },
+        {
+          "w": "sur",
+          "s": 9840,
+          "e": 10060
+        },
+        {
+          "w": "la",
+          "s": 10060,
+          "e": 10200
+        },
+        {
+          "w": "pointe",
+          "s": 10200,
+          "e": 10540
+        },
+        {
+          "w": "des",
+          "s": 10540,
+          "e": 10620
+        },
+        {
+          "w": "pieds,",
+          "s": 10620,
+          "e": 11100
+        },
+        {
+          "w": "sans",
+          "s": 11100,
+          "e": 11340
+        },
+        {
+          "w": "faire",
+          "s": 11340,
+          "e": 11580
+        },
+        {
+          "w": "de",
+          "s": 11580,
+          "e": 11740
+        },
+        {
+          "w": "bruit.",
+          "s": 11740,
+          "e": 12000
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "pyramid_secret/audio/p07.mp3",
+      "durationMs": 11990,
+      "matchRatio": 0.938,
+      "precision": 0.938,
+      "missing": [
+        "ils",
+        "ouvrent"
+      ],
+      "extra": [
+        "et",
+        "ouvrant"
+      ],
+      "transcript": "Et ouvrant le coffre, dedans, il y a des rouleaux de papyrus. C'est la bibliothèque secrète. Le savoir était le plus beau des trésors pour les pharaons. Quelle merveilleuse découverte historique.",
+      "words": [
+        {
+          "w": "Ils",
+          "s": 0,
+          "e": 200
+        },
+        {
+          "w": "ouvrent",
+          "s": 200,
+          "e": 400
+        },
+        {
+          "w": "le",
+          "s": 400,
+          "e": 560
+        },
+        {
+          "w": "coffre.",
+          "s": 560,
+          "e": 960
+        },
+        {
+          "w": "Dedans,",
+          "s": 1080,
+          "e": 1540
+        },
+        {
+          "w": "il",
+          "s": 1700,
+          "e": 1840
+        },
+        {
+          "w": "y",
+          "s": 1840,
+          "e": 1940
+        },
+        {
+          "w": "a",
+          "s": 1940,
+          "e": 2000
+        },
+        {
+          "w": "des",
+          "s": 2000,
+          "e": 2120
+        },
+        {
+          "w": "rouleaux",
+          "s": 2120,
+          "e": 2440
+        },
+        {
+          "w": "de",
+          "s": 2440,
+          "e": 2580
+        },
+        {
+          "w": "papyrus",
+          "s": 2580,
+          "e": 3280
+        },
+        {
+          "w": "!",
+          "s": 3280,
+          "e": 3460
+        },
+        {
+          "w": "C'est",
+          "s": 3460,
+          "e": 3880
+        },
+        {
+          "w": "la",
+          "s": 3880,
+          "e": 4000
+        },
+        {
+          "w": "bibliothèque",
+          "s": 4000,
+          "e": 4600
+        },
+        {
+          "w": "secrète.",
+          "s": 4600,
+          "e": 5080
+        },
+        {
+          "w": "Le",
+          "s": 5340,
+          "e": 5720
+        },
+        {
+          "w": "savoir",
+          "s": 5720,
+          "e": 6180
+        },
+        {
+          "w": "était",
+          "s": 6180,
+          "e": 6760
+        },
+        {
+          "w": "le",
+          "s": 6760,
+          "e": 7000
+        },
+        {
+          "w": "plus",
+          "s": 7000,
+          "e": 7200
+        },
+        {
+          "w": "beau",
+          "s": 7200,
+          "e": 7420
+        },
+        {
+          "w": "des",
+          "s": 7420,
+          "e": 7620
+        },
+        {
+          "w": "trésors",
+          "s": 7620,
+          "e": 8180
+        },
+        {
+          "w": "pour",
+          "s": 8180,
+          "e": 8380
+        },
+        {
+          "w": "les",
+          "s": 8380,
+          "e": 8580
+        },
+        {
+          "w": "pharaons.",
+          "s": 8580,
+          "e": 9040
+        },
+        {
+          "w": "Quelle",
+          "s": 9620,
+          "e": 9840
+        },
+        {
+          "w": "merveilleuse",
+          "s": 9840,
+          "e": 10560
+        },
+        {
+          "w": "découverte",
+          "s": 10560,
+          "e": 11140
+        },
+        {
+          "w": "historique",
+          "s": 11140,
+          "e": 11700
+        },
+        {
+          "w": "!",
+          "s": 11700,
+          "e": 11990
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "pyramid_secret/audio/p08.mp3",
+      "durationMs": 12878,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Il y a aussi un masque en or, magnifique, orné de pierre bleue. C'est le masque du pharaon, Ambre prend une photo pour s'en souvenir. Ils ont trouvé le trésor du passé, leurs yeux brillent d'émerveillement.",
+      "words": [
+        {
+          "w": "Il",
+          "s": 0,
+          "e": 220
+        },
+        {
+          "w": "y",
+          "s": 220,
+          "e": 280
+        },
+        {
+          "w": "a",
+          "s": 220,
+          "e": 280
+        },
+        {
+          "w": "aussi",
+          "s": 280,
+          "e": 800
+        },
+        {
+          "w": "un",
+          "s": 800,
+          "e": 1440
+        },
+        {
+          "w": "masque",
+          "s": 1440,
+          "e": 1700
+        },
+        {
+          "w": "en",
+          "s": 1700,
+          "e": 1840
+        },
+        {
+          "w": "or",
+          "s": 1840,
+          "e": 2160
+        },
+        {
+          "w": "magnifique,",
+          "s": 2300,
+          "e": 3260
+        },
+        {
+          "w": "orné",
+          "s": 3700,
+          "e": 4420
+        },
+        {
+          "w": "de",
+          "s": 4420,
+          "e": 4560
+        },
+        {
+          "w": "pierres",
+          "s": 4560,
+          "e": 4900
+        },
+        {
+          "w": "bleues.",
+          "s": 4900,
+          "e": 5160
+        },
+        {
+          "w": "C'est",
+          "s": 5360,
+          "e": 5720
+        },
+        {
+          "w": "le",
+          "s": 5720,
+          "e": 5820
+        },
+        {
+          "w": "masque",
+          "s": 5820,
+          "e": 6160
+        },
+        {
+          "w": "du",
+          "s": 6160,
+          "e": 6300
+        },
+        {
+          "w": "Pharaon",
+          "s": 6300,
+          "e": 6780
+        },
+        {
+          "w": "!",
+          "s": 6780,
+          "e": 7020
+        },
+        {
+          "w": "Ambre",
+          "s": 7020,
+          "e": 7380
+        },
+        {
+          "w": "prend",
+          "s": 7380,
+          "e": 7600
+        },
+        {
+          "w": "une",
+          "s": 7600,
+          "e": 7740
+        },
+        {
+          "w": "photo",
+          "s": 7740,
+          "e": 8040
+        },
+        {
+          "w": "pour",
+          "s": 8040,
+          "e": 8240
+        },
+        {
+          "w": "s'en",
+          "s": 8240,
+          "e": 8420
+        },
+        {
+          "w": "souvenir.",
+          "s": 8420,
+          "e": 8720
+        },
+        {
+          "w": "Ils",
+          "s": 9080,
+          "e": 9480
+        },
+        {
+          "w": "ont",
+          "s": 9480,
+          "e": 9640
+        },
+        {
+          "w": "trouvé",
+          "s": 9640,
+          "e": 9880
+        },
+        {
+          "w": "le",
+          "s": 9880,
+          "e": 10020
+        },
+        {
+          "w": "trésor",
+          "s": 10020,
+          "e": 10360
+        },
+        {
+          "w": "du",
+          "s": 10360,
+          "e": 10480
+        },
+        {
+          "w": "passé.",
+          "s": 10480,
+          "e": 10800
+        },
+        {
+          "w": "Leurs",
+          "s": 11380,
+          "e": 11580
+        },
+        {
+          "w": "yeux",
+          "s": 11580,
+          "e": 11780
+        },
+        {
+          "w": "brillent",
+          "s": 11780,
+          "e": 12160
+        },
+        {
+          "w": "d'émerveillement.",
+          "s": 12160,
+          "e": 12720
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "pyramid_secret/audio/p09.mp3",
+      "durationMs": 12878,
+      "matchRatio": 0.914,
+      "precision": 0.941,
+      "missing": [
+        "courent",
+        "le",
+        "bon"
+      ],
+      "extra": [
+        "courait",
+        "mon"
+      ],
+      "transcript": "Le sol tremble, une fontaine de sable commence à couler. « Vite, il faut sortir ! » crie Lucas. Il courait vers la sortie, guidé par la lumière. Le scarabée bleut les aides à trouver mon couloir.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "sol",
+          "s": 140,
+          "e": 360
+        },
+        {
+          "w": "tremble",
+          "s": 360,
+          "e": 840
+        },
+        {
+          "w": "!",
+          "s": 840,
+          "e": 1020
+        },
+        {
+          "w": "Une",
+          "s": 1020,
+          "e": 1280
+        },
+        {
+          "w": "fontaine",
+          "s": 1280,
+          "e": 1620
+        },
+        {
+          "w": "de",
+          "s": 1620,
+          "e": 1740
+        },
+        {
+          "w": "sable",
+          "s": 1740,
+          "e": 1980
+        },
+        {
+          "w": "commence",
+          "s": 1980,
+          "e": 2260
+        },
+        {
+          "w": "à",
+          "s": 2260,
+          "e": 2440
+        },
+        {
+          "w": "couler.",
+          "s": 2440,
+          "e": 2720
+        },
+        {
+          "w": "«",
+          "s": 2720,
+          "e": 3240
+        },
+        {
+          "w": "Vite,",
+          "s": 3240,
+          "e": 3480
+        },
+        {
+          "w": "il",
+          "s": 3560,
+          "e": 3640
+        },
+        {
+          "w": "faut",
+          "s": 3640,
+          "e": 3760
+        },
+        {
+          "w": "sortir",
+          "s": 3760,
+          "e": 4200
+        },
+        {
+          "w": "!",
+          "s": 4200,
+          "e": 4390
+        },
+        {
+          "w": "»",
+          "s": 4390,
+          "e": 4580
+        },
+        {
+          "w": "crie",
+          "s": 4580,
+          "e": 4840
+        },
+        {
+          "w": "Lucas.",
+          "s": 4840,
+          "e": 5280
+        },
+        {
+          "w": "Ils",
+          "s": 5780,
+          "e": 6240
+        },
+        {
+          "w": "courent",
+          "s": 6240,
+          "e": 6580
+        },
+        {
+          "w": "vers",
+          "s": 6580,
+          "e": 6740
+        },
+        {
+          "w": "la",
+          "s": 6740,
+          "e": 6880
+        },
+        {
+          "w": "sortie,",
+          "s": 6880,
+          "e": 7320
+        },
+        {
+          "w": "guidés",
+          "s": 7580,
+          "e": 8000
+        },
+        {
+          "w": "par",
+          "s": 8000,
+          "e": 8180
+        },
+        {
+          "w": "la",
+          "s": 8180,
+          "e": 8340
+        },
+        {
+          "w": "lumière.",
+          "s": 8340,
+          "e": 8780
+        },
+        {
+          "w": "Le",
+          "s": 9000,
+          "e": 9320
+        },
+        {
+          "w": "scarabée",
+          "s": 9320,
+          "e": 10020
+        },
+        {
+          "w": "bleu",
+          "s": 10020,
+          "e": 10360
+        },
+        {
+          "w": "les",
+          "s": 10360,
+          "e": 10560
+        },
+        {
+          "w": "aide",
+          "s": 10560,
+          "e": 10880
+        },
+        {
+          "w": "à",
+          "s": 10880,
+          "e": 11340
+        },
+        {
+          "w": "trouver",
+          "s": 11340,
+          "e": 11680
+        },
+        {
+          "w": "le",
+          "s": 11680,
+          "e": 11910
+        },
+        {
+          "w": "bon",
+          "s": 11910,
+          "e": 12140
+        },
+        {
+          "w": "couloir.",
+          "s": 12140,
+          "e": 12680
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "pyramid_secret/audio/p10.mp3",
+      "durationMs": 12069,
+      "matchRatio": 0.944,
+      "precision": 1.0,
+      "missing": [
+        "ils",
+        "sortent"
+      ],
+      "extra": [],
+      "transcript": "enfin le vent du désert souffle sur leur visage ils sont fiers d'avoir résolu le mystère de la pyramide ils ont sauvé des textes anciens qui racontent la vie des rois d'égypte",
+      "words": [
+        {
+          "w": "Ils",
+          "s": 0,
+          "e": 0
+        },
+        {
+          "w": "sortent",
+          "s": 0,
+          "e": 50
+        },
+        {
+          "w": "enfin.",
+          "s": 0,
+          "e": 820
+        },
+        {
+          "w": "Le",
+          "s": 820,
+          "e": 1500
+        },
+        {
+          "w": "vent",
+          "s": 1500,
+          "e": 1680
+        },
+        {
+          "w": "du",
+          "s": 1680,
+          "e": 1840
+        },
+        {
+          "w": "désert",
+          "s": 1840,
+          "e": 2260
+        },
+        {
+          "w": "souffle",
+          "s": 2260,
+          "e": 2740
+        },
+        {
+          "w": "sur",
+          "s": 2740,
+          "e": 2980
+        },
+        {
+          "w": "leurs",
+          "s": 2980,
+          "e": 3160
+        },
+        {
+          "w": "visages.",
+          "s": 3160,
+          "e": 3660
+        },
+        {
+          "w": "Ils",
+          "s": 3660,
+          "e": 4220
+        },
+        {
+          "w": "sont",
+          "s": 4220,
+          "e": 4400
+        },
+        {
+          "w": "fiers",
+          "s": 4400,
+          "e": 4820
+        },
+        {
+          "w": "d'avoir",
+          "s": 4820,
+          "e": 5220
+        },
+        {
+          "w": "résolu",
+          "s": 5220,
+          "e": 5740
+        },
+        {
+          "w": "le",
+          "s": 5740,
+          "e": 5900
+        },
+        {
+          "w": "mystère",
+          "s": 5900,
+          "e": 6420
+        },
+        {
+          "w": "de",
+          "s": 6420,
+          "e": 6560
+        },
+        {
+          "w": "la",
+          "s": 6560,
+          "e": 6680
+        },
+        {
+          "w": "pyramide.",
+          "s": 6680,
+          "e": 7300
+        },
+        {
+          "w": "Ils",
+          "s": 7300,
+          "e": 7900
+        },
+        {
+          "w": "ont",
+          "s": 7900,
+          "e": 8100
+        },
+        {
+          "w": "sauvé",
+          "s": 8100,
+          "e": 8560
+        },
+        {
+          "w": "des",
+          "s": 8560,
+          "e": 8720
+        },
+        {
+          "w": "textes",
+          "s": 8720,
+          "e": 9120
+        },
+        {
+          "w": "anciens",
+          "s": 9120,
+          "e": 9580
+        },
+        {
+          "w": "qui",
+          "s": 9580,
+          "e": 10100
+        },
+        {
+          "w": "racontent",
+          "s": 10100,
+          "e": 10620
+        },
+        {
+          "w": "la",
+          "s": 10620,
+          "e": 10760
+        },
+        {
+          "w": "vie",
+          "s": 10760,
+          "e": 10940
+        },
+        {
+          "w": "des",
+          "s": 10940,
+          "e": 11080
+        },
+        {
+          "w": "rois",
+          "s": 11080,
+          "e": 11320
+        },
+        {
+          "w": "d'Égypte.",
+          "s": 11320,
+          "e": 11820
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "pyramid_secret/audio/p11.mp3",
+      "durationMs": 12069,
+      "matchRatio": 0.969,
+      "precision": 0.969,
+      "missing": [
+        "ce"
+      ],
+      "extra": [
+        "sous"
+      ],
+      "transcript": "Le soir, près du fleuve, Nil, Ambre et Lucas regardent les étoiles. Ils s'imaginent la vie d'autrefois avec les grands bateaux. Sous voyage restera gravé dans leur mémoire pour toujours.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "soir,",
+          "s": 180,
+          "e": 540
+        },
+        {
+          "w": "près",
+          "s": 780,
+          "e": 1040
+        },
+        {
+          "w": "du",
+          "s": 1040,
+          "e": 1200
+        },
+        {
+          "w": "fleuve",
+          "s": 1200,
+          "e": 1580
+        },
+        {
+          "w": "Nil,",
+          "s": 1660,
+          "e": 1920
+        },
+        {
+          "w": "Ambre",
+          "s": 2460,
+          "e": 2760
+        },
+        {
+          "w": "et",
+          "s": 2760,
+          "e": 2840
+        },
+        {
+          "w": "Lucas",
+          "s": 2840,
+          "e": 3140
+        },
+        {
+          "w": "regardent",
+          "s": 3140,
+          "e": 3800
+        },
+        {
+          "w": "les",
+          "s": 3800,
+          "e": 3920
+        },
+        {
+          "w": "étoiles.",
+          "s": 3920,
+          "e": 4400
+        },
+        {
+          "w": "Ils",
+          "s": 4940,
+          "e": 5040
+        },
+        {
+          "w": "s'imaginent",
+          "s": 5040,
+          "e": 5760
+        },
+        {
+          "w": "la",
+          "s": 5760,
+          "e": 6140
+        },
+        {
+          "w": "vie",
+          "s": 6140,
+          "e": 6380
+        },
+        {
+          "w": "d'autrefois",
+          "s": 6380,
+          "e": 6980
+        },
+        {
+          "w": "avec",
+          "s": 6980,
+          "e": 7700
+        },
+        {
+          "w": "les",
+          "s": 7700,
+          "e": 7880
+        },
+        {
+          "w": "grands",
+          "s": 7880,
+          "e": 8160
+        },
+        {
+          "w": "bateaux.",
+          "s": 8160,
+          "e": 8580
+        },
+        {
+          "w": "Ce",
+          "s": 8580,
+          "e": 9240
+        },
+        {
+          "w": "voyage",
+          "s": 9240,
+          "e": 9520
+        },
+        {
+          "w": "restera",
+          "s": 9520,
+          "e": 10000
+        },
+        {
+          "w": "gravé",
+          "s": 10000,
+          "e": 10400
+        },
+        {
+          "w": "dans",
+          "s": 10400,
+          "e": 10520
+        },
+        {
+          "w": "leur",
+          "s": 10520,
+          "e": 10680
+        },
+        {
+          "w": "mémoire",
+          "s": 10680,
+          "e": 11040
+        },
+        {
+          "w": "pour",
+          "s": 11040,
+          "e": 11240
+        },
+        {
+          "w": "toujours.",
+          "s": 11240,
+          "e": 11560
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "pyramid_secret/audio/p12.mp3",
+      "durationMs": 12069,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "La lune brille sur le désert. Les deux explorateurs s'endorment sous leur tente, rêvant de pharaons et de temples cachés. La pyramide garde ses secrets et ils reviendront un jour. Bonne nuit !",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 200
+        },
+        {
+          "w": "lune",
+          "s": 200,
+          "e": 540
+        },
+        {
+          "w": "brille",
+          "s": 540,
+          "e": 940
+        },
+        {
+          "w": "sur",
+          "s": 940,
+          "e": 1200
+        },
+        {
+          "w": "le",
+          "s": 1200,
+          "e": 1360
+        },
+        {
+          "w": "désert.",
+          "s": 1360,
+          "e": 1900
+        },
+        {
+          "w": "Les",
+          "s": 2080,
+          "e": 2480
+        },
+        {
+          "w": "deux",
+          "s": 2480,
+          "e": 2620
+        },
+        {
+          "w": "explorateurs",
+          "s": 2620,
+          "e": 3300
+        },
+        {
+          "w": "s'endorment",
+          "s": 3300,
+          "e": 3780
+        },
+        {
+          "w": "sous",
+          "s": 3780,
+          "e": 3920
+        },
+        {
+          "w": "leur",
+          "s": 3920,
+          "e": 4100
+        },
+        {
+          "w": "tente,",
+          "s": 4100,
+          "e": 4440
+        },
+        {
+          "w": "rêvant",
+          "s": 4860,
+          "e": 5080
+        },
+        {
+          "w": "de",
+          "s": 5080,
+          "e": 5240
+        },
+        {
+          "w": "pharaons",
+          "s": 5240,
+          "e": 5640
+        },
+        {
+          "w": "et",
+          "s": 5640,
+          "e": 5800
+        },
+        {
+          "w": "de",
+          "s": 5800,
+          "e": 5940
+        },
+        {
+          "w": "temples",
+          "s": 5940,
+          "e": 6140
+        },
+        {
+          "w": "cachés.",
+          "s": 6140,
+          "e": 6560
+        },
+        {
+          "w": "La",
+          "s": 6780,
+          "e": 7100
+        },
+        {
+          "w": "pyramide",
+          "s": 7100,
+          "e": 7660
+        },
+        {
+          "w": "garde",
+          "s": 7660,
+          "e": 8160
+        },
+        {
+          "w": "ses",
+          "s": 8160,
+          "e": 8380
+        },
+        {
+          "w": "secrets,",
+          "s": 8380,
+          "e": 8800
+        },
+        {
+          "w": "et",
+          "s": 8800,
+          "e": 9400
+        },
+        {
+          "w": "ils",
+          "s": 9400,
+          "e": 9540
+        },
+        {
+          "w": "reviendront",
+          "s": 9540,
+          "e": 10040
+        },
+        {
+          "w": "un",
+          "s": 10040,
+          "e": 10200
+        },
+        {
+          "w": "jour.",
+          "s": 10200,
+          "e": 10440
+        },
+        {
+          "w": "Bonne",
+          "s": 11000,
+          "e": 11500
+        },
+        {
+          "w": "nuit",
+          "s": 11500,
+          "e": 11660
+        },
+        {
+          "w": "!",
+          "s": 11660,
+          "e": 12069
+        }
+      ]
+    }
+  ]
+}

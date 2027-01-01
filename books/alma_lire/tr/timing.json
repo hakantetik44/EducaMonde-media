@@ -1,0 +1,694 @@
+{
+  "bookId": "gs_alma_lire",
+  "language": "tr",
+  "title": "Alma Okumak İstiyor",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "alma_lire/tr/audio/p01.mp3",
+      "durationMs": 12983,
+      "matchRatio": 1.0,
+      "text": "Sınıf duvarında A harfi. Alma parmağıyla izler. \"A, Alma gibi.\" Örgüleri her zamanki gibi hardal hırkaya düşer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sınıf",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "duvarında",
+          "s": 515,
+          "e": 1154
+        },
+        {
+          "w": "A",
+          "s": 1227,
+          "e": 1415
+        },
+        {
+          "w": "harfi.",
+          "s": 1459,
+          "e": 1967
+        },
+        {
+          "w": "Alma",
+          "s": 3183,
+          "e": 3502
+        },
+        {
+          "w": "parmağıyla",
+          "s": 3502,
+          "e": 4243
+        },
+        {
+          "w": "izler.",
+          "s": 4244,
+          "e": 4839
+        },
+        {
+          "w": "\"A,",
+          "s": 6075,
+          "e": 6234
+        },
+        {
+          "w": "Alma",
+          "s": 6424,
+          "e": 6772
+        },
+        {
+          "w": "gibi.\"",
+          "s": 6773,
+          "e": 7179
+        },
+        {
+          "w": "Örgüleri",
+          "s": 8386,
+          "e": 9025
+        },
+        {
+          "w": "her",
+          "s": 9026,
+          "e": 9331
+        },
+        {
+          "w": "zamanki",
+          "s": 9331,
+          "e": 9868
+        },
+        {
+          "w": "gibi",
+          "s": 9869,
+          "e": 10174
+        },
+        {
+          "w": "hardal",
+          "s": 10174,
+          "e": 10697
+        },
+        {
+          "w": "hırkaya",
+          "s": 10697,
+          "e": 11191
+        },
+        {
+          "w": "düşer.",
+          "s": 11191,
+          "e": 11699
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "alma_lire/tr/audio/p02.mp3",
+      "durationMs": 12356,
+      "matchRatio": 1.0,
+      "text": "Öğretmen sesi söyler. Alma çok yüksek olmadan tekrarlar. A, A, Alma. Ses ağzında şeker gibi kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 762
+        },
+        {
+          "w": "sesi",
+          "s": 762,
+          "e": 1096
+        },
+        {
+          "w": "söyler.",
+          "s": 1096,
+          "e": 1691
+        },
+        {
+          "w": "Alma",
+          "s": 2950,
+          "e": 3298
+        },
+        {
+          "w": "çok",
+          "s": 3299,
+          "e": 3546
+        },
+        {
+          "w": "yüksek",
+          "s": 3561,
+          "e": 3997
+        },
+        {
+          "w": "olmadan",
+          "s": 3997,
+          "e": 4563
+        },
+        {
+          "w": "tekrarlar.",
+          "s": 4563,
+          "e": 5318
+        },
+        {
+          "w": "A,",
+          "s": 6584,
+          "e": 6729
+        },
+        {
+          "w": "A,",
+          "s": 6947,
+          "e": 7135
+        },
+        {
+          "w": "Alma.",
+          "s": 7311,
+          "e": 7747
+        },
+        {
+          "w": "Ses",
+          "s": 8953,
+          "e": 9287
+        },
+        {
+          "w": "ağzında",
+          "s": 9302,
+          "e": 9883
+        },
+        {
+          "w": "şeker",
+          "s": 9883,
+          "e": 10391
+        },
+        {
+          "w": "gibi",
+          "s": 10392,
+          "e": 10639
+        },
+        {
+          "w": "kalır.",
+          "s": 10654,
+          "e": 11104
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "alma_lire/tr/audio/p03.mp3",
+      "durationMs": 12748,
+      "matchRatio": 1.0,
+      "text": "Üç kez A yazar. Harfler eğilir. Yeniden dener. Üçüncüsü daha iyi durur. Sayfayı yırtmaz.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Üç",
+          "s": 108,
+          "e": 253
+        },
+        {
+          "w": "kez",
+          "s": 355,
+          "e": 660
+        },
+        {
+          "w": "A",
+          "s": 675,
+          "e": 863
+        },
+        {
+          "w": "yazar.",
+          "s": 922,
+          "e": 1430
+        },
+        {
+          "w": "Harfler",
+          "s": 2674,
+          "e": 3284
+        },
+        {
+          "w": "eğilir.",
+          "s": 3284,
+          "e": 3807
+        },
+        {
+          "w": "Yeniden",
+          "s": 4985,
+          "e": 5551
+        },
+        {
+          "w": "dener.",
+          "s": 5552,
+          "e": 6017
+        },
+        {
+          "w": "Üçüncüsü",
+          "s": 7281,
+          "e": 7935
+        },
+        {
+          "w": "daha",
+          "s": 7936,
+          "e": 8313
+        },
+        {
+          "w": "iyi",
+          "s": 8328,
+          "e": 8560
+        },
+        {
+          "w": "durur.",
+          "s": 8561,
+          "e": 8967
+        },
+        {
+          "w": "Sayfayı",
+          "s": 10159,
+          "e": 10813
+        },
+        {
+          "w": "yırtmaz.",
+          "s": 10813,
+          "e": 11525
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "alma_lire/tr/audio/p04.mp3",
+      "durationMs": 10371,
+      "matchRatio": 1.0,
+      "text": "Evde anne ilk cümleyi okur. Alma ANNE kelimesini tanır. Bütün kitabı tahmin etmez: dürüsttür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Evde",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "anne",
+          "s": 544,
+          "e": 965
+        },
+        {
+          "w": "ilk",
+          "s": 965,
+          "e": 1226
+        },
+        {
+          "w": "cümleyi",
+          "s": 1241,
+          "e": 1720
+        },
+        {
+          "w": "okur.",
+          "s": 1721,
+          "e": 2113
+        },
+        {
+          "w": "Alma",
+          "s": 3357,
+          "e": 3705
+        },
+        {
+          "w": "ANNE",
+          "s": 3706,
+          "e": 4054
+        },
+        {
+          "w": "kelimesini",
+          "s": 4055,
+          "e": 4709
+        },
+        {
+          "w": "tanır.",
+          "s": 4723,
+          "e": 5188
+        },
+        {
+          "w": "Bütün",
+          "s": 6395,
+          "e": 6758
+        },
+        {
+          "w": "kitabı",
+          "s": 6773,
+          "e": 7209
+        },
+        {
+          "w": "tahmin",
+          "s": 7223,
+          "e": 7717
+        },
+        {
+          "w": "etmez:",
+          "s": 7718,
+          "e": 8255
+        },
+        {
+          "w": "dürüsttür.",
+          "s": 8372,
+          "e": 9127
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "alma_lire/tr/audio/p05.mp3",
+      "durationMs": 10815,
+      "matchRatio": 1.0,
+      "text": "Akşam üç A'yı yeniden okur. \"Yakında yeni sınıf,\" der anne. Alma biraz korkar, çok da heveslidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Akşam",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "üç",
+          "s": 675,
+          "e": 863
+        },
+        {
+          "w": "A'yı",
+          "s": 965,
+          "e": 1357
+        },
+        {
+          "w": "yeniden",
+          "s": 1358,
+          "e": 1852
+        },
+        {
+          "w": "okur.",
+          "s": 1866,
+          "e": 2258
+        },
+        {
+          "w": "\"Yakında",
+          "s": 3488,
+          "e": 4011
+        },
+        {
+          "w": "yeni",
+          "s": 4011,
+          "e": 4330
+        },
+        {
+          "w": "sınıf,\"",
+          "s": 4331,
+          "e": 4781
+        },
+        {
+          "w": "der",
+          "s": 4912,
+          "e": 5217
+        },
+        {
+          "w": "anne.",
+          "s": 5218,
+          "e": 5624
+        },
+        {
+          "w": "Alma",
+          "s": 6845,
+          "e": 7164
+        },
+        {
+          "w": "biraz",
+          "s": 7165,
+          "e": 7601
+        },
+        {
+          "w": "korkar,",
+          "s": 7601,
+          "e": 8167
+        },
+        {
+          "w": "çok",
+          "s": 8284,
+          "e": 8545
+        },
+        {
+          "w": "da",
+          "s": 8575,
+          "e": 8720
+        },
+        {
+          "w": "heveslidir.",
+          "s": 8720,
+          "e": 9563
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "alma_lire/tr/audio/p06.mp3",
+      "durationMs": 10475,
+      "matchRatio": 1.0,
+      "text": "Hayalinde okul çantasını hazırlar: kalem, defter, cesaret. Kırmızı spor ayakkabılar kapının yanında bekler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Hayalinde",
+          "s": 108,
+          "e": 791
+        },
+        {
+          "w": "okul",
+          "s": 820,
+          "e": 1168
+        },
+        {
+          "w": "çantasını",
+          "s": 1169,
+          "e": 1794
+        },
+        {
+          "w": "hazırlar:",
+          "s": 1794,
+          "e": 2404
+        },
+        {
+          "w": "kalem,",
+          "s": 2608,
+          "e": 3131
+        },
+        {
+          "w": "defter,",
+          "s": 3276,
+          "e": 3886
+        },
+        {
+          "w": "cesaret.",
+          "s": 4076,
+          "e": 4788
+        },
+        {
+          "w": "Kırmızı",
+          "s": 6090,
+          "e": 6598
+        },
+        {
+          "w": "spor",
+          "s": 6598,
+          "e": 6990
+        },
+        {
+          "w": "ayakkabılar",
+          "s": 6991,
+          "e": 7732
+        },
+        {
+          "w": "kapının",
+          "s": 7732,
+          "e": 8168
+        },
+        {
+          "w": "yanında",
+          "s": 8168,
+          "e": 8604
+        },
+        {
+          "w": "bekler.",
+          "s": 8604,
+          "e": 9156
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "alma_lire/tr/audio/p07.mp3",
+      "durationMs": 13793,
+      "matchRatio": 1.0,
+      "text": "Alma der ki: \"Sınıfta yine aynı Alma olacağım. Sadece daha çok kelimeyle.\" Anne başını sallar. Sarı örgüler lambada parlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Alma",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "der",
+          "s": 442,
+          "e": 732
+        },
+        {
+          "w": "ki:",
+          "s": 747,
+          "e": 965
+        },
+        {
+          "w": "\"Sınıfta",
+          "s": 1140,
+          "e": 1634
+        },
+        {
+          "w": "yine",
+          "s": 1634,
+          "e": 2011
+        },
+        {
+          "w": "aynı",
+          "s": 2026,
+          "e": 2389
+        },
+        {
+          "w": "Alma",
+          "s": 2390,
+          "e": 2709
+        },
+        {
+          "w": "olacağım.",
+          "s": 2709,
+          "e": 3290
+        },
+        {
+          "w": "Sadece",
+          "s": 4578,
+          "e": 5203
+        },
+        {
+          "w": "daha",
+          "s": 5203,
+          "e": 5537
+        },
+        {
+          "w": "çok",
+          "s": 5552,
+          "e": 5784
+        },
+        {
+          "w": "kelimeyle.\"",
+          "s": 5784,
+          "e": 6481
+        },
+        {
+          "w": "Anne",
+          "s": 7703,
+          "e": 8037
+        },
+        {
+          "w": "başını",
+          "s": 8037,
+          "e": 8473
+        },
+        {
+          "w": "sallar.",
+          "s": 8473,
+          "e": 9083
+        },
+        {
+          "w": "Sarı",
+          "s": 10363,
+          "e": 10726
+        },
+        {
+          "w": "örgüler",
+          "s": 10726,
+          "e": 11365
+        },
+        {
+          "w": "lambada",
+          "s": 11366,
+          "e": 11918
+        },
+        {
+          "w": "parlar.",
+          "s": 11918,
+          "e": 12470
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "alma_lire/tr/audio/p08.mp3",
+      "durationMs": 8307,
+      "matchRatio": 1.0,
+      "text": "Okumak bir sesle başlar, sonra bir kelimeyle, sonra bir hikâyeyle. Sihirli kelime…",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Okumak",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "bir",
+          "s": 558,
+          "e": 732
+        },
+        {
+          "w": "sesle",
+          "s": 733,
+          "e": 1169
+        },
+        {
+          "w": "başlar,",
+          "s": 1169,
+          "e": 1750
+        },
+        {
+          "w": "sonra",
+          "s": 1939,
+          "e": 2331
+        },
+        {
+          "w": "bir",
+          "s": 2331,
+          "e": 2476
+        },
+        {
+          "w": "kelimeyle,",
+          "s": 2477,
+          "e": 3145
+        },
+        {
+          "w": "sonra",
+          "s": 3262,
+          "e": 3683
+        },
+        {
+          "w": "bir",
+          "s": 3683,
+          "e": 3842
+        },
+        {
+          "w": "hikâyeyle.",
+          "s": 3843,
+          "e": 4613
+        },
+        {
+          "w": "Sihirli",
+          "s": 5872,
+          "e": 6438
+        },
+        {
+          "w": "kelime…",
+          "s": 6438,
+          "e": 6990
+        }
+      ]
+    }
+  ]
+}

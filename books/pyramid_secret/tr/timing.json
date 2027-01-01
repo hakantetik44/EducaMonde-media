@@ -1,0 +1,1404 @@
+{
+  "bookId": "gs_pyramid_secret",
+  "language": "tr",
+  "title": "Piramidin Sırrı",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "pyramid_secret/tr/audio/p01.mp3",
+      "durationMs": 16039,
+      "matchRatio": 1.0,
+      "text": "Amber ve Lucas firavunlar diyarı Mısır'a varır. Önlerinde Büyük Piramit güneşte parlar. Altın taş bloklardan yapılmıştır. Gizemlerle dolu maceranın başlangıcıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Amber",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "ve",
+          "s": 602,
+          "e": 747
+        },
+        {
+          "w": "Lucas",
+          "s": 747,
+          "e": 1226
+        },
+        {
+          "w": "firavunlar",
+          "s": 1227,
+          "e": 1924
+        },
+        {
+          "w": "diyarı",
+          "s": 1925,
+          "e": 2390
+        },
+        {
+          "w": "Mısır'a",
+          "s": 2390,
+          "e": 2782
+        },
+        {
+          "w": "varır.",
+          "s": 2782,
+          "e": 3218
+        },
+        {
+          "w": "Önlerinde",
+          "s": 4433,
+          "e": 5072
+        },
+        {
+          "w": "Büyük",
+          "s": 5072,
+          "e": 5406
+        },
+        {
+          "w": "Piramit",
+          "s": 5406,
+          "e": 5900
+        },
+        {
+          "w": "güneşte",
+          "s": 5901,
+          "e": 6395
+        },
+        {
+          "w": "parlar.",
+          "s": 6409,
+          "e": 6961
+        },
+        {
+          "w": "Altın",
+          "s": 8226,
+          "e": 8647
+        },
+        {
+          "w": "taş",
+          "s": 8662,
+          "e": 8996
+        },
+        {
+          "w": "bloklardan",
+          "s": 8997,
+          "e": 9752
+        },
+        {
+          "w": "yapılmıştır.",
+          "s": 9752,
+          "e": 10536
+        },
+        {
+          "w": "Gizemlerle",
+          "s": 11758,
+          "e": 12528
+        },
+        {
+          "w": "dolu",
+          "s": 12529,
+          "e": 12834
+        },
+        {
+          "w": "maceranın",
+          "s": 12834,
+          "e": 13633
+        },
+        {
+          "w": "başlangıcıdır.",
+          "s": 13633,
+          "e": 14737
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "pyramid_secret/tr/audio/p02.mp3",
+      "durationMs": 15203,
+      "matchRatio": 1.0,
+      "text": "Firavun Tutencarton'un mezarını ararlar. Lucas fener tutar, Amber haritaya bakar. \"Tünele yumuşakça girelim,\" der. Sıcak kumda gizli girişe yürürler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Firavun",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "Tutencarton'un",
+          "s": 602,
+          "e": 1561
+        },
+        {
+          "w": "mezarını",
+          "s": 1561,
+          "e": 2084
+        },
+        {
+          "w": "ararlar.",
+          "s": 2084,
+          "e": 2738
+        },
+        {
+          "w": "Lucas",
+          "s": 4026,
+          "e": 4505
+        },
+        {
+          "w": "fener",
+          "s": 4505,
+          "e": 4926
+        },
+        {
+          "w": "tutar,",
+          "s": 4927,
+          "e": 5392
+        },
+        {
+          "w": "Amber",
+          "s": 5581,
+          "e": 6017
+        },
+        {
+          "w": "haritaya",
+          "s": 6017,
+          "e": 6525
+        },
+        {
+          "w": "bakar.",
+          "s": 6526,
+          "e": 7005
+        },
+        {
+          "w": "\"Tünele",
+          "s": 8255,
+          "e": 8676
+        },
+        {
+          "w": "yumuşakça",
+          "s": 8677,
+          "e": 9331
+        },
+        {
+          "w": "girelim,\"",
+          "s": 9331,
+          "e": 9825
+        },
+        {
+          "w": "der.",
+          "s": 10000,
+          "e": 10421
+        },
+        {
+          "w": "Sıcak",
+          "s": 11642,
+          "e": 12063
+        },
+        {
+          "w": "kumda",
+          "s": 12078,
+          "e": 12441
+        },
+        {
+          "w": "gizli",
+          "s": 12441,
+          "e": 12847
+        },
+        {
+          "w": "girişe",
+          "s": 12848,
+          "e": 13284
+        },
+        {
+          "w": "yürürler.",
+          "s": 13284,
+          "e": 13923
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "pyramid_secret/tr/audio/p03.mp3",
+      "durationMs": 20036,
+      "matchRatio": 1.0,
+      "text": "Duvarlar garip çizimlerle kaplıdır: hiyeroglifler. Kuşlar ve yılanlar vardır. \"Dev bir bulmaca gibi!\" diye güler Lucas. Her resim çok eski bir hikâye anlatır. Fısıldayarak ilerlerler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Duvarlar",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "garip",
+          "s": 675,
+          "e": 965
+        },
+        {
+          "w": "çizimlerle",
+          "s": 1009,
+          "e": 1663
+        },
+        {
+          "w": "kaplıdır:",
+          "s": 1663,
+          "e": 2302
+        },
+        {
+          "w": "hiyeroglifler.",
+          "s": 2550,
+          "e": 3480
+        },
+        {
+          "w": "Kuşlar",
+          "s": 4694,
+          "e": 5260
+        },
+        {
+          "w": "ve",
+          "s": 5261,
+          "e": 5420
+        },
+        {
+          "w": "yılanlar",
+          "s": 5421,
+          "e": 6118
+        },
+        {
+          "w": "vardır.",
+          "s": 6119,
+          "e": 6700
+        },
+        {
+          "w": "\"Dev",
+          "s": 7863,
+          "e": 8153
+        },
+        {
+          "w": "bir",
+          "s": 8168,
+          "e": 8371
+        },
+        {
+          "w": "bulmaca",
+          "s": 8372,
+          "e": 8880
+        },
+        {
+          "w": "gibi!\"",
+          "s": 8880,
+          "e": 9286
+        },
+        {
+          "w": "diye",
+          "s": 10508,
+          "e": 10827
+        },
+        {
+          "w": "güler",
+          "s": 10828,
+          "e": 11249
+        },
+        {
+          "w": "Lucas.",
+          "s": 11250,
+          "e": 11860
+        },
+        {
+          "w": "Her",
+          "s": 13066,
+          "e": 13371
+        },
+        {
+          "w": "resim",
+          "s": 13372,
+          "e": 13793
+        },
+        {
+          "w": "çok",
+          "s": 13793,
+          "e": 14040
+        },
+        {
+          "w": "eski",
+          "s": 14040,
+          "e": 14446
+        },
+        {
+          "w": "bir",
+          "s": 14447,
+          "e": 14621
+        },
+        {
+          "w": "hikâye",
+          "s": 14622,
+          "e": 15174
+        },
+        {
+          "w": "anlatır.",
+          "s": 15174,
+          "e": 15842
+        },
+        {
+          "w": "Fısıldayarak",
+          "s": 17063,
+          "e": 17847
+        },
+        {
+          "w": "ilerlerler.",
+          "s": 17877,
+          "e": 18778
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "pyramid_secret/tr/audio/p04.mp3",
+      "durationMs": 18704,
+      "matchRatio": 1.0,
+      "text": "Birdenbire kapı kapanır! Çıkmak için bir bilmece çözmeleri gerekir. Yerde numaralı plakalar vardır. Amber gizli geçidi açmak için \"10\" numaralı plakaya basmalıdır. Derin nefes alır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Birdenbire",
+          "s": 108,
+          "e": 820
+        },
+        {
+          "w": "kapı",
+          "s": 834,
+          "e": 1124
+        },
+        {
+          "w": "kapanır!",
+          "s": 1125,
+          "e": 1720
+        },
+        {
+          "w": "Çıkmak",
+          "s": 2936,
+          "e": 3313
+        },
+        {
+          "w": "için",
+          "s": 3328,
+          "e": 3676
+        },
+        {
+          "w": "bir",
+          "s": 3677,
+          "e": 3953
+        },
+        {
+          "w": "bilmece",
+          "s": 3953,
+          "e": 4447
+        },
+        {
+          "w": "çözmeleri",
+          "s": 4447,
+          "e": 5115
+        },
+        {
+          "w": "gerekir.",
+          "s": 5116,
+          "e": 5726
+        },
+        {
+          "w": "Yerde",
+          "s": 6947,
+          "e": 7412
+        },
+        {
+          "w": "numaralı",
+          "s": 7412,
+          "e": 7935
+        },
+        {
+          "w": "plakalar",
+          "s": 7950,
+          "e": 8575
+        },
+        {
+          "w": "vardır.",
+          "s": 8575,
+          "e": 9127
+        },
+        {
+          "w": "Amber",
+          "s": 10363,
+          "e": 10813
+        },
+        {
+          "w": "gizli",
+          "s": 10813,
+          "e": 11176
+        },
+        {
+          "w": "geçidi",
+          "s": 11177,
+          "e": 11613
+        },
+        {
+          "w": "açmak",
+          "s": 11613,
+          "e": 12092
+        },
+        {
+          "w": "için",
+          "s": 12107,
+          "e": 12499
+        },
+        {
+          "w": "\"10\"",
+          "s": 12572,
+          "e": 12790
+        },
+        {
+          "w": "numaralı",
+          "s": 12805,
+          "e": 13270
+        },
+        {
+          "w": "plakaya",
+          "s": 13270,
+          "e": 13735
+        },
+        {
+          "w": "basmalıdır.",
+          "s": 13735,
+          "e": 14563
+        },
+        {
+          "w": "Derin",
+          "s": 16279,
+          "e": 16656
+        },
+        {
+          "w": "nefes",
+          "s": 16656,
+          "e": 17106
+        },
+        {
+          "w": "alır.",
+          "s": 17107,
+          "e": 17470
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "pyramid_secret/tr/audio/p05.mp3",
+      "durationMs": 15569,
+      "matchRatio": 1.0,
+      "text": "Amber doğru plakalara basar. Tık! Kapı kedi heykelleriyle dolu bir odaya açılır. Mısır'da kediler kutsal hayvandı. Kötü ruhlardan korurlardı.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Amber",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "doğru",
+          "s": 631,
+          "e": 979
+        },
+        {
+          "w": "plakalara",
+          "s": 980,
+          "e": 1648
+        },
+        {
+          "w": "basar.",
+          "s": 1648,
+          "e": 2156
+        },
+        {
+          "w": "Tık!",
+          "s": 3430,
+          "e": 3648
+        },
+        {
+          "w": "Kapı",
+          "s": 4854,
+          "e": 5115
+        },
+        {
+          "w": "kedi",
+          "s": 5116,
+          "e": 5406
+        },
+        {
+          "w": "heykelleriyle",
+          "s": 5406,
+          "e": 6307
+        },
+        {
+          "w": "dolu",
+          "s": 6308,
+          "e": 6584
+        },
+        {
+          "w": "bir",
+          "s": 6584,
+          "e": 6758
+        },
+        {
+          "w": "odaya",
+          "s": 6758,
+          "e": 7077
+        },
+        {
+          "w": "açılır.",
+          "s": 7078,
+          "e": 7601
+        },
+        {
+          "w": "Mısır'da",
+          "s": 8808,
+          "e": 9345
+        },
+        {
+          "w": "kediler",
+          "s": 9345,
+          "e": 9882
+        },
+        {
+          "w": "kutsal",
+          "s": 9898,
+          "e": 10334
+        },
+        {
+          "w": "hayvandı.",
+          "s": 10334,
+          "e": 11089
+        },
+        {
+          "w": "Kötü",
+          "s": 12369,
+          "e": 12703
+        },
+        {
+          "w": "ruhlardan",
+          "s": 12703,
+          "e": 13415
+        },
+        {
+          "w": "korurlardı.",
+          "s": 13415,
+          "e": 14272
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "pyramid_secret/tr/audio/p06.mp3",
+      "durationMs": 13087,
+      "matchRatio": 1.0,
+      "text": "Ortada büyük bir taş sandık vardır: lahit. Dev mavi bir bokböceği önünde uyuyor gibidir. Çocuklar çok sessiz, parmak uçlarıyla geçer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ortada",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "büyük",
+          "s": 631,
+          "e": 965
+        },
+        {
+          "w": "bir",
+          "s": 980,
+          "e": 1110
+        },
+        {
+          "w": "taş",
+          "s": 1125,
+          "e": 1401
+        },
+        {
+          "w": "sandık",
+          "s": 1401,
+          "e": 1851
+        },
+        {
+          "w": "vardır:",
+          "s": 1852,
+          "e": 2418
+        },
+        {
+          "w": "lahit.",
+          "s": 2637,
+          "e": 3116
+        },
+        {
+          "w": "Dev",
+          "s": 4360,
+          "e": 4636
+        },
+        {
+          "w": "mavi",
+          "s": 4636,
+          "e": 5057
+        },
+        {
+          "w": "bir",
+          "s": 5058,
+          "e": 5232
+        },
+        {
+          "w": "bokböceği",
+          "s": 5232,
+          "e": 5900
+        },
+        {
+          "w": "önünde",
+          "s": 5901,
+          "e": 6380
+        },
+        {
+          "w": "uyuyor",
+          "s": 6395,
+          "e": 6932
+        },
+        {
+          "w": "gibidir.",
+          "s": 6933,
+          "e": 7499
+        },
+        {
+          "w": "Çocuklar",
+          "s": 8720,
+          "e": 9301
+        },
+        {
+          "w": "çok",
+          "s": 9316,
+          "e": 9548
+        },
+        {
+          "w": "sessiz,",
+          "s": 9549,
+          "e": 10174
+        },
+        {
+          "w": "parmak",
+          "s": 10290,
+          "e": 10711
+        },
+        {
+          "w": "uçlarıyla",
+          "s": 10726,
+          "e": 11336
+        },
+        {
+          "w": "geçer.",
+          "s": 11337,
+          "e": 11845
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "pyramid_secret/tr/audio/p07.mp3",
+      "durationMs": 16091,
+      "matchRatio": 1.0,
+      "text": "Sandığı açarlar. İçinde papirüs ruloları vardır! Gizli bir kütüphanedir. Bilgi firavunlar için en güzel hazinedi. Ne harika bir tarih keşfidir!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sandığı",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "açarlar.",
+          "s": 776,
+          "e": 1517
+        },
+        {
+          "w": "İçinde",
+          "s": 2761,
+          "e": 3240
+        },
+        {
+          "w": "papirüs",
+          "s": 3255,
+          "e": 3792
+        },
+        {
+          "w": "ruloları",
+          "s": 3793,
+          "e": 4258
+        },
+        {
+          "w": "vardır!",
+          "s": 4258,
+          "e": 4853
+        },
+        {
+          "w": "Gizli",
+          "s": 6002,
+          "e": 6423
+        },
+        {
+          "w": "bir",
+          "s": 6424,
+          "e": 6598
+        },
+        {
+          "w": "kütüphanedir.",
+          "s": 6598,
+          "e": 7586
+        },
+        {
+          "w": "Bilgi",
+          "s": 8750,
+          "e": 9098
+        },
+        {
+          "w": "firavunlar",
+          "s": 9098,
+          "e": 9752
+        },
+        {
+          "w": "için",
+          "s": 9752,
+          "e": 10144
+        },
+        {
+          "w": "en",
+          "s": 10159,
+          "e": 10391
+        },
+        {
+          "w": "güzel",
+          "s": 10406,
+          "e": 10798
+        },
+        {
+          "w": "hazinedi.",
+          "s": 10799,
+          "e": 11569
+        },
+        {
+          "w": "Ne",
+          "s": 12790,
+          "e": 12993
+        },
+        {
+          "w": "harika",
+          "s": 12994,
+          "e": 13517
+        },
+        {
+          "w": "bir",
+          "s": 13517,
+          "e": 13705
+        },
+        {
+          "w": "tarih",
+          "s": 13706,
+          "e": 14156
+        },
+        {
+          "w": "keşfidir!",
+          "s": 14171,
+          "e": 14897
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "pyramid_secret/tr/audio/p08.mp3",
+      "durationMs": 18651,
+      "matchRatio": 1.0,
+      "text": "Mavi taşlarla süslenmiş muhteşem bir altın maske de vardır. Firavun maskesi! Amber hatırlamak için fotoğraf çeker. Geçmişin hazinesini bulmuşlardır. Gözleri hayranlıkla parlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mavi",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "taşlarla",
+          "s": 500,
+          "e": 1168
+        },
+        {
+          "w": "süslenmiş",
+          "s": 1169,
+          "e": 1924
+        },
+        {
+          "w": "muhteşem",
+          "s": 1925,
+          "e": 2491
+        },
+        {
+          "w": "bir",
+          "s": 2491,
+          "e": 2650
+        },
+        {
+          "w": "altın",
+          "s": 2651,
+          "e": 3101
+        },
+        {
+          "w": "maske",
+          "s": 3102,
+          "e": 3508
+        },
+        {
+          "w": "de",
+          "s": 3509,
+          "e": 3668
+        },
+        {
+          "w": "vardır.",
+          "s": 3669,
+          "e": 4235
+        },
+        {
+          "w": "Firavun",
+          "s": 5654,
+          "e": 6206
+        },
+        {
+          "w": "maskesi!",
+          "s": 6220,
+          "e": 6903
+        },
+        {
+          "w": "Amber",
+          "s": 8110,
+          "e": 8531
+        },
+        {
+          "w": "hatırlamak",
+          "s": 8531,
+          "e": 9141
+        },
+        {
+          "w": "için",
+          "s": 9156,
+          "e": 9490
+        },
+        {
+          "w": "fotoğraf",
+          "s": 9491,
+          "e": 10043
+        },
+        {
+          "w": "çeker.",
+          "s": 10058,
+          "e": 10552
+        },
+        {
+          "w": "Geçmişin",
+          "s": 11758,
+          "e": 12426
+        },
+        {
+          "w": "hazinesini",
+          "s": 12427,
+          "e": 13211
+        },
+        {
+          "w": "bulmuşlardır.",
+          "s": 13212,
+          "e": 14200
+        },
+        {
+          "w": "Gözleri",
+          "s": 15406,
+          "e": 15987
+        },
+        {
+          "w": "hayranlıkla",
+          "s": 15988,
+          "e": 16801
+        },
+        {
+          "w": "parlar.",
+          "s": 16816,
+          "e": 17368
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "pyramid_secret/tr/audio/p09.mp3",
+      "durationMs": 18599,
+      "matchRatio": 1.0,
+      "text": "Zemin sallanır! Kum fışkıran bir çeşme başlar. \"Çabuk — çıkmalıyız!\" diye haykırır Lucas. Işığa doğru koşarlar. Mavi bokböceği doğru koridoru bulmalarına yardım eder.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Zemin",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "sallanır!",
+          "s": 515,
+          "e": 1227
+        },
+        {
+          "w": "Kum",
+          "s": 2427,
+          "e": 2659
+        },
+        {
+          "w": "fışkıran",
+          "s": 2674,
+          "e": 3284
+        },
+        {
+          "w": "bir",
+          "s": 3284,
+          "e": 3458
+        },
+        {
+          "w": "çeşme",
+          "s": 3473,
+          "e": 3923
+        },
+        {
+          "w": "başlar.",
+          "s": 3924,
+          "e": 4490
+        },
+        {
+          "w": "\"Çabuk",
+          "s": 5726,
+          "e": 6103
+        },
+        {
+          "w": "—",
+          "s": 6103,
+          "e": 6191
+        },
+        {
+          "w": "çıkmalıyız!\"",
+          "s": 6191,
+          "e": 7048
+        },
+        {
+          "w": "diye",
+          "s": 8197,
+          "e": 8545
+        },
+        {
+          "w": "haykırır",
+          "s": 8546,
+          "e": 9156
+        },
+        {
+          "w": "Lucas.",
+          "s": 9156,
+          "e": 9751
+        },
+        {
+          "w": "Işığa",
+          "s": 10944,
+          "e": 11409
+        },
+        {
+          "w": "doğru",
+          "s": 11424,
+          "e": 11772
+        },
+        {
+          "w": "koşarlar.",
+          "s": 11773,
+          "e": 12557
+        },
+        {
+          "w": "Mavi",
+          "s": 13808,
+          "e": 14214
+        },
+        {
+          "w": "bokböceği",
+          "s": 14215,
+          "e": 14869
+        },
+        {
+          "w": "doğru",
+          "s": 14869,
+          "e": 15217
+        },
+        {
+          "w": "koridoru",
+          "s": 15218,
+          "e": 15741
+        },
+        {
+          "w": "bulmalarına",
+          "s": 15741,
+          "e": 16395
+        },
+        {
+          "w": "yardım",
+          "s": 16395,
+          "e": 16845
+        },
+        {
+          "w": "eder.",
+          "s": 16845,
+          "e": 17251
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "pyramid_secret/tr/audio/p10.mp3",
+      "durationMs": 17084,
+      "matchRatio": 1.0,
+      "text": "Sonunda dışarı çıkarlar. Çöl rüzgârı yüzlerine vurur. Piramidin gizemini çözdükleri için gururludurlar. Mısır krallarının yaşamını anlatan eski metinleri kurtarmışlardır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sonunda",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "dışarı",
+          "s": 631,
+          "e": 1096
+        },
+        {
+          "w": "çıkarlar.",
+          "s": 1096,
+          "e": 1822
+        },
+        {
+          "w": "Çöl",
+          "s": 3095,
+          "e": 3400
+        },
+        {
+          "w": "rüzgârı",
+          "s": 3401,
+          "e": 3938
+        },
+        {
+          "w": "yüzlerine",
+          "s": 3938,
+          "e": 4592
+        },
+        {
+          "w": "vurur.",
+          "s": 4593,
+          "e": 4999
+        },
+        {
+          "w": "Piramidin",
+          "s": 6220,
+          "e": 6801
+        },
+        {
+          "w": "gizemini",
+          "s": 6816,
+          "e": 7339
+        },
+        {
+          "w": "çözdükleri",
+          "s": 7340,
+          "e": 8023
+        },
+        {
+          "w": "için",
+          "s": 8023,
+          "e": 8328
+        },
+        {
+          "w": "gururludurlar.",
+          "s": 8328,
+          "e": 9229
+        },
+        {
+          "w": "Mısır",
+          "s": 10494,
+          "e": 10857
+        },
+        {
+          "w": "krallarının",
+          "s": 10857,
+          "e": 11569
+        },
+        {
+          "w": "yaşamını",
+          "s": 11584,
+          "e": 12136
+        },
+        {
+          "w": "anlatan",
+          "s": 12136,
+          "e": 12746
+        },
+        {
+          "w": "eski",
+          "s": 12790,
+          "e": 13153
+        },
+        {
+          "w": "metinleri",
+          "s": 13154,
+          "e": 13720
+        },
+        {
+          "w": "kurtarmışlardır.",
+          "s": 13720,
+          "e": 14926
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "pyramid_secret/tr/audio/p11.mp3",
+      "durationMs": 15020,
+      "matchRatio": 1.0,
+      "text": "Akşam Nil Nehri kıyısında Amber ve Lucas yıldızlara bakar. Uzun zaman önce büyük teknelerle yaşamı hayal ederler. Bu yolculuk hafızalarında sonsuza kadar kalacaktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Akşam",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "Nil",
+          "s": 573,
+          "e": 834
+        },
+        {
+          "w": "Nehri",
+          "s": 834,
+          "e": 1197
+        },
+        {
+          "w": "kıyısında",
+          "s": 1212,
+          "e": 1880
+        },
+        {
+          "w": "Amber",
+          "s": 1910,
+          "e": 2462
+        },
+        {
+          "w": "ve",
+          "s": 2462,
+          "e": 2592
+        },
+        {
+          "w": "Lucas",
+          "s": 2593,
+          "e": 3058
+        },
+        {
+          "w": "yıldızlara",
+          "s": 3058,
+          "e": 3668
+        },
+        {
+          "w": "bakar.",
+          "s": 3669,
+          "e": 4163
+        },
+        {
+          "w": "Uzun",
+          "s": 5494,
+          "e": 5828
+        },
+        {
+          "w": "zaman",
+          "s": 5828,
+          "e": 6234
+        },
+        {
+          "w": "önce",
+          "s": 6250,
+          "e": 6584
+        },
+        {
+          "w": "büyük",
+          "s": 6584,
+          "e": 6874
+        },
+        {
+          "w": "teknelerle",
+          "s": 6889,
+          "e": 7586
+        },
+        {
+          "w": "yaşamı",
+          "s": 7587,
+          "e": 8008
+        },
+        {
+          "w": "hayal",
+          "s": 8008,
+          "e": 8371
+        },
+        {
+          "w": "ederler.",
+          "s": 8372,
+          "e": 8982
+        },
+        {
+          "w": "Bu",
+          "s": 10218,
+          "e": 10392
+        },
+        {
+          "w": "yolculuk",
+          "s": 10406,
+          "e": 10929
+        },
+        {
+          "w": "hafızalarında",
+          "s": 10930,
+          "e": 11860
+        },
+        {
+          "w": "sonsuza",
+          "s": 11860,
+          "e": 12441
+        },
+        {
+          "w": "kadar",
+          "s": 12441,
+          "e": 12833
+        },
+        {
+          "w": "kalacaktır.",
+          "s": 12848,
+          "e": 13661
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "pyramid_secret/tr/audio/p12.mp3",
+      "durationMs": 16300,
+      "matchRatio": 1.0,
+      "text": "Ay çölde parlar. İki kaşif çadırda uyur; firavunlar ve gizli tapınaklar rüyalarındadır. Piramit sırlarını saklar; bir gün döneceklerdir. İyi geceler!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ay",
+          "s": 108,
+          "e": 326
+        },
+        {
+          "w": "çölde",
+          "s": 355,
+          "e": 776
+        },
+        {
+          "w": "parlar.",
+          "s": 791,
+          "e": 1386
+        },
+        {
+          "w": "İki",
+          "s": 2630,
+          "e": 2877
+        },
+        {
+          "w": "kaşif",
+          "s": 2892,
+          "e": 3357
+        },
+        {
+          "w": "çadırda",
+          "s": 3372,
+          "e": 3866
+        },
+        {
+          "w": "uyur;",
+          "s": 3866,
+          "e": 4287
+        },
+        {
+          "w": "firavunlar",
+          "s": 4462,
+          "e": 5246
+        },
+        {
+          "w": "ve",
+          "s": 5247,
+          "e": 5392
+        },
+        {
+          "w": "gizli",
+          "s": 5406,
+          "e": 5783
+        },
+        {
+          "w": "tapınaklar",
+          "s": 5784,
+          "e": 6510
+        },
+        {
+          "w": "rüyalarındadır.",
+          "s": 6511,
+          "e": 7542
+        },
+        {
+          "w": "Piramit",
+          "s": 9505,
+          "e": 9970
+        },
+        {
+          "w": "sırlarını",
+          "s": 9970,
+          "e": 10551
+        },
+        {
+          "w": "saklar;",
+          "s": 10552,
+          "e": 11147
+        },
+        {
+          "w": "bir",
+          "s": 11322,
+          "e": 11583
+        },
+        {
+          "w": "gün",
+          "s": 11584,
+          "e": 11787
+        },
+        {
+          "w": "döneceklerdir.",
+          "s": 11787,
+          "e": 12877
+        },
+        {
+          "w": "İyi",
+          "s": 14026,
+          "e": 14360
+        },
+        {
+          "w": "geceler!",
+          "s": 14360,
+          "e": 15043
+        }
+      ]
+    }
+  ]
+}

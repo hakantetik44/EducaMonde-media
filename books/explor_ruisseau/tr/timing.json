@@ -1,0 +1,594 @@
+{
+  "bookId": "gs_explor_ruisseau",
+  "language": "tr",
+  "title": "Dere Sırrı",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "explor_ruisseau/tr/audio/p01.mp3",
+      "durationMs": 10240,
+      "matchRatio": 1.0,
+      "text": "Kulüp dereye varır. Su çakılların üstünde şarkı söyler. Léa sorar: \"Bütün bu su nereye gidiyor?\"",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kulüp",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "dereye",
+          "s": 471,
+          "e": 877
+        },
+        {
+          "w": "varır.",
+          "s": 878,
+          "e": 1299
+        },
+        {
+          "w": "Su",
+          "s": 2514,
+          "e": 2644
+        },
+        {
+          "w": "çakılların",
+          "s": 2688,
+          "e": 3327
+        },
+        {
+          "w": "üstünde",
+          "s": 3357,
+          "e": 3909
+        },
+        {
+          "w": "şarkı",
+          "s": 3909,
+          "e": 4330
+        },
+        {
+          "w": "söyler.",
+          "s": 4331,
+          "e": 4926
+        },
+        {
+          "w": "Léa",
+          "s": 6162,
+          "e": 6409
+        },
+        {
+          "w": "sorar:",
+          "s": 6424,
+          "e": 6932
+        },
+        {
+          "w": "\"Bütün",
+          "s": 7180,
+          "e": 7659
+        },
+        {
+          "w": "bu",
+          "s": 7659,
+          "e": 7818
+        },
+        {
+          "w": "su",
+          "s": 7819,
+          "e": 8022
+        },
+        {
+          "w": "nereye",
+          "s": 8023,
+          "e": 8444
+        },
+        {
+          "w": "gidiyor?\"",
+          "s": 8444,
+          "e": 8952
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "explor_ruisseau/tr/audio/p02.mp3",
+      "durationMs": 7915,
+      "matchRatio": 1.0,
+      "text": "Sam güneşte ısınmış bir taşa dokunur. \"Su sıcakken buhar olup yükselir… belki?\"",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sam",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "güneşte",
+          "s": 456,
+          "e": 964
+        },
+        {
+          "w": "ısınmış",
+          "s": 965,
+          "e": 1531
+        },
+        {
+          "w": "bir",
+          "s": 1532,
+          "e": 1648
+        },
+        {
+          "w": "taşa",
+          "s": 1648,
+          "e": 1967
+        },
+        {
+          "w": "dokunur.",
+          "s": 1968,
+          "e": 2534
+        },
+        {
+          "w": "\"Su",
+          "s": 3764,
+          "e": 3923
+        },
+        {
+          "w": "sıcakken",
+          "s": 3924,
+          "e": 4650
+        },
+        {
+          "w": "buhar",
+          "s": 4651,
+          "e": 4999
+        },
+        {
+          "w": "olup",
+          "s": 5000,
+          "e": 5261
+        },
+        {
+          "w": "yükselir…",
+          "s": 5276,
+          "e": 5886
+        },
+        {
+          "w": "belki?\"",
+          "s": 6119,
+          "e": 6656
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "explor_ruisseau/tr/audio/p03.mp3",
+      "durationMs": 11833,
+      "matchRatio": 1.0,
+      "text": "Noé bulutlara işaret eder. \"Su bulut olur, sonra yağmur olarak iner.\" Léa daire çizer: yer, gökyüzü, yağmur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Noé",
+          "s": 108,
+          "e": 296
+        },
+        {
+          "w": "bulutlara",
+          "s": 297,
+          "e": 849
+        },
+        {
+          "w": "işaret",
+          "s": 849,
+          "e": 1459
+        },
+        {
+          "w": "eder.",
+          "s": 1459,
+          "e": 1880
+        },
+        {
+          "w": "\"Su",
+          "s": 3081,
+          "e": 3299
+        },
+        {
+          "w": "bulut",
+          "s": 3313,
+          "e": 3618
+        },
+        {
+          "w": "olur,",
+          "s": 3633,
+          "e": 3981
+        },
+        {
+          "w": "sonra",
+          "s": 4113,
+          "e": 4534
+        },
+        {
+          "w": "yağmur",
+          "s": 4534,
+          "e": 4970
+        },
+        {
+          "w": "olarak",
+          "s": 4970,
+          "e": 5347
+        },
+        {
+          "w": "iner.\"",
+          "s": 5377,
+          "e": 5798
+        },
+        {
+          "w": "Léa",
+          "s": 7020,
+          "e": 7252
+        },
+        {
+          "w": "daire",
+          "s": 7281,
+          "e": 7775
+        },
+        {
+          "w": "çizer:",
+          "s": 7776,
+          "e": 8299
+        },
+        {
+          "w": "yer,",
+          "s": 8546,
+          "e": 8967
+        },
+        {
+          "w": "gökyüzü,",
+          "s": 9026,
+          "e": 9752
+        },
+        {
+          "w": "yağmur.",
+          "s": 9956,
+          "e": 10581
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "explor_ruisseau/tr/audio/p04.mp3",
+      "durationMs": 8856,
+      "matchRatio": 1.0,
+      "text": "Akıntıyı izlerler: yosun, iribaş, yansıma. Rahatsız etmeden izlemek — kulüp kuralı.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Akıntıyı",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "izlerler:",
+          "s": 645,
+          "e": 1386
+        },
+        {
+          "w": "yosun,",
+          "s": 1648,
+          "e": 2214
+        },
+        {
+          "w": "iribaş,",
+          "s": 2361,
+          "e": 2898
+        },
+        {
+          "w": "yansıma.",
+          "s": 3000,
+          "e": 3683
+        },
+        {
+          "w": "Rahatsız",
+          "s": 4927,
+          "e": 5508
+        },
+        {
+          "w": "etmeden",
+          "s": 5508,
+          "e": 6002
+        },
+        {
+          "w": "izlemek",
+          "s": 6017,
+          "e": 6540
+        },
+        {
+          "w": "—",
+          "s": 6540,
+          "e": 6671
+        },
+        {
+          "w": "kulüp",
+          "s": 6671,
+          "e": 6990
+        },
+        {
+          "w": "kuralı.",
+          "s": 7020,
+          "e": 7586
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "explor_ruisseau/tr/audio/p05.mp3",
+      "durationMs": 11494,
+      "matchRatio": 1.0,
+      "text": "Basit bir deney: güneşte taşın üstünde bir su damlası. Kaybolur… \"Buharlaşma!\" diye haykırırlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Basit",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "bir",
+          "s": 515,
+          "e": 631
+        },
+        {
+          "w": "deney:",
+          "s": 631,
+          "e": 1023
+        },
+        {
+          "w": "güneşte",
+          "s": 1169,
+          "e": 1721
+        },
+        {
+          "w": "taşın",
+          "s": 1721,
+          "e": 2069
+        },
+        {
+          "w": "üstünde",
+          "s": 2084,
+          "e": 2607
+        },
+        {
+          "w": "bir",
+          "s": 2608,
+          "e": 2767
+        },
+        {
+          "w": "su",
+          "s": 2768,
+          "e": 2942
+        },
+        {
+          "w": "damlası.",
+          "s": 2942,
+          "e": 3639
+        },
+        {
+          "w": "Kaybolur…",
+          "s": 4869,
+          "e": 5581
+        },
+        {
+          "w": "\"Buharlaşma!\"",
+          "s": 6860,
+          "e": 7746
+        },
+        {
+          "w": "diye",
+          "s": 8938,
+          "e": 9286
+        },
+        {
+          "w": "haykırırlar.",
+          "s": 9287,
+          "e": 10202
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "explor_ruisseau/tr/audio/p06.mp3",
+      "durationMs": 7967,
+      "matchRatio": 1.0,
+      "text": "Defterde: güneş, buhar, bulut, yağmur, dere. Sır artık sır değildir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Defterde:",
+          "s": 108,
+          "e": 863
+        },
+        {
+          "w": "güneş,",
+          "s": 980,
+          "e": 1503
+        },
+        {
+          "w": "buhar,",
+          "s": 1576,
+          "e": 2041
+        },
+        {
+          "w": "bulut,",
+          "s": 2128,
+          "e": 2564
+        },
+        {
+          "w": "yağmur,",
+          "s": 2738,
+          "e": 3333
+        },
+        {
+          "w": "dere.",
+          "s": 3451,
+          "e": 3872
+        },
+        {
+          "w": "Sır",
+          "s": 5072,
+          "e": 5333
+        },
+        {
+          "w": "artık",
+          "s": 5348,
+          "e": 5813
+        },
+        {
+          "w": "sır",
+          "s": 5828,
+          "e": 6104
+        },
+        {
+          "w": "değildir.",
+          "s": 6104,
+          "e": 6743
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "explor_ruisseau/tr/audio/p07.mp3",
+      "durationMs": 10606,
+      "matchRatio": 1.0,
+      "text": "Sınıfın önünde çizimlerini gösterirler. Bir arkadaş sorar: \"Peki kar?\" Sam cevaplar: \"O da su!\"",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sınıfın",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "önünde",
+          "s": 660,
+          "e": 1125
+        },
+        {
+          "w": "çizimlerini",
+          "s": 1125,
+          "e": 1779
+        },
+        {
+          "w": "gösterirler.",
+          "s": 1779,
+          "e": 2680
+        },
+        {
+          "w": "Bir",
+          "s": 3909,
+          "e": 4141
+        },
+        {
+          "w": "arkadaş",
+          "s": 4142,
+          "e": 4737
+        },
+        {
+          "w": "sorar:",
+          "s": 4738,
+          "e": 5217
+        },
+        {
+          "w": "\"Peki",
+          "s": 5377,
+          "e": 5740
+        },
+        {
+          "w": "kar?\"",
+          "s": 5741,
+          "e": 6104
+        },
+        {
+          "w": "Sam",
+          "s": 7325,
+          "e": 7644
+        },
+        {
+          "w": "cevaplar:",
+          "s": 7703,
+          "e": 8415
+        },
+        {
+          "w": "\"O",
+          "s": 8764,
+          "e": 8865
+        },
+        {
+          "w": "da",
+          "s": 8880,
+          "e": 9039
+        },
+        {
+          "w": "su!\"",
+          "s": 9040,
+          "e": 9345
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "explor_ruisseau/tr/audio/p08.mp3",
+      "durationMs": 8829,
+      "matchRatio": 1.0,
+      "text": "Kulüp botlarını kaldırır. Yarın gece gökyüzüne bakacaklar. Sihirli kelime…",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kulüp",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "botlarını",
+          "s": 442,
+          "e": 1008
+        },
+        {
+          "w": "kaldırır.",
+          "s": 1009,
+          "e": 1692
+        },
+        {
+          "w": "Yarın",
+          "s": 2906,
+          "e": 3269
+        },
+        {
+          "w": "gece",
+          "s": 3299,
+          "e": 3647
+        },
+        {
+          "w": "gökyüzüne",
+          "s": 3648,
+          "e": 4273
+        },
+        {
+          "w": "bakacaklar.",
+          "s": 4273,
+          "e": 5086
+        },
+        {
+          "w": "Sihirli",
+          "s": 6380,
+          "e": 6946
+        },
+        {
+          "w": "kelime…",
+          "s": 6947,
+          "e": 7499
+        }
+      ]
+    }
+  ]
+}

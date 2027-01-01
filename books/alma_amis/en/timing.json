@@ -1,0 +1,864 @@
+{
+  "bookId": "gs_alma_amis",
+  "language": "en",
+  "title": "Alma and Tomi",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "alma_amis/en/audio/p01.mp3",
+      "durationMs": 9770,
+      "matchRatio": 1.0,
+      "text": "In the playground, Tomi sits alone. Short smooth black hair, teal jumper, brown trousers. He is not laughing.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "the",
+          "s": 332,
+          "e": 419
+        },
+        {
+          "w": "playground,",
+          "s": 434,
+          "e": 1160
+        },
+        {
+          "w": "Tomi",
+          "s": 1626,
+          "e": 2091
+        },
+        {
+          "w": "sits",
+          "s": 2105,
+          "e": 2424
+        },
+        {
+          "w": "alone.",
+          "s": 2440,
+          "e": 3065
+        },
+        {
+          "w": "Short",
+          "s": 3494,
+          "e": 3900
+        },
+        {
+          "w": "smooth",
+          "s": 3916,
+          "e": 4381
+        },
+        {
+          "w": "black",
+          "s": 4395,
+          "e": 4714
+        },
+        {
+          "w": "hair,",
+          "s": 4730,
+          "e": 5136
+        },
+        {
+          "w": "teal",
+          "s": 5398,
+          "e": 5674
+        },
+        {
+          "w": "jumper,",
+          "s": 5689,
+          "e": 6241
+        },
+        {
+          "w": "brown",
+          "s": 6387,
+          "e": 6692
+        },
+        {
+          "w": "trousers.",
+          "s": 6706,
+          "e": 7505
+        },
+        {
+          "w": "He",
+          "s": 7927,
+          "e": 8159
+        },
+        {
+          "w": "is",
+          "s": 8175,
+          "e": 8334
+        },
+        {
+          "w": "not",
+          "s": 8349,
+          "e": 8625
+        },
+        {
+          "w": "laughing.",
+          "s": 8640,
+          "e": 9294
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "alma_amis/en/audio/p02.mp3",
+      "durationMs": 10031,
+      "matchRatio": 1.0,
+      "text": "Alma sits beside him, not too close. “Do you want to talk?” Tomi shrugs. Alma waits. She does not move away.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Alma",
+          "s": 100,
+          "e": 565
+        },
+        {
+          "w": "sits",
+          "s": 579,
+          "e": 927
+        },
+        {
+          "w": "beside",
+          "s": 943,
+          "e": 1451
+        },
+        {
+          "w": "him,",
+          "s": 1466,
+          "e": 1814
+        },
+        {
+          "w": "not",
+          "s": 2163,
+          "e": 2453
+        },
+        {
+          "w": "too",
+          "s": 2469,
+          "e": 2672
+        },
+        {
+          "w": "close.",
+          "s": 2687,
+          "e": 3341
+        },
+        {
+          "w": "“Do",
+          "s": 3770,
+          "e": 3915
+        },
+        {
+          "w": "you",
+          "s": 3930,
+          "e": 4002
+        },
+        {
+          "w": "want",
+          "s": 4018,
+          "e": 4134
+        },
+        {
+          "w": "to",
+          "s": 4148,
+          "e": 4208
+        },
+        {
+          "w": "talk?”",
+          "s": 4221,
+          "e": 4613
+        },
+        {
+          "w": "Tomi",
+          "s": 5035,
+          "e": 5485
+        },
+        {
+          "w": "shrugs.",
+          "s": 5500,
+          "e": 6241
+        },
+        {
+          "w": "Alma",
+          "s": 6663,
+          "e": 7099
+        },
+        {
+          "w": "waits.",
+          "s": 7113,
+          "e": 7723
+        },
+        {
+          "w": "She",
+          "s": 8145,
+          "e": 8435
+        },
+        {
+          "w": "does",
+          "s": 8451,
+          "e": 8625
+        },
+        {
+          "w": "not",
+          "s": 8640,
+          "e": 8858
+        },
+        {
+          "w": "move",
+          "s": 8872,
+          "e": 9046
+        },
+        {
+          "w": "away.",
+          "s": 9061,
+          "e": 9555
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "alma_amis/en/audio/p03.mp3",
+      "durationMs": 7784,
+      "matchRatio": 1.0,
+      "text": "Tomi says: “I lost my lucky pebble.” Alma does not laugh. A pebble can be important.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Tomi",
+          "s": 100,
+          "e": 579
+        },
+        {
+          "w": "says:",
+          "s": 594,
+          "e": 1102
+        },
+        {
+          "w": "“I",
+          "s": 1495,
+          "e": 1567
+        },
+        {
+          "w": "lost",
+          "s": 1582,
+          "e": 2090
+        },
+        {
+          "w": "my",
+          "s": 2105,
+          "e": 2264
+        },
+        {
+          "w": "lucky",
+          "s": 2280,
+          "e": 2657
+        },
+        {
+          "w": "pebble.”",
+          "s": 2672,
+          "e": 3209
+        },
+        {
+          "w": "Alma",
+          "s": 3640,
+          "e": 4134
+        },
+        {
+          "w": "does",
+          "s": 4148,
+          "e": 4366
+        },
+        {
+          "w": "not",
+          "s": 4381,
+          "e": 4628
+        },
+        {
+          "w": "laugh.",
+          "s": 4643,
+          "e": 5137
+        },
+        {
+          "w": "A",
+          "s": 5558,
+          "e": 5746
+        },
+        {
+          "w": "pebble",
+          "s": 5762,
+          "e": 6241
+        },
+        {
+          "w": "can",
+          "s": 6256,
+          "e": 6430
+        },
+        {
+          "w": "be",
+          "s": 6445,
+          "e": 6546
+        },
+        {
+          "w": "important.",
+          "s": 6561,
+          "e": 7316
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "alma_amis/en/audio/p04.mp3",
+      "durationMs": 8908,
+      "matchRatio": 1.0,
+      "text": "They search together, near the sandpit. Alma looks left. Tomi looks right. Two children, not a crowd.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "They",
+          "s": 100,
+          "e": 361
+        },
+        {
+          "w": "search",
+          "s": 376,
+          "e": 768
+        },
+        {
+          "w": "together,",
+          "s": 783,
+          "e": 1335
+        },
+        {
+          "w": "near",
+          "s": 1538,
+          "e": 1770
+        },
+        {
+          "w": "the",
+          "s": 1786,
+          "e": 1916
+        },
+        {
+          "w": "sandpit.",
+          "s": 1931,
+          "e": 2657
+        },
+        {
+          "w": "Alma",
+          "s": 3087,
+          "e": 3552
+        },
+        {
+          "w": "looks",
+          "s": 3567,
+          "e": 3843
+        },
+        {
+          "w": "left.",
+          "s": 3858,
+          "e": 4453
+        },
+        {
+          "w": "Tomi",
+          "s": 4875,
+          "e": 5325
+        },
+        {
+          "w": "looks",
+          "s": 5340,
+          "e": 5616
+        },
+        {
+          "w": "right.",
+          "s": 5631,
+          "e": 5994
+        },
+        {
+          "w": "Two",
+          "s": 6416,
+          "e": 6706
+        },
+        {
+          "w": "children,",
+          "s": 6721,
+          "e": 7316
+        },
+        {
+          "w": "not",
+          "s": 7535,
+          "e": 7753
+        },
+        {
+          "w": "a",
+          "s": 7768,
+          "e": 7828
+        },
+        {
+          "w": "crowd.",
+          "s": 7840,
+          "e": 8421
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "alma_amis/en/audio/p05.mp3",
+      "durationMs": 9744,
+      "matchRatio": 1.0,
+      "text": "The grey pebble is under a leaf. Tomi holds it tight. “Thank you.” His face is the same, but the smile comes back.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 288
+        },
+        {
+          "w": "grey",
+          "s": 303,
+          "e": 550
+        },
+        {
+          "w": "pebble",
+          "s": 565,
+          "e": 1015
+        },
+        {
+          "w": "is",
+          "s": 1030,
+          "e": 1233
+        },
+        {
+          "w": "under",
+          "s": 1248,
+          "e": 1509
+        },
+        {
+          "w": "a",
+          "s": 1524,
+          "e": 1584
+        },
+        {
+          "w": "leaf.",
+          "s": 1597,
+          "e": 2134
+        },
+        {
+          "w": "Tomi",
+          "s": 2564,
+          "e": 3000
+        },
+        {
+          "w": "holds",
+          "s": 3015,
+          "e": 3320
+        },
+        {
+          "w": "it",
+          "s": 3334,
+          "e": 3464
+        },
+        {
+          "w": "tight.",
+          "s": 3480,
+          "e": 3930
+        },
+        {
+          "w": "“Thank",
+          "s": 4352,
+          "e": 4671
+        },
+        {
+          "w": "you.”",
+          "s": 4686,
+          "e": 5107
+        },
+        {
+          "w": "His",
+          "s": 5529,
+          "e": 5892
+        },
+        {
+          "w": "face",
+          "s": 5907,
+          "e": 6299
+        },
+        {
+          "w": "is",
+          "s": 6314,
+          "e": 6430
+        },
+        {
+          "w": "the",
+          "s": 6445,
+          "e": 6561
+        },
+        {
+          "w": "same,",
+          "s": 6576,
+          "e": 7099
+        },
+        {
+          "w": "but",
+          "s": 7448,
+          "e": 7680
+        },
+        {
+          "w": "the",
+          "s": 7695,
+          "e": 7796
+        },
+        {
+          "w": "smile",
+          "s": 7811,
+          "e": 8377
+        },
+        {
+          "w": "comes",
+          "s": 8393,
+          "e": 8741
+        },
+        {
+          "w": "back.",
+          "s": 8756,
+          "e": 9250
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "alma_amis/en/audio/p06.mp3",
+      "durationMs": 13584,
+      "matchRatio": 1.0,
+      "text": "They each draw the pebble on their own sheet. Alma keeps her braids. Tomi keeps his jumper. The drawings look alike; the children do not: that is normal — they are two friends.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "They",
+          "s": 100,
+          "e": 390
+        },
+        {
+          "w": "each",
+          "s": 405,
+          "e": 710
+        },
+        {
+          "w": "draw",
+          "s": 725,
+          "e": 957
+        },
+        {
+          "w": "the",
+          "s": 972,
+          "e": 1088
+        },
+        {
+          "w": "pebble",
+          "s": 1102,
+          "e": 1465
+        },
+        {
+          "w": "on",
+          "s": 1480,
+          "e": 1596
+        },
+        {
+          "w": "their",
+          "s": 1611,
+          "e": 1799
+        },
+        {
+          "w": "own",
+          "s": 1815,
+          "e": 2003
+        },
+        {
+          "w": "sheet.",
+          "s": 2018,
+          "e": 2526
+        },
+        {
+          "w": "Alma",
+          "s": 2956,
+          "e": 3479
+        },
+        {
+          "w": "keeps",
+          "s": 3494,
+          "e": 3799
+        },
+        {
+          "w": "her",
+          "s": 3814,
+          "e": 3959
+        },
+        {
+          "w": "braids.",
+          "s": 3974,
+          "e": 4628
+        },
+        {
+          "w": "Tomi",
+          "s": 5050,
+          "e": 5616
+        },
+        {
+          "w": "keeps",
+          "s": 5631,
+          "e": 5907
+        },
+        {
+          "w": "his",
+          "s": 5922,
+          "e": 6110
+        },
+        {
+          "w": "jumper.",
+          "s": 6125,
+          "e": 6750
+        },
+        {
+          "w": "The",
+          "s": 7172,
+          "e": 7375
+        },
+        {
+          "w": "drawings",
+          "s": 7390,
+          "e": 7927
+        },
+        {
+          "w": "look",
+          "s": 7942,
+          "e": 8087
+        },
+        {
+          "w": "alike;",
+          "s": 8102,
+          "e": 8625
+        },
+        {
+          "w": "the",
+          "s": 8872,
+          "e": 8973
+        },
+        {
+          "w": "children",
+          "s": 8988,
+          "e": 9496
+        },
+        {
+          "w": "do",
+          "s": 9512,
+          "e": 9642
+        },
+        {
+          "w": "not:",
+          "s": 9657,
+          "e": 10093
+        },
+        {
+          "w": "that",
+          "s": 10384,
+          "e": 10616
+        },
+        {
+          "w": "is",
+          "s": 10631,
+          "e": 10790
+        },
+        {
+          "w": "normal",
+          "s": 10805,
+          "e": 11400
+        },
+        {
+          "w": "—",
+          "s": 11400,
+          "e": 11721
+        },
+        {
+          "w": "they",
+          "s": 11721,
+          "e": 11880
+        },
+        {
+          "w": "are",
+          "s": 11895,
+          "e": 12069
+        },
+        {
+          "w": "two",
+          "s": 12084,
+          "e": 12374
+        },
+        {
+          "w": "friends.",
+          "s": 12390,
+          "e": 13102
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "alma_amis/en/audio/p07.mp3",
+      "durationMs": 9691,
+      "matchRatio": 1.0,
+      "text": "Before leaving, Alma says: “Tomorrow, if you are sad, I will come back.” Tomi nods. The promise is simple.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Before",
+          "s": 100,
+          "e": 550
+        },
+        {
+          "w": "leaving,",
+          "s": 565,
+          "e": 1117
+        },
+        {
+          "w": "Alma",
+          "s": 1190,
+          "e": 1538
+        },
+        {
+          "w": "says:",
+          "s": 1553,
+          "e": 2061
+        },
+        {
+          "w": "“Tomorrow,",
+          "s": 2396,
+          "e": 3122
+        },
+        {
+          "w": "if",
+          "s": 3152,
+          "e": 3355
+        },
+        {
+          "w": "you",
+          "s": 3370,
+          "e": 3515
+        },
+        {
+          "w": "are",
+          "s": 3530,
+          "e": 3660
+        },
+        {
+          "w": "sad,",
+          "s": 3675,
+          "e": 4241
+        },
+        {
+          "w": "I",
+          "s": 4649,
+          "e": 4721
+        },
+        {
+          "w": "will",
+          "s": 4736,
+          "e": 4881
+        },
+        {
+          "w": "come",
+          "s": 4896,
+          "e": 5114
+        },
+        {
+          "w": "back.”",
+          "s": 5129,
+          "e": 5608
+        },
+        {
+          "w": "Tomi",
+          "s": 6038,
+          "e": 6430
+        },
+        {
+          "w": "nods.",
+          "s": 6445,
+          "e": 7113
+        },
+        {
+          "w": "The",
+          "s": 7535,
+          "e": 7723
+        },
+        {
+          "w": "promise",
+          "s": 7738,
+          "e": 8406
+        },
+        {
+          "w": "is",
+          "s": 8422,
+          "e": 8581
+        },
+        {
+          "w": "simple.",
+          "s": 8596,
+          "e": 9221
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "alma_amis/en/audio/p08.mp3",
+      "durationMs": 4153,
+      "matchRatio": 1.0,
+      "text": "A friend is someone who stays. Magic word…",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "A",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "friend",
+          "s": 332,
+          "e": 797
+        },
+        {
+          "w": "is",
+          "s": 812,
+          "e": 928
+        },
+        {
+          "w": "someone",
+          "s": 943,
+          "e": 1335
+        },
+        {
+          "w": "who",
+          "s": 1350,
+          "e": 1495
+        },
+        {
+          "w": "stays.",
+          "s": 1509,
+          "e": 2119
+        },
+        {
+          "w": "Magic",
+          "s": 2550,
+          "e": 3160
+        },
+        {
+          "w": "word…",
+          "s": 3175,
+          "e": 3654
+        }
+      ]
+    }
+  ]
+}

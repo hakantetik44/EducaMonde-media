@@ -1,0 +1,2310 @@
+{
+  "bookId": "gs_arthur_knight",
+  "language": "fr",
+  "title": "Arthur le Chevalier",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "arthur_knight/audio/p01.mp3",
+      "durationMs": 13192,
+      "matchRatio": 0.974,
+      "precision": 1.0,
+      "missing": [
+        "ecrie"
+      ],
+      "extra": [],
+      "transcript": "Il était une fois un petit garçon nommé Arthur. Il rêvait de devenir un grand chevalier. Dans le garage, il trouve une boîte en carton géante. « Voici mon trésor ! » s'écrit-il. « Ses yeux brillent comme des étoiles ! »",
+      "words": [
+        {
+          "w": "Il",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "était",
+          "s": 140,
+          "e": 320
+        },
+        {
+          "w": "une",
+          "s": 320,
+          "e": 480
+        },
+        {
+          "w": "fois",
+          "s": 480,
+          "e": 680
+        },
+        {
+          "w": "un",
+          "s": 680,
+          "e": 920
+        },
+        {
+          "w": "petit",
+          "s": 920,
+          "e": 1120
+        },
+        {
+          "w": "garçon",
+          "s": 1120,
+          "e": 1460
+        },
+        {
+          "w": "nommé",
+          "s": 1460,
+          "e": 1760
+        },
+        {
+          "w": "Arthur.",
+          "s": 1760,
+          "e": 2080
+        },
+        {
+          "w": "Il",
+          "s": 2380,
+          "e": 2780
+        },
+        {
+          "w": "rêvait",
+          "s": 2780,
+          "e": 3060
+        },
+        {
+          "w": "de",
+          "s": 3060,
+          "e": 3180
+        },
+        {
+          "w": "devenir",
+          "s": 3180,
+          "e": 3500
+        },
+        {
+          "w": "un",
+          "s": 3500,
+          "e": 3720
+        },
+        {
+          "w": "grand",
+          "s": 3720,
+          "e": 3900
+        },
+        {
+          "w": "chevalier.",
+          "s": 3900,
+          "e": 4380
+        },
+        {
+          "w": "Dans",
+          "s": 4600,
+          "e": 4860
+        },
+        {
+          "w": "le",
+          "s": 4860,
+          "e": 5020
+        },
+        {
+          "w": "garage,",
+          "s": 5020,
+          "e": 5560
+        },
+        {
+          "w": "il",
+          "s": 5740,
+          "e": 6080
+        },
+        {
+          "w": "trouve",
+          "s": 6080,
+          "e": 6340
+        },
+        {
+          "w": "une",
+          "s": 6340,
+          "e": 6540
+        },
+        {
+          "w": "boîte",
+          "s": 6540,
+          "e": 7040
+        },
+        {
+          "w": "en",
+          "s": 7040,
+          "e": 7260
+        },
+        {
+          "w": "carton",
+          "s": 7260,
+          "e": 7740
+        },
+        {
+          "w": "géante.",
+          "s": 7740,
+          "e": 8220
+        },
+        {
+          "w": "«",
+          "s": 8220,
+          "e": 8700
+        },
+        {
+          "w": "Voici",
+          "s": 8700,
+          "e": 9060
+        },
+        {
+          "w": "mon",
+          "s": 9060,
+          "e": 9280
+        },
+        {
+          "w": "trésor",
+          "s": 9280,
+          "e": 9880
+        },
+        {
+          "w": "!",
+          "s": 9880,
+          "e": 9940
+        },
+        {
+          "w": "»",
+          "s": 9940,
+          "e": 10000
+        },
+        {
+          "w": "s'écrie-t-il.",
+          "s": 9980,
+          "e": 10640
+        },
+        {
+          "w": "Ses",
+          "s": 11120,
+          "e": 11320
+        },
+        {
+          "w": "yeux",
+          "s": 11320,
+          "e": 11560
+        },
+        {
+          "w": "brillent",
+          "s": 11560,
+          "e": 12000
+        },
+        {
+          "w": "comme",
+          "s": 12000,
+          "e": 12160
+        },
+        {
+          "w": "des",
+          "s": 12160,
+          "e": 12360
+        },
+        {
+          "w": "étoiles.",
+          "s": 12360,
+          "e": 12900
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "arthur_knight/audio/p02.mp3",
+      "durationMs": 12617,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Avec beaucoup d'imagination, Arthur fabrique un plastron solide. Il utilise un couvercle de casserole comme bouclier. Un tuyau devient son épée magique. Le voici prêt pour sa première grande aventure.",
+      "words": [
+        {
+          "w": "Avec",
+          "s": 0,
+          "e": 220
+        },
+        {
+          "w": "beaucoup",
+          "s": 220,
+          "e": 520
+        },
+        {
+          "w": "d'imagination,",
+          "s": 520,
+          "e": 1220
+        },
+        {
+          "w": "Arthur",
+          "s": 1560,
+          "e": 1860
+        },
+        {
+          "w": "fabrique",
+          "s": 1860,
+          "e": 2300
+        },
+        {
+          "w": "un",
+          "s": 2300,
+          "e": 2580
+        },
+        {
+          "w": "plastron",
+          "s": 2580,
+          "e": 2960
+        },
+        {
+          "w": "solide.",
+          "s": 2960,
+          "e": 3480
+        },
+        {
+          "w": "Il",
+          "s": 3660,
+          "e": 4020
+        },
+        {
+          "w": "utilise",
+          "s": 4020,
+          "e": 4420
+        },
+        {
+          "w": "un",
+          "s": 4420,
+          "e": 4620
+        },
+        {
+          "w": "couvercle",
+          "s": 4620,
+          "e": 5060
+        },
+        {
+          "w": "de",
+          "s": 5060,
+          "e": 5220
+        },
+        {
+          "w": "casserole",
+          "s": 5220,
+          "e": 5660
+        },
+        {
+          "w": "comme",
+          "s": 5660,
+          "e": 5860
+        },
+        {
+          "w": "bouclier.",
+          "s": 5860,
+          "e": 6300
+        },
+        {
+          "w": "Un",
+          "s": 6540,
+          "e": 6980
+        },
+        {
+          "w": "tuyau",
+          "s": 6980,
+          "e": 7420
+        },
+        {
+          "w": "devient",
+          "s": 7420,
+          "e": 7840
+        },
+        {
+          "w": "son",
+          "s": 7840,
+          "e": 8040
+        },
+        {
+          "w": "épée",
+          "s": 8040,
+          "e": 8340
+        },
+        {
+          "w": "magique.",
+          "s": 8340,
+          "e": 8780
+        },
+        {
+          "w": "Le",
+          "s": 9750,
+          "e": 10080
+        },
+        {
+          "w": "voici",
+          "s": 10080,
+          "e": 10400
+        },
+        {
+          "w": "prêt",
+          "s": 10400,
+          "e": 10660
+        },
+        {
+          "w": "pour",
+          "s": 10660,
+          "e": 10980
+        },
+        {
+          "w": "sa",
+          "s": 10980,
+          "e": 11140
+        },
+        {
+          "w": "première",
+          "s": 11140,
+          "e": 11500
+        },
+        {
+          "w": "grande",
+          "s": 11500,
+          "e": 11820
+        },
+        {
+          "w": "aventure",
+          "s": 11820,
+          "e": 12400
+        },
+        {
+          "w": "!",
+          "s": 12400,
+          "e": 12617
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "arthur_knight/audio/p03.mp3",
+      "durationMs": 13035,
+      "matchRatio": 0.935,
+      "precision": 0.935,
+      "missing": [
+        "arthur",
+        "marche"
+      ],
+      "extra": [
+        "arthes",
+        "marchait"
+      ],
+      "transcript": "Sa mission commence dans le jardin, transformé en un royaume immense. Arthes marchait fièrement entre les rosiers géants. Soudain, un sifflement mystérieux retentit derrière un buisson. « Halte là ! » Ordonne le chevalier.",
+      "words": [
+        {
+          "w": "Sa",
+          "s": 0,
+          "e": 200
+        },
+        {
+          "w": "mission",
+          "s": 200,
+          "e": 560
+        },
+        {
+          "w": "commence",
+          "s": 560,
+          "e": 960
+        },
+        {
+          "w": "dans",
+          "s": 960,
+          "e": 1080
+        },
+        {
+          "w": "le",
+          "s": 1080,
+          "e": 1220
+        },
+        {
+          "w": "jardin,",
+          "s": 1220,
+          "e": 1600
+        },
+        {
+          "w": "transformé",
+          "s": 1980,
+          "e": 2540
+        },
+        {
+          "w": "en",
+          "s": 2540,
+          "e": 2660
+        },
+        {
+          "w": "un",
+          "s": 2660,
+          "e": 2820
+        },
+        {
+          "w": "royaume",
+          "s": 2820,
+          "e": 3120
+        },
+        {
+          "w": "immense.",
+          "s": 3120,
+          "e": 3680
+        },
+        {
+          "w": "Arthur",
+          "s": 3680,
+          "e": 4300
+        },
+        {
+          "w": "marche",
+          "s": 4300,
+          "e": 4920
+        },
+        {
+          "w": "fièrement",
+          "s": 4920,
+          "e": 5340
+        },
+        {
+          "w": "entre",
+          "s": 5340,
+          "e": 5800
+        },
+        {
+          "w": "les",
+          "s": 5800,
+          "e": 5960
+        },
+        {
+          "w": "rosiers",
+          "s": 5960,
+          "e": 6320
+        },
+        {
+          "w": "géants.",
+          "s": 6320,
+          "e": 6620
+        },
+        {
+          "w": "Soudain,",
+          "s": 6900,
+          "e": 7320
+        },
+        {
+          "w": "un",
+          "s": 7420,
+          "e": 7560
+        },
+        {
+          "w": "sifflement",
+          "s": 7560,
+          "e": 7980
+        },
+        {
+          "w": "mystérieux",
+          "s": 7980,
+          "e": 8560
+        },
+        {
+          "w": "retentit",
+          "s": 8560,
+          "e": 9040
+        },
+        {
+          "w": "derrière",
+          "s": 9040,
+          "e": 9280
+        },
+        {
+          "w": "un",
+          "s": 9280,
+          "e": 9500
+        },
+        {
+          "w": "buisson.",
+          "s": 9500,
+          "e": 9820
+        },
+        {
+          "w": "«",
+          "s": 9820,
+          "e": 10480
+        },
+        {
+          "w": "Halte-là",
+          "s": 10480,
+          "e": 10860
+        },
+        {
+          "w": "!",
+          "s": 10860,
+          "e": 11150
+        },
+        {
+          "w": "»",
+          "s": 11150,
+          "e": 11440
+        },
+        {
+          "w": "ordonne",
+          "s": 11440,
+          "e": 11920
+        },
+        {
+          "w": "le",
+          "s": 11920,
+          "e": 12100
+        },
+        {
+          "w": "chevalier.",
+          "s": 12100,
+          "e": 12680
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "arthur_knight/audio/p04.mp3",
+      "durationMs": 15438,
+      "matchRatio": 0.971,
+      "precision": 0.971,
+      "missing": [
+        "crains"
+      ],
+      "extra": [
+        "craint"
+      ],
+      "transcript": "Derrière les fleurs, Arthur découvre un dragon minuscule. Enfin, c'est un petit lézard vert qui a très soif, ne craint rien, noble créature. Dit Arthur avec un grand sourire protecteur. Sa mission est claire.",
+      "words": [
+        {
+          "w": "Derrière",
+          "s": 0,
+          "e": 560
+        },
+        {
+          "w": "les",
+          "s": 560,
+          "e": 780
+        },
+        {
+          "w": "fleurs,",
+          "s": 780,
+          "e": 1360
+        },
+        {
+          "w": "Arthur",
+          "s": 1500,
+          "e": 1940
+        },
+        {
+          "w": "découvre",
+          "s": 1940,
+          "e": 2680
+        },
+        {
+          "w": "un",
+          "s": 2680,
+          "e": 2800
+        },
+        {
+          "w": "dragon",
+          "s": 2800,
+          "e": 3200
+        },
+        {
+          "w": "minuscule…",
+          "s": 3200,
+          "e": 4020
+        },
+        {
+          "w": "enfin,",
+          "s": 4240,
+          "e": 4780
+        },
+        {
+          "w": "c'est",
+          "s": 5160,
+          "e": 5380
+        },
+        {
+          "w": "un",
+          "s": 5380,
+          "e": 5500
+        },
+        {
+          "w": "petit",
+          "s": 5500,
+          "e": 5680
+        },
+        {
+          "w": "lézard",
+          "s": 5680,
+          "e": 6080
+        },
+        {
+          "w": "vert",
+          "s": 6080,
+          "e": 6240
+        },
+        {
+          "w": "qui",
+          "s": 6240,
+          "e": 6460
+        },
+        {
+          "w": "a",
+          "s": 6460,
+          "e": 6580
+        },
+        {
+          "w": "très",
+          "s": 6580,
+          "e": 6820
+        },
+        {
+          "w": "soif.",
+          "s": 6820,
+          "e": 7300
+        },
+        {
+          "w": "«",
+          "s": 7300,
+          "e": 7520
+        },
+        {
+          "w": "Ne",
+          "s": 7520,
+          "e": 7900
+        },
+        {
+          "w": "crains",
+          "s": 7900,
+          "e": 8180
+        },
+        {
+          "w": "rien,",
+          "s": 8180,
+          "e": 8440
+        },
+        {
+          "w": "noble",
+          "s": 8720,
+          "e": 9000
+        },
+        {
+          "w": "créature",
+          "s": 9000,
+          "e": 9580
+        },
+        {
+          "w": "!",
+          "s": 9580,
+          "e": 9770
+        },
+        {
+          "w": "»",
+          "s": 9770,
+          "e": 9960
+        },
+        {
+          "w": "dit",
+          "s": 9960,
+          "e": 10280
+        },
+        {
+          "w": "Arthur",
+          "s": 10280,
+          "e": 10760
+        },
+        {
+          "w": "avec",
+          "s": 10760,
+          "e": 11420
+        },
+        {
+          "w": "un",
+          "s": 11420,
+          "e": 11640
+        },
+        {
+          "w": "grand",
+          "s": 11640,
+          "e": 11940
+        },
+        {
+          "w": "sourire",
+          "s": 11940,
+          "e": 12420
+        },
+        {
+          "w": "protecteur.",
+          "s": 12420,
+          "e": 13200
+        },
+        {
+          "w": "Sa",
+          "s": 13480,
+          "e": 13940
+        },
+        {
+          "w": "mission",
+          "s": 13940,
+          "e": 14400
+        },
+        {
+          "w": "est",
+          "s": 14400,
+          "e": 14760
+        },
+        {
+          "w": "claire.",
+          "s": 14760,
+          "e": 15180
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "arthur_knight/audio/p05.mp3",
+      "durationMs": 13845,
+      "matchRatio": 0.973,
+      "precision": 0.973,
+      "missing": [
+        "chercher"
+      ],
+      "extra": [
+        "cherchait"
+      ],
+      "transcript": "Arthur Court cherchait de l'eau fraîche près du potager. L'eau brille comme des diamants sous le soleil. Il remplit une petite coupe pour le dragon assoiffé. Traverser le jardin est périlleux, mais il est courageux.",
+      "words": [
+        {
+          "w": "Arthur",
+          "s": 0,
+          "e": 420
+        },
+        {
+          "w": "court",
+          "s": 420,
+          "e": 860
+        },
+        {
+          "w": "chercher",
+          "s": 860,
+          "e": 1520
+        },
+        {
+          "w": "de",
+          "s": 1520,
+          "e": 1660
+        },
+        {
+          "w": "l'eau",
+          "s": 1660,
+          "e": 1900
+        },
+        {
+          "w": "fraîche",
+          "s": 1900,
+          "e": 2300
+        },
+        {
+          "w": "près",
+          "s": 2300,
+          "e": 2760
+        },
+        {
+          "w": "du",
+          "s": 2760,
+          "e": 2940
+        },
+        {
+          "w": "potager.",
+          "s": 2940,
+          "e": 3440
+        },
+        {
+          "w": "L'eau",
+          "s": 3740,
+          "e": 4160
+        },
+        {
+          "w": "brille",
+          "s": 4160,
+          "e": 4400
+        },
+        {
+          "w": "comme",
+          "s": 4400,
+          "e": 4640
+        },
+        {
+          "w": "des",
+          "s": 4640,
+          "e": 4780
+        },
+        {
+          "w": "diamants",
+          "s": 4780,
+          "e": 5200
+        },
+        {
+          "w": "sous",
+          "s": 5200,
+          "e": 5340
+        },
+        {
+          "w": "le",
+          "s": 5340,
+          "e": 5480
+        },
+        {
+          "w": "soleil.",
+          "s": 5480,
+          "e": 5940
+        },
+        {
+          "w": "Il",
+          "s": 6120,
+          "e": 6560
+        },
+        {
+          "w": "remplit",
+          "s": 6560,
+          "e": 7220
+        },
+        {
+          "w": "une",
+          "s": 7220,
+          "e": 7560
+        },
+        {
+          "w": "petite",
+          "s": 7560,
+          "e": 8120
+        },
+        {
+          "w": "coupe",
+          "s": 8120,
+          "e": 8580
+        },
+        {
+          "w": "pour",
+          "s": 8580,
+          "e": 8900
+        },
+        {
+          "w": "le",
+          "s": 8900,
+          "e": 9040
+        },
+        {
+          "w": "dragon",
+          "s": 9040,
+          "e": 9480
+        },
+        {
+          "w": "assoiffé.",
+          "s": 9480,
+          "e": 10220
+        },
+        {
+          "w": "Traverser",
+          "s": 10580,
+          "e": 11120
+        },
+        {
+          "w": "le",
+          "s": 11120,
+          "e": 11240
+        },
+        {
+          "w": "jardin",
+          "s": 11240,
+          "e": 11660
+        },
+        {
+          "w": "est",
+          "s": 11660,
+          "e": 11860
+        },
+        {
+          "w": "périlleux,",
+          "s": 11860,
+          "e": 12400
+        },
+        {
+          "w": "mais",
+          "s": 12480,
+          "e": 12920
+        },
+        {
+          "w": "il",
+          "s": 12920,
+          "e": 13080
+        },
+        {
+          "w": "est",
+          "s": 13080,
+          "e": 13180
+        },
+        {
+          "w": "courageux.",
+          "s": 13180,
+          "e": 13680
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "arthur_knight/audio/p06.mp3",
+      "durationMs": 11990,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le lézard boit longuement. Il semble remercier Arthur d'un clin d'œil avant de filer sous une feuille. Mission réussieORTERSIE. Mais une autre épreuve attend notre héros en carton dans la cour de récréation.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "lézard",
+          "s": 180,
+          "e": 700
+        },
+        {
+          "w": "boit",
+          "s": 700,
+          "e": 940
+        },
+        {
+          "w": "longuement.",
+          "s": 940,
+          "e": 1440
+        },
+        {
+          "w": "Il",
+          "s": 1880,
+          "e": 2360
+        },
+        {
+          "w": "semble",
+          "s": 2360,
+          "e": 2780
+        },
+        {
+          "w": "remercier",
+          "s": 2780,
+          "e": 3340
+        },
+        {
+          "w": "Arthur",
+          "s": 3340,
+          "e": 3740
+        },
+        {
+          "w": "d'un",
+          "s": 3740,
+          "e": 4000
+        },
+        {
+          "w": "clin",
+          "s": 4000,
+          "e": 4200
+        },
+        {
+          "w": "d'œil",
+          "s": 4200,
+          "e": 4540
+        },
+        {
+          "w": "avant",
+          "s": 4540,
+          "e": 5140
+        },
+        {
+          "w": "de",
+          "s": 5140,
+          "e": 5380
+        },
+        {
+          "w": "filer",
+          "s": 5380,
+          "e": 5660
+        },
+        {
+          "w": "sous",
+          "s": 5660,
+          "e": 5800
+        },
+        {
+          "w": "une",
+          "s": 5800,
+          "e": 6040
+        },
+        {
+          "w": "feuille.",
+          "s": 6040,
+          "e": 6440
+        },
+        {
+          "w": "Mission",
+          "s": 6780,
+          "e": 7200
+        },
+        {
+          "w": "réussie",
+          "s": 7200,
+          "e": 8100
+        },
+        {
+          "w": "!",
+          "s": 8100,
+          "e": 8160
+        },
+        {
+          "w": "Mais",
+          "s": 8100,
+          "e": 8340
+        },
+        {
+          "w": "une",
+          "s": 8340,
+          "e": 8540
+        },
+        {
+          "w": "autre",
+          "s": 8540,
+          "e": 8700
+        },
+        {
+          "w": "épreuve",
+          "s": 8700,
+          "e": 9160
+        },
+        {
+          "w": "attend",
+          "s": 9160,
+          "e": 9440
+        },
+        {
+          "w": "notre",
+          "s": 9440,
+          "e": 9760
+        },
+        {
+          "w": "héros",
+          "s": 9760,
+          "e": 10140
+        },
+        {
+          "w": "en",
+          "s": 10140,
+          "e": 10300
+        },
+        {
+          "w": "carton",
+          "s": 10300,
+          "e": 10640
+        },
+        {
+          "w": "dans",
+          "s": 10640,
+          "e": 10760
+        },
+        {
+          "w": "la",
+          "s": 10760,
+          "e": 10920
+        },
+        {
+          "w": "cour",
+          "s": 10920,
+          "e": 11120
+        },
+        {
+          "w": "de",
+          "s": 11120,
+          "e": 11260
+        },
+        {
+          "w": "récréation.",
+          "s": 11260,
+          "e": 11800
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "arthur_knight/audio/p07.mp3",
+      "durationMs": 12460,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Il doit maintenant délivrer la princesse Chaton, sa sœur Zoé, enfermée tout en haut de la tour du toboggan. Le vent souffle fort dans son armure, mais Arthur ne recule jamais devant le danger.",
+      "words": [
+        {
+          "w": "Il",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "doit",
+          "s": 140,
+          "e": 360
+        },
+        {
+          "w": "maintenant",
+          "s": 360,
+          "e": 880
+        },
+        {
+          "w": "délivrer",
+          "s": 880,
+          "e": 1840
+        },
+        {
+          "w": "la",
+          "s": 1840,
+          "e": 2000
+        },
+        {
+          "w": "Princesse",
+          "s": 2000,
+          "e": 2620
+        },
+        {
+          "w": "Chaton,",
+          "s": 2620,
+          "e": 3020
+        },
+        {
+          "w": "sa",
+          "s": 3240,
+          "e": 3600
+        },
+        {
+          "w": "sœur",
+          "s": 3600,
+          "e": 3940
+        },
+        {
+          "w": "Zoé,",
+          "s": 3940,
+          "e": 4360
+        },
+        {
+          "w": "enfermée",
+          "s": 4520,
+          "e": 5260
+        },
+        {
+          "w": "tout",
+          "s": 5260,
+          "e": 5480
+        },
+        {
+          "w": "en",
+          "s": 5480,
+          "e": 5700
+        },
+        {
+          "w": "haut",
+          "s": 5700,
+          "e": 5960
+        },
+        {
+          "w": "de",
+          "s": 5960,
+          "e": 6120
+        },
+        {
+          "w": "la",
+          "s": 6120,
+          "e": 6280
+        },
+        {
+          "w": "«",
+          "s": 6280,
+          "e": 6340
+        },
+        {
+          "w": "Tour",
+          "s": 6280,
+          "e": 6520
+        },
+        {
+          "w": "du",
+          "s": 6520,
+          "e": 6720
+        },
+        {
+          "w": "Toboggan",
+          "s": 6720,
+          "e": 7220
+        },
+        {
+          "w": "».",
+          "s": 7220,
+          "e": 7460
+        },
+        {
+          "w": "Le",
+          "s": 7460,
+          "e": 7820
+        },
+        {
+          "w": "vent",
+          "s": 7820,
+          "e": 8040
+        },
+        {
+          "w": "souffle",
+          "s": 8040,
+          "e": 8380
+        },
+        {
+          "w": "fort",
+          "s": 8380,
+          "e": 8640
+        },
+        {
+          "w": "dans",
+          "s": 8640,
+          "e": 8820
+        },
+        {
+          "w": "son",
+          "s": 8820,
+          "e": 9020
+        },
+        {
+          "w": "armure.",
+          "s": 9020,
+          "e": 9480
+        },
+        {
+          "w": "Mais",
+          "s": 9660,
+          "e": 10160
+        },
+        {
+          "w": "Arthur",
+          "s": 10160,
+          "e": 10600
+        },
+        {
+          "w": "ne",
+          "s": 10600,
+          "e": 10840
+        },
+        {
+          "w": "recule",
+          "s": 10840,
+          "e": 11160
+        },
+        {
+          "w": "jamais",
+          "s": 11160,
+          "e": 11500
+        },
+        {
+          "w": "devant",
+          "s": 11500,
+          "e": 11720
+        },
+        {
+          "w": "le",
+          "s": 11720,
+          "e": 11880
+        },
+        {
+          "w": "danger.",
+          "s": 11880,
+          "e": 12140
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "arthur_knight/audio/p08.mp3",
+      "durationMs": 15438,
+      "matchRatio": 0.971,
+      "precision": 0.943,
+      "missing": [
+        "toboggan"
+      ],
+      "extra": [
+        "avecharry",
+        "toboghetic"
+      ],
+      "transcript": "« Au secours ! » crie Zoé. Arthur grimpe les marches avecHarry. Avec agilité. Il tend sa main à la princesse. Venez, le chemin est sûr. Les deux enfants glissent ensemble sur le toboghetic magique vers la liberté.",
+      "words": [
+        {
+          "w": "«",
+          "s": 0,
+          "e": 0
+        },
+        {
+          "w": "Au",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "secours",
+          "s": 120,
+          "e": 580
+        },
+        {
+          "w": "!",
+          "s": 580,
+          "e": 860
+        },
+        {
+          "w": "»",
+          "s": 860,
+          "e": 1140
+        },
+        {
+          "w": "crie",
+          "s": 1140,
+          "e": 1380
+        },
+        {
+          "w": "Zoé.",
+          "s": 1380,
+          "e": 1580
+        },
+        {
+          "w": "Arthur",
+          "s": 2180,
+          "e": 2700
+        },
+        {
+          "w": "grimpe",
+          "s": 2700,
+          "e": 3140
+        },
+        {
+          "w": "les",
+          "s": 3140,
+          "e": 3280
+        },
+        {
+          "w": "marches",
+          "s": 3280,
+          "e": 3580
+        },
+        {
+          "w": "avec",
+          "s": 3780,
+          "e": 3840
+        },
+        {
+          "w": "agilité.",
+          "s": 3780,
+          "e": 4280
+        },
+        {
+          "w": "Il",
+          "s": 4580,
+          "e": 5000
+        },
+        {
+          "w": "tend",
+          "s": 5000,
+          "e": 5320
+        },
+        {
+          "w": "sa",
+          "s": 5320,
+          "e": 5680
+        },
+        {
+          "w": "main",
+          "s": 5680,
+          "e": 6060
+        },
+        {
+          "w": "à",
+          "s": 6060,
+          "e": 6360
+        },
+        {
+          "w": "la",
+          "s": 6360,
+          "e": 6520
+        },
+        {
+          "w": "princesse.",
+          "s": 6520,
+          "e": 6840
+        },
+        {
+          "w": "«",
+          "s": 6840,
+          "e": 7660
+        },
+        {
+          "w": "Venez,",
+          "s": 7660,
+          "e": 8400
+        },
+        {
+          "w": "le",
+          "s": 9040,
+          "e": 9160
+        },
+        {
+          "w": "chemin",
+          "s": 9160,
+          "e": 9580
+        },
+        {
+          "w": "est",
+          "s": 9580,
+          "e": 9900
+        },
+        {
+          "w": "sûr",
+          "s": 9900,
+          "e": 10500
+        },
+        {
+          "w": "!",
+          "s": 10500,
+          "e": 10630
+        },
+        {
+          "w": "»",
+          "s": 10630,
+          "e": 10760
+        },
+        {
+          "w": "Les",
+          "s": 10760,
+          "e": 11120
+        },
+        {
+          "w": "deux",
+          "s": 11120,
+          "e": 11340
+        },
+        {
+          "w": "enfants",
+          "s": 11340,
+          "e": 11740
+        },
+        {
+          "w": "glissent",
+          "s": 11740,
+          "e": 12120
+        },
+        {
+          "w": "ensemble",
+          "s": 12120,
+          "e": 12640
+        },
+        {
+          "w": "sur",
+          "s": 12640,
+          "e": 12940
+        },
+        {
+          "w": "le",
+          "s": 12940,
+          "e": 13120
+        },
+        {
+          "w": "toboggan",
+          "s": 13120,
+          "e": 13640
+        },
+        {
+          "w": "magique",
+          "s": 13640,
+          "e": 14200
+        },
+        {
+          "w": "vers",
+          "s": 14200,
+          "e": 14460
+        },
+        {
+          "w": "la",
+          "s": 14460,
+          "e": 14600
+        },
+        {
+          "w": "liberté.",
+          "s": 14600,
+          "e": 15060
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "arthur_knight/audio/p09.mp3",
+      "durationMs": 14315,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le roi et la reine, papa et maman appellent pour le banquet. Au menu, poulet croustillant et brocoli magique. Arthur retire son casque. Pour être un grand chevalier, il faut bien manger et rester vigoureux.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 200
+        },
+        {
+          "w": "roi",
+          "s": 200,
+          "e": 520
+        },
+        {
+          "w": "et",
+          "s": 520,
+          "e": 660
+        },
+        {
+          "w": "la",
+          "s": 660,
+          "e": 800
+        },
+        {
+          "w": "reine",
+          "s": 800,
+          "e": 1100
+        },
+        {
+          "w": "—",
+          "s": 1100,
+          "e": 1580
+        },
+        {
+          "w": "papa",
+          "s": 1580,
+          "e": 1980
+        },
+        {
+          "w": "et",
+          "s": 1980,
+          "e": 2200
+        },
+        {
+          "w": "maman",
+          "s": 2200,
+          "e": 2520
+        },
+        {
+          "w": "—",
+          "s": 2520,
+          "e": 2580
+        },
+        {
+          "w": "appellent",
+          "s": 2520,
+          "e": 3260
+        },
+        {
+          "w": "pour",
+          "s": 3260,
+          "e": 3520
+        },
+        {
+          "w": "le",
+          "s": 3520,
+          "e": 3640
+        },
+        {
+          "w": "banquet",
+          "s": 3640,
+          "e": 3980
+        },
+        {
+          "w": "!",
+          "s": 3980,
+          "e": 4600
+        },
+        {
+          "w": "Au",
+          "s": 4600,
+          "e": 4780
+        },
+        {
+          "w": "menu",
+          "s": 4780,
+          "e": 5060
+        },
+        {
+          "w": ":",
+          "s": 5060,
+          "e": 5660
+        },
+        {
+          "w": "poulet",
+          "s": 5660,
+          "e": 5900
+        },
+        {
+          "w": "croustillant",
+          "s": 5900,
+          "e": 6540
+        },
+        {
+          "w": "et",
+          "s": 6540,
+          "e": 6780
+        },
+        {
+          "w": "brocolis",
+          "s": 6780,
+          "e": 7240
+        },
+        {
+          "w": "magiques.",
+          "s": 7240,
+          "e": 7700
+        },
+        {
+          "w": "Arthur",
+          "s": 8160,
+          "e": 8580
+        },
+        {
+          "w": "retire",
+          "s": 8580,
+          "e": 8920
+        },
+        {
+          "w": "son",
+          "s": 8920,
+          "e": 9120
+        },
+        {
+          "w": "casque.",
+          "s": 9120,
+          "e": 9560
+        },
+        {
+          "w": "Pour",
+          "s": 9780,
+          "e": 10120
+        },
+        {
+          "w": "être",
+          "s": 10120,
+          "e": 10340
+        },
+        {
+          "w": "un",
+          "s": 10340,
+          "e": 10520
+        },
+        {
+          "w": "grand",
+          "s": 10520,
+          "e": 10720
+        },
+        {
+          "w": "chevalier,",
+          "s": 10720,
+          "e": 11260
+        },
+        {
+          "w": "il",
+          "s": 11540,
+          "e": 12020
+        },
+        {
+          "w": "faut",
+          "s": 12020,
+          "e": 12160
+        },
+        {
+          "w": "bien",
+          "s": 12160,
+          "e": 12380
+        },
+        {
+          "w": "manger",
+          "s": 12380,
+          "e": 12760
+        },
+        {
+          "w": "et",
+          "s": 12760,
+          "e": 13340
+        },
+        {
+          "w": "rester",
+          "s": 13340,
+          "e": 13660
+        },
+        {
+          "w": "vigoureux.",
+          "s": 13660,
+          "e": 14180
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "arthur_knight/audio/p10.mp3",
+      "durationMs": 12878,
+      "matchRatio": 0.917,
+      "precision": 0.943,
+      "missing": [
+        "elle",
+        "a",
+        "vecu"
+      ],
+      "extra": [
+        "wegs",
+        "aujourd"
+      ],
+      "transcript": "Après,wegs le dîner, Arthur regarde son armure avec fierté. De grandes batailles aujourd'hui. Sa maman lui lit une histoire de dragon. Arthur s'endort et commence un nouveau voyage épique dans ses rêves.",
+      "words": [
+        {
+          "w": "Après",
+          "s": 0,
+          "e": 380
+        },
+        {
+          "w": "le",
+          "s": 560,
+          "e": 620
+        },
+        {
+          "w": "dîner,",
+          "s": 620,
+          "e": 960
+        },
+        {
+          "w": "Arthur",
+          "s": 1180,
+          "e": 1460
+        },
+        {
+          "w": "regarde",
+          "s": 1460,
+          "e": 1920
+        },
+        {
+          "w": "son",
+          "s": 1920,
+          "e": 2160
+        },
+        {
+          "w": "armure",
+          "s": 2160,
+          "e": 2560
+        },
+        {
+          "w": "avec",
+          "s": 2560,
+          "e": 2780
+        },
+        {
+          "w": "fierté.",
+          "s": 2780,
+          "e": 3320
+        },
+        {
+          "w": "Elle",
+          "s": 3320,
+          "e": 3506
+        },
+        {
+          "w": "a",
+          "s": 3506,
+          "e": 3693
+        },
+        {
+          "w": "vécu",
+          "s": 3693,
+          "e": 3880
+        },
+        {
+          "w": "de",
+          "s": 3880,
+          "e": 4500
+        },
+        {
+          "w": "grandes",
+          "s": 4500,
+          "e": 4820
+        },
+        {
+          "w": "batailles",
+          "s": 4820,
+          "e": 5260
+        },
+        {
+          "w": "aujourd'hui",
+          "s": 5440,
+          "e": 5740
+        },
+        {
+          "w": "!",
+          "s": 5740,
+          "e": 6000
+        },
+        {
+          "w": "Sa",
+          "s": 6000,
+          "e": 6420
+        },
+        {
+          "w": "maman",
+          "s": 6420,
+          "e": 6800
+        },
+        {
+          "w": "lui",
+          "s": 6800,
+          "e": 7040
+        },
+        {
+          "w": "lit",
+          "s": 7040,
+          "e": 7220
+        },
+        {
+          "w": "une",
+          "s": 7220,
+          "e": 7440
+        },
+        {
+          "w": "histoire",
+          "s": 7440,
+          "e": 7780
+        },
+        {
+          "w": "de",
+          "s": 7780,
+          "e": 8000
+        },
+        {
+          "w": "dragons.",
+          "s": 8000,
+          "e": 8400
+        },
+        {
+          "w": "Arthur",
+          "s": 8880,
+          "e": 9060
+        },
+        {
+          "w": "s'endort",
+          "s": 9060,
+          "e": 9620
+        },
+        {
+          "w": "et",
+          "s": 9620,
+          "e": 10080
+        },
+        {
+          "w": "commence",
+          "s": 10080,
+          "e": 10440
+        },
+        {
+          "w": "un",
+          "s": 10440,
+          "e": 10640
+        },
+        {
+          "w": "nouveau",
+          "s": 10640,
+          "e": 10940
+        },
+        {
+          "w": "voyage",
+          "s": 10940,
+          "e": 11460
+        },
+        {
+          "w": "épique",
+          "s": 11460,
+          "e": 11920
+        },
+        {
+          "w": "dans",
+          "s": 11920,
+          "e": 12060
+        },
+        {
+          "w": "ses",
+          "s": 12060,
+          "e": 12280
+        },
+        {
+          "w": "rêves.",
+          "s": 12280,
+          "e": 12600
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "arthur_knight/audio/p11.mp3",
+      "durationMs": 11755,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Dans son sommeil, le jardin devient un monde enchanté. Son cheval de bois se transforme en un invéritable destrier blanc. Arthur galope à travers les nuages. Son bouclier brille de mille feux magiques.",
+      "words": [
+        {
+          "w": "Dans",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "son",
+          "s": 160,
+          "e": 400
+        },
+        {
+          "w": "sommeil,",
+          "s": 400,
+          "e": 840
+        },
+        {
+          "w": "le",
+          "s": 1100,
+          "e": 1180
+        },
+        {
+          "w": "jardin",
+          "s": 1180,
+          "e": 1520
+        },
+        {
+          "w": "devient",
+          "s": 1520,
+          "e": 1780
+        },
+        {
+          "w": "un",
+          "s": 1780,
+          "e": 1940
+        },
+        {
+          "w": "monde",
+          "s": 1940,
+          "e": 2100
+        },
+        {
+          "w": "enchanté.",
+          "s": 2100,
+          "e": 2560
+        },
+        {
+          "w": "Son",
+          "s": 2800,
+          "e": 3220
+        },
+        {
+          "w": "cheval",
+          "s": 3220,
+          "e": 3640
+        },
+        {
+          "w": "de",
+          "s": 3640,
+          "e": 3760
+        },
+        {
+          "w": "bois",
+          "s": 3760,
+          "e": 3980
+        },
+        {
+          "w": "se",
+          "s": 3980,
+          "e": 4180
+        },
+        {
+          "w": "transforme",
+          "s": 4180,
+          "e": 4720
+        },
+        {
+          "w": "en",
+          "s": 4720,
+          "e": 4800
+        },
+        {
+          "w": "un",
+          "s": 4800,
+          "e": 5040
+        },
+        {
+          "w": "véritable",
+          "s": 5040,
+          "e": 5700
+        },
+        {
+          "w": "destrier",
+          "s": 5700,
+          "e": 6140
+        },
+        {
+          "w": "blanc.",
+          "s": 6140,
+          "e": 6380
+        },
+        {
+          "w": "Arthur",
+          "s": 6900,
+          "e": 7400
+        },
+        {
+          "w": "galope",
+          "s": 7400,
+          "e": 7820
+        },
+        {
+          "w": "à",
+          "s": 7820,
+          "e": 8020
+        },
+        {
+          "w": "travers",
+          "s": 8020,
+          "e": 8300
+        },
+        {
+          "w": "les",
+          "s": 8300,
+          "e": 8460
+        },
+        {
+          "w": "nuages.",
+          "s": 8460,
+          "e": 8880
+        },
+        {
+          "w": "Son",
+          "s": 9280,
+          "e": 9440
+        },
+        {
+          "w": "bouclier",
+          "s": 9440,
+          "e": 9980
+        },
+        {
+          "w": "brille",
+          "s": 9980,
+          "e": 10320
+        },
+        {
+          "w": "de",
+          "s": 10320,
+          "e": 10460
+        },
+        {
+          "w": "mille",
+          "s": 10460,
+          "e": 10700
+        },
+        {
+          "w": "feux",
+          "s": 10700,
+          "e": 10840
+        },
+        {
+          "w": "magiques.",
+          "s": 10840,
+          "e": 11240
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "arthur_knight/audio/p12.mp3",
+      "durationMs": 11651,
+      "matchRatio": 0.906,
+      "precision": 1.0,
+      "missing": [
+        "pour",
+        "d",
+        "autres"
+      ],
+      "extra": [],
+      "transcript": "La nuit est calme sur le château. Arthur dort paisiblement, serrant son épée de plastique contre lui. Le vrai courage est dans son cœur. À demain, aventure, noble chevalier.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "nuit",
+          "s": 140,
+          "e": 320
+        },
+        {
+          "w": "est",
+          "s": 320,
+          "e": 440
+        },
+        {
+          "w": "calme",
+          "s": 440,
+          "e": 840
+        },
+        {
+          "w": "sur",
+          "s": 840,
+          "e": 960
+        },
+        {
+          "w": "le",
+          "s": 960,
+          "e": 1100
+        },
+        {
+          "w": "château.",
+          "s": 1100,
+          "e": 1520
+        },
+        {
+          "w": "Arthur",
+          "s": 1860,
+          "e": 2360
+        },
+        {
+          "w": "dort",
+          "s": 2360,
+          "e": 2560
+        },
+        {
+          "w": "paisiblement,",
+          "s": 2560,
+          "e": 3360
+        },
+        {
+          "w": "serrant",
+          "s": 3520,
+          "e": 4140
+        },
+        {
+          "w": "son",
+          "s": 4140,
+          "e": 4360
+        },
+        {
+          "w": "épée",
+          "s": 4360,
+          "e": 4640
+        },
+        {
+          "w": "de",
+          "s": 4640,
+          "e": 4780
+        },
+        {
+          "w": "plastique",
+          "s": 4780,
+          "e": 5240
+        },
+        {
+          "w": "contre",
+          "s": 5240,
+          "e": 5460
+        },
+        {
+          "w": "lui.",
+          "s": 5460,
+          "e": 5720
+        },
+        {
+          "w": "Le",
+          "s": 5960,
+          "e": 6340
+        },
+        {
+          "w": "vrai",
+          "s": 6340,
+          "e": 6540
+        },
+        {
+          "w": "courage",
+          "s": 6540,
+          "e": 6960
+        },
+        {
+          "w": "est",
+          "s": 6960,
+          "e": 7140
+        },
+        {
+          "w": "dans",
+          "s": 7140,
+          "e": 7280
+        },
+        {
+          "w": "son",
+          "s": 7280,
+          "e": 7520
+        },
+        {
+          "w": "cœur.",
+          "s": 7520,
+          "e": 7820
+        },
+        {
+          "w": "À",
+          "s": 8220,
+          "e": 8480
+        },
+        {
+          "w": "demain",
+          "s": 8480,
+          "e": 8840
+        },
+        {
+          "w": "pour",
+          "s": 8840,
+          "e": 8910
+        },
+        {
+          "w": "d'autres",
+          "s": 8910,
+          "e": 8980
+        },
+        {
+          "w": "aventures,",
+          "s": 8980,
+          "e": 10160
+        },
+        {
+          "w": "noble",
+          "s": 10420,
+          "e": 10800
+        },
+        {
+          "w": "chevalier",
+          "s": 10800,
+          "e": 11420
+        },
+        {
+          "w": "!",
+          "s": 11420,
+          "e": 11651
+        }
+      ]
+    }
+  ]
+}

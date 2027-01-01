@@ -1,0 +1,2098 @@
+{
+  "bookId": "gs_petit_scientifique",
+  "language": "fr",
+  "title": "Le Petit Scientifique",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "petit_scientifique/audio/p01.mp3",
+      "durationMs": 12565,
+      "matchRatio": 1.0,
+      "precision": 0.974,
+      "missing": [],
+      "extra": [
+        "aujourd"
+      ],
+      "transcript": "Léo enfile son tablier et sa loupe. Aujourd'hui, toute la journée se passe dehors. Une vraie journée de petits scientifiques dans le jardin. Une question, puis encore une se dit-il. Les découvertes commencent au grand air.",
+      "words": [
+        {
+          "w": "Léo",
+          "s": 0,
+          "e": 420
+        },
+        {
+          "w": "enfile",
+          "s": 420,
+          "e": 760
+        },
+        {
+          "w": "son",
+          "s": 760,
+          "e": 920
+        },
+        {
+          "w": "tablier",
+          "s": 920,
+          "e": 1380
+        },
+        {
+          "w": "et",
+          "s": 1380,
+          "e": 1880
+        },
+        {
+          "w": "sa",
+          "s": 1880,
+          "e": 2100
+        },
+        {
+          "w": "loupe.",
+          "s": 2100,
+          "e": 2380
+        },
+        {
+          "w": "Aujourd'hui,",
+          "s": 3020,
+          "e": 3280
+        },
+        {
+          "w": "toute",
+          "s": 3380,
+          "e": 3480
+        },
+        {
+          "w": "la",
+          "s": 3480,
+          "e": 3620
+        },
+        {
+          "w": "journée",
+          "s": 3620,
+          "e": 3840
+        },
+        {
+          "w": "se",
+          "s": 3840,
+          "e": 4000
+        },
+        {
+          "w": "passe",
+          "s": 4000,
+          "e": 4180
+        },
+        {
+          "w": "dehors",
+          "s": 4180,
+          "e": 4600
+        },
+        {
+          "w": ":",
+          "s": 4600,
+          "e": 4780
+        },
+        {
+          "w": "une",
+          "s": 4780,
+          "e": 5200
+        },
+        {
+          "w": "vraie",
+          "s": 5200,
+          "e": 5540
+        },
+        {
+          "w": "journée",
+          "s": 5540,
+          "e": 5800
+        },
+        {
+          "w": "de",
+          "s": 5800,
+          "e": 5980
+        },
+        {
+          "w": "Petit",
+          "s": 5980,
+          "e": 6240
+        },
+        {
+          "w": "Scientifique",
+          "s": 6240,
+          "e": 6820
+        },
+        {
+          "w": "dans",
+          "s": 6820,
+          "e": 6960
+        },
+        {
+          "w": "le",
+          "s": 6960,
+          "e": 7120
+        },
+        {
+          "w": "jardin",
+          "s": 7120,
+          "e": 7580
+        },
+        {
+          "w": "!",
+          "s": 7580,
+          "e": 7690
+        },
+        {
+          "w": "«",
+          "s": 7690,
+          "e": 7800
+        },
+        {
+          "w": "Une",
+          "s": 7800,
+          "e": 8180
+        },
+        {
+          "w": "question,",
+          "s": 8180,
+          "e": 8580
+        },
+        {
+          "w": "puis",
+          "s": 8800,
+          "e": 8980
+        },
+        {
+          "w": "encore",
+          "s": 8980,
+          "e": 9280
+        },
+        {
+          "w": "une",
+          "s": 9280,
+          "e": 9480
+        },
+        {
+          "w": "»,",
+          "s": 9480,
+          "e": 9540
+        },
+        {
+          "w": "se",
+          "s": 9480,
+          "e": 9620
+        },
+        {
+          "w": "dit-il.",
+          "s": 9620,
+          "e": 10040
+        },
+        {
+          "w": "Les",
+          "s": 10240,
+          "e": 10580
+        },
+        {
+          "w": "découvertes",
+          "s": 10580,
+          "e": 11120
+        },
+        {
+          "w": "commencent",
+          "s": 11120,
+          "e": 11620
+        },
+        {
+          "w": "au",
+          "s": 11620,
+          "e": 11800
+        },
+        {
+          "w": "grand",
+          "s": 11800,
+          "e": 12040
+        },
+        {
+          "w": "air.",
+          "s": 12040,
+          "e": 12340
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "petit_scientifique/audio/p02.mp3",
+      "durationMs": 12722,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Première expérience au pied du potager. Pourquoi les plantes ont-elles besoin d'eau ? Léo observe une petite graine qui commence à pousser. Avec de l'eau et de la lumière, elle devient une fleur ? Encore une question déjà.",
+      "words": [
+        {
+          "w": "Première",
+          "s": 0,
+          "e": 480
+        },
+        {
+          "w": "expérience,",
+          "s": 480,
+          "e": 1020
+        },
+        {
+          "w": "au",
+          "s": 1020,
+          "e": 1360
+        },
+        {
+          "w": "pied",
+          "s": 1360,
+          "e": 1580
+        },
+        {
+          "w": "du",
+          "s": 1580,
+          "e": 1860
+        },
+        {
+          "w": "potager",
+          "s": 1860,
+          "e": 2460
+        },
+        {
+          "w": ":",
+          "s": 2460,
+          "e": 2620
+        },
+        {
+          "w": "pourquoi",
+          "s": 2620,
+          "e": 2900
+        },
+        {
+          "w": "les",
+          "s": 2900,
+          "e": 3120
+        },
+        {
+          "w": "plantes",
+          "s": 3120,
+          "e": 3500
+        },
+        {
+          "w": "ont-elles",
+          "s": 3500,
+          "e": 3940
+        },
+        {
+          "w": "besoin",
+          "s": 3940,
+          "e": 4280
+        },
+        {
+          "w": "d'eau",
+          "s": 4280,
+          "e": 4520
+        },
+        {
+          "w": "?",
+          "s": 4520,
+          "e": 4860
+        },
+        {
+          "w": "Léo",
+          "s": 4860,
+          "e": 5160
+        },
+        {
+          "w": "observe",
+          "s": 5160,
+          "e": 5480
+        },
+        {
+          "w": "une",
+          "s": 5480,
+          "e": 5640
+        },
+        {
+          "w": "petite",
+          "s": 5640,
+          "e": 5900
+        },
+        {
+          "w": "graine",
+          "s": 5900,
+          "e": 6360
+        },
+        {
+          "w": "qui",
+          "s": 6360,
+          "e": 6700
+        },
+        {
+          "w": "commence",
+          "s": 6700,
+          "e": 7000
+        },
+        {
+          "w": "à",
+          "s": 7000,
+          "e": 7180
+        },
+        {
+          "w": "pousser.",
+          "s": 7180,
+          "e": 7580
+        },
+        {
+          "w": "Avec",
+          "s": 7860,
+          "e": 8300
+        },
+        {
+          "w": "de",
+          "s": 8300,
+          "e": 8500
+        },
+        {
+          "w": "l'eau",
+          "s": 8500,
+          "e": 8720
+        },
+        {
+          "w": "et",
+          "s": 8720,
+          "e": 8860
+        },
+        {
+          "w": "de",
+          "s": 8860,
+          "e": 8980
+        },
+        {
+          "w": "la",
+          "s": 8980,
+          "e": 9120
+        },
+        {
+          "w": "lumière,",
+          "s": 9120,
+          "e": 9460
+        },
+        {
+          "w": "elle",
+          "s": 9660,
+          "e": 9740
+        },
+        {
+          "w": "devient",
+          "s": 9740,
+          "e": 10040
+        },
+        {
+          "w": "une",
+          "s": 10040,
+          "e": 10220
+        },
+        {
+          "w": "fleur",
+          "s": 10220,
+          "e": 10700
+        },
+        {
+          "w": "!",
+          "s": 10700,
+          "e": 10920
+        },
+        {
+          "w": "Encore",
+          "s": 10920,
+          "e": 11500
+        },
+        {
+          "w": "une",
+          "s": 11500,
+          "e": 11680
+        },
+        {
+          "w": "question",
+          "s": 11680,
+          "e": 12040
+        },
+        {
+          "w": "déjà…",
+          "s": 12040,
+          "e": 12340
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "petit_scientifique/audio/p03.mp3",
+      "durationMs": 16509,
+      "matchRatio": 0.957,
+      "precision": 0.957,
+      "missing": [
+        "leo",
+        "verse"
+      ],
+      "extra": [
+        "les",
+        "ouvertes"
+      ],
+      "transcript": "Et si je mélange ceci et cela, dehors sur la table ? Les ouvertes d'illiquides dans un flacon, des bulles colorées s'envolent. « C'est une réaction chimique ? » s'exclame-t-il. Même dehors, la science ressemble à de la magie, mais on peut l'expliquer.",
+      "words": [
+        {
+          "w": "«",
+          "s": 0,
+          "e": 0
+        },
+        {
+          "w": "Et",
+          "s": 0,
+          "e": 340
+        },
+        {
+          "w": "si",
+          "s": 340,
+          "e": 520
+        },
+        {
+          "w": "je",
+          "s": 520,
+          "e": 700
+        },
+        {
+          "w": "mélange",
+          "s": 700,
+          "e": 1120
+        },
+        {
+          "w": "ceci",
+          "s": 1120,
+          "e": 1540
+        },
+        {
+          "w": "et",
+          "s": 1540,
+          "e": 1740
+        },
+        {
+          "w": "cela,",
+          "s": 1740,
+          "e": 2100
+        },
+        {
+          "w": "dehors",
+          "s": 2260,
+          "e": 2700
+        },
+        {
+          "w": "sur",
+          "s": 2700,
+          "e": 2880
+        },
+        {
+          "w": "la",
+          "s": 2880,
+          "e": 3000
+        },
+        {
+          "w": "table",
+          "s": 3000,
+          "e": 3260
+        },
+        {
+          "w": "?",
+          "s": 3260,
+          "e": 3595
+        },
+        {
+          "w": "»",
+          "s": 3595,
+          "e": 3930
+        },
+        {
+          "w": "Léo",
+          "s": 3930,
+          "e": 4265
+        },
+        {
+          "w": "verse",
+          "s": 4265,
+          "e": 4600
+        },
+        {
+          "w": "deux",
+          "s": 4600,
+          "e": 4740
+        },
+        {
+          "w": "liquides",
+          "s": 4740,
+          "e": 5200
+        },
+        {
+          "w": "dans",
+          "s": 5200,
+          "e": 5340
+        },
+        {
+          "w": "un",
+          "s": 5340,
+          "e": 5540
+        },
+        {
+          "w": "flacon",
+          "s": 5540,
+          "e": 5940
+        },
+        {
+          "w": ":",
+          "s": 5940,
+          "e": 6220
+        },
+        {
+          "w": "des",
+          "s": 6220,
+          "e": 6800
+        },
+        {
+          "w": "bulles",
+          "s": 6800,
+          "e": 7260
+        },
+        {
+          "w": "colorées",
+          "s": 7260,
+          "e": 7700
+        },
+        {
+          "w": "s'envolent",
+          "s": 7700,
+          "e": 8420
+        },
+        {
+          "w": "!",
+          "s": 8420,
+          "e": 8680
+        },
+        {
+          "w": "«",
+          "s": 8680,
+          "e": 8940
+        },
+        {
+          "w": "C'est",
+          "s": 8940,
+          "e": 9220
+        },
+        {
+          "w": "une",
+          "s": 9220,
+          "e": 9500
+        },
+        {
+          "w": "réaction",
+          "s": 9500,
+          "e": 9940
+        },
+        {
+          "w": "chimique",
+          "s": 9940,
+          "e": 10460
+        },
+        {
+          "w": "!",
+          "s": 10460,
+          "e": 10700
+        },
+        {
+          "w": "»",
+          "s": 10700,
+          "e": 10940
+        },
+        {
+          "w": "s'exclame-t-il.",
+          "s": 10940,
+          "e": 11720
+        },
+        {
+          "w": "Même",
+          "s": 12220,
+          "e": 12520
+        },
+        {
+          "w": "dehors,",
+          "s": 12520,
+          "e": 12860
+        },
+        {
+          "w": "la",
+          "s": 13060,
+          "e": 13140
+        },
+        {
+          "w": "science",
+          "s": 13140,
+          "e": 13400
+        },
+        {
+          "w": "ressemble",
+          "s": 13400,
+          "e": 13880
+        },
+        {
+          "w": "à",
+          "s": 13880,
+          "e": 14000
+        },
+        {
+          "w": "de",
+          "s": 14000,
+          "e": 14100
+        },
+        {
+          "w": "la",
+          "s": 14100,
+          "e": 14240
+        },
+        {
+          "w": "magie…",
+          "s": 14240,
+          "e": 14640
+        },
+        {
+          "w": "mais",
+          "s": 14820,
+          "e": 15140
+        },
+        {
+          "w": "on",
+          "s": 15140,
+          "e": 15540
+        },
+        {
+          "w": "peut",
+          "s": 15540,
+          "e": 15700
+        },
+        {
+          "w": "l'expliquer.",
+          "s": 15700,
+          "e": 16240
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "petit_scientifique/audio/p04.mp3",
+      "durationMs": 14629,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Encore une question. Près du flacon, Léo aperçoit une fourmilière. Comme elles sont organisées, dit-il. Chaque fourmi a son travail. Il note tout dans son carnet. La nature aussi fait des expériences, tout le temps.",
+      "words": [
+        {
+          "w": "Encore",
+          "s": 0,
+          "e": 360
+        },
+        {
+          "w": "une",
+          "s": 360,
+          "e": 500
+        },
+        {
+          "w": "question",
+          "s": 500,
+          "e": 900
+        },
+        {
+          "w": "!",
+          "s": 900,
+          "e": 1320
+        },
+        {
+          "w": "Près",
+          "s": 1320,
+          "e": 1880
+        },
+        {
+          "w": "du",
+          "s": 1880,
+          "e": 2020
+        },
+        {
+          "w": "flacon,",
+          "s": 2020,
+          "e": 2480
+        },
+        {
+          "w": "Léo",
+          "s": 2940,
+          "e": 3160
+        },
+        {
+          "w": "aperçoit",
+          "s": 3160,
+          "e": 3640
+        },
+        {
+          "w": "une",
+          "s": 3640,
+          "e": 3760
+        },
+        {
+          "w": "fourmilière.",
+          "s": 3760,
+          "e": 4420
+        },
+        {
+          "w": "«",
+          "s": 4420,
+          "e": 4620
+        },
+        {
+          "w": "Comme",
+          "s": 4620,
+          "e": 5000
+        },
+        {
+          "w": "elles",
+          "s": 5000,
+          "e": 5120
+        },
+        {
+          "w": "sont",
+          "s": 5120,
+          "e": 5300
+        },
+        {
+          "w": "organisées",
+          "s": 5300,
+          "e": 6100
+        },
+        {
+          "w": "!",
+          "s": 6100,
+          "e": 6220
+        },
+        {
+          "w": "»",
+          "s": 6220,
+          "e": 6340
+        },
+        {
+          "w": "dit-il.",
+          "s": 6340,
+          "e": 6860
+        },
+        {
+          "w": "Chaque",
+          "s": 7280,
+          "e": 7820
+        },
+        {
+          "w": "fourmi",
+          "s": 7820,
+          "e": 8380
+        },
+        {
+          "w": "a",
+          "s": 8380,
+          "e": 8640
+        },
+        {
+          "w": "son",
+          "s": 8640,
+          "e": 8920
+        },
+        {
+          "w": "travail.",
+          "s": 8920,
+          "e": 9520
+        },
+        {
+          "w": "Il",
+          "s": 9800,
+          "e": 10300
+        },
+        {
+          "w": "note",
+          "s": 10300,
+          "e": 10560
+        },
+        {
+          "w": "tout",
+          "s": 10560,
+          "e": 10780
+        },
+        {
+          "w": "dans",
+          "s": 10780,
+          "e": 10940
+        },
+        {
+          "w": "son",
+          "s": 10940,
+          "e": 11180
+        },
+        {
+          "w": "carnet",
+          "s": 11180,
+          "e": 11500
+        },
+        {
+          "w": ":",
+          "s": 11500,
+          "e": 11960
+        },
+        {
+          "w": "la",
+          "s": 11960,
+          "e": 12020
+        },
+        {
+          "w": "nature",
+          "s": 12020,
+          "e": 12420
+        },
+        {
+          "w": "aussi",
+          "s": 12420,
+          "e": 12820
+        },
+        {
+          "w": "fait",
+          "s": 12820,
+          "e": 13000
+        },
+        {
+          "w": "des",
+          "s": 13000,
+          "e": 13140
+        },
+        {
+          "w": "expériences,",
+          "s": 13140,
+          "e": 13780
+        },
+        {
+          "w": "tout",
+          "s": 13900,
+          "e": 14220
+        },
+        {
+          "w": "le",
+          "s": 14220,
+          "e": 14360
+        },
+        {
+          "w": "temps.",
+          "s": 14360,
+          "e": 14480
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "petit_scientifique/audio/p05.mp3",
+      "durationMs": 13349,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "« Le ciel devient gris au-dessus du jardin. D'où vient la pluie qui arrose mes graines ? » Se demande Léo. Il découvre que l'eau voyage du sol vers les nuages, puis redescend en gouttes. Même question, plus grande, le cycle de l'eau.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 100,
+          "e": 180
+        },
+        {
+          "w": "ciel",
+          "s": 180,
+          "e": 440
+        },
+        {
+          "w": "devient",
+          "s": 440,
+          "e": 820
+        },
+        {
+          "w": "gris",
+          "s": 820,
+          "e": 1260
+        },
+        {
+          "w": "au-dessus",
+          "s": 1260,
+          "e": 1780
+        },
+        {
+          "w": "du",
+          "s": 1780,
+          "e": 1980
+        },
+        {
+          "w": "jardin.",
+          "s": 1980,
+          "e": 2460
+        },
+        {
+          "w": "«",
+          "s": 2460,
+          "e": 2620
+        },
+        {
+          "w": "D'où",
+          "s": 2620,
+          "e": 3140
+        },
+        {
+          "w": "vient",
+          "s": 3140,
+          "e": 3320
+        },
+        {
+          "w": "la",
+          "s": 3320,
+          "e": 3520
+        },
+        {
+          "w": "pluie",
+          "s": 3520,
+          "e": 3820
+        },
+        {
+          "w": "qui",
+          "s": 3820,
+          "e": 3980
+        },
+        {
+          "w": "arrose",
+          "s": 3980,
+          "e": 4400
+        },
+        {
+          "w": "mes",
+          "s": 4400,
+          "e": 4620
+        },
+        {
+          "w": "graines",
+          "s": 4620,
+          "e": 4940
+        },
+        {
+          "w": "?",
+          "s": 4940,
+          "e": 5140
+        },
+        {
+          "w": "»",
+          "s": 5140,
+          "e": 5340
+        },
+        {
+          "w": "se",
+          "s": 5340,
+          "e": 5500
+        },
+        {
+          "w": "demande",
+          "s": 5500,
+          "e": 5820
+        },
+        {
+          "w": "Léo.",
+          "s": 5820,
+          "e": 6120
+        },
+        {
+          "w": "Il",
+          "s": 6360,
+          "e": 6540
+        },
+        {
+          "w": "découvre",
+          "s": 6540,
+          "e": 6980
+        },
+        {
+          "w": "que",
+          "s": 6980,
+          "e": 7120
+        },
+        {
+          "w": "l'eau",
+          "s": 7120,
+          "e": 7280
+        },
+        {
+          "w": "voyage",
+          "s": 7280,
+          "e": 7560
+        },
+        {
+          "w": "du",
+          "s": 7560,
+          "e": 7760
+        },
+        {
+          "w": "sol",
+          "s": 7760,
+          "e": 7980
+        },
+        {
+          "w": "vers",
+          "s": 7980,
+          "e": 8160
+        },
+        {
+          "w": "les",
+          "s": 8160,
+          "e": 8300
+        },
+        {
+          "w": "nuages,",
+          "s": 8300,
+          "e": 8660
+        },
+        {
+          "w": "puis",
+          "s": 8800,
+          "e": 9180
+        },
+        {
+          "w": "redescend",
+          "s": 9180,
+          "e": 9540
+        },
+        {
+          "w": "en",
+          "s": 9540,
+          "e": 9660
+        },
+        {
+          "w": "gouttes.",
+          "s": 9660,
+          "e": 9920
+        },
+        {
+          "w": "Même",
+          "s": 10240,
+          "e": 10540
+        },
+        {
+          "w": "question,",
+          "s": 10540,
+          "e": 11000
+        },
+        {
+          "w": "plus",
+          "s": 11260,
+          "e": 11440
+        },
+        {
+          "w": "grande",
+          "s": 11440,
+          "e": 11820
+        },
+        {
+          "w": ":",
+          "s": 11820,
+          "e": 11980
+        },
+        {
+          "w": "le",
+          "s": 11980,
+          "e": 12300
+        },
+        {
+          "w": "cycle",
+          "s": 12300,
+          "e": 12720
+        },
+        {
+          "w": "de",
+          "s": 12720,
+          "e": 12940
+        },
+        {
+          "w": "l'eau",
+          "s": 12940,
+          "e": 13120
+        },
+        {
+          "w": "!",
+          "s": 13120,
+          "e": 13349
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "petit_scientifique/audio/p06.mp3",
+      "durationMs": 14472,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "La pluie s'arrête. Encore une question. Sur le banc, Léo sort un aimant. Le clou en fer colle, pas le bouchon en liège. C'est le magnétisme, s'étonne-t-il. Il recommence deux fois, comme un vrai savant du jardin.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "pluie",
+          "s": 160,
+          "e": 440
+        },
+        {
+          "w": "s'arrête.",
+          "s": 440,
+          "e": 940
+        },
+        {
+          "w": "Encore",
+          "s": 1240,
+          "e": 1720
+        },
+        {
+          "w": "une",
+          "s": 1720,
+          "e": 1880
+        },
+        {
+          "w": "question,",
+          "s": 1880,
+          "e": 2280
+        },
+        {
+          "w": "sur",
+          "s": 2860,
+          "e": 3340
+        },
+        {
+          "w": "le",
+          "s": 3340,
+          "e": 3500
+        },
+        {
+          "w": "banc",
+          "s": 3500,
+          "e": 3680
+        },
+        {
+          "w": ":",
+          "s": 3680,
+          "e": 4620
+        },
+        {
+          "w": "Léo",
+          "s": 4620,
+          "e": 4920
+        },
+        {
+          "w": "sort",
+          "s": 4920,
+          "e": 5140
+        },
+        {
+          "w": "un",
+          "s": 5140,
+          "e": 5320
+        },
+        {
+          "w": "aimant.",
+          "s": 5320,
+          "e": 5600
+        },
+        {
+          "w": "Le",
+          "s": 5820,
+          "e": 6140
+        },
+        {
+          "w": "clou",
+          "s": 6140,
+          "e": 6380
+        },
+        {
+          "w": "en",
+          "s": 6380,
+          "e": 6500
+        },
+        {
+          "w": "fer",
+          "s": 6500,
+          "e": 6640
+        },
+        {
+          "w": "colle,",
+          "s": 6640,
+          "e": 7040
+        },
+        {
+          "w": "pas",
+          "s": 7260,
+          "e": 7520
+        },
+        {
+          "w": "le",
+          "s": 7520,
+          "e": 7660
+        },
+        {
+          "w": "bouchon",
+          "s": 7660,
+          "e": 7980
+        },
+        {
+          "w": "en",
+          "s": 7980,
+          "e": 8120
+        },
+        {
+          "w": "liège.",
+          "s": 8120,
+          "e": 8480
+        },
+        {
+          "w": "«",
+          "s": 8480,
+          "e": 8660
+        },
+        {
+          "w": "C'est",
+          "s": 8660,
+          "e": 9100
+        },
+        {
+          "w": "le",
+          "s": 9100,
+          "e": 9180
+        },
+        {
+          "w": "magnétisme",
+          "s": 9180,
+          "e": 9780
+        },
+        {
+          "w": "!",
+          "s": 9780,
+          "e": 9900
+        },
+        {
+          "w": "»",
+          "s": 9900,
+          "e": 10020
+        },
+        {
+          "w": "s'étonne-t-il.",
+          "s": 10020,
+          "e": 10820
+        },
+        {
+          "w": "Il",
+          "s": 11040,
+          "e": 11340
+        },
+        {
+          "w": "recommence",
+          "s": 11340,
+          "e": 11820
+        },
+        {
+          "w": "deux",
+          "s": 11820,
+          "e": 12020
+        },
+        {
+          "w": "fois,",
+          "s": 12020,
+          "e": 12300
+        },
+        {
+          "w": "comme",
+          "s": 12440,
+          "e": 12600
+        },
+        {
+          "w": "un",
+          "s": 12600,
+          "e": 12740
+        },
+        {
+          "w": "vrai",
+          "s": 12740,
+          "e": 12940
+        },
+        {
+          "w": "savant",
+          "s": 12940,
+          "e": 13260
+        },
+        {
+          "w": "du",
+          "s": 13260,
+          "e": 13400
+        },
+        {
+          "w": "jardin.",
+          "s": 13400,
+          "e": 13760
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "petit_scientifique/audio/p07.mp3",
+      "durationMs": 13349,
+      "matchRatio": 1.0,
+      "precision": 0.976,
+      "missing": [],
+      "extra": [
+        "aujourd"
+      ],
+      "transcript": "Le soir tombe sur la même journée, Léo pose son télescope sur la terrasse. « La Lune est si proche ? » pense-t-il. Encore une question. La dernière pour aujourd'hui. Qu'est-ce qui brille là-haut ? L'espace attend ses découvertes.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "soir",
+          "s": 160,
+          "e": 420
+        },
+        {
+          "w": "tombe",
+          "s": 420,
+          "e": 760
+        },
+        {
+          "w": "sur",
+          "s": 760,
+          "e": 900
+        },
+        {
+          "w": "la",
+          "s": 900,
+          "e": 1020
+        },
+        {
+          "w": "même",
+          "s": 1020,
+          "e": 1200
+        },
+        {
+          "w": "journée.",
+          "s": 1200,
+          "e": 1540
+        },
+        {
+          "w": "Léo",
+          "s": 2100,
+          "e": 2300
+        },
+        {
+          "w": "pose",
+          "s": 2300,
+          "e": 2480
+        },
+        {
+          "w": "son",
+          "s": 2480,
+          "e": 2660
+        },
+        {
+          "w": "télescope",
+          "s": 2660,
+          "e": 3160
+        },
+        {
+          "w": "sur",
+          "s": 3160,
+          "e": 3320
+        },
+        {
+          "w": "la",
+          "s": 3320,
+          "e": 3480
+        },
+        {
+          "w": "terrasse.",
+          "s": 3480,
+          "e": 3940
+        },
+        {
+          "w": "«",
+          "s": 3940,
+          "e": 4460
+        },
+        {
+          "w": "La",
+          "s": 4460,
+          "e": 4580
+        },
+        {
+          "w": "Lune",
+          "s": 4580,
+          "e": 4880
+        },
+        {
+          "w": "est",
+          "s": 4880,
+          "e": 5000
+        },
+        {
+          "w": "si",
+          "s": 5000,
+          "e": 5200
+        },
+        {
+          "w": "proche",
+          "s": 5200,
+          "e": 5640
+        },
+        {
+          "w": "!",
+          "s": 5640,
+          "e": 5770
+        },
+        {
+          "w": "»",
+          "s": 5770,
+          "e": 5900
+        },
+        {
+          "w": "pense-t-il.",
+          "s": 5900,
+          "e": 6420
+        },
+        {
+          "w": "Encore",
+          "s": 6900,
+          "e": 7240
+        },
+        {
+          "w": "une",
+          "s": 7240,
+          "e": 7380
+        },
+        {
+          "w": "question,",
+          "s": 7380,
+          "e": 7700
+        },
+        {
+          "w": "la",
+          "s": 8260,
+          "e": 8680
+        },
+        {
+          "w": "dernière",
+          "s": 8680,
+          "e": 9020
+        },
+        {
+          "w": "pour",
+          "s": 9020,
+          "e": 9280
+        },
+        {
+          "w": "aujourd'hui",
+          "s": 9460,
+          "e": 9760
+        },
+        {
+          "w": ":",
+          "s": 9760,
+          "e": 10100
+        },
+        {
+          "w": "qu'est-ce",
+          "s": 10100,
+          "e": 10600
+        },
+        {
+          "w": "qui",
+          "s": 10600,
+          "e": 10680
+        },
+        {
+          "w": "brille",
+          "s": 10680,
+          "e": 10920
+        },
+        {
+          "w": "là-haut",
+          "s": 10920,
+          "e": 11220
+        },
+        {
+          "w": "?",
+          "s": 11220,
+          "e": 11560
+        },
+        {
+          "w": "L'espace",
+          "s": 11560,
+          "e": 12140
+        },
+        {
+          "w": "attend",
+          "s": 12140,
+          "e": 12440
+        },
+        {
+          "w": "ses",
+          "s": 12440,
+          "e": 12600
+        },
+        {
+          "w": "découvertes.",
+          "s": 12600,
+          "e": 13220
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "petit_scientifique/audio/p08.mp3",
+      "durationMs": 10789,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "La journée dehors est finie, Léo range loup, aimant et flacon dans sa caisse d'explorateur. Il a appris qu'une question en amène une autre. Demain, encore le jardin et encore des secrets.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "journée",
+          "s": 120,
+          "e": 360
+        },
+        {
+          "w": "dehors",
+          "s": 360,
+          "e": 680
+        },
+        {
+          "w": "est",
+          "s": 680,
+          "e": 820
+        },
+        {
+          "w": "finie.",
+          "s": 820,
+          "e": 1120
+        },
+        {
+          "w": "Léo",
+          "s": 1540,
+          "e": 1820
+        },
+        {
+          "w": "range",
+          "s": 1820,
+          "e": 2080
+        },
+        {
+          "w": "loupe,",
+          "s": 2080,
+          "e": 2400
+        },
+        {
+          "w": "aimant",
+          "s": 2540,
+          "e": 2880
+        },
+        {
+          "w": "et",
+          "s": 2880,
+          "e": 3080
+        },
+        {
+          "w": "flacon",
+          "s": 3080,
+          "e": 3520
+        },
+        {
+          "w": "dans",
+          "s": 3520,
+          "e": 3660
+        },
+        {
+          "w": "sa",
+          "s": 3660,
+          "e": 3880
+        },
+        {
+          "w": "caisse",
+          "s": 3880,
+          "e": 4100
+        },
+        {
+          "w": "d'explorateur.",
+          "s": 4100,
+          "e": 4820
+        },
+        {
+          "w": "Il",
+          "s": 5140,
+          "e": 5640
+        },
+        {
+          "w": "a",
+          "s": 5640,
+          "e": 5780
+        },
+        {
+          "w": "appris",
+          "s": 5780,
+          "e": 6100
+        },
+        {
+          "w": "qu'une",
+          "s": 6100,
+          "e": 6360
+        },
+        {
+          "w": "question",
+          "s": 6360,
+          "e": 6680
+        },
+        {
+          "w": "en",
+          "s": 6680,
+          "e": 6840
+        },
+        {
+          "w": "amène",
+          "s": 6840,
+          "e": 7060
+        },
+        {
+          "w": "une",
+          "s": 7060,
+          "e": 7200
+        },
+        {
+          "w": "autre.",
+          "s": 7200,
+          "e": 7420
+        },
+        {
+          "w": "Demain,",
+          "s": 7860,
+          "e": 8220
+        },
+        {
+          "w": "encore",
+          "s": 8380,
+          "e": 8680
+        },
+        {
+          "w": "le",
+          "s": 8680,
+          "e": 8860
+        },
+        {
+          "w": "jardin",
+          "s": 8860,
+          "e": 9320
+        },
+        {
+          "w": "—",
+          "s": 9320,
+          "e": 9380
+        },
+        {
+          "w": "et",
+          "s": 9320,
+          "e": 9680
+        },
+        {
+          "w": "encore",
+          "s": 9680,
+          "e": 9980
+        },
+        {
+          "w": "des",
+          "s": 9980,
+          "e": 10140
+        },
+        {
+          "w": "secrets.",
+          "s": 10140,
+          "e": 10520
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "petit_scientifique/audio/p09.mp3",
+      "durationMs": 11807,
+      "matchRatio": 0.971,
+      "precision": 0.971,
+      "missing": [
+        "fourmis"
+      ],
+      "extra": [
+        "fourmices"
+      ],
+      "transcript": "Avant de dormir, il note toute sa journée scientifique. Graines, bulles, fourmices, pluies, aimants, lunes. Demain, pourquoi le ciel est-il bleu ? Rêve-t-il ? Sa tête est pleine d'idées et d'étoiles.",
+      "words": [
+        {
+          "w": "Avant",
+          "s": 0,
+          "e": 240
+        },
+        {
+          "w": "de",
+          "s": 240,
+          "e": 400
+        },
+        {
+          "w": "dormir,",
+          "s": 400,
+          "e": 680
+        },
+        {
+          "w": "il",
+          "s": 1340,
+          "e": 1440
+        },
+        {
+          "w": "note",
+          "s": 1440,
+          "e": 1680
+        },
+        {
+          "w": "toute",
+          "s": 1680,
+          "e": 2020
+        },
+        {
+          "w": "sa",
+          "s": 2020,
+          "e": 2220
+        },
+        {
+          "w": "journée",
+          "s": 2220,
+          "e": 2480
+        },
+        {
+          "w": "scientifique",
+          "s": 2480,
+          "e": 3120
+        },
+        {
+          "w": ":",
+          "s": 3120,
+          "e": 3620
+        },
+        {
+          "w": "graines,",
+          "s": 3620,
+          "e": 4060
+        },
+        {
+          "w": "bulles,",
+          "s": 4380,
+          "e": 4700
+        },
+        {
+          "w": "fourmis,",
+          "s": 4700,
+          "e": 5480
+        },
+        {
+          "w": "pluie,",
+          "s": 5480,
+          "e": 5720
+        },
+        {
+          "w": "aimant,",
+          "s": 5940,
+          "e": 6140
+        },
+        {
+          "w": "Lune.",
+          "s": 6420,
+          "e": 6600
+        },
+        {
+          "w": "«",
+          "s": 6600,
+          "e": 7000
+        },
+        {
+          "w": "Demain,",
+          "s": 7000,
+          "e": 7340
+        },
+        {
+          "w": "pourquoi",
+          "s": 7540,
+          "e": 8000
+        },
+        {
+          "w": "le",
+          "s": 8000,
+          "e": 8200
+        },
+        {
+          "w": "ciel",
+          "s": 8200,
+          "e": 8420
+        },
+        {
+          "w": "est-il",
+          "s": 8420,
+          "e": 8720
+        },
+        {
+          "w": "bleu",
+          "s": 8720,
+          "e": 9000
+        },
+        {
+          "w": "?",
+          "s": 9000,
+          "e": 9100
+        },
+        {
+          "w": "»",
+          "s": 9100,
+          "e": 9200
+        },
+        {
+          "w": "rêve-t-il.",
+          "s": 9200,
+          "e": 9680
+        },
+        {
+          "w": "Sa",
+          "s": 9860,
+          "e": 10160
+        },
+        {
+          "w": "tête",
+          "s": 10160,
+          "e": 10340
+        },
+        {
+          "w": "est",
+          "s": 10340,
+          "e": 10460
+        },
+        {
+          "w": "pleine",
+          "s": 10460,
+          "e": 10740
+        },
+        {
+          "w": "d'idées",
+          "s": 10740,
+          "e": 11020
+        },
+        {
+          "w": "et",
+          "s": 11020,
+          "e": 11120
+        },
+        {
+          "w": "d'étoiles.",
+          "s": 11120,
+          "e": 11540
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "petit_scientifique/audio/p10.mp3",
+      "durationMs": 12147,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Une journée, beaucoup de questions liées, voilà la science. Et toi, quelle sera ta prochaine question dehors ? Bonne nuit, futur génie. Le jardin et le monde attendent.",
+      "words": [
+        {
+          "w": "Une",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "journée,",
+          "s": 140,
+          "e": 500
+        },
+        {
+          "w": "beaucoup",
+          "s": 800,
+          "e": 1020
+        },
+        {
+          "w": "de",
+          "s": 1020,
+          "e": 1220
+        },
+        {
+          "w": "questions",
+          "s": 1220,
+          "e": 1540
+        },
+        {
+          "w": "liées",
+          "s": 1540,
+          "e": 1860
+        },
+        {
+          "w": ":",
+          "s": 1860,
+          "e": 2020
+        },
+        {
+          "w": "voilà",
+          "s": 2020,
+          "e": 2380
+        },
+        {
+          "w": "la",
+          "s": 2380,
+          "e": 2600
+        },
+        {
+          "w": "science",
+          "s": 2600,
+          "e": 2980
+        },
+        {
+          "w": "!",
+          "s": 2980,
+          "e": 3320
+        },
+        {
+          "w": "Et",
+          "s": 3320,
+          "e": 3600
+        },
+        {
+          "w": "toi,",
+          "s": 3600,
+          "e": 3880
+        },
+        {
+          "w": "quelle",
+          "s": 4180,
+          "e": 4280
+        },
+        {
+          "w": "sera",
+          "s": 4280,
+          "e": 4600
+        },
+        {
+          "w": "ta",
+          "s": 4600,
+          "e": 4760
+        },
+        {
+          "w": "prochaine",
+          "s": 4760,
+          "e": 5140
+        },
+        {
+          "w": "question",
+          "s": 5140,
+          "e": 5560
+        },
+        {
+          "w": "dehors",
+          "s": 5560,
+          "e": 6080
+        },
+        {
+          "w": "?",
+          "s": 6080,
+          "e": 6400
+        },
+        {
+          "w": "Bonne",
+          "s": 6400,
+          "e": 7000
+        },
+        {
+          "w": "nuit,",
+          "s": 7000,
+          "e": 7220
+        },
+        {
+          "w": "futur",
+          "s": 7620,
+          "e": 7920
+        },
+        {
+          "w": "génie.",
+          "s": 7920,
+          "e": 8320
+        },
+        {
+          "w": "Le",
+          "s": 8560,
+          "e": 8880
+        },
+        {
+          "w": "jardin",
+          "s": 8880,
+          "e": 9480
+        },
+        {
+          "w": "—",
+          "s": 9480,
+          "e": 9540
+        },
+        {
+          "w": "et",
+          "s": 9480,
+          "e": 10140
+        },
+        {
+          "w": "le",
+          "s": 10140,
+          "e": 10300
+        },
+        {
+          "w": "monde",
+          "s": 10300,
+          "e": 10680
+        },
+        {
+          "w": "—",
+          "s": 10680,
+          "e": 10740
+        },
+        {
+          "w": "attendent.",
+          "s": 10680,
+          "e": 11900
+        }
+      ]
+    }
+  ]
+}

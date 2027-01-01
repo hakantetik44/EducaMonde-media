@@ -1,0 +1,921 @@
+{
+  "bookId": "gs_alma_eau",
+  "language": "fr",
+  "title": "Alma et la goutte d'eau",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "alma_eau/audio/p01.mp3",
+      "durationMs": 8934,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Une goutte tombe sur la main d'Alma. Elle est froide. « D'où viens-tu ? » demande Alma. La goutte ne répond pas. Alma va chercher.",
+      "words": [
+        {
+          "w": "Une",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "goutte",
+          "s": 140,
+          "e": 420
+        },
+        {
+          "w": "tombe",
+          "s": 420,
+          "e": 740
+        },
+        {
+          "w": "sur",
+          "s": 740,
+          "e": 920
+        },
+        {
+          "w": "la",
+          "s": 920,
+          "e": 1060
+        },
+        {
+          "w": "main",
+          "s": 1060,
+          "e": 1220
+        },
+        {
+          "w": "d'Alma.",
+          "s": 1220,
+          "e": 1580
+        },
+        {
+          "w": "Elle",
+          "s": 1940,
+          "e": 2380
+        },
+        {
+          "w": "est",
+          "s": 2380,
+          "e": 2520
+        },
+        {
+          "w": "froide.",
+          "s": 2520,
+          "e": 2900
+        },
+        {
+          "w": "«",
+          "s": 2900,
+          "e": 3900
+        },
+        {
+          "w": "D'où",
+          "s": 3900,
+          "e": 4100
+        },
+        {
+          "w": "viens-tu",
+          "s": 4100,
+          "e": 4460
+        },
+        {
+          "w": "?",
+          "s": 4460,
+          "e": 4810
+        },
+        {
+          "w": "»",
+          "s": 4810,
+          "e": 5160
+        },
+        {
+          "w": "demande",
+          "s": 5160,
+          "e": 5420
+        },
+        {
+          "w": "Alma.",
+          "s": 5420,
+          "e": 5740
+        },
+        {
+          "w": "La",
+          "s": 6100,
+          "e": 6400
+        },
+        {
+          "w": "goutte",
+          "s": 6400,
+          "e": 6700
+        },
+        {
+          "w": "ne",
+          "s": 6700,
+          "e": 6880
+        },
+        {
+          "w": "répond",
+          "s": 6880,
+          "e": 7120
+        },
+        {
+          "w": "pas.",
+          "s": 7120,
+          "e": 7400
+        },
+        {
+          "w": "Alma",
+          "s": 7720,
+          "e": 8260
+        },
+        {
+          "w": "va",
+          "s": 8260,
+          "e": 8440
+        },
+        {
+          "w": "chercher.",
+          "s": 8440,
+          "e": 8780
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "alma_eau/audio/p02.mp3",
+      "durationMs": 7340,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Maman montre le nuage. L'eau du ciel était déjà dans l'air. Alma regarde le nuage gris, puis la flaque à ses pieds.",
+      "words": [
+        {
+          "w": "Maman",
+          "s": 0,
+          "e": 420
+        },
+        {
+          "w": "montre",
+          "s": 420,
+          "e": 800
+        },
+        {
+          "w": "le",
+          "s": 800,
+          "e": 1000
+        },
+        {
+          "w": "nuage.",
+          "s": 1000,
+          "e": 1460
+        },
+        {
+          "w": "«",
+          "s": 1460,
+          "e": 1660
+        },
+        {
+          "w": "L'eau",
+          "s": 1660,
+          "e": 2220
+        },
+        {
+          "w": "du",
+          "s": 2220,
+          "e": 2360
+        },
+        {
+          "w": "ciel",
+          "s": 2360,
+          "e": 2740
+        },
+        {
+          "w": "était",
+          "s": 2740,
+          "e": 3040
+        },
+        {
+          "w": "déjà",
+          "s": 3040,
+          "e": 3400
+        },
+        {
+          "w": "dans",
+          "s": 3400,
+          "e": 3600
+        },
+        {
+          "w": "l'air.",
+          "s": 3600,
+          "e": 3920
+        },
+        {
+          "w": "»",
+          "s": 3920,
+          "e": 4260
+        },
+        {
+          "w": "Alma",
+          "s": 4260,
+          "e": 4520
+        },
+        {
+          "w": "regarde",
+          "s": 4520,
+          "e": 4960
+        },
+        {
+          "w": "le",
+          "s": 4960,
+          "e": 5120
+        },
+        {
+          "w": "nuage",
+          "s": 5120,
+          "e": 5440
+        },
+        {
+          "w": "gris,",
+          "s": 5440,
+          "e": 5820
+        },
+        {
+          "w": "puis",
+          "s": 5900,
+          "e": 6200
+        },
+        {
+          "w": "la",
+          "s": 6200,
+          "e": 6340
+        },
+        {
+          "w": "flaque",
+          "s": 6340,
+          "e": 6660
+        },
+        {
+          "w": "à",
+          "s": 6660,
+          "e": 6780
+        },
+        {
+          "w": "ses",
+          "s": 6780,
+          "e": 6920
+        },
+        {
+          "w": "pieds.",
+          "s": 6920,
+          "e": 7200
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "alma_eau/audio/p03.mp3",
+      "durationMs": 9900,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le lendemain, la flaque est plus petite. Le soleil a tiré l'eau vers le haut. Alma dessine une flèche. Flaque, air, nuage.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 220
+        },
+        {
+          "w": "lendemain,",
+          "s": 220,
+          "e": 860
+        },
+        {
+          "w": "la",
+          "s": 1220,
+          "e": 1480
+        },
+        {
+          "w": "flaque",
+          "s": 1480,
+          "e": 1800
+        },
+        {
+          "w": "est",
+          "s": 1800,
+          "e": 1900
+        },
+        {
+          "w": "plus",
+          "s": 1900,
+          "e": 2060
+        },
+        {
+          "w": "petite.",
+          "s": 2060,
+          "e": 2520
+        },
+        {
+          "w": "Le",
+          "s": 2760,
+          "e": 3280
+        },
+        {
+          "w": "soleil",
+          "s": 3280,
+          "e": 3760
+        },
+        {
+          "w": "a",
+          "s": 3760,
+          "e": 3860
+        },
+        {
+          "w": "tiré",
+          "s": 3860,
+          "e": 4160
+        },
+        {
+          "w": "l'eau",
+          "s": 4160,
+          "e": 4340
+        },
+        {
+          "w": "vers",
+          "s": 4340,
+          "e": 4540
+        },
+        {
+          "w": "le",
+          "s": 4540,
+          "e": 4680
+        },
+        {
+          "w": "haut.",
+          "s": 4680,
+          "e": 4900
+        },
+        {
+          "w": "Alma",
+          "s": 5460,
+          "e": 5760
+        },
+        {
+          "w": "dessine",
+          "s": 5760,
+          "e": 6160
+        },
+        {
+          "w": "une",
+          "s": 6160,
+          "e": 6300
+        },
+        {
+          "w": "flèche",
+          "s": 6300,
+          "e": 6780
+        },
+        {
+          "w": ":",
+          "s": 6780,
+          "e": 7500
+        },
+        {
+          "w": "flaque,",
+          "s": 7500,
+          "e": 7940
+        },
+        {
+          "w": "air,",
+          "s": 8240,
+          "e": 8700
+        },
+        {
+          "w": "nuage.",
+          "s": 9180,
+          "e": 9640
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "alma_eau/audio/p04.mp3",
+      "durationMs": 7184,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Alma arrose le basilic. Cette eau aussi va voyager, dit-elle. La plante boit. Alma ne gaspille pas le reste.",
+      "words": [
+        {
+          "w": "Alma",
+          "s": 0,
+          "e": 320
+        },
+        {
+          "w": "arrose",
+          "s": 320,
+          "e": 760
+        },
+        {
+          "w": "le",
+          "s": 760,
+          "e": 880
+        },
+        {
+          "w": "basilic.",
+          "s": 880,
+          "e": 1400
+        },
+        {
+          "w": "«",
+          "s": 1400,
+          "e": 1620
+        },
+        {
+          "w": "Cette",
+          "s": 1620,
+          "e": 2080
+        },
+        {
+          "w": "eau",
+          "s": 2080,
+          "e": 2280
+        },
+        {
+          "w": "aussi",
+          "s": 2280,
+          "e": 2540
+        },
+        {
+          "w": "va",
+          "s": 2540,
+          "e": 2760
+        },
+        {
+          "w": "voyager",
+          "s": 2760,
+          "e": 3280
+        },
+        {
+          "w": "»,",
+          "s": 3280,
+          "e": 3400
+        },
+        {
+          "w": "dit-elle.",
+          "s": 3400,
+          "e": 3800
+        },
+        {
+          "w": "La",
+          "s": 4160,
+          "e": 4320
+        },
+        {
+          "w": "plante",
+          "s": 4320,
+          "e": 4600
+        },
+        {
+          "w": "boit.",
+          "s": 4600,
+          "e": 4940
+        },
+        {
+          "w": "Alma",
+          "s": 5260,
+          "e": 5660
+        },
+        {
+          "w": "ne",
+          "s": 5660,
+          "e": 5820
+        },
+        {
+          "w": "gaspille",
+          "s": 5820,
+          "e": 6260
+        },
+        {
+          "w": "pas",
+          "s": 6260,
+          "e": 6400
+        },
+        {
+          "w": "le",
+          "s": 6400,
+          "e": 6560
+        },
+        {
+          "w": "reste.",
+          "s": 6560,
+          "e": 6880
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "alma_eau/audio/p05.mp3",
+      "durationMs": 7967,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Au robinet, elle ferme bien. Une goutte de trop, c'est une goutte qui ne sert à personne. Elle l'essuie avec le torchon.",
+      "words": [
+        {
+          "w": "Au",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "robinet,",
+          "s": 180,
+          "e": 580
+        },
+        {
+          "w": "elle",
+          "s": 1180,
+          "e": 1340
+        },
+        {
+          "w": "ferme",
+          "s": 1340,
+          "e": 1720
+        },
+        {
+          "w": "bien.",
+          "s": 1720,
+          "e": 1940
+        },
+        {
+          "w": "Une",
+          "s": 2520,
+          "e": 3000
+        },
+        {
+          "w": "goutte",
+          "s": 3000,
+          "e": 3240
+        },
+        {
+          "w": "de",
+          "s": 3240,
+          "e": 3380
+        },
+        {
+          "w": "trop,",
+          "s": 3380,
+          "e": 3620
+        },
+        {
+          "w": "c'est",
+          "s": 3880,
+          "e": 4320
+        },
+        {
+          "w": "une",
+          "s": 4320,
+          "e": 4460
+        },
+        {
+          "w": "goutte",
+          "s": 4460,
+          "e": 4720
+        },
+        {
+          "w": "qui",
+          "s": 4720,
+          "e": 4860
+        },
+        {
+          "w": "ne",
+          "s": 4860,
+          "e": 5000
+        },
+        {
+          "w": "sert",
+          "s": 5000,
+          "e": 5200
+        },
+        {
+          "w": "à",
+          "s": 5200,
+          "e": 5300
+        },
+        {
+          "w": "personne.",
+          "s": 5300,
+          "e": 5800
+        },
+        {
+          "w": "Elle",
+          "s": 6100,
+          "e": 6500
+        },
+        {
+          "w": "l'essuie",
+          "s": 6500,
+          "e": 6920
+        },
+        {
+          "w": "avec",
+          "s": 6920,
+          "e": 7140
+        },
+        {
+          "w": "le",
+          "s": 7140,
+          "e": 7320
+        },
+        {
+          "w": "torchon.",
+          "s": 7320,
+          "e": 7740
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "alma_eau/audio/p06.mp3",
+      "durationMs": 7811,
+      "matchRatio": 0.895,
+      "precision": 0.895,
+      "missing": [
+        "cases",
+        "revient"
+      ],
+      "extra": [
+        "casses",
+        "reviennent"
+      ],
+      "transcript": "Dans son carnet, trois casses, tombent, montent, reviennent. Alma explique le cycle à voix haute comme une petite maîtresse.",
+      "words": [
+        {
+          "w": "Dans",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "son",
+          "s": 180,
+          "e": 500
+        },
+        {
+          "w": "carnet,",
+          "s": 500,
+          "e": 1000
+        },
+        {
+          "w": "trois",
+          "s": 1200,
+          "e": 1320
+        },
+        {
+          "w": "cases",
+          "s": 1320,
+          "e": 1710
+        },
+        {
+          "w": ":",
+          "s": 1710,
+          "e": 2100
+        },
+        {
+          "w": "tombe,",
+          "s": 2100,
+          "e": 2680
+        },
+        {
+          "w": "monte,",
+          "s": 3020,
+          "e": 3420
+        },
+        {
+          "w": "revient.",
+          "s": 3420,
+          "e": 4400
+        },
+        {
+          "w": "Alma",
+          "s": 4400,
+          "e": 4640
+        },
+        {
+          "w": "explique",
+          "s": 4640,
+          "e": 5120
+        },
+        {
+          "w": "le",
+          "s": 5120,
+          "e": 5280
+        },
+        {
+          "w": "cycle",
+          "s": 5280,
+          "e": 5540
+        },
+        {
+          "w": "à",
+          "s": 5540,
+          "e": 5660
+        },
+        {
+          "w": "voix",
+          "s": 5660,
+          "e": 5800
+        },
+        {
+          "w": "haute,",
+          "s": 5800,
+          "e": 6180
+        },
+        {
+          "w": "comme",
+          "s": 6180,
+          "e": 6500
+        },
+        {
+          "w": "une",
+          "s": 6500,
+          "e": 6640
+        },
+        {
+          "w": "petite",
+          "s": 6640,
+          "e": 6940
+        },
+        {
+          "w": "maîtresse.",
+          "s": 6940,
+          "e": 7520
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "alma_eau/audio/p07.mp3",
+      "durationMs": 7497,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Une nouvelle pluie, Alma sourit. « Ce n'est pas une autre eau magique ! C'est la même histoire qui recommence ! »",
+      "words": [
+        {
+          "w": "Une",
+          "s": 0,
+          "e": 280
+        },
+        {
+          "w": "nouvelle",
+          "s": 280,
+          "e": 720
+        },
+        {
+          "w": "pluie.",
+          "s": 720,
+          "e": 1080
+        },
+        {
+          "w": "Alma",
+          "s": 1420,
+          "e": 1660
+        },
+        {
+          "w": "sourit.",
+          "s": 1660,
+          "e": 2080
+        },
+        {
+          "w": "Ce",
+          "s": 2600,
+          "e": 2740
+        },
+        {
+          "w": "n'est",
+          "s": 2740,
+          "e": 3060
+        },
+        {
+          "w": "pas",
+          "s": 3060,
+          "e": 3320
+        },
+        {
+          "w": "une",
+          "s": 3320,
+          "e": 3640
+        },
+        {
+          "w": "autre",
+          "s": 3640,
+          "e": 3960
+        },
+        {
+          "w": "eau",
+          "s": 3960,
+          "e": 4120
+        },
+        {
+          "w": "magique",
+          "s": 4120,
+          "e": 4780
+        },
+        {
+          "w": ":",
+          "s": 4780,
+          "e": 4980
+        },
+        {
+          "w": "c'est",
+          "s": 4980,
+          "e": 5340
+        },
+        {
+          "w": "la",
+          "s": 5340,
+          "e": 5460
+        },
+        {
+          "w": "même",
+          "s": 5460,
+          "e": 5720
+        },
+        {
+          "w": "histoire",
+          "s": 5720,
+          "e": 6180
+        },
+        {
+          "w": "qui",
+          "s": 6180,
+          "e": 6440
+        },
+        {
+          "w": "recommence.",
+          "s": 6440,
+          "e": 7160
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "alma_eau/audio/p08.mp3",
+      "durationMs": 3709,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "L'eau voyage, nous on la garde, mots magiques.",
+      "words": [
+        {
+          "w": "L'eau",
+          "s": 0,
+          "e": 200
+        },
+        {
+          "w": "voyage.",
+          "s": 200,
+          "e": 500
+        },
+        {
+          "w": "Nous,",
+          "s": 1220,
+          "e": 1560
+        },
+        {
+          "w": "on",
+          "s": 1560,
+          "e": 1720
+        },
+        {
+          "w": "la",
+          "s": 1720,
+          "e": 1840
+        },
+        {
+          "w": "garde.",
+          "s": 1840,
+          "e": 2240
+        },
+        {
+          "w": "Mot",
+          "s": 2740,
+          "e": 2920
+        },
+        {
+          "w": "magique…",
+          "s": 2920,
+          "e": 3400
+        }
+      ]
+    }
+  ]
+}

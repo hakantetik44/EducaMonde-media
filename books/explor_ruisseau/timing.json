@@ -1,0 +1,859 @@
+{
+  "bookId": "gs_explor_ruisseau",
+  "language": "fr",
+  "title": "Le secret du ruisseau",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "explor_ruisseau/audio/p01.mp3",
+      "durationMs": 5747,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le club arrive au ruisseau, l'eau chante sur les cailloux. Léa demande « Où va toute cette eau ? »",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 220
+        },
+        {
+          "w": "club",
+          "s": 220,
+          "e": 460
+        },
+        {
+          "w": "arrive",
+          "s": 460,
+          "e": 740
+        },
+        {
+          "w": "au",
+          "s": 740,
+          "e": 880
+        },
+        {
+          "w": "ruisseau.",
+          "s": 880,
+          "e": 1320
+        },
+        {
+          "w": "L'eau",
+          "s": 1640,
+          "e": 2280
+        },
+        {
+          "w": "chante",
+          "s": 2280,
+          "e": 2500
+        },
+        {
+          "w": "sur",
+          "s": 2500,
+          "e": 2680
+        },
+        {
+          "w": "les",
+          "s": 2680,
+          "e": 2800
+        },
+        {
+          "w": "cailloux.",
+          "s": 2800,
+          "e": 3180
+        },
+        {
+          "w": "Léa",
+          "s": 3480,
+          "e": 3920
+        },
+        {
+          "w": "demande",
+          "s": 3920,
+          "e": 4340
+        },
+        {
+          "w": ":",
+          "s": 4340,
+          "e": 4430
+        },
+        {
+          "w": "«",
+          "s": 4430,
+          "e": 4520
+        },
+        {
+          "w": "Où",
+          "s": 4520,
+          "e": 4900
+        },
+        {
+          "w": "va",
+          "s": 4900,
+          "e": 5020
+        },
+        {
+          "w": "toute",
+          "s": 5020,
+          "e": 5200
+        },
+        {
+          "w": "cette",
+          "s": 5200,
+          "e": 5380
+        },
+        {
+          "w": "eau",
+          "s": 5380,
+          "e": 5580
+        },
+        {
+          "w": "?",
+          "s": 5580,
+          "e": 5663
+        },
+        {
+          "w": "»",
+          "s": 5663,
+          "e": 5747
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "explor_ruisseau/audio/p02.mp3",
+      "durationMs": 5642,
+      "matchRatio": 0.944,
+      "precision": 0.944,
+      "missing": [
+        "sam"
+      ],
+      "extra": [
+        "sans"
+      ],
+      "transcript": "Sans touche une pierre chaude au soleil, l'eau monte en vapeur quand il fait chaud, peut-être ?",
+      "words": [
+        {
+          "w": "Sam",
+          "s": 0,
+          "e": 260
+        },
+        {
+          "w": "touche",
+          "s": 260,
+          "e": 800
+        },
+        {
+          "w": "une",
+          "s": 800,
+          "e": 960
+        },
+        {
+          "w": "pierre",
+          "s": 960,
+          "e": 1500
+        },
+        {
+          "w": "chaude",
+          "s": 1500,
+          "e": 1720
+        },
+        {
+          "w": "au",
+          "s": 1720,
+          "e": 1840
+        },
+        {
+          "w": "soleil.",
+          "s": 1840,
+          "e": 2220
+        },
+        {
+          "w": "«",
+          "s": 2220,
+          "e": 2400
+        },
+        {
+          "w": "L'eau",
+          "s": 2400,
+          "e": 2940
+        },
+        {
+          "w": "monte",
+          "s": 2940,
+          "e": 3380
+        },
+        {
+          "w": "en",
+          "s": 3380,
+          "e": 3500
+        },
+        {
+          "w": "vapeur",
+          "s": 3500,
+          "e": 3920
+        },
+        {
+          "w": "quand",
+          "s": 3920,
+          "e": 4140
+        },
+        {
+          "w": "il",
+          "s": 4140,
+          "e": 4300
+        },
+        {
+          "w": "fait",
+          "s": 4300,
+          "e": 4460
+        },
+        {
+          "w": "chaud…",
+          "s": 4460,
+          "e": 4700
+        },
+        {
+          "w": "peut-être",
+          "s": 4900,
+          "e": 5460
+        },
+        {
+          "w": "?",
+          "s": 5460,
+          "e": 5551
+        },
+        {
+          "w": "»",
+          "s": 5551,
+          "e": 5642
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "explor_ruisseau/audio/p03.mp3",
+      "durationMs": 7497,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Noé montre les nuages. L'eau devient nuage, puis redescend en pluie. Léa dessine un cercle. Terre, ciel, terre.",
+      "words": [
+        {
+          "w": "Noé",
+          "s": 0,
+          "e": 360
+        },
+        {
+          "w": "montre",
+          "s": 360,
+          "e": 620
+        },
+        {
+          "w": "les",
+          "s": 620,
+          "e": 800
+        },
+        {
+          "w": "nuages.",
+          "s": 800,
+          "e": 1240
+        },
+        {
+          "w": "«",
+          "s": 1240,
+          "e": 1460
+        },
+        {
+          "w": "L'eau",
+          "s": 1460,
+          "e": 2000
+        },
+        {
+          "w": "devient",
+          "s": 2000,
+          "e": 2320
+        },
+        {
+          "w": "nuage,",
+          "s": 2320,
+          "e": 2820
+        },
+        {
+          "w": "puis",
+          "s": 2940,
+          "e": 3320
+        },
+        {
+          "w": "redescend",
+          "s": 3320,
+          "e": 3760
+        },
+        {
+          "w": "en",
+          "s": 3760,
+          "e": 3920
+        },
+        {
+          "w": "pluie.",
+          "s": 3920,
+          "e": 4180
+        },
+        {
+          "w": "»",
+          "s": 4180,
+          "e": 4560
+        },
+        {
+          "w": "Léa",
+          "s": 4560,
+          "e": 4900
+        },
+        {
+          "w": "dessine",
+          "s": 4900,
+          "e": 5220
+        },
+        {
+          "w": "un",
+          "s": 5220,
+          "e": 5380
+        },
+        {
+          "w": "cercle",
+          "s": 5380,
+          "e": 5720
+        },
+        {
+          "w": ":",
+          "s": 5720,
+          "e": 6060
+        },
+        {
+          "w": "terre",
+          "s": 6060,
+          "e": 6260
+        },
+        {
+          "w": "→",
+          "s": 6260,
+          "e": 6440
+        },
+        {
+          "w": "ciel",
+          "s": 6440,
+          "e": 6560
+        },
+        {
+          "w": "→",
+          "s": 6560,
+          "e": 6980
+        },
+        {
+          "w": "terre.",
+          "s": 6980,
+          "e": 7080
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "explor_ruisseau/audio/p04.mp3",
+      "durationMs": 6609,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Ils suivent le courant, petites algues, un tétard, un reflet. Observer sans déranger, règles du club.",
+      "words": [
+        {
+          "w": "Ils",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "suivent",
+          "s": 160,
+          "e": 420
+        },
+        {
+          "w": "le",
+          "s": 420,
+          "e": 500
+        },
+        {
+          "w": "courant",
+          "s": 500,
+          "e": 880
+        },
+        {
+          "w": ":",
+          "s": 880,
+          "e": 1020
+        },
+        {
+          "w": "petites",
+          "s": 1020,
+          "e": 1340
+        },
+        {
+          "w": "algues,",
+          "s": 1340,
+          "e": 1840
+        },
+        {
+          "w": "un",
+          "s": 2060,
+          "e": 2260
+        },
+        {
+          "w": "têtard,",
+          "s": 2260,
+          "e": 2720
+        },
+        {
+          "w": "un",
+          "s": 2920,
+          "e": 3100
+        },
+        {
+          "w": "reflet.",
+          "s": 3100,
+          "e": 3500
+        },
+        {
+          "w": "Observer",
+          "s": 4180,
+          "e": 4660
+        },
+        {
+          "w": "sans",
+          "s": 4660,
+          "e": 4860
+        },
+        {
+          "w": "déranger,",
+          "s": 4860,
+          "e": 5360
+        },
+        {
+          "w": "règle",
+          "s": 5780,
+          "e": 6020
+        },
+        {
+          "w": "du",
+          "s": 6020,
+          "e": 6160
+        },
+        {
+          "w": "club.",
+          "s": 6160,
+          "e": 6400
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "explor_ruisseau/audio/p05.mp3",
+      "durationMs": 7236,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Expérience simple, une goutte d'eau sur une pierre au soleil. Elle disparaît. Évaporation, crie Sam.",
+      "words": [
+        {
+          "w": "Expérience",
+          "s": 0,
+          "e": 580
+        },
+        {
+          "w": "simple",
+          "s": 580,
+          "e": 980
+        },
+        {
+          "w": ":",
+          "s": 980,
+          "e": 1240
+        },
+        {
+          "w": "une",
+          "s": 1240,
+          "e": 1560
+        },
+        {
+          "w": "goutte",
+          "s": 1560,
+          "e": 1820
+        },
+        {
+          "w": "d'eau",
+          "s": 1820,
+          "e": 2040
+        },
+        {
+          "w": "sur",
+          "s": 2040,
+          "e": 2280
+        },
+        {
+          "w": "une",
+          "s": 2280,
+          "e": 2420
+        },
+        {
+          "w": "pierre",
+          "s": 2420,
+          "e": 2700
+        },
+        {
+          "w": "au",
+          "s": 2700,
+          "e": 2820
+        },
+        {
+          "w": "soleil.",
+          "s": 2820,
+          "e": 3220
+        },
+        {
+          "w": "Elle",
+          "s": 3460,
+          "e": 3960
+        },
+        {
+          "w": "disparaît…",
+          "s": 3960,
+          "e": 4600
+        },
+        {
+          "w": "«",
+          "s": 4600,
+          "e": 5360
+        },
+        {
+          "w": "Évaporation",
+          "s": 5360,
+          "e": 5920
+        },
+        {
+          "w": "!",
+          "s": 5920,
+          "e": 6230
+        },
+        {
+          "w": "»",
+          "s": 6230,
+          "e": 6540
+        },
+        {
+          "w": "crie",
+          "s": 6540,
+          "e": 6820
+        },
+        {
+          "w": "Sam.",
+          "s": 6820,
+          "e": 6940
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "explor_ruisseau/audio/p06.mp3",
+      "durationMs": 8673,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Dans le carnet, soleil, vapeur, nuages, pluie, ruisseau. Le secret n'est plus secret.",
+      "words": [
+        {
+          "w": "Dans",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "le",
+          "s": 120,
+          "e": 280
+        },
+        {
+          "w": "carnet",
+          "s": 280,
+          "e": 680
+        },
+        {
+          "w": ":",
+          "s": 680,
+          "e": 1100
+        },
+        {
+          "w": "soleil,",
+          "s": 1100,
+          "e": 2000
+        },
+        {
+          "w": "vapeur,",
+          "s": 2300,
+          "e": 3120
+        },
+        {
+          "w": "nuage,",
+          "s": 3860,
+          "e": 4480
+        },
+        {
+          "w": "pluie,",
+          "s": 5060,
+          "e": 5380
+        },
+        {
+          "w": "ruisseau.",
+          "s": 5980,
+          "e": 6380
+        },
+        {
+          "w": "Le",
+          "s": 6960,
+          "e": 7340
+        },
+        {
+          "w": "secret",
+          "s": 7340,
+          "e": 7700
+        },
+        {
+          "w": "n'est",
+          "s": 7700,
+          "e": 7860
+        },
+        {
+          "w": "plus",
+          "s": 7860,
+          "e": 8020
+        },
+        {
+          "w": "secret.",
+          "s": 8020,
+          "e": 8400
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "explor_ruisseau/audio/p07.mp3",
+      "durationMs": 8150,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Devant la classe, ils montrent leur dessin. Un camarade demande, et la neige, aussi de l'eau.",
+      "words": [
+        {
+          "w": "Devant",
+          "s": 0,
+          "e": 340
+        },
+        {
+          "w": "la",
+          "s": 340,
+          "e": 520
+        },
+        {
+          "w": "classe,",
+          "s": 520,
+          "e": 920
+        },
+        {
+          "w": "ils",
+          "s": 1260,
+          "e": 1340
+        },
+        {
+          "w": "montrent",
+          "s": 1340,
+          "e": 1700
+        },
+        {
+          "w": "leur",
+          "s": 1700,
+          "e": 1880
+        },
+        {
+          "w": "dessin.",
+          "s": 1880,
+          "e": 2300
+        },
+        {
+          "w": "Un",
+          "s": 2520,
+          "e": 2840
+        },
+        {
+          "w": "camarade",
+          "s": 2840,
+          "e": 3360
+        },
+        {
+          "w": "demande",
+          "s": 3360,
+          "e": 3760
+        },
+        {
+          "w": ":",
+          "s": 3760,
+          "e": 3860
+        },
+        {
+          "w": "«",
+          "s": 3860,
+          "e": 3960
+        },
+        {
+          "w": "Et",
+          "s": 3960,
+          "e": 4200
+        },
+        {
+          "w": "la",
+          "s": 4200,
+          "e": 4320
+        },
+        {
+          "w": "neige",
+          "s": 4320,
+          "e": 4680
+        },
+        {
+          "w": "?",
+          "s": 4680,
+          "e": 4745
+        },
+        {
+          "w": "»",
+          "s": 4745,
+          "e": 4810
+        },
+        {
+          "w": "—",
+          "s": 4810,
+          "e": 4875
+        },
+        {
+          "w": "«",
+          "s": 4875,
+          "e": 4940
+        },
+        {
+          "w": "Aussi",
+          "s": 4940,
+          "e": 5380
+        },
+        {
+          "w": "de",
+          "s": 5380,
+          "e": 5540
+        },
+        {
+          "w": "l'eau",
+          "s": 5540,
+          "e": 5800
+        },
+        {
+          "w": "!",
+          "s": 5800,
+          "e": 6975
+        },
+        {
+          "w": "»",
+          "s": 6975,
+          "e": 8150
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "explor_ruisseau/audio/p08.mp3",
+      "durationMs": 4206,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le club range les bottes. Demain, le ciel de nuit. Mot magique.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "club",
+          "s": 140,
+          "e": 400
+        },
+        {
+          "w": "range",
+          "s": 400,
+          "e": 700
+        },
+        {
+          "w": "les",
+          "s": 700,
+          "e": 880
+        },
+        {
+          "w": "bottes.",
+          "s": 880,
+          "e": 1300
+        },
+        {
+          "w": "Demain",
+          "s": 1520,
+          "e": 1940
+        },
+        {
+          "w": ":",
+          "s": 1940,
+          "e": 2120
+        },
+        {
+          "w": "le",
+          "s": 2120,
+          "e": 2340
+        },
+        {
+          "w": "ciel",
+          "s": 2340,
+          "e": 2580
+        },
+        {
+          "w": "de",
+          "s": 2580,
+          "e": 2720
+        },
+        {
+          "w": "nuit.",
+          "s": 2720,
+          "e": 2920
+        },
+        {
+          "w": "Mot",
+          "s": 3340,
+          "e": 3520
+        },
+        {
+          "w": "magique…",
+          "s": 3520,
+          "e": 3980
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,853 @@
+{
+  "bookId": "gs_explor_foret",
+  "language": "fr",
+  "title": "Exploration en forêt",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "explor_foret/audio/p01.mp3",
+      "durationMs": 8307,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Léa, Sam et Noé se réunissent sous le Grand Chêne. Club des explorateurs. Mission. Observer la forêt.",
+      "words": [
+        {
+          "w": "Léa,",
+          "s": 0,
+          "e": 440
+        },
+        {
+          "w": "Sam",
+          "s": 820,
+          "e": 1060
+        },
+        {
+          "w": "et",
+          "s": 1060,
+          "e": 1280
+        },
+        {
+          "w": "Noé",
+          "s": 1280,
+          "e": 1660
+        },
+        {
+          "w": "se",
+          "s": 1660,
+          "e": 2160
+        },
+        {
+          "w": "réunissent",
+          "s": 2160,
+          "e": 2600
+        },
+        {
+          "w": "sous",
+          "s": 2600,
+          "e": 2740
+        },
+        {
+          "w": "le",
+          "s": 2740,
+          "e": 2860
+        },
+        {
+          "w": "grand",
+          "s": 2860,
+          "e": 3080
+        },
+        {
+          "w": "chêne.",
+          "s": 3080,
+          "e": 3480
+        },
+        {
+          "w": "«",
+          "s": 3480,
+          "e": 3720
+        },
+        {
+          "w": "Club",
+          "s": 3720,
+          "e": 4300
+        },
+        {
+          "w": "des",
+          "s": 4300,
+          "e": 4600
+        },
+        {
+          "w": "explorateurs,",
+          "s": 4600,
+          "e": 5480
+        },
+        {
+          "w": "mission",
+          "s": 5880,
+          "e": 6480
+        },
+        {
+          "w": ":",
+          "s": 6480,
+          "e": 6860
+        },
+        {
+          "w": "observer",
+          "s": 6860,
+          "e": 7580
+        },
+        {
+          "w": "la",
+          "s": 7580,
+          "e": 7760
+        },
+        {
+          "w": "forêt",
+          "s": 7760,
+          "e": 8060
+        },
+        {
+          "w": "!",
+          "s": 8060,
+          "e": 8183
+        },
+        {
+          "w": "»",
+          "s": 8183,
+          "e": 8307
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "explor_foret/audio/p02.mp3",
+      "durationMs": 4676,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Léa ramasse une feuille dentelée et une feuille ronde. Elle ne se ressemble pas. Pourquoi ?",
+      "words": [
+        {
+          "w": "Léa",
+          "s": 0,
+          "e": 400
+        },
+        {
+          "w": "ramasse",
+          "s": 400,
+          "e": 820
+        },
+        {
+          "w": "une",
+          "s": 820,
+          "e": 960
+        },
+        {
+          "w": "feuille",
+          "s": 960,
+          "e": 1160
+        },
+        {
+          "w": "dentelée",
+          "s": 1160,
+          "e": 1580
+        },
+        {
+          "w": "et",
+          "s": 1580,
+          "e": 1740
+        },
+        {
+          "w": "une",
+          "s": 1740,
+          "e": 1880
+        },
+        {
+          "w": "feuille",
+          "s": 1880,
+          "e": 2160
+        },
+        {
+          "w": "ronde.",
+          "s": 2160,
+          "e": 2500
+        },
+        {
+          "w": "«",
+          "s": 2500,
+          "e": 2680
+        },
+        {
+          "w": "Elles",
+          "s": 2680,
+          "e": 3000
+        },
+        {
+          "w": "ne",
+          "s": 3000,
+          "e": 3100
+        },
+        {
+          "w": "se",
+          "s": 3100,
+          "e": 3260
+        },
+        {
+          "w": "ressemblent",
+          "s": 3260,
+          "e": 3580
+        },
+        {
+          "w": "pas.",
+          "s": 3580,
+          "e": 3880
+        },
+        {
+          "w": "Pourquoi",
+          "s": 4040,
+          "e": 4300
+        },
+        {
+          "w": "?",
+          "s": 4300,
+          "e": 4488
+        },
+        {
+          "w": "»",
+          "s": 4488,
+          "e": 4676
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "explor_foret/audio/p03.mp3",
+      "durationMs": 6687,
+      "matchRatio": 0.95,
+      "precision": 0.905,
+      "missing": [
+        "sam"
+      ],
+      "extra": [
+        "ca",
+        "me"
+      ],
+      "transcript": "Ça me propose une hypothèse. Peut-être que chaque arbre a sa feuille. Noé not tout dans le carnet du club.",
+      "words": [
+        {
+          "w": "Sam",
+          "s": 0,
+          "e": 340
+        },
+        {
+          "w": "propose",
+          "s": 340,
+          "e": 660
+        },
+        {
+          "w": "une",
+          "s": 660,
+          "e": 840
+        },
+        {
+          "w": "hypothèse",
+          "s": 840,
+          "e": 1400
+        },
+        {
+          "w": ":",
+          "s": 1400,
+          "e": 1480
+        },
+        {
+          "w": "«",
+          "s": 1480,
+          "e": 1560
+        },
+        {
+          "w": "Peut-être",
+          "s": 1560,
+          "e": 2120
+        },
+        {
+          "w": "que",
+          "s": 2120,
+          "e": 2300
+        },
+        {
+          "w": "chaque",
+          "s": 2300,
+          "e": 2520
+        },
+        {
+          "w": "arbre",
+          "s": 2520,
+          "e": 2800
+        },
+        {
+          "w": "a",
+          "s": 2800,
+          "e": 2920
+        },
+        {
+          "w": "sa",
+          "s": 2920,
+          "e": 3080
+        },
+        {
+          "w": "feuille.",
+          "s": 3080,
+          "e": 3420
+        },
+        {
+          "w": "»",
+          "s": 3420,
+          "e": 3840
+        },
+        {
+          "w": "Noé",
+          "s": 3840,
+          "e": 4300
+        },
+        {
+          "w": "note",
+          "s": 4300,
+          "e": 4540
+        },
+        {
+          "w": "tout",
+          "s": 4540,
+          "e": 5020
+        },
+        {
+          "w": "dans",
+          "s": 5020,
+          "e": 5300
+        },
+        {
+          "w": "le",
+          "s": 5300,
+          "e": 5480
+        },
+        {
+          "w": "carnet",
+          "s": 5480,
+          "e": 5920
+        },
+        {
+          "w": "du",
+          "s": 5920,
+          "e": 6100
+        },
+        {
+          "w": "club.",
+          "s": 6100,
+          "e": 6480
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "explor_foret/audio/p04.mp3",
+      "durationMs": 6531,
+      "matchRatio": 0.944,
+      "precision": 0.944,
+      "missing": [
+        "sept"
+      ],
+      "extra": [
+        "7"
+      ],
+      "transcript": "Sous une écorce, une coccinelle marche. Elle a, 7 points, compte Léa. Personne ne la touche. On regarde.",
+      "words": [
+        {
+          "w": "Sous",
+          "s": 0,
+          "e": 280
+        },
+        {
+          "w": "une",
+          "s": 280,
+          "e": 420
+        },
+        {
+          "w": "écorce,",
+          "s": 420,
+          "e": 940
+        },
+        {
+          "w": "une",
+          "s": 1140,
+          "e": 1280
+        },
+        {
+          "w": "coccinelle",
+          "s": 1280,
+          "e": 1840
+        },
+        {
+          "w": "marche.",
+          "s": 1840,
+          "e": 2160
+        },
+        {
+          "w": "«",
+          "s": 2160,
+          "e": 2380
+        },
+        {
+          "w": "Elle",
+          "s": 2380,
+          "e": 2520
+        },
+        {
+          "w": "a",
+          "s": 2520,
+          "e": 2680
+        },
+        {
+          "w": "sept",
+          "s": 2680,
+          "e": 2900
+        },
+        {
+          "w": "points",
+          "s": 2900,
+          "e": 3180
+        },
+        {
+          "w": "»,",
+          "s": 3180,
+          "e": 3280
+        },
+        {
+          "w": "compte",
+          "s": 3280,
+          "e": 3500
+        },
+        {
+          "w": "Léa.",
+          "s": 3500,
+          "e": 3760
+        },
+        {
+          "w": "Personne",
+          "s": 3980,
+          "e": 4460
+        },
+        {
+          "w": "ne",
+          "s": 4460,
+          "e": 4540
+        },
+        {
+          "w": "la",
+          "s": 4540,
+          "e": 4660
+        },
+        {
+          "w": "touche",
+          "s": 4660,
+          "e": 5040
+        },
+        {
+          "w": ":",
+          "s": 5040,
+          "e": 5300
+        },
+        {
+          "w": "on",
+          "s": 5300,
+          "e": 5740
+        },
+        {
+          "w": "regarde.",
+          "s": 5740,
+          "e": 6200
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "explor_foret/audio/p05.mp3",
+      "durationMs": 5799,
+      "matchRatio": 0.929,
+      "precision": 0.929,
+      "missing": [
+        "ferment"
+      ],
+      "extra": [
+        "fermant"
+      ],
+      "transcript": "Il fermant les yeux une minute, vent, oiseau, craquement, la forêt parle sans mots.",
+      "words": [
+        {
+          "w": "Ils",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "ferment",
+          "s": 180,
+          "e": 600
+        },
+        {
+          "w": "les",
+          "s": 600,
+          "e": 760
+        },
+        {
+          "w": "yeux",
+          "s": 760,
+          "e": 920
+        },
+        {
+          "w": "une",
+          "s": 920,
+          "e": 1120
+        },
+        {
+          "w": "minute.",
+          "s": 1120,
+          "e": 1500
+        },
+        {
+          "w": "Vent,",
+          "s": 1980,
+          "e": 2280
+        },
+        {
+          "w": "oiseaux,",
+          "s": 2600,
+          "e": 3160
+        },
+        {
+          "w": "craquement.",
+          "s": 3560,
+          "e": 3960
+        },
+        {
+          "w": "La",
+          "s": 4440,
+          "e": 4680
+        },
+        {
+          "w": "forêt",
+          "s": 4680,
+          "e": 4960
+        },
+        {
+          "w": "parle",
+          "s": 4960,
+          "e": 5240
+        },
+        {
+          "w": "sans",
+          "s": 5240,
+          "e": 5440
+        },
+        {
+          "w": "mots.",
+          "s": 5440,
+          "e": 5640
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "explor_foret/audio/p06.mp3",
+      "durationMs": 5329,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Retour au banc, il dessine feuilles et insectes. Demain, on vérifiera près du ruisseau, dit Noé.",
+      "words": [
+        {
+          "w": "Retour",
+          "s": 0,
+          "e": 440
+        },
+        {
+          "w": "au",
+          "s": 440,
+          "e": 580
+        },
+        {
+          "w": "banc",
+          "s": 580,
+          "e": 700
+        },
+        {
+          "w": ":",
+          "s": 700,
+          "e": 980
+        },
+        {
+          "w": "ils",
+          "s": 980,
+          "e": 1060
+        },
+        {
+          "w": "dessinent",
+          "s": 1060,
+          "e": 1480
+        },
+        {
+          "w": "feuilles",
+          "s": 1480,
+          "e": 1880
+        },
+        {
+          "w": "et",
+          "s": 1880,
+          "e": 2020
+        },
+        {
+          "w": "insecte.",
+          "s": 2020,
+          "e": 2600
+        },
+        {
+          "w": "«",
+          "s": 2600,
+          "e": 2780
+        },
+        {
+          "w": "Demain,",
+          "s": 2780,
+          "e": 3100
+        },
+        {
+          "w": "on",
+          "s": 3220,
+          "e": 3380
+        },
+        {
+          "w": "vérifiera",
+          "s": 3380,
+          "e": 3940
+        },
+        {
+          "w": "près",
+          "s": 3940,
+          "e": 4100
+        },
+        {
+          "w": "du",
+          "s": 4100,
+          "e": 4280
+        },
+        {
+          "w": "ruisseau",
+          "s": 4280,
+          "e": 4660
+        },
+        {
+          "w": "»,",
+          "s": 4660,
+          "e": 4800
+        },
+        {
+          "w": "dit",
+          "s": 4800,
+          "e": 4880
+        },
+        {
+          "w": "Noé.",
+          "s": 4880,
+          "e": 5120
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "explor_foret/audio/p07.mp3",
+      "durationMs": 8829,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "À la classe, ils partagent, nous avons observé, puis imaginé pourquoi. La maîtresse applaudit leur méthode.",
+      "words": [
+        {
+          "w": "À",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "la",
+          "s": 120,
+          "e": 380
+        },
+        {
+          "w": "classe,",
+          "s": 380,
+          "e": 900
+        },
+        {
+          "w": "ils",
+          "s": 1060,
+          "e": 1280
+        },
+        {
+          "w": "partagent",
+          "s": 1280,
+          "e": 2100
+        },
+        {
+          "w": ":",
+          "s": 2100,
+          "e": 2160
+        },
+        {
+          "w": "«",
+          "s": 2160,
+          "e": 2220
+        },
+        {
+          "w": "Nous",
+          "s": 2200,
+          "e": 2560
+        },
+        {
+          "w": "avons",
+          "s": 2560,
+          "e": 2880
+        },
+        {
+          "w": "observé,",
+          "s": 2880,
+          "e": 3740
+        },
+        {
+          "w": "puis",
+          "s": 3840,
+          "e": 4180
+        },
+        {
+          "w": "imaginé",
+          "s": 4180,
+          "e": 4860
+        },
+        {
+          "w": "pourquoi.",
+          "s": 4860,
+          "e": 5280
+        },
+        {
+          "w": "»",
+          "s": 5280,
+          "e": 5700
+        },
+        {
+          "w": "La",
+          "s": 5700,
+          "e": 6260
+        },
+        {
+          "w": "maîtresse",
+          "s": 6260,
+          "e": 6940
+        },
+        {
+          "w": "applaudit",
+          "s": 6940,
+          "e": 7780
+        },
+        {
+          "w": "leur",
+          "s": 7780,
+          "e": 8040
+        },
+        {
+          "w": "méthode.",
+          "s": 8040,
+          "e": 8600
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "explor_foret/audio/p08.mp3",
+      "durationMs": 5956,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le club range la boussole. La forêt garde encore des secrets. Mot magique.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 220
+        },
+        {
+          "w": "club",
+          "s": 220,
+          "e": 680
+        },
+        {
+          "w": "range",
+          "s": 680,
+          "e": 1220
+        },
+        {
+          "w": "la",
+          "s": 1220,
+          "e": 1380
+        },
+        {
+          "w": "boussole.",
+          "s": 1380,
+          "e": 1900
+        },
+        {
+          "w": "La",
+          "s": 2140,
+          "e": 2540
+        },
+        {
+          "w": "forêt",
+          "s": 2540,
+          "e": 2900
+        },
+        {
+          "w": "garde",
+          "s": 2900,
+          "e": 3300
+        },
+        {
+          "w": "encore",
+          "s": 3300,
+          "e": 3700
+        },
+        {
+          "w": "des",
+          "s": 3700,
+          "e": 3920
+        },
+        {
+          "w": "secrets.",
+          "s": 3920,
+          "e": 4320
+        },
+        {
+          "w": "Mot",
+          "s": 4760,
+          "e": 5120
+        },
+        {
+          "w": "magique…",
+          "s": 5120,
+          "e": 5680
+        }
+      ]
+    }
+  ]
+}

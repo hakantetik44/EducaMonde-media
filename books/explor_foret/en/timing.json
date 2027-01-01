@@ -1,0 +1,774 @@
+{
+  "bookId": "gs_explor_foret",
+  "language": "en",
+  "title": "Forest Exploration",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "explor_foret/en/audio/p01.mp3",
+      "durationMs": 11259,
+      "matchRatio": 1.0,
+      "text": "Léa, Sam and Noé meet under the big oak. “Explorers’ Club, mission: observe the forest,” whispers Léa. They put on their boots.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Léa,",
+          "s": 100,
+          "e": 608
+        },
+        {
+          "w": "Sam",
+          "s": 870,
+          "e": 1393
+        },
+        {
+          "w": "and",
+          "s": 1451,
+          "e": 1669
+        },
+        {
+          "w": "Noé",
+          "s": 1684,
+          "e": 1872
+        },
+        {
+          "w": "meet",
+          "s": 1887,
+          "e": 2119
+        },
+        {
+          "w": "under",
+          "s": 2134,
+          "e": 2366
+        },
+        {
+          "w": "the",
+          "s": 2381,
+          "e": 2482
+        },
+        {
+          "w": "big",
+          "s": 2498,
+          "e": 2745
+        },
+        {
+          "w": "oak.",
+          "s": 2759,
+          "e": 3151
+        },
+        {
+          "w": "“Explorers’",
+          "s": 3581,
+          "e": 4554
+        },
+        {
+          "w": "Club,",
+          "s": 4570,
+          "e": 4962
+        },
+        {
+          "w": "mission:",
+          "s": 5340,
+          "e": 5935
+        },
+        {
+          "w": "observe",
+          "s": 6387,
+          "e": 6924
+        },
+        {
+          "w": "the",
+          "s": 6939,
+          "e": 7055
+        },
+        {
+          "w": "forest,”",
+          "s": 7070,
+          "e": 7811
+        },
+        {
+          "w": "whispers",
+          "s": 7956,
+          "e": 8595
+        },
+        {
+          "w": "Léa.",
+          "s": 8611,
+          "e": 9076
+        },
+        {
+          "w": "They",
+          "s": 9497,
+          "e": 9729
+        },
+        {
+          "w": "put",
+          "s": 9744,
+          "e": 9962
+        },
+        {
+          "w": "on",
+          "s": 9977,
+          "e": 10078
+        },
+        {
+          "w": "their",
+          "s": 10093,
+          "e": 10252
+        },
+        {
+          "w": "boots.",
+          "s": 10268,
+          "e": 10805
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "explor_foret/en/audio/p02.mp3",
+      "durationMs": 6713,
+      "matchRatio": 1.0,
+      "text": "Léa picks up a jagged leaf and a round leaf. “They do not look the same. Why?”",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Léa",
+          "s": 100,
+          "e": 477
+        },
+        {
+          "w": "picks",
+          "s": 492,
+          "e": 840
+        },
+        {
+          "w": "up",
+          "s": 855,
+          "e": 1014
+        },
+        {
+          "w": "a",
+          "s": 1030,
+          "e": 1117
+        },
+        {
+          "w": "jagged",
+          "s": 1131,
+          "e": 1639
+        },
+        {
+          "w": "leaf",
+          "s": 1655,
+          "e": 2091
+        },
+        {
+          "w": "and",
+          "s": 2236,
+          "e": 2381
+        },
+        {
+          "w": "a",
+          "s": 2396,
+          "e": 2468
+        },
+        {
+          "w": "round",
+          "s": 2483,
+          "e": 2817
+        },
+        {
+          "w": "leaf.",
+          "s": 2832,
+          "e": 3326
+        },
+        {
+          "w": "“They",
+          "s": 3756,
+          "e": 3988
+        },
+        {
+          "w": "do",
+          "s": 4003,
+          "e": 4119
+        },
+        {
+          "w": "not",
+          "s": 4134,
+          "e": 4337
+        },
+        {
+          "w": "look",
+          "s": 4352,
+          "e": 4497
+        },
+        {
+          "w": "the",
+          "s": 4512,
+          "e": 4613
+        },
+        {
+          "w": "same.",
+          "s": 4628,
+          "e": 5194
+        },
+        {
+          "w": "Why?”",
+          "s": 5616,
+          "e": 6226
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "explor_foret/en/audio/p03.mp3",
+      "durationMs": 7628,
+      "matchRatio": 1.0,
+      "text": "Sam offers a hypothesis: “Maybe each tree has its own leaf.” Noé writes everything in the notebook.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sam",
+          "s": 100,
+          "e": 477
+        },
+        {
+          "w": "offers",
+          "s": 492,
+          "e": 913
+        },
+        {
+          "w": "a",
+          "s": 928,
+          "e": 988
+        },
+        {
+          "w": "hypothesis:",
+          "s": 1001,
+          "e": 2062
+        },
+        {
+          "w": "“Maybe",
+          "s": 2440,
+          "e": 2774
+        },
+        {
+          "w": "each",
+          "s": 2788,
+          "e": 3035
+        },
+        {
+          "w": "tree",
+          "s": 3050,
+          "e": 3369
+        },
+        {
+          "w": "has",
+          "s": 3384,
+          "e": 3616
+        },
+        {
+          "w": "its",
+          "s": 3631,
+          "e": 3776
+        },
+        {
+          "w": "own",
+          "s": 3791,
+          "e": 4023
+        },
+        {
+          "w": "leaf.”",
+          "s": 4038,
+          "e": 4561
+        },
+        {
+          "w": "Noé",
+          "s": 4991,
+          "e": 5339
+        },
+        {
+          "w": "writes",
+          "s": 5355,
+          "e": 5674
+        },
+        {
+          "w": "everything",
+          "s": 5805,
+          "e": 6313
+        },
+        {
+          "w": "in",
+          "s": 6329,
+          "e": 6401
+        },
+        {
+          "w": "the",
+          "s": 6416,
+          "e": 6488
+        },
+        {
+          "w": "notebook.",
+          "s": 6503,
+          "e": 7142
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "explor_foret/en/audio/p04.mp3",
+      "durationMs": 10397,
+      "matchRatio": 1.0,
+      "text": "Under some bark, a ladybird walks. “She has seven spots,” Léa counts. Nobody touches her: we observe, we respect.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Under",
+          "s": 100,
+          "e": 506
+        },
+        {
+          "w": "some",
+          "s": 521,
+          "e": 739
+        },
+        {
+          "w": "bark,",
+          "s": 754,
+          "e": 1160
+        },
+        {
+          "w": "a",
+          "s": 1277,
+          "e": 1349
+        },
+        {
+          "w": "ladybird",
+          "s": 1379,
+          "e": 2062
+        },
+        {
+          "w": "walks.",
+          "s": 2076,
+          "e": 2686
+        },
+        {
+          "w": "“She",
+          "s": 3116,
+          "e": 3421
+        },
+        {
+          "w": "has",
+          "s": 3436,
+          "e": 3624
+        },
+        {
+          "w": "seven",
+          "s": 3640,
+          "e": 4032
+        },
+        {
+          "w": "spots,”",
+          "s": 4047,
+          "e": 4701
+        },
+        {
+          "w": "Léa",
+          "s": 4802,
+          "e": 5078
+        },
+        {
+          "w": "counts.",
+          "s": 5093,
+          "e": 5732
+        },
+        {
+          "w": "Nobody",
+          "s": 6154,
+          "e": 6764
+        },
+        {
+          "w": "touches",
+          "s": 6779,
+          "e": 7258
+        },
+        {
+          "w": "her:",
+          "s": 7273,
+          "e": 7549
+        },
+        {
+          "w": "we",
+          "s": 7942,
+          "e": 8130
+        },
+        {
+          "w": "observe,",
+          "s": 8145,
+          "e": 8799
+        },
+        {
+          "w": "we",
+          "s": 8930,
+          "e": 9162
+        },
+        {
+          "w": "respect.",
+          "s": 9177,
+          "e": 9932
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "explor_foret/en/audio/p05.mp3",
+      "durationMs": 8020,
+      "matchRatio": 1.0,
+      "text": "They close their eyes for one minute. Wind, birds, a crack. The forest speaks without words.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "They",
+          "s": 100,
+          "e": 710
+        },
+        {
+          "w": "close",
+          "s": 100,
+          "e": 710
+        },
+        {
+          "w": "their",
+          "s": 725,
+          "e": 899
+        },
+        {
+          "w": "eyes",
+          "s": 913,
+          "e": 1407
+        },
+        {
+          "w": "for",
+          "s": 1422,
+          "e": 1610
+        },
+        {
+          "w": "one",
+          "s": 1626,
+          "e": 1829
+        },
+        {
+          "w": "minute.",
+          "s": 1844,
+          "e": 2367
+        },
+        {
+          "w": "Wind,",
+          "s": 2797,
+          "e": 3392
+        },
+        {
+          "w": "birds,",
+          "s": 3538,
+          "e": 4104
+        },
+        {
+          "w": "a",
+          "s": 4148,
+          "e": 4235
+        },
+        {
+          "w": "crack.",
+          "s": 4250,
+          "e": 4802
+        },
+        {
+          "w": "The",
+          "s": 5224,
+          "e": 5427
+        },
+        {
+          "w": "forest",
+          "s": 5442,
+          "e": 6052
+        },
+        {
+          "w": "speaks",
+          "s": 6067,
+          "e": 6517
+        },
+        {
+          "w": "without",
+          "s": 6532,
+          "e": 6895
+        },
+        {
+          "w": "words.",
+          "s": 6910,
+          "e": 7535
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "explor_foret/en/audio/p06.mp3",
+      "durationMs": 7419,
+      "matchRatio": 1.0,
+      "text": "Back on the bench: they draw leaves and the insect. “Tomorrow we will check near the stream,” says Noé.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Back",
+          "s": 100,
+          "e": 477
+        },
+        {
+          "w": "on",
+          "s": 492,
+          "e": 579
+        },
+        {
+          "w": "the",
+          "s": 594,
+          "e": 681
+        },
+        {
+          "w": "bench:",
+          "s": 695,
+          "e": 1174
+        },
+        {
+          "w": "they",
+          "s": 1538,
+          "e": 1726
+        },
+        {
+          "w": "draw",
+          "s": 1742,
+          "e": 2047
+        },
+        {
+          "w": "leaves",
+          "s": 2062,
+          "e": 2643
+        },
+        {
+          "w": "and",
+          "s": 2658,
+          "e": 2890
+        },
+        {
+          "w": "the",
+          "s": 2905,
+          "e": 2977
+        },
+        {
+          "w": "insect.",
+          "s": 2992,
+          "e": 3660
+        },
+        {
+          "w": "“Tomorrow",
+          "s": 4090,
+          "e": 4729
+        },
+        {
+          "w": "we",
+          "s": 4744,
+          "e": 4845
+        },
+        {
+          "w": "will",
+          "s": 4861,
+          "e": 5006
+        },
+        {
+          "w": "check",
+          "s": 5020,
+          "e": 5310
+        },
+        {
+          "w": "near",
+          "s": 5326,
+          "e": 5514
+        },
+        {
+          "w": "the",
+          "s": 5529,
+          "e": 5616
+        },
+        {
+          "w": "stream,”",
+          "s": 5631,
+          "e": 6168
+        },
+        {
+          "w": "says",
+          "s": 6256,
+          "e": 6546
+        },
+        {
+          "w": "Noé.",
+          "s": 6561,
+          "e": 6967
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "explor_foret/en/audio/p07.mp3",
+      "durationMs": 7576,
+      "matchRatio": 1.0,
+      "text": "In class they share: “We observed, then imagined why.” The teacher applauds their curiosity.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 376
+        },
+        {
+          "w": "class",
+          "s": 390,
+          "e": 869
+        },
+        {
+          "w": "they",
+          "s": 884,
+          "e": 1029
+        },
+        {
+          "w": "share:",
+          "s": 1044,
+          "e": 1596
+        },
+        {
+          "w": "“We",
+          "s": 1916,
+          "e": 2119
+        },
+        {
+          "w": "observed,",
+          "s": 2134,
+          "e": 2817
+        },
+        {
+          "w": "then",
+          "s": 3094,
+          "e": 3253
+        },
+        {
+          "w": "imagined",
+          "s": 3268,
+          "e": 3849
+        },
+        {
+          "w": "why.”",
+          "s": 3864,
+          "e": 4387
+        },
+        {
+          "w": "The",
+          "s": 4817,
+          "e": 5020
+        },
+        {
+          "w": "teacher",
+          "s": 5035,
+          "e": 5456
+        },
+        {
+          "w": "applauds",
+          "s": 5471,
+          "e": 5965
+        },
+        {
+          "w": "their",
+          "s": 5980,
+          "e": 6168
+        },
+        {
+          "w": "curiosity.",
+          "s": 6183,
+          "e": 7113
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "explor_foret/en/audio/p08.mp3",
+      "durationMs": 6870,
+      "matchRatio": 1.0,
+      "text": "The club puts away the compass. The forest still keeps secrets. Magic word…",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 288
+        },
+        {
+          "w": "club",
+          "s": 303,
+          "e": 666
+        },
+        {
+          "w": "puts",
+          "s": 681,
+          "e": 942
+        },
+        {
+          "w": "away",
+          "s": 957,
+          "e": 1218
+        },
+        {
+          "w": "the",
+          "s": 1233,
+          "e": 1349
+        },
+        {
+          "w": "compass.",
+          "s": 1364,
+          "e": 2090
+        },
+        {
+          "w": "The",
+          "s": 2520,
+          "e": 2723
+        },
+        {
+          "w": "forest",
+          "s": 2738,
+          "e": 3464
+        },
+        {
+          "w": "still",
+          "s": 3480,
+          "e": 3843
+        },
+        {
+          "w": "keeps",
+          "s": 3858,
+          "e": 4163
+        },
+        {
+          "w": "secrets.",
+          "s": 4177,
+          "e": 4860
+        },
+        {
+          "w": "Magic",
+          "s": 5282,
+          "e": 5892
+        },
+        {
+          "w": "word…",
+          "s": 5907,
+          "e": 6386
+        }
+      ]
+    }
+  ]
+}

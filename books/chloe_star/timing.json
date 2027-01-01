@@ -1,0 +1,2416 @@
+{
+  "bookId": "gs_chloe_star",
+  "language": "fr",
+  "title": "Le Secret de l'Étoile",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "chloe_star/audio/p01.mp3",
+      "durationMs": 13793,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Chloé adore l'espace. Chaque soir, elle regarde les étoiles par sa fenêtre. Ce soir, une traînée de lumière traverse le ciel. Une étoile filante ! « Je dois la trouver ! » s'exclame-t-elle avec enthousiasme.",
+      "words": [
+        {
+          "w": "Chloé",
+          "s": 0,
+          "e": 320
+        },
+        {
+          "w": "adore",
+          "s": 320,
+          "e": 540
+        },
+        {
+          "w": "l'espace.",
+          "s": 540,
+          "e": 1120
+        },
+        {
+          "w": "Chaque",
+          "s": 1360,
+          "e": 1800
+        },
+        {
+          "w": "soir,",
+          "s": 1800,
+          "e": 2000
+        },
+        {
+          "w": "elle",
+          "s": 2120,
+          "e": 2180
+        },
+        {
+          "w": "regarde",
+          "s": 2180,
+          "e": 2460
+        },
+        {
+          "w": "les",
+          "s": 2460,
+          "e": 2620
+        },
+        {
+          "w": "étoiles",
+          "s": 2620,
+          "e": 2880
+        },
+        {
+          "w": "par",
+          "s": 2880,
+          "e": 3040
+        },
+        {
+          "w": "sa",
+          "s": 3040,
+          "e": 3180
+        },
+        {
+          "w": "fenêtre.",
+          "s": 3180,
+          "e": 3600
+        },
+        {
+          "w": "Ce",
+          "s": 3940,
+          "e": 4400
+        },
+        {
+          "w": "soir,",
+          "s": 4400,
+          "e": 4820
+        },
+        {
+          "w": "une",
+          "s": 5200,
+          "e": 5460
+        },
+        {
+          "w": "traînée",
+          "s": 5460,
+          "e": 5920
+        },
+        {
+          "w": "de",
+          "s": 5920,
+          "e": 6040
+        },
+        {
+          "w": "lumière",
+          "s": 6040,
+          "e": 6420
+        },
+        {
+          "w": "traverse",
+          "s": 6420,
+          "e": 6940
+        },
+        {
+          "w": "le",
+          "s": 6940,
+          "e": 7260
+        },
+        {
+          "w": "ciel",
+          "s": 7260,
+          "e": 7560
+        },
+        {
+          "w": ":",
+          "s": 7560,
+          "e": 7760
+        },
+        {
+          "w": "une",
+          "s": 7760,
+          "e": 8240
+        },
+        {
+          "w": "étoile",
+          "s": 8240,
+          "e": 8840
+        },
+        {
+          "w": "filante",
+          "s": 8840,
+          "e": 9680
+        },
+        {
+          "w": "!",
+          "s": 9680,
+          "e": 10000
+        },
+        {
+          "w": "«",
+          "s": 10000,
+          "e": 10320
+        },
+        {
+          "w": "Je",
+          "s": 10320,
+          "e": 10480
+        },
+        {
+          "w": "dois",
+          "s": 10480,
+          "e": 10740
+        },
+        {
+          "w": "la",
+          "s": 10740,
+          "e": 10920
+        },
+        {
+          "w": "trouver",
+          "s": 10920,
+          "e": 11260
+        },
+        {
+          "w": "!",
+          "s": 11260,
+          "e": 11420
+        },
+        {
+          "w": "»",
+          "s": 11420,
+          "e": 11580
+        },
+        {
+          "w": "s'exclame-t-elle",
+          "s": 11580,
+          "e": 12380
+        },
+        {
+          "w": "avec",
+          "s": 12380,
+          "e": 12700
+        },
+        {
+          "w": "enthousiasme.",
+          "s": 12700,
+          "e": 13480
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "chloe_star/audio/p02.mp3",
+      "durationMs": 12983,
+      "matchRatio": 0.974,
+      "precision": 0.974,
+      "missing": [
+        "miaule"
+      ],
+      "extra": [
+        "miao"
+      ],
+      "transcript": "Le lendemain, Chloé trouve une pierre bleue qui brille dans le jardin. C'est un secret de l'univers. Elle court dans sa chambre pour préparer son voyage vers les étoiles. Son chat réglisse Miao, il veut venir aussi.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "lendemain,",
+          "s": 120,
+          "e": 620
+        },
+        {
+          "w": "Chloé",
+          "s": 880,
+          "e": 1140
+        },
+        {
+          "w": "trouve",
+          "s": 1140,
+          "e": 1360
+        },
+        {
+          "w": "une",
+          "s": 1360,
+          "e": 1520
+        },
+        {
+          "w": "pierre",
+          "s": 1520,
+          "e": 1820
+        },
+        {
+          "w": "bleue",
+          "s": 1820,
+          "e": 2060
+        },
+        {
+          "w": "qui",
+          "s": 2060,
+          "e": 2320
+        },
+        {
+          "w": "brille",
+          "s": 2320,
+          "e": 2600
+        },
+        {
+          "w": "dans",
+          "s": 2600,
+          "e": 2740
+        },
+        {
+          "w": "le",
+          "s": 2740,
+          "e": 2860
+        },
+        {
+          "w": "jardin.",
+          "s": 2860,
+          "e": 3260
+        },
+        {
+          "w": "C'est",
+          "s": 3440,
+          "e": 3920
+        },
+        {
+          "w": "un",
+          "s": 3920,
+          "e": 4180
+        },
+        {
+          "w": "secret",
+          "s": 4180,
+          "e": 4640
+        },
+        {
+          "w": "de",
+          "s": 4640,
+          "e": 4880
+        },
+        {
+          "w": "l'univers",
+          "s": 4880,
+          "e": 5400
+        },
+        {
+          "w": "!",
+          "s": 5400,
+          "e": 5700
+        },
+        {
+          "w": "Elle",
+          "s": 5700,
+          "e": 6060
+        },
+        {
+          "w": "court",
+          "s": 6060,
+          "e": 6360
+        },
+        {
+          "w": "dans",
+          "s": 6360,
+          "e": 6520
+        },
+        {
+          "w": "sa",
+          "s": 6520,
+          "e": 6720
+        },
+        {
+          "w": "chambre",
+          "s": 6720,
+          "e": 7120
+        },
+        {
+          "w": "pour",
+          "s": 7120,
+          "e": 7540
+        },
+        {
+          "w": "préparer",
+          "s": 7540,
+          "e": 8040
+        },
+        {
+          "w": "son",
+          "s": 8040,
+          "e": 8200
+        },
+        {
+          "w": "voyage",
+          "s": 8200,
+          "e": 8600
+        },
+        {
+          "w": "vers",
+          "s": 8600,
+          "e": 8860
+        },
+        {
+          "w": "les",
+          "s": 8860,
+          "e": 9060
+        },
+        {
+          "w": "étoiles.",
+          "s": 9060,
+          "e": 9480
+        },
+        {
+          "w": "Son",
+          "s": 9960,
+          "e": 10160
+        },
+        {
+          "w": "chat",
+          "s": 10160,
+          "e": 10360
+        },
+        {
+          "w": "Réglisse",
+          "s": 10360,
+          "e": 10900
+        },
+        {
+          "w": "miaule",
+          "s": 10900,
+          "e": 11110
+        },
+        {
+          "w": ":",
+          "s": 11110,
+          "e": 11320
+        },
+        {
+          "w": "il",
+          "s": 11320,
+          "e": 11740
+        },
+        {
+          "w": "veut",
+          "s": 11740,
+          "e": 11940
+        },
+        {
+          "w": "venir",
+          "s": 11940,
+          "e": 12320
+        },
+        {
+          "w": "aussi.",
+          "s": 12320,
+          "e": 12720
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "chloe_star/audio/p03.mp3",
+      "durationMs": 14811,
+      "matchRatio": 0.938,
+      "precision": 0.968,
+      "missing": [
+        "chat",
+        "miaule"
+      ],
+      "extra": [
+        "chamiole"
+      ],
+      "transcript": "Chloé met son casque de spationaute fait avec une passoire. Prêt, réglisse ? Le chamiole courageusement. Ils montent dans leur fusée de coussins. Compte à rebours. 5, 4, 3, 2, 1. Décollage !",
+      "words": [
+        {
+          "w": "Chloé",
+          "s": 0,
+          "e": 360
+        },
+        {
+          "w": "met",
+          "s": 360,
+          "e": 520
+        },
+        {
+          "w": "son",
+          "s": 520,
+          "e": 720
+        },
+        {
+          "w": "casque",
+          "s": 720,
+          "e": 1140
+        },
+        {
+          "w": "de",
+          "s": 1140,
+          "e": 1300
+        },
+        {
+          "w": "spationaute",
+          "s": 1300,
+          "e": 1960
+        },
+        {
+          "w": "fait",
+          "s": 1960,
+          "e": 2160
+        },
+        {
+          "w": "avec",
+          "s": 2160,
+          "e": 2420
+        },
+        {
+          "w": "une",
+          "s": 2420,
+          "e": 2580
+        },
+        {
+          "w": "passoire.",
+          "s": 2580,
+          "e": 3140
+        },
+        {
+          "w": "«",
+          "s": 3140,
+          "e": 3360
+        },
+        {
+          "w": "Prêt,",
+          "s": 3360,
+          "e": 3620
+        },
+        {
+          "w": "Réglisse",
+          "s": 3720,
+          "e": 4080
+        },
+        {
+          "w": "?",
+          "s": 4080,
+          "e": 4170
+        },
+        {
+          "w": "»",
+          "s": 4170,
+          "e": 4260
+        },
+        {
+          "w": "Le",
+          "s": 4260,
+          "e": 4540
+        },
+        {
+          "w": "chat",
+          "s": 4540,
+          "e": 4790
+        },
+        {
+          "w": "miaule",
+          "s": 4790,
+          "e": 5040
+        },
+        {
+          "w": "courageusement.",
+          "s": 5040,
+          "e": 5640
+        },
+        {
+          "w": "Ils",
+          "s": 5880,
+          "e": 6340
+        },
+        {
+          "w": "montent",
+          "s": 6340,
+          "e": 6760
+        },
+        {
+          "w": "dans",
+          "s": 6760,
+          "e": 6920
+        },
+        {
+          "w": "leur",
+          "s": 6920,
+          "e": 7100
+        },
+        {
+          "w": "fusée",
+          "s": 7100,
+          "e": 7400
+        },
+        {
+          "w": "de",
+          "s": 7400,
+          "e": 7560
+        },
+        {
+          "w": "coussins.",
+          "s": 7560,
+          "e": 8020
+        },
+        {
+          "w": "Compte",
+          "s": 9160,
+          "e": 9560
+        },
+        {
+          "w": "à",
+          "s": 9560,
+          "e": 9640
+        },
+        {
+          "w": "rebours",
+          "s": 9640,
+          "e": 10120
+        },
+        {
+          "w": ":",
+          "s": 10120,
+          "e": 10660
+        },
+        {
+          "w": "5,",
+          "s": 10660,
+          "e": 10920
+        },
+        {
+          "w": "4,",
+          "s": 11120,
+          "e": 11600
+        },
+        {
+          "w": "3,",
+          "s": 11980,
+          "e": 12140
+        },
+        {
+          "w": "2,",
+          "s": 12380,
+          "e": 12680
+        },
+        {
+          "w": "1…",
+          "s": 12860,
+          "e": 13160
+        },
+        {
+          "w": "Décollage",
+          "s": 13920,
+          "e": 14480
+        },
+        {
+          "w": "!",
+          "s": 14480,
+          "e": 14811
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "chloe_star/audio/p04.mp3",
+      "durationMs": 13531,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Dans leur imagination, la chambre s'envole. Le ciel devient noir et profond, rempli de points brillants. C'est magnifique ! Ils flottent comme s'ils étaient dans un bain de poussière d'étoiles. Chloé retient son souffle.",
+      "words": [
+        {
+          "w": "Dans",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "leur",
+          "s": 120,
+          "e": 340
+        },
+        {
+          "w": "imagination,",
+          "s": 340,
+          "e": 920
+        },
+        {
+          "w": "la",
+          "s": 1540,
+          "e": 1860
+        },
+        {
+          "w": "chambre",
+          "s": 1860,
+          "e": 2220
+        },
+        {
+          "w": "s'envole.",
+          "s": 2220,
+          "e": 2820
+        },
+        {
+          "w": "Le",
+          "s": 3160,
+          "e": 3760
+        },
+        {
+          "w": "ciel",
+          "s": 3760,
+          "e": 4100
+        },
+        {
+          "w": "devient",
+          "s": 4100,
+          "e": 4440
+        },
+        {
+          "w": "noir",
+          "s": 4440,
+          "e": 4700
+        },
+        {
+          "w": "et",
+          "s": 4700,
+          "e": 4880
+        },
+        {
+          "w": "profond,",
+          "s": 4880,
+          "e": 5340
+        },
+        {
+          "w": "rempli",
+          "s": 5660,
+          "e": 6260
+        },
+        {
+          "w": "de",
+          "s": 6260,
+          "e": 6380
+        },
+        {
+          "w": "points",
+          "s": 6380,
+          "e": 6600
+        },
+        {
+          "w": "brillants.",
+          "s": 6600,
+          "e": 7000
+        },
+        {
+          "w": "C'est",
+          "s": 7300,
+          "e": 7780
+        },
+        {
+          "w": "magnifique",
+          "s": 7780,
+          "e": 8500
+        },
+        {
+          "w": "!",
+          "s": 8500,
+          "e": 8640
+        },
+        {
+          "w": "Ils",
+          "s": 8640,
+          "e": 8840
+        },
+        {
+          "w": "flottent",
+          "s": 8840,
+          "e": 9180
+        },
+        {
+          "w": "comme",
+          "s": 9180,
+          "e": 9320
+        },
+        {
+          "w": "s'ils",
+          "s": 9320,
+          "e": 9560
+        },
+        {
+          "w": "étaient",
+          "s": 9560,
+          "e": 9820
+        },
+        {
+          "w": "dans",
+          "s": 9820,
+          "e": 9980
+        },
+        {
+          "w": "un",
+          "s": 9980,
+          "e": 10180
+        },
+        {
+          "w": "bain",
+          "s": 10180,
+          "e": 10340
+        },
+        {
+          "w": "de",
+          "s": 10340,
+          "e": 10480
+        },
+        {
+          "w": "poussière",
+          "s": 10480,
+          "e": 10840
+        },
+        {
+          "w": "d'étoiles.",
+          "s": 10840,
+          "e": 11280
+        },
+        {
+          "w": "Chloé",
+          "s": 11660,
+          "e": 12040
+        },
+        {
+          "w": "retient",
+          "s": 12040,
+          "e": 12460
+        },
+        {
+          "w": "son",
+          "s": 12460,
+          "e": 12660
+        },
+        {
+          "w": "souffle.",
+          "s": 12660,
+          "e": 13080
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "chloe_star/audio/p05.mp3",
+      "durationMs": 12878,
+      "matchRatio": 1.0,
+      "precision": 0.975,
+      "missing": [],
+      "extra": [
+        "survolant"
+      ],
+      "transcript": "Il survolant en la lune une boule grise avec de grands cratères. Chloé se sent toute légère. Elle imagine qu'elle peut sauter très haut sur le sol lunaire, comme un petit kangourou de l'espace. Réglisse miaule d'admiration.",
+      "words": [
+        {
+          "w": "Ils",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "survolent",
+          "s": 720,
+          "e": 860
+        },
+        {
+          "w": "la",
+          "s": 860,
+          "e": 980
+        },
+        {
+          "w": "Lune,",
+          "s": 980,
+          "e": 1240
+        },
+        {
+          "w": "une",
+          "s": 1240,
+          "e": 1840
+        },
+        {
+          "w": "boule",
+          "s": 1840,
+          "e": 2120
+        },
+        {
+          "w": "grise",
+          "s": 2120,
+          "e": 2460
+        },
+        {
+          "w": "avec",
+          "s": 2460,
+          "e": 2820
+        },
+        {
+          "w": "de",
+          "s": 2820,
+          "e": 2980
+        },
+        {
+          "w": "grands",
+          "s": 2980,
+          "e": 3260
+        },
+        {
+          "w": "cratères.",
+          "s": 3260,
+          "e": 3840
+        },
+        {
+          "w": "Chloé",
+          "s": 4260,
+          "e": 4720
+        },
+        {
+          "w": "se",
+          "s": 4720,
+          "e": 4880
+        },
+        {
+          "w": "sent",
+          "s": 4880,
+          "e": 5080
+        },
+        {
+          "w": "toute",
+          "s": 5080,
+          "e": 5360
+        },
+        {
+          "w": "légère.",
+          "s": 5360,
+          "e": 5840
+        },
+        {
+          "w": "Elle",
+          "s": 6060,
+          "e": 6320
+        },
+        {
+          "w": "imagine",
+          "s": 6320,
+          "e": 6700
+        },
+        {
+          "w": "qu'elle",
+          "s": 6700,
+          "e": 6920
+        },
+        {
+          "w": "peut",
+          "s": 6920,
+          "e": 7080
+        },
+        {
+          "w": "sauter",
+          "s": 7080,
+          "e": 7380
+        },
+        {
+          "w": "très",
+          "s": 7380,
+          "e": 7640
+        },
+        {
+          "w": "haut",
+          "s": 7640,
+          "e": 7820
+        },
+        {
+          "w": "sur",
+          "s": 7820,
+          "e": 8000
+        },
+        {
+          "w": "le",
+          "s": 8000,
+          "e": 8120
+        },
+        {
+          "w": "sol",
+          "s": 8120,
+          "e": 8300
+        },
+        {
+          "w": "lunaire,",
+          "s": 8300,
+          "e": 8720
+        },
+        {
+          "w": "comme",
+          "s": 8920,
+          "e": 9380
+        },
+        {
+          "w": "un",
+          "s": 9380,
+          "e": 9520
+        },
+        {
+          "w": "petit",
+          "s": 9520,
+          "e": 9680
+        },
+        {
+          "w": "kangourou",
+          "s": 9680,
+          "e": 10140
+        },
+        {
+          "w": "de",
+          "s": 10140,
+          "e": 10260
+        },
+        {
+          "w": "l'espace.",
+          "s": 10260,
+          "e": 10740
+        },
+        {
+          "w": "Réglisse",
+          "s": 11260,
+          "e": 11700
+        },
+        {
+          "w": "miaule",
+          "s": 11700,
+          "e": 11980
+        },
+        {
+          "w": "d'admiration.",
+          "s": 11980,
+          "e": 12520
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "chloe_star/audio/p06.mp3",
+      "durationMs": 11285,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Une comète de glace passe juste à côté. Elle a une longue queue de poussière qui brille. Chloé dirige son vaisseau avec attention. On dirait un camion de glace géant, s'amuse la petite fille.",
+      "words": [
+        {
+          "w": "Une",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "comète",
+          "s": 180,
+          "e": 580
+        },
+        {
+          "w": "de",
+          "s": 580,
+          "e": 720
+        },
+        {
+          "w": "glace",
+          "s": 720,
+          "e": 1040
+        },
+        {
+          "w": "passe",
+          "s": 1040,
+          "e": 1260
+        },
+        {
+          "w": "juste",
+          "s": 1260,
+          "e": 1500
+        },
+        {
+          "w": "à",
+          "s": 1500,
+          "e": 1660
+        },
+        {
+          "w": "côté",
+          "s": 1660,
+          "e": 1920
+        },
+        {
+          "w": "!",
+          "s": 1920,
+          "e": 2240
+        },
+        {
+          "w": "Elle",
+          "s": 2240,
+          "e": 2660
+        },
+        {
+          "w": "a",
+          "s": 2660,
+          "e": 2800
+        },
+        {
+          "w": "une",
+          "s": 2800,
+          "e": 3020
+        },
+        {
+          "w": "longue",
+          "s": 3020,
+          "e": 3380
+        },
+        {
+          "w": "queue",
+          "s": 3380,
+          "e": 3580
+        },
+        {
+          "w": "de",
+          "s": 3580,
+          "e": 3700
+        },
+        {
+          "w": "poussière",
+          "s": 3700,
+          "e": 4180
+        },
+        {
+          "w": "qui",
+          "s": 4180,
+          "e": 4360
+        },
+        {
+          "w": "brille.",
+          "s": 4360,
+          "e": 4720
+        },
+        {
+          "w": "Chloé",
+          "s": 5120,
+          "e": 5440
+        },
+        {
+          "w": "dirige",
+          "s": 5440,
+          "e": 5820
+        },
+        {
+          "w": "son",
+          "s": 5820,
+          "e": 6060
+        },
+        {
+          "w": "vaisseau",
+          "s": 6060,
+          "e": 6400
+        },
+        {
+          "w": "avec",
+          "s": 6400,
+          "e": 6580
+        },
+        {
+          "w": "attention.",
+          "s": 6580,
+          "e": 6980
+        },
+        {
+          "w": "«",
+          "s": 6980,
+          "e": 7420
+        },
+        {
+          "w": "On",
+          "s": 7420,
+          "e": 7700
+        },
+        {
+          "w": "dirait",
+          "s": 7700,
+          "e": 7940
+        },
+        {
+          "w": "un",
+          "s": 7940,
+          "e": 8100
+        },
+        {
+          "w": "camion",
+          "s": 8100,
+          "e": 8560
+        },
+        {
+          "w": "de",
+          "s": 8560,
+          "e": 8740
+        },
+        {
+          "w": "glace",
+          "s": 8740,
+          "e": 9060
+        },
+        {
+          "w": "géant",
+          "s": 9060,
+          "e": 9520
+        },
+        {
+          "w": "!",
+          "s": 9520,
+          "e": 9680
+        },
+        {
+          "w": "»",
+          "s": 9680,
+          "e": 9840
+        },
+        {
+          "w": "s'amuse",
+          "s": 9840,
+          "e": 10340
+        },
+        {
+          "w": "la",
+          "s": 10340,
+          "e": 10480
+        },
+        {
+          "w": "petite",
+          "s": 10480,
+          "e": 10720
+        },
+        {
+          "w": "fille.",
+          "s": 10720,
+          "e": 10980
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "chloe_star/audio/p07.mp3",
+      "durationMs": 12722,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Ils arrivent près de Mars, la planète rouge qui ressemble à un grand désert. Chloé cherche des traces de mystère. Le paysage est calme et impressionnant sous la lumière des étoiles lointaines. Tout semble silencieux.",
+      "words": [
+        {
+          "w": "Ils",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "arrivent",
+          "s": 160,
+          "e": 620
+        },
+        {
+          "w": "près",
+          "s": 620,
+          "e": 840
+        },
+        {
+          "w": "de",
+          "s": 840,
+          "e": 1020
+        },
+        {
+          "w": "Mars,",
+          "s": 1020,
+          "e": 1420
+        },
+        {
+          "w": "la",
+          "s": 1660,
+          "e": 1840
+        },
+        {
+          "w": "planète",
+          "s": 1840,
+          "e": 2200
+        },
+        {
+          "w": "rouge",
+          "s": 2200,
+          "e": 2560
+        },
+        {
+          "w": "qui",
+          "s": 2560,
+          "e": 2900
+        },
+        {
+          "w": "ressemble",
+          "s": 2900,
+          "e": 3360
+        },
+        {
+          "w": "à",
+          "s": 3360,
+          "e": 3480
+        },
+        {
+          "w": "un",
+          "s": 3480,
+          "e": 3600
+        },
+        {
+          "w": "grand",
+          "s": 3600,
+          "e": 3920
+        },
+        {
+          "w": "désert.",
+          "s": 3920,
+          "e": 4480
+        },
+        {
+          "w": "Chloé",
+          "s": 4780,
+          "e": 5220
+        },
+        {
+          "w": "cherche",
+          "s": 5220,
+          "e": 5420
+        },
+        {
+          "w": "des",
+          "s": 5420,
+          "e": 5580
+        },
+        {
+          "w": "traces",
+          "s": 5580,
+          "e": 5780
+        },
+        {
+          "w": "de",
+          "s": 5780,
+          "e": 5920
+        },
+        {
+          "w": "mystère.",
+          "s": 5920,
+          "e": 6400
+        },
+        {
+          "w": "Le",
+          "s": 6620,
+          "e": 6960
+        },
+        {
+          "w": "paysage",
+          "s": 6960,
+          "e": 7520
+        },
+        {
+          "w": "est",
+          "s": 7520,
+          "e": 7720
+        },
+        {
+          "w": "calme",
+          "s": 7720,
+          "e": 8160
+        },
+        {
+          "w": "et",
+          "s": 8160,
+          "e": 8380
+        },
+        {
+          "w": "impressionnant",
+          "s": 8380,
+          "e": 9080
+        },
+        {
+          "w": "sous",
+          "s": 9080,
+          "e": 9260
+        },
+        {
+          "w": "la",
+          "s": 9260,
+          "e": 9400
+        },
+        {
+          "w": "lumière",
+          "s": 9400,
+          "e": 9720
+        },
+        {
+          "w": "des",
+          "s": 9720,
+          "e": 9960
+        },
+        {
+          "w": "étoiles",
+          "s": 9960,
+          "e": 10260
+        },
+        {
+          "w": "lointaines.",
+          "s": 10260,
+          "e": 10780
+        },
+        {
+          "w": "Tout",
+          "s": 11040,
+          "e": 11440
+        },
+        {
+          "w": "semble",
+          "s": 11440,
+          "e": 11780
+        },
+        {
+          "w": "silencieux.",
+          "s": 11780,
+          "e": 12480
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "chloe_star/audio/p08.mp3",
+      "durationMs": 12722,
+      "matchRatio": 0.974,
+      "precision": 0.974,
+      "missing": [
+        "ecrie"
+      ],
+      "extra": [
+        "ecrit"
+      ],
+      "transcript": "« Regarde, ce sont les anneaux de Saturne ! » s'écrit Chloé. « Des millions de cailloux et de glace tournent autour de la planète. » Chloé imagine qu'elle peut glisser dessus comme sur un toboggan. « Quelle idée folle et merveilleuse ! »",
+      "words": [
+        {
+          "w": "«",
+          "s": 0,
+          "e": 0
+        },
+        {
+          "w": "Regarde,",
+          "s": 0,
+          "e": 500
+        },
+        {
+          "w": "ce",
+          "s": 660,
+          "e": 920
+        },
+        {
+          "w": "sont",
+          "s": 920,
+          "e": 1120
+        },
+        {
+          "w": "les",
+          "s": 1120,
+          "e": 1300
+        },
+        {
+          "w": "anneaux",
+          "s": 1300,
+          "e": 1560
+        },
+        {
+          "w": "de",
+          "s": 1560,
+          "e": 1700
+        },
+        {
+          "w": "Saturne",
+          "s": 1700,
+          "e": 2280
+        },
+        {
+          "w": "!",
+          "s": 2280,
+          "e": 2410
+        },
+        {
+          "w": "»",
+          "s": 2410,
+          "e": 2540
+        },
+        {
+          "w": "s'écrie",
+          "s": 2540,
+          "e": 2720
+        },
+        {
+          "w": "Chloé.",
+          "s": 2940,
+          "e": 3280
+        },
+        {
+          "w": "Des",
+          "s": 3680,
+          "e": 3800
+        },
+        {
+          "w": "millions",
+          "s": 3800,
+          "e": 4220
+        },
+        {
+          "w": "de",
+          "s": 4220,
+          "e": 4400
+        },
+        {
+          "w": "cailloux",
+          "s": 4400,
+          "e": 4740
+        },
+        {
+          "w": "et",
+          "s": 4740,
+          "e": 4820
+        },
+        {
+          "w": "de",
+          "s": 4820,
+          "e": 4920
+        },
+        {
+          "w": "glace",
+          "s": 4920,
+          "e": 5280
+        },
+        {
+          "w": "tournent",
+          "s": 5280,
+          "e": 5880
+        },
+        {
+          "w": "autour",
+          "s": 5880,
+          "e": 6100
+        },
+        {
+          "w": "de",
+          "s": 6100,
+          "e": 6220
+        },
+        {
+          "w": "la",
+          "s": 6220,
+          "e": 6340
+        },
+        {
+          "w": "planète.",
+          "s": 6340,
+          "e": 6780
+        },
+        {
+          "w": "Chloé",
+          "s": 7300,
+          "e": 7680
+        },
+        {
+          "w": "imagine",
+          "s": 7680,
+          "e": 8140
+        },
+        {
+          "w": "qu'elle",
+          "s": 8140,
+          "e": 8540
+        },
+        {
+          "w": "peut",
+          "s": 8540,
+          "e": 8740
+        },
+        {
+          "w": "glisser",
+          "s": 8740,
+          "e": 9160
+        },
+        {
+          "w": "dessus",
+          "s": 9160,
+          "e": 9440
+        },
+        {
+          "w": "comme",
+          "s": 9440,
+          "e": 9700
+        },
+        {
+          "w": "sur",
+          "s": 9700,
+          "e": 9900
+        },
+        {
+          "w": "un",
+          "s": 9900,
+          "e": 10060
+        },
+        {
+          "w": "toboggan.",
+          "s": 10060,
+          "e": 10500
+        },
+        {
+          "w": "Quelle",
+          "s": 10920,
+          "e": 11080
+        },
+        {
+          "w": "idée",
+          "s": 11080,
+          "e": 11260
+        },
+        {
+          "w": "folle",
+          "s": 11260,
+          "e": 11700
+        },
+        {
+          "w": "et",
+          "s": 11700,
+          "e": 11820
+        },
+        {
+          "w": "merveilleuse",
+          "s": 11820,
+          "e": 12520
+        },
+        {
+          "w": "!",
+          "s": 12520,
+          "e": 12722
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "chloe_star/audio/p09.mp3",
+      "durationMs": 13610,
+      "matchRatio": 0.974,
+      "precision": 0.974,
+      "missing": [
+        "ces"
+      ],
+      "extra": [
+        "ses"
+      ],
+      "transcript": "La terre semble toute petite de si haut. Elle ressemble à un magnifique bijou bleu posé sur du velours noir. Il est temps de rentrer à la maison avec tous ses beaux souvenirs dans la tête. Réglisse ronronne déjà.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 220
+        },
+        {
+          "w": "Terre",
+          "s": 220,
+          "e": 580
+        },
+        {
+          "w": "semble",
+          "s": 580,
+          "e": 1120
+        },
+        {
+          "w": "toute",
+          "s": 1120,
+          "e": 1740
+        },
+        {
+          "w": "petite",
+          "s": 1740,
+          "e": 2380
+        },
+        {
+          "w": "de",
+          "s": 2380,
+          "e": 2680
+        },
+        {
+          "w": "si",
+          "s": 2680,
+          "e": 2960
+        },
+        {
+          "w": "haut.",
+          "s": 2960,
+          "e": 3300
+        },
+        {
+          "w": "Elle",
+          "s": 3620,
+          "e": 3940
+        },
+        {
+          "w": "ressemble",
+          "s": 3940,
+          "e": 4380
+        },
+        {
+          "w": "à",
+          "s": 4380,
+          "e": 4520
+        },
+        {
+          "w": "un",
+          "s": 4520,
+          "e": 4640
+        },
+        {
+          "w": "magnifique",
+          "s": 4640,
+          "e": 5200
+        },
+        {
+          "w": "bijou",
+          "s": 5200,
+          "e": 5540
+        },
+        {
+          "w": "bleu",
+          "s": 5540,
+          "e": 5840
+        },
+        {
+          "w": "posé",
+          "s": 5840,
+          "e": 6440
+        },
+        {
+          "w": "sur",
+          "s": 6440,
+          "e": 6620
+        },
+        {
+          "w": "du",
+          "s": 6620,
+          "e": 6760
+        },
+        {
+          "w": "velours",
+          "s": 6760,
+          "e": 7080
+        },
+        {
+          "w": "noir.",
+          "s": 7080,
+          "e": 7380
+        },
+        {
+          "w": "Il",
+          "s": 7660,
+          "e": 8040
+        },
+        {
+          "w": "est",
+          "s": 8040,
+          "e": 8200
+        },
+        {
+          "w": "temps",
+          "s": 8200,
+          "e": 8300
+        },
+        {
+          "w": "de",
+          "s": 8300,
+          "e": 8460
+        },
+        {
+          "w": "rentrer",
+          "s": 8460,
+          "e": 8820
+        },
+        {
+          "w": "à",
+          "s": 8820,
+          "e": 8920
+        },
+        {
+          "w": "la",
+          "s": 8920,
+          "e": 9060
+        },
+        {
+          "w": "maison",
+          "s": 9060,
+          "e": 9360
+        },
+        {
+          "w": "avec",
+          "s": 9360,
+          "e": 9780
+        },
+        {
+          "w": "tous",
+          "s": 9780,
+          "e": 9960
+        },
+        {
+          "w": "ces",
+          "s": 9960,
+          "e": 10140
+        },
+        {
+          "w": "beaux",
+          "s": 10140,
+          "e": 10340
+        },
+        {
+          "w": "souvenirs",
+          "s": 10340,
+          "e": 10740
+        },
+        {
+          "w": "dans",
+          "s": 10740,
+          "e": 10860
+        },
+        {
+          "w": "la",
+          "s": 10860,
+          "e": 11000
+        },
+        {
+          "w": "tête.",
+          "s": 11000,
+          "e": 11300
+        },
+        {
+          "w": "Réglisse",
+          "s": 11860,
+          "e": 12460
+        },
+        {
+          "w": "ronronne",
+          "s": 12460,
+          "e": 13080
+        },
+        {
+          "w": "déjà.",
+          "s": 13080,
+          "e": 13320
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "chloe_star/audio/p10.mp3",
+      "durationMs": 12408,
+      "matchRatio": 0.976,
+      "precision": 0.976,
+      "missing": [
+        "secrets"
+      ],
+      "extra": [
+        "sucres"
+      ],
+      "transcript": "Chloé enlève sa passoire. Elle regarde sa pierre magique sur sa table de nuit. L'univers est si vaste et plein de sucrés. Elle dessine tout ce qu'elle a vu dans son grand cahier d'astronomes. Chaque page est une planète.",
+      "words": [
+        {
+          "w": "Chloé",
+          "s": 0,
+          "e": 360
+        },
+        {
+          "w": "enlève",
+          "s": 360,
+          "e": 660
+        },
+        {
+          "w": "sa",
+          "s": 660,
+          "e": 860
+        },
+        {
+          "w": "passoire.",
+          "s": 860,
+          "e": 1340
+        },
+        {
+          "w": "Elle",
+          "s": 1520,
+          "e": 1900
+        },
+        {
+          "w": "regarde",
+          "s": 1900,
+          "e": 2240
+        },
+        {
+          "w": "sa",
+          "s": 2240,
+          "e": 2420
+        },
+        {
+          "w": "pierre",
+          "s": 2420,
+          "e": 2680
+        },
+        {
+          "w": "magique",
+          "s": 2680,
+          "e": 2960
+        },
+        {
+          "w": "sur",
+          "s": 2960,
+          "e": 3140
+        },
+        {
+          "w": "sa",
+          "s": 3140,
+          "e": 3320
+        },
+        {
+          "w": "table",
+          "s": 3320,
+          "e": 3580
+        },
+        {
+          "w": "de",
+          "s": 3580,
+          "e": 3760
+        },
+        {
+          "w": "nuit.",
+          "s": 3760,
+          "e": 3940
+        },
+        {
+          "w": "L'univers",
+          "s": 4260,
+          "e": 4820
+        },
+        {
+          "w": "est",
+          "s": 4820,
+          "e": 5100
+        },
+        {
+          "w": "si",
+          "s": 5100,
+          "e": 5240
+        },
+        {
+          "w": "vaste",
+          "s": 5240,
+          "e": 5780
+        },
+        {
+          "w": "et",
+          "s": 5780,
+          "e": 5940
+        },
+        {
+          "w": "plein",
+          "s": 5940,
+          "e": 6160
+        },
+        {
+          "w": "de",
+          "s": 6160,
+          "e": 6320
+        },
+        {
+          "w": "secrets.",
+          "s": 6320,
+          "e": 7000
+        },
+        {
+          "w": "Elle",
+          "s": 7000,
+          "e": 7240
+        },
+        {
+          "w": "dessine",
+          "s": 7240,
+          "e": 7740
+        },
+        {
+          "w": "tout",
+          "s": 7740,
+          "e": 7940
+        },
+        {
+          "w": "ce",
+          "s": 7940,
+          "e": 8060
+        },
+        {
+          "w": "qu'elle",
+          "s": 8060,
+          "e": 8260
+        },
+        {
+          "w": "a",
+          "s": 8260,
+          "e": 8420
+        },
+        {
+          "w": "vu",
+          "s": 8420,
+          "e": 8520
+        },
+        {
+          "w": "dans",
+          "s": 8520,
+          "e": 8660
+        },
+        {
+          "w": "son",
+          "s": 8660,
+          "e": 8860
+        },
+        {
+          "w": "grand",
+          "s": 8860,
+          "e": 9080
+        },
+        {
+          "w": "cahier",
+          "s": 9080,
+          "e": 9360
+        },
+        {
+          "w": "d'astronome.",
+          "s": 9360,
+          "e": 9980
+        },
+        {
+          "w": "Chaque",
+          "s": 10580,
+          "e": 11020
+        },
+        {
+          "w": "page",
+          "s": 11020,
+          "e": 11300
+        },
+        {
+          "w": "est",
+          "s": 11300,
+          "e": 11480
+        },
+        {
+          "w": "une",
+          "s": 11480,
+          "e": 11620
+        },
+        {
+          "w": "planète.",
+          "s": 11620,
+          "e": 12100
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "chloe_star/audio/p11.mp3",
+      "durationMs": 12722,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Maman lui dit bonne nuit, as-tu fait de beaux voyages ? Chloé sourit. J'ai vu tout l'univers, maman. Elle range son cahier, pose la pierre bleue près de l'oreiller et tire la couverture jusqu'au menton.",
+      "words": [
+        {
+          "w": "Maman",
+          "s": 0,
+          "e": 460
+        },
+        {
+          "w": "lui",
+          "s": 460,
+          "e": 700
+        },
+        {
+          "w": "dit",
+          "s": 700,
+          "e": 920
+        },
+        {
+          "w": "bonne",
+          "s": 920,
+          "e": 1220
+        },
+        {
+          "w": "nuit.",
+          "s": 1220,
+          "e": 1520
+        },
+        {
+          "w": "«",
+          "s": 1520,
+          "e": 1880
+        },
+        {
+          "w": "As-tu",
+          "s": 1880,
+          "e": 2180
+        },
+        {
+          "w": "fait",
+          "s": 2180,
+          "e": 2320
+        },
+        {
+          "w": "de",
+          "s": 2320,
+          "e": 2460
+        },
+        {
+          "w": "beaux",
+          "s": 2460,
+          "e": 2660
+        },
+        {
+          "w": "voyages",
+          "s": 2660,
+          "e": 3200
+        },
+        {
+          "w": "?",
+          "s": 3200,
+          "e": 3330
+        },
+        {
+          "w": "»",
+          "s": 3330,
+          "e": 3460
+        },
+        {
+          "w": "Chloé",
+          "s": 3460,
+          "e": 3960
+        },
+        {
+          "w": "sourit.",
+          "s": 3960,
+          "e": 4320
+        },
+        {
+          "w": "«",
+          "s": 4320,
+          "e": 4640
+        },
+        {
+          "w": "J'ai",
+          "s": 4640,
+          "e": 5000
+        },
+        {
+          "w": "vu",
+          "s": 5000,
+          "e": 5140
+        },
+        {
+          "w": "tout",
+          "s": 5140,
+          "e": 5260
+        },
+        {
+          "w": "l'univers,",
+          "s": 5260,
+          "e": 5840
+        },
+        {
+          "w": "maman.",
+          "s": 6040,
+          "e": 6240
+        },
+        {
+          "w": "»",
+          "s": 6240,
+          "e": 6500
+        },
+        {
+          "w": "Elle",
+          "s": 6500,
+          "e": 6920
+        },
+        {
+          "w": "range",
+          "s": 6920,
+          "e": 7220
+        },
+        {
+          "w": "son",
+          "s": 7220,
+          "e": 7500
+        },
+        {
+          "w": "cahier,",
+          "s": 7500,
+          "e": 7940
+        },
+        {
+          "w": "pose",
+          "s": 8600,
+          "e": 8760
+        },
+        {
+          "w": "la",
+          "s": 8760,
+          "e": 8900
+        },
+        {
+          "w": "pierre",
+          "s": 8900,
+          "e": 9220
+        },
+        {
+          "w": "bleue",
+          "s": 9220,
+          "e": 9440
+        },
+        {
+          "w": "près",
+          "s": 9440,
+          "e": 9620
+        },
+        {
+          "w": "de",
+          "s": 9620,
+          "e": 9780
+        },
+        {
+          "w": "l'oreiller",
+          "s": 9780,
+          "e": 10200
+        },
+        {
+          "w": "et",
+          "s": 10200,
+          "e": 10860
+        },
+        {
+          "w": "tire",
+          "s": 10860,
+          "e": 11120
+        },
+        {
+          "w": "la",
+          "s": 11120,
+          "e": 11280
+        },
+        {
+          "w": "couverture",
+          "s": 11280,
+          "e": 11780
+        },
+        {
+          "w": "jusqu'au",
+          "s": 11780,
+          "e": 12120
+        },
+        {
+          "w": "menton.",
+          "s": 12120,
+          "e": 12460
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "chloe_star/audio/p12.mp3",
+      "durationMs": 11912,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Chloé s'endort avec son petit caillou bleu dans la main. Elle sait que l'univers est un grand terrain de jeu. Demain, elle regardera encore les étoiles avec Réglisse. Dors bien, Chloé. Les rêves spatiaux continuent doucement.",
+      "words": [
+        {
+          "w": "Chloé",
+          "s": 0,
+          "e": 360
+        },
+        {
+          "w": "s'endort",
+          "s": 360,
+          "e": 820
+        },
+        {
+          "w": "avec",
+          "s": 820,
+          "e": 1040
+        },
+        {
+          "w": "son",
+          "s": 1040,
+          "e": 1220
+        },
+        {
+          "w": "petit",
+          "s": 1220,
+          "e": 1520
+        },
+        {
+          "w": "caillou",
+          "s": 1520,
+          "e": 1880
+        },
+        {
+          "w": "bleu",
+          "s": 1880,
+          "e": 2160
+        },
+        {
+          "w": "dans",
+          "s": 2160,
+          "e": 2280
+        },
+        {
+          "w": "la",
+          "s": 2280,
+          "e": 2420
+        },
+        {
+          "w": "main.",
+          "s": 2420,
+          "e": 2580
+        },
+        {
+          "w": "Elle",
+          "s": 2820,
+          "e": 3200
+        },
+        {
+          "w": "sait",
+          "s": 3200,
+          "e": 3420
+        },
+        {
+          "w": "que",
+          "s": 3420,
+          "e": 3600
+        },
+        {
+          "w": "l'univers",
+          "s": 3600,
+          "e": 4000
+        },
+        {
+          "w": "est",
+          "s": 4000,
+          "e": 4200
+        },
+        {
+          "w": "un",
+          "s": 4200,
+          "e": 4320
+        },
+        {
+          "w": "grand",
+          "s": 4320,
+          "e": 4540
+        },
+        {
+          "w": "terrain",
+          "s": 4540,
+          "e": 4800
+        },
+        {
+          "w": "de",
+          "s": 4800,
+          "e": 4940
+        },
+        {
+          "w": "jeu.",
+          "s": 4940,
+          "e": 5080
+        },
+        {
+          "w": "Demain,",
+          "s": 5460,
+          "e": 5800
+        },
+        {
+          "w": "elle",
+          "s": 5960,
+          "e": 6220
+        },
+        {
+          "w": "regardera",
+          "s": 6220,
+          "e": 6700
+        },
+        {
+          "w": "encore",
+          "s": 6700,
+          "e": 6920
+        },
+        {
+          "w": "les",
+          "s": 6920,
+          "e": 7140
+        },
+        {
+          "w": "étoiles",
+          "s": 7140,
+          "e": 7460
+        },
+        {
+          "w": "avec",
+          "s": 7460,
+          "e": 7640
+        },
+        {
+          "w": "Réglisse.",
+          "s": 7640,
+          "e": 8080
+        },
+        {
+          "w": "Dors",
+          "s": 8740,
+          "e": 8900
+        },
+        {
+          "w": "bien,",
+          "s": 8900,
+          "e": 9160
+        },
+        {
+          "w": "Chloé.",
+          "s": 9320,
+          "e": 9600
+        },
+        {
+          "w": "Les",
+          "s": 9860,
+          "e": 10160
+        },
+        {
+          "w": "rêves",
+          "s": 10160,
+          "e": 10440
+        },
+        {
+          "w": "spatiaux",
+          "s": 10440,
+          "e": 10940
+        },
+        {
+          "w": "continuent",
+          "s": 10940,
+          "e": 11340
+        },
+        {
+          "w": "doucement.",
+          "s": 11340,
+          "e": 11680
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,944 @@
+{
+  "bookId": "gs_alma_lire",
+  "language": "en",
+  "title": "Alma Wants to Read",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "alma_lire/en/audio/p01.mp3",
+      "durationMs": 11076,
+      "matchRatio": 1.0,
+      "text": "On the classroom wall, the letter A. Alma traces it with her finger. “A like Alma.” Her braids fall on the mustard cardigan, as always.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "On",
+          "s": 100,
+          "e": 332
+        },
+        {
+          "w": "the",
+          "s": 347,
+          "e": 448
+        },
+        {
+          "w": "classroom",
+          "s": 463,
+          "e": 1088
+        },
+        {
+          "w": "wall,",
+          "s": 1102,
+          "e": 1581
+        },
+        {
+          "w": "the",
+          "s": 1829,
+          "e": 1988
+        },
+        {
+          "w": "letter",
+          "s": 2004,
+          "e": 2381
+        },
+        {
+          "w": "A.",
+          "s": 2411,
+          "e": 2658
+        },
+        {
+          "w": "Alma",
+          "s": 3036,
+          "e": 3428
+        },
+        {
+          "w": "traces",
+          "s": 3443,
+          "e": 3951
+        },
+        {
+          "w": "it",
+          "s": 3966,
+          "e": 4067
+        },
+        {
+          "w": "with",
+          "s": 4082,
+          "e": 4212
+        },
+        {
+          "w": "her",
+          "s": 4227,
+          "e": 4386
+        },
+        {
+          "w": "finger.",
+          "s": 4402,
+          "e": 4983
+        },
+        {
+          "w": "“A",
+          "s": 5413,
+          "e": 5645
+        },
+        {
+          "w": "like",
+          "s": 5660,
+          "e": 5994
+        },
+        {
+          "w": "Alma.”",
+          "s": 6067,
+          "e": 6590
+        },
+        {
+          "w": "Her",
+          "s": 7012,
+          "e": 7288
+        },
+        {
+          "w": "braids",
+          "s": 7302,
+          "e": 7810
+        },
+        {
+          "w": "fall",
+          "s": 7826,
+          "e": 8189
+        },
+        {
+          "w": "on",
+          "s": 8204,
+          "e": 8320
+        },
+        {
+          "w": "the",
+          "s": 8334,
+          "e": 8435
+        },
+        {
+          "w": "mustard",
+          "s": 8451,
+          "e": 8930
+        },
+        {
+          "w": "cardigan,",
+          "s": 8945,
+          "e": 9599
+        },
+        {
+          "w": "as",
+          "s": 9686,
+          "e": 9889
+        },
+        {
+          "w": "always.",
+          "s": 9904,
+          "e": 10601
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "alma_lire/en/audio/p02.mp3",
+      "durationMs": 10083,
+      "matchRatio": 1.0,
+      "text": "The teacher says the sound. Alma repeats, not too loudly. A, A, Alma. The sound stays in her mouth like a sweet.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 274
+        },
+        {
+          "w": "teacher",
+          "s": 288,
+          "e": 767
+        },
+        {
+          "w": "says",
+          "s": 783,
+          "e": 1044
+        },
+        {
+          "w": "the",
+          "s": 1059,
+          "e": 1175
+        },
+        {
+          "w": "sound.",
+          "s": 1190,
+          "e": 1829
+        },
+        {
+          "w": "Alma",
+          "s": 2259,
+          "e": 2651
+        },
+        {
+          "w": "repeats,",
+          "s": 2666,
+          "e": 3320
+        },
+        {
+          "w": "not",
+          "s": 3422,
+          "e": 3727
+        },
+        {
+          "w": "too",
+          "s": 3741,
+          "e": 3944
+        },
+        {
+          "w": "loudly.",
+          "s": 3959,
+          "e": 4569
+        },
+        {
+          "w": "A,",
+          "s": 4991,
+          "e": 5456
+        },
+        {
+          "w": "A,",
+          "s": 5515,
+          "e": 5834
+        },
+        {
+          "w": "Alma.",
+          "s": 5863,
+          "e": 6400
+        },
+        {
+          "w": "The",
+          "s": 6823,
+          "e": 6997
+        },
+        {
+          "w": "sound",
+          "s": 7012,
+          "e": 7389
+        },
+        {
+          "w": "stays",
+          "s": 7404,
+          "e": 7854
+        },
+        {
+          "w": "in",
+          "s": 7869,
+          "e": 7929
+        },
+        {
+          "w": "her",
+          "s": 7942,
+          "e": 8087
+        },
+        {
+          "w": "mouth",
+          "s": 8102,
+          "e": 8567
+        },
+        {
+          "w": "like",
+          "s": 8596,
+          "e": 8814
+        },
+        {
+          "w": "a",
+          "s": 8829,
+          "e": 8889
+        },
+        {
+          "w": "sweet.",
+          "s": 8901,
+          "e": 9598
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "alma_lire/en/audio/p03.mp3",
+      "durationMs": 10423,
+      "matchRatio": 1.0,
+      "text": "She writes A three times. The letters lean. She tries again. The third one stands better. She does not tear the page.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "She",
+          "s": 100,
+          "e": 434
+        },
+        {
+          "w": "writes",
+          "s": 448,
+          "e": 825
+        },
+        {
+          "w": "A",
+          "s": 913,
+          "e": 1072
+        },
+        {
+          "w": "three",
+          "s": 1088,
+          "e": 1364
+        },
+        {
+          "w": "times.",
+          "s": 1379,
+          "e": 2004
+        },
+        {
+          "w": "The",
+          "s": 2433,
+          "e": 2651
+        },
+        {
+          "w": "letters",
+          "s": 2666,
+          "e": 3116
+        },
+        {
+          "w": "lean.",
+          "s": 3131,
+          "e": 3596
+        },
+        {
+          "w": "She",
+          "s": 4018,
+          "e": 4308
+        },
+        {
+          "w": "tries",
+          "s": 4323,
+          "e": 4729
+        },
+        {
+          "w": "again.",
+          "s": 4744,
+          "e": 5296
+        },
+        {
+          "w": "The",
+          "s": 5718,
+          "e": 5950
+        },
+        {
+          "w": "third",
+          "s": 5965,
+          "e": 6357
+        },
+        {
+          "w": "one",
+          "s": 6372,
+          "e": 6691
+        },
+        {
+          "w": "stands",
+          "s": 6706,
+          "e": 7258
+        },
+        {
+          "w": "better.",
+          "s": 7302,
+          "e": 7825
+        },
+        {
+          "w": "She",
+          "s": 8247,
+          "e": 8537
+        },
+        {
+          "w": "does",
+          "s": 8552,
+          "e": 8726
+        },
+        {
+          "w": "not",
+          "s": 8741,
+          "e": 9002
+        },
+        {
+          "w": "tear",
+          "s": 9018,
+          "e": 9250
+        },
+        {
+          "w": "the",
+          "s": 9265,
+          "e": 9366
+        },
+        {
+          "w": "page.",
+          "s": 9381,
+          "e": 9947
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "alma_lire/en/audio/p04.mp3",
+      "durationMs": 11912,
+      "matchRatio": 1.0,
+      "text": "At home, Mum reads the first sentence. Alma reads the word MUM, because she recognises it. She does not guess the whole book: she is honest.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "At",
+          "s": 100,
+          "e": 347
+        },
+        {
+          "w": "home,",
+          "s": 361,
+          "e": 855
+        },
+        {
+          "w": "Mum",
+          "s": 1597,
+          "e": 1916
+        },
+        {
+          "w": "reads",
+          "s": 1931,
+          "e": 2221
+        },
+        {
+          "w": "the",
+          "s": 2236,
+          "e": 2352
+        },
+        {
+          "w": "first",
+          "s": 2367,
+          "e": 2744
+        },
+        {
+          "w": "sentence.",
+          "s": 2759,
+          "e": 3514
+        },
+        {
+          "w": "Alma",
+          "s": 3945,
+          "e": 4439
+        },
+        {
+          "w": "reads",
+          "s": 4483,
+          "e": 4788
+        },
+        {
+          "w": "the",
+          "s": 4802,
+          "e": 4947
+        },
+        {
+          "w": "word",
+          "s": 4962,
+          "e": 5267
+        },
+        {
+          "w": "MUM,",
+          "s": 5297,
+          "e": 5922
+        },
+        {
+          "w": "because",
+          "s": 6052,
+          "e": 6400
+        },
+        {
+          "w": "she",
+          "s": 6416,
+          "e": 6634
+        },
+        {
+          "w": "recognises",
+          "s": 6648,
+          "e": 7447
+        },
+        {
+          "w": "it.",
+          "s": 7462,
+          "e": 7752
+        },
+        {
+          "w": "She",
+          "s": 8175,
+          "e": 8465
+        },
+        {
+          "w": "does",
+          "s": 8480,
+          "e": 8639
+        },
+        {
+          "w": "not",
+          "s": 8654,
+          "e": 8944
+        },
+        {
+          "w": "guess",
+          "s": 8959,
+          "e": 9220
+        },
+        {
+          "w": "the",
+          "s": 9236,
+          "e": 9337
+        },
+        {
+          "w": "whole",
+          "s": 9352,
+          "e": 9599
+        },
+        {
+          "w": "book:",
+          "s": 9613,
+          "e": 10019
+        },
+        {
+          "w": "she",
+          "s": 10340,
+          "e": 10543
+        },
+        {
+          "w": "is",
+          "s": 10558,
+          "e": 10732
+        },
+        {
+          "w": "honest.",
+          "s": 10762,
+          "e": 11445
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "alma_lire/en/audio/p05.mp3",
+      "durationMs": 10083,
+      "matchRatio": 1.0,
+      "text": "In the evening, she rereads the three A’s. “Soon the next class,” says Mum. Alma is a little scared, and very eager.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "the",
+          "s": 332,
+          "e": 433
+        },
+        {
+          "w": "evening,",
+          "s": 448,
+          "e": 985
+        },
+        {
+          "w": "she",
+          "s": 1379,
+          "e": 1669
+        },
+        {
+          "w": "rereads",
+          "s": 1684,
+          "e": 2309
+        },
+        {
+          "w": "the",
+          "s": 2323,
+          "e": 2453
+        },
+        {
+          "w": "three",
+          "s": 2469,
+          "e": 2948
+        },
+        {
+          "w": "A’s.",
+          "s": 2963,
+          "e": 3457
+        },
+        {
+          "w": "“Soon",
+          "s": 3887,
+          "e": 4308
+        },
+        {
+          "w": "the",
+          "s": 4323,
+          "e": 4395
+        },
+        {
+          "w": "next",
+          "s": 4410,
+          "e": 4715
+        },
+        {
+          "w": "class,”",
+          "s": 4730,
+          "e": 5195
+        },
+        {
+          "w": "says",
+          "s": 5268,
+          "e": 5616
+        },
+        {
+          "w": "Mum.",
+          "s": 5631,
+          "e": 6125
+        },
+        {
+          "w": "Alma",
+          "s": 6547,
+          "e": 7128
+        },
+        {
+          "w": "is",
+          "s": 7143,
+          "e": 7302
+        },
+        {
+          "w": "a",
+          "s": 7317,
+          "e": 7404
+        },
+        {
+          "w": "little",
+          "s": 7419,
+          "e": 7825
+        },
+        {
+          "w": "scared,",
+          "s": 7840,
+          "e": 8421
+        },
+        {
+          "w": "and",
+          "s": 8480,
+          "e": 8727
+        },
+        {
+          "w": "very",
+          "s": 8741,
+          "e": 9118
+        },
+        {
+          "w": "eager.",
+          "s": 9134,
+          "e": 9613
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "alma_lire/en/audio/p06.mp3",
+      "durationMs": 9221,
+      "matchRatio": 1.0,
+      "text": "She packs an imaginary school-bag corner: a pencil, the notebook, courage. The red trainers wait by the door.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "She",
+          "s": 100,
+          "e": 390
+        },
+        {
+          "w": "packs",
+          "s": 405,
+          "e": 826
+        },
+        {
+          "w": "an",
+          "s": 841,
+          "e": 942
+        },
+        {
+          "w": "imaginary",
+          "s": 957,
+          "e": 1785
+        },
+        {
+          "w": "school-bag",
+          "s": 1800,
+          "e": 2439
+        },
+        {
+          "w": "corner:",
+          "s": 2454,
+          "e": 2962
+        },
+        {
+          "w": "a",
+          "s": 3355,
+          "e": 3415
+        },
+        {
+          "w": "pencil,",
+          "s": 3413,
+          "e": 4125
+        },
+        {
+          "w": "the",
+          "s": 4431,
+          "e": 4547
+        },
+        {
+          "w": "notebook,",
+          "s": 4562,
+          "e": 5274
+        },
+        {
+          "w": "courage.",
+          "s": 5405,
+          "e": 6059
+        },
+        {
+          "w": "The",
+          "s": 6488,
+          "e": 6691
+        },
+        {
+          "w": "red",
+          "s": 6706,
+          "e": 6967
+        },
+        {
+          "w": "trainers",
+          "s": 6983,
+          "e": 7549
+        },
+        {
+          "w": "wait",
+          "s": 7564,
+          "e": 7898
+        },
+        {
+          "w": "by",
+          "s": 7913,
+          "e": 8087
+        },
+        {
+          "w": "the",
+          "s": 8102,
+          "e": 8218
+        },
+        {
+          "w": "door.",
+          "s": 8233,
+          "e": 8756
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "alma_lire/en/audio/p07.mp3",
+      "durationMs": 10475,
+      "matchRatio": 1.0,
+      "text": "Alma says: “I will be the same Alma in class. Just with more words.” Mum nods. The yellow braids shine under the lamp.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Alma",
+          "s": 100,
+          "e": 506
+        },
+        {
+          "w": "says:",
+          "s": 521,
+          "e": 1015
+        },
+        {
+          "w": "“I",
+          "s": 1437,
+          "e": 1497
+        },
+        {
+          "w": "will",
+          "s": 1509,
+          "e": 1654
+        },
+        {
+          "w": "be",
+          "s": 1669,
+          "e": 1799
+        },
+        {
+          "w": "the",
+          "s": 1815,
+          "e": 1945
+        },
+        {
+          "w": "same",
+          "s": 1960,
+          "e": 2526
+        },
+        {
+          "w": "Alma",
+          "s": 2672,
+          "e": 3035
+        },
+        {
+          "w": "in",
+          "s": 3050,
+          "e": 3151
+        },
+        {
+          "w": "class.",
+          "s": 3166,
+          "e": 3791
+        },
+        {
+          "w": "Just",
+          "s": 4221,
+          "e": 4584
+        },
+        {
+          "w": "with",
+          "s": 4599,
+          "e": 4744
+        },
+        {
+          "w": "more",
+          "s": 4759,
+          "e": 5136
+        },
+        {
+          "w": "words.”",
+          "s": 5151,
+          "e": 5805
+        },
+        {
+          "w": "Mum",
+          "s": 6227,
+          "e": 6575
+        },
+        {
+          "w": "nods.",
+          "s": 6590,
+          "e": 7229
+        },
+        {
+          "w": "The",
+          "s": 7651,
+          "e": 7796
+        },
+        {
+          "w": "yellow",
+          "s": 7811,
+          "e": 8203
+        },
+        {
+          "w": "braids",
+          "s": 8218,
+          "e": 8654
+        },
+        {
+          "w": "shine",
+          "s": 8669,
+          "e": 9105
+        },
+        {
+          "w": "under",
+          "s": 9119,
+          "e": 9351
+        },
+        {
+          "w": "the",
+          "s": 9366,
+          "e": 9467
+        },
+        {
+          "w": "lamp.",
+          "s": 9483,
+          "e": 10006
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "alma_lire/en/audio/p08.mp3",
+      "durationMs": 6296,
+      "matchRatio": 1.0,
+      "text": "Reading starts with a sound, then a word, then a story. Magic word…",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Reading",
+          "s": 100,
+          "e": 550
+        },
+        {
+          "w": "starts",
+          "s": 565,
+          "e": 1044
+        },
+        {
+          "w": "with",
+          "s": 1059,
+          "e": 1204
+        },
+        {
+          "w": "a",
+          "s": 1219,
+          "e": 1291
+        },
+        {
+          "w": "sound,",
+          "s": 1306,
+          "e": 1872
+        },
+        {
+          "w": "then",
+          "s": 2163,
+          "e": 2308
+        },
+        {
+          "w": "a",
+          "s": 2323,
+          "e": 2424
+        },
+        {
+          "w": "word,",
+          "s": 2440,
+          "e": 2948
+        },
+        {
+          "w": "then",
+          "s": 3297,
+          "e": 3471
+        },
+        {
+          "w": "a",
+          "s": 3486,
+          "e": 3546
+        },
+        {
+          "w": "story.",
+          "s": 3559,
+          "e": 4285
+        },
+        {
+          "w": "Magic",
+          "s": 4715,
+          "e": 5325
+        },
+        {
+          "w": "word…",
+          "s": 5340,
+          "e": 5819
+        }
+      ]
+    }
+  ]
+}

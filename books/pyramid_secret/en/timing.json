@@ -1,0 +1,2084 @@
+{
+  "bookId": "gs_pyramid_secret",
+  "language": "en",
+  "title": "The Secret of the Pyramid",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "pyramid_secret/en/audio/p01.mp3",
+      "durationMs": 14211,
+      "matchRatio": 1.0,
+      "text": "Amber and Lucas arrive in Egypt, land of the pharaohs. Before them the Great Pyramid shines in the sun. It is made of golden stone blocks. It is the start of an adventure full of mysteries.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Amber",
+          "s": 100,
+          "e": 768
+        },
+        {
+          "w": "and",
+          "s": 783,
+          "e": 942
+        },
+        {
+          "w": "Lucas",
+          "s": 957,
+          "e": 1378
+        },
+        {
+          "w": "arrive",
+          "s": 1393,
+          "e": 1814
+        },
+        {
+          "w": "in",
+          "s": 1829,
+          "e": 1930
+        },
+        {
+          "w": "Egypt,",
+          "s": 1945,
+          "e": 2526
+        },
+        {
+          "w": "land",
+          "s": 2948,
+          "e": 3267
+        },
+        {
+          "w": "of",
+          "s": 3283,
+          "e": 3370
+        },
+        {
+          "w": "the",
+          "s": 3384,
+          "e": 3485
+        },
+        {
+          "w": "pharaohs.",
+          "s": 3501,
+          "e": 4256
+        },
+        {
+          "w": "Before",
+          "s": 4686,
+          "e": 5165
+        },
+        {
+          "w": "them",
+          "s": 5180,
+          "e": 5398
+        },
+        {
+          "w": "the",
+          "s": 5413,
+          "e": 5529
+        },
+        {
+          "w": "Great",
+          "s": 5544,
+          "e": 5892
+        },
+        {
+          "w": "Pyramid",
+          "s": 5907,
+          "e": 6430
+        },
+        {
+          "w": "shines",
+          "s": 6445,
+          "e": 6953
+        },
+        {
+          "w": "in",
+          "s": 6968,
+          "e": 7040
+        },
+        {
+          "w": "the",
+          "s": 7055,
+          "e": 7142
+        },
+        {
+          "w": "sun.",
+          "s": 7157,
+          "e": 7636
+        },
+        {
+          "w": "It",
+          "s": 8058,
+          "e": 8246
+        },
+        {
+          "w": "is",
+          "s": 8262,
+          "e": 8421
+        },
+        {
+          "w": "made",
+          "s": 8436,
+          "e": 8799
+        },
+        {
+          "w": "of",
+          "s": 8814,
+          "e": 8930
+        },
+        {
+          "w": "golden",
+          "s": 8945,
+          "e": 9381
+        },
+        {
+          "w": "stone",
+          "s": 9395,
+          "e": 9714
+        },
+        {
+          "w": "blocks.",
+          "s": 9730,
+          "e": 10311
+        },
+        {
+          "w": "It",
+          "s": 10733,
+          "e": 10921
+        },
+        {
+          "w": "is",
+          "s": 10936,
+          "e": 11081
+        },
+        {
+          "w": "the",
+          "s": 11096,
+          "e": 11212
+        },
+        {
+          "w": "start",
+          "s": 11227,
+          "e": 11619
+        },
+        {
+          "w": "of",
+          "s": 11634,
+          "e": 11721
+        },
+        {
+          "w": "an",
+          "s": 11736,
+          "e": 11823
+        },
+        {
+          "w": "adventure",
+          "s": 11837,
+          "e": 12505
+        },
+        {
+          "w": "full",
+          "s": 12520,
+          "e": 12810
+        },
+        {
+          "w": "of",
+          "s": 12826,
+          "e": 12942
+        },
+        {
+          "w": "mysteries.",
+          "s": 12956,
+          "e": 13740
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "pyramid_secret/en/audio/p02.mp3",
+      "durationMs": 13819,
+      "matchRatio": 1.0,
+      "text": "They look for the tomb of Pharaoh Tutencarton. Lucas holds a lantern and Amber looks at her map. “Let’s enter the tunnel softly,” she says. They walk on the hot sand toward the secret entrance.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "They",
+          "s": 100,
+          "e": 347
+        },
+        {
+          "w": "look",
+          "s": 361,
+          "e": 593
+        },
+        {
+          "w": "for",
+          "s": 608,
+          "e": 753
+        },
+        {
+          "w": "the",
+          "s": 768,
+          "e": 898
+        },
+        {
+          "w": "tomb",
+          "s": 913,
+          "e": 1276
+        },
+        {
+          "w": "of",
+          "s": 1291,
+          "e": 1407
+        },
+        {
+          "w": "Pharaoh",
+          "s": 1422,
+          "e": 1872
+        },
+        {
+          "w": "Tutencarton.",
+          "s": 1887,
+          "e": 2773
+        },
+        {
+          "w": "Lucas",
+          "s": 3204,
+          "e": 3727
+        },
+        {
+          "w": "holds",
+          "s": 3741,
+          "e": 4089
+        },
+        {
+          "w": "a",
+          "s": 4119,
+          "e": 4235
+        },
+        {
+          "w": "lantern",
+          "s": 4250,
+          "e": 4991
+        },
+        {
+          "w": "and",
+          "s": 5064,
+          "e": 5296
+        },
+        {
+          "w": "Amber",
+          "s": 5355,
+          "e": 5776
+        },
+        {
+          "w": "looks",
+          "s": 5791,
+          "e": 6096
+        },
+        {
+          "w": "at",
+          "s": 6111,
+          "e": 6198
+        },
+        {
+          "w": "her",
+          "s": 6212,
+          "e": 6357
+        },
+        {
+          "w": "map.",
+          "s": 6372,
+          "e": 6837
+        },
+        {
+          "w": "“Let’s",
+          "s": 7259,
+          "e": 7564
+        },
+        {
+          "w": "enter",
+          "s": 7579,
+          "e": 7898
+        },
+        {
+          "w": "the",
+          "s": 7913,
+          "e": 8029
+        },
+        {
+          "w": "tunnel",
+          "s": 8044,
+          "e": 8363
+        },
+        {
+          "w": "softly,”",
+          "s": 8378,
+          "e": 8857
+        },
+        {
+          "w": "she",
+          "s": 8887,
+          "e": 9061
+        },
+        {
+          "w": "says.",
+          "s": 9076,
+          "e": 9584
+        },
+        {
+          "w": "They",
+          "s": 10006,
+          "e": 10282
+        },
+        {
+          "w": "walk",
+          "s": 10297,
+          "e": 10587
+        },
+        {
+          "w": "on",
+          "s": 10602,
+          "e": 10703
+        },
+        {
+          "w": "the",
+          "s": 10718,
+          "e": 10805
+        },
+        {
+          "w": "hot",
+          "s": 10820,
+          "e": 11183
+        },
+        {
+          "w": "sand",
+          "s": 11198,
+          "e": 11677
+        },
+        {
+          "w": "toward",
+          "s": 11721,
+          "e": 12011
+        },
+        {
+          "w": "the",
+          "s": 12026,
+          "e": 12142
+        },
+        {
+          "w": "secret",
+          "s": 12157,
+          "e": 12607
+        },
+        {
+          "w": "entrance.",
+          "s": 12622,
+          "e": 13334
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "pyramid_secret/en/audio/p03.mp3",
+      "durationMs": 15935,
+      "matchRatio": 1.0,
+      "text": "The walls are covered with strange drawings: hieroglyphs. There are birds and snakes. “It’s like a giant rebus!” Lucas laughs. Each picture tells a story from long ago. They move forward whispering.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 332
+        },
+        {
+          "w": "walls",
+          "s": 347,
+          "e": 724
+        },
+        {
+          "w": "are",
+          "s": 739,
+          "e": 869
+        },
+        {
+          "w": "covered",
+          "s": 884,
+          "e": 1334
+        },
+        {
+          "w": "with",
+          "s": 1350,
+          "e": 1538
+        },
+        {
+          "w": "strange",
+          "s": 1553,
+          "e": 2061
+        },
+        {
+          "w": "drawings:",
+          "s": 2076,
+          "e": 2715
+        },
+        {
+          "w": "hieroglyphs.",
+          "s": 3036,
+          "e": 4009
+        },
+        {
+          "w": "There",
+          "s": 4439,
+          "e": 4686
+        },
+        {
+          "w": "are",
+          "s": 4701,
+          "e": 4860
+        },
+        {
+          "w": "birds",
+          "s": 4875,
+          "e": 5267
+        },
+        {
+          "w": "and",
+          "s": 5282,
+          "e": 5441
+        },
+        {
+          "w": "snakes.",
+          "s": 5456,
+          "e": 6124
+        },
+        {
+          "w": "“It’s",
+          "s": 6547,
+          "e": 6823
+        },
+        {
+          "w": "like",
+          "s": 6837,
+          "e": 7055
+        },
+        {
+          "w": "a",
+          "s": 7070,
+          "e": 7171
+        },
+        {
+          "w": "giant",
+          "s": 7186,
+          "e": 7607
+        },
+        {
+          "w": "rebus!”",
+          "s": 7622,
+          "e": 8319
+        },
+        {
+          "w": "Lucas",
+          "s": 8741,
+          "e": 9322
+        },
+        {
+          "w": "laughs.",
+          "s": 9337,
+          "e": 10005
+        },
+        {
+          "w": "Each",
+          "s": 10427,
+          "e": 10790
+        },
+        {
+          "w": "picture",
+          "s": 10805,
+          "e": 11299
+        },
+        {
+          "w": "tells",
+          "s": 11314,
+          "e": 11604
+        },
+        {
+          "w": "a",
+          "s": 11619,
+          "e": 11679
+        },
+        {
+          "w": "story",
+          "s": 11692,
+          "e": 12186
+        },
+        {
+          "w": "from",
+          "s": 12201,
+          "e": 12448
+        },
+        {
+          "w": "long",
+          "s": 12462,
+          "e": 12738
+        },
+        {
+          "w": "ago.",
+          "s": 12753,
+          "e": 13203
+        },
+        {
+          "w": "They",
+          "s": 13625,
+          "e": 13915
+        },
+        {
+          "w": "move",
+          "s": 13930,
+          "e": 14220
+        },
+        {
+          "w": "forward",
+          "s": 14236,
+          "e": 14759
+        },
+        {
+          "w": "whispering.",
+          "s": 14773,
+          "e": 15441
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "pyramid_secret/en/audio/p04.mp3",
+      "durationMs": 14289,
+      "matchRatio": 1.0,
+      "text": "Suddenly a door closes! To get out they must solve a riddle. On the floor are slabs with numbers. Amber must walk on the number “10” to open the secret passage. She breathes deeply.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Suddenly",
+          "s": 100,
+          "e": 797
+        },
+        {
+          "w": "a",
+          "s": 841,
+          "e": 942
+        },
+        {
+          "w": "door",
+          "s": 957,
+          "e": 1262
+        },
+        {
+          "w": "closes!",
+          "s": 1277,
+          "e": 2090
+        },
+        {
+          "w": "To",
+          "s": 2520,
+          "e": 2708
+        },
+        {
+          "w": "get",
+          "s": 2724,
+          "e": 2883
+        },
+        {
+          "w": "out",
+          "s": 2898,
+          "e": 3057
+        },
+        {
+          "w": "they",
+          "s": 3073,
+          "e": 3232
+        },
+        {
+          "w": "must",
+          "s": 3247,
+          "e": 3552
+        },
+        {
+          "w": "solve",
+          "s": 3567,
+          "e": 3843
+        },
+        {
+          "w": "a",
+          "s": 3858,
+          "e": 3918
+        },
+        {
+          "w": "riddle.",
+          "s": 3930,
+          "e": 4424
+        },
+        {
+          "w": "On",
+          "s": 4846,
+          "e": 5064
+        },
+        {
+          "w": "the",
+          "s": 5079,
+          "e": 5180
+        },
+        {
+          "w": "floor",
+          "s": 5195,
+          "e": 5718
+        },
+        {
+          "w": "are",
+          "s": 5733,
+          "e": 5951
+        },
+        {
+          "w": "slabs",
+          "s": 5965,
+          "e": 6590
+        },
+        {
+          "w": "with",
+          "s": 6605,
+          "e": 6764
+        },
+        {
+          "w": "numbers.",
+          "s": 6779,
+          "e": 7520
+        },
+        {
+          "w": "Amber",
+          "s": 7942,
+          "e": 8378
+        },
+        {
+          "w": "must",
+          "s": 8393,
+          "e": 8698
+        },
+        {
+          "w": "walk",
+          "s": 8712,
+          "e": 9017
+        },
+        {
+          "w": "on",
+          "s": 9032,
+          "e": 9133
+        },
+        {
+          "w": "the",
+          "s": 9148,
+          "e": 9220
+        },
+        {
+          "w": "number",
+          "s": 9236,
+          "e": 9570
+        },
+        {
+          "w": "“10”",
+          "s": 9584,
+          "e": 9947
+        },
+        {
+          "w": "to",
+          "s": 9962,
+          "e": 10107
+        },
+        {
+          "w": "open",
+          "s": 10122,
+          "e": 10441
+        },
+        {
+          "w": "the",
+          "s": 10456,
+          "e": 10586
+        },
+        {
+          "w": "secret",
+          "s": 10602,
+          "e": 11081
+        },
+        {
+          "w": "passage.",
+          "s": 11096,
+          "e": 11764
+        },
+        {
+          "w": "She",
+          "s": 12186,
+          "e": 12607
+        },
+        {
+          "w": "breathes",
+          "s": 12622,
+          "e": 13217
+        },
+        {
+          "w": "deeply.",
+          "s": 13233,
+          "e": 13814
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "pyramid_secret/en/audio/p05.mp3",
+      "durationMs": 13714,
+      "matchRatio": 1.0,
+      "text": "Amber jumps on the right slabs. Click! The door opens onto a room full of cat statues. In Egypt cats were sacred animals. They protected homes from bad spirits.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Amber",
+          "s": 100,
+          "e": 565
+        },
+        {
+          "w": "jumps",
+          "s": 579,
+          "e": 927
+        },
+        {
+          "w": "on",
+          "s": 943,
+          "e": 1073
+        },
+        {
+          "w": "the",
+          "s": 1088,
+          "e": 1189
+        },
+        {
+          "w": "right",
+          "s": 1204,
+          "e": 1480
+        },
+        {
+          "w": "slabs.",
+          "s": 1495,
+          "e": 2207
+        },
+        {
+          "w": "Click!",
+          "s": 2637,
+          "e": 3232
+        },
+        {
+          "w": "The",
+          "s": 3654,
+          "e": 3872
+        },
+        {
+          "w": "door",
+          "s": 3887,
+          "e": 4148
+        },
+        {
+          "w": "opens",
+          "s": 4163,
+          "e": 4540
+        },
+        {
+          "w": "onto",
+          "s": 4555,
+          "e": 4889
+        },
+        {
+          "w": "a",
+          "s": 4904,
+          "e": 5020
+        },
+        {
+          "w": "room",
+          "s": 5035,
+          "e": 5412
+        },
+        {
+          "w": "full",
+          "s": 5427,
+          "e": 5659
+        },
+        {
+          "w": "of",
+          "s": 5675,
+          "e": 5805
+        },
+        {
+          "w": "cat",
+          "s": 5820,
+          "e": 6096
+        },
+        {
+          "w": "statues.",
+          "s": 6111,
+          "e": 6968
+        },
+        {
+          "w": "In",
+          "s": 7390,
+          "e": 7666
+        },
+        {
+          "w": "Egypt",
+          "s": 7724,
+          "e": 8189
+        },
+        {
+          "w": "cats",
+          "s": 8204,
+          "e": 8683
+        },
+        {
+          "w": "were",
+          "s": 8698,
+          "e": 8857
+        },
+        {
+          "w": "sacred",
+          "s": 8872,
+          "e": 9424
+        },
+        {
+          "w": "animals.",
+          "s": 9439,
+          "e": 10165
+        },
+        {
+          "w": "They",
+          "s": 10587,
+          "e": 10834
+        },
+        {
+          "w": "protected",
+          "s": 10849,
+          "e": 11401
+        },
+        {
+          "w": "homes",
+          "s": 11416,
+          "e": 11837
+        },
+        {
+          "w": "from",
+          "s": 11852,
+          "e": 12084
+        },
+        {
+          "w": "bad",
+          "s": 12099,
+          "e": 12447
+        },
+        {
+          "w": "spirits.",
+          "s": 12462,
+          "e": 13246
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "pyramid_secret/en/audio/p06.mp3",
+      "durationMs": 13166,
+      "matchRatio": 1.0,
+      "text": "In the centre is a big stone chest: the sarcophagus. A giant blue scarab seems to sleep just in front. The children tip-toe past very gently, without making a noise.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "the",
+          "s": 318,
+          "e": 405
+        },
+        {
+          "w": "centre",
+          "s": 419,
+          "e": 913
+        },
+        {
+          "w": "is",
+          "s": 928,
+          "e": 1087
+        },
+        {
+          "w": "a",
+          "s": 1102,
+          "e": 1218
+        },
+        {
+          "w": "big",
+          "s": 1233,
+          "e": 1596
+        },
+        {
+          "w": "stone",
+          "s": 1611,
+          "e": 2003
+        },
+        {
+          "w": "chest:",
+          "s": 2018,
+          "e": 2512
+        },
+        {
+          "w": "the",
+          "s": 2788,
+          "e": 2875
+        },
+        {
+          "w": "sarcophagus.",
+          "s": 2890,
+          "e": 3951
+        },
+        {
+          "w": "A",
+          "s": 4381,
+          "e": 4599
+        },
+        {
+          "w": "giant",
+          "s": 4613,
+          "e": 5092
+        },
+        {
+          "w": "blue",
+          "s": 5108,
+          "e": 5282
+        },
+        {
+          "w": "scarab",
+          "s": 5297,
+          "e": 5863
+        },
+        {
+          "w": "seems",
+          "s": 5907,
+          "e": 6255
+        },
+        {
+          "w": "to",
+          "s": 6270,
+          "e": 6357
+        },
+        {
+          "w": "sleep",
+          "s": 6372,
+          "e": 6851
+        },
+        {
+          "w": "just",
+          "s": 6881,
+          "e": 7258
+        },
+        {
+          "w": "in",
+          "s": 7273,
+          "e": 7403
+        },
+        {
+          "w": "front.",
+          "s": 7419,
+          "e": 7913
+        },
+        {
+          "w": "The",
+          "s": 8334,
+          "e": 8508
+        },
+        {
+          "w": "children",
+          "s": 8523,
+          "e": 9060
+        },
+        {
+          "w": "tip-toe",
+          "s": 9076,
+          "e": 9584
+        },
+        {
+          "w": "past",
+          "s": 9599,
+          "e": 10107
+        },
+        {
+          "w": "very",
+          "s": 10122,
+          "e": 10456
+        },
+        {
+          "w": "gently,",
+          "s": 10471,
+          "e": 10979
+        },
+        {
+          "w": "without",
+          "s": 11212,
+          "e": 11575
+        },
+        {
+          "w": "making",
+          "s": 11590,
+          "e": 11953
+        },
+        {
+          "w": "a",
+          "s": 11968,
+          "e": 12028
+        },
+        {
+          "w": "noise.",
+          "s": 12026,
+          "e": 12694
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "pyramid_secret/en/audio/p07.mp3",
+      "durationMs": 13662,
+      "matchRatio": 1.0,
+      "text": "They open the chest. Inside are rolls of papyrus! It is the secret library. Knowledge was the finest treasure for the pharaohs. What a wonderful historical discovery!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "They",
+          "s": 100,
+          "e": 390
+        },
+        {
+          "w": "open",
+          "s": 405,
+          "e": 695
+        },
+        {
+          "w": "the",
+          "s": 710,
+          "e": 797
+        },
+        {
+          "w": "chest.",
+          "s": 812,
+          "e": 1407
+        },
+        {
+          "w": "Inside",
+          "s": 1837,
+          "e": 2491
+        },
+        {
+          "w": "are",
+          "s": 2506,
+          "e": 2738
+        },
+        {
+          "w": "rolls",
+          "s": 2753,
+          "e": 3101
+        },
+        {
+          "w": "of",
+          "s": 3116,
+          "e": 3203
+        },
+        {
+          "w": "papyrus!",
+          "s": 3218,
+          "e": 4148
+        },
+        {
+          "w": "It",
+          "s": 4570,
+          "e": 4817
+        },
+        {
+          "w": "is",
+          "s": 4861,
+          "e": 5020
+        },
+        {
+          "w": "the",
+          "s": 5035,
+          "e": 5165
+        },
+        {
+          "w": "secret",
+          "s": 5180,
+          "e": 5732
+        },
+        {
+          "w": "library.",
+          "s": 5747,
+          "e": 6560
+        },
+        {
+          "w": "Knowledge",
+          "s": 6983,
+          "e": 7724
+        },
+        {
+          "w": "was",
+          "s": 7738,
+          "e": 7941
+        },
+        {
+          "w": "the",
+          "s": 7956,
+          "e": 8086
+        },
+        {
+          "w": "finest",
+          "s": 8102,
+          "e": 8654
+        },
+        {
+          "w": "treasure",
+          "s": 8669,
+          "e": 9119
+        },
+        {
+          "w": "for",
+          "s": 9134,
+          "e": 9264
+        },
+        {
+          "w": "the",
+          "s": 9279,
+          "e": 9395
+        },
+        {
+          "w": "pharaohs.",
+          "s": 9410,
+          "e": 10151
+        },
+        {
+          "w": "What",
+          "s": 10573,
+          "e": 10863
+        },
+        {
+          "w": "a",
+          "s": 10893,
+          "e": 10994
+        },
+        {
+          "w": "wonderful",
+          "s": 11009,
+          "e": 11619
+        },
+        {
+          "w": "historical",
+          "s": 11634,
+          "e": 12389
+        },
+        {
+          "w": "discovery!",
+          "s": 12404,
+          "e": 13203
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "pyramid_secret/en/audio/p08.mp3",
+      "durationMs": 14942,
+      "matchRatio": 1.0,
+      "text": "There is also a magnificent gold mask, decorated with blue stones. It is the Pharaoh’s mask! Amber takes a photo to remember. They have found the treasure of the past. Their eyes shine with wonder.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "There",
+          "s": 100,
+          "e": 390
+        },
+        {
+          "w": "is",
+          "s": 405,
+          "e": 550
+        },
+        {
+          "w": "also",
+          "s": 565,
+          "e": 1001
+        },
+        {
+          "w": "a",
+          "s": 1015,
+          "e": 1102
+        },
+        {
+          "w": "magnificent",
+          "s": 1117,
+          "e": 2003
+        },
+        {
+          "w": "gold",
+          "s": 2018,
+          "e": 2294
+        },
+        {
+          "w": "mask,",
+          "s": 2309,
+          "e": 2890
+        },
+        {
+          "w": "decorated",
+          "s": 3181,
+          "e": 3835
+        },
+        {
+          "w": "with",
+          "s": 3850,
+          "e": 4082
+        },
+        {
+          "w": "blue",
+          "s": 4097,
+          "e": 4416
+        },
+        {
+          "w": "stones.",
+          "s": 4431,
+          "e": 5230
+        },
+        {
+          "w": "It",
+          "s": 5660,
+          "e": 5834
+        },
+        {
+          "w": "is",
+          "s": 5849,
+          "e": 5979
+        },
+        {
+          "w": "the",
+          "s": 5994,
+          "e": 6124
+        },
+        {
+          "w": "Pharaoh’s",
+          "s": 6140,
+          "e": 6692
+        },
+        {
+          "w": "mask!",
+          "s": 6706,
+          "e": 7345
+        },
+        {
+          "w": "Amber",
+          "s": 7768,
+          "e": 8204
+        },
+        {
+          "w": "takes",
+          "s": 8218,
+          "e": 8494
+        },
+        {
+          "w": "a",
+          "s": 8509,
+          "e": 8581
+        },
+        {
+          "w": "photo",
+          "s": 8596,
+          "e": 8988
+        },
+        {
+          "w": "to",
+          "s": 9003,
+          "e": 9133
+        },
+        {
+          "w": "remember.",
+          "s": 9148,
+          "e": 9802
+        },
+        {
+          "w": "They",
+          "s": 10224,
+          "e": 10427
+        },
+        {
+          "w": "have",
+          "s": 10442,
+          "e": 10616
+        },
+        {
+          "w": "found",
+          "s": 10631,
+          "e": 10979
+        },
+        {
+          "w": "the",
+          "s": 10994,
+          "e": 11066
+        },
+        {
+          "w": "treasure",
+          "s": 11081,
+          "e": 11517
+        },
+        {
+          "w": "of",
+          "s": 11532,
+          "e": 11633
+        },
+        {
+          "w": "the",
+          "s": 11648,
+          "e": 11735
+        },
+        {
+          "w": "past.",
+          "s": 11750,
+          "e": 12360
+        },
+        {
+          "w": "Their",
+          "s": 12782,
+          "e": 13072
+        },
+        {
+          "w": "eyes",
+          "s": 13087,
+          "e": 13363
+        },
+        {
+          "w": "shine",
+          "s": 13378,
+          "e": 13741
+        },
+        {
+          "w": "with",
+          "s": 13756,
+          "e": 13901
+        },
+        {
+          "w": "wonder.",
+          "s": 13916,
+          "e": 14468
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "pyramid_secret/en/audio/p09.mp3",
+      "durationMs": 15543,
+      "matchRatio": 1.0,
+      "text": "The ground shakes! A fountain of sand begins to pour. “Quick — we must get out!” Lucas shouts. They run toward the exit, guided by the light. The blue scarab helps them find the right corridor.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 274
+        },
+        {
+          "w": "ground",
+          "s": 288,
+          "e": 694
+        },
+        {
+          "w": "shakes!",
+          "s": 710,
+          "e": 1335
+        },
+        {
+          "w": "A",
+          "s": 1765,
+          "e": 1953
+        },
+        {
+          "w": "fountain",
+          "s": 1968,
+          "e": 2476
+        },
+        {
+          "w": "of",
+          "s": 2491,
+          "e": 2592
+        },
+        {
+          "w": "sand",
+          "s": 2608,
+          "e": 3087
+        },
+        {
+          "w": "begins",
+          "s": 3102,
+          "e": 3639
+        },
+        {
+          "w": "to",
+          "s": 3654,
+          "e": 3770
+        },
+        {
+          "w": "pour.",
+          "s": 3785,
+          "e": 4264
+        },
+        {
+          "w": "“Quick",
+          "s": 4686,
+          "e": 5151
+        },
+        {
+          "w": "—",
+          "s": 5151,
+          "e": 5384
+        },
+        {
+          "w": "we",
+          "s": 5384,
+          "e": 5602
+        },
+        {
+          "w": "must",
+          "s": 5616,
+          "e": 5950
+        },
+        {
+          "w": "get",
+          "s": 5965,
+          "e": 6124
+        },
+        {
+          "w": "out!”",
+          "s": 6140,
+          "e": 6503
+        },
+        {
+          "w": "Lucas",
+          "s": 6925,
+          "e": 7448
+        },
+        {
+          "w": "shouts.",
+          "s": 7462,
+          "e": 8101
+        },
+        {
+          "w": "They",
+          "s": 8523,
+          "e": 8770
+        },
+        {
+          "w": "run",
+          "s": 8785,
+          "e": 9090
+        },
+        {
+          "w": "toward",
+          "s": 9105,
+          "e": 9395
+        },
+        {
+          "w": "the",
+          "s": 9410,
+          "e": 9470
+        },
+        {
+          "w": "exit,",
+          "s": 9483,
+          "e": 10064
+        },
+        {
+          "w": "guided",
+          "s": 10384,
+          "e": 10849
+        },
+        {
+          "w": "by",
+          "s": 10863,
+          "e": 11022
+        },
+        {
+          "w": "the",
+          "s": 11038,
+          "e": 11154
+        },
+        {
+          "w": "light.",
+          "s": 11169,
+          "e": 11546
+        },
+        {
+          "w": "The",
+          "s": 11968,
+          "e": 12171
+        },
+        {
+          "w": "blue",
+          "s": 12186,
+          "e": 12476
+        },
+        {
+          "w": "scarab",
+          "s": 12491,
+          "e": 13072
+        },
+        {
+          "w": "helps",
+          "s": 13145,
+          "e": 13464
+        },
+        {
+          "w": "them",
+          "s": 13480,
+          "e": 13712
+        },
+        {
+          "w": "find",
+          "s": 13727,
+          "e": 14017
+        },
+        {
+          "w": "the",
+          "s": 14032,
+          "e": 14119
+        },
+        {
+          "w": "right",
+          "s": 14134,
+          "e": 14352
+        },
+        {
+          "w": "corridor.",
+          "s": 14366,
+          "e": 15078
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "pyramid_secret/en/audio/p10.mp3",
+      "durationMs": 12696,
+      "matchRatio": 1.0,
+      "text": "They finally come out. The desert wind blows on their faces. They are proud to have solved the pyramid mystery. They saved ancient texts that tell of the lives of Egypt’s kings.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "They",
+          "s": 100,
+          "e": 376
+        },
+        {
+          "w": "finally",
+          "s": 390,
+          "e": 971
+        },
+        {
+          "w": "come",
+          "s": 986,
+          "e": 1204
+        },
+        {
+          "w": "out.",
+          "s": 1219,
+          "e": 1582
+        },
+        {
+          "w": "The",
+          "s": 2012,
+          "e": 2244
+        },
+        {
+          "w": "desert",
+          "s": 2259,
+          "e": 2695
+        },
+        {
+          "w": "wind",
+          "s": 2709,
+          "e": 3014
+        },
+        {
+          "w": "blows",
+          "s": 3029,
+          "e": 3435
+        },
+        {
+          "w": "on",
+          "s": 3451,
+          "e": 3567
+        },
+        {
+          "w": "their",
+          "s": 3581,
+          "e": 3740
+        },
+        {
+          "w": "faces.",
+          "s": 3756,
+          "e": 4497
+        },
+        {
+          "w": "They",
+          "s": 4919,
+          "e": 5122
+        },
+        {
+          "w": "are",
+          "s": 5137,
+          "e": 5296
+        },
+        {
+          "w": "proud",
+          "s": 5311,
+          "e": 5703
+        },
+        {
+          "w": "to",
+          "s": 5718,
+          "e": 5819
+        },
+        {
+          "w": "have",
+          "s": 5834,
+          "e": 5950
+        },
+        {
+          "w": "solved",
+          "s": 5965,
+          "e": 6415
+        },
+        {
+          "w": "the",
+          "s": 6430,
+          "e": 6531
+        },
+        {
+          "w": "pyramid",
+          "s": 6547,
+          "e": 7128
+        },
+        {
+          "w": "mystery.",
+          "s": 7143,
+          "e": 7797
+        },
+        {
+          "w": "They",
+          "s": 8218,
+          "e": 8450
+        },
+        {
+          "w": "saved",
+          "s": 8465,
+          "e": 8871
+        },
+        {
+          "w": "ancient",
+          "s": 8887,
+          "e": 9279
+        },
+        {
+          "w": "texts",
+          "s": 9294,
+          "e": 9715
+        },
+        {
+          "w": "that",
+          "s": 9730,
+          "e": 9962
+        },
+        {
+          "w": "tell",
+          "s": 9977,
+          "e": 10209
+        },
+        {
+          "w": "of",
+          "s": 10224,
+          "e": 10340
+        },
+        {
+          "w": "the",
+          "s": 10355,
+          "e": 10471
+        },
+        {
+          "w": "lives",
+          "s": 10486,
+          "e": 10922
+        },
+        {
+          "w": "of",
+          "s": 10936,
+          "e": 11066
+        },
+        {
+          "w": "Egypt’s",
+          "s": 11125,
+          "e": 11619
+        },
+        {
+          "w": "kings.",
+          "s": 11634,
+          "e": 12215
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "pyramid_secret/en/audio/p11.mp3",
+      "durationMs": 13009,
+      "matchRatio": 1.0,
+      "text": "In the evening, by the River Nile, Amber and Lucas look at the stars. They imagine life long ago with the great boats. This journey will stay carved in their memory forever.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "the",
+          "s": 332,
+          "e": 433
+        },
+        {
+          "w": "evening,",
+          "s": 448,
+          "e": 1000
+        },
+        {
+          "w": "by",
+          "s": 1233,
+          "e": 1451
+        },
+        {
+          "w": "the",
+          "s": 1466,
+          "e": 1640
+        },
+        {
+          "w": "River",
+          "s": 1655,
+          "e": 2018
+        },
+        {
+          "w": "Nile,",
+          "s": 2033,
+          "e": 2585
+        },
+        {
+          "w": "Amber",
+          "s": 2977,
+          "e": 3529
+        },
+        {
+          "w": "and",
+          "s": 3588,
+          "e": 3762
+        },
+        {
+          "w": "Lucas",
+          "s": 3791,
+          "e": 4270
+        },
+        {
+          "w": "look",
+          "s": 4286,
+          "e": 4504
+        },
+        {
+          "w": "at",
+          "s": 4518,
+          "e": 4605
+        },
+        {
+          "w": "the",
+          "s": 4620,
+          "e": 4707
+        },
+        {
+          "w": "stars.",
+          "s": 4722,
+          "e": 5492
+        },
+        {
+          "w": "They",
+          "s": 5922,
+          "e": 6096
+        },
+        {
+          "w": "imagine",
+          "s": 6111,
+          "e": 6779
+        },
+        {
+          "w": "life",
+          "s": 6794,
+          "e": 7084
+        },
+        {
+          "w": "long",
+          "s": 7099,
+          "e": 7389
+        },
+        {
+          "w": "ago",
+          "s": 7404,
+          "e": 7738
+        },
+        {
+          "w": "with",
+          "s": 7753,
+          "e": 7898
+        },
+        {
+          "w": "the",
+          "s": 7913,
+          "e": 8014
+        },
+        {
+          "w": "great",
+          "s": 8029,
+          "e": 8377
+        },
+        {
+          "w": "boats.",
+          "s": 8393,
+          "e": 8974
+        },
+        {
+          "w": "This",
+          "s": 9395,
+          "e": 9714
+        },
+        {
+          "w": "journey",
+          "s": 9730,
+          "e": 10122
+        },
+        {
+          "w": "will",
+          "s": 10137,
+          "e": 10325
+        },
+        {
+          "w": "stay",
+          "s": 10340,
+          "e": 10630
+        },
+        {
+          "w": "carved",
+          "s": 10645,
+          "e": 11081
+        },
+        {
+          "w": "in",
+          "s": 11096,
+          "e": 11168
+        },
+        {
+          "w": "their",
+          "s": 11183,
+          "e": 11357
+        },
+        {
+          "w": "memory",
+          "s": 11372,
+          "e": 11866
+        },
+        {
+          "w": "forever.",
+          "s": 11881,
+          "e": 12535
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "pyramid_secret/en/audio/p12.mp3",
+      "durationMs": 14655,
+      "matchRatio": 1.0,
+      "text": "The moon shines on the desert. The two explorers fall asleep in their tent, dreaming of pharaohs and hidden temples. The pyramid keeps its secrets, and they will return one day. Good night!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 274
+        },
+        {
+          "w": "moon",
+          "s": 288,
+          "e": 622
+        },
+        {
+          "w": "shines",
+          "s": 637,
+          "e": 1116
+        },
+        {
+          "w": "on",
+          "s": 1131,
+          "e": 1247
+        },
+        {
+          "w": "the",
+          "s": 1262,
+          "e": 1349
+        },
+        {
+          "w": "desert.",
+          "s": 1364,
+          "e": 1901
+        },
+        {
+          "w": "The",
+          "s": 2331,
+          "e": 2549
+        },
+        {
+          "w": "two",
+          "s": 2564,
+          "e": 2825
+        },
+        {
+          "w": "explorers",
+          "s": 2840,
+          "e": 3668
+        },
+        {
+          "w": "fall",
+          "s": 3683,
+          "e": 4002
+        },
+        {
+          "w": "asleep",
+          "s": 4018,
+          "e": 4541
+        },
+        {
+          "w": "in",
+          "s": 4555,
+          "e": 4656
+        },
+        {
+          "w": "their",
+          "s": 4672,
+          "e": 4846
+        },
+        {
+          "w": "tent,",
+          "s": 4861,
+          "e": 5297
+        },
+        {
+          "w": "dreaming",
+          "s": 5762,
+          "e": 6299
+        },
+        {
+          "w": "of",
+          "s": 6314,
+          "e": 6430
+        },
+        {
+          "w": "pharaohs",
+          "s": 6445,
+          "e": 7288
+        },
+        {
+          "w": "and",
+          "s": 7302,
+          "e": 7563
+        },
+        {
+          "w": "hidden",
+          "s": 7579,
+          "e": 7942
+        },
+        {
+          "w": "temples.",
+          "s": 7956,
+          "e": 8682
+        },
+        {
+          "w": "The",
+          "s": 9105,
+          "e": 9293
+        },
+        {
+          "w": "pyramid",
+          "s": 9308,
+          "e": 10020
+        },
+        {
+          "w": "keeps",
+          "s": 10035,
+          "e": 10398
+        },
+        {
+          "w": "its",
+          "s": 10413,
+          "e": 10587
+        },
+        {
+          "w": "secrets,",
+          "s": 10602,
+          "e": 11197
+        },
+        {
+          "w": "and",
+          "s": 11227,
+          "e": 11459
+        },
+        {
+          "w": "they",
+          "s": 11474,
+          "e": 11619
+        },
+        {
+          "w": "will",
+          "s": 11634,
+          "e": 11822
+        },
+        {
+          "w": "return",
+          "s": 11837,
+          "e": 12345
+        },
+        {
+          "w": "one",
+          "s": 12361,
+          "e": 12608
+        },
+        {
+          "w": "day.",
+          "s": 12622,
+          "e": 13043
+        },
+        {
+          "w": "Good",
+          "s": 13465,
+          "e": 13697
+        },
+        {
+          "w": "night!",
+          "s": 13712,
+          "e": 14177
+        }
+      ]
+    }
+  ]
+}

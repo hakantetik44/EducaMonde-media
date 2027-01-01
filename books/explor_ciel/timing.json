@@ -1,0 +1,814 @@
+{
+  "bookId": "gs_explor_ciel",
+  "language": "fr",
+  "title": "Nuit sous les étoiles",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "explor_ciel/audio/p01.mp3",
+      "durationMs": 6766,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le soir tombe, couverture, thermos, carnet, le club des explorateurs s'installe dans l'herbe.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "soir",
+          "s": 140,
+          "e": 420
+        },
+        {
+          "w": "tombe.",
+          "s": 420,
+          "e": 880
+        },
+        {
+          "w": "Couvertures,",
+          "s": 1340,
+          "e": 2100
+        },
+        {
+          "w": "thermos,",
+          "s": 2400,
+          "e": 2900
+        },
+        {
+          "w": "carnet.",
+          "s": 3160,
+          "e": 3480
+        },
+        {
+          "w": "Le",
+          "s": 3960,
+          "e": 4300
+        },
+        {
+          "w": "Club",
+          "s": 4300,
+          "e": 4600
+        },
+        {
+          "w": "des",
+          "s": 4600,
+          "e": 4800
+        },
+        {
+          "w": "explorateurs",
+          "s": 4800,
+          "e": 5520
+        },
+        {
+          "w": "s'installe",
+          "s": 5520,
+          "e": 6080
+        },
+        {
+          "w": "dans",
+          "s": 6080,
+          "e": 6240
+        },
+        {
+          "w": "l'herbe.",
+          "s": 6240,
+          "e": 6600
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "explor_ciel/audio/p02.mp3",
+      "durationMs": 5799,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "La lune est presque ronde. Léa demande, pourquoi change-t-elle de forme ?",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 300
+        },
+        {
+          "w": "lune",
+          "s": 300,
+          "e": 800
+        },
+        {
+          "w": "est",
+          "s": 800,
+          "e": 1260
+        },
+        {
+          "w": "presque",
+          "s": 1260,
+          "e": 1720
+        },
+        {
+          "w": "ronde.",
+          "s": 1720,
+          "e": 2220
+        },
+        {
+          "w": "Léa",
+          "s": 2660,
+          "e": 3360
+        },
+        {
+          "w": "demande",
+          "s": 3360,
+          "e": 3800
+        },
+        {
+          "w": ":",
+          "s": 3800,
+          "e": 3890
+        },
+        {
+          "w": "«",
+          "s": 3890,
+          "e": 3980
+        },
+        {
+          "w": "Pourquoi",
+          "s": 3980,
+          "e": 4480
+        },
+        {
+          "w": "change-t-elle",
+          "s": 4480,
+          "e": 4980
+        },
+        {
+          "w": "de",
+          "s": 4980,
+          "e": 5140
+        },
+        {
+          "w": "forme",
+          "s": 5140,
+          "e": 5480
+        },
+        {
+          "w": "?",
+          "s": 5480,
+          "e": 5639
+        },
+        {
+          "w": "»",
+          "s": 5639,
+          "e": 5799
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "explor_ciel/audio/p03.mp3",
+      "durationMs": 7654,
+      "matchRatio": 0.958,
+      "precision": 0.92,
+      "missing": [
+        "sam"
+      ],
+      "extra": [
+        "ca",
+        "me"
+      ],
+      "transcript": "Ça me fait une hypothèse. Peut-être que le soleil l'éclaire d'un côté. Noé note. À vérifier avec un ballon et une lampe.",
+      "words": [
+        {
+          "w": "Sam",
+          "s": 0,
+          "e": 320
+        },
+        {
+          "w": "fait",
+          "s": 320,
+          "e": 440
+        },
+        {
+          "w": "une",
+          "s": 440,
+          "e": 580
+        },
+        {
+          "w": "hypothèse",
+          "s": 580,
+          "e": 1100
+        },
+        {
+          "w": ":",
+          "s": 1100,
+          "e": 1210
+        },
+        {
+          "w": "«",
+          "s": 1210,
+          "e": 1320
+        },
+        {
+          "w": "Peut-être",
+          "s": 1320,
+          "e": 1840
+        },
+        {
+          "w": "que",
+          "s": 1840,
+          "e": 1980
+        },
+        {
+          "w": "le",
+          "s": 1980,
+          "e": 2120
+        },
+        {
+          "w": "soleil",
+          "s": 2120,
+          "e": 2520
+        },
+        {
+          "w": "l'éclaire",
+          "s": 2520,
+          "e": 2900
+        },
+        {
+          "w": "d'un",
+          "s": 2900,
+          "e": 3080
+        },
+        {
+          "w": "côté.",
+          "s": 3080,
+          "e": 3380
+        },
+        {
+          "w": "»",
+          "s": 3380,
+          "e": 4000
+        },
+        {
+          "w": "Noé",
+          "s": 4000,
+          "e": 4400
+        },
+        {
+          "w": "note",
+          "s": 4400,
+          "e": 4660
+        },
+        {
+          "w": ":",
+          "s": 4660,
+          "e": 5020
+        },
+        {
+          "w": "à",
+          "s": 5020,
+          "e": 5420
+        },
+        {
+          "w": "vérifier",
+          "s": 5420,
+          "e": 5960
+        },
+        {
+          "w": "avec",
+          "s": 5960,
+          "e": 6220
+        },
+        {
+          "w": "un",
+          "s": 6220,
+          "e": 6420
+        },
+        {
+          "w": "ballon",
+          "s": 6420,
+          "e": 6780
+        },
+        {
+          "w": "et",
+          "s": 6780,
+          "e": 6900
+        },
+        {
+          "w": "une",
+          "s": 6900,
+          "e": 7020
+        },
+        {
+          "w": "lampe.",
+          "s": 7020,
+          "e": 7400
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "explor_ciel/audio/p04.mp3",
+      "durationMs": 7497,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Des étoiles apparaissent, une file, une croix, un scintillement. Ils comptent jusqu'à dix, puis perdent le compte en riant.",
+      "words": [
+        {
+          "w": "Des",
+          "s": 0,
+          "e": 60
+        },
+        {
+          "w": "étoiles",
+          "s": 60,
+          "e": 440
+        },
+        {
+          "w": "apparaissent.",
+          "s": 440,
+          "e": 980
+        },
+        {
+          "w": "Une",
+          "s": 1040,
+          "e": 1460
+        },
+        {
+          "w": "file…",
+          "s": 1460,
+          "e": 1760
+        },
+        {
+          "w": "une",
+          "s": 1960,
+          "e": 2320
+        },
+        {
+          "w": "croix…",
+          "s": 2320,
+          "e": 2860
+        },
+        {
+          "w": "un",
+          "s": 2880,
+          "e": 3300
+        },
+        {
+          "w": "scintillement.",
+          "s": 3300,
+          "e": 4080
+        },
+        {
+          "w": "Ils",
+          "s": 4180,
+          "e": 4680
+        },
+        {
+          "w": "comptent",
+          "s": 4680,
+          "e": 5040
+        },
+        {
+          "w": "jusqu'à",
+          "s": 5040,
+          "e": 5400
+        },
+        {
+          "w": "dix,",
+          "s": 5400,
+          "e": 5660
+        },
+        {
+          "w": "puis",
+          "s": 5680,
+          "e": 6120
+        },
+        {
+          "w": "perdent",
+          "s": 6120,
+          "e": 6500
+        },
+        {
+          "w": "le",
+          "s": 6500,
+          "e": 6560
+        },
+        {
+          "w": "compte",
+          "s": 6560,
+          "e": 6780
+        },
+        {
+          "w": "en",
+          "s": 6780,
+          "e": 6920
+        },
+        {
+          "w": "riant.",
+          "s": 6920,
+          "e": 7180
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "explor_ciel/audio/p05.mp3",
+      "durationMs": 4676,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Avec une petite lunette, Noé voit des cratères tout flous, la lune n'est pas lisse.",
+      "words": [
+        {
+          "w": "Avec",
+          "s": 0,
+          "e": 280
+        },
+        {
+          "w": "une",
+          "s": 280,
+          "e": 480
+        },
+        {
+          "w": "petite",
+          "s": 480,
+          "e": 780
+        },
+        {
+          "w": "lunette,",
+          "s": 780,
+          "e": 1200
+        },
+        {
+          "w": "Noé",
+          "s": 1500,
+          "e": 1920
+        },
+        {
+          "w": "voit",
+          "s": 1920,
+          "e": 2080
+        },
+        {
+          "w": "des",
+          "s": 2080,
+          "e": 2240
+        },
+        {
+          "w": "cratères",
+          "s": 2240,
+          "e": 2580
+        },
+        {
+          "w": "tout",
+          "s": 2580,
+          "e": 2740
+        },
+        {
+          "w": "flous.",
+          "s": 2740,
+          "e": 3000
+        },
+        {
+          "w": "«",
+          "s": 3000,
+          "e": 3280
+        },
+        {
+          "w": "La",
+          "s": 3280,
+          "e": 3480
+        },
+        {
+          "w": "lune",
+          "s": 3480,
+          "e": 3680
+        },
+        {
+          "w": "n'est",
+          "s": 3680,
+          "e": 3840
+        },
+        {
+          "w": "pas",
+          "s": 3840,
+          "e": 4040
+        },
+        {
+          "w": "lisse",
+          "s": 4040,
+          "e": 4360
+        },
+        {
+          "w": "!",
+          "s": 4360,
+          "e": 4518
+        },
+        {
+          "w": "»",
+          "s": 4518,
+          "e": 4676
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "explor_ciel/audio/p06.mp3",
+      "durationMs": 6217,
+      "matchRatio": 0.947,
+      "precision": 0.947,
+      "missing": [
+        "dessinent"
+      ],
+      "extra": [
+        "dessinant"
+      ],
+      "transcript": "Il dessinant la lune et trois étoiles, sous le dessin, nous ne savons pas tout et c'est bien.",
+      "words": [
+        {
+          "w": "Ils",
+          "s": 0,
+          "e": 240
+        },
+        {
+          "w": "dessinent",
+          "s": 240,
+          "e": 840
+        },
+        {
+          "w": "la",
+          "s": 840,
+          "e": 1020
+        },
+        {
+          "w": "lune",
+          "s": 1020,
+          "e": 1340
+        },
+        {
+          "w": "et",
+          "s": 1340,
+          "e": 1600
+        },
+        {
+          "w": "trois",
+          "s": 1600,
+          "e": 1860
+        },
+        {
+          "w": "étoiles.",
+          "s": 1860,
+          "e": 2360
+        },
+        {
+          "w": "Sous",
+          "s": 2560,
+          "e": 3040
+        },
+        {
+          "w": "le",
+          "s": 3040,
+          "e": 3220
+        },
+        {
+          "w": "dessin",
+          "s": 3220,
+          "e": 3620
+        },
+        {
+          "w": ":",
+          "s": 3620,
+          "e": 3740
+        },
+        {
+          "w": "«",
+          "s": 3740,
+          "e": 3860
+        },
+        {
+          "w": "Nous",
+          "s": 3860,
+          "e": 4320
+        },
+        {
+          "w": "ne",
+          "s": 4320,
+          "e": 4440
+        },
+        {
+          "w": "savons",
+          "s": 4440,
+          "e": 4780
+        },
+        {
+          "w": "pas",
+          "s": 4780,
+          "e": 4940
+        },
+        {
+          "w": "tout",
+          "s": 4940,
+          "e": 5220
+        },
+        {
+          "w": "—",
+          "s": 5220,
+          "e": 5280
+        },
+        {
+          "w": "et",
+          "s": 5220,
+          "e": 5580
+        },
+        {
+          "w": "c'est",
+          "s": 5580,
+          "e": 5780
+        },
+        {
+          "w": "bien.",
+          "s": 5780,
+          "e": 5980
+        },
+        {
+          "w": "»",
+          "s": 5980,
+          "e": 6217
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "explor_ciel/audio/p07.mp3",
+      "durationMs": 8359,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le lendemain, ils exposent. Observations, hypothèses, questions ouvertes. La classe reste silencieuse, puis applaudit.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "lendemain,",
+          "s": 180,
+          "e": 700
+        },
+        {
+          "w": "ils",
+          "s": 800,
+          "e": 880
+        },
+        {
+          "w": "exposent",
+          "s": 880,
+          "e": 1520
+        },
+        {
+          "w": ":",
+          "s": 1520,
+          "e": 1860
+        },
+        {
+          "w": "observations,",
+          "s": 1860,
+          "e": 2700
+        },
+        {
+          "w": "hypothèse,",
+          "s": 2860,
+          "e": 3460
+        },
+        {
+          "w": "questions",
+          "s": 3540,
+          "e": 3820
+        },
+        {
+          "w": "ouvertes.",
+          "s": 3820,
+          "e": 4440
+        },
+        {
+          "w": "La",
+          "s": 4580,
+          "e": 5060
+        },
+        {
+          "w": "classe",
+          "s": 5060,
+          "e": 5480
+        },
+        {
+          "w": "reste",
+          "s": 5480,
+          "e": 5920
+        },
+        {
+          "w": "silencieuse…",
+          "s": 5920,
+          "e": 6720
+        },
+        {
+          "w": "puis",
+          "s": 6860,
+          "e": 7400
+        },
+        {
+          "w": "applaudit.",
+          "s": 7400,
+          "e": 8140
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "explor_ciel/audio/p08.mp3",
+      "durationMs": 5486,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le club range la boussole une dernière fois. Explorer, c'est s'étonner. Mot magique ?",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "club",
+          "s": 120,
+          "e": 420
+        },
+        {
+          "w": "range",
+          "s": 420,
+          "e": 720
+        },
+        {
+          "w": "la",
+          "s": 720,
+          "e": 880
+        },
+        {
+          "w": "boussole",
+          "s": 880,
+          "e": 1240
+        },
+        {
+          "w": "une",
+          "s": 1240,
+          "e": 1400
+        },
+        {
+          "w": "dernière",
+          "s": 1400,
+          "e": 1680
+        },
+        {
+          "w": "fois.",
+          "s": 1680,
+          "e": 1960
+        },
+        {
+          "w": "Explorer,",
+          "s": 2520,
+          "e": 3080
+        },
+        {
+          "w": "c'est",
+          "s": 3320,
+          "e": 3500
+        },
+        {
+          "w": "s'étonner.",
+          "s": 3500,
+          "e": 3960
+        },
+        {
+          "w": "Mot",
+          "s": 4460,
+          "e": 4700
+        },
+        {
+          "w": "magique…",
+          "s": 4700,
+          "e": 5160
+        }
+      ]
+    }
+  ]
+}

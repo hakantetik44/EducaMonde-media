@@ -1,0 +1,654 @@
+{
+  "bookId": "gs_alma_histoire",
+  "language": "tr",
+  "title": "Alma Bir Hikâye Anlatıyor",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "alma_histoire/tr/audio/p01.mp3",
+      "durationMs": 11572,
+      "matchRatio": 1.0,
+      "text": "Alma resimli bir kitap açar. Kahraman baştan sona kırmızı palto giyer. \"Başka bir çocuğa dönüşmüyor,\" diye fark eder.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Alma",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "resimli",
+          "s": 427,
+          "e": 921
+        },
+        {
+          "w": "bir",
+          "s": 922,
+          "e": 1081
+        },
+        {
+          "w": "kitap",
+          "s": 1096,
+          "e": 1488
+        },
+        {
+          "w": "açar.",
+          "s": 1488,
+          "e": 1924
+        },
+        {
+          "w": "Kahraman",
+          "s": 3154,
+          "e": 3764
+        },
+        {
+          "w": "baştan",
+          "s": 3764,
+          "e": 4301
+        },
+        {
+          "w": "sona",
+          "s": 4302,
+          "e": 4592
+        },
+        {
+          "w": "kırmızı",
+          "s": 4593,
+          "e": 5087
+        },
+        {
+          "w": "palto",
+          "s": 5087,
+          "e": 5523
+        },
+        {
+          "w": "giyer.",
+          "s": 5523,
+          "e": 5959
+        },
+        {
+          "w": "\"Başka",
+          "s": 7238,
+          "e": 7630
+        },
+        {
+          "w": "bir",
+          "s": 7645,
+          "e": 7833
+        },
+        {
+          "w": "çocuğa",
+          "s": 7834,
+          "e": 8299
+        },
+        {
+          "w": "dönüşmüyor,\"",
+          "s": 8299,
+          "e": 9054
+        },
+        {
+          "w": "diye",
+          "s": 9215,
+          "e": 9563
+        },
+        {
+          "w": "fark",
+          "s": 9563,
+          "e": 9897
+        },
+        {
+          "w": "eder.",
+          "s": 9898,
+          "e": 10334
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "alma_histoire/tr/audio/p02.mp3",
+      "durationMs": 11154,
+      "matchRatio": 1.0,
+      "text": "Kendi hikâyesini ister. Kahramanı yeşil yelekli bir tilki yavrusudur. Bir kez çizer ve aynı çizimi korur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kendi",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "hikâyesini",
+          "s": 558,
+          "e": 1401
+        },
+        {
+          "w": "ister.",
+          "s": 1401,
+          "e": 1982
+        },
+        {
+          "w": "Kahramanı",
+          "s": 3226,
+          "e": 3938
+        },
+        {
+          "w": "yeşil",
+          "s": 3938,
+          "e": 4374
+        },
+        {
+          "w": "yelekli",
+          "s": 4375,
+          "e": 4825
+        },
+        {
+          "w": "bir",
+          "s": 4825,
+          "e": 4970
+        },
+        {
+          "w": "tilki",
+          "s": 4970,
+          "e": 5376
+        },
+        {
+          "w": "yavrusudur.",
+          "s": 5377,
+          "e": 6147
+        },
+        {
+          "w": "Bir",
+          "s": 7354,
+          "e": 7601
+        },
+        {
+          "w": "kez",
+          "s": 7601,
+          "e": 7935
+        },
+        {
+          "w": "çizer",
+          "s": 7936,
+          "e": 8415
+        },
+        {
+          "w": "ve",
+          "s": 8415,
+          "e": 8574
+        },
+        {
+          "w": "aynı",
+          "s": 8604,
+          "e": 9010
+        },
+        {
+          "w": "çizimi",
+          "s": 9011,
+          "e": 9432
+        },
+        {
+          "w": "korur.",
+          "s": 9433,
+          "e": 9883
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "alma_histoire/tr/audio/p03.mp3",
+      "durationMs": 13061,
+      "matchRatio": 1.0,
+      "text": "Başlangıç: tilki yavrusu tohum bulur. Orta: sular. Son: çiçek açar. Üç resim, hep aynı tilki yavrusu.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Başlangıç:",
+          "s": 108,
+          "e": 921
+        },
+        {
+          "w": "tilki",
+          "s": 1198,
+          "e": 1634
+        },
+        {
+          "w": "yavrusu",
+          "s": 1634,
+          "e": 2157
+        },
+        {
+          "w": "tohum",
+          "s": 2157,
+          "e": 2505
+        },
+        {
+          "w": "bulur.",
+          "s": 2506,
+          "e": 2883
+        },
+        {
+          "w": "Orta:",
+          "s": 4098,
+          "e": 4548
+        },
+        {
+          "w": "sular.",
+          "s": 4738,
+          "e": 5319
+        },
+        {
+          "w": "Son:",
+          "s": 6526,
+          "e": 6947
+        },
+        {
+          "w": "çiçek",
+          "s": 7122,
+          "e": 7558
+        },
+        {
+          "w": "açar.",
+          "s": 7558,
+          "e": 8008
+        },
+        {
+          "w": "Üç",
+          "s": 9215,
+          "e": 9374
+        },
+        {
+          "w": "resim,",
+          "s": 9462,
+          "e": 9970
+        },
+        {
+          "w": "hep",
+          "s": 10130,
+          "e": 10362
+        },
+        {
+          "w": "aynı",
+          "s": 10421,
+          "e": 10755
+        },
+        {
+          "w": "tilki",
+          "s": 10755,
+          "e": 11205
+        },
+        {
+          "w": "yavrusu.",
+          "s": 11206,
+          "e": 11860
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "alma_histoire/tr/audio/p04.mp3",
+      "durationMs": 11964,
+      "matchRatio": 1.0,
+      "text": "Alma anneye anlatır. \"Sonra başka bir hayvan oldu\" demez. Anne hikâyeyi takip eder. Her şey nettir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Alma",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "anneye",
+          "s": 471,
+          "e": 936
+        },
+        {
+          "w": "anlatır.",
+          "s": 936,
+          "e": 1590
+        },
+        {
+          "w": "\"Sonra",
+          "s": 2805,
+          "e": 3241
+        },
+        {
+          "w": "başka",
+          "s": 3241,
+          "e": 3677
+        },
+        {
+          "w": "bir",
+          "s": 3677,
+          "e": 3865
+        },
+        {
+          "w": "hayvan",
+          "s": 3866,
+          "e": 4331
+        },
+        {
+          "w": "oldu\"",
+          "s": 4345,
+          "e": 4621
+        },
+        {
+          "w": "demez.",
+          "s": 4622,
+          "e": 5174
+        },
+        {
+          "w": "Anne",
+          "s": 6409,
+          "e": 6743
+        },
+        {
+          "w": "hikâyeyi",
+          "s": 6744,
+          "e": 7383
+        },
+        {
+          "w": "takip",
+          "s": 7383,
+          "e": 7877
+        },
+        {
+          "w": "eder.",
+          "s": 7877,
+          "e": 8298
+        },
+        {
+          "w": "Her",
+          "s": 9520,
+          "e": 9810
+        },
+        {
+          "w": "şey",
+          "s": 9811,
+          "e": 10087
+        },
+        {
+          "w": "nettir.",
+          "s": 10087,
+          "e": 10726
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "alma_histoire/tr/audio/p05.mp3",
+      "durationMs": 10031,
+      "matchRatio": 1.0,
+      "text": "Anne sorar: \"Sulamayı unutursa?\" Alma düşünür. Yeni kahraman eklemez; bir kutu daha çizer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Anne",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "sorar:",
+          "s": 442,
+          "e": 936
+        },
+        {
+          "w": "\"Sulamayı",
+          "s": 1140,
+          "e": 1750
+        },
+        {
+          "w": "unutursa?\"",
+          "s": 1750,
+          "e": 2447
+        },
+        {
+          "w": "Alma",
+          "s": 3691,
+          "e": 4039
+        },
+        {
+          "w": "düşünür.",
+          "s": 4040,
+          "e": 4650
+        },
+        {
+          "w": "Yeni",
+          "s": 5857,
+          "e": 6118
+        },
+        {
+          "w": "kahraman",
+          "s": 6119,
+          "e": 6700
+        },
+        {
+          "w": "eklemez;",
+          "s": 6715,
+          "e": 7325
+        },
+        {
+          "w": "bir",
+          "s": 7456,
+          "e": 7688
+        },
+        {
+          "w": "kutu",
+          "s": 7703,
+          "e": 7979
+        },
+        {
+          "w": "daha",
+          "s": 7979,
+          "e": 8255
+        },
+        {
+          "w": "çizer.",
+          "s": 8255,
+          "e": 8778
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "alma_histoire/tr/audio/p06.mp3",
+      "durationMs": 9979,
+      "matchRatio": 1.0,
+      "text": "Okulda resimleri gösterir. Yavaş konuşur. Arkadaşları her sayfada aynı yeşil yeleği görür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Okulda",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "resimleri",
+          "s": 573,
+          "e": 1168
+        },
+        {
+          "w": "gösterir.",
+          "s": 1169,
+          "e": 1881
+        },
+        {
+          "w": "Yavaş",
+          "s": 3081,
+          "e": 3575
+        },
+        {
+          "w": "konuşur.",
+          "s": 3575,
+          "e": 4170
+        },
+        {
+          "w": "Arkadaşları",
+          "s": 5377,
+          "e": 6249
+        },
+        {
+          "w": "her",
+          "s": 6250,
+          "e": 6555
+        },
+        {
+          "w": "sayfada",
+          "s": 6555,
+          "e": 7136
+        },
+        {
+          "w": "aynı",
+          "s": 7151,
+          "e": 7557
+        },
+        {
+          "w": "yeşil",
+          "s": 7558,
+          "e": 7979
+        },
+        {
+          "w": "yeleği",
+          "s": 7979,
+          "e": 8313
+        },
+        {
+          "w": "görür.",
+          "s": 8313,
+          "e": 8734
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "alma_histoire/tr/audio/p07.mp3",
+      "durationMs": 10606,
+      "matchRatio": 1.0,
+      "text": "Öğretmen der ki: \"Kahramanın sadık.\" Alma anlar: sadık demek, tanıyabilelim diye aynı kalmak demektir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "der",
+          "s": 733,
+          "e": 1009
+        },
+        {
+          "w": "ki:",
+          "s": 1023,
+          "e": 1241
+        },
+        {
+          "w": "\"Kahramanın",
+          "s": 1430,
+          "e": 2142
+        },
+        {
+          "w": "sadık.\"",
+          "s": 2143,
+          "e": 2680
+        },
+        {
+          "w": "Alma",
+          "s": 4563,
+          "e": 4882
+        },
+        {
+          "w": "anlar:",
+          "s": 4883,
+          "e": 5348
+        },
+        {
+          "w": "sadık",
+          "s": 5552,
+          "e": 6017
+        },
+        {
+          "w": "demek,",
+          "s": 6017,
+          "e": 6394
+        },
+        {
+          "w": "tanıyabilelim",
+          "s": 6555,
+          "e": 7339
+        },
+        {
+          "w": "diye",
+          "s": 7340,
+          "e": 7601
+        },
+        {
+          "w": "aynı",
+          "s": 7601,
+          "e": 7906
+        },
+        {
+          "w": "kalmak",
+          "s": 7906,
+          "e": 8342
+        },
+        {
+          "w": "demektir.",
+          "s": 8357,
+          "e": 9054
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "alma_histoire/tr/audio/p08.mp3",
+      "durationMs": 6766,
+      "matchRatio": 1.0,
+      "text": "Kahraman aynı kalırsa hikâye ayakta kalır. Sihirli kelime…",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kahraman",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "aynı",
+          "s": 718,
+          "e": 1052
+        },
+        {
+          "w": "kalırsa",
+          "s": 1052,
+          "e": 1647
+        },
+        {
+          "w": "hikâye",
+          "s": 1648,
+          "e": 2200
+        },
+        {
+          "w": "ayakta",
+          "s": 2201,
+          "e": 2666
+        },
+        {
+          "w": "kalır.",
+          "s": 2666,
+          "e": 3102
+        },
+        {
+          "w": "Sihirli",
+          "s": 4316,
+          "e": 4882
+        },
+        {
+          "w": "kelime…",
+          "s": 4883,
+          "e": 5435
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2019 @@
+{
+  "bookId": "gs_zelie_voyage",
+  "language": "en",
+  "title": "Zélie’s Tour of the World",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "zelie_voyage/en/audio/p01.mp3",
+      "durationMs": 14968,
+      "matchRatio": 1.0,
+      "text": "Zélie is a very curious little girl. In her attic she found a magic compass. As soon as she spins it — “Whoosh!” — she flies to a new country. “Where are we going today?” she asks.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Zélie",
+          "s": 100,
+          "e": 637
+        },
+        {
+          "w": "is",
+          "s": 652,
+          "e": 870
+        },
+        {
+          "w": "a",
+          "s": 884,
+          "e": 971
+        },
+        {
+          "w": "very",
+          "s": 986,
+          "e": 1480
+        },
+        {
+          "w": "curious",
+          "s": 1495,
+          "e": 2149
+        },
+        {
+          "w": "little",
+          "s": 2163,
+          "e": 2468
+        },
+        {
+          "w": "girl.",
+          "s": 2483,
+          "e": 3006
+        },
+        {
+          "w": "In",
+          "s": 3436,
+          "e": 3639
+        },
+        {
+          "w": "her",
+          "s": 3654,
+          "e": 3915
+        },
+        {
+          "w": "attic",
+          "s": 3930,
+          "e": 4322
+        },
+        {
+          "w": "she",
+          "s": 4410,
+          "e": 4613
+        },
+        {
+          "w": "found",
+          "s": 4628,
+          "e": 4947
+        },
+        {
+          "w": "a",
+          "s": 4977,
+          "e": 5037
+        },
+        {
+          "w": "magic",
+          "s": 5020,
+          "e": 5615
+        },
+        {
+          "w": "compass.",
+          "s": 5631,
+          "e": 6357
+        },
+        {
+          "w": "As",
+          "s": 6779,
+          "e": 7069
+        },
+        {
+          "w": "soon",
+          "s": 7084,
+          "e": 7389
+        },
+        {
+          "w": "as",
+          "s": 7404,
+          "e": 7491
+        },
+        {
+          "w": "she",
+          "s": 7506,
+          "e": 7680
+        },
+        {
+          "w": "spins",
+          "s": 7695,
+          "e": 8101
+        },
+        {
+          "w": "it",
+          "s": 8116,
+          "e": 8304
+        },
+        {
+          "w": "—",
+          "s": 8304,
+          "e": 8364
+        },
+        {
+          "w": "“Whoosh!”",
+          "s": 8363,
+          "e": 8988
+        },
+        {
+          "w": "—",
+          "s": 8988,
+          "e": 9410
+        },
+        {
+          "w": "she",
+          "s": 9410,
+          "e": 9729
+        },
+        {
+          "w": "flies",
+          "s": 9744,
+          "e": 10310
+        },
+        {
+          "w": "to",
+          "s": 10326,
+          "e": 10471
+        },
+        {
+          "w": "a",
+          "s": 10486,
+          "e": 10558
+        },
+        {
+          "w": "new",
+          "s": 10573,
+          "e": 10805
+        },
+        {
+          "w": "country.",
+          "s": 10820,
+          "e": 11517
+        },
+        {
+          "w": "“Where",
+          "s": 11939,
+          "e": 12171
+        },
+        {
+          "w": "are",
+          "s": 12186,
+          "e": 12246
+        },
+        {
+          "w": "we",
+          "s": 12259,
+          "e": 12360
+        },
+        {
+          "w": "going",
+          "s": 12375,
+          "e": 12636
+        },
+        {
+          "w": "today?”",
+          "s": 12651,
+          "e": 13130
+        },
+        {
+          "w": "she",
+          "s": 13552,
+          "e": 13871
+        },
+        {
+          "w": "asks.",
+          "s": 13887,
+          "e": 14497
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "zelie_voyage/en/audio/p02.mp3",
+      "durationMs": 16901,
+      "matchRatio": 1.0,
+      "text": "First stop: Paris, in FRANCE! Zélie sees the Eiffel Tower almost touching the clouds. People say “Bonjour!” as they walk. It is the city of light and delicious croissants. Zélie breathes deeply.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "First",
+          "s": 100,
+          "e": 506
+        },
+        {
+          "w": "stop:",
+          "s": 521,
+          "e": 957
+        },
+        {
+          "w": "Paris,",
+          "s": 1262,
+          "e": 1857
+        },
+        {
+          "w": "in",
+          "s": 1902,
+          "e": 2163
+        },
+        {
+          "w": "FRANCE!",
+          "s": 2178,
+          "e": 2875
+        },
+        {
+          "w": "Zélie",
+          "s": 3305,
+          "e": 3799
+        },
+        {
+          "w": "sees",
+          "s": 3814,
+          "e": 4162
+        },
+        {
+          "w": "the",
+          "s": 4177,
+          "e": 4293
+        },
+        {
+          "w": "Eiffel",
+          "s": 4308,
+          "e": 4787
+        },
+        {
+          "w": "Tower",
+          "s": 4802,
+          "e": 5441
+        },
+        {
+          "w": "almost",
+          "s": 5456,
+          "e": 5950
+        },
+        {
+          "w": "touching",
+          "s": 5965,
+          "e": 6342
+        },
+        {
+          "w": "the",
+          "s": 6358,
+          "e": 6445
+        },
+        {
+          "w": "clouds.",
+          "s": 6459,
+          "e": 7142
+        },
+        {
+          "w": "People",
+          "s": 7564,
+          "e": 8014
+        },
+        {
+          "w": "say",
+          "s": 8029,
+          "e": 8261
+        },
+        {
+          "w": "“Bonjour!”",
+          "s": 8276,
+          "e": 9060
+        },
+        {
+          "w": "as",
+          "s": 9483,
+          "e": 9773
+        },
+        {
+          "w": "they",
+          "s": 9788,
+          "e": 9962
+        },
+        {
+          "w": "walk.",
+          "s": 9977,
+          "e": 10485
+        },
+        {
+          "w": "It",
+          "s": 10907,
+          "e": 11081
+        },
+        {
+          "w": "is",
+          "s": 11096,
+          "e": 11226
+        },
+        {
+          "w": "the",
+          "s": 11241,
+          "e": 11357
+        },
+        {
+          "w": "city",
+          "s": 11372,
+          "e": 11793
+        },
+        {
+          "w": "of",
+          "s": 11808,
+          "e": 11909
+        },
+        {
+          "w": "light",
+          "s": 11925,
+          "e": 12361
+        },
+        {
+          "w": "and",
+          "s": 12404,
+          "e": 12592
+        },
+        {
+          "w": "delicious",
+          "s": 12608,
+          "e": 13291
+        },
+        {
+          "w": "croissants.",
+          "s": 13305,
+          "e": 14278
+        },
+        {
+          "w": "Zélie",
+          "s": 14701,
+          "e": 15238
+        },
+        {
+          "w": "breathes",
+          "s": 15253,
+          "e": 15819
+        },
+        {
+          "w": "deeply.",
+          "s": 15834,
+          "e": 16429
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "zelie_voyage/en/audio/p03.mp3",
+      "durationMs": 14655,
+      "matchRatio": 1.0,
+      "text": "The compass turns… Here we are in JAPAN! Zélie admires the pink cherry blossoms. Children wear colourful kimonos and say “Konnichiwa”. It is a country where tradition and the future meet.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "compass",
+          "s": 318,
+          "e": 826
+        },
+        {
+          "w": "turns…",
+          "s": 841,
+          "e": 1495
+        },
+        {
+          "w": "Here",
+          "s": 1939,
+          "e": 2273
+        },
+        {
+          "w": "we",
+          "s": 2288,
+          "e": 2418
+        },
+        {
+          "w": "are",
+          "s": 2433,
+          "e": 2534
+        },
+        {
+          "w": "in",
+          "s": 2550,
+          "e": 2637
+        },
+        {
+          "w": "JAPAN!",
+          "s": 2651,
+          "e": 3261
+        },
+        {
+          "w": "Zélie",
+          "s": 3683,
+          "e": 4177
+        },
+        {
+          "w": "admires",
+          "s": 4192,
+          "e": 4787
+        },
+        {
+          "w": "the",
+          "s": 4802,
+          "e": 4918
+        },
+        {
+          "w": "pink",
+          "s": 4933,
+          "e": 5296
+        },
+        {
+          "w": "cherry",
+          "s": 5311,
+          "e": 5688
+        },
+        {
+          "w": "blossoms.",
+          "s": 5704,
+          "e": 6532
+        },
+        {
+          "w": "Children",
+          "s": 6954,
+          "e": 7593
+        },
+        {
+          "w": "wear",
+          "s": 7608,
+          "e": 7840
+        },
+        {
+          "w": "colourful",
+          "s": 7855,
+          "e": 8480
+        },
+        {
+          "w": "kimonos",
+          "s": 8494,
+          "e": 9235
+        },
+        {
+          "w": "and",
+          "s": 9265,
+          "e": 9541
+        },
+        {
+          "w": "say",
+          "s": 9555,
+          "e": 9831
+        },
+        {
+          "w": "“Konnichiwa”.",
+          "s": 9846,
+          "e": 10674
+        },
+        {
+          "w": "It",
+          "s": 11096,
+          "e": 11284
+        },
+        {
+          "w": "is",
+          "s": 11300,
+          "e": 11387
+        },
+        {
+          "w": "a",
+          "s": 11401,
+          "e": 11461
+        },
+        {
+          "w": "country",
+          "s": 11474,
+          "e": 11982
+        },
+        {
+          "w": "where",
+          "s": 11997,
+          "e": 12171
+        },
+        {
+          "w": "tradition",
+          "s": 12186,
+          "e": 12985
+        },
+        {
+          "w": "and",
+          "s": 13015,
+          "e": 13174
+        },
+        {
+          "w": "the",
+          "s": 13189,
+          "e": 13290
+        },
+        {
+          "w": "future",
+          "s": 13305,
+          "e": 13784
+        },
+        {
+          "w": "meet.",
+          "s": 13800,
+          "e": 14192
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "zelie_voyage/en/audio/p04.mp3",
+      "durationMs": 15229,
+      "matchRatio": 1.0,
+      "text": "Zélie now arrives in KENYA, in Africa. The savannah is immense and golden. She spots elephants and giraffes. Maasai warriors welcome her saying “Jambo!” Nature is truly powerful here.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Zélie",
+          "s": 100,
+          "e": 579
+        },
+        {
+          "w": "now",
+          "s": 594,
+          "e": 826
+        },
+        {
+          "w": "arrives",
+          "s": 841,
+          "e": 1262
+        },
+        {
+          "w": "in",
+          "s": 1277,
+          "e": 1378
+        },
+        {
+          "w": "KENYA,",
+          "s": 1393,
+          "e": 1974
+        },
+        {
+          "w": "in",
+          "s": 2076,
+          "e": 2250
+        },
+        {
+          "w": "Africa.",
+          "s": 2265,
+          "e": 2875
+        },
+        {
+          "w": "The",
+          "s": 3305,
+          "e": 3493
+        },
+        {
+          "w": "savannah",
+          "s": 3509,
+          "e": 4192
+        },
+        {
+          "w": "is",
+          "s": 4206,
+          "e": 4365
+        },
+        {
+          "w": "immense",
+          "s": 4381,
+          "e": 4933
+        },
+        {
+          "w": "and",
+          "s": 4962,
+          "e": 5150
+        },
+        {
+          "w": "golden.",
+          "s": 5166,
+          "e": 5776
+        },
+        {
+          "w": "She",
+          "s": 6198,
+          "e": 6503
+        },
+        {
+          "w": "spots",
+          "s": 6518,
+          "e": 6968
+        },
+        {
+          "w": "elephants",
+          "s": 7099,
+          "e": 7622
+        },
+        {
+          "w": "and",
+          "s": 7637,
+          "e": 7782
+        },
+        {
+          "w": "giraffes.",
+          "s": 7797,
+          "e": 8480
+        },
+        {
+          "w": "Maasai",
+          "s": 8901,
+          "e": 9453
+        },
+        {
+          "w": "warriors",
+          "s": 9468,
+          "e": 10049
+        },
+        {
+          "w": "welcome",
+          "s": 10064,
+          "e": 10456
+        },
+        {
+          "w": "her",
+          "s": 10471,
+          "e": 10645
+        },
+        {
+          "w": "saying",
+          "s": 10660,
+          "e": 11023
+        },
+        {
+          "w": "“Jambo!”",
+          "s": 11038,
+          "e": 11721
+        },
+        {
+          "w": "Nature",
+          "s": 12143,
+          "e": 12797
+        },
+        {
+          "w": "is",
+          "s": 12811,
+          "e": 13087
+        },
+        {
+          "w": "truly",
+          "s": 13102,
+          "e": 13697
+        },
+        {
+          "w": "powerful",
+          "s": 13712,
+          "e": 14366
+        },
+        {
+          "w": "here.",
+          "s": 14381,
+          "e": 14758
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "zelie_voyage/en/audio/p05.mp3",
+      "durationMs": 14106,
+      "matchRatio": 1.0,
+      "text": "The compass takes her to CHINA! Zélie walks on the Great Wall, a stone dragon crossing the mountains. In the sky a red kite dances with the wind. “Ni hao!” say the walkers.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 274
+        },
+        {
+          "w": "compass",
+          "s": 288,
+          "e": 753
+        },
+        {
+          "w": "takes",
+          "s": 768,
+          "e": 1029
+        },
+        {
+          "w": "her",
+          "s": 1044,
+          "e": 1174
+        },
+        {
+          "w": "to",
+          "s": 1190,
+          "e": 1250
+        },
+        {
+          "w": "CHINA!",
+          "s": 1262,
+          "e": 1843
+        },
+        {
+          "w": "Zélie",
+          "s": 2273,
+          "e": 2767
+        },
+        {
+          "w": "walks",
+          "s": 2782,
+          "e": 3145
+        },
+        {
+          "w": "on",
+          "s": 3160,
+          "e": 3290
+        },
+        {
+          "w": "the",
+          "s": 3305,
+          "e": 3406
+        },
+        {
+          "w": "Great",
+          "s": 3422,
+          "e": 3785
+        },
+        {
+          "w": "Wall,",
+          "s": 3800,
+          "e": 4250
+        },
+        {
+          "w": "a",
+          "s": 4730,
+          "e": 4802
+        },
+        {
+          "w": "stone",
+          "s": 4817,
+          "e": 5383
+        },
+        {
+          "w": "dragon",
+          "s": 5398,
+          "e": 5993
+        },
+        {
+          "w": "crossing",
+          "s": 6009,
+          "e": 6590
+        },
+        {
+          "w": "the",
+          "s": 6605,
+          "e": 6677
+        },
+        {
+          "w": "mountains.",
+          "s": 6692,
+          "e": 7389
+        },
+        {
+          "w": "In",
+          "s": 7811,
+          "e": 8029
+        },
+        {
+          "w": "the",
+          "s": 8044,
+          "e": 8131
+        },
+        {
+          "w": "sky",
+          "s": 8145,
+          "e": 8551
+        },
+        {
+          "w": "a",
+          "s": 8567,
+          "e": 8668
+        },
+        {
+          "w": "red",
+          "s": 8683,
+          "e": 8988
+        },
+        {
+          "w": "kite",
+          "s": 9003,
+          "e": 9337
+        },
+        {
+          "w": "dances",
+          "s": 9352,
+          "e": 9875
+        },
+        {
+          "w": "with",
+          "s": 9890,
+          "e": 10020
+        },
+        {
+          "w": "the",
+          "s": 10035,
+          "e": 10151
+        },
+        {
+          "w": "wind.",
+          "s": 10166,
+          "e": 10732
+        },
+        {
+          "w": "“Ni",
+          "s": 11154,
+          "e": 11560
+        },
+        {
+          "w": "hao!”",
+          "s": 11576,
+          "e": 11997
+        },
+        {
+          "w": "say",
+          "s": 12419,
+          "e": 12782
+        },
+        {
+          "w": "the",
+          "s": 12797,
+          "e": 12913
+        },
+        {
+          "w": "walkers.",
+          "s": 12927,
+          "e": 13639
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "zelie_voyage/en/audio/p06.mp3",
+      "durationMs": 17424,
+      "matchRatio": 1.0,
+      "text": "Change of scene! Off to BRAZIL. Zélie finds herself in the heart of the Amazon forest. Everything is green and full of life. Multicoloured parrots fly everywhere. People say “Bom dia!” under the tropical rain.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Change",
+          "s": 100,
+          "e": 536
+        },
+        {
+          "w": "of",
+          "s": 550,
+          "e": 666
+        },
+        {
+          "w": "scene!",
+          "s": 681,
+          "e": 1262
+        },
+        {
+          "w": "Off",
+          "s": 1692,
+          "e": 2186
+        },
+        {
+          "w": "to",
+          "s": 2201,
+          "e": 2331
+        },
+        {
+          "w": "BRAZIL.",
+          "s": 2346,
+          "e": 2941
+        },
+        {
+          "w": "Zélie",
+          "s": 3363,
+          "e": 3828
+        },
+        {
+          "w": "finds",
+          "s": 3843,
+          "e": 4220
+        },
+        {
+          "w": "herself",
+          "s": 4236,
+          "e": 4715
+        },
+        {
+          "w": "in",
+          "s": 4730,
+          "e": 4831
+        },
+        {
+          "w": "the",
+          "s": 4846,
+          "e": 4933
+        },
+        {
+          "w": "heart",
+          "s": 4948,
+          "e": 5384
+        },
+        {
+          "w": "of",
+          "s": 5413,
+          "e": 5543
+        },
+        {
+          "w": "the",
+          "s": 5558,
+          "e": 5645
+        },
+        {
+          "w": "Amazon",
+          "s": 5660,
+          "e": 6226
+        },
+        {
+          "w": "forest.",
+          "s": 6241,
+          "e": 6996
+        },
+        {
+          "w": "Everything",
+          "s": 7419,
+          "e": 8029
+        },
+        {
+          "w": "is",
+          "s": 8044,
+          "e": 8203
+        },
+        {
+          "w": "green",
+          "s": 8218,
+          "e": 8872
+        },
+        {
+          "w": "and",
+          "s": 8901,
+          "e": 9133
+        },
+        {
+          "w": "full",
+          "s": 9148,
+          "e": 9409
+        },
+        {
+          "w": "of",
+          "s": 9425,
+          "e": 9555
+        },
+        {
+          "w": "life.",
+          "s": 9570,
+          "e": 10107
+        },
+        {
+          "w": "Multicoloured",
+          "s": 10529,
+          "e": 11401
+        },
+        {
+          "w": "parrots",
+          "s": 11416,
+          "e": 11997
+        },
+        {
+          "w": "fly",
+          "s": 12012,
+          "e": 12317
+        },
+        {
+          "w": "everywhere.",
+          "s": 12331,
+          "e": 13057
+        },
+        {
+          "w": "People",
+          "s": 13480,
+          "e": 13916
+        },
+        {
+          "w": "say",
+          "s": 13930,
+          "e": 14162
+        },
+        {
+          "w": "“Bom",
+          "s": 14177,
+          "e": 14569
+        },
+        {
+          "w": "dia!”",
+          "s": 14584,
+          "e": 14961
+        },
+        {
+          "w": "under",
+          "s": 15384,
+          "e": 15761
+        },
+        {
+          "w": "the",
+          "s": 15776,
+          "e": 15877
+        },
+        {
+          "w": "tropical",
+          "s": 15893,
+          "e": 16503
+        },
+        {
+          "w": "rain.",
+          "s": 16518,
+          "e": 16954
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "zelie_voyage/en/audio/p07.mp3",
+      "durationMs": 13923,
+      "matchRatio": 1.0,
+      "text": "The compass races toward INDIA. Zélie sees the magnificent Taj Mahal shining like a pearl. She smells spices and hears lively music. People greet each other saying “Namaste”.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 288
+        },
+        {
+          "w": "compass",
+          "s": 303,
+          "e": 811
+        },
+        {
+          "w": "races",
+          "s": 826,
+          "e": 1378
+        },
+        {
+          "w": "toward",
+          "s": 1393,
+          "e": 1712
+        },
+        {
+          "w": "INDIA.",
+          "s": 1727,
+          "e": 2264
+        },
+        {
+          "w": "Zélie",
+          "s": 2695,
+          "e": 3174
+        },
+        {
+          "w": "sees",
+          "s": 3189,
+          "e": 3552
+        },
+        {
+          "w": "the",
+          "s": 3567,
+          "e": 3668
+        },
+        {
+          "w": "magnificent",
+          "s": 3683,
+          "e": 4511
+        },
+        {
+          "w": "Taj",
+          "s": 4526,
+          "e": 4874
+        },
+        {
+          "w": "Mahal",
+          "s": 4890,
+          "e": 5340
+        },
+        {
+          "w": "shining",
+          "s": 5355,
+          "e": 5834
+        },
+        {
+          "w": "like",
+          "s": 5849,
+          "e": 6052
+        },
+        {
+          "w": "a",
+          "s": 6067,
+          "e": 6139
+        },
+        {
+          "w": "pearl.",
+          "s": 6154,
+          "e": 6691
+        },
+        {
+          "w": "She",
+          "s": 7113,
+          "e": 7432
+        },
+        {
+          "w": "smells",
+          "s": 7448,
+          "e": 7884
+        },
+        {
+          "w": "spices",
+          "s": 7898,
+          "e": 8697
+        },
+        {
+          "w": "and",
+          "s": 8843,
+          "e": 9075
+        },
+        {
+          "w": "hears",
+          "s": 9090,
+          "e": 9496
+        },
+        {
+          "w": "lively",
+          "s": 9512,
+          "e": 9991
+        },
+        {
+          "w": "music.",
+          "s": 10006,
+          "e": 10674
+        },
+        {
+          "w": "People",
+          "s": 11096,
+          "e": 11561
+        },
+        {
+          "w": "greet",
+          "s": 11576,
+          "e": 11866
+        },
+        {
+          "w": "each",
+          "s": 11881,
+          "e": 12040
+        },
+        {
+          "w": "other",
+          "s": 12055,
+          "e": 12345
+        },
+        {
+          "w": "saying",
+          "s": 12361,
+          "e": 12724
+        },
+        {
+          "w": "“Namaste”.",
+          "s": 12738,
+          "e": 13450
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "zelie_voyage/en/audio/p08.mp3",
+      "durationMs": 14237,
+      "matchRatio": 1.0,
+      "text": "Hop! Here we are in AUSTRALIA. It is the land of kangaroos jumping everywhere! The ground is red and the sun shines strongly. Zélie laughs seeing a baby kangaroo in its mum’s pouch.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Hop!",
+          "s": 100,
+          "e": 666
+        },
+        {
+          "w": "Here",
+          "s": 1096,
+          "e": 1401
+        },
+        {
+          "w": "we",
+          "s": 1416,
+          "e": 1561
+        },
+        {
+          "w": "are",
+          "s": 1576,
+          "e": 1692
+        },
+        {
+          "w": "in",
+          "s": 1706,
+          "e": 1793
+        },
+        {
+          "w": "AUSTRALIA.",
+          "s": 1808,
+          "e": 2607
+        },
+        {
+          "w": "It",
+          "s": 3029,
+          "e": 3217
+        },
+        {
+          "w": "is",
+          "s": 3233,
+          "e": 3349
+        },
+        {
+          "w": "the",
+          "s": 3363,
+          "e": 3508
+        },
+        {
+          "w": "land",
+          "s": 3523,
+          "e": 3857
+        },
+        {
+          "w": "of",
+          "s": 3872,
+          "e": 3973
+        },
+        {
+          "w": "kangaroos",
+          "s": 3988,
+          "e": 4685
+        },
+        {
+          "w": "jumping",
+          "s": 4701,
+          "e": 5151
+        },
+        {
+          "w": "everywhere!",
+          "s": 5180,
+          "e": 5863
+        },
+        {
+          "w": "The",
+          "s": 6285,
+          "e": 6473
+        },
+        {
+          "w": "ground",
+          "s": 6488,
+          "e": 6953
+        },
+        {
+          "w": "is",
+          "s": 6983,
+          "e": 7171
+        },
+        {
+          "w": "red",
+          "s": 7186,
+          "e": 7607
+        },
+        {
+          "w": "and",
+          "s": 7637,
+          "e": 7782
+        },
+        {
+          "w": "the",
+          "s": 7797,
+          "e": 7913
+        },
+        {
+          "w": "sun",
+          "s": 7927,
+          "e": 8348
+        },
+        {
+          "w": "shines",
+          "s": 8363,
+          "e": 8828
+        },
+        {
+          "w": "strongly.",
+          "s": 8843,
+          "e": 9526
+        },
+        {
+          "w": "Zélie",
+          "s": 9948,
+          "e": 10427
+        },
+        {
+          "w": "laughs",
+          "s": 10442,
+          "e": 10921
+        },
+        {
+          "w": "seeing",
+          "s": 10951,
+          "e": 11270
+        },
+        {
+          "w": "a",
+          "s": 11285,
+          "e": 11386
+        },
+        {
+          "w": "baby",
+          "s": 11401,
+          "e": 11793
+        },
+        {
+          "w": "kangaroo",
+          "s": 11808,
+          "e": 12374
+        },
+        {
+          "w": "in",
+          "s": 12390,
+          "e": 12491
+        },
+        {
+          "w": "its",
+          "s": 12506,
+          "e": 12665
+        },
+        {
+          "w": "mum’s",
+          "s": 12680,
+          "e": 13101
+        },
+        {
+          "w": "pouch.",
+          "s": 13116,
+          "e": 13784
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "zelie_voyage/en/audio/p09.mp3",
+      "durationMs": 15099,
+      "matchRatio": 1.0,
+      "text": "Brrr, it is cold! Zélie is in ANTARCTICA. Everything is white and icy. Elegant penguins waddle along. Zélie wraps up in her coat. It is the kingdom of everlasting ice.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Brrr,",
+          "s": 100,
+          "e": 870
+        },
+        {
+          "w": "it",
+          "s": 943,
+          "e": 1044
+        },
+        {
+          "w": "is",
+          "s": 1059,
+          "e": 1218
+        },
+        {
+          "w": "cold!",
+          "s": 1233,
+          "e": 1814
+        },
+        {
+          "w": "Zélie",
+          "s": 2244,
+          "e": 2796
+        },
+        {
+          "w": "is",
+          "s": 2811,
+          "e": 2999
+        },
+        {
+          "w": "in",
+          "s": 3015,
+          "e": 3160
+        },
+        {
+          "w": "ANTARCTICA.",
+          "s": 3175,
+          "e": 3930
+        },
+        {
+          "w": "Everything",
+          "s": 4352,
+          "e": 5064
+        },
+        {
+          "w": "is",
+          "s": 5079,
+          "e": 5224
+        },
+        {
+          "w": "white",
+          "s": 5238,
+          "e": 5804
+        },
+        {
+          "w": "and",
+          "s": 5951,
+          "e": 6110
+        },
+        {
+          "w": "icy.",
+          "s": 6125,
+          "e": 6750
+        },
+        {
+          "w": "Elegant",
+          "s": 7172,
+          "e": 7738
+        },
+        {
+          "w": "penguins",
+          "s": 7753,
+          "e": 8392
+        },
+        {
+          "w": "waddle",
+          "s": 8407,
+          "e": 8886
+        },
+        {
+          "w": "along.",
+          "s": 8916,
+          "e": 9541
+        },
+        {
+          "w": "Zélie",
+          "s": 9962,
+          "e": 10456
+        },
+        {
+          "w": "wraps",
+          "s": 10471,
+          "e": 10848
+        },
+        {
+          "w": "up",
+          "s": 10863,
+          "e": 11022
+        },
+        {
+          "w": "in",
+          "s": 11038,
+          "e": 11110
+        },
+        {
+          "w": "her",
+          "s": 11125,
+          "e": 11284
+        },
+        {
+          "w": "coat.",
+          "s": 11300,
+          "e": 11736
+        },
+        {
+          "w": "It",
+          "s": 12157,
+          "e": 12345
+        },
+        {
+          "w": "is",
+          "s": 12361,
+          "e": 12491
+        },
+        {
+          "w": "the",
+          "s": 12506,
+          "e": 12622
+        },
+        {
+          "w": "kingdom",
+          "s": 12637,
+          "e": 13160
+        },
+        {
+          "w": "of",
+          "s": 13189,
+          "e": 13348
+        },
+        {
+          "w": "everlasting",
+          "s": 13451,
+          "e": 14148
+        },
+        {
+          "w": "ice.",
+          "s": 14163,
+          "e": 14628
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "zelie_voyage/en/audio/p10.mp3",
+      "durationMs": 12722,
+      "matchRatio": 1.0,
+      "text": "The compass points to a big city: NEW YORK! Zélie sees the Statue of Liberty lighting the harbour. Yellow taxis honk in the streets. It is a city that never sleeps!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 288
+        },
+        {
+          "w": "compass",
+          "s": 303,
+          "e": 724
+        },
+        {
+          "w": "points",
+          "s": 739,
+          "e": 1116
+        },
+        {
+          "w": "to",
+          "s": 1131,
+          "e": 1261
+        },
+        {
+          "w": "a",
+          "s": 1277,
+          "e": 1393
+        },
+        {
+          "w": "big",
+          "s": 1408,
+          "e": 1727
+        },
+        {
+          "w": "city:",
+          "s": 1742,
+          "e": 2178
+        },
+        {
+          "w": "NEW",
+          "s": 2570,
+          "e": 2715
+        },
+        {
+          "w": "YORK!",
+          "s": 2730,
+          "e": 3267
+        },
+        {
+          "w": "Zélie",
+          "s": 3698,
+          "e": 4148
+        },
+        {
+          "w": "sees",
+          "s": 4163,
+          "e": 4497
+        },
+        {
+          "w": "the",
+          "s": 4512,
+          "e": 4628
+        },
+        {
+          "w": "Statue",
+          "s": 4643,
+          "e": 5180
+        },
+        {
+          "w": "of",
+          "s": 5195,
+          "e": 5311
+        },
+        {
+          "w": "Liberty",
+          "s": 5326,
+          "e": 5791
+        },
+        {
+          "w": "lighting",
+          "s": 5805,
+          "e": 6182
+        },
+        {
+          "w": "the",
+          "s": 6198,
+          "e": 6285
+        },
+        {
+          "w": "harbour.",
+          "s": 6300,
+          "e": 6895
+        },
+        {
+          "w": "Yellow",
+          "s": 7317,
+          "e": 7782
+        },
+        {
+          "w": "taxis",
+          "s": 7797,
+          "e": 8422
+        },
+        {
+          "w": "honk",
+          "s": 8436,
+          "e": 8784
+        },
+        {
+          "w": "in",
+          "s": 8800,
+          "e": 8901
+        },
+        {
+          "w": "the",
+          "s": 8916,
+          "e": 8988
+        },
+        {
+          "w": "streets.",
+          "s": 9003,
+          "e": 9671
+        },
+        {
+          "w": "It",
+          "s": 10093,
+          "e": 10267
+        },
+        {
+          "w": "is",
+          "s": 10282,
+          "e": 10383
+        },
+        {
+          "w": "a",
+          "s": 10398,
+          "e": 10470
+        },
+        {
+          "w": "city",
+          "s": 10486,
+          "e": 10922
+        },
+        {
+          "w": "that",
+          "s": 10936,
+          "e": 11139
+        },
+        {
+          "w": "never",
+          "s": 11154,
+          "e": 11546
+        },
+        {
+          "w": "sleeps!",
+          "s": 11561,
+          "e": 12229
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "zelie_voyage/en/audio/p11.mp3",
+      "durationMs": 14916,
+      "matchRatio": 1.0,
+      "text": "Last party in MEXICO! The village is decorated with colourful paper. Musicians play guitar and everyone dances. “Hola!” Zélie cries joyfully. What a festive atmosphere!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Last",
+          "s": 100,
+          "e": 550
+        },
+        {
+          "w": "party",
+          "s": 565,
+          "e": 899
+        },
+        {
+          "w": "in",
+          "s": 913,
+          "e": 1029
+        },
+        {
+          "w": "MEXICO!",
+          "s": 1044,
+          "e": 1727
+        },
+        {
+          "w": "The",
+          "s": 2157,
+          "e": 2331
+        },
+        {
+          "w": "village",
+          "s": 2346,
+          "e": 2869
+        },
+        {
+          "w": "is",
+          "s": 2942,
+          "e": 3130
+        },
+        {
+          "w": "decorated",
+          "s": 3145,
+          "e": 3828
+        },
+        {
+          "w": "with",
+          "s": 3843,
+          "e": 4061
+        },
+        {
+          "w": "colourful",
+          "s": 4076,
+          "e": 4715
+        },
+        {
+          "w": "paper.",
+          "s": 4730,
+          "e": 5325
+        },
+        {
+          "w": "Musicians",
+          "s": 5747,
+          "e": 6517
+        },
+        {
+          "w": "play",
+          "s": 6532,
+          "e": 6793
+        },
+        {
+          "w": "guitar",
+          "s": 6808,
+          "e": 7563
+        },
+        {
+          "w": "and",
+          "s": 7593,
+          "e": 7781
+        },
+        {
+          "w": "everyone",
+          "s": 8015,
+          "e": 8451
+        },
+        {
+          "w": "dances.",
+          "s": 8465,
+          "e": 9206
+        },
+        {
+          "w": "“Hola!”",
+          "s": 9628,
+          "e": 10238
+        },
+        {
+          "w": "Zélie",
+          "s": 10660,
+          "e": 11183
+        },
+        {
+          "w": "cries",
+          "s": 11198,
+          "e": 11692
+        },
+        {
+          "w": "joyfully.",
+          "s": 11706,
+          "e": 12389
+        },
+        {
+          "w": "What",
+          "s": 12811,
+          "e": 13101
+        },
+        {
+          "w": "a",
+          "s": 13116,
+          "e": 13217
+        },
+        {
+          "w": "festive",
+          "s": 13233,
+          "e": 13669
+        },
+        {
+          "w": "atmosphere!",
+          "s": 13683,
+          "e": 14438
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "zelie_voyage/en/audio/p12.mp3",
+      "durationMs": 13531,
+      "matchRatio": 1.0,
+      "text": "The compass stops. “Whoosh!” — Zélie is back in her room. She looks at her world map. Travelling means learning to love the whole Earth. And you — where would you like to go?",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 288
+        },
+        {
+          "w": "compass",
+          "s": 303,
+          "e": 753
+        },
+        {
+          "w": "stops.",
+          "s": 768,
+          "e": 1407
+        },
+        {
+          "w": "“Whoosh!”",
+          "s": 1837,
+          "e": 2563
+        },
+        {
+          "w": "—",
+          "s": 2563,
+          "e": 2986
+        },
+        {
+          "w": "Zélie",
+          "s": 2986,
+          "e": 3480
+        },
+        {
+          "w": "is",
+          "s": 3494,
+          "e": 3697
+        },
+        {
+          "w": "back",
+          "s": 3712,
+          "e": 4031
+        },
+        {
+          "w": "in",
+          "s": 4047,
+          "e": 4119
+        },
+        {
+          "w": "her",
+          "s": 4134,
+          "e": 4308
+        },
+        {
+          "w": "room.",
+          "s": 4323,
+          "e": 4788
+        },
+        {
+          "w": "She",
+          "s": 5209,
+          "e": 5543
+        },
+        {
+          "w": "looks",
+          "s": 5558,
+          "e": 5892
+        },
+        {
+          "w": "at",
+          "s": 5907,
+          "e": 5994
+        },
+        {
+          "w": "her",
+          "s": 6009,
+          "e": 6197
+        },
+        {
+          "w": "world",
+          "s": 6212,
+          "e": 6575
+        },
+        {
+          "w": "map.",
+          "s": 6590,
+          "e": 7055
+        },
+        {
+          "w": "Travelling",
+          "s": 7477,
+          "e": 8189
+        },
+        {
+          "w": "means",
+          "s": 8204,
+          "e": 8567
+        },
+        {
+          "w": "learning",
+          "s": 8581,
+          "e": 9046
+        },
+        {
+          "w": "to",
+          "s": 9061,
+          "e": 9206
+        },
+        {
+          "w": "love",
+          "s": 9221,
+          "e": 9627
+        },
+        {
+          "w": "the",
+          "s": 9643,
+          "e": 9744
+        },
+        {
+          "w": "whole",
+          "s": 9759,
+          "e": 10122
+        },
+        {
+          "w": "Earth.",
+          "s": 10137,
+          "e": 10689
+        },
+        {
+          "w": "And",
+          "s": 11111,
+          "e": 11358
+        },
+        {
+          "w": "you",
+          "s": 11387,
+          "e": 11634
+        },
+        {
+          "w": "—",
+          "s": 11634,
+          "e": 11852
+        },
+        {
+          "w": "where",
+          "s": 11852,
+          "e": 12040
+        },
+        {
+          "w": "would",
+          "s": 12055,
+          "e": 12185
+        },
+        {
+          "w": "you",
+          "s": 12201,
+          "e": 12288
+        },
+        {
+          "w": "like",
+          "s": 12302,
+          "e": 12490
+        },
+        {
+          "w": "to",
+          "s": 12506,
+          "e": 12622
+        },
+        {
+          "w": "go?",
+          "s": 12637,
+          "e": 13043
+        }
+      ]
+    }
+  ]
+}

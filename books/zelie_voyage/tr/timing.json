@@ -1,0 +1,1409 @@
+{
+  "bookId": "gs_zelie_voyage",
+  "language": "tr",
+  "title": "Zélie Dünya Turu",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "zelie_voyage/tr/audio/p01.mp3",
+      "durationMs": 17607,
+      "matchRatio": 1.0,
+      "text": "Zélie çok meraklı küçük bir kızdır. Tavan arasında sihirli bir pusula bulmuştur. Döndürür dönmez — \"Vuuu!\" — yeni bir ülkeye uçar. \"Bugün nereye?\" diye sorar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Zélie",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "çok",
+          "s": 544,
+          "e": 791
+        },
+        {
+          "w": "meraklı",
+          "s": 791,
+          "e": 1314
+        },
+        {
+          "w": "küçük",
+          "s": 1314,
+          "e": 1691
+        },
+        {
+          "w": "bir",
+          "s": 1692,
+          "e": 1837
+        },
+        {
+          "w": "kızdır.",
+          "s": 1837,
+          "e": 2403
+        },
+        {
+          "w": "Tavan",
+          "s": 3604,
+          "e": 3967
+        },
+        {
+          "w": "arasında",
+          "s": 3968,
+          "e": 4578
+        },
+        {
+          "w": "sihirli",
+          "s": 4578,
+          "e": 5086
+        },
+        {
+          "w": "bir",
+          "s": 5087,
+          "e": 5203
+        },
+        {
+          "w": "pusula",
+          "s": 5218,
+          "e": 5610
+        },
+        {
+          "w": "bulmuştur.",
+          "s": 5610,
+          "e": 6351
+        },
+        {
+          "w": "Döndürür",
+          "s": 7558,
+          "e": 8095
+        },
+        {
+          "w": "dönmez",
+          "s": 8095,
+          "e": 8763
+        },
+        {
+          "w": "—",
+          "s": 8763,
+          "e": 8866
+        },
+        {
+          "w": "\"Vuuu!\"",
+          "s": 8866,
+          "e": 9403
+        },
+        {
+          "w": "—",
+          "s": 9403,
+          "e": 10625
+        },
+        {
+          "w": "yeni",
+          "s": 10625,
+          "e": 10930
+        },
+        {
+          "w": "bir",
+          "s": 10930,
+          "e": 11089
+        },
+        {
+          "w": "ülkeye",
+          "s": 11090,
+          "e": 11569
+        },
+        {
+          "w": "uçar.",
+          "s": 11584,
+          "e": 12005
+        },
+        {
+          "w": "\"Bugün",
+          "s": 13241,
+          "e": 13633
+        },
+        {
+          "w": "nereye?\"",
+          "s": 13633,
+          "e": 14243
+        },
+        {
+          "w": "diye",
+          "s": 15436,
+          "e": 15784
+        },
+        {
+          "w": "sorar.",
+          "s": 15784,
+          "e": 16307
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "zelie_voyage/tr/audio/p02.mp3",
+      "durationMs": 18939,
+      "matchRatio": 1.0,
+      "text": "İlk durak: FRANSA'da Paris! Zélie neredeyse bulutlara değen Eyfel Kulesi'ni görür. İnsanlar \"Bonjour!\" der. Işık şehri ve lezzetli kruvasanlar. Zélie derin nefes alır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İlk",
+          "s": 108,
+          "e": 311
+        },
+        {
+          "w": "durak:",
+          "s": 369,
+          "e": 746
+        },
+        {
+          "w": "FRANSA'da",
+          "s": 893,
+          "e": 1605
+        },
+        {
+          "w": "Paris!",
+          "s": 1605,
+          "e": 2215
+        },
+        {
+          "w": "Zélie",
+          "s": 3386,
+          "e": 3807
+        },
+        {
+          "w": "neredeyse",
+          "s": 3808,
+          "e": 4563
+        },
+        {
+          "w": "bulutlara",
+          "s": 4578,
+          "e": 5173
+        },
+        {
+          "w": "değen",
+          "s": 5174,
+          "e": 5493
+        },
+        {
+          "w": "Eyfel",
+          "s": 5494,
+          "e": 5915
+        },
+        {
+          "w": "Kulesi'ni",
+          "s": 5915,
+          "e": 6409
+        },
+        {
+          "w": "görür.",
+          "s": 6409,
+          "e": 6830
+        },
+        {
+          "w": "İnsanlar",
+          "s": 8037,
+          "e": 8792
+        },
+        {
+          "w": "\"Bonjour!\"",
+          "s": 8793,
+          "e": 9330
+        },
+        {
+          "w": "der.",
+          "s": 10552,
+          "e": 10973
+        },
+        {
+          "w": "Işık",
+          "s": 12107,
+          "e": 12441
+        },
+        {
+          "w": "şehri",
+          "s": 12456,
+          "e": 12979
+        },
+        {
+          "w": "ve",
+          "s": 12994,
+          "e": 13182
+        },
+        {
+          "w": "lezzetli",
+          "s": 13183,
+          "e": 13851
+        },
+        {
+          "w": "kruvasanlar.",
+          "s": 13851,
+          "e": 14781
+        },
+        {
+          "w": "Zélie",
+          "s": 16046,
+          "e": 16511
+        },
+        {
+          "w": "derin",
+          "s": 16511,
+          "e": 16874
+        },
+        {
+          "w": "nefes",
+          "s": 16875,
+          "e": 17325
+        },
+        {
+          "w": "alır.",
+          "s": 17325,
+          "e": 17688
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "zelie_voyage/tr/audio/p03.mp3",
+      "durationMs": 16118,
+      "matchRatio": 1.0,
+      "text": "Pusula döner… JAPONYA'dayız! Zélie pembe kiraz çiçeklerine hayran kalır. Çocuklar renkli kimono giyer, \"Konnichiwa\" der. Gelenek ile gelecek buluşur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pusula",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "döner…",
+          "s": 558,
+          "e": 1066
+        },
+        {
+          "w": "JAPONYA'dayız!",
+          "s": 2354,
+          "e": 3415
+        },
+        {
+          "w": "Zélie",
+          "s": 4607,
+          "e": 5057
+        },
+        {
+          "w": "pembe",
+          "s": 5072,
+          "e": 5508
+        },
+        {
+          "w": "kiraz",
+          "s": 5523,
+          "e": 5900
+        },
+        {
+          "w": "çiçeklerine",
+          "s": 5901,
+          "e": 6627
+        },
+        {
+          "w": "hayran",
+          "s": 6627,
+          "e": 7121
+        },
+        {
+          "w": "kalır.",
+          "s": 7122,
+          "e": 7572
+        },
+        {
+          "w": "Çocuklar",
+          "s": 8793,
+          "e": 9388
+        },
+        {
+          "w": "renkli",
+          "s": 9389,
+          "e": 9810
+        },
+        {
+          "w": "kimono",
+          "s": 9825,
+          "e": 10202
+        },
+        {
+          "w": "giyer,",
+          "s": 10203,
+          "e": 10639
+        },
+        {
+          "w": "\"Konnichiwa\"",
+          "s": 10813,
+          "e": 11481
+        },
+        {
+          "w": "der.",
+          "s": 11482,
+          "e": 11830
+        },
+        {
+          "w": "Gelenek",
+          "s": 13081,
+          "e": 13589
+        },
+        {
+          "w": "ile",
+          "s": 13604,
+          "e": 13836
+        },
+        {
+          "w": "gelecek",
+          "s": 13837,
+          "e": 14331
+        },
+        {
+          "w": "buluşur.",
+          "s": 14331,
+          "e": 14868
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "zelie_voyage/tr/audio/p04.mp3",
+      "durationMs": 19017,
+      "matchRatio": 1.0,
+      "text": "Zélie şimdi Afrika'da KENYA'ya varır. Savana engin ve altındır. Filler ve zürafalar görür. Maasai savaşçıları \"Jambo!\" diyerek karşılar. Doğa burada gerçekten güçlüdür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Zélie",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "şimdi",
+          "s": 558,
+          "e": 1023
+        },
+        {
+          "w": "Afrika'da",
+          "s": 1052,
+          "e": 1706
+        },
+        {
+          "w": "KENYA'ya",
+          "s": 1706,
+          "e": 2243
+        },
+        {
+          "w": "varır.",
+          "s": 2244,
+          "e": 2680
+        },
+        {
+          "w": "Savana",
+          "s": 3909,
+          "e": 4446
+        },
+        {
+          "w": "engin",
+          "s": 4447,
+          "e": 4926
+        },
+        {
+          "w": "ve",
+          "s": 4941,
+          "e": 5100
+        },
+        {
+          "w": "altındır.",
+          "s": 5116,
+          "e": 5857
+        },
+        {
+          "w": "Filler",
+          "s": 7078,
+          "e": 7659
+        },
+        {
+          "w": "ve",
+          "s": 7659,
+          "e": 7804
+        },
+        {
+          "w": "zürafalar",
+          "s": 7805,
+          "e": 8531
+        },
+        {
+          "w": "görür.",
+          "s": 8531,
+          "e": 8923
+        },
+        {
+          "w": "Maasai",
+          "s": 10116,
+          "e": 10682
+        },
+        {
+          "w": "savaşçıları",
+          "s": 10683,
+          "e": 11496
+        },
+        {
+          "w": "\"Jambo!\"",
+          "s": 11497,
+          "e": 12034
+        },
+        {
+          "w": "diyerek",
+          "s": 13183,
+          "e": 13662
+        },
+        {
+          "w": "karşılar.",
+          "s": 13662,
+          "e": 14403
+        },
+        {
+          "w": "Doğa",
+          "s": 15654,
+          "e": 15944
+        },
+        {
+          "w": "burada",
+          "s": 15944,
+          "e": 16321
+        },
+        {
+          "w": "gerçekten",
+          "s": 16322,
+          "e": 17077
+        },
+        {
+          "w": "güçlüdür.",
+          "s": 17078,
+          "e": 17775
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "zelie_voyage/tr/audio/p05.mp3",
+      "durationMs": 16823,
+      "matchRatio": 1.0,
+      "text": "Pusula onu ÇİN'e götürür! Zélie dağları geçen taş bir ejderha gibi Çin Seddi'nde yürür. Gökyüzünde kırmızı bir uçurtma rüzgârla dans eder. Yürüyenler \"Ni hao!\" der.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pusula",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "onu",
+          "s": 573,
+          "e": 834
+        },
+        {
+          "w": "ÇİN'e",
+          "s": 834,
+          "e": 1168
+        },
+        {
+          "w": "götürür!",
+          "s": 1169,
+          "e": 1721
+        },
+        {
+          "w": "Zélie",
+          "s": 2921,
+          "e": 3371
+        },
+        {
+          "w": "dağları",
+          "s": 3372,
+          "e": 3851
+        },
+        {
+          "w": "geçen",
+          "s": 3851,
+          "e": 4316
+        },
+        {
+          "w": "taş",
+          "s": 4316,
+          "e": 4621
+        },
+        {
+          "w": "bir",
+          "s": 4622,
+          "e": 4781
+        },
+        {
+          "w": "ejderha",
+          "s": 4781,
+          "e": 5362
+        },
+        {
+          "w": "gibi",
+          "s": 5363,
+          "e": 5653
+        },
+        {
+          "w": "Çin",
+          "s": 5654,
+          "e": 5901
+        },
+        {
+          "w": "Seddi'nde",
+          "s": 5901,
+          "e": 6482
+        },
+        {
+          "w": "yürür.",
+          "s": 6482,
+          "e": 6845
+        },
+        {
+          "w": "Gökyüzünde",
+          "s": 8052,
+          "e": 8822
+        },
+        {
+          "w": "kırmızı",
+          "s": 8851,
+          "e": 9359
+        },
+        {
+          "w": "bir",
+          "s": 9360,
+          "e": 9505
+        },
+        {
+          "w": "uçurtma",
+          "s": 9505,
+          "e": 10028
+        },
+        {
+          "w": "rüzgârla",
+          "s": 10029,
+          "e": 10624
+        },
+        {
+          "w": "dans",
+          "s": 10625,
+          "e": 11002
+        },
+        {
+          "w": "eder.",
+          "s": 11002,
+          "e": 11379
+        },
+        {
+          "w": "Yürüyenler",
+          "s": 12572,
+          "e": 13400
+        },
+        {
+          "w": "\"Ni",
+          "s": 13401,
+          "e": 13575
+        },
+        {
+          "w": "hao!\"",
+          "s": 13575,
+          "e": 13996
+        },
+        {
+          "w": "der.",
+          "s": 15218,
+          "e": 15639
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "zelie_voyage/tr/audio/p06.mp3",
+      "durationMs": 19827,
+      "matchRatio": 1.0,
+      "text": "Sahne değişir! BREZİLYA'ya. Zélie Amazon ormanının kalbindedir. Her şey yeşil ve hayat doludur. Rengârenk papağanlar uçar. Tropik yağmur altında \"Bom dia!\" denir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sahne",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "değişir!",
+          "s": 602,
+          "e": 1212
+        },
+        {
+          "w": "BREZİLYA'ya.",
+          "s": 2412,
+          "e": 3313
+        },
+        {
+          "w": "Zélie",
+          "s": 4549,
+          "e": 4999
+        },
+        {
+          "w": "Amazon",
+          "s": 5014,
+          "e": 5551
+        },
+        {
+          "w": "ormanının",
+          "s": 5566,
+          "e": 6132
+        },
+        {
+          "w": "kalbindedir.",
+          "s": 6133,
+          "e": 7092
+        },
+        {
+          "w": "Her",
+          "s": 8328,
+          "e": 8618
+        },
+        {
+          "w": "şey",
+          "s": 8619,
+          "e": 8895
+        },
+        {
+          "w": "yeşil",
+          "s": 8895,
+          "e": 9389
+        },
+        {
+          "w": "ve",
+          "s": 9389,
+          "e": 9577
+        },
+        {
+          "w": "hayat",
+          "s": 9578,
+          "e": 9955
+        },
+        {
+          "w": "doludur.",
+          "s": 9956,
+          "e": 10479
+        },
+        {
+          "w": "Rengârenk",
+          "s": 11671,
+          "e": 12383
+        },
+        {
+          "w": "papağanlar",
+          "s": 12398,
+          "e": 13037
+        },
+        {
+          "w": "uçar.",
+          "s": 13037,
+          "e": 13502
+        },
+        {
+          "w": "Tropik",
+          "s": 14738,
+          "e": 15174
+        },
+        {
+          "w": "yağmur",
+          "s": 15174,
+          "e": 15580
+        },
+        {
+          "w": "altında",
+          "s": 15595,
+          "e": 16176
+        },
+        {
+          "w": "\"Bom",
+          "s": 16177,
+          "e": 16467
+        },
+        {
+          "w": "dia!\"",
+          "s": 16497,
+          "e": 16845
+        },
+        {
+          "w": "denir.",
+          "s": 18081,
+          "e": 18589
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "zelie_voyage/tr/audio/p07.mp3",
+      "durationMs": 15334,
+      "matchRatio": 1.0,
+      "text": "Pusula HİNDİSTAN'a koşar. Zélie inci gibi parlayan muhteşem Tac Mahal'i görür. Baharat kokar, canlı müzik duyar. İnsanlar \"Namaste\" diyerek selamlaşır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pusula",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "HİNDİSTAN'a",
+          "s": 544,
+          "e": 1299
+        },
+        {
+          "w": "koşar.",
+          "s": 1300,
+          "e": 1866
+        },
+        {
+          "w": "Zélie",
+          "s": 3139,
+          "e": 3618
+        },
+        {
+          "w": "inci",
+          "s": 3633,
+          "e": 3967
+        },
+        {
+          "w": "gibi",
+          "s": 3968,
+          "e": 4244
+        },
+        {
+          "w": "parlayan",
+          "s": 4258,
+          "e": 4868
+        },
+        {
+          "w": "muhteşem",
+          "s": 4869,
+          "e": 5450
+        },
+        {
+          "w": "Tac",
+          "s": 5465,
+          "e": 5726
+        },
+        {
+          "w": "Mahal'i",
+          "s": 5741,
+          "e": 6191
+        },
+        {
+          "w": "görür.",
+          "s": 6191,
+          "e": 6627
+        },
+        {
+          "w": "Baharat",
+          "s": 7848,
+          "e": 8356
+        },
+        {
+          "w": "kokar,",
+          "s": 8372,
+          "e": 8851
+        },
+        {
+          "w": "canlı",
+          "s": 9026,
+          "e": 9491
+        },
+        {
+          "w": "müzik",
+          "s": 9491,
+          "e": 9825
+        },
+        {
+          "w": "duyar.",
+          "s": 9840,
+          "e": 10261
+        },
+        {
+          "w": "İnsanlar",
+          "s": 11526,
+          "e": 12281
+        },
+        {
+          "w": "\"Namaste\"",
+          "s": 12281,
+          "e": 12775
+        },
+        {
+          "w": "diyerek",
+          "s": 12776,
+          "e": 13226
+        },
+        {
+          "w": "selamlaşır.",
+          "s": 13226,
+          "e": 14069
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "zelie_voyage/tr/audio/p08.mp3",
+      "durationMs": 16953,
+      "matchRatio": 1.0,
+      "text": "Hop! AVUSTRALYA'dayız. Her yerde zıplayan kanguruların ülkesidir! Toprak kırmızıdır, güneş güçlü parlar. Zélie anne kangurunun kesesinde yavru görünce güler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Hop!",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "AVUSTRALYA'dayız.",
+          "s": 1526,
+          "e": 2761
+        },
+        {
+          "w": "Her",
+          "s": 3953,
+          "e": 4287
+        },
+        {
+          "w": "yerde",
+          "s": 4287,
+          "e": 4737
+        },
+        {
+          "w": "zıplayan",
+          "s": 4738,
+          "e": 5348
+        },
+        {
+          "w": "kanguruların",
+          "s": 5348,
+          "e": 6118
+        },
+        {
+          "w": "ülkesidir!",
+          "s": 6133,
+          "e": 6888
+        },
+        {
+          "w": "Toprak",
+          "s": 8066,
+          "e": 8531
+        },
+        {
+          "w": "kırmızıdır,",
+          "s": 8546,
+          "e": 9301
+        },
+        {
+          "w": "güneş",
+          "s": 9462,
+          "e": 9912
+        },
+        {
+          "w": "güçlü",
+          "s": 9912,
+          "e": 10304
+        },
+        {
+          "w": "parlar.",
+          "s": 10305,
+          "e": 10871
+        },
+        {
+          "w": "Zélie",
+          "s": 12093,
+          "e": 12587
+        },
+        {
+          "w": "anne",
+          "s": 12587,
+          "e": 12921
+        },
+        {
+          "w": "kangurunun",
+          "s": 12921,
+          "e": 13589
+        },
+        {
+          "w": "kesesinde",
+          "s": 13590,
+          "e": 14345
+        },
+        {
+          "w": "yavru",
+          "s": 14345,
+          "e": 14708
+        },
+        {
+          "w": "görünce",
+          "s": 14709,
+          "e": 15159
+        },
+        {
+          "w": "güler.",
+          "s": 15159,
+          "e": 15624
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "zelie_voyage/tr/audio/p09.mp3",
+      "durationMs": 18521,
+      "matchRatio": 1.0,
+      "text": "Brrr, soğuk! Zélie ANTARKTIKA'dadır. Her şey beyaz ve buzludur. Zarif penguenler sallanarak yürür. Zélie paltosuna bürünür. Sonsuz bir buz krallığıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Brrr,",
+          "s": 108,
+          "e": 1139
+        },
+        {
+          "w": "soğuk!",
+          "s": 1227,
+          "e": 1721
+        },
+        {
+          "w": "Zélie",
+          "s": 2906,
+          "e": 3342
+        },
+        {
+          "w": "ANTARKTIKA'dadır.",
+          "s": 3357,
+          "e": 4534
+        },
+        {
+          "w": "Her",
+          "s": 5741,
+          "e": 6031
+        },
+        {
+          "w": "şey",
+          "s": 6046,
+          "e": 6322
+        },
+        {
+          "w": "beyaz",
+          "s": 6322,
+          "e": 6830
+        },
+        {
+          "w": "ve",
+          "s": 6831,
+          "e": 6990
+        },
+        {
+          "w": "buzludur.",
+          "s": 6991,
+          "e": 7645
+        },
+        {
+          "w": "Zarif",
+          "s": 8837,
+          "e": 9287
+        },
+        {
+          "w": "penguenler",
+          "s": 9302,
+          "e": 10101
+        },
+        {
+          "w": "sallanarak",
+          "s": 10101,
+          "e": 10856
+        },
+        {
+          "w": "yürür.",
+          "s": 10872,
+          "e": 11293
+        },
+        {
+          "w": "Zélie",
+          "s": 12500,
+          "e": 12950
+        },
+        {
+          "w": "paltosuna",
+          "s": 12965,
+          "e": 13619
+        },
+        {
+          "w": "bürünür.",
+          "s": 13619,
+          "e": 14142
+        },
+        {
+          "w": "Sonsuz",
+          "s": 15348,
+          "e": 15973
+        },
+        {
+          "w": "bir",
+          "s": 15973,
+          "e": 16191
+        },
+        {
+          "w": "buz",
+          "s": 16191,
+          "e": 16467
+        },
+        {
+          "w": "krallığıdır.",
+          "s": 16468,
+          "e": 17325
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "zelie_voyage/tr/audio/p10.mp3",
+      "durationMs": 15020,
+      "matchRatio": 1.0,
+      "text": "Pusula büyük bir şehri gösterir: NEW YORK! Zélie Özgürlük Heykeli'nin limanı aydınlattığını görür. Sarı taksiler kornaya basar. Hiç uyumayan bir şehirdir!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pusula",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "büyük",
+          "s": 515,
+          "e": 849
+        },
+        {
+          "w": "bir",
+          "s": 849,
+          "e": 965
+        },
+        {
+          "w": "şehri",
+          "s": 965,
+          "e": 1357
+        },
+        {
+          "w": "gösterir:",
+          "s": 1358,
+          "e": 2041
+        },
+        {
+          "w": "NEW",
+          "s": 2244,
+          "e": 2621
+        },
+        {
+          "w": "YORK!",
+          "s": 2622,
+          "e": 2941
+        },
+        {
+          "w": "Zélie",
+          "s": 4186,
+          "e": 4607
+        },
+        {
+          "w": "Özgürlük",
+          "s": 4622,
+          "e": 5247
+        },
+        {
+          "w": "Heykeli'nin",
+          "s": 5247,
+          "e": 5915
+        },
+        {
+          "w": "limanı",
+          "s": 5915,
+          "e": 6351
+        },
+        {
+          "w": "aydınlattığını",
+          "s": 6351,
+          "e": 7266
+        },
+        {
+          "w": "görür.",
+          "s": 7267,
+          "e": 7673
+        },
+        {
+          "w": "Sarı",
+          "s": 8866,
+          "e": 9185
+        },
+        {
+          "w": "taksiler",
+          "s": 9186,
+          "e": 9869
+        },
+        {
+          "w": "kornaya",
+          "s": 9883,
+          "e": 10348
+        },
+        {
+          "w": "basar.",
+          "s": 10348,
+          "e": 10856
+        },
+        {
+          "w": "Hiç",
+          "s": 12136,
+          "e": 12324
+        },
+        {
+          "w": "uyumayan",
+          "s": 12398,
+          "e": 12964
+        },
+        {
+          "w": "bir",
+          "s": 12965,
+          "e": 13081
+        },
+        {
+          "w": "şehirdir!",
+          "s": 13081,
+          "e": 13807
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "zelie_voyage/tr/audio/p11.mp3",
+      "durationMs": 18077,
+      "matchRatio": 1.0,
+      "text": "Son parti MEKSİKA'da! Köy renkli kâğıtlarla süslenmiştir. Müzisyenler gitar çalar, herkes dans eder. \"Hola!\" diye neşeyle haykırır Zélie. Ne şenlik!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Son",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "parti",
+          "s": 456,
+          "e": 892
+        },
+        {
+          "w": "MEKSİKA'da!",
+          "s": 893,
+          "e": 1648
+        },
+        {
+          "w": "Köy",
+          "s": 2877,
+          "e": 3153
+        },
+        {
+          "w": "renkli",
+          "s": 3168,
+          "e": 3618
+        },
+        {
+          "w": "kâğıtlarla",
+          "s": 3633,
+          "e": 4374
+        },
+        {
+          "w": "süslenmiştir.",
+          "s": 4375,
+          "e": 5436
+        },
+        {
+          "w": "Müzisyenler",
+          "s": 6656,
+          "e": 7542
+        },
+        {
+          "w": "gitar",
+          "s": 7543,
+          "e": 7949
+        },
+        {
+          "w": "çalar,",
+          "s": 7950,
+          "e": 8386
+        },
+        {
+          "w": "herkes",
+          "s": 8575,
+          "e": 9112
+        },
+        {
+          "w": "dans",
+          "s": 9113,
+          "e": 9505
+        },
+        {
+          "w": "eder.",
+          "s": 9505,
+          "e": 9882
+        },
+        {
+          "w": "\"Hola!\"",
+          "s": 11133,
+          "e": 11554
+        },
+        {
+          "w": "diye",
+          "s": 12776,
+          "e": 13110
+        },
+        {
+          "w": "neşeyle",
+          "s": 13110,
+          "e": 13691
+        },
+        {
+          "w": "haykırır",
+          "s": 13691,
+          "e": 14272
+        },
+        {
+          "w": "Zélie.",
+          "s": 14273,
+          "e": 14767
+        },
+        {
+          "w": "Ne",
+          "s": 15973,
+          "e": 16176
+        },
+        {
+          "w": "şenlik!",
+          "s": 16177,
+          "e": 16700
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "zelie_voyage/tr/audio/p12.mp3",
+      "durationMs": 16901,
+      "matchRatio": 1.0,
+      "text": "Pusula durur. \"Vuuu!\" — Zélie odasındadır. Dünya haritasına bakar. Gezmek bütün Dünya'yı sevmeyi öğretir. Peki sen — nereye gitmek istersin?",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pusula",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "durur.",
+          "s": 515,
+          "e": 936
+        },
+        {
+          "w": "\"Vuuu!\"",
+          "s": 2136,
+          "e": 2615
+        },
+        {
+          "w": "—",
+          "s": 2615,
+          "e": 3793
+        },
+        {
+          "w": "Zélie",
+          "s": 3793,
+          "e": 4243
+        },
+        {
+          "w": "odasındadır.",
+          "s": 4287,
+          "e": 5246
+        },
+        {
+          "w": "Dünya",
+          "s": 6468,
+          "e": 6904
+        },
+        {
+          "w": "haritasına",
+          "s": 6918,
+          "e": 7586
+        },
+        {
+          "w": "bakar.",
+          "s": 7587,
+          "e": 8066
+        },
+        {
+          "w": "Gezmek",
+          "s": 9345,
+          "e": 9868
+        },
+        {
+          "w": "bütün",
+          "s": 9883,
+          "e": 10275
+        },
+        {
+          "w": "Dünya'yı",
+          "s": 10276,
+          "e": 10770
+        },
+        {
+          "w": "sevmeyi",
+          "s": 10770,
+          "e": 11307
+        },
+        {
+          "w": "öğretir.",
+          "s": 11308,
+          "e": 11933
+        },
+        {
+          "w": "Peki",
+          "s": 13226,
+          "e": 13516
+        },
+        {
+          "w": "sen",
+          "s": 13517,
+          "e": 13909
+        },
+        {
+          "w": "—",
+          "s": 13909,
+          "e": 14055
+        },
+        {
+          "w": "nereye",
+          "s": 14055,
+          "e": 14549
+        },
+        {
+          "w": "gitmek",
+          "s": 14549,
+          "e": 14926
+        },
+        {
+          "w": "istersin?",
+          "s": 14927,
+          "e": 15711
+        }
+      ]
+    }
+  ]
+}

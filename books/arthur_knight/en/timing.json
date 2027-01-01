@@ -1,0 +1,2109 @@
+{
+  "bookId": "gs_arthur_knight",
+  "language": "en",
+  "title": "Arthur the Knight",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "arthur_knight/en/audio/p01.mp3",
+      "durationMs": 15804,
+      "matchRatio": 1.0,
+      "text": "Once upon a time there was a little boy named Arthur. He dreamed of becoming a great knight. In the garage he finds a giant cardboard box. “Here is my treasure!” he cries. His eyes shine like stars.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Once",
+          "s": 100,
+          "e": 448
+        },
+        {
+          "w": "upon",
+          "s": 463,
+          "e": 782
+        },
+        {
+          "w": "a",
+          "s": 797,
+          "e": 857
+        },
+        {
+          "w": "time",
+          "s": 870,
+          "e": 1262
+        },
+        {
+          "w": "there",
+          "s": 1277,
+          "e": 1436
+        },
+        {
+          "w": "was",
+          "s": 1451,
+          "e": 1596
+        },
+        {
+          "w": "a",
+          "s": 1611,
+          "e": 1683
+        },
+        {
+          "w": "little",
+          "s": 1698,
+          "e": 2075
+        },
+        {
+          "w": "boy",
+          "s": 2091,
+          "e": 2323
+        },
+        {
+          "w": "named",
+          "s": 2338,
+          "e": 2715
+        },
+        {
+          "w": "Arthur.",
+          "s": 2730,
+          "e": 3253
+        },
+        {
+          "w": "He",
+          "s": 3683,
+          "e": 3915
+        },
+        {
+          "w": "dreamed",
+          "s": 3930,
+          "e": 4351
+        },
+        {
+          "w": "of",
+          "s": 4366,
+          "e": 4496
+        },
+        {
+          "w": "becoming",
+          "s": 4512,
+          "e": 5006
+        },
+        {
+          "w": "a",
+          "s": 5020,
+          "e": 5092
+        },
+        {
+          "w": "great",
+          "s": 5108,
+          "e": 5471
+        },
+        {
+          "w": "knight.",
+          "s": 5486,
+          "e": 5922
+        },
+        {
+          "w": "In",
+          "s": 6343,
+          "e": 6546
+        },
+        {
+          "w": "the",
+          "s": 6561,
+          "e": 6648
+        },
+        {
+          "w": "garage",
+          "s": 6663,
+          "e": 7258
+        },
+        {
+          "w": "he",
+          "s": 7390,
+          "e": 7608
+        },
+        {
+          "w": "finds",
+          "s": 7622,
+          "e": 8014
+        },
+        {
+          "w": "a",
+          "s": 8029,
+          "e": 8116
+        },
+        {
+          "w": "giant",
+          "s": 8131,
+          "e": 8639
+        },
+        {
+          "w": "cardboard",
+          "s": 8654,
+          "e": 9308
+        },
+        {
+          "w": "box.",
+          "s": 9323,
+          "e": 9918
+        },
+        {
+          "w": "“Here",
+          "s": 10340,
+          "e": 10630
+        },
+        {
+          "w": "is",
+          "s": 10645,
+          "e": 10775
+        },
+        {
+          "w": "my",
+          "s": 10791,
+          "e": 10921
+        },
+        {
+          "w": "treasure!”",
+          "s": 10936,
+          "e": 11546
+        },
+        {
+          "w": "he",
+          "s": 11968,
+          "e": 12200
+        },
+        {
+          "w": "cries.",
+          "s": 12215,
+          "e": 12927
+        },
+        {
+          "w": "His",
+          "s": 13349,
+          "e": 13668
+        },
+        {
+          "w": "eyes",
+          "s": 13683,
+          "e": 14017
+        },
+        {
+          "w": "shine",
+          "s": 14032,
+          "e": 14409
+        },
+        {
+          "w": "like",
+          "s": 14425,
+          "e": 14657
+        },
+        {
+          "w": "stars.",
+          "s": 14672,
+          "e": 15326
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "arthur_knight/en/audio/p02.mp3",
+      "durationMs": 13714,
+      "matchRatio": 1.0,
+      "text": "With lots of imagination Arthur makes a solid breastplate. He uses a saucepan lid as a shield. A tube becomes his magic sword. He is ready for his first great adventure!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "With",
+          "s": 100,
+          "e": 347
+        },
+        {
+          "w": "lots",
+          "s": 361,
+          "e": 753
+        },
+        {
+          "w": "of",
+          "s": 768,
+          "e": 869
+        },
+        {
+          "w": "imagination",
+          "s": 884,
+          "e": 1756
+        },
+        {
+          "w": "Arthur",
+          "s": 1771,
+          "e": 2279
+        },
+        {
+          "w": "makes",
+          "s": 2352,
+          "e": 2628
+        },
+        {
+          "w": "a",
+          "s": 2643,
+          "e": 2715
+        },
+        {
+          "w": "solid",
+          "s": 2730,
+          "e": 3282
+        },
+        {
+          "w": "breastplate.",
+          "s": 3297,
+          "e": 4096
+        },
+        {
+          "w": "He",
+          "s": 4526,
+          "e": 4744
+        },
+        {
+          "w": "uses",
+          "s": 4759,
+          "e": 5049
+        },
+        {
+          "w": "a",
+          "s": 5064,
+          "e": 5151
+        },
+        {
+          "w": "saucepan",
+          "s": 5166,
+          "e": 5965
+        },
+        {
+          "w": "lid",
+          "s": 5980,
+          "e": 6256
+        },
+        {
+          "w": "as",
+          "s": 6270,
+          "e": 6444
+        },
+        {
+          "w": "a",
+          "s": 6459,
+          "e": 6519
+        },
+        {
+          "w": "shield.",
+          "s": 6532,
+          "e": 7215
+        },
+        {
+          "w": "A",
+          "s": 7637,
+          "e": 7855
+        },
+        {
+          "w": "tube",
+          "s": 7869,
+          "e": 8348
+        },
+        {
+          "w": "becomes",
+          "s": 8363,
+          "e": 8857
+        },
+        {
+          "w": "his",
+          "s": 8872,
+          "e": 9031
+        },
+        {
+          "w": "magic",
+          "s": 9047,
+          "e": 9555
+        },
+        {
+          "w": "sword.",
+          "s": 9570,
+          "e": 10020
+        },
+        {
+          "w": "He",
+          "s": 10442,
+          "e": 10660
+        },
+        {
+          "w": "is",
+          "s": 10675,
+          "e": 10849
+        },
+        {
+          "w": "ready",
+          "s": 10863,
+          "e": 11299
+        },
+        {
+          "w": "for",
+          "s": 11314,
+          "e": 11488
+        },
+        {
+          "w": "his",
+          "s": 11503,
+          "e": 11750
+        },
+        {
+          "w": "first",
+          "s": 11765,
+          "e": 12215
+        },
+        {
+          "w": "great",
+          "s": 12230,
+          "e": 12491
+        },
+        {
+          "w": "adventure!",
+          "s": 12506,
+          "e": 13247
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "arthur_knight/en/audio/p03.mp3",
+      "durationMs": 15700,
+      "matchRatio": 1.0,
+      "text": "His mission begins in the garden, turned into a huge kingdom. Arthur walks proudly between the giant rose bushes. Suddenly a mysterious whistle sounds behind a bush. “Halt!” orders the knight.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "His",
+          "s": 100,
+          "e": 405
+        },
+        {
+          "w": "mission",
+          "s": 419,
+          "e": 898
+        },
+        {
+          "w": "begins",
+          "s": 913,
+          "e": 1450
+        },
+        {
+          "w": "in",
+          "s": 1466,
+          "e": 1538
+        },
+        {
+          "w": "the",
+          "s": 1553,
+          "e": 1640
+        },
+        {
+          "w": "garden,",
+          "s": 1655,
+          "e": 2192
+        },
+        {
+          "w": "turned",
+          "s": 2600,
+          "e": 2948
+        },
+        {
+          "w": "into",
+          "s": 2963,
+          "e": 3268
+        },
+        {
+          "w": "a",
+          "s": 3283,
+          "e": 3343
+        },
+        {
+          "w": "huge",
+          "s": 3355,
+          "e": 3921
+        },
+        {
+          "w": "kingdom.",
+          "s": 3937,
+          "e": 4605
+        },
+        {
+          "w": "Arthur",
+          "s": 5035,
+          "e": 5543
+        },
+        {
+          "w": "walks",
+          "s": 5558,
+          "e": 5935
+        },
+        {
+          "w": "proudly",
+          "s": 5951,
+          "e": 6561
+        },
+        {
+          "w": "between",
+          "s": 6576,
+          "e": 6982
+        },
+        {
+          "w": "the",
+          "s": 6997,
+          "e": 7084
+        },
+        {
+          "w": "giant",
+          "s": 7099,
+          "e": 7593
+        },
+        {
+          "w": "rose",
+          "s": 7608,
+          "e": 7913
+        },
+        {
+          "w": "bushes.",
+          "s": 7927,
+          "e": 8610
+        },
+        {
+          "w": "Suddenly",
+          "s": 9032,
+          "e": 9700
+        },
+        {
+          "w": "a",
+          "s": 9715,
+          "e": 9775
+        },
+        {
+          "w": "mysterious",
+          "s": 9788,
+          "e": 10645
+        },
+        {
+          "w": "whistle",
+          "s": 10660,
+          "e": 11139
+        },
+        {
+          "w": "sounds",
+          "s": 11154,
+          "e": 11604
+        },
+        {
+          "w": "behind",
+          "s": 11619,
+          "e": 12098
+        },
+        {
+          "w": "a",
+          "s": 12113,
+          "e": 12173
+        },
+        {
+          "w": "bush.",
+          "s": 12186,
+          "e": 12767
+        },
+        {
+          "w": "“Halt!”",
+          "s": 13189,
+          "e": 13770
+        },
+        {
+          "w": "orders",
+          "s": 14192,
+          "e": 14671
+        },
+        {
+          "w": "the",
+          "s": 14686,
+          "e": 14802
+        },
+        {
+          "w": "knight.",
+          "s": 14817,
+          "e": 15223
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "arthur_knight/en/audio/p04.mp3",
+      "durationMs": 15308,
+      "matchRatio": 1.0,
+      "text": "Behind the flowers Arthur discovers a tiny dragon… actually a little green lizard that is very thirsty. “Fear nothing, noble creature!” says Arthur with a big protective smile. His mission is clear.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Behind",
+          "s": 100,
+          "e": 579
+        },
+        {
+          "w": "the",
+          "s": 594,
+          "e": 681
+        },
+        {
+          "w": "flowers",
+          "s": 695,
+          "e": 1247
+        },
+        {
+          "w": "Arthur",
+          "s": 1262,
+          "e": 1668
+        },
+        {
+          "w": "discovers",
+          "s": 1684,
+          "e": 2352
+        },
+        {
+          "w": "a",
+          "s": 2367,
+          "e": 2454
+        },
+        {
+          "w": "tiny",
+          "s": 2469,
+          "e": 2905
+        },
+        {
+          "w": "dragon…",
+          "s": 2919,
+          "e": 3471
+        },
+        {
+          "w": "actually",
+          "s": 4024,
+          "e": 4590
+        },
+        {
+          "w": "a",
+          "s": 4620,
+          "e": 4707
+        },
+        {
+          "w": "little",
+          "s": 4722,
+          "e": 5114
+        },
+        {
+          "w": "green",
+          "s": 5129,
+          "e": 5448
+        },
+        {
+          "w": "lizard",
+          "s": 5463,
+          "e": 5942
+        },
+        {
+          "w": "that",
+          "s": 5957,
+          "e": 6145
+        },
+        {
+          "w": "is",
+          "s": 6161,
+          "e": 6335
+        },
+        {
+          "w": "very",
+          "s": 6364,
+          "e": 6756
+        },
+        {
+          "w": "thirsty.",
+          "s": 6771,
+          "e": 7425
+        },
+        {
+          "w": "“Fear",
+          "s": 7855,
+          "e": 8203
+        },
+        {
+          "w": "nothing,",
+          "s": 8218,
+          "e": 8799
+        },
+        {
+          "w": "noble",
+          "s": 8916,
+          "e": 9337
+        },
+        {
+          "w": "creature!”",
+          "s": 9352,
+          "e": 9991
+        },
+        {
+          "w": "says",
+          "s": 10413,
+          "e": 10732
+        },
+        {
+          "w": "Arthur",
+          "s": 10747,
+          "e": 11241
+        },
+        {
+          "w": "with",
+          "s": 11256,
+          "e": 11401
+        },
+        {
+          "w": "a",
+          "s": 11416,
+          "e": 11488
+        },
+        {
+          "w": "big",
+          "s": 11503,
+          "e": 11822
+        },
+        {
+          "w": "protective",
+          "s": 11837,
+          "e": 12374
+        },
+        {
+          "w": "smile.",
+          "s": 12390,
+          "e": 12971
+        },
+        {
+          "w": "His",
+          "s": 13393,
+          "e": 13669
+        },
+        {
+          "w": "mission",
+          "s": 13683,
+          "e": 14104
+        },
+        {
+          "w": "is",
+          "s": 14119,
+          "e": 14264
+        },
+        {
+          "w": "clear.",
+          "s": 14279,
+          "e": 14816
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "arthur_knight/en/audio/p05.mp3",
+      "durationMs": 15125,
+      "matchRatio": 1.0,
+      "text": "Arthur runs to fetch fresh water near the vegetable patch. The water shines like diamonds in the sun. He fills a little cup for the thirsty dragon. Crossing the garden is perilous, but he is brave.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Arthur",
+          "s": 100,
+          "e": 608
+        },
+        {
+          "w": "runs",
+          "s": 623,
+          "e": 986
+        },
+        {
+          "w": "to",
+          "s": 1001,
+          "e": 1117
+        },
+        {
+          "w": "fetch",
+          "s": 1131,
+          "e": 1537
+        },
+        {
+          "w": "fresh",
+          "s": 1553,
+          "e": 1858
+        },
+        {
+          "w": "water",
+          "s": 1873,
+          "e": 2352
+        },
+        {
+          "w": "near",
+          "s": 2381,
+          "e": 2599
+        },
+        {
+          "w": "the",
+          "s": 2614,
+          "e": 2730
+        },
+        {
+          "w": "vegetable",
+          "s": 2745,
+          "e": 3340
+        },
+        {
+          "w": "patch.",
+          "s": 3355,
+          "e": 3907
+        },
+        {
+          "w": "The",
+          "s": 4337,
+          "e": 4555
+        },
+        {
+          "w": "water",
+          "s": 4570,
+          "e": 4947
+        },
+        {
+          "w": "shines",
+          "s": 4962,
+          "e": 5499
+        },
+        {
+          "w": "like",
+          "s": 5515,
+          "e": 5820
+        },
+        {
+          "w": "diamonds",
+          "s": 5878,
+          "e": 6517
+        },
+        {
+          "w": "in",
+          "s": 6532,
+          "e": 6648
+        },
+        {
+          "w": "the",
+          "s": 6663,
+          "e": 6750
+        },
+        {
+          "w": "sun.",
+          "s": 6765,
+          "e": 7317
+        },
+        {
+          "w": "He",
+          "s": 7738,
+          "e": 7970
+        },
+        {
+          "w": "fills",
+          "s": 7986,
+          "e": 8320
+        },
+        {
+          "w": "a",
+          "s": 8334,
+          "e": 8406
+        },
+        {
+          "w": "little",
+          "s": 8422,
+          "e": 8741
+        },
+        {
+          "w": "cup",
+          "s": 8756,
+          "e": 9046
+        },
+        {
+          "w": "for",
+          "s": 9061,
+          "e": 9220
+        },
+        {
+          "w": "the",
+          "s": 9236,
+          "e": 9352
+        },
+        {
+          "w": "thirsty",
+          "s": 9366,
+          "e": 9802
+        },
+        {
+          "w": "dragon.",
+          "s": 9817,
+          "e": 10471
+        },
+        {
+          "w": "Crossing",
+          "s": 10893,
+          "e": 11518
+        },
+        {
+          "w": "the",
+          "s": 11532,
+          "e": 11633
+        },
+        {
+          "w": "garden",
+          "s": 11648,
+          "e": 12113
+        },
+        {
+          "w": "is",
+          "s": 12128,
+          "e": 12273
+        },
+        {
+          "w": "perilous,",
+          "s": 12288,
+          "e": 13203
+        },
+        {
+          "w": "but",
+          "s": 13378,
+          "e": 13566
+        },
+        {
+          "w": "he",
+          "s": 13581,
+          "e": 13769
+        },
+        {
+          "w": "is",
+          "s": 13785,
+          "e": 13973
+        },
+        {
+          "w": "brave.",
+          "s": 13988,
+          "e": 14671
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "arthur_knight/en/audio/p06.mp3",
+      "durationMs": 13584,
+      "matchRatio": 1.0,
+      "text": "The lizard drinks for a long time. He seems to thank Arthur with a wink before darting under a leaf. Mission accomplished! But another trial awaits our cardboard hero in the playground.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 332
+        },
+        {
+          "w": "lizard",
+          "s": 347,
+          "e": 783
+        },
+        {
+          "w": "drinks",
+          "s": 797,
+          "e": 1218
+        },
+        {
+          "w": "for",
+          "s": 1233,
+          "e": 1363
+        },
+        {
+          "w": "a",
+          "s": 1379,
+          "e": 1439
+        },
+        {
+          "w": "long",
+          "s": 1451,
+          "e": 1785
+        },
+        {
+          "w": "time.",
+          "s": 1800,
+          "e": 2352
+        },
+        {
+          "w": "He",
+          "s": 2782,
+          "e": 3014
+        },
+        {
+          "w": "seems",
+          "s": 3029,
+          "e": 3421
+        },
+        {
+          "w": "to",
+          "s": 3436,
+          "e": 3552
+        },
+        {
+          "w": "thank",
+          "s": 3567,
+          "e": 3886
+        },
+        {
+          "w": "Arthur",
+          "s": 3930,
+          "e": 4293
+        },
+        {
+          "w": "with",
+          "s": 4308,
+          "e": 4467
+        },
+        {
+          "w": "a",
+          "s": 4483,
+          "e": 4570
+        },
+        {
+          "w": "wink",
+          "s": 4584,
+          "e": 4947
+        },
+        {
+          "w": "before",
+          "s": 4962,
+          "e": 5412
+        },
+        {
+          "w": "darting",
+          "s": 5427,
+          "e": 5921
+        },
+        {
+          "w": "under",
+          "s": 5936,
+          "e": 6168
+        },
+        {
+          "w": "a",
+          "s": 6183,
+          "e": 6255
+        },
+        {
+          "w": "leaf.",
+          "s": 6270,
+          "e": 6851
+        },
+        {
+          "w": "Mission",
+          "s": 7273,
+          "e": 7709
+        },
+        {
+          "w": "accomplished!",
+          "s": 7724,
+          "e": 8625
+        },
+        {
+          "w": "But",
+          "s": 9047,
+          "e": 9337
+        },
+        {
+          "w": "another",
+          "s": 9352,
+          "e": 9744
+        },
+        {
+          "w": "trial",
+          "s": 9759,
+          "e": 10151
+        },
+        {
+          "w": "awaits",
+          "s": 10166,
+          "e": 10602
+        },
+        {
+          "w": "our",
+          "s": 10631,
+          "e": 10907
+        },
+        {
+          "w": "cardboard",
+          "s": 10922,
+          "e": 11547
+        },
+        {
+          "w": "hero",
+          "s": 11561,
+          "e": 12055
+        },
+        {
+          "w": "in",
+          "s": 12070,
+          "e": 12200
+        },
+        {
+          "w": "the",
+          "s": 12215,
+          "e": 12302
+        },
+        {
+          "w": "playground.",
+          "s": 12317,
+          "e": 13101
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "arthur_knight/en/audio/p07.mp3",
+      "durationMs": 12565,
+      "matchRatio": 1.0,
+      "text": "He must now free Princess Kitten — his sister Zoé — locked at the top of the “Slide Tower”. The wind blows hard in his armour. But Arthur never backs away from danger.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "He",
+          "s": 100,
+          "e": 347
+        },
+        {
+          "w": "must",
+          "s": 361,
+          "e": 724
+        },
+        {
+          "w": "now",
+          "s": 739,
+          "e": 986
+        },
+        {
+          "w": "free",
+          "s": 1001,
+          "e": 1262
+        },
+        {
+          "w": "Princess",
+          "s": 1277,
+          "e": 1829
+        },
+        {
+          "w": "Kitten",
+          "s": 1844,
+          "e": 2309
+        },
+        {
+          "w": "—",
+          "s": 2309,
+          "e": 2369
+        },
+        {
+          "w": "his",
+          "s": 2352,
+          "e": 2526
+        },
+        {
+          "w": "sister",
+          "s": 2541,
+          "e": 2947
+        },
+        {
+          "w": "Zoé",
+          "s": 2963,
+          "e": 3399
+        },
+        {
+          "w": "—",
+          "s": 3399,
+          "e": 3908
+        },
+        {
+          "w": "locked",
+          "s": 3908,
+          "e": 4242
+        },
+        {
+          "w": "at",
+          "s": 4256,
+          "e": 4343
+        },
+        {
+          "w": "the",
+          "s": 4358,
+          "e": 4474
+        },
+        {
+          "w": "top",
+          "s": 4489,
+          "e": 4910
+        },
+        {
+          "w": "of",
+          "s": 4954,
+          "e": 5070
+        },
+        {
+          "w": "the",
+          "s": 5085,
+          "e": 5186
+        },
+        {
+          "w": "“Slide",
+          "s": 5201,
+          "e": 5607
+        },
+        {
+          "w": "Tower”.",
+          "s": 5623,
+          "e": 6189
+        },
+        {
+          "w": "The",
+          "s": 6619,
+          "e": 6851
+        },
+        {
+          "w": "wind",
+          "s": 6866,
+          "e": 7287
+        },
+        {
+          "w": "blows",
+          "s": 7302,
+          "e": 7708
+        },
+        {
+          "w": "hard",
+          "s": 7724,
+          "e": 8130
+        },
+        {
+          "w": "in",
+          "s": 8145,
+          "e": 8246
+        },
+        {
+          "w": "his",
+          "s": 8262,
+          "e": 8392
+        },
+        {
+          "w": "armour.",
+          "s": 8407,
+          "e": 8959
+        },
+        {
+          "w": "But",
+          "s": 9381,
+          "e": 9700
+        },
+        {
+          "w": "Arthur",
+          "s": 9788,
+          "e": 10209
+        },
+        {
+          "w": "never",
+          "s": 10224,
+          "e": 10587
+        },
+        {
+          "w": "backs",
+          "s": 10602,
+          "e": 10950
+        },
+        {
+          "w": "away",
+          "s": 10965,
+          "e": 11241
+        },
+        {
+          "w": "from",
+          "s": 11256,
+          "e": 11488
+        },
+        {
+          "w": "danger.",
+          "s": 11503,
+          "e": 12084
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "arthur_knight/en/audio/p08.mp3",
+      "durationMs": 15334,
+      "matchRatio": 1.0,
+      "text": "“Help!” Zoé cries. Arthur climbs the steps with agility. He holds out his hand to the princess. “Come — the way is safe!” The two children slide together on the magic slide toward freedom.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "“Help!”",
+          "s": 100,
+          "e": 623
+        },
+        {
+          "w": "Zoé",
+          "s": 1052,
+          "e": 1502
+        },
+        {
+          "w": "cries.",
+          "s": 1518,
+          "e": 2215
+        },
+        {
+          "w": "Arthur",
+          "s": 2637,
+          "e": 3203
+        },
+        {
+          "w": "climbs",
+          "s": 3218,
+          "e": 3654
+        },
+        {
+          "w": "the",
+          "s": 3669,
+          "e": 3770
+        },
+        {
+          "w": "steps",
+          "s": 3785,
+          "e": 4250
+        },
+        {
+          "w": "with",
+          "s": 4265,
+          "e": 4410
+        },
+        {
+          "w": "agility.",
+          "s": 4425,
+          "e": 5079
+        },
+        {
+          "w": "He",
+          "s": 5500,
+          "e": 5718
+        },
+        {
+          "w": "holds",
+          "s": 5733,
+          "e": 6096
+        },
+        {
+          "w": "out",
+          "s": 6111,
+          "e": 6227
+        },
+        {
+          "w": "his",
+          "s": 6241,
+          "e": 6386
+        },
+        {
+          "w": "hand",
+          "s": 6401,
+          "e": 6793
+        },
+        {
+          "w": "to",
+          "s": 6808,
+          "e": 6880
+        },
+        {
+          "w": "the",
+          "s": 6895,
+          "e": 7011
+        },
+        {
+          "w": "princess.",
+          "s": 7026,
+          "e": 7781
+        },
+        {
+          "w": "“Come",
+          "s": 8204,
+          "e": 8741
+        },
+        {
+          "w": "—",
+          "s": 8741,
+          "e": 8829
+        },
+        {
+          "w": "the",
+          "s": 8829,
+          "e": 8974
+        },
+        {
+          "w": "way",
+          "s": 8988,
+          "e": 9220
+        },
+        {
+          "w": "is",
+          "s": 9236,
+          "e": 9366
+        },
+        {
+          "w": "safe!”",
+          "s": 9381,
+          "e": 9947
+        },
+        {
+          "w": "The",
+          "s": 10369,
+          "e": 10572
+        },
+        {
+          "w": "two",
+          "s": 10587,
+          "e": 10863
+        },
+        {
+          "w": "children",
+          "s": 10878,
+          "e": 11459
+        },
+        {
+          "w": "slide",
+          "s": 11474,
+          "e": 11910
+        },
+        {
+          "w": "together",
+          "s": 11925,
+          "e": 12404
+        },
+        {
+          "w": "on",
+          "s": 12419,
+          "e": 12549
+        },
+        {
+          "w": "the",
+          "s": 12564,
+          "e": 12651
+        },
+        {
+          "w": "magic",
+          "s": 12666,
+          "e": 13247
+        },
+        {
+          "w": "slide",
+          "s": 13262,
+          "e": 13843
+        },
+        {
+          "w": "toward",
+          "s": 13916,
+          "e": 14235
+        },
+        {
+          "w": "freedom.",
+          "s": 14250,
+          "e": 14845
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "arthur_knight/en/audio/p09.mp3",
+      "durationMs": 14576,
+      "matchRatio": 1.0,
+      "text": "The king and queen — Mum and Dad — call for the banquet! On the menu: crispy chicken and magic broccoli. Arthur takes off his helmet. To be a great knight you must eat well and stay strong.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "king",
+          "s": 318,
+          "e": 710
+        },
+        {
+          "w": "and",
+          "s": 725,
+          "e": 870
+        },
+        {
+          "w": "queen",
+          "s": 884,
+          "e": 1421
+        },
+        {
+          "w": "—",
+          "s": 1421,
+          "e": 1495
+        },
+        {
+          "w": "Mum",
+          "s": 1495,
+          "e": 1858
+        },
+        {
+          "w": "and",
+          "s": 1975,
+          "e": 2120
+        },
+        {
+          "w": "Dad",
+          "s": 2134,
+          "e": 2584
+        },
+        {
+          "w": "—",
+          "s": 2584,
+          "e": 2644
+        },
+        {
+          "w": "call",
+          "s": 2629,
+          "e": 2905
+        },
+        {
+          "w": "for",
+          "s": 2919,
+          "e": 3049
+        },
+        {
+          "w": "the",
+          "s": 3065,
+          "e": 3181
+        },
+        {
+          "w": "banquet!",
+          "s": 3195,
+          "e": 3863
+        },
+        {
+          "w": "On",
+          "s": 4294,
+          "e": 4541
+        },
+        {
+          "w": "the",
+          "s": 4555,
+          "e": 4627
+        },
+        {
+          "w": "menu:",
+          "s": 4643,
+          "e": 5151
+        },
+        {
+          "w": "crispy",
+          "s": 5529,
+          "e": 6008
+        },
+        {
+          "w": "chicken",
+          "s": 6023,
+          "e": 6648
+        },
+        {
+          "w": "and",
+          "s": 6677,
+          "e": 6851
+        },
+        {
+          "w": "magic",
+          "s": 6866,
+          "e": 7374
+        },
+        {
+          "w": "broccoli.",
+          "s": 7390,
+          "e": 8058
+        },
+        {
+          "w": "Arthur",
+          "s": 8480,
+          "e": 9046
+        },
+        {
+          "w": "takes",
+          "s": 9061,
+          "e": 9409
+        },
+        {
+          "w": "off",
+          "s": 9425,
+          "e": 9599
+        },
+        {
+          "w": "his",
+          "s": 9613,
+          "e": 9758
+        },
+        {
+          "w": "helmet.",
+          "s": 9773,
+          "e": 10339
+        },
+        {
+          "w": "To",
+          "s": 10762,
+          "e": 10950
+        },
+        {
+          "w": "be",
+          "s": 10965,
+          "e": 11110
+        },
+        {
+          "w": "a",
+          "s": 11125,
+          "e": 11212
+        },
+        {
+          "w": "great",
+          "s": 11227,
+          "e": 11561
+        },
+        {
+          "w": "knight",
+          "s": 11576,
+          "e": 11866
+        },
+        {
+          "w": "you",
+          "s": 11881,
+          "e": 11982
+        },
+        {
+          "w": "must",
+          "s": 11997,
+          "e": 12273
+        },
+        {
+          "w": "eat",
+          "s": 12302,
+          "e": 12461
+        },
+        {
+          "w": "well",
+          "s": 12477,
+          "e": 12956
+        },
+        {
+          "w": "and",
+          "s": 13058,
+          "e": 13203
+        },
+        {
+          "w": "stay",
+          "s": 13218,
+          "e": 13479
+        },
+        {
+          "w": "strong.",
+          "s": 13494,
+          "e": 14119
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "arthur_knight/en/audio/p10.mp3",
+      "durationMs": 13688,
+      "matchRatio": 1.0,
+      "text": "After dinner Arthur looks at his armour with pride. It lived great battles today! Mum reads him a dragon story. Arthur falls asleep and begins a new epic journey in his dreams.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "After",
+          "s": 100,
+          "e": 550
+        },
+        {
+          "w": "dinner",
+          "s": 565,
+          "e": 913
+        },
+        {
+          "w": "Arthur",
+          "s": 928,
+          "e": 1349
+        },
+        {
+          "w": "looks",
+          "s": 1364,
+          "e": 1669
+        },
+        {
+          "w": "at",
+          "s": 1684,
+          "e": 1756
+        },
+        {
+          "w": "his",
+          "s": 1771,
+          "e": 1916
+        },
+        {
+          "w": "armour",
+          "s": 1931,
+          "e": 2367
+        },
+        {
+          "w": "with",
+          "s": 2381,
+          "e": 2555
+        },
+        {
+          "w": "pride.",
+          "s": 2570,
+          "e": 3136
+        },
+        {
+          "w": "It",
+          "s": 3567,
+          "e": 3828
+        },
+        {
+          "w": "lived",
+          "s": 3843,
+          "e": 4177
+        },
+        {
+          "w": "great",
+          "s": 4192,
+          "e": 4584
+        },
+        {
+          "w": "battles",
+          "s": 4599,
+          "e": 5064
+        },
+        {
+          "w": "today!",
+          "s": 5079,
+          "e": 5602
+        },
+        {
+          "w": "Mum",
+          "s": 6023,
+          "e": 6546
+        },
+        {
+          "w": "reads",
+          "s": 6561,
+          "e": 6880
+        },
+        {
+          "w": "him",
+          "s": 6895,
+          "e": 7040
+        },
+        {
+          "w": "a",
+          "s": 7055,
+          "e": 7142
+        },
+        {
+          "w": "dragon",
+          "s": 7157,
+          "e": 7665
+        },
+        {
+          "w": "story.",
+          "s": 7680,
+          "e": 8246
+        },
+        {
+          "w": "Arthur",
+          "s": 8669,
+          "e": 9163
+        },
+        {
+          "w": "falls",
+          "s": 9177,
+          "e": 9467
+        },
+        {
+          "w": "asleep",
+          "s": 9483,
+          "e": 10064
+        },
+        {
+          "w": "and",
+          "s": 10195,
+          "e": 10369
+        },
+        {
+          "w": "begins",
+          "s": 10384,
+          "e": 10820
+        },
+        {
+          "w": "a",
+          "s": 10849,
+          "e": 10909
+        },
+        {
+          "w": "new",
+          "s": 10922,
+          "e": 11328
+        },
+        {
+          "w": "epic",
+          "s": 11358,
+          "e": 11764
+        },
+        {
+          "w": "journey",
+          "s": 11779,
+          "e": 12215
+        },
+        {
+          "w": "in",
+          "s": 12230,
+          "e": 12331
+        },
+        {
+          "w": "his",
+          "s": 12346,
+          "e": 12505
+        },
+        {
+          "w": "dreams.",
+          "s": 12520,
+          "e": 13217
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "arthur_knight/en/audio/p11.mp3",
+      "durationMs": 14446,
+      "matchRatio": 1.0,
+      "text": "In his sleep the garden becomes an enchanted world. His wooden horse turns into a real white steed. Arthur gallops through the clouds. His shield shines with a thousand magical lights.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "his",
+          "s": 332,
+          "e": 520
+        },
+        {
+          "w": "sleep",
+          "s": 536,
+          "e": 957
+        },
+        {
+          "w": "the",
+          "s": 972,
+          "e": 1088
+        },
+        {
+          "w": "garden",
+          "s": 1102,
+          "e": 1625
+        },
+        {
+          "w": "becomes",
+          "s": 1640,
+          "e": 2163
+        },
+        {
+          "w": "an",
+          "s": 2178,
+          "e": 2294
+        },
+        {
+          "w": "enchanted",
+          "s": 2309,
+          "e": 3122
+        },
+        {
+          "w": "world.",
+          "s": 3137,
+          "e": 3747
+        },
+        {
+          "w": "His",
+          "s": 4177,
+          "e": 4424
+        },
+        {
+          "w": "wooden",
+          "s": 4439,
+          "e": 4744
+        },
+        {
+          "w": "horse",
+          "s": 4759,
+          "e": 5267
+        },
+        {
+          "w": "turns",
+          "s": 5282,
+          "e": 5674
+        },
+        {
+          "w": "into",
+          "s": 5689,
+          "e": 5994
+        },
+        {
+          "w": "a",
+          "s": 6009,
+          "e": 6125
+        },
+        {
+          "w": "real",
+          "s": 6140,
+          "e": 6605
+        },
+        {
+          "w": "white",
+          "s": 6619,
+          "e": 6895
+        },
+        {
+          "w": "steed.",
+          "s": 6910,
+          "e": 7433
+        },
+        {
+          "w": "Arthur",
+          "s": 7855,
+          "e": 8320
+        },
+        {
+          "w": "gallops",
+          "s": 8334,
+          "e": 8915
+        },
+        {
+          "w": "through",
+          "s": 8930,
+          "e": 9133
+        },
+        {
+          "w": "the",
+          "s": 9148,
+          "e": 9264
+        },
+        {
+          "w": "clouds.",
+          "s": 9279,
+          "e": 10005
+        },
+        {
+          "w": "His",
+          "s": 10427,
+          "e": 10688
+        },
+        {
+          "w": "shield",
+          "s": 10704,
+          "e": 11212
+        },
+        {
+          "w": "shines",
+          "s": 11227,
+          "e": 11793
+        },
+        {
+          "w": "with",
+          "s": 11808,
+          "e": 11953
+        },
+        {
+          "w": "a",
+          "s": 11968,
+          "e": 12055
+        },
+        {
+          "w": "thousand",
+          "s": 12070,
+          "e": 12738
+        },
+        {
+          "w": "magical",
+          "s": 12753,
+          "e": 13348
+        },
+        {
+          "w": "lights.",
+          "s": 13363,
+          "e": 13958
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "arthur_knight/en/audio/p12.mp3",
+      "durationMs": 13192,
+      "matchRatio": 1.0,
+      "text": "The night is calm over the castle. Arthur sleeps peacefully, holding his plastic sword. True courage is in his heart. See you tomorrow for more adventures, noble knight!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 274
+        },
+        {
+          "w": "night",
+          "s": 288,
+          "e": 694
+        },
+        {
+          "w": "is",
+          "s": 754,
+          "e": 899
+        },
+        {
+          "w": "calm",
+          "s": 913,
+          "e": 1276
+        },
+        {
+          "w": "over",
+          "s": 1306,
+          "e": 1524
+        },
+        {
+          "w": "the",
+          "s": 1538,
+          "e": 1625
+        },
+        {
+          "w": "castle.",
+          "s": 1640,
+          "e": 2279
+        },
+        {
+          "w": "Arthur",
+          "s": 2709,
+          "e": 3261
+        },
+        {
+          "w": "sleeps",
+          "s": 3276,
+          "e": 3799
+        },
+        {
+          "w": "peacefully,",
+          "s": 3814,
+          "e": 4569
+        },
+        {
+          "w": "holding",
+          "s": 4933,
+          "e": 5369
+        },
+        {
+          "w": "his",
+          "s": 5384,
+          "e": 5572
+        },
+        {
+          "w": "plastic",
+          "s": 5587,
+          "e": 6182
+        },
+        {
+          "w": "sword.",
+          "s": 6198,
+          "e": 6706
+        },
+        {
+          "w": "True",
+          "s": 7128,
+          "e": 7491
+        },
+        {
+          "w": "courage",
+          "s": 7506,
+          "e": 8131
+        },
+        {
+          "w": "is",
+          "s": 8305,
+          "e": 8450
+        },
+        {
+          "w": "in",
+          "s": 8480,
+          "e": 8596
+        },
+        {
+          "w": "his",
+          "s": 8611,
+          "e": 8756
+        },
+        {
+          "w": "heart.",
+          "s": 8770,
+          "e": 9278
+        },
+        {
+          "w": "See",
+          "s": 9701,
+          "e": 10035
+        },
+        {
+          "w": "you",
+          "s": 10050,
+          "e": 10151
+        },
+        {
+          "w": "tomorrow",
+          "s": 10166,
+          "e": 10747
+        },
+        {
+          "w": "for",
+          "s": 10762,
+          "e": 10921
+        },
+        {
+          "w": "more",
+          "s": 10936,
+          "e": 11154
+        },
+        {
+          "w": "adventures,",
+          "s": 11169,
+          "e": 11895
+        },
+        {
+          "w": "noble",
+          "s": 11954,
+          "e": 12360
+        },
+        {
+          "w": "knight!",
+          "s": 12375,
+          "e": 12709
+        }
+      ]
+    }
+  ]
+}
