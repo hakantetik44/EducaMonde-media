@@ -1,0 +1,1843 @@
+{
+  "bookId": "tr_ilkokul1_bayram_sevinci",
+  "language": "tr",
+  "voice": "tr-TR-EmelNeural rate=-14% pitch=-2Hz",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p01.mp3",
+      "durationMs": 14211,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Yasemin",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "sabah",
+          "s": 733,
+          "e": 1140
+        },
+        {
+          "w": "bayramlık",
+          "s": 1140,
+          "e": 1780
+        },
+        {
+          "w": "gömleğini",
+          "s": 1794,
+          "e": 2375
+        },
+        {
+          "w": "giyer.",
+          "s": 2376,
+          "e": 2812
+        },
+        {
+          "w": "Evde",
+          "s": 4070,
+          "e": 4462
+        },
+        {
+          "w": "güzel",
+          "s": 4462,
+          "e": 4898
+        },
+        {
+          "w": "bir",
+          "s": 4898,
+          "e": 5014
+        },
+        {
+          "w": "koku",
+          "s": 5015,
+          "e": 5320
+        },
+        {
+          "w": "vardır.",
+          "s": 5320,
+          "e": 5916
+        },
+        {
+          "w": "Anne",
+          "s": 7093,
+          "e": 7413
+        },
+        {
+          "w": "der:",
+          "s": 7413,
+          "e": 7733
+        },
+        {
+          "w": "\"Bugün",
+          "s": 7951,
+          "e": 8343
+        },
+        {
+          "w": "bayramı",
+          "s": 8343,
+          "e": 8866
+        },
+        {
+          "w": "birlikte",
+          "s": 8866,
+          "e": 9331
+        },
+        {
+          "w": "kutlayacağız.\"",
+          "s": 9331,
+          "e": 10290
+        },
+        {
+          "w": "Yasemin",
+          "s": 11555,
+          "e": 12195
+        },
+        {
+          "w": "gülümser.",
+          "s": 12209,
+          "e": 12936
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p02.mp3",
+      "durationMs": 9482,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Ev",
+          "s": 108,
+          "e": 326
+        },
+        {
+          "w": "temizlenir.",
+          "s": 355,
+          "e": 1198
+        },
+        {
+          "w": "Yasemin",
+          "s": 2413,
+          "e": 3067
+        },
+        {
+          "w": "toz",
+          "s": 3067,
+          "e": 3387
+        },
+        {
+          "w": "bezini",
+          "s": 3387,
+          "e": 3794
+        },
+        {
+          "w": "nazikçe",
+          "s": 3794,
+          "e": 4361
+        },
+        {
+          "w": "gezirir.",
+          "s": 4360,
+          "e": 4927
+        },
+        {
+          "w": "Düzen,",
+          "s": 6177,
+          "e": 6671
+        },
+        {
+          "w": "misafiri",
+          "s": 6773,
+          "e": 7427
+        },
+        {
+          "w": "karşılar.",
+          "s": 7427,
+          "e": 8168
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p03.mp3",
+      "durationMs": 9796,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "İkram",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "tabağına",
+          "s": 573,
+          "e": 1067
+        },
+        {
+          "w": "lokum",
+          "s": 1067,
+          "e": 1474
+        },
+        {
+          "w": "ve",
+          "s": 1474,
+          "e": 1634
+        },
+        {
+          "w": "kuru",
+          "s": 1663,
+          "e": 1910
+        },
+        {
+          "w": "yemiş",
+          "s": 1910,
+          "e": 2288
+        },
+        {
+          "w": "konur.",
+          "s": 2288,
+          "e": 2680
+        },
+        {
+          "w": "Yasemin",
+          "s": 3924,
+          "e": 4607
+        },
+        {
+          "w": "sayarak",
+          "s": 4608,
+          "e": 5131
+        },
+        {
+          "w": "dizer.",
+          "s": 5145,
+          "e": 5683
+        },
+        {
+          "w": "İkram,",
+          "s": 6933,
+          "e": 7485
+        },
+        {
+          "w": "nezakettir.",
+          "s": 7631,
+          "e": 8590
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p04.mp3",
+      "durationMs": 10397,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Büyükanne",
+          "s": 108,
+          "e": 777
+        },
+        {
+          "w": "kapıda",
+          "s": 777,
+          "e": 1184
+        },
+        {
+          "w": "kucaklanır.",
+          "s": 1198,
+          "e": 2026
+        },
+        {
+          "w": "Yasemin",
+          "s": 3241,
+          "e": 3939
+        },
+        {
+          "w": "\"bayramınız",
+          "s": 3968,
+          "e": 4724
+        },
+        {
+          "w": "kutlu",
+          "s": 4738,
+          "e": 5087
+        },
+        {
+          "w": "olsun\"",
+          "s": 5087,
+          "e": 5552
+        },
+        {
+          "w": "der.",
+          "s": 5610,
+          "e": 5973
+        },
+        {
+          "w": "Söz,",
+          "s": 7195,
+          "e": 7660
+        },
+        {
+          "w": "hediyeden",
+          "s": 7762,
+          "e": 8431
+        },
+        {
+          "w": "değerlidir.",
+          "s": 8430,
+          "e": 9142
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p05.mp3",
+      "durationMs": 8150,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Büyükler",
+          "s": 108,
+          "e": 704
+        },
+        {
+          "w": "çay",
+          "s": 704,
+          "e": 937
+        },
+        {
+          "w": "içerken",
+          "s": 937,
+          "e": 1562
+        },
+        {
+          "w": "çocuklar",
+          "s": 1562,
+          "e": 2172
+        },
+        {
+          "w": "su",
+          "s": 2172,
+          "e": 2376
+        },
+        {
+          "w": "ikram",
+          "s": 2376,
+          "e": 2812
+        },
+        {
+          "w": "eder.",
+          "s": 2812,
+          "e": 3190
+        },
+        {
+          "w": "Yasemin",
+          "s": 4419,
+          "e": 5044
+        },
+        {
+          "w": "tepsisini",
+          "s": 5044,
+          "e": 5771
+        },
+        {
+          "w": "iki",
+          "s": 5785,
+          "e": 6076
+        },
+        {
+          "w": "elle",
+          "s": 6076,
+          "e": 6410
+        },
+        {
+          "w": "tutar.",
+          "s": 6410,
+          "e": 6875
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p06.mp3",
+      "durationMs": 9143,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Küçük",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "bir",
+          "s": 472,
+          "e": 676
+        },
+        {
+          "w": "el",
+          "s": 675,
+          "e": 922
+        },
+        {
+          "w": "yapımı",
+          "s": 922,
+          "e": 1285
+        },
+        {
+          "w": "kart",
+          "s": 1285,
+          "e": 1619
+        },
+        {
+          "w": "verilir.",
+          "s": 1620,
+          "e": 2201
+        },
+        {
+          "w": "Yasemin",
+          "s": 3372,
+          "e": 4026
+        },
+        {
+          "w": "kalp",
+          "s": 4041,
+          "e": 4375
+        },
+        {
+          "w": "çizer.",
+          "s": 4433,
+          "e": 4942
+        },
+        {
+          "w": "Hediyenin",
+          "s": 6148,
+          "e": 6744
+        },
+        {
+          "w": "değeri",
+          "s": 6744,
+          "e": 7107
+        },
+        {
+          "w": "emektedir.",
+          "s": 7108,
+          "e": 7893
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p07.mp3",
+      "durationMs": 10423,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Sofra",
+          "s": 108,
+          "e": 559
+        },
+        {
+          "w": "kurulunca",
+          "s": 559,
+          "e": 1199
+        },
+        {
+          "w": "herkes",
+          "s": 1198,
+          "e": 1736
+        },
+        {
+          "w": "sırayla",
+          "s": 1736,
+          "e": 2245
+        },
+        {
+          "w": "konuşur.",
+          "s": 2259,
+          "e": 2826
+        },
+        {
+          "w": "Yasemin",
+          "s": 4055,
+          "e": 4680
+        },
+        {
+          "w": "okulunu",
+          "s": 4709,
+          "e": 5203
+        },
+        {
+          "w": "anlatır.",
+          "s": 5204,
+          "e": 5844
+        },
+        {
+          "w": "Dinlemek,",
+          "s": 7049,
+          "e": 7616
+        },
+        {
+          "w": "bayramın",
+          "s": 7733,
+          "e": 8314
+        },
+        {
+          "w": "parçasıdır.",
+          "s": 8314,
+          "e": 9201
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p08.mp3",
+      "durationMs": 9613,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Misafir",
+          "s": 108,
+          "e": 748
+        },
+        {
+          "w": "gidince",
+          "s": 748,
+          "e": 1257
+        },
+        {
+          "w": "tabaklar",
+          "s": 1256,
+          "e": 1881
+        },
+        {
+          "w": "toplanır.",
+          "s": 1896,
+          "e": 2565
+        },
+        {
+          "w": "Yasemin",
+          "s": 3779,
+          "e": 4462
+        },
+        {
+          "w": "yardım",
+          "s": 4462,
+          "e": 4942
+        },
+        {
+          "w": "eder.",
+          "s": 4942,
+          "e": 5364
+        },
+        {
+          "w": "Kutlama,",
+          "s": 6599,
+          "e": 7151
+        },
+        {
+          "w": "temizlikle",
+          "s": 7209,
+          "e": 7907
+        },
+        {
+          "w": "biter.",
+          "s": 7907,
+          "e": 8372
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p09.mp3",
+      "durationMs": 9744,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Bayramlık",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "dikkatle",
+          "s": 748,
+          "e": 1286
+        },
+        {
+          "w": "askıya",
+          "s": 1285,
+          "e": 1808
+        },
+        {
+          "w": "asılır.",
+          "s": 1809,
+          "e": 2347
+        },
+        {
+          "w": "Yasemin",
+          "s": 3576,
+          "e": 4216
+        },
+        {
+          "w": "kırışıklığı",
+          "s": 4230,
+          "e": 4942
+        },
+        {
+          "w": "düzeltir.",
+          "s": 4942,
+          "e": 5683
+        },
+        {
+          "w": "Özen,",
+          "s": 6904,
+          "e": 7355
+        },
+        {
+          "w": "kıyafeti",
+          "s": 7413,
+          "e": 8067
+        },
+        {
+          "w": "korur.",
+          "s": 8067,
+          "e": 8489
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p10.mp3",
+      "durationMs": 7967,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "sorar:",
+          "s": 733,
+          "e": 1198
+        },
+        {
+          "w": "\"Bayramda",
+          "s": 1416,
+          "e": 2099
+        },
+        {
+          "w": "ne",
+          "s": 2099,
+          "e": 2303
+        },
+        {
+          "w": "yaparız?\"",
+          "s": 2303,
+          "e": 2855
+        },
+        {
+          "w": "Yasemin:",
+          "s": 4055,
+          "e": 4782
+        },
+        {
+          "w": "\"Kutlar",
+          "s": 5000,
+          "e": 5509
+        },
+        {
+          "w": "ve",
+          "s": 5509,
+          "e": 5654
+        },
+        {
+          "w": "ikram",
+          "s": 5669,
+          "e": 6149
+        },
+        {
+          "w": "ederiz.\"",
+          "s": 6148,
+          "e": 6671
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p11.mp3",
+      "durationMs": 8020,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Deftere",
+          "s": 108,
+          "e": 617
+        },
+        {
+          "w": "bayram",
+          "s": 617,
+          "e": 1111
+        },
+        {
+          "w": "resmi",
+          "s": 1111,
+          "e": 1503
+        },
+        {
+          "w": "çizilir:",
+          "s": 1518,
+          "e": 2056
+        },
+        {
+          "w": "aile,",
+          "s": 2346,
+          "e": 2855
+        },
+        {
+          "w": "masa,",
+          "s": 3001,
+          "e": 3466
+        },
+        {
+          "w": "güneş.",
+          "s": 3582,
+          "e": 4120
+        },
+        {
+          "w": "Resim",
+          "s": 5378,
+          "e": 5829
+        },
+        {
+          "w": "panoya",
+          "s": 5828,
+          "e": 6279
+        },
+        {
+          "w": "gider.",
+          "s": 6279,
+          "e": 6773
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p12.mp3",
+      "durationMs": 10083,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Komşuya",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "bayram",
+          "s": 690,
+          "e": 1199
+        },
+        {
+          "w": "şekeri",
+          "s": 1198,
+          "e": 1634
+        },
+        {
+          "w": "götürülür.",
+          "s": 1634,
+          "e": 2346
+        },
+        {
+          "w": "Yasemin",
+          "s": 3561,
+          "e": 4157
+        },
+        {
+          "w": "kapıyı",
+          "s": 4157,
+          "e": 4593
+        },
+        {
+          "w": "nazikçe",
+          "s": 4593,
+          "e": 5160
+        },
+        {
+          "w": "çalar.",
+          "s": 5160,
+          "e": 5625
+        },
+        {
+          "w": "Mahalle,",
+          "s": 6904,
+          "e": 7558
+        },
+        {
+          "w": "sevinci",
+          "s": 7587,
+          "e": 8110
+        },
+        {
+          "w": "çoğaltır.",
+          "s": 8110,
+          "e": 8851
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p13.mp3",
+      "durationMs": 9326,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Uzaktaki",
+          "s": 108,
+          "e": 675
+        },
+        {
+          "w": "dede",
+          "s": 675,
+          "e": 980
+        },
+        {
+          "w": "aranır.",
+          "s": 980,
+          "e": 1547
+        },
+        {
+          "w": "Yasemin",
+          "s": 2762,
+          "e": 3445
+        },
+        {
+          "w": "yüksek",
+          "s": 3445,
+          "e": 3910
+        },
+        {
+          "w": "sesle",
+          "s": 3910,
+          "e": 4375
+        },
+        {
+          "w": "kutlar.",
+          "s": 4390,
+          "e": 4899
+        },
+        {
+          "w": "Ses,",
+          "s": 6148,
+          "e": 6613
+        },
+        {
+          "w": "mesafeyi",
+          "s": 6701,
+          "e": 7413
+        },
+        {
+          "w": "kısaltır.",
+          "s": 7413,
+          "e": 8111
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p14.mp3",
+      "durationMs": 9300,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 588
+        },
+        {
+          "w": "yıkanır.",
+          "s": 588,
+          "e": 1140
+        },
+        {
+          "w": "İkramdan",
+          "s": 2355,
+          "e": 2980
+        },
+        {
+          "w": "önce",
+          "s": 2994,
+          "e": 3328
+        },
+        {
+          "w": "temizlik",
+          "s": 3328,
+          "e": 3851
+        },
+        {
+          "w": "unutulmaz.",
+          "s": 3866,
+          "e": 4680
+        },
+        {
+          "w": "Sağlık,",
+          "s": 5916,
+          "e": 6483
+        },
+        {
+          "w": "bayramın",
+          "s": 6555,
+          "e": 7136
+        },
+        {
+          "w": "koruyucusudur.",
+          "s": 7137,
+          "e": 8053
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p15.mp3",
+      "durationMs": 10109,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Gece",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "lambası",
+          "s": 472,
+          "e": 1097
+        },
+        {
+          "w": "yanar.",
+          "s": 1096,
+          "e": 1576
+        },
+        {
+          "w": "Yasemin",
+          "s": 2863,
+          "e": 3590
+        },
+        {
+          "w": "\"iyi",
+          "s": 3663,
+          "e": 3896
+        },
+        {
+          "w": "bayramlar\"",
+          "s": 3895,
+          "e": 4665
+        },
+        {
+          "w": "fısıldar.",
+          "s": 4680,
+          "e": 5392
+        },
+        {
+          "w": "Söz,",
+          "s": 6628,
+          "e": 7108
+        },
+        {
+          "w": "yorgan",
+          "s": 7238,
+          "e": 7761
+        },
+        {
+          "w": "kadar",
+          "s": 7762,
+          "e": 8154
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 8154,
+          "e": 8866
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p16.mp3",
+      "durationMs": 8385,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Yarınlık",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "çorap",
+          "s": 690,
+          "e": 1053
+        },
+        {
+          "w": "seçilir.",
+          "s": 1067,
+          "e": 1692
+        },
+        {
+          "w": "Çorapta",
+          "s": 2878,
+          "e": 3401
+        },
+        {
+          "w": "küçük",
+          "s": 3401,
+          "e": 3823
+        },
+        {
+          "w": "yıldız",
+          "s": 3823,
+          "e": 4245
+        },
+        {
+          "w": "vardır.",
+          "s": 4244,
+          "e": 4796
+        },
+        {
+          "w": "Yasemin",
+          "s": 5959,
+          "e": 6613
+        },
+        {
+          "w": "güler.",
+          "s": 6628,
+          "e": 7122
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p17.mp3",
+      "durationMs": 7993,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Ara",
+          "s": 108,
+          "e": 399
+        },
+        {
+          "w": "öğünde",
+          "s": 428,
+          "e": 980
+        },
+        {
+          "w": "meyve",
+          "s": 980,
+          "e": 1402
+        },
+        {
+          "w": "ikram",
+          "s": 1416,
+          "e": 1881
+        },
+        {
+          "w": "edilir.",
+          "s": 1881,
+          "e": 2390
+        },
+        {
+          "w": "Şeker",
+          "s": 3648,
+          "e": 4142
+        },
+        {
+          "w": "tek",
+          "s": 4142,
+          "e": 4389
+        },
+        {
+          "w": "başına",
+          "s": 4404,
+          "e": 4840
+        },
+        {
+          "w": "değildir;",
+          "s": 4840,
+          "e": 5450
+        },
+        {
+          "w": "denge",
+          "s": 5640,
+          "e": 6091
+        },
+        {
+          "w": "vardır.",
+          "s": 6090,
+          "e": 6686
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p18.mp3",
+      "durationMs": 9378,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Hafif",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "bir",
+          "s": 515,
+          "e": 689
+        },
+        {
+          "w": "bayram",
+          "s": 690,
+          "e": 1184
+        },
+        {
+          "w": "şarkısı",
+          "s": 1184,
+          "e": 1780
+        },
+        {
+          "w": "mırıldanılır.",
+          "s": 1780,
+          "e": 2608
+        },
+        {
+          "w": "Tempo",
+          "s": 3808,
+          "e": 4317
+        },
+        {
+          "w": "yumuşaktır.",
+          "s": 4317,
+          "e": 5160
+        },
+        {
+          "w": "Müzik,",
+          "s": 6366,
+          "e": 6817
+        },
+        {
+          "w": "evi",
+          "s": 6977,
+          "e": 7224
+        },
+        {
+          "w": "neşelendirir.",
+          "s": 7224,
+          "e": 8140
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p19.mp3",
+      "durationMs": 8464,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Yasemin",
+          "s": 108,
+          "e": 704
+        },
+        {
+          "w": "teşekkür",
+          "s": 704,
+          "e": 1271
+        },
+        {
+          "w": "eder:",
+          "s": 1271,
+          "e": 1693
+        },
+        {
+          "w": "aileye,",
+          "s": 1969,
+          "e": 2579
+        },
+        {
+          "w": "misafire,",
+          "s": 2666,
+          "e": 3451
+        },
+        {
+          "w": "ikrama.",
+          "s": 3626,
+          "e": 4207
+        },
+        {
+          "w": "Minnet,",
+          "s": 5451,
+          "e": 5945
+        },
+        {
+          "w": "bayramın",
+          "s": 6076,
+          "e": 6672
+        },
+        {
+          "w": "özüdür.",
+          "s": 6701,
+          "e": 7239
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p20.mp3",
+      "durationMs": 9195,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Gözler",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "kapanır.",
+          "s": 690,
+          "e": 1257
+        },
+        {
+          "w": "Kucaklaşmalar",
+          "s": 2471,
+          "e": 3488
+        },
+        {
+          "w": "rüyaya",
+          "s": 3488,
+          "e": 4040
+        },
+        {
+          "w": "girer.",
+          "s": 4041,
+          "e": 4492
+        },
+        {
+          "w": "Yasemin",
+          "s": 5712,
+          "e": 6381
+        },
+        {
+          "w": "sakin",
+          "s": 6381,
+          "e": 6904
+        },
+        {
+          "w": "uykuya",
+          "s": 6933,
+          "e": 7384
+        },
+        {
+          "w": "dalar.",
+          "s": 7384,
+          "e": 7835
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p21.mp3",
+      "durationMs": 7079,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Pencere",
+          "s": 108,
+          "e": 646
+        },
+        {
+          "w": "aralanır.",
+          "s": 646,
+          "e": 1315
+        },
+        {
+          "w": "Yasemin",
+          "s": 2529,
+          "e": 3139
+        },
+        {
+          "w": "fısıldar:",
+          "s": 3140,
+          "e": 3823
+        },
+        {
+          "w": "\"Sevinç",
+          "s": 4012,
+          "e": 4448
+        },
+        {
+          "w": "paylaşılınca",
+          "s": 4477,
+          "e": 5276
+        },
+        {
+          "w": "çoğalır.\"",
+          "s": 5276,
+          "e": 5843
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p22.mp3",
+      "durationMs": 8594,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Bayram",
+          "s": 108,
+          "e": 617
+        },
+        {
+          "w": "görev",
+          "s": 617,
+          "e": 966
+        },
+        {
+          "w": "listesi",
+          "s": 966,
+          "e": 1475
+        },
+        {
+          "w": "yapılır:",
+          "s": 1474,
+          "e": 1983
+        },
+        {
+          "w": "temizlik,",
+          "s": 2187,
+          "e": 2856
+        },
+        {
+          "w": "ikram,",
+          "s": 3030,
+          "e": 3510
+        },
+        {
+          "w": "kutlama.",
+          "s": 3626,
+          "e": 4193
+        },
+        {
+          "w": "Yasemin",
+          "s": 5436,
+          "e": 6119
+        },
+        {
+          "w": "yıldız",
+          "s": 6134,
+          "e": 6599
+        },
+        {
+          "w": "yapıştırır.",
+          "s": 6599,
+          "e": 7340
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p23.mp3",
+      "durationMs": 9326,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Arkadaşına",
+          "s": 108,
+          "e": 835
+        },
+        {
+          "w": "bayram",
+          "s": 835,
+          "e": 1300
+        },
+        {
+          "w": "kartı",
+          "s": 1300,
+          "e": 1751
+        },
+        {
+          "w": "verir.",
+          "s": 1751,
+          "e": 2202
+        },
+        {
+          "w": "Okulda",
+          "s": 3387,
+          "e": 3852
+        },
+        {
+          "w": "da",
+          "s": 3852,
+          "e": 4041
+        },
+        {
+          "w": "sevinç",
+          "s": 4041,
+          "e": 4463
+        },
+        {
+          "w": "paylaşılır.",
+          "s": 4491,
+          "e": 5290
+        },
+        {
+          "w": "Bu",
+          "s": 6512,
+          "e": 6672
+        },
+        {
+          "w": "küçük",
+          "s": 6672,
+          "e": 7064
+        },
+        {
+          "w": "adım",
+          "s": 7064,
+          "e": 7369
+        },
+        {
+          "w": "önemlidir.",
+          "s": 7369,
+          "e": 8110
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p24.mp3",
+      "durationMs": 9456,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Misafire",
+          "s": 108,
+          "e": 820
+        },
+        {
+          "w": "önce",
+          "s": 835,
+          "e": 1271
+        },
+        {
+          "w": "su,",
+          "s": 1271,
+          "e": 1591
+        },
+        {
+          "w": "sonra",
+          "s": 1692,
+          "e": 2143
+        },
+        {
+          "w": "tatlı.",
+          "s": 2158,
+          "e": 2710
+        },
+        {
+          "w": "Yasemin",
+          "s": 3968,
+          "e": 4637
+        },
+        {
+          "w": "sırayı",
+          "s": 4637,
+          "e": 5073
+        },
+        {
+          "w": "bilir.",
+          "s": 5073,
+          "e": 5495
+        },
+        {
+          "w": "Nezaket,",
+          "s": 6701,
+          "e": 7399
+        },
+        {
+          "w": "sıradadır.",
+          "s": 7485,
+          "e": 8241
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p25.mp3",
+      "durationMs": 9953,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Bayram",
+          "s": 108,
+          "e": 617
+        },
+        {
+          "w": "kalpte",
+          "s": 617,
+          "e": 1097
+        },
+        {
+          "w": "yerini",
+          "s": 1096,
+          "e": 1474
+        },
+        {
+          "w": "bulur.",
+          "s": 1474,
+          "e": 1881
+        },
+        {
+          "w": "Kutlama,",
+          "s": 3125,
+          "e": 3692
+        },
+        {
+          "w": "ikram",
+          "s": 3794,
+          "e": 4274
+        },
+        {
+          "w": "ve",
+          "s": 4273,
+          "e": 4462
+        },
+        {
+          "w": "saygı",
+          "s": 4462,
+          "e": 4869
+        },
+        {
+          "w": "birleşir.",
+          "s": 4869,
+          "e": 5494
+        },
+        {
+          "w": "İyi",
+          "s": 6686,
+          "e": 6977
+        },
+        {
+          "w": "geceler,",
+          "s": 6977,
+          "e": 7587
+        },
+        {
+          "w": "küçük",
+          "s": 7689,
+          "e": 8081
+        },
+        {
+          "w": "kutlayan.",
+          "s": 8096,
+          "e": 8721
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p26.mp3",
+      "durationMs": 9535,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 762
+        },
+        {
+          "w": "\"aferin\"",
+          "s": 835,
+          "e": 1416
+        },
+        {
+          "w": "der.",
+          "s": 1445,
+          "e": 1837
+        },
+        {
+          "w": "Yasemin",
+          "s": 3038,
+          "e": 3678
+        },
+        {
+          "w": "şımarmadan",
+          "s": 3677,
+          "e": 4476
+        },
+        {
+          "w": "teşekkür",
+          "s": 4477,
+          "e": 5058
+        },
+        {
+          "w": "eder.",
+          "s": 5058,
+          "e": 5480
+        },
+        {
+          "w": "Bu",
+          "s": 6730,
+          "e": 6890
+        },
+        {
+          "w": "küçük",
+          "s": 6890,
+          "e": 7282
+        },
+        {
+          "w": "adım",
+          "s": 7282,
+          "e": 7587
+        },
+        {
+          "w": "önemlidir.",
+          "s": 7587,
+          "e": 8328
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p27.mp3",
+      "durationMs": 9273,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Kirli",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "peçeteler",
+          "s": 442,
+          "e": 1125
+        },
+        {
+          "w": "ayrılır.",
+          "s": 1126,
+          "e": 1693
+        },
+        {
+          "w": "Düzen,",
+          "s": 2907,
+          "e": 3372
+        },
+        {
+          "w": "ertesi",
+          "s": 3459,
+          "e": 3997
+        },
+        {
+          "w": "günü",
+          "s": 3997,
+          "e": 4230
+        },
+        {
+          "w": "kolaylaştırır.",
+          "s": 4230,
+          "e": 5276
+        },
+        {
+          "w": "Bu",
+          "s": 6468,
+          "e": 6628
+        },
+        {
+          "w": "küçük",
+          "s": 6628,
+          "e": 7020
+        },
+        {
+          "w": "adım",
+          "s": 7020,
+          "e": 7325
+        },
+        {
+          "w": "önemlidir.",
+          "s": 7326,
+          "e": 8067
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p28.mp3",
+      "durationMs": 9038,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Aile",
+          "s": 108,
+          "e": 515
+        },
+        {
+          "w": "bayram",
+          "s": 515,
+          "e": 1024
+        },
+        {
+          "w": "fotoğrafı",
+          "s": 1024,
+          "e": 1576
+        },
+        {
+          "w": "çekilir.",
+          "s": 1576,
+          "e": 2186
+        },
+        {
+          "w": "Herkes",
+          "s": 3372,
+          "e": 3968
+        },
+        {
+          "w": "gülümser.",
+          "s": 3968,
+          "e": 4695
+        },
+        {
+          "w": "Hatıra,",
+          "s": 5945,
+          "e": 6526
+        },
+        {
+          "w": "sevinci",
+          "s": 6584,
+          "e": 7122
+        },
+        {
+          "w": "saklar.",
+          "s": 7122,
+          "e": 7718
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p29.mp3",
+      "durationMs": 9796,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Küçük",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "kardeşe",
+          "s": 472,
+          "e": 1053
+        },
+        {
+          "w": "oyuncak",
+          "s": 1053,
+          "e": 1605
+        },
+        {
+          "w": "uzatılır.",
+          "s": 1620,
+          "e": 2332
+        },
+        {
+          "w": "Yasemin",
+          "s": 3546,
+          "e": 4200
+        },
+        {
+          "w": "sırayı",
+          "s": 4201,
+          "e": 4623
+        },
+        {
+          "w": "paylaşır.",
+          "s": 4637,
+          "e": 5335
+        },
+        {
+          "w": "Kardeşlik,",
+          "s": 6555,
+          "e": 7369
+        },
+        {
+          "w": "bayramı",
+          "s": 7485,
+          "e": 8037
+        },
+        {
+          "w": "büyütür.",
+          "s": 8038,
+          "e": 8576
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_ilkokul1_bayram_sevinci/tr/audio/p30.mp3",
+      "durationMs": 9744,
+      "matchRatio": 1.0,
+      "words": [
+        {
+          "w": "Ay",
+          "s": 108,
+          "e": 312
+        },
+        {
+          "w": "camdan",
+          "s": 326,
+          "e": 849
+        },
+        {
+          "w": "bakar;",
+          "s": 849,
+          "e": 1343
+        },
+        {
+          "w": "ev",
+          "s": 1620,
+          "e": 1809
+        },
+        {
+          "w": "sakinleşir.",
+          "s": 1823,
+          "e": 2695
+        },
+        {
+          "w": "İyi",
+          "s": 3924,
+          "e": 4229
+        },
+        {
+          "w": "geceler,",
+          "s": 4230,
+          "e": 4899
+        },
+        {
+          "w": "Yasemin.",
+          "s": 5073,
+          "e": 5872
+        },
+        {
+          "w": "Bayram",
+          "s": 7020,
+          "e": 7529
+        },
+        {
+          "w": "kalpte",
+          "s": 7544,
+          "e": 8009
+        },
+        {
+          "w": "kalır.",
+          "s": 8009,
+          "e": 8460
+        }
+      ]
+    }
+  ]
+}

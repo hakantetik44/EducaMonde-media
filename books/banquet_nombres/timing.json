@@ -1453,187 +1453,172 @@
     {
       "page": 10,
       "audio": "banquet_nombres/audio/p10.mp3",
-      "durationMs": 17267,
-      "matchRatio": 0.774,
-      "precision": 0.8,
-      "missing": [
-        "10",
-        "fourmis",
-        "ferment",
-        "10",
-        "nous",
-        "sommes",
-        "tous"
-      ],
-      "extra": [
-        "steny",
-        "formise",
-        "fermante",
-        "n",
-        "ca",
-        "pousse"
-      ],
-      "transcript": "Dix, Steny, formise courageuse, fermante la marche. Elle apporte dix, n, petits grains de blé. Maintenant, ça pousse ensemble. Un, deux, trois, quatre, cinq, six, sept, huit, neuf et dix.",
+      "durationMs": 13192,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "10. Fourmi, courageuse, ferment, la marche. Elles apportent 10 petits grains de blé. En maintenant, nous sommes tous ensemble. 1, 2, 3, 4, 5, 6, 7, 8, 9 et 10.",
       "words": [
         {
           "w": "Dix",
           "s": 0,
-          "e": 400
+          "e": 360
         },
         {
           "w": "(10)",
-          "s": 400,
-          "e": 1020
+          "s": 360,
+          "e": 360
         },
         {
           "w": "Fourmis",
-          "s": 1020,
-          "e": 1640
+          "s": 360,
+          "e": 1420
         },
         {
           "w": "courageuses",
-          "s": 1640,
-          "e": 2380
+          "s": 1420,
+          "e": 2280
         },
         {
           "w": "ferment",
-          "s": 2380,
-          "e": 2980
+          "s": 2280,
+          "e": 2940
         },
         {
           "w": "la",
-          "s": 2980,
-          "e": 3180
+          "s": 2940,
+          "e": 3080
         },
         {
           "w": "marche.",
-          "s": 3180,
-          "e": 3580
+          "s": 3080,
+          "e": 3740
         },
         {
           "w": "Elles",
-          "s": 4240,
-          "e": 4440
+          "s": 3760,
+          "e": 3920
         },
         {
           "w": "apportent",
-          "s": 4440,
-          "e": 5160
+          "s": 3920,
+          "e": 4380
         },
         {
           "w": "dix",
-          "s": 5160,
-          "e": 5620
+          "s": 4380,
+          "e": 4700
         },
         {
           "w": "(10)",
-          "s": 5620,
-          "e": 6260
+          "s": 4700,
+          "e": 4700
         },
         {
           "w": "petits",
-          "s": 6260,
-          "e": 6600
+          "s": 4700,
+          "e": 5080
         },
         {
           "w": "grains",
-          "s": 6600,
-          "e": 6880
+          "s": 5080,
+          "e": 5220
         },
         {
           "w": "de",
-          "s": 6880,
-          "e": 7060
+          "s": 5220,
+          "e": 5420
         },
         {
           "w": "blé.",
-          "s": 7060,
-          "e": 7280
+          "s": 5420,
+          "e": 5560
         },
         {
           "w": "Maintenant,",
-          "s": 8860,
-          "e": 9420
+          "s": 7040,
+          "e": 7780
         },
         {
           "w": "nous",
-          "s": 9420,
-          "e": 9660
+          "s": 7780,
+          "e": 8040
         },
         {
           "w": "sommes",
-          "s": 9660,
-          "e": 9900
+          "s": 8040,
+          "e": 8220
         },
         {
           "w": "tous",
-          "s": 9900,
-          "e": 10140
+          "s": 8220,
+          "e": 8460
         },
         {
           "w": "ensemble.",
-          "s": 10140,
-          "e": 10620
+          "s": 8460,
+          "e": 9440
         },
         {
           "w": "Un,",
-          "s": 11320,
-          "e": 11480
+          "s": 9560,
+          "e": 10040
         },
         {
           "w": "deux,",
-          "s": 11920,
-          "e": 12080
+          "s": 10040,
+          "e": 10540
         },
         {
           "w": "trois,",
-          "s": 12900,
-          "e": 13180
+          "s": 10540,
+          "e": 10880
         },
         {
           "w": "quatre,",
-          "s": 13700,
-          "e": 14040
+          "s": 10880,
+          "e": 11220
         },
         {
           "w": "cinq,",
-          "s": 14280,
-          "e": 14500
+          "s": 11220,
+          "e": 11540
         },
         {
           "w": "six,",
-          "s": 14760,
-          "e": 14900
+          "s": 11540,
+          "e": 11760
         },
         {
           "w": "sept,",
-          "s": 15200,
-          "e": 15440
+          "s": 11760,
+          "e": 12160
         },
         {
           "w": "huit,",
-          "s": 15700,
-          "e": 15880
+          "s": 12160,
+          "e": 12300
         },
         {
           "w": "neuf",
-          "s": 16120,
-          "e": 16380
+          "s": 12300,
+          "e": 12520
         },
         {
           "w": "et",
-          "s": 16380,
-          "e": 16560
+          "s": 12520,
+          "e": 12660
         },
         {
           "w": "DIX",
-          "s": 16560,
-          "e": 16940
+          "s": 12660,
+          "e": 13192
         },
         {
           "w": "!",
-          "s": 16940,
-          "e": 17267
+          "s": 13192,
+          "e": 13192
         }
       ]
     }
