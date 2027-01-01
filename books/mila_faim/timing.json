@@ -1,0 +1,851 @@
+{
+  "bookId": "ps_mila_faim",
+  "language": "fr",
+  "title": "Mila a faim",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "mila_faim/audio/p01.mp3",
+      "durationMs": 5329,
+      "matchRatio": 0.471,
+      "precision": 0.8,
+      "missing": [
+        "le",
+        "ventre",
+        "mila",
+        "fait",
+        "elle",
+        "a",
+        "faim",
+        "patte",
+        "sur"
+      ],
+      "extra": [
+        "me",
+        "pataudible"
+      ],
+      "transcript": "de me glou glou elle pose la patAUDIBLE son ventreżeli",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 0
+        },
+        {
+          "w": "ventre",
+          "s": 0,
+          "e": 50
+        },
+        {
+          "w": "de",
+          "s": 0,
+          "e": 1120
+        },
+        {
+          "w": "Mila",
+          "s": 1120,
+          "e": 1386
+        },
+        {
+          "w": "fait",
+          "s": 1386,
+          "e": 1653
+        },
+        {
+          "w": "«",
+          "s": 1653,
+          "e": 1920
+        },
+        {
+          "w": "glou-glou",
+          "s": 1920,
+          "e": 2640
+        },
+        {
+          "w": "».",
+          "s": 2640,
+          "e": 2780
+        },
+        {
+          "w": "Elle",
+          "s": 2780,
+          "e": 2920
+        },
+        {
+          "w": "a",
+          "s": 2920,
+          "e": 3060
+        },
+        {
+          "w": "faim.",
+          "s": 3060,
+          "e": 3200
+        },
+        {
+          "w": "Elle",
+          "s": 3200,
+          "e": 3780
+        },
+        {
+          "w": "pose",
+          "s": 3780,
+          "e": 4060
+        },
+        {
+          "w": "la",
+          "s": 4060,
+          "e": 4260
+        },
+        {
+          "w": "patte",
+          "s": 4260,
+          "e": 4460
+        },
+        {
+          "w": "sur",
+          "s": 4460,
+          "e": 4660
+        },
+        {
+          "w": "son",
+          "s": 4660,
+          "e": 4860
+        },
+        {
+          "w": "ventre.",
+          "s": 4860,
+          "e": 5260
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "mila_faim/audio/p02.mp3",
+      "durationMs": 6060,
+      "matchRatio": 0.842,
+      "precision": 1.0,
+      "missing": [
+        "dit",
+        "comme",
+        "elle"
+      ],
+      "extra": [],
+      "transcript": "Maman pose un bol de flocon. Milady, s'il te plaît. La cuillère est toute petite.",
+      "words": [
+        {
+          "w": "Maman",
+          "s": 0,
+          "e": 320
+        },
+        {
+          "w": "pose",
+          "s": 320,
+          "e": 560
+        },
+        {
+          "w": "un",
+          "s": 560,
+          "e": 800
+        },
+        {
+          "w": "bol",
+          "s": 800,
+          "e": 980
+        },
+        {
+          "w": "de",
+          "s": 980,
+          "e": 1120
+        },
+        {
+          "w": "flocons.",
+          "s": 1120,
+          "e": 1540
+        },
+        {
+          "w": "Mila",
+          "s": 1920,
+          "e": 2500
+        },
+        {
+          "w": "dit",
+          "s": 2500,
+          "e": 2593
+        },
+        {
+          "w": ":",
+          "s": 2593,
+          "e": 2686
+        },
+        {
+          "w": "«",
+          "s": 2686,
+          "e": 2780
+        },
+        {
+          "w": "S'il",
+          "s": 2780,
+          "e": 3280
+        },
+        {
+          "w": "te",
+          "s": 3280,
+          "e": 3460
+        },
+        {
+          "w": "plaît.",
+          "s": 3460,
+          "e": 3780
+        },
+        {
+          "w": "»",
+          "s": 3780,
+          "e": 3980
+        },
+        {
+          "w": "La",
+          "s": 3980,
+          "e": 4300
+        },
+        {
+          "w": "cuillère",
+          "s": 4300,
+          "e": 4820
+        },
+        {
+          "w": "est",
+          "s": 4820,
+          "e": 4900
+        },
+        {
+          "w": "toute",
+          "s": 4900,
+          "e": 5060
+        },
+        {
+          "w": "petite,",
+          "s": 5060,
+          "e": 5420
+        },
+        {
+          "w": "comme",
+          "s": 5420,
+          "e": 5740
+        },
+        {
+          "w": "elle.",
+          "s": 5740,
+          "e": 6060
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "mila_faim/audio/p03.mp3",
+      "durationMs": 5799,
+      "matchRatio": 0.944,
+      "precision": 0.944,
+      "missing": [
+        "goute"
+      ],
+      "extra": [
+        "goutte"
+      ],
+      "transcript": "Dans le bol, une fraise rouge. Mila goutte, c'est doux. Elle sourit avec une moustache de lait.",
+      "words": [
+        {
+          "w": "Dans",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "le",
+          "s": 140,
+          "e": 280
+        },
+        {
+          "w": "bol,",
+          "s": 280,
+          "e": 500
+        },
+        {
+          "w": "une",
+          "s": 700,
+          "e": 960
+        },
+        {
+          "w": "fraise",
+          "s": 960,
+          "e": 1300
+        },
+        {
+          "w": "rouge.",
+          "s": 1300,
+          "e": 1640
+        },
+        {
+          "w": "Mila",
+          "s": 2280,
+          "e": 2700
+        },
+        {
+          "w": "goûte.",
+          "s": 2700,
+          "e": 3220
+        },
+        {
+          "w": "C'est",
+          "s": 3220,
+          "e": 3520
+        },
+        {
+          "w": "doux.",
+          "s": 3520,
+          "e": 3740
+        },
+        {
+          "w": "Elle",
+          "s": 3920,
+          "e": 4080
+        },
+        {
+          "w": "sourit",
+          "s": 4080,
+          "e": 4420
+        },
+        {
+          "w": "avec",
+          "s": 4420,
+          "e": 4640
+        },
+        {
+          "w": "une",
+          "s": 4640,
+          "e": 4820
+        },
+        {
+          "w": "moustache",
+          "s": 4820,
+          "e": 5240
+        },
+        {
+          "w": "de",
+          "s": 5240,
+          "e": 5380
+        },
+        {
+          "w": "lait.",
+          "s": 5380,
+          "e": 5540
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "mila_faim/audio/p04.mp3",
+      "durationMs": 6687,
+      "matchRatio": 1.0,
+      "precision": 0.947,
+      "missing": [],
+      "extra": [
+        "m"
+      ],
+      "transcript": "Mila veut encore du fromage. - M Maman coupe un petit morceau. Merci, dit Mila. Le mot merci est chaud ?",
+      "words": [
+        {
+          "w": "Mila",
+          "s": 0,
+          "e": 420
+        },
+        {
+          "w": "veut",
+          "s": 420,
+          "e": 580
+        },
+        {
+          "w": "encore",
+          "s": 580,
+          "e": 880
+        },
+        {
+          "w": "du",
+          "s": 880,
+          "e": 1060
+        },
+        {
+          "w": "fromage.",
+          "s": 1060,
+          "e": 1560
+        },
+        {
+          "w": "Maman",
+          "s": 2300,
+          "e": 2460
+        },
+        {
+          "w": "coupe",
+          "s": 2460,
+          "e": 2680
+        },
+        {
+          "w": "un",
+          "s": 2680,
+          "e": 2800
+        },
+        {
+          "w": "petit",
+          "s": 2800,
+          "e": 2960
+        },
+        {
+          "w": "morceau.",
+          "s": 2960,
+          "e": 3400
+        },
+        {
+          "w": "«",
+          "s": 3400,
+          "e": 3460
+        },
+        {
+          "w": "Merci",
+          "s": 3400,
+          "e": 4200
+        },
+        {
+          "w": "»,",
+          "s": 4200,
+          "e": 4520
+        },
+        {
+          "w": "dit",
+          "s": 4520,
+          "e": 4660
+        },
+        {
+          "w": "Mila.",
+          "s": 4660,
+          "e": 4980
+        },
+        {
+          "w": "Le",
+          "s": 5220,
+          "e": 5600
+        },
+        {
+          "w": "mot",
+          "s": 5600,
+          "e": 5820
+        },
+        {
+          "w": "merci",
+          "s": 5820,
+          "e": 6140
+        },
+        {
+          "w": "est",
+          "s": 6140,
+          "e": 6400
+        },
+        {
+          "w": "chaud.",
+          "s": 6400,
+          "e": 6540
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "mila_faim/audio/p05.mp3",
+      "durationMs": 6374,
+      "matchRatio": 0.826,
+      "precision": 0.95,
+      "missing": [
+        "verre",
+        "bleu",
+        "maman",
+        "essuie"
+      ],
+      "extra": [
+        "puis"
+      ],
+      "transcript": "Après le bol, Mila boit de l'eau dans son Elle n'en renverse qu'une goutte Puis, sans gronde",
+      "words": [
+        {
+          "w": "Après",
+          "s": 0,
+          "e": 240
+        },
+        {
+          "w": "le",
+          "s": 240,
+          "e": 380
+        },
+        {
+          "w": "bol,",
+          "s": 380,
+          "e": 620
+        },
+        {
+          "w": "Mila",
+          "s": 1040,
+          "e": 1240
+        },
+        {
+          "w": "boit",
+          "s": 1240,
+          "e": 1440
+        },
+        {
+          "w": "de",
+          "s": 1440,
+          "e": 1540
+        },
+        {
+          "w": "l'eau",
+          "s": 1540,
+          "e": 1700
+        },
+        {
+          "w": "dans",
+          "s": 1700,
+          "e": 1820
+        },
+        {
+          "w": "son",
+          "s": 1820,
+          "e": 2020
+        },
+        {
+          "w": "verre",
+          "s": 2020,
+          "e": 2080
+        },
+        {
+          "w": "bleu.",
+          "s": 2080,
+          "e": 2140
+        },
+        {
+          "w": "Elle",
+          "s": 2080,
+          "e": 2900
+        },
+        {
+          "w": "n'en",
+          "s": 2900,
+          "e": 3120
+        },
+        {
+          "w": "renverse",
+          "s": 3120,
+          "e": 3420
+        },
+        {
+          "w": "qu'une",
+          "s": 3420,
+          "e": 3720
+        },
+        {
+          "w": "goutte.",
+          "s": 3720,
+          "e": 4100
+        },
+        {
+          "w": "Maman",
+          "s": 4100,
+          "e": 4780
+        },
+        {
+          "w": "essuie,",
+          "s": 4780,
+          "e": 5460
+        },
+        {
+          "w": "sans",
+          "s": 5460,
+          "e": 5760
+        },
+        {
+          "w": "gronder.",
+          "s": 5760,
+          "e": 6060
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "mila_faim/audio/p06.mp3",
+      "durationMs": 9430,
+      "matchRatio": 0.947,
+      "precision": 1.0,
+      "missing": [
+        "croq"
+      ],
+      "extra": [],
+      "transcript": "À l'école, le goûter est une pomme. Mila croque, croque. Elle range le trognon dans la corbeille.",
+      "words": [
+        {
+          "w": "À",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "l'école,",
+          "s": 140,
+          "e": 540
+        },
+        {
+          "w": "le",
+          "s": 1060,
+          "e": 1160
+        },
+        {
+          "w": "goûter",
+          "s": 1160,
+          "e": 1540
+        },
+        {
+          "w": "est",
+          "s": 1540,
+          "e": 1780
+        },
+        {
+          "w": "une",
+          "s": 1780,
+          "e": 1980
+        },
+        {
+          "w": "pomme.",
+          "s": 1980,
+          "e": 2360
+        },
+        {
+          "w": "Mila",
+          "s": 2840,
+          "e": 3120
+        },
+        {
+          "w": "croque.",
+          "s": 3120,
+          "e": 4380
+        },
+        {
+          "w": "Croq,",
+          "s": 4380,
+          "e": 4540
+        },
+        {
+          "w": "croq.",
+          "s": 4540,
+          "e": 5060
+        },
+        {
+          "w": "Elle",
+          "s": 5360,
+          "e": 5740
+        },
+        {
+          "w": "range",
+          "s": 5740,
+          "e": 6040
+        },
+        {
+          "w": "le",
+          "s": 6040,
+          "e": 6220
+        },
+        {
+          "w": "trognon",
+          "s": 6220,
+          "e": 6680
+        },
+        {
+          "w": "dans",
+          "s": 6680,
+          "e": 6840
+        },
+        {
+          "w": "la",
+          "s": 6840,
+          "e": 6980
+        },
+        {
+          "w": "corbeille.",
+          "s": 6980,
+          "e": 7560
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "mila_faim/audio/p07.mp3",
+      "durationMs": 5799,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le ventre ne fait plus glou-glou. Mila se sent calme. Elle fait un câlin à maman.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "ventre",
+          "s": 180,
+          "e": 520
+        },
+        {
+          "w": "ne",
+          "s": 520,
+          "e": 640
+        },
+        {
+          "w": "fait",
+          "s": 640,
+          "e": 800
+        },
+        {
+          "w": "plus",
+          "s": 800,
+          "e": 1000
+        },
+        {
+          "w": "glou-glou.",
+          "s": 1000,
+          "e": 1440
+        },
+        {
+          "w": "Mila",
+          "s": 2340,
+          "e": 2780
+        },
+        {
+          "w": "se",
+          "s": 2780,
+          "e": 3220
+        },
+        {
+          "w": "sent",
+          "s": 3220,
+          "e": 3420
+        },
+        {
+          "w": "calme.",
+          "s": 3420,
+          "e": 3900
+        },
+        {
+          "w": "Elle",
+          "s": 4220,
+          "e": 4540
+        },
+        {
+          "w": "fait",
+          "s": 4540,
+          "e": 4720
+        },
+        {
+          "w": "un",
+          "s": 4720,
+          "e": 4920
+        },
+        {
+          "w": "câlin",
+          "s": 4920,
+          "e": 5200
+        },
+        {
+          "w": "à",
+          "s": 5200,
+          "e": 5340
+        },
+        {
+          "w": "maman.",
+          "s": 5340,
+          "e": 5580
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "mila_faim/audio/p08.mp3",
+      "durationMs": 5329,
+      "matchRatio": 0.917,
+      "precision": 0.917,
+      "missing": [
+        "demander"
+      ],
+      "extra": [
+        "dimander"
+      ],
+      "transcript": "Dimander, goûter, remercier, c'est le repas de Mila, mot magique, merci.",
+      "words": [
+        {
+          "w": "Demander,",
+          "s": 0,
+          "e": 740
+        },
+        {
+          "w": "goûter,",
+          "s": 740,
+          "e": 1140
+        },
+        {
+          "w": "remercier",
+          "s": 1380,
+          "e": 2020
+        },
+        {
+          "w": ":",
+          "s": 2020,
+          "e": 2260
+        },
+        {
+          "w": "c'est",
+          "s": 2260,
+          "e": 2500
+        },
+        {
+          "w": "le",
+          "s": 2500,
+          "e": 2600
+        },
+        {
+          "w": "repas",
+          "s": 2600,
+          "e": 2880
+        },
+        {
+          "w": "de",
+          "s": 2880,
+          "e": 3020
+        },
+        {
+          "w": "Mila.",
+          "s": 3020,
+          "e": 3340
+        },
+        {
+          "w": "Mot",
+          "s": 3760,
+          "e": 3920
+        },
+        {
+          "w": "magique…",
+          "s": 3920,
+          "e": 4340
+        },
+        {
+          "w": "Merci.",
+          "s": 4680,
+          "e": 5000
+        }
+      ]
+    }
+  ]
+}

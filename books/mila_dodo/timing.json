@@ -1,0 +1,765 @@
+{
+  "bookId": "ps_mila_dodo",
+  "language": "fr",
+  "title": "Mila se couche",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "mila_dodo/audio/p01.mp3",
+      "durationMs": 4676,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le ciel devient rose, Mila baille, c'est l'heure de se coucher.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "ciel",
+          "s": 140,
+          "e": 400
+        },
+        {
+          "w": "devient",
+          "s": 400,
+          "e": 760
+        },
+        {
+          "w": "rose.",
+          "s": 760,
+          "e": 1180
+        },
+        {
+          "w": "Mila",
+          "s": 1860,
+          "e": 2240
+        },
+        {
+          "w": "bâille.",
+          "s": 2240,
+          "e": 2560
+        },
+        {
+          "w": "C'est",
+          "s": 2920,
+          "e": 3540
+        },
+        {
+          "w": "l'heure",
+          "s": 3540,
+          "e": 3720
+        },
+        {
+          "w": "de",
+          "s": 3720,
+          "e": 3860
+        },
+        {
+          "w": "se",
+          "s": 3860,
+          "e": 4080
+        },
+        {
+          "w": "coucher.",
+          "s": 4080,
+          "e": 4440
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "mila_dodo/audio/p02.mp3",
+      "durationMs": 4989,
+      "matchRatio": 0.875,
+      "precision": 0.933,
+      "missing": [
+        "elle",
+        "range"
+      ],
+      "extra": [
+        "de"
+      ],
+      "transcript": "de son doudou dans le lit, pas par terre. « Toi, tu m'attends », dit-elle.",
+      "words": [
+        {
+          "w": "Elle",
+          "s": 0,
+          "e": 320
+        },
+        {
+          "w": "range",
+          "s": 320,
+          "e": 640
+        },
+        {
+          "w": "son",
+          "s": 640,
+          "e": 740
+        },
+        {
+          "w": "doudou",
+          "s": 740,
+          "e": 1200
+        },
+        {
+          "w": "dans",
+          "s": 1200,
+          "e": 1340
+        },
+        {
+          "w": "le",
+          "s": 1340,
+          "e": 1480
+        },
+        {
+          "w": "lit,",
+          "s": 1480,
+          "e": 1780
+        },
+        {
+          "w": "pas",
+          "s": 1820,
+          "e": 2080
+        },
+        {
+          "w": "par",
+          "s": 2080,
+          "e": 2240
+        },
+        {
+          "w": "terre.",
+          "s": 2240,
+          "e": 2520
+        },
+        {
+          "w": "«",
+          "s": 2520,
+          "e": 3300
+        },
+        {
+          "w": "Toi,",
+          "s": 3300,
+          "e": 3600
+        },
+        {
+          "w": "tu",
+          "s": 3600,
+          "e": 3680
+        },
+        {
+          "w": "m'attends",
+          "s": 3680,
+          "e": 4140
+        },
+        {
+          "w": "»,",
+          "s": 4140,
+          "e": 4200
+        },
+        {
+          "w": "dit-elle.",
+          "s": 4200,
+          "e": 4700
+        }
+      ],
+      "timingSource": "large-v3-retake"
+    },
+    {
+      "page": 3,
+      "audio": "mila_dodo/audio/p03.mp3",
+      "durationMs": 5146,
+      "matchRatio": 0.2,
+      "precision": 0.6,
+      "missing": [
+        "maman",
+        "mila",
+        "laver",
+        "ses",
+        "pattes",
+        "eau",
+        "est",
+        "tiede",
+        "mila",
+        "compte",
+        "un",
+        "deux"
+      ],
+      "extra": [
+        "voiceover",
+        "thumbna"
+      ],
+      "transcript": "Voiceover thumbna실히 d'ustomerlategoTyler Ecuaphragacceptable",
+      "words": [
+        {
+          "w": "Maman",
+          "s": 0,
+          "e": 2400
+        },
+        {
+          "w": "aide",
+          "s": 2400,
+          "e": 2540
+        },
+        {
+          "w": "Mila",
+          "s": 2540,
+          "e": 2600
+        },
+        {
+          "w": "à",
+          "s": 2540,
+          "e": 4420
+        },
+        {
+          "w": "laver",
+          "s": 4420,
+          "e": 4480
+        },
+        {
+          "w": "ses",
+          "s": 4480,
+          "e": 4540
+        },
+        {
+          "w": "pattes.",
+          "s": 4540,
+          "e": 4600
+        },
+        {
+          "w": "L'eau",
+          "s": 4540,
+          "e": 5100
+        },
+        {
+          "w": "est",
+          "s": 5100,
+          "e": 5180
+        },
+        {
+          "w": "tiède.",
+          "s": 5180,
+          "e": 5260
+        },
+        {
+          "w": "Mila",
+          "s": 5260,
+          "e": 5340
+        },
+        {
+          "w": "compte",
+          "s": 5340,
+          "e": 5420
+        },
+        {
+          "w": ":",
+          "s": 5420,
+          "e": 5500
+        },
+        {
+          "w": "un,",
+          "s": 5500,
+          "e": 5580
+        },
+        {
+          "w": "deux.",
+          "s": 5580,
+          "e": 5660
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "mila_dodo/audio/p04.mp3",
+      "durationMs": 5642,
+      "matchRatio": 0.111,
+      "precision": 1.0,
+      "missing": [
+        "mila",
+        "enleve",
+        "sa",
+        "robe",
+        "bleue",
+        "elle",
+        "met",
+        "son",
+        "pyjama",
+        "creme",
+        "nud",
+        "rose",
+        "reste",
+        "l",
+        "oreille",
+        "gauche"
+      ],
+      "extra": [],
+      "transcript": "CameralebEpOrange surprSud",
+      "words": [
+        {
+          "w": "Mila",
+          "s": 0,
+          "e": 418
+        },
+        {
+          "w": "enlève",
+          "s": 418,
+          "e": 836
+        },
+        {
+          "w": "sa",
+          "s": 836,
+          "e": 1254
+        },
+        {
+          "w": "robe",
+          "s": 1254,
+          "e": 1672
+        },
+        {
+          "w": "bleue.",
+          "s": 1672,
+          "e": 2090
+        },
+        {
+          "w": "Elle",
+          "s": 2090,
+          "e": 2508
+        },
+        {
+          "w": "met",
+          "s": 2508,
+          "e": 2926
+        },
+        {
+          "w": "son",
+          "s": 2926,
+          "e": 3344
+        },
+        {
+          "w": "pyjama",
+          "s": 3344,
+          "e": 3762
+        },
+        {
+          "w": "crème.",
+          "s": 3762,
+          "e": 4180
+        },
+        {
+          "w": "Le",
+          "s": 4180,
+          "e": 5580
+        },
+        {
+          "w": "nœud",
+          "s": 5580,
+          "e": 5640
+        },
+        {
+          "w": "rose",
+          "s": 5640,
+          "e": 5700
+        },
+        {
+          "w": "reste",
+          "s": 5700,
+          "e": 5760
+        },
+        {
+          "w": "sur",
+          "s": 5700,
+          "e": 5750
+        },
+        {
+          "w": "l'oreille",
+          "s": 5700,
+          "e": 5720
+        },
+        {
+          "w": "gauche.",
+          "s": 5720,
+          "e": 5800
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "mila_dodo/audio/p05.mp3",
+      "durationMs": 4206,
+      "matchRatio": 0.417,
+      "precision": 0.417,
+      "missing": [
+        "maman",
+        "lit",
+        "trois",
+        "pas",
+        "plus",
+        "mila",
+        "ecoute"
+      ],
+      "extra": [
+        "frez",
+        "purdus",
+        "milaicoute",
+        "yeux",
+        "deviennent",
+        "lourds",
+        "bicyclette"
+      ],
+      "transcript": "Fréz Purdus, milaïcoute, ses yeux deviennent lourds. bicyclette, ses yeux deviennent lourds.",
+      "words": [
+        {
+          "w": "Maman",
+          "s": 0,
+          "e": 1086
+        },
+        {
+          "w": "lit",
+          "s": 1086,
+          "e": 2173
+        },
+        {
+          "w": "trois",
+          "s": 2173,
+          "e": 3260
+        },
+        {
+          "w": "phrases,",
+          "s": 3260,
+          "e": 3360
+        },
+        {
+          "w": "pas",
+          "s": 3360,
+          "e": 3530
+        },
+        {
+          "w": "plus.",
+          "s": 3530,
+          "e": 3700
+        },
+        {
+          "w": "Mila",
+          "s": 3700,
+          "e": 3870
+        },
+        {
+          "w": "écoute.",
+          "s": 3870,
+          "e": 4040
+        },
+        {
+          "w": "Ses",
+          "s": 4040,
+          "e": 4100
+        },
+        {
+          "w": "yeux",
+          "s": 4040,
+          "e": 4100
+        },
+        {
+          "w": "deviennent",
+          "s": 4040,
+          "e": 4100
+        },
+        {
+          "w": "lourds.",
+          "s": 4040,
+          "e": 4140
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "mila_dodo/audio/p06.mp3",
+      "durationMs": 6060,
+      "matchRatio": 0.45,
+      "precision": 0.692,
+      "missing": [
+        "lampe",
+        "reste",
+        "allumee",
+        "basse",
+        "mila",
+        "n",
+        "pas",
+        "se",
+        "sent",
+        "en",
+        "securite"
+      ],
+      "extra": [
+        "et",
+        "mais",
+        "basbuz",
+        "applauds"
+      ],
+      "transcript": "et la petite mais, toute basbuz,niest dans le noir complet. Elle applauds.",
+      "words": [
+        {
+          "w": "La",
+          "s": 160,
+          "e": 220
+        },
+        {
+          "w": "petite",
+          "s": 180,
+          "e": 440
+        },
+        {
+          "w": "lampe",
+          "s": 440,
+          "e": 893
+        },
+        {
+          "w": "reste",
+          "s": 893,
+          "e": 1346
+        },
+        {
+          "w": "allumée,",
+          "s": 1346,
+          "e": 1800
+        },
+        {
+          "w": "toute",
+          "s": 1800,
+          "e": 1900
+        },
+        {
+          "w": "basse.",
+          "s": 1900,
+          "e": 2180
+        },
+        {
+          "w": "Mila",
+          "s": 2180,
+          "e": 2460
+        },
+        {
+          "w": "n'est",
+          "s": 2460,
+          "e": 2840
+        },
+        {
+          "w": "pas",
+          "s": 2840,
+          "e": 2900
+        },
+        {
+          "w": "dans",
+          "s": 2840,
+          "e": 2900
+        },
+        {
+          "w": "le",
+          "s": 2840,
+          "e": 3420
+        },
+        {
+          "w": "noir",
+          "s": 3420,
+          "e": 3640
+        },
+        {
+          "w": "complet.",
+          "s": 3640,
+          "e": 4080
+        },
+        {
+          "w": "Elle",
+          "s": 4400,
+          "e": 4720
+        },
+        {
+          "w": "se",
+          "s": 4720,
+          "e": 5055
+        },
+        {
+          "w": "sent",
+          "s": 5055,
+          "e": 5390
+        },
+        {
+          "w": "en",
+          "s": 5390,
+          "e": 5725
+        },
+        {
+          "w": "sécurité.",
+          "s": 5725,
+          "e": 6060
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "mila_dodo/audio/p07.mp3",
+      "durationMs": 3866,
+      "matchRatio": 0.833,
+      "precision": 1.0,
+      "missing": [
+        "un",
+        "calin"
+      ],
+      "extra": [],
+      "transcript": "Bonne nuit Mila, bonne nuit Maman, la couverture est chaude.",
+      "words": [
+        {
+          "w": "Un",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "câlin.",
+          "s": 180,
+          "e": 360
+        },
+        {
+          "w": "«",
+          "s": 360,
+          "e": 540
+        },
+        {
+          "w": "Bonne",
+          "s": 540,
+          "e": 980
+        },
+        {
+          "w": "nuit,",
+          "s": 980,
+          "e": 1080
+        },
+        {
+          "w": "Mila.",
+          "s": 1080,
+          "e": 1380
+        },
+        {
+          "w": "»",
+          "s": 1380,
+          "e": 1560
+        },
+        {
+          "w": "«",
+          "s": 1560,
+          "e": 1740
+        },
+        {
+          "w": "Bonne",
+          "s": 1740,
+          "e": 1940
+        },
+        {
+          "w": "nuit,",
+          "s": 1940,
+          "e": 2060
+        },
+        {
+          "w": "maman.",
+          "s": 2060,
+          "e": 2360
+        },
+        {
+          "w": "»",
+          "s": 2360,
+          "e": 2680
+        },
+        {
+          "w": "La",
+          "s": 2680,
+          "e": 2780
+        },
+        {
+          "w": "couverture",
+          "s": 2780,
+          "e": 3260
+        },
+        {
+          "w": "est",
+          "s": 3260,
+          "e": 3400
+        },
+        {
+          "w": "chaude.",
+          "s": 3400,
+          "e": 3620
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "mila_dodo/audio/p08.mp3",
+      "durationMs": 4833,
+      "matchRatio": 0.9,
+      "precision": 0.9,
+      "missing": [
+        "mot"
+      ],
+      "extra": [
+        "mode"
+      ],
+      "transcript": "Mila Dort, demain, un nouveau bonjour, mode magique, bonne nuit.",
+      "words": [
+        {
+          "w": "Mila",
+          "s": 0,
+          "e": 300
+        },
+        {
+          "w": "dort.",
+          "s": 300,
+          "e": 520
+        },
+        {
+          "w": "Demain,",
+          "s": 800,
+          "e": 1240
+        },
+        {
+          "w": "un",
+          "s": 1460,
+          "e": 1720
+        },
+        {
+          "w": "nouveau",
+          "s": 1720,
+          "e": 2040
+        },
+        {
+          "w": "bonjour.",
+          "s": 2040,
+          "e": 2660
+        },
+        {
+          "w": "Mot",
+          "s": 2660,
+          "e": 3180
+        },
+        {
+          "w": "magique…",
+          "s": 3180,
+          "e": 3820
+        },
+        {
+          "w": "Bonne",
+          "s": 3840,
+          "e": 4260
+        },
+        {
+          "w": "nuit.",
+          "s": 4260,
+          "e": 4500
+        }
+      ],
+      "timingSource": "large-v3-retake"
+    }
+  ]
+}

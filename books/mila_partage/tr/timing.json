@@ -1,0 +1,501 @@
+{
+  "bookId": "ps_mila_partage",
+  "language": "tr",
+  "title": "Mila Paylaşıyor",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "mila_partage/tr/audio/p01.mp3",
+      "durationMs": 8699,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mila'nın",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "iki",
+          "s": 704,
+          "e": 994
+        },
+        {
+          "w": "yuvarlak",
+          "s": 1009,
+          "e": 1575
+        },
+        {
+          "w": "bisküvisi",
+          "s": 1590,
+          "e": 2244
+        },
+        {
+          "w": "var.",
+          "s": 2244,
+          "e": 2549
+        },
+        {
+          "w": "Tereyağı",
+          "s": 3822,
+          "e": 4403
+        },
+        {
+          "w": "kokar.",
+          "s": 4418,
+          "e": 4926
+        },
+        {
+          "w": "İkisine",
+          "s": 6162,
+          "e": 6728
+        },
+        {
+          "w": "de",
+          "s": 6729,
+          "e": 6874
+        },
+        {
+          "w": "bakar.",
+          "s": 6875,
+          "e": 7369
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "mila_partage/tr/audio/p02.mp3",
+      "durationMs": 10318,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Hepsini",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "tek",
+          "s": 616,
+          "e": 877
+        },
+        {
+          "w": "başına",
+          "s": 893,
+          "e": 1329
+        },
+        {
+          "w": "yemek",
+          "s": 1329,
+          "e": 1663
+        },
+        {
+          "w": "istiyor.",
+          "s": 1663,
+          "e": 2288
+        },
+        {
+          "w": "Sonra",
+          "s": 3531,
+          "e": 3981
+        },
+        {
+          "w": "annesinin",
+          "s": 3997,
+          "e": 4694
+        },
+        {
+          "w": "mutfağı",
+          "s": 4694,
+          "e": 5202
+        },
+        {
+          "w": "topladığını",
+          "s": 5203,
+          "e": 5900
+        },
+        {
+          "w": "görür.",
+          "s": 5901,
+          "e": 6307
+        },
+        {
+          "w": "Annenin",
+          "s": 7500,
+          "e": 7979
+        },
+        {
+          "w": "bisküvisi",
+          "s": 7979,
+          "e": 8705
+        },
+        {
+          "w": "yok.",
+          "s": 8706,
+          "e": 9025
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "mila_partage/tr/audio/p03.mp3",
+      "durationMs": 9509,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mila",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "bir",
+          "s": 471,
+          "e": 703
+        },
+        {
+          "w": "bisküvi",
+          "s": 704,
+          "e": 1227
+        },
+        {
+          "w": "uzatır.",
+          "s": 1227,
+          "e": 1837
+        },
+        {
+          "w": "\"Senin",
+          "s": 3037,
+          "e": 3487
+        },
+        {
+          "w": "için.\"",
+          "s": 3488,
+          "e": 3894
+        },
+        {
+          "w": "Anne",
+          "s": 5072,
+          "e": 5406
+        },
+        {
+          "w": "durur.",
+          "s": 5406,
+          "e": 5812
+        },
+        {
+          "w": "Gözleri",
+          "s": 7034,
+          "e": 7586
+        },
+        {
+          "w": "parlar.",
+          "s": 7601,
+          "e": 8211
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "mila_partage/tr/audio/p04.mp3",
+      "durationMs": 8594,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Birlikte",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "kır",
+          "s": 718,
+          "e": 994
+        },
+        {
+          "w": "kır",
+          "s": 1009,
+          "e": 1241
+        },
+        {
+          "w": "yerler.",
+          "s": 1241,
+          "e": 1836
+        },
+        {
+          "w": "Bisküvinin",
+          "s": 3066,
+          "e": 3792
+        },
+        {
+          "w": "tadı",
+          "s": 3793,
+          "e": 4141
+        },
+        {
+          "w": "aynı.",
+          "s": 4142,
+          "e": 4636
+        },
+        {
+          "w": "Gülümseme",
+          "s": 5915,
+          "e": 6612
+        },
+        {
+          "w": "daha",
+          "s": 6613,
+          "e": 6947
+        },
+        {
+          "w": "büyük.",
+          "s": 6947,
+          "e": 7324
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "mila_partage/tr/audio/p05.mp3",
+      "durationMs": 8803,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Şekerleme",
+          "s": 108,
+          "e": 791
+        },
+        {
+          "w": "vaktinde",
+          "s": 791,
+          "e": 1401
+        },
+        {
+          "w": "Mila",
+          "s": 1401,
+          "e": 1720
+        },
+        {
+          "w": "peluşunu",
+          "s": 1736,
+          "e": 2288
+        },
+        {
+          "w": "minderin",
+          "s": 2288,
+          "e": 2753
+        },
+        {
+          "w": "ortasına",
+          "s": 2768,
+          "e": 3320
+        },
+        {
+          "w": "koyar.",
+          "s": 3320,
+          "e": 3799
+        },
+        {
+          "w": "\"Minderi",
+          "s": 5145,
+          "e": 5610
+        },
+        {
+          "w": "paylaşıyoruz,\"",
+          "s": 5625,
+          "e": 6598
+        },
+        {
+          "w": "der",
+          "s": 6700,
+          "e": 7019
+        },
+        {
+          "w": "peluşa.",
+          "s": 7020,
+          "e": 7528
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "mila_partage/tr/audio/p06.mp3",
+      "durationMs": 10083,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mila'nın",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "kalemleri",
+          "s": 587,
+          "e": 1212
+        },
+        {
+          "w": "var.",
+          "s": 1212,
+          "e": 1517
+        },
+        {
+          "w": "Anneye",
+          "s": 2790,
+          "e": 3240
+        },
+        {
+          "w": "güneş",
+          "s": 3241,
+          "e": 3618
+        },
+        {
+          "w": "çizmek",
+          "s": 3619,
+          "e": 4055
+        },
+        {
+          "w": "için",
+          "s": 4055,
+          "e": 4389
+        },
+        {
+          "w": "sarı",
+          "s": 4389,
+          "e": 4679
+        },
+        {
+          "w": "bir",
+          "s": 4680,
+          "e": 4810
+        },
+        {
+          "w": "tane",
+          "s": 4825,
+          "e": 5217
+        },
+        {
+          "w": "verir.",
+          "s": 5218,
+          "e": 5639
+        },
+        {
+          "w": "Gökyüzü",
+          "s": 6860,
+          "e": 7470
+        },
+        {
+          "w": "için",
+          "s": 7470,
+          "e": 7818
+        },
+        {
+          "w": "maviyi",
+          "s": 7819,
+          "e": 8327
+        },
+        {
+          "w": "tutar.",
+          "s": 8328,
+          "e": 8807
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "mila_partage/tr/audio/p07.mp3",
+      "durationMs": 6844,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Akşam",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "Mila",
+          "s": 587,
+          "e": 906
+        },
+        {
+          "w": "der:",
+          "s": 922,
+          "e": 1241
+        },
+        {
+          "w": "\"Paylaşmak",
+          "s": 1445,
+          "e": 2128
+        },
+        {
+          "w": "içimi",
+          "s": 2143,
+          "e": 2477
+        },
+        {
+          "w": "ısıtıyor.\"",
+          "s": 2477,
+          "e": 3131
+        },
+        {
+          "w": "Kalbini",
+          "s": 4375,
+          "e": 4898
+        },
+        {
+          "w": "gösterir.",
+          "s": 4898,
+          "e": 5624
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "mila_partage/tr/audio/p08.mp3",
+      "durationMs": 7811,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İki",
+          "s": 108,
+          "e": 355
+        },
+        {
+          "w": "bisküvi,",
+          "s": 369,
+          "e": 994
+        },
+        {
+          "w": "iki",
+          "s": 1125,
+          "e": 1372
+        },
+        {
+          "w": "gülümseme.",
+          "s": 1372,
+          "e": 2084
+        },
+        {
+          "w": "Sihirli",
+          "s": 3343,
+          "e": 3909
+        },
+        {
+          "w": "kelime…",
+          "s": 3909,
+          "e": 4461
+        },
+        {
+          "w": "Paylaşmak.",
+          "s": 5741,
+          "e": 6496
+        }
+      ]
+    }
+  ]
+}

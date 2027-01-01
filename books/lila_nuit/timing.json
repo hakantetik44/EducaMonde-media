@@ -1,0 +1,3757 @@
+{
+  "bookId": "ps_lila_nuit",
+  "language": "fr",
+  "title": "Lila et la nuit douce",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "lila_nuit/audio/p01.mp3",
+      "durationMs": 14106,
+      "matchRatio": 0.947,
+      "precision": 0.947,
+      "missing": [
+        "ce",
+        "sent"
+      ],
+      "extra": [
+        "de",
+        "saine"
+      ],
+      "transcript": "De soir, Lila rentre tôt dans sa maison de mousse. Maman Luciole prépare le coucher avec une feuille bien molle. Déhors, le ciel devient violet puis bleu foncé. Lila saine son ventre se serré un tout petit peu.",
+      "words": [
+        {
+          "w": "Ce",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "soir,",
+          "s": 120,
+          "e": 380
+        },
+        {
+          "w": "Lila",
+          "s": 1000,
+          "e": 1160
+        },
+        {
+          "w": "rentre",
+          "s": 1160,
+          "e": 1500
+        },
+        {
+          "w": "tôt",
+          "s": 1500,
+          "e": 1760
+        },
+        {
+          "w": "dans",
+          "s": 1760,
+          "e": 2000
+        },
+        {
+          "w": "sa",
+          "s": 2000,
+          "e": 2180
+        },
+        {
+          "w": "maison",
+          "s": 2180,
+          "e": 2400
+        },
+        {
+          "w": "de",
+          "s": 2400,
+          "e": 2540
+        },
+        {
+          "w": "mousse.",
+          "s": 2540,
+          "e": 2880
+        },
+        {
+          "w": "Maman",
+          "s": 3160,
+          "e": 3560
+        },
+        {
+          "w": "Luciole",
+          "s": 3560,
+          "e": 3980
+        },
+        {
+          "w": "prépare",
+          "s": 3980,
+          "e": 4400
+        },
+        {
+          "w": "le",
+          "s": 4400,
+          "e": 4520
+        },
+        {
+          "w": "coucher",
+          "s": 4520,
+          "e": 4900
+        },
+        {
+          "w": "avec",
+          "s": 4900,
+          "e": 5280
+        },
+        {
+          "w": "une",
+          "s": 5280,
+          "e": 5480
+        },
+        {
+          "w": "feuille",
+          "s": 5480,
+          "e": 5760
+        },
+        {
+          "w": "bien",
+          "s": 5760,
+          "e": 5960
+        },
+        {
+          "w": "molle.",
+          "s": 5960,
+          "e": 6240
+        },
+        {
+          "w": "Dehors,",
+          "s": 6560,
+          "e": 7100
+        },
+        {
+          "w": "le",
+          "s": 7460,
+          "e": 7620
+        },
+        {
+          "w": "ciel",
+          "s": 7620,
+          "e": 8060
+        },
+        {
+          "w": "devient",
+          "s": 8060,
+          "e": 9040
+        },
+        {
+          "w": "violet",
+          "s": 9040,
+          "e": 9500
+        },
+        {
+          "w": "puis",
+          "s": 9500,
+          "e": 9820
+        },
+        {
+          "w": "bleu",
+          "s": 9820,
+          "e": 10180
+        },
+        {
+          "w": "foncé.",
+          "s": 10180,
+          "e": 10660
+        },
+        {
+          "w": "Lila",
+          "s": 11140,
+          "e": 11600
+        },
+        {
+          "w": "sent",
+          "s": 11600,
+          "e": 11900
+        },
+        {
+          "w": "son",
+          "s": 11900,
+          "e": 12120
+        },
+        {
+          "w": "ventre",
+          "s": 12120,
+          "e": 12560
+        },
+        {
+          "w": "se",
+          "s": 12560,
+          "e": 12760
+        },
+        {
+          "w": "serrer",
+          "s": 12760,
+          "e": 13080
+        },
+        {
+          "w": "un",
+          "s": 13080,
+          "e": 13260
+        },
+        {
+          "w": "tout",
+          "s": 13260,
+          "e": 13420
+        },
+        {
+          "w": "petit",
+          "s": 13420,
+          "e": 13720
+        },
+        {
+          "w": "peu.",
+          "s": 13720,
+          "e": 13940
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "lila_nuit/audio/p02.mp3",
+      "durationMs": 8934,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Maman, j'ai peur du noir, avoue Lila tout bas, maman la prend dans ses ailes. Le noir, c'est juste la nuit qui se pose sur la forêt, elle n'est pas méchante.",
+      "words": [
+        {
+          "w": "«",
+          "s": 0,
+          "e": 0
+        },
+        {
+          "w": "Maman,",
+          "s": 0,
+          "e": 420
+        },
+        {
+          "w": "j'ai",
+          "s": 640,
+          "e": 820
+        },
+        {
+          "w": "peur",
+          "s": 820,
+          "e": 980
+        },
+        {
+          "w": "du",
+          "s": 980,
+          "e": 1120
+        },
+        {
+          "w": "noir",
+          "s": 1120,
+          "e": 1500
+        },
+        {
+          "w": "»,",
+          "s": 1500,
+          "e": 1900
+        },
+        {
+          "w": "avoue",
+          "s": 1900,
+          "e": 2200
+        },
+        {
+          "w": "Lila",
+          "s": 2200,
+          "e": 2420
+        },
+        {
+          "w": "tout",
+          "s": 2420,
+          "e": 2580
+        },
+        {
+          "w": "bas.",
+          "s": 2580,
+          "e": 2800
+        },
+        {
+          "w": "Maman",
+          "s": 3140,
+          "e": 3460
+        },
+        {
+          "w": "la",
+          "s": 3460,
+          "e": 3600
+        },
+        {
+          "w": "prend",
+          "s": 3600,
+          "e": 3800
+        },
+        {
+          "w": "dans",
+          "s": 3800,
+          "e": 3960
+        },
+        {
+          "w": "ses",
+          "s": 3960,
+          "e": 4200
+        },
+        {
+          "w": "ailes.",
+          "s": 4200,
+          "e": 4460
+        },
+        {
+          "w": "«",
+          "s": 4460,
+          "e": 4760
+        },
+        {
+          "w": "Le",
+          "s": 4760,
+          "e": 5080
+        },
+        {
+          "w": "noir,",
+          "s": 5080,
+          "e": 5420
+        },
+        {
+          "w": "c'est",
+          "s": 5600,
+          "e": 5860
+        },
+        {
+          "w": "juste",
+          "s": 5860,
+          "e": 6000
+        },
+        {
+          "w": "la",
+          "s": 6000,
+          "e": 6200
+        },
+        {
+          "w": "nuit",
+          "s": 6200,
+          "e": 6360
+        },
+        {
+          "w": "qui",
+          "s": 6360,
+          "e": 6500
+        },
+        {
+          "w": "se",
+          "s": 6500,
+          "e": 6660
+        },
+        {
+          "w": "pose",
+          "s": 6660,
+          "e": 6840
+        },
+        {
+          "w": "sur",
+          "s": 6840,
+          "e": 6980
+        },
+        {
+          "w": "la",
+          "s": 6980,
+          "e": 7120
+        },
+        {
+          "w": "forêt.",
+          "s": 7120,
+          "e": 7400
+        },
+        {
+          "w": "Elle",
+          "s": 7720,
+          "e": 7860
+        },
+        {
+          "w": "n'est",
+          "s": 7860,
+          "e": 8020
+        },
+        {
+          "w": "pas",
+          "s": 8020,
+          "e": 8160
+        },
+        {
+          "w": "méchante.",
+          "s": 8160,
+          "e": 8640
+        },
+        {
+          "w": "»",
+          "s": 8640,
+          "e": 8934
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "lila_nuit/audio/p03.mp3",
+      "durationMs": 12826,
+      "matchRatio": 0.975,
+      "precision": 0.975,
+      "missing": [
+        "luciole"
+      ],
+      "extra": [
+        "usiole"
+      ],
+      "transcript": "Maman allume une usiole lanterne, une amie qui brille doucement. La lumière verte fait des taches rondes sur les murs de mousse. « Regarde, » dit maman, « même dans le noir, on peut voir des choses belles. Lila respire un peu mieux. »",
+      "words": [
+        {
+          "w": "Maman",
+          "s": 0,
+          "e": 280
+        },
+        {
+          "w": "allume",
+          "s": 280,
+          "e": 640
+        },
+        {
+          "w": "une",
+          "s": 640,
+          "e": 780
+        },
+        {
+          "w": "luciole-lanterne",
+          "s": 1080,
+          "e": 1540
+        },
+        {
+          "w": ":",
+          "s": 1540,
+          "e": 1760
+        },
+        {
+          "w": "une",
+          "s": 1760,
+          "e": 2140
+        },
+        {
+          "w": "amie",
+          "s": 2140,
+          "e": 2340
+        },
+        {
+          "w": "qui",
+          "s": 2340,
+          "e": 2460
+        },
+        {
+          "w": "brille",
+          "s": 2460,
+          "e": 2660
+        },
+        {
+          "w": "doucement.",
+          "s": 2660,
+          "e": 3040
+        },
+        {
+          "w": "La",
+          "s": 3260,
+          "e": 3640
+        },
+        {
+          "w": "lumière",
+          "s": 3640,
+          "e": 4020
+        },
+        {
+          "w": "verte",
+          "s": 4020,
+          "e": 4360
+        },
+        {
+          "w": "fait",
+          "s": 4360,
+          "e": 4580
+        },
+        {
+          "w": "des",
+          "s": 4580,
+          "e": 4760
+        },
+        {
+          "w": "taches",
+          "s": 4760,
+          "e": 5020
+        },
+        {
+          "w": "rondes",
+          "s": 5020,
+          "e": 5380
+        },
+        {
+          "w": "sur",
+          "s": 5380,
+          "e": 5520
+        },
+        {
+          "w": "les",
+          "s": 5520,
+          "e": 5660
+        },
+        {
+          "w": "murs",
+          "s": 5660,
+          "e": 5920
+        },
+        {
+          "w": "de",
+          "s": 5920,
+          "e": 6040
+        },
+        {
+          "w": "mousse.",
+          "s": 6040,
+          "e": 6400
+        },
+        {
+          "w": "«",
+          "s": 6400,
+          "e": 6940
+        },
+        {
+          "w": "Regarde,",
+          "s": 6940,
+          "e": 7560
+        },
+        {
+          "w": "dit",
+          "s": 7780,
+          "e": 7840
+        },
+        {
+          "w": "maman,",
+          "s": 7820,
+          "e": 8160
+        },
+        {
+          "w": "même",
+          "s": 8640,
+          "e": 8800
+        },
+        {
+          "w": "dans",
+          "s": 8800,
+          "e": 8960
+        },
+        {
+          "w": "le",
+          "s": 8960,
+          "e": 9100
+        },
+        {
+          "w": "noir,",
+          "s": 9100,
+          "e": 9380
+        },
+        {
+          "w": "on",
+          "s": 9380,
+          "e": 9680
+        },
+        {
+          "w": "peut",
+          "s": 9680,
+          "e": 9820
+        },
+        {
+          "w": "voir",
+          "s": 9820,
+          "e": 10120
+        },
+        {
+          "w": "des",
+          "s": 10120,
+          "e": 10280
+        },
+        {
+          "w": "choses",
+          "s": 10280,
+          "e": 10560
+        },
+        {
+          "w": "belles.",
+          "s": 10560,
+          "e": 11000
+        },
+        {
+          "w": "»",
+          "s": 11000,
+          "e": 11280
+        },
+        {
+          "w": "Lila",
+          "s": 11280,
+          "e": 11720
+        },
+        {
+          "w": "respire",
+          "s": 11720,
+          "e": 12140
+        },
+        {
+          "w": "un",
+          "s": 12140,
+          "e": 12280
+        },
+        {
+          "w": "peu",
+          "s": 12280,
+          "e": 12360
+        },
+        {
+          "w": "mieux.",
+          "s": 12360,
+          "e": 12580
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "lila_nuit/audio/p04.mp3",
+      "durationMs": 12722,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Par la fenêtre de feuilles, Lila voit la lune. Elle est ronde et argentée, comme un bol de lait. Bonsoir, Lila semble dire la lune sans un mot. Lila lui fait un petit signe de l'aile.",
+      "words": [
+        {
+          "w": "Par",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "la",
+          "s": 180,
+          "e": 340
+        },
+        {
+          "w": "fenêtre",
+          "s": 340,
+          "e": 760
+        },
+        {
+          "w": "de",
+          "s": 760,
+          "e": 960
+        },
+        {
+          "w": "feuilles,",
+          "s": 960,
+          "e": 1360
+        },
+        {
+          "w": "Lila",
+          "s": 1720,
+          "e": 1980
+        },
+        {
+          "w": "voit",
+          "s": 1980,
+          "e": 2280
+        },
+        {
+          "w": "la",
+          "s": 2280,
+          "e": 2480
+        },
+        {
+          "w": "lune.",
+          "s": 2480,
+          "e": 2740
+        },
+        {
+          "w": "Elle",
+          "s": 2960,
+          "e": 3400
+        },
+        {
+          "w": "est",
+          "s": 3400,
+          "e": 3620
+        },
+        {
+          "w": "ronde",
+          "s": 3620,
+          "e": 4080
+        },
+        {
+          "w": "et",
+          "s": 4080,
+          "e": 4360
+        },
+        {
+          "w": "argentée,",
+          "s": 4360,
+          "e": 5120
+        },
+        {
+          "w": "comme",
+          "s": 5320,
+          "e": 5920
+        },
+        {
+          "w": "un",
+          "s": 5920,
+          "e": 6140
+        },
+        {
+          "w": "bol",
+          "s": 6140,
+          "e": 6440
+        },
+        {
+          "w": "de",
+          "s": 6440,
+          "e": 6680
+        },
+        {
+          "w": "lait.",
+          "s": 6680,
+          "e": 6960
+        },
+        {
+          "w": "«",
+          "s": 6960,
+          "e": 7760
+        },
+        {
+          "w": "Bonsoir,",
+          "s": 7760,
+          "e": 8260
+        },
+        {
+          "w": "Lila",
+          "s": 8260,
+          "e": 8760
+        },
+        {
+          "w": "»,",
+          "s": 8760,
+          "e": 8820
+        },
+        {
+          "w": "semble",
+          "s": 8760,
+          "e": 9240
+        },
+        {
+          "w": "dire",
+          "s": 9240,
+          "e": 9500
+        },
+        {
+          "w": "la",
+          "s": 9500,
+          "e": 9660
+        },
+        {
+          "w": "lune",
+          "s": 9660,
+          "e": 9840
+        },
+        {
+          "w": "sans",
+          "s": 9840,
+          "e": 10000
+        },
+        {
+          "w": "un",
+          "s": 10000,
+          "e": 10180
+        },
+        {
+          "w": "mot.",
+          "s": 10180,
+          "e": 10320
+        },
+        {
+          "w": "Lila",
+          "s": 10740,
+          "e": 11240
+        },
+        {
+          "w": "lui",
+          "s": 11240,
+          "e": 11380
+        },
+        {
+          "w": "fait",
+          "s": 11380,
+          "e": 11520
+        },
+        {
+          "w": "un",
+          "s": 11520,
+          "e": 11640
+        },
+        {
+          "w": "petit",
+          "s": 11640,
+          "e": 11860
+        },
+        {
+          "w": "signe",
+          "s": 11860,
+          "e": 12160
+        },
+        {
+          "w": "de",
+          "s": 12160,
+          "e": 12300
+        },
+        {
+          "w": "l'aile.",
+          "s": 12300,
+          "e": 12540
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "lila_nuit/audio/p05.mp3",
+      "durationMs": 10710,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Grand-mère Hibou frappe tout doucement à la porte. « J'ai entendu que quelqu'un avait besoin d'une histoire, » dit-elle. Lila se blottit contre maman. La voix du Hibou est chaude comme une couverture.",
+      "words": [
+        {
+          "w": "Grand-Mère",
+          "s": 0,
+          "e": 460
+        },
+        {
+          "w": "Hibou",
+          "s": 460,
+          "e": 720
+        },
+        {
+          "w": "frappe",
+          "s": 720,
+          "e": 1020
+        },
+        {
+          "w": "tout",
+          "s": 1020,
+          "e": 1180
+        },
+        {
+          "w": "doucement",
+          "s": 1180,
+          "e": 1540
+        },
+        {
+          "w": "à",
+          "s": 1540,
+          "e": 1640
+        },
+        {
+          "w": "la",
+          "s": 1640,
+          "e": 1780
+        },
+        {
+          "w": "porte.",
+          "s": 1780,
+          "e": 2060
+        },
+        {
+          "w": "«",
+          "s": 2060,
+          "e": 2940
+        },
+        {
+          "w": "J'ai",
+          "s": 2940,
+          "e": 3180
+        },
+        {
+          "w": "entendu",
+          "s": 3180,
+          "e": 3440
+        },
+        {
+          "w": "que",
+          "s": 3440,
+          "e": 3640
+        },
+        {
+          "w": "quelqu'un",
+          "s": 3640,
+          "e": 3980
+        },
+        {
+          "w": "avait",
+          "s": 3980,
+          "e": 4120
+        },
+        {
+          "w": "besoin",
+          "s": 4120,
+          "e": 4440
+        },
+        {
+          "w": "d'une",
+          "s": 4440,
+          "e": 4660
+        },
+        {
+          "w": "histoire",
+          "s": 4660,
+          "e": 4980
+        },
+        {
+          "w": "»,",
+          "s": 4980,
+          "e": 5180
+        },
+        {
+          "w": "dit-elle.",
+          "s": 5180,
+          "e": 5500
+        },
+        {
+          "w": "Lila",
+          "s": 5860,
+          "e": 6180
+        },
+        {
+          "w": "se",
+          "s": 6180,
+          "e": 6420
+        },
+        {
+          "w": "blottit",
+          "s": 6420,
+          "e": 6780
+        },
+        {
+          "w": "contre",
+          "s": 6780,
+          "e": 6980
+        },
+        {
+          "w": "maman.",
+          "s": 6980,
+          "e": 7360
+        },
+        {
+          "w": "La",
+          "s": 7820,
+          "e": 8160
+        },
+        {
+          "w": "voix",
+          "s": 8160,
+          "e": 8400
+        },
+        {
+          "w": "du",
+          "s": 8400,
+          "e": 8580
+        },
+        {
+          "w": "hibou",
+          "s": 8580,
+          "e": 8940
+        },
+        {
+          "w": "est",
+          "s": 8940,
+          "e": 9380
+        },
+        {
+          "w": "chaude",
+          "s": 9380,
+          "e": 9620
+        },
+        {
+          "w": "comme",
+          "s": 9620,
+          "e": 9800
+        },
+        {
+          "w": "une",
+          "s": 9800,
+          "e": 9940
+        },
+        {
+          "w": "couverture.",
+          "s": 9940,
+          "e": 10560
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "lila_nuit/audio/p06.mp3",
+      "durationMs": 11755,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Grand-mère Hibou raconte la nuit des étoiles. Il y a longtemps, les étoiles avaient peur de tomber. La lune leur a dit « Restez avec moi, je veille sur vous ». Lila écoute, les yeux grands ouverts.",
+      "words": [
+        {
+          "w": "Grand-Mère",
+          "s": 0,
+          "e": 480
+        },
+        {
+          "w": "Hibou",
+          "s": 480,
+          "e": 860
+        },
+        {
+          "w": "raconte",
+          "s": 860,
+          "e": 1440
+        },
+        {
+          "w": "la",
+          "s": 1440,
+          "e": 1580
+        },
+        {
+          "w": "nuit",
+          "s": 1580,
+          "e": 1740
+        },
+        {
+          "w": "des",
+          "s": 1740,
+          "e": 1920
+        },
+        {
+          "w": "étoiles.",
+          "s": 1920,
+          "e": 2320
+        },
+        {
+          "w": "«",
+          "s": 2320,
+          "e": 2660
+        },
+        {
+          "w": "Il",
+          "s": 2660,
+          "e": 3140
+        },
+        {
+          "w": "y",
+          "s": 3140,
+          "e": 3200
+        },
+        {
+          "w": "a",
+          "s": 3200,
+          "e": 3300
+        },
+        {
+          "w": "longtemps,",
+          "s": 3300,
+          "e": 3620
+        },
+        {
+          "w": "les",
+          "s": 3860,
+          "e": 4020
+        },
+        {
+          "w": "étoiles",
+          "s": 4020,
+          "e": 4320
+        },
+        {
+          "w": "avaient",
+          "s": 4320,
+          "e": 4480
+        },
+        {
+          "w": "peur",
+          "s": 4480,
+          "e": 4720
+        },
+        {
+          "w": "de",
+          "s": 4720,
+          "e": 4880
+        },
+        {
+          "w": "tomber.",
+          "s": 4880,
+          "e": 5200
+        },
+        {
+          "w": "La",
+          "s": 5400,
+          "e": 5780
+        },
+        {
+          "w": "lune",
+          "s": 5780,
+          "e": 6100
+        },
+        {
+          "w": "leur",
+          "s": 6100,
+          "e": 6260
+        },
+        {
+          "w": "a",
+          "s": 6260,
+          "e": 6480
+        },
+        {
+          "w": "dit",
+          "s": 6480,
+          "e": 6620
+        },
+        {
+          "w": ":",
+          "s": 6620,
+          "e": 6800
+        },
+        {
+          "w": "restez",
+          "s": 6800,
+          "e": 7360
+        },
+        {
+          "w": "avec",
+          "s": 7360,
+          "e": 7580
+        },
+        {
+          "w": "moi,",
+          "s": 7580,
+          "e": 7840
+        },
+        {
+          "w": "je",
+          "s": 8080,
+          "e": 8340
+        },
+        {
+          "w": "veille",
+          "s": 8340,
+          "e": 8600
+        },
+        {
+          "w": "sur",
+          "s": 8600,
+          "e": 8820
+        },
+        {
+          "w": "vous.",
+          "s": 8820,
+          "e": 9060
+        },
+        {
+          "w": "»",
+          "s": 9060,
+          "e": 9500
+        },
+        {
+          "w": "Lila",
+          "s": 9500,
+          "e": 9840
+        },
+        {
+          "w": "écoute,",
+          "s": 9840,
+          "e": 10340
+        },
+        {
+          "w": "les",
+          "s": 10500,
+          "e": 10740
+        },
+        {
+          "w": "yeux",
+          "s": 10740,
+          "e": 10900
+        },
+        {
+          "w": "grands",
+          "s": 10900,
+          "e": 11140
+        },
+        {
+          "w": "ouverts.",
+          "s": 11140,
+          "e": 11520
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "lila_nuit/audio/p07.mp3",
+      "durationMs": 11651,
+      "matchRatio": 0.966,
+      "precision": 0.966,
+      "missing": [
+        "clignotent"
+      ],
+      "extra": [
+        "clignantent"
+      ],
+      "transcript": "Dehors, les étoiles clignantent une par une, Lila compte, une, deux, trois, quatre. Elle ne tombe pas, elle reste bien en place, comme dans l'histoire, murmure-t-elle.",
+      "words": [
+        {
+          "w": "Dehors,",
+          "s": 0,
+          "e": 400
+        },
+        {
+          "w": "les",
+          "s": 580,
+          "e": 920
+        },
+        {
+          "w": "étoiles",
+          "s": 920,
+          "e": 1240
+        },
+        {
+          "w": "clignotent",
+          "s": 1240,
+          "e": 1840
+        },
+        {
+          "w": "une",
+          "s": 1840,
+          "e": 2100
+        },
+        {
+          "w": "par",
+          "s": 2100,
+          "e": 2320
+        },
+        {
+          "w": "une.",
+          "s": 2320,
+          "e": 2540
+        },
+        {
+          "w": "Lila",
+          "s": 3240,
+          "e": 3460
+        },
+        {
+          "w": "compte",
+          "s": 3460,
+          "e": 3780
+        },
+        {
+          "w": ":",
+          "s": 3780,
+          "e": 4100
+        },
+        {
+          "w": "une,",
+          "s": 4100,
+          "e": 4540
+        },
+        {
+          "w": "deux,",
+          "s": 4780,
+          "e": 5140
+        },
+        {
+          "w": "trois,",
+          "s": 5520,
+          "e": 5700
+        },
+        {
+          "w": "quatre…",
+          "s": 6100,
+          "e": 6360
+        },
+        {
+          "w": "Elles",
+          "s": 6640,
+          "e": 6960
+        },
+        {
+          "w": "ne",
+          "s": 6960,
+          "e": 7120
+        },
+        {
+          "w": "tombent",
+          "s": 7120,
+          "e": 7440
+        },
+        {
+          "w": "pas.",
+          "s": 7440,
+          "e": 7680
+        },
+        {
+          "w": "Elles",
+          "s": 7960,
+          "e": 8340
+        },
+        {
+          "w": "restent",
+          "s": 8340,
+          "e": 8600
+        },
+        {
+          "w": "bien",
+          "s": 8600,
+          "e": 8840
+        },
+        {
+          "w": "en",
+          "s": 8840,
+          "e": 8980
+        },
+        {
+          "w": "place.",
+          "s": 8980,
+          "e": 9320
+        },
+        {
+          "w": "«",
+          "s": 9320,
+          "e": 9660
+        },
+        {
+          "w": "Comme",
+          "s": 9660,
+          "e": 10080
+        },
+        {
+          "w": "dans",
+          "s": 10080,
+          "e": 10240
+        },
+        {
+          "w": "l'histoire",
+          "s": 10240,
+          "e": 10680
+        },
+        {
+          "w": "»,",
+          "s": 10680,
+          "e": 10860
+        },
+        {
+          "w": "murmure-t-elle.",
+          "s": 10860,
+          "e": 11440
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "lila_nuit/audio/p08.mp3",
+      "durationMs": 11442,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Un vent tout doux entre par la fenêtre. Il sent la lavande et l'herbe fraîche. C'est la nuit qui te dit « bonne nuit », explique maman. Lila, ferme les yeux une seconde pour écouter.",
+      "words": [
+        {
+          "w": "Un",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "vent",
+          "s": 120,
+          "e": 400
+        },
+        {
+          "w": "tout",
+          "s": 400,
+          "e": 840
+        },
+        {
+          "w": "doux",
+          "s": 840,
+          "e": 1260
+        },
+        {
+          "w": "entre",
+          "s": 1260,
+          "e": 1480
+        },
+        {
+          "w": "par",
+          "s": 1480,
+          "e": 1720
+        },
+        {
+          "w": "la",
+          "s": 1720,
+          "e": 1880
+        },
+        {
+          "w": "fenêtre.",
+          "s": 1880,
+          "e": 2360
+        },
+        {
+          "w": "Il",
+          "s": 2640,
+          "e": 3100
+        },
+        {
+          "w": "sent",
+          "s": 3100,
+          "e": 3420
+        },
+        {
+          "w": "la",
+          "s": 3420,
+          "e": 3760
+        },
+        {
+          "w": "lavande",
+          "s": 3760,
+          "e": 4260
+        },
+        {
+          "w": "et",
+          "s": 4260,
+          "e": 4500
+        },
+        {
+          "w": "l'herbe",
+          "s": 4500,
+          "e": 4920
+        },
+        {
+          "w": "fraîche.",
+          "s": 4920,
+          "e": 5440
+        },
+        {
+          "w": "«",
+          "s": 5440,
+          "e": 5660
+        },
+        {
+          "w": "C'est",
+          "s": 5660,
+          "e": 6100
+        },
+        {
+          "w": "la",
+          "s": 6100,
+          "e": 6220
+        },
+        {
+          "w": "nuit",
+          "s": 6220,
+          "e": 6400
+        },
+        {
+          "w": "qui",
+          "s": 6400,
+          "e": 6580
+        },
+        {
+          "w": "te",
+          "s": 6580,
+          "e": 6780
+        },
+        {
+          "w": "dit",
+          "s": 6780,
+          "e": 7000
+        },
+        {
+          "w": "bonne",
+          "s": 7300,
+          "e": 7520
+        },
+        {
+          "w": "nuit",
+          "s": 7520,
+          "e": 7780
+        },
+        {
+          "w": "»,",
+          "s": 7780,
+          "e": 7940
+        },
+        {
+          "w": "explique",
+          "s": 7940,
+          "e": 8400
+        },
+        {
+          "w": "maman.",
+          "s": 8400,
+          "e": 8720
+        },
+        {
+          "w": "Lila",
+          "s": 9140,
+          "e": 9580
+        },
+        {
+          "w": "ferme",
+          "s": 9840,
+          "e": 10040
+        },
+        {
+          "w": "les",
+          "s": 10040,
+          "e": 10120
+        },
+        {
+          "w": "yeux",
+          "s": 10120,
+          "e": 10220
+        },
+        {
+          "w": "une",
+          "s": 10220,
+          "e": 10320
+        },
+        {
+          "w": "seconde",
+          "s": 10320,
+          "e": 10700
+        },
+        {
+          "w": "pour",
+          "s": 10700,
+          "e": 10840
+        },
+        {
+          "w": "écouter.",
+          "s": 10840,
+          "e": 11180
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "lila_nuit/audio/p09.mp3",
+      "durationMs": 13035,
+      "matchRatio": 0.974,
+      "precision": 0.949,
+      "missing": [
+        "rainette"
+      ],
+      "extra": [
+        "ranette",
+        "ch"
+      ],
+      "transcript": "Au loin, une ranette chante « co-co-ch ». Ce n'est pas un bruit effrayant, c'est une berceuse. Lila sourit. Le noir n'est pas vide, il est plein de vie. Des choses douces vivent dans la nuit.",
+      "words": [
+        {
+          "w": "Au",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "loin,",
+          "s": 120,
+          "e": 380
+        },
+        {
+          "w": "une",
+          "s": 460,
+          "e": 620
+        },
+        {
+          "w": "rainette",
+          "s": 620,
+          "e": 1120
+        },
+        {
+          "w": "chante",
+          "s": 1120,
+          "e": 1760
+        },
+        {
+          "w": "«",
+          "s": 1760,
+          "e": 2020
+        },
+        {
+          "w": "coac-coac",
+          "s": 2020,
+          "e": 2520
+        },
+        {
+          "w": "».",
+          "s": 2520,
+          "e": 3080
+        },
+        {
+          "w": "Ce",
+          "s": 3080,
+          "e": 3540
+        },
+        {
+          "w": "n'est",
+          "s": 3540,
+          "e": 3720
+        },
+        {
+          "w": "pas",
+          "s": 3720,
+          "e": 3880
+        },
+        {
+          "w": "un",
+          "s": 3880,
+          "e": 4120
+        },
+        {
+          "w": "bruit",
+          "s": 4120,
+          "e": 4400
+        },
+        {
+          "w": "effrayant",
+          "s": 4400,
+          "e": 5020
+        },
+        {
+          "w": ":",
+          "s": 5020,
+          "e": 5260
+        },
+        {
+          "w": "c'est",
+          "s": 5260,
+          "e": 5640
+        },
+        {
+          "w": "une",
+          "s": 5640,
+          "e": 5780
+        },
+        {
+          "w": "berceuse.",
+          "s": 5780,
+          "e": 6400
+        },
+        {
+          "w": "Lila",
+          "s": 6780,
+          "e": 7120
+        },
+        {
+          "w": "sourit.",
+          "s": 7120,
+          "e": 7560
+        },
+        {
+          "w": "Le",
+          "s": 7840,
+          "e": 8240
+        },
+        {
+          "w": "noir",
+          "s": 8240,
+          "e": 8480
+        },
+        {
+          "w": "n'est",
+          "s": 8480,
+          "e": 8660
+        },
+        {
+          "w": "pas",
+          "s": 8660,
+          "e": 8820
+        },
+        {
+          "w": "vide,",
+          "s": 8820,
+          "e": 9080
+        },
+        {
+          "w": "il",
+          "s": 9260,
+          "e": 9520
+        },
+        {
+          "w": "est",
+          "s": 9520,
+          "e": 9640
+        },
+        {
+          "w": "plein",
+          "s": 9640,
+          "e": 9820
+        },
+        {
+          "w": "de",
+          "s": 9820,
+          "e": 9960
+        },
+        {
+          "w": "vie.",
+          "s": 9960,
+          "e": 10140
+        },
+        {
+          "w": "Des",
+          "s": 10440,
+          "e": 10740
+        },
+        {
+          "w": "choses",
+          "s": 10740,
+          "e": 11060
+        },
+        {
+          "w": "douces",
+          "s": 11060,
+          "e": 11500
+        },
+        {
+          "w": "vivent",
+          "s": 11500,
+          "e": 12160
+        },
+        {
+          "w": "dans",
+          "s": 12160,
+          "e": 12260
+        },
+        {
+          "w": "la",
+          "s": 12260,
+          "e": 12420
+        },
+        {
+          "w": "nuit.",
+          "s": 12420,
+          "e": 12700
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "lila_nuit/audio/p10.mp3",
+      "durationMs": 11337,
+      "matchRatio": 0.971,
+      "precision": 0.944,
+      "missing": [
+        "reflechit"
+      ],
+      "extra": [
+        "aucoup",
+        "reflordan"
+      ],
+      "transcript": "Grand-mère Hibou pose une question à Lila. aucoup. Qu'est-ce qui te fait peur exactement ? Lila réflordan. Je ne vois pas bien et j'imagine des ombres. Le Hibou hoche la tête avec douceur.",
+      "words": [
+        {
+          "w": "Grand-Mère",
+          "s": 0,
+          "e": 520
+        },
+        {
+          "w": "Hibou",
+          "s": 520,
+          "e": 1060
+        },
+        {
+          "w": "pose",
+          "s": 1060,
+          "e": 1420
+        },
+        {
+          "w": "une",
+          "s": 1420,
+          "e": 1560
+        },
+        {
+          "w": "question",
+          "s": 1560,
+          "e": 1860
+        },
+        {
+          "w": "à",
+          "s": 1860,
+          "e": 2040
+        },
+        {
+          "w": "Lila.",
+          "s": 2040,
+          "e": 2280
+        },
+        {
+          "w": "«",
+          "s": 2280,
+          "e": 2860
+        },
+        {
+          "w": "Qu'est-ce",
+          "s": 2860,
+          "e": 2980
+        },
+        {
+          "w": "qui",
+          "s": 2980,
+          "e": 3080
+        },
+        {
+          "w": "te",
+          "s": 3080,
+          "e": 3140
+        },
+        {
+          "w": "fait",
+          "s": 3140,
+          "e": 3280
+        },
+        {
+          "w": "peur,",
+          "s": 3280,
+          "e": 3580
+        },
+        {
+          "w": "exactement",
+          "s": 3580,
+          "e": 4060
+        },
+        {
+          "w": "?",
+          "s": 4060,
+          "e": 4280
+        },
+        {
+          "w": "»",
+          "s": 4280,
+          "e": 4500
+        },
+        {
+          "w": "Lila",
+          "s": 4500,
+          "e": 5160
+        },
+        {
+          "w": "réfléchit.",
+          "s": 5160,
+          "e": 5510
+        },
+        {
+          "w": "«",
+          "s": 5510,
+          "e": 5860
+        },
+        {
+          "w": "Je",
+          "s": 5860,
+          "e": 6300
+        },
+        {
+          "w": "ne",
+          "s": 6300,
+          "e": 6400
+        },
+        {
+          "w": "vois",
+          "s": 6400,
+          "e": 6540
+        },
+        {
+          "w": "pas",
+          "s": 6540,
+          "e": 6700
+        },
+        {
+          "w": "bien…",
+          "s": 6700,
+          "e": 7020
+        },
+        {
+          "w": "et",
+          "s": 7020,
+          "e": 7440
+        },
+        {
+          "w": "j'imagine",
+          "s": 7440,
+          "e": 7860
+        },
+        {
+          "w": "des",
+          "s": 7860,
+          "e": 8040
+        },
+        {
+          "w": "ombres.",
+          "s": 8040,
+          "e": 8400
+        },
+        {
+          "w": "»",
+          "s": 8400,
+          "e": 8560
+        },
+        {
+          "w": "Le",
+          "s": 8560,
+          "e": 8980
+        },
+        {
+          "w": "hibou",
+          "s": 8980,
+          "e": 9400
+        },
+        {
+          "w": "hoche",
+          "s": 9400,
+          "e": 9780
+        },
+        {
+          "w": "la",
+          "s": 9780,
+          "e": 9920
+        },
+        {
+          "w": "tête",
+          "s": 9920,
+          "e": 10220
+        },
+        {
+          "w": "avec",
+          "s": 10220,
+          "e": 10600
+        },
+        {
+          "w": "douceur.",
+          "s": 10600,
+          "e": 11120
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "lila_nuit/audio/p11.mp3",
+      "durationMs": 11180,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Maman donne à Lila une petite graine qui brille. Quand tu as peur, serre-la dans ta patte. Ta propre lumière est plus forte que les ombres. Lila serre la graine bien fort.",
+      "words": [
+        {
+          "w": "Maman",
+          "s": 0,
+          "e": 380
+        },
+        {
+          "w": "donne",
+          "s": 380,
+          "e": 580
+        },
+        {
+          "w": "à",
+          "s": 580,
+          "e": 780
+        },
+        {
+          "w": "Lila",
+          "s": 780,
+          "e": 1060
+        },
+        {
+          "w": "une",
+          "s": 1060,
+          "e": 1820
+        },
+        {
+          "w": "petite",
+          "s": 1820,
+          "e": 2220
+        },
+        {
+          "w": "graine",
+          "s": 2220,
+          "e": 2580
+        },
+        {
+          "w": "qui",
+          "s": 2580,
+          "e": 2780
+        },
+        {
+          "w": "brille.",
+          "s": 2780,
+          "e": 3200
+        },
+        {
+          "w": "«",
+          "s": 3200,
+          "e": 3440
+        },
+        {
+          "w": "Quand",
+          "s": 3440,
+          "e": 3760
+        },
+        {
+          "w": "tu",
+          "s": 3760,
+          "e": 3940
+        },
+        {
+          "w": "as",
+          "s": 3940,
+          "e": 4140
+        },
+        {
+          "w": "peur,",
+          "s": 4140,
+          "e": 4420
+        },
+        {
+          "w": "serre-la",
+          "s": 4920,
+          "e": 5200
+        },
+        {
+          "w": "dans",
+          "s": 5200,
+          "e": 5360
+        },
+        {
+          "w": "ta",
+          "s": 5360,
+          "e": 5500
+        },
+        {
+          "w": "patte.",
+          "s": 5500,
+          "e": 5940
+        },
+        {
+          "w": "Ta",
+          "s": 6080,
+          "e": 6460
+        },
+        {
+          "w": "propre",
+          "s": 6460,
+          "e": 6800
+        },
+        {
+          "w": "lumière",
+          "s": 6800,
+          "e": 7260
+        },
+        {
+          "w": "est",
+          "s": 7260,
+          "e": 7760
+        },
+        {
+          "w": "plus",
+          "s": 7760,
+          "e": 7960
+        },
+        {
+          "w": "forte",
+          "s": 7960,
+          "e": 8300
+        },
+        {
+          "w": "que",
+          "s": 8300,
+          "e": 8460
+        },
+        {
+          "w": "les",
+          "s": 8460,
+          "e": 8600
+        },
+        {
+          "w": "ombres.",
+          "s": 8600,
+          "e": 8960
+        },
+        {
+          "w": "»",
+          "s": 8960,
+          "e": 9240
+        },
+        {
+          "w": "Lila",
+          "s": 9240,
+          "e": 9780
+        },
+        {
+          "w": "serre",
+          "s": 9780,
+          "e": 10060
+        },
+        {
+          "w": "la",
+          "s": 10060,
+          "e": 10160
+        },
+        {
+          "w": "graine",
+          "s": 10160,
+          "e": 10440
+        },
+        {
+          "w": "bien",
+          "s": 10440,
+          "e": 10700
+        },
+        {
+          "w": "fort.",
+          "s": 10700,
+          "e": 11060
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "lila_nuit/audio/p12.mp3",
+      "durationMs": 10789,
+      "matchRatio": 1.0,
+      "precision": 0.972,
+      "missing": [],
+      "extra": [
+        "ou"
+      ],
+      "transcript": "Lila ouvre les yeux dans le noir. Elle voit la lucio-lanterne, la lune, les étoiles. Les ombres ne sont que des formes de feuilles et de branches. Où rien de méchant ne se cache là.",
+      "words": [
+        {
+          "w": "Lila",
+          "s": 0,
+          "e": 400
+        },
+        {
+          "w": "ouvre",
+          "s": 400,
+          "e": 1080
+        },
+        {
+          "w": "les",
+          "s": 1080,
+          "e": 1240
+        },
+        {
+          "w": "yeux",
+          "s": 1240,
+          "e": 1440
+        },
+        {
+          "w": "dans",
+          "s": 1440,
+          "e": 1560
+        },
+        {
+          "w": "le",
+          "s": 1560,
+          "e": 1680
+        },
+        {
+          "w": "noir.",
+          "s": 1680,
+          "e": 1960
+        },
+        {
+          "w": "Elle",
+          "s": 2220,
+          "e": 2540
+        },
+        {
+          "w": "voit",
+          "s": 2540,
+          "e": 2800
+        },
+        {
+          "w": "la",
+          "s": 2800,
+          "e": 2960
+        },
+        {
+          "w": "luciole-lanterne,",
+          "s": 2960,
+          "e": 3800
+        },
+        {
+          "w": "la",
+          "s": 3980,
+          "e": 4280
+        },
+        {
+          "w": "lune,",
+          "s": 4280,
+          "e": 4560
+        },
+        {
+          "w": "les",
+          "s": 4760,
+          "e": 5080
+        },
+        {
+          "w": "étoiles.",
+          "s": 5080,
+          "e": 5520
+        },
+        {
+          "w": "Les",
+          "s": 5720,
+          "e": 6160
+        },
+        {
+          "w": "ombres",
+          "s": 6160,
+          "e": 6460
+        },
+        {
+          "w": "ne",
+          "s": 6460,
+          "e": 6560
+        },
+        {
+          "w": "sont",
+          "s": 6560,
+          "e": 6720
+        },
+        {
+          "w": "que",
+          "s": 6720,
+          "e": 6840
+        },
+        {
+          "w": "des",
+          "s": 6840,
+          "e": 6960
+        },
+        {
+          "w": "formes",
+          "s": 6960,
+          "e": 7200
+        },
+        {
+          "w": "de",
+          "s": 7200,
+          "e": 7280
+        },
+        {
+          "w": "feuilles",
+          "s": 7280,
+          "e": 7540
+        },
+        {
+          "w": "et",
+          "s": 7540,
+          "e": 7600
+        },
+        {
+          "w": "de",
+          "s": 7600,
+          "e": 7700
+        },
+        {
+          "w": "branches.",
+          "s": 7700,
+          "e": 8060
+        },
+        {
+          "w": "Rien",
+          "s": 8740,
+          "e": 8860
+        },
+        {
+          "w": "de",
+          "s": 8860,
+          "e": 9020
+        },
+        {
+          "w": "méchant",
+          "s": 9020,
+          "e": 9420
+        },
+        {
+          "w": "ne",
+          "s": 9420,
+          "e": 9820
+        },
+        {
+          "w": "se",
+          "s": 9820,
+          "e": 9960
+        },
+        {
+          "w": "cache",
+          "s": 9960,
+          "e": 10200
+        },
+        {
+          "w": "là.",
+          "s": 10200,
+          "e": 10380
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "lila_nuit/audio/p13.mp3",
+      "durationMs": 10971,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Un ami luciole passe la tête à la fenêtre. Tu veux venir voir les lucioles qui dansent près du ruisseau ? Lila regarde maman qui sourit. Va, je t'attends ici tout près.",
+      "words": [
+        {
+          "w": "Un",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "ami",
+          "s": 160,
+          "e": 340
+        },
+        {
+          "w": "luciole",
+          "s": 340,
+          "e": 760
+        },
+        {
+          "w": "passe",
+          "s": 760,
+          "e": 1020
+        },
+        {
+          "w": "la",
+          "s": 1020,
+          "e": 1180
+        },
+        {
+          "w": "tête",
+          "s": 1180,
+          "e": 1400
+        },
+        {
+          "w": "à",
+          "s": 1400,
+          "e": 1500
+        },
+        {
+          "w": "la",
+          "s": 1500,
+          "e": 1600
+        },
+        {
+          "w": "fenêtre.",
+          "s": 1600,
+          "e": 2060
+        },
+        {
+          "w": "«",
+          "s": 2060,
+          "e": 2300
+        },
+        {
+          "w": "Tu",
+          "s": 2300,
+          "e": 2620
+        },
+        {
+          "w": "veux",
+          "s": 2620,
+          "e": 2800
+        },
+        {
+          "w": "venir",
+          "s": 2800,
+          "e": 3040
+        },
+        {
+          "w": "voir",
+          "s": 3040,
+          "e": 3320
+        },
+        {
+          "w": "les",
+          "s": 3320,
+          "e": 3480
+        },
+        {
+          "w": "lucioles",
+          "s": 3480,
+          "e": 3880
+        },
+        {
+          "w": "qui",
+          "s": 3880,
+          "e": 4060
+        },
+        {
+          "w": "dansent",
+          "s": 4060,
+          "e": 4380
+        },
+        {
+          "w": "près",
+          "s": 4380,
+          "e": 4500
+        },
+        {
+          "w": "du",
+          "s": 4500,
+          "e": 4660
+        },
+        {
+          "w": "ruisseau",
+          "s": 4660,
+          "e": 5060
+        },
+        {
+          "w": "?",
+          "s": 5060,
+          "e": 5190
+        },
+        {
+          "w": "»",
+          "s": 5190,
+          "e": 5320
+        },
+        {
+          "w": "Lila",
+          "s": 5320,
+          "e": 5900
+        },
+        {
+          "w": "regarde",
+          "s": 5900,
+          "e": 6320
+        },
+        {
+          "w": "maman,",
+          "s": 6320,
+          "e": 6720
+        },
+        {
+          "w": "qui",
+          "s": 6720,
+          "e": 7020
+        },
+        {
+          "w": "sourit.",
+          "s": 7020,
+          "e": 7420
+        },
+        {
+          "w": "«",
+          "s": 7420,
+          "e": 7840
+        },
+        {
+          "w": "Va,",
+          "s": 7840,
+          "e": 8100
+        },
+        {
+          "w": "je",
+          "s": 8720,
+          "e": 9400
+        },
+        {
+          "w": "t'attends",
+          "s": 9400,
+          "e": 9780
+        },
+        {
+          "w": "ici,",
+          "s": 9780,
+          "e": 10140
+        },
+        {
+          "w": "tout",
+          "s": 10140,
+          "e": 10420
+        },
+        {
+          "w": "près.",
+          "s": 10420,
+          "e": 10660
+        },
+        {
+          "w": "»",
+          "s": 10660,
+          "e": 10971
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "lila_nuit/audio/p14.mp3",
+      "durationMs": 11651,
+      "matchRatio": 0.968,
+      "precision": 0.968,
+      "missing": [
+        "volent"
+      ],
+      "extra": [
+        "volant"
+      ],
+      "transcript": "Dehors, des dizaines de lucioles volant en cercle. Leur lumière trace des ronds verts dans l'air. Lila oublie sa peur en les regardant danser. La nuit est belle, presque magique.",
+      "words": [
+        {
+          "w": "Dehors,",
+          "s": 0,
+          "e": 460
+        },
+        {
+          "w": "des",
+          "s": 720,
+          "e": 800
+        },
+        {
+          "w": "dizaines",
+          "s": 800,
+          "e": 1240
+        },
+        {
+          "w": "de",
+          "s": 1240,
+          "e": 1380
+        },
+        {
+          "w": "lucioles",
+          "s": 1380,
+          "e": 1880
+        },
+        {
+          "w": "volent",
+          "s": 1880,
+          "e": 2540
+        },
+        {
+          "w": "en",
+          "s": 2540,
+          "e": 2740
+        },
+        {
+          "w": "cercle.",
+          "s": 2740,
+          "e": 3140
+        },
+        {
+          "w": "Leur",
+          "s": 3500,
+          "e": 4040
+        },
+        {
+          "w": "lumière",
+          "s": 4040,
+          "e": 4480
+        },
+        {
+          "w": "trace",
+          "s": 4480,
+          "e": 4920
+        },
+        {
+          "w": "des",
+          "s": 4920,
+          "e": 5120
+        },
+        {
+          "w": "ronds",
+          "s": 5120,
+          "e": 5300
+        },
+        {
+          "w": "verts",
+          "s": 5300,
+          "e": 5640
+        },
+        {
+          "w": "dans",
+          "s": 5640,
+          "e": 5760
+        },
+        {
+          "w": "l'air.",
+          "s": 5760,
+          "e": 6080
+        },
+        {
+          "w": "Lila",
+          "s": 6520,
+          "e": 6780
+        },
+        {
+          "w": "oublie",
+          "s": 6780,
+          "e": 7180
+        },
+        {
+          "w": "sa",
+          "s": 7180,
+          "e": 7320
+        },
+        {
+          "w": "peur",
+          "s": 7320,
+          "e": 7600
+        },
+        {
+          "w": "en",
+          "s": 7600,
+          "e": 7720
+        },
+        {
+          "w": "les",
+          "s": 7720,
+          "e": 7820
+        },
+        {
+          "w": "regardant",
+          "s": 7820,
+          "e": 8280
+        },
+        {
+          "w": "danser.",
+          "s": 8280,
+          "e": 8700
+        },
+        {
+          "w": "La",
+          "s": 9040,
+          "e": 9460
+        },
+        {
+          "w": "nuit",
+          "s": 9460,
+          "e": 9680
+        },
+        {
+          "w": "est",
+          "s": 9680,
+          "e": 9840
+        },
+        {
+          "w": "belle,",
+          "s": 9840,
+          "e": 10180
+        },
+        {
+          "w": "presque",
+          "s": 10480,
+          "e": 10840
+        },
+        {
+          "w": "magique.",
+          "s": 10840,
+          "e": 11360
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "lila_nuit/audio/p15.mp3",
+      "durationMs": 10710,
+      "matchRatio": 0.971,
+      "precision": 0.971,
+      "missing": [
+        "hibou"
+      ],
+      "extra": [
+        "ribou"
+      ],
+      "transcript": "Lila rentre chez elle, le cœur léger. Maman la couvre avec une feuille de lierre. Grand-mère, ribou lui, fait un bisou sur le front. « Tu as été très courageuse ce soir, » dit-elle.",
+      "words": [
+        {
+          "w": "Lila",
+          "s": 0,
+          "e": 360
+        },
+        {
+          "w": "rentre",
+          "s": 360,
+          "e": 740
+        },
+        {
+          "w": "chez",
+          "s": 740,
+          "e": 900
+        },
+        {
+          "w": "elle,",
+          "s": 900,
+          "e": 1180
+        },
+        {
+          "w": "le",
+          "s": 1300,
+          "e": 1480
+        },
+        {
+          "w": "cœur",
+          "s": 1480,
+          "e": 1640
+        },
+        {
+          "w": "léger.",
+          "s": 1640,
+          "e": 1980
+        },
+        {
+          "w": "Maman",
+          "s": 2220,
+          "e": 2520
+        },
+        {
+          "w": "la",
+          "s": 2520,
+          "e": 2700
+        },
+        {
+          "w": "couvre",
+          "s": 2700,
+          "e": 3060
+        },
+        {
+          "w": "avec",
+          "s": 3060,
+          "e": 3500
+        },
+        {
+          "w": "une",
+          "s": 3500,
+          "e": 3700
+        },
+        {
+          "w": "feuille",
+          "s": 3700,
+          "e": 3980
+        },
+        {
+          "w": "de",
+          "s": 3980,
+          "e": 4100
+        },
+        {
+          "w": "lierre.",
+          "s": 4100,
+          "e": 4540
+        },
+        {
+          "w": "Grand-Mère",
+          "s": 4960,
+          "e": 5480
+        },
+        {
+          "w": "Hibou",
+          "s": 5480,
+          "e": 5820
+        },
+        {
+          "w": "lui",
+          "s": 5820,
+          "e": 6060
+        },
+        {
+          "w": "fait",
+          "s": 6340,
+          "e": 6480
+        },
+        {
+          "w": "un",
+          "s": 6480,
+          "e": 6660
+        },
+        {
+          "w": "bisou",
+          "s": 6660,
+          "e": 6960
+        },
+        {
+          "w": "sur",
+          "s": 6960,
+          "e": 7140
+        },
+        {
+          "w": "le",
+          "s": 7140,
+          "e": 7260
+        },
+        {
+          "w": "front.",
+          "s": 7260,
+          "e": 7480
+        },
+        {
+          "w": "«",
+          "s": 7480,
+          "e": 8300
+        },
+        {
+          "w": "Tu",
+          "s": 8300,
+          "e": 8400
+        },
+        {
+          "w": "as",
+          "s": 8400,
+          "e": 8520
+        },
+        {
+          "w": "été",
+          "s": 8520,
+          "e": 8700
+        },
+        {
+          "w": "très",
+          "s": 8700,
+          "e": 8940
+        },
+        {
+          "w": "courageuse",
+          "s": 8940,
+          "e": 9480
+        },
+        {
+          "w": "ce",
+          "s": 9480,
+          "e": 9660
+        },
+        {
+          "w": "soir",
+          "s": 9660,
+          "e": 9980
+        },
+        {
+          "w": "»,",
+          "s": 9980,
+          "e": 10160
+        },
+        {
+          "w": "dit-elle.",
+          "s": 10160,
+          "e": 10560
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "lila_nuit/audio/p16.mp3",
+      "durationMs": 13035,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Maman éteint la luciole-lanterne tout doucement. Il reste, la lune, les étoiles et la graine, dans la patte de Lila. Le noir n'est plus effrayant. Il est chaud et silencieux. Lila baille tout grand.",
+      "words": [
+        {
+          "w": "Maman",
+          "s": 0,
+          "e": 420
+        },
+        {
+          "w": "éteint",
+          "s": 420,
+          "e": 880
+        },
+        {
+          "w": "la",
+          "s": 880,
+          "e": 1020
+        },
+        {
+          "w": "luciole-lanterne",
+          "s": 1020,
+          "e": 1960
+        },
+        {
+          "w": "tout",
+          "s": 1960,
+          "e": 2260
+        },
+        {
+          "w": "doucement.",
+          "s": 2260,
+          "e": 2720
+        },
+        {
+          "w": "Il",
+          "s": 2960,
+          "e": 3280
+        },
+        {
+          "w": "reste",
+          "s": 3280,
+          "e": 3740
+        },
+        {
+          "w": "la",
+          "s": 3800,
+          "e": 4180
+        },
+        {
+          "w": "lune,",
+          "s": 4180,
+          "e": 4480
+        },
+        {
+          "w": "les",
+          "s": 4760,
+          "e": 5060
+        },
+        {
+          "w": "étoiles",
+          "s": 5060,
+          "e": 5420
+        },
+        {
+          "w": "et",
+          "s": 5420,
+          "e": 5520
+        },
+        {
+          "w": "la",
+          "s": 5520,
+          "e": 5660
+        },
+        {
+          "w": "graine",
+          "s": 5660,
+          "e": 6000
+        },
+        {
+          "w": "dans",
+          "s": 6260,
+          "e": 6400
+        },
+        {
+          "w": "la",
+          "s": 6400,
+          "e": 6560
+        },
+        {
+          "w": "patte",
+          "s": 6560,
+          "e": 6860
+        },
+        {
+          "w": "de",
+          "s": 6860,
+          "e": 7000
+        },
+        {
+          "w": "Lila.",
+          "s": 7000,
+          "e": 7280
+        },
+        {
+          "w": "Le",
+          "s": 7560,
+          "e": 7860
+        },
+        {
+          "w": "noir",
+          "s": 7860,
+          "e": 8180
+        },
+        {
+          "w": "n'est",
+          "s": 8180,
+          "e": 8440
+        },
+        {
+          "w": "plus",
+          "s": 8440,
+          "e": 8680
+        },
+        {
+          "w": "effrayant",
+          "s": 8680,
+          "e": 9240
+        },
+        {
+          "w": ":",
+          "s": 9240,
+          "e": 9500
+        },
+        {
+          "w": "il",
+          "s": 9500,
+          "e": 9940
+        },
+        {
+          "w": "est",
+          "s": 9940,
+          "e": 10060
+        },
+        {
+          "w": "chaud",
+          "s": 10060,
+          "e": 10360
+        },
+        {
+          "w": "et",
+          "s": 10360,
+          "e": 10660
+        },
+        {
+          "w": "silencieux.",
+          "s": 10660,
+          "e": 11320
+        },
+        {
+          "w": "Lila",
+          "s": 11700,
+          "e": 12240
+        },
+        {
+          "w": "bâille",
+          "s": 12240,
+          "e": 12560
+        },
+        {
+          "w": "tout",
+          "s": 12560,
+          "e": 12680
+        },
+        {
+          "w": "grand.",
+          "s": 12680,
+          "e": 12880
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "lila_nuit/audio/p17.mp3",
+      "durationMs": 10214,
+      "matchRatio": 0.966,
+      "precision": 0.966,
+      "missing": [
+        "chur"
+      ],
+      "extra": [
+        "cur"
+      ],
+      "transcript": "Avant de s'endormir, Lila murmure à la lune « Merci de veiller sur moi ». La lune brille un peu plus fort comme une réponse. Les étoiles clignotent en cœur.",
+      "words": [
+        {
+          "w": "Avant",
+          "s": 0,
+          "e": 260
+        },
+        {
+          "w": "de",
+          "s": 260,
+          "e": 400
+        },
+        {
+          "w": "s'endormir,",
+          "s": 400,
+          "e": 1100
+        },
+        {
+          "w": "Lila",
+          "s": 1520,
+          "e": 1760
+        },
+        {
+          "w": "murmure",
+          "s": 1760,
+          "e": 2220
+        },
+        {
+          "w": "à",
+          "s": 2220,
+          "e": 2320
+        },
+        {
+          "w": "la",
+          "s": 2320,
+          "e": 2480
+        },
+        {
+          "w": "lune",
+          "s": 2480,
+          "e": 2740
+        },
+        {
+          "w": ":",
+          "s": 2740,
+          "e": 2910
+        },
+        {
+          "w": "«",
+          "s": 2910,
+          "e": 3080
+        },
+        {
+          "w": "Merci",
+          "s": 3080,
+          "e": 3720
+        },
+        {
+          "w": "de",
+          "s": 3720,
+          "e": 3880
+        },
+        {
+          "w": "veiller",
+          "s": 3880,
+          "e": 4160
+        },
+        {
+          "w": "sur",
+          "s": 4160,
+          "e": 4400
+        },
+        {
+          "w": "moi.",
+          "s": 4400,
+          "e": 4640
+        },
+        {
+          "w": "»",
+          "s": 4640,
+          "e": 4900
+        },
+        {
+          "w": "La",
+          "s": 4900,
+          "e": 5240
+        },
+        {
+          "w": "lune",
+          "s": 5240,
+          "e": 5620
+        },
+        {
+          "w": "brille",
+          "s": 5620,
+          "e": 6040
+        },
+        {
+          "w": "un",
+          "s": 6040,
+          "e": 6320
+        },
+        {
+          "w": "peu",
+          "s": 6320,
+          "e": 6440
+        },
+        {
+          "w": "plus",
+          "s": 6440,
+          "e": 6640
+        },
+        {
+          "w": "fort,",
+          "s": 6640,
+          "e": 7020
+        },
+        {
+          "w": "comme",
+          "s": 7020,
+          "e": 7280
+        },
+        {
+          "w": "une",
+          "s": 7280,
+          "e": 7400
+        },
+        {
+          "w": "réponse.",
+          "s": 7400,
+          "e": 7920
+        },
+        {
+          "w": "Les",
+          "s": 8220,
+          "e": 8600
+        },
+        {
+          "w": "étoiles",
+          "s": 8600,
+          "e": 9060
+        },
+        {
+          "w": "clignotent",
+          "s": 9060,
+          "e": 9660
+        },
+        {
+          "w": "en",
+          "s": 9660,
+          "e": 9800
+        },
+        {
+          "w": "chœur.",
+          "s": 9800,
+          "e": 10214
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "lila_nuit/audio/p18.mp3",
+      "durationMs": 11024,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le sommeil arrive comme une vague douce. Lila rêve de danser avec les lucioles au-dessus de l'eau. Dans son rêve, le noir est une couverture étoilée. Elle sourit sans ouvrir les yeux.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "sommeil",
+          "s": 160,
+          "e": 600
+        },
+        {
+          "w": "arrive",
+          "s": 600,
+          "e": 980
+        },
+        {
+          "w": "comme",
+          "s": 980,
+          "e": 1220
+        },
+        {
+          "w": "une",
+          "s": 1220,
+          "e": 1380
+        },
+        {
+          "w": "vague",
+          "s": 1380,
+          "e": 1580
+        },
+        {
+          "w": "douce.",
+          "s": 1580,
+          "e": 2060
+        },
+        {
+          "w": "Lila",
+          "s": 2660,
+          "e": 2900
+        },
+        {
+          "w": "rêve",
+          "s": 2900,
+          "e": 3180
+        },
+        {
+          "w": "de",
+          "s": 3180,
+          "e": 3340
+        },
+        {
+          "w": "danser",
+          "s": 3340,
+          "e": 3680
+        },
+        {
+          "w": "avec",
+          "s": 3680,
+          "e": 3920
+        },
+        {
+          "w": "les",
+          "s": 3920,
+          "e": 4080
+        },
+        {
+          "w": "lucioles",
+          "s": 4080,
+          "e": 4500
+        },
+        {
+          "w": "au-dessus",
+          "s": 4500,
+          "e": 4900
+        },
+        {
+          "w": "de",
+          "s": 4900,
+          "e": 5040
+        },
+        {
+          "w": "l'eau.",
+          "s": 5040,
+          "e": 5240
+        },
+        {
+          "w": "Dans",
+          "s": 5480,
+          "e": 5840
+        },
+        {
+          "w": "son",
+          "s": 5840,
+          "e": 6100
+        },
+        {
+          "w": "rêve,",
+          "s": 6100,
+          "e": 6540
+        },
+        {
+          "w": "le",
+          "s": 6940,
+          "e": 7040
+        },
+        {
+          "w": "noir",
+          "s": 7040,
+          "e": 7320
+        },
+        {
+          "w": "est",
+          "s": 7320,
+          "e": 7540
+        },
+        {
+          "w": "une",
+          "s": 7540,
+          "e": 7700
+        },
+        {
+          "w": "couverture",
+          "s": 7700,
+          "e": 8320
+        },
+        {
+          "w": "étoilée.",
+          "s": 8320,
+          "e": 8940
+        },
+        {
+          "w": "Elle",
+          "s": 9160,
+          "e": 9580
+        },
+        {
+          "w": "sourit",
+          "s": 9580,
+          "e": 9960
+        },
+        {
+          "w": "sans",
+          "s": 9960,
+          "e": 10140
+        },
+        {
+          "w": "ouvrir",
+          "s": 10140,
+          "e": 10540
+        },
+        {
+          "w": "les",
+          "s": 10540,
+          "e": 10700
+        },
+        {
+          "w": "yeux.",
+          "s": 10700,
+          "e": 10900
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "lila_nuit/audio/p19.mp3",
+      "durationMs": 15595,
+      "matchRatio": 0.972,
+      "precision": 0.946,
+      "missing": [
+        "sait"
+      ],
+      "extra": [
+        "c",
+        "est"
+      ],
+      "transcript": "Demain, le soleil reviendra et la forêt s'éveillera. Mais ce soir, Lila, c'est un secret précieux. La nuit n'est pas à craindre, elle est faite pour se reposer. Maman veille tout près, tout doucement.",
+      "words": [
+        {
+          "w": "Demain,",
+          "s": 0,
+          "e": 400
+        },
+        {
+          "w": "le",
+          "s": 980,
+          "e": 1560
+        },
+        {
+          "w": "soleil",
+          "s": 1560,
+          "e": 1960
+        },
+        {
+          "w": "reviendra",
+          "s": 1960,
+          "e": 2640
+        },
+        {
+          "w": "et",
+          "s": 2640,
+          "e": 2860
+        },
+        {
+          "w": "la",
+          "s": 2860,
+          "e": 3000
+        },
+        {
+          "w": "forêt",
+          "s": 3000,
+          "e": 3320
+        },
+        {
+          "w": "s'éveillera.",
+          "s": 3320,
+          "e": 4000
+        },
+        {
+          "w": "Mais",
+          "s": 4220,
+          "e": 4620
+        },
+        {
+          "w": "ce",
+          "s": 4620,
+          "e": 4840
+        },
+        {
+          "w": "soir,",
+          "s": 4840,
+          "e": 5300
+        },
+        {
+          "w": "Lila",
+          "s": 5860,
+          "e": 6180
+        },
+        {
+          "w": "sait",
+          "s": 6180,
+          "e": 6560
+        },
+        {
+          "w": "un",
+          "s": 6560,
+          "e": 6820
+        },
+        {
+          "w": "secret",
+          "s": 6820,
+          "e": 7220
+        },
+        {
+          "w": "précieux",
+          "s": 7220,
+          "e": 7860
+        },
+        {
+          "w": ":",
+          "s": 7860,
+          "e": 8360
+        },
+        {
+          "w": "la",
+          "s": 8360,
+          "e": 8880
+        },
+        {
+          "w": "nuit",
+          "s": 8880,
+          "e": 9180
+        },
+        {
+          "w": "n'est",
+          "s": 9180,
+          "e": 9560
+        },
+        {
+          "w": "pas",
+          "s": 9560,
+          "e": 9740
+        },
+        {
+          "w": "à",
+          "s": 9740,
+          "e": 9980
+        },
+        {
+          "w": "craindre,",
+          "s": 9980,
+          "e": 10380
+        },
+        {
+          "w": "elle",
+          "s": 10640,
+          "e": 11000
+        },
+        {
+          "w": "est",
+          "s": 11000,
+          "e": 11200
+        },
+        {
+          "w": "faite",
+          "s": 11200,
+          "e": 11480
+        },
+        {
+          "w": "pour",
+          "s": 11480,
+          "e": 11820
+        },
+        {
+          "w": "se",
+          "s": 11820,
+          "e": 12020
+        },
+        {
+          "w": "reposer.",
+          "s": 12020,
+          "e": 12500
+        },
+        {
+          "w": "Maman",
+          "s": 12920,
+          "e": 13440
+        },
+        {
+          "w": "veille",
+          "s": 13440,
+          "e": 13860
+        },
+        {
+          "w": "tout",
+          "s": 13860,
+          "e": 14200
+        },
+        {
+          "w": "près,",
+          "s": 14200,
+          "e": 14520
+        },
+        {
+          "w": "tout",
+          "s": 14780,
+          "e": 14920
+        },
+        {
+          "w": "doucement.",
+          "s": 14920,
+          "e": 15440
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "lila_nuit/audio/p20.mp3",
+      "durationMs": 11912,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "La lune brille au-dessus de la maison de mousse. Les étoiles gardent le ciel comme de petites amies. Lila dort sans peur. La graine lumineuse serrée dans sa patte. Mote magique.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "lune",
+          "s": 120,
+          "e": 480
+        },
+        {
+          "w": "brille",
+          "s": 480,
+          "e": 880
+        },
+        {
+          "w": "au-dessus",
+          "s": 880,
+          "e": 1340
+        },
+        {
+          "w": "de",
+          "s": 1340,
+          "e": 1500
+        },
+        {
+          "w": "la",
+          "s": 1500,
+          "e": 1620
+        },
+        {
+          "w": "maison",
+          "s": 1620,
+          "e": 1840
+        },
+        {
+          "w": "de",
+          "s": 1840,
+          "e": 1980
+        },
+        {
+          "w": "mousse.",
+          "s": 1980,
+          "e": 2300
+        },
+        {
+          "w": "Les",
+          "s": 2600,
+          "e": 3080
+        },
+        {
+          "w": "étoiles",
+          "s": 3080,
+          "e": 3520
+        },
+        {
+          "w": "gardent",
+          "s": 3520,
+          "e": 3880
+        },
+        {
+          "w": "le",
+          "s": 3880,
+          "e": 4000
+        },
+        {
+          "w": "ciel",
+          "s": 4000,
+          "e": 4280
+        },
+        {
+          "w": "comme",
+          "s": 4280,
+          "e": 4620
+        },
+        {
+          "w": "de",
+          "s": 4620,
+          "e": 4760
+        },
+        {
+          "w": "petites",
+          "s": 4760,
+          "e": 5060
+        },
+        {
+          "w": "amies.",
+          "s": 5060,
+          "e": 5460
+        },
+        {
+          "w": "Lila",
+          "s": 6020,
+          "e": 6280
+        },
+        {
+          "w": "dort",
+          "s": 6280,
+          "e": 6460
+        },
+        {
+          "w": "sans",
+          "s": 6460,
+          "e": 6700
+        },
+        {
+          "w": "peur,",
+          "s": 6700,
+          "e": 7020
+        },
+        {
+          "w": "la",
+          "s": 7480,
+          "e": 8000
+        },
+        {
+          "w": "graine",
+          "s": 8000,
+          "e": 8300
+        },
+        {
+          "w": "lumineuse",
+          "s": 8300,
+          "e": 8900
+        },
+        {
+          "w": "serrée",
+          "s": 8900,
+          "e": 9460
+        },
+        {
+          "w": "dans",
+          "s": 9460,
+          "e": 9600
+        },
+        {
+          "w": "sa",
+          "s": 9600,
+          "e": 9800
+        },
+        {
+          "w": "patte.",
+          "s": 9800,
+          "e": 10100
+        },
+        {
+          "w": "Mot",
+          "s": 11100,
+          "e": 11300
+        },
+        {
+          "w": "magique…",
+          "s": 11300,
+          "e": 11760
+        }
+      ]
+    }
+  ]
+}

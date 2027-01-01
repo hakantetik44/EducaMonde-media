@@ -1,0 +1,601 @@
+{
+  "bookId": "ps_mila_bonjour",
+  "language": "tr",
+  "title": "Mila Merhaba Diyor",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "mila_bonjour/tr/audio/p01.mp3",
+      "durationMs": 9169,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mila",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "gözlerini",
+          "s": 471,
+          "e": 1154
+        },
+        {
+          "w": "açar.",
+          "s": 1154,
+          "e": 1648
+        },
+        {
+          "w": "Güneş",
+          "s": 2921,
+          "e": 3342
+        },
+        {
+          "w": "çoktan",
+          "s": 3343,
+          "e": 3851
+        },
+        {
+          "w": "mutfakta.",
+          "s": 3851,
+          "e": 4505
+        },
+        {
+          "w": "\"Merhaba",
+          "s": 5712,
+          "e": 6264
+        },
+        {
+          "w": "anne,\"",
+          "s": 6279,
+          "e": 6773
+        },
+        {
+          "w": "der",
+          "s": 6816,
+          "e": 7164
+        },
+        {
+          "w": "yumuşakça.",
+          "s": 7165,
+          "e": 7906
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "mila_bonjour/tr/audio/p02.mp3",
+      "durationMs": 11807,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Anne",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "gülümser.",
+          "s": 442,
+          "e": 1154
+        },
+        {
+          "w": "Mila'nın",
+          "s": 2427,
+          "e": 2921
+        },
+        {
+          "w": "sol",
+          "s": 2921,
+          "e": 3197
+        },
+        {
+          "w": "kulağına",
+          "s": 3197,
+          "e": 3676
+        },
+        {
+          "w": "pembe",
+          "s": 3677,
+          "e": 4083
+        },
+        {
+          "w": "fiyonku",
+          "s": 4084,
+          "e": 4549
+        },
+        {
+          "w": "bağlar.",
+          "s": 4549,
+          "e": 5086
+        },
+        {
+          "w": "\"Merhaba",
+          "s": 6395,
+          "e": 6918
+        },
+        {
+          "w": "tatlım.",
+          "s": 6933,
+          "e": 7470
+        },
+        {
+          "w": "Gülümsemeyle",
+          "s": 8764,
+          "e": 9563
+        },
+        {
+          "w": "başlıyoruz.\"",
+          "s": 9563,
+          "e": 10449
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "mila_bonjour/tr/audio/p03.mp3",
+      "durationMs": 10658,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Okul",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "kapısında",
+          "s": 384,
+          "e": 1067
+        },
+        {
+          "w": "Mila",
+          "s": 1067,
+          "e": 1415
+        },
+        {
+          "w": "annesinin",
+          "s": 1430,
+          "e": 2098
+        },
+        {
+          "w": "patisini",
+          "s": 2099,
+          "e": 2665
+        },
+        {
+          "w": "tutar.",
+          "s": 2666,
+          "e": 3131
+        },
+        {
+          "w": "Öğretmen",
+          "s": 4404,
+          "e": 5043
+        },
+        {
+          "w": "gülümser.",
+          "s": 5043,
+          "e": 5740
+        },
+        {
+          "w": "Mila",
+          "s": 6976,
+          "e": 7281
+        },
+        {
+          "w": "patisini",
+          "s": 7296,
+          "e": 7833
+        },
+        {
+          "w": "kaldırır:",
+          "s": 7834,
+          "e": 8517
+        },
+        {
+          "w": "\"Merhaba!\"",
+          "s": 8720,
+          "e": 9403
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "mila_bonjour/tr/audio/p04.mp3",
+      "durationMs": 10240,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sınıfta",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "Mila",
+          "s": 645,
+          "e": 950
+        },
+        {
+          "w": "peluşunu",
+          "s": 965,
+          "e": 1517
+        },
+        {
+          "w": "minderin",
+          "s": 1518,
+          "e": 2012
+        },
+        {
+          "w": "üstüne",
+          "s": 2041,
+          "e": 2462
+        },
+        {
+          "w": "koyar.",
+          "s": 2477,
+          "e": 2956
+        },
+        {
+          "w": "Peluşa",
+          "s": 4258,
+          "e": 4737
+        },
+        {
+          "w": "da",
+          "s": 4738,
+          "e": 4883
+        },
+        {
+          "w": "merhaba",
+          "s": 4883,
+          "e": 5435
+        },
+        {
+          "w": "der.",
+          "s": 5436,
+          "e": 5784
+        },
+        {
+          "w": "Konuşmaz",
+          "s": 7005,
+          "e": 7688
+        },
+        {
+          "w": "ama",
+          "s": 7732,
+          "e": 7979
+        },
+        {
+          "w": "Mila",
+          "s": 7979,
+          "e": 8284
+        },
+        {
+          "w": "gülümser.",
+          "s": 8284,
+          "e": 8952
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "mila_bonjour/tr/audio/p05.mp3",
+      "durationMs": 12095,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pencerede",
+          "s": 108,
+          "e": 762
+        },
+        {
+          "w": "küçük",
+          "s": 776,
+          "e": 1153
+        },
+        {
+          "w": "sarı",
+          "s": 1154,
+          "e": 1444
+        },
+        {
+          "w": "bir",
+          "s": 1445,
+          "e": 1561
+        },
+        {
+          "w": "kuş",
+          "s": 1576,
+          "e": 1881
+        },
+        {
+          "w": "var.",
+          "s": 1881,
+          "e": 2171
+        },
+        {
+          "w": "Mila",
+          "s": 3415,
+          "e": 3720
+        },
+        {
+          "w": "patisini",
+          "s": 3750,
+          "e": 4331
+        },
+        {
+          "w": "sallar.",
+          "s": 4331,
+          "e": 4926
+        },
+        {
+          "w": "Kuş",
+          "s": 6177,
+          "e": 6496
+        },
+        {
+          "w": "öter.",
+          "s": 6526,
+          "e": 7034
+        },
+        {
+          "w": "\"Sana",
+          "s": 8241,
+          "e": 8575
+        },
+        {
+          "w": "da",
+          "s": 8575,
+          "e": 8720
+        },
+        {
+          "w": "merhaba,\"",
+          "s": 8720,
+          "e": 9345
+        },
+        {
+          "w": "diye",
+          "s": 9462,
+          "e": 9810
+        },
+        {
+          "w": "fısıldar",
+          "s": 9811,
+          "e": 10436
+        },
+        {
+          "w": "Mila.",
+          "s": 10436,
+          "e": 10770
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "mila_bonjour/tr/audio/p06.mp3",
+      "durationMs": 9927,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ara",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "öğünde",
+          "s": 398,
+          "e": 921
+        },
+        {
+          "w": "Mila",
+          "s": 922,
+          "e": 1256
+        },
+        {
+          "w": "ısırmadan",
+          "s": 1285,
+          "e": 1982
+        },
+        {
+          "w": "önce",
+          "s": 1997,
+          "e": 2273
+        },
+        {
+          "w": "elmasına",
+          "s": 2273,
+          "e": 2839
+        },
+        {
+          "w": "merhaba",
+          "s": 2840,
+          "e": 3348
+        },
+        {
+          "w": "der.",
+          "s": 3349,
+          "e": 3712
+        },
+        {
+          "w": "Bu",
+          "s": 5101,
+          "e": 5275
+        },
+        {
+          "w": "bir",
+          "s": 5319,
+          "e": 5522
+        },
+        {
+          "w": "oyun.",
+          "s": 5523,
+          "e": 5929
+        },
+        {
+          "w": "Anne",
+          "s": 7136,
+          "e": 7499
+        },
+        {
+          "w": "yumuşakça",
+          "s": 7500,
+          "e": 8154
+        },
+        {
+          "w": "güler.",
+          "s": 8154,
+          "e": 8633
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "mila_bonjour/tr/audio/p07.mp3",
+      "durationMs": 10867,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Akşam",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "Mila",
+          "s": 587,
+          "e": 906
+        },
+        {
+          "w": "der:",
+          "s": 922,
+          "e": 1285
+        },
+        {
+          "w": "\"İyi",
+          "s": 1532,
+          "e": 1793
+        },
+        {
+          "w": "akşamlar",
+          "s": 1808,
+          "e": 2476
+        },
+        {
+          "w": "ay.\"",
+          "s": 2477,
+          "e": 2767
+        },
+        {
+          "w": "Annesi",
+          "s": 3997,
+          "e": 4578
+        },
+        {
+          "w": "onun",
+          "s": 4607,
+          "e": 4926
+        },
+        {
+          "w": "üstünü",
+          "s": 4970,
+          "e": 5420
+        },
+        {
+          "w": "örter.",
+          "s": 5421,
+          "e": 6002
+        },
+        {
+          "w": "Pembe",
+          "s": 7252,
+          "e": 7688
+        },
+        {
+          "w": "fiyonk",
+          "s": 7688,
+          "e": 8124
+        },
+        {
+          "w": "hâlâ",
+          "s": 8125,
+          "e": 8619
+        },
+        {
+          "w": "sol",
+          "s": 8677,
+          "e": 8924
+        },
+        {
+          "w": "kulağında.",
+          "s": 8924,
+          "e": 9578
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "mila_bonjour/tr/audio/p08.mp3",
+      "durationMs": 10423,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mila",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "gözlerini",
+          "s": 456,
+          "e": 1095
+        },
+        {
+          "w": "kapatır.",
+          "s": 1096,
+          "e": 1721
+        },
+        {
+          "w": "Yarın",
+          "s": 2965,
+          "e": 3357
+        },
+        {
+          "w": "yine",
+          "s": 3372,
+          "e": 3720
+        },
+        {
+          "w": "merhaba",
+          "s": 3720,
+          "e": 4243
+        },
+        {
+          "w": "diyecek.",
+          "s": 4244,
+          "e": 4825
+        },
+        {
+          "w": "Sihirli",
+          "s": 6104,
+          "e": 6670
+        },
+        {
+          "w": "kelime…",
+          "s": 6671,
+          "e": 7223
+        },
+        {
+          "w": "Merhaba.",
+          "s": 8502,
+          "e": 9170
+        }
+      ]
+    }
+  ]
+}

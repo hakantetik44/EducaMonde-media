@@ -1,0 +1,945 @@
+{
+  "bookId": "ps_mila_bonjour",
+  "language": "fr",
+  "title": "Mila dit bonjour",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "mila_bonjour/audio/p01.mp3",
+      "durationMs": 5956,
+      "matchRatio": 1.0,
+      "precision": 0.944,
+      "missing": [],
+      "extra": [
+        "bonjour"
+      ],
+      "transcript": "Mila ouvre les yeux. Le soleil est déjà dans la cuisine. « Bonjour maman ! » dit-elle tout bas. « Bonjour ! »",
+      "words": [
+        {
+          "w": "Mila",
+          "s": 0,
+          "e": 260
+        },
+        {
+          "w": "ouvre",
+          "s": 260,
+          "e": 540
+        },
+        {
+          "w": "les",
+          "s": 540,
+          "e": 700
+        },
+        {
+          "w": "yeux.",
+          "s": 700,
+          "e": 900
+        },
+        {
+          "w": "Le",
+          "s": 1240,
+          "e": 1640
+        },
+        {
+          "w": "soleil",
+          "s": 1640,
+          "e": 2000
+        },
+        {
+          "w": "est",
+          "s": 2000,
+          "e": 2100
+        },
+        {
+          "w": "déjà",
+          "s": 2100,
+          "e": 2300
+        },
+        {
+          "w": "dans",
+          "s": 2300,
+          "e": 2420
+        },
+        {
+          "w": "la",
+          "s": 2420,
+          "e": 2540
+        },
+        {
+          "w": "cuisine.",
+          "s": 2540,
+          "e": 2940
+        },
+        {
+          "w": "«",
+          "s": 2940,
+          "e": 4020
+        },
+        {
+          "w": "Bonjour,",
+          "s": 4020,
+          "e": 4340
+        },
+        {
+          "w": "maman",
+          "s": 4340,
+          "e": 4660
+        },
+        {
+          "w": "»,",
+          "s": 4660,
+          "e": 5060
+        },
+        {
+          "w": "dit-elle",
+          "s": 5060,
+          "e": 5380
+        },
+        {
+          "w": "tout",
+          "s": 5380,
+          "e": 5540
+        },
+        {
+          "w": "bas.",
+          "s": 5540,
+          "e": 5700
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "mila_bonjour/audio/p02.mp3",
+      "durationMs": 11755,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Maman sourit. Elle noue le petit nœud rose sur l'oreille gauche de Mila. Bonjour ma puce. On commence par un sourire.",
+      "words": [
+        {
+          "w": "Maman",
+          "s": 0,
+          "e": 440
+        },
+        {
+          "w": "sourit.",
+          "s": 440,
+          "e": 1360
+        },
+        {
+          "w": "Elle",
+          "s": 1640,
+          "e": 2280
+        },
+        {
+          "w": "noue",
+          "s": 2280,
+          "e": 2660
+        },
+        {
+          "w": "le",
+          "s": 2660,
+          "e": 2920
+        },
+        {
+          "w": "petit",
+          "s": 2920,
+          "e": 3220
+        },
+        {
+          "w": "nœud",
+          "s": 3220,
+          "e": 3520
+        },
+        {
+          "w": "rose",
+          "s": 3520,
+          "e": 3800
+        },
+        {
+          "w": "sur",
+          "s": 3800,
+          "e": 4060
+        },
+        {
+          "w": "l'oreille",
+          "s": 4060,
+          "e": 4420
+        },
+        {
+          "w": "gauche",
+          "s": 4420,
+          "e": 4680
+        },
+        {
+          "w": "de",
+          "s": 4680,
+          "e": 4860
+        },
+        {
+          "w": "Mila.",
+          "s": 4860,
+          "e": 5220
+        },
+        {
+          "w": "«",
+          "s": 5220,
+          "e": 5600
+        },
+        {
+          "w": "Bonjour,",
+          "s": 5600,
+          "e": 6120
+        },
+        {
+          "w": "ma",
+          "s": 6120,
+          "e": 6480
+        },
+        {
+          "w": "puce.",
+          "s": 6480,
+          "e": 7200
+        },
+        {
+          "w": "On",
+          "s": 7900,
+          "e": 8440
+        },
+        {
+          "w": "commence",
+          "s": 8440,
+          "e": 9200
+        },
+        {
+          "w": "par",
+          "s": 9200,
+          "e": 9600
+        },
+        {
+          "w": "un",
+          "s": 9600,
+          "e": 10100
+        },
+        {
+          "w": "sourire.",
+          "s": 10100,
+          "e": 10960
+        },
+        {
+          "w": "»",
+          "s": 10960,
+          "e": 11755
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "mila_bonjour/audio/p03.mp3",
+      "durationMs": 6060,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Devant l'école, Mila serre la patte de maman. La maîtresse sourit. Mila lève la patte, bonjour.",
+      "words": [
+        {
+          "w": "Devant",
+          "s": 0,
+          "e": 280
+        },
+        {
+          "w": "l'école,",
+          "s": 280,
+          "e": 700
+        },
+        {
+          "w": "Mila",
+          "s": 1140,
+          "e": 1440
+        },
+        {
+          "w": "serre",
+          "s": 1440,
+          "e": 1640
+        },
+        {
+          "w": "la",
+          "s": 1640,
+          "e": 1760
+        },
+        {
+          "w": "patte",
+          "s": 1760,
+          "e": 1980
+        },
+        {
+          "w": "de",
+          "s": 1980,
+          "e": 2080
+        },
+        {
+          "w": "maman.",
+          "s": 2080,
+          "e": 2400
+        },
+        {
+          "w": "La",
+          "s": 2660,
+          "e": 3100
+        },
+        {
+          "w": "maîtresse",
+          "s": 3100,
+          "e": 3460
+        },
+        {
+          "w": "sourit.",
+          "s": 3460,
+          "e": 3820
+        },
+        {
+          "w": "Mila",
+          "s": 4200,
+          "e": 4520
+        },
+        {
+          "w": "lève",
+          "s": 4520,
+          "e": 4680
+        },
+        {
+          "w": "la",
+          "s": 4680,
+          "e": 4820
+        },
+        {
+          "w": "patte",
+          "s": 4820,
+          "e": 5200
+        },
+        {
+          "w": ":",
+          "s": 5200,
+          "e": 5260
+        },
+        {
+          "w": "«",
+          "s": 5260,
+          "e": 5320
+        },
+        {
+          "w": "Bonjour",
+          "s": 5320,
+          "e": 5840
+        },
+        {
+          "w": "!",
+          "s": 5840,
+          "e": 5950
+        },
+        {
+          "w": "»",
+          "s": 5950,
+          "e": 6060
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "mila_bonjour/audio/p04.mp3",
+      "durationMs": 8307,
+      "matchRatio": 0.583,
+      "precision": 0.609,
+      "missing": [
+        "pose",
+        "son",
+        "doudou",
+        "sur",
+        "le",
+        "coussin",
+        "au",
+        "doudou",
+        "aussi",
+        "sourit"
+      ],
+      "extra": [
+        "mila",
+        "de",
+        "dit",
+        "bonhouette",
+        "il",
+        "il",
+        "dit",
+        "bonjour",
+        "hyun"
+      ],
+      "transcript": "Dans la classe, Mila. Mila de... Elle dit bonhouette, il dit bonjouronscious. Le doudou ne parle pas, mais Mila )\"��. Il dit bonjour...]. Il dit bonjour. Il dit bonjour.Música. displaystyle.",
+      "words": [
+        {
+          "w": "Dans",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "la",
+          "s": 160,
+          "e": 280
+        },
+        {
+          "w": "classe,",
+          "s": 280,
+          "e": 680
+        },
+        {
+          "w": "Mila",
+          "s": 1160,
+          "e": 1400
+        },
+        {
+          "w": "pose",
+          "s": 1400,
+          "e": 1640
+        },
+        {
+          "w": "son",
+          "s": 1640,
+          "e": 1880
+        },
+        {
+          "w": "doudou",
+          "s": 1880,
+          "e": 2120
+        },
+        {
+          "w": "sur",
+          "s": 2120,
+          "e": 2360
+        },
+        {
+          "w": "le",
+          "s": 2360,
+          "e": 2600
+        },
+        {
+          "w": "coussin.",
+          "s": 2600,
+          "e": 2840
+        },
+        {
+          "w": "Elle",
+          "s": 2840,
+          "e": 3200
+        },
+        {
+          "w": "dit",
+          "s": 3800,
+          "e": 3860
+        },
+        {
+          "w": "bonjour",
+          "s": 3800,
+          "e": 4160
+        },
+        {
+          "w": "au",
+          "s": 4160,
+          "e": 4433
+        },
+        {
+          "w": "doudou",
+          "s": 4433,
+          "e": 4706
+        },
+        {
+          "w": "aussi.",
+          "s": 4706,
+          "e": 4980
+        },
+        {
+          "w": "Le",
+          "s": 4980,
+          "e": 5400
+        },
+        {
+          "w": "doudou",
+          "s": 5400,
+          "e": 5820
+        },
+        {
+          "w": "ne",
+          "s": 5820,
+          "e": 5960
+        },
+        {
+          "w": "parle",
+          "s": 5960,
+          "e": 6240
+        },
+        {
+          "w": "pas,",
+          "s": 6240,
+          "e": 6600
+        },
+        {
+          "w": "mais",
+          "s": 6900,
+          "e": 7220
+        },
+        {
+          "w": "Mila",
+          "s": 7220,
+          "e": 7620
+        },
+        {
+          "w": "sourit.",
+          "s": 7620,
+          "e": 8307
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "mila_bonjour/audio/p05.mp3",
+      "durationMs": 8307,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Un petit oiseau jaune est sur la fenêtre. Mila agite la patte. L'oiseau chante. Bonjour, toi aussi, murmure Mila.",
+      "words": [
+        {
+          "w": "Un",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "petit",
+          "s": 180,
+          "e": 380
+        },
+        {
+          "w": "oiseau",
+          "s": 380,
+          "e": 840
+        },
+        {
+          "w": "jaune",
+          "s": 840,
+          "e": 1260
+        },
+        {
+          "w": "est",
+          "s": 1260,
+          "e": 1420
+        },
+        {
+          "w": "sur",
+          "s": 1420,
+          "e": 1620
+        },
+        {
+          "w": "la",
+          "s": 1620,
+          "e": 1760
+        },
+        {
+          "w": "fenêtre.",
+          "s": 1760,
+          "e": 2200
+        },
+        {
+          "w": "Mila",
+          "s": 2700,
+          "e": 3040
+        },
+        {
+          "w": "agite",
+          "s": 3040,
+          "e": 3460
+        },
+        {
+          "w": "la",
+          "s": 3460,
+          "e": 3580
+        },
+        {
+          "w": "patte.",
+          "s": 3580,
+          "e": 3920
+        },
+        {
+          "w": "L'oiseau",
+          "s": 4200,
+          "e": 4620
+        },
+        {
+          "w": "chante.",
+          "s": 4620,
+          "e": 4960
+        },
+        {
+          "w": "«",
+          "s": 4960,
+          "e": 5240
+        },
+        {
+          "w": "Bonjour,",
+          "s": 5240,
+          "e": 5840
+        },
+        {
+          "w": "toi",
+          "s": 6160,
+          "e": 6280
+        },
+        {
+          "w": "aussi",
+          "s": 6280,
+          "e": 6720
+        },
+        {
+          "w": "»,",
+          "s": 6720,
+          "e": 7160
+        },
+        {
+          "w": "murmure",
+          "s": 7160,
+          "e": 7700
+        },
+        {
+          "w": "Mila.",
+          "s": 7700,
+          "e": 8100
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "mila_bonjour/audio/p06.mp3",
+      "durationMs": 6766,
+      "matchRatio": 0.833,
+      "precision": 0.882,
+      "missing": [
+        "au",
+        "maman",
+        "rit"
+      ],
+      "extra": [
+        "sniellant",
+        "mori"
+      ],
+      "transcript": "ださい~]śniellant goûter mila dit bonjour à sa pomme avant de croquer c'est un jeu mori doucement ...",
+      "words": [
+        {
+          "w": "Au",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "goûter,",
+          "s": 140,
+          "e": 760
+        },
+        {
+          "w": "Mila",
+          "s": 760,
+          "e": 1500
+        },
+        {
+          "w": "dit",
+          "s": 1500,
+          "e": 1640
+        },
+        {
+          "w": "bonjour",
+          "s": 1640,
+          "e": 2020
+        },
+        {
+          "w": "à",
+          "s": 2020,
+          "e": 2160
+        },
+        {
+          "w": "sa",
+          "s": 2160,
+          "e": 2380
+        },
+        {
+          "w": "pomme",
+          "s": 2380,
+          "e": 2640
+        },
+        {
+          "w": "avant",
+          "s": 2640,
+          "e": 2880
+        },
+        {
+          "w": "de",
+          "s": 2880,
+          "e": 3020
+        },
+        {
+          "w": "croquer.",
+          "s": 3020,
+          "e": 3340
+        },
+        {
+          "w": "C'est",
+          "s": 3920,
+          "e": 4500
+        },
+        {
+          "w": "un",
+          "s": 4500,
+          "e": 4660
+        },
+        {
+          "w": "jeu.",
+          "s": 4660,
+          "e": 4880
+        },
+        {
+          "w": "Maman",
+          "s": 4880,
+          "e": 5460
+        },
+        {
+          "w": "rit",
+          "s": 5460,
+          "e": 6040
+        },
+        {
+          "w": "doucement.",
+          "s": 6040,
+          "e": 6500
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "mila_bonjour/audio/p07.mp3",
+      "durationMs": 7811,
+      "matchRatio": 0.0,
+      "precision": 0.0,
+      "missing": [
+        "le",
+        "soir",
+        "mila",
+        "dit",
+        "bonsoir",
+        "lune",
+        "maman",
+        "la",
+        "borde",
+        "le",
+        "nud",
+        "rose",
+        "est",
+        "toujours",
+        "sur",
+        "l",
+        "oreille",
+        "gauche"
+      ],
+      "extra": [
+        "et",
+        "puis",
+        "indistinctisha"
+      ],
+      "transcript": "et puis [#INDISTINCTISHA",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 390
+        },
+        {
+          "w": "soir,",
+          "s": 390,
+          "e": 781
+        },
+        {
+          "w": "Mila",
+          "s": 781,
+          "e": 1171
+        },
+        {
+          "w": "dit",
+          "s": 1171,
+          "e": 1562
+        },
+        {
+          "w": ":",
+          "s": 1562,
+          "e": 1952
+        },
+        {
+          "w": "«",
+          "s": 1952,
+          "e": 2343
+        },
+        {
+          "w": "Bonsoir,",
+          "s": 2343,
+          "e": 2733
+        },
+        {
+          "w": "lune.",
+          "s": 2733,
+          "e": 3124
+        },
+        {
+          "w": "»",
+          "s": 3124,
+          "e": 3514
+        },
+        {
+          "w": "Maman",
+          "s": 3514,
+          "e": 3905
+        },
+        {
+          "w": "la",
+          "s": 3905,
+          "e": 4296
+        },
+        {
+          "w": "borde.",
+          "s": 4296,
+          "e": 4686
+        },
+        {
+          "w": "Le",
+          "s": 4686,
+          "e": 5077
+        },
+        {
+          "w": "nœud",
+          "s": 5077,
+          "e": 5467
+        },
+        {
+          "w": "rose",
+          "s": 5467,
+          "e": 5858
+        },
+        {
+          "w": "est",
+          "s": 5858,
+          "e": 6248
+        },
+        {
+          "w": "toujours",
+          "s": 6248,
+          "e": 6639
+        },
+        {
+          "w": "sur",
+          "s": 6639,
+          "e": 7029
+        },
+        {
+          "w": "l'oreille",
+          "s": 7029,
+          "e": 7420
+        },
+        {
+          "w": "gauche.",
+          "s": 7420,
+          "e": 7811
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "mila_bonjour/audio/p08.mp3",
+      "durationMs": 5329,
+      "matchRatio": 0.667,
+      "precision": 0.571,
+      "missing": [
+        "ferme",
+        "dira",
+        "mot",
+        "magique"
+      ],
+      "extra": [
+        "mi",
+        "clerme",
+        "tastier",
+        "de",
+        "l",
+        "economie"
+      ],
+      "transcript": "Mi la clerme les yeux. Demain, elleigntyra encore bonjour. Bonjour. tastier de l'économie ascal. ...cedented. ... ... Malee",
+      "words": [
+        {
+          "w": "Mila",
+          "s": 180,
+          "e": 440
+        },
+        {
+          "w": "ferme",
+          "s": 440,
+          "e": 820
+        },
+        {
+          "w": "les",
+          "s": 820,
+          "e": 980
+        },
+        {
+          "w": "yeux.",
+          "s": 980,
+          "e": 1200
+        },
+        {
+          "w": "Demain,",
+          "s": 1500,
+          "e": 2120
+        },
+        {
+          "w": "elle",
+          "s": 2440,
+          "e": 2780
+        },
+        {
+          "w": "dira",
+          "s": 2780,
+          "e": 2840
+        },
+        {
+          "w": "encore",
+          "s": 2780,
+          "e": 3000
+        },
+        {
+          "w": "bonjour.",
+          "s": 3000,
+          "e": 3500
+        },
+        {
+          "w": "Mot",
+          "s": 3500,
+          "e": 4070
+        },
+        {
+          "w": "magique…",
+          "s": 4070,
+          "e": 4640
+        },
+        {
+          "w": "Bonjour.",
+          "s": 4640,
+          "e": 4960
+        }
+      ]
+    }
+  ]
+}

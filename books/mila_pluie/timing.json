@@ -1,0 +1,794 @@
+{
+  "bookId": "ps_mila_pluie",
+  "language": "fr",
+  "title": "Mila et la pluie",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "mila_pluie/audio/p01.mp3",
+      "durationMs": 9430,
+      "matchRatio": 0.947,
+      "precision": 0.947,
+      "missing": [
+        "pluie"
+      ],
+      "extra": [
+        "piste"
+      ],
+      "transcript": "Ploc, ploc, ploc, la piste tape la vitre. Mila colle son nez, elle a un peu peur du bruit.",
+      "words": [
+        {
+          "w": "Ploc,",
+          "s": 0,
+          "e": 480
+        },
+        {
+          "w": "ploc,",
+          "s": 920,
+          "e": 1540
+        },
+        {
+          "w": "ploc.",
+          "s": 2160,
+          "e": 2560
+        },
+        {
+          "w": "La",
+          "s": 3160,
+          "e": 3280
+        },
+        {
+          "w": "pluie",
+          "s": 3280,
+          "e": 3740
+        },
+        {
+          "w": "tape",
+          "s": 3740,
+          "e": 4100
+        },
+        {
+          "w": "la",
+          "s": 4100,
+          "e": 4240
+        },
+        {
+          "w": "vitre.",
+          "s": 4240,
+          "e": 4660
+        },
+        {
+          "w": "Mila",
+          "s": 5780,
+          "e": 6140
+        },
+        {
+          "w": "colle",
+          "s": 6140,
+          "e": 6320
+        },
+        {
+          "w": "son",
+          "s": 6320,
+          "e": 6620
+        },
+        {
+          "w": "nez.",
+          "s": 6620,
+          "e": 6960
+        },
+        {
+          "w": "Elle",
+          "s": 7200,
+          "e": 7680
+        },
+        {
+          "w": "a",
+          "s": 7680,
+          "e": 7820
+        },
+        {
+          "w": "un",
+          "s": 7820,
+          "e": 8060
+        },
+        {
+          "w": "peu",
+          "s": 8060,
+          "e": 8300
+        },
+        {
+          "w": "peur",
+          "s": 8300,
+          "e": 8620
+        },
+        {
+          "w": "du",
+          "s": 8620,
+          "e": 8800
+        },
+        {
+          "w": "bruit.",
+          "s": 8800,
+          "e": 9160
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "mila_pluie/audio/p02.mp3",
+      "durationMs": 6531,
+      "matchRatio": 0.95,
+      "precision": 1.0,
+      "missing": [
+        "sort"
+      ],
+      "extra": [],
+      "transcript": "Mamannarrator les bottes jaunes, ta robe bleue reste dessous, Mila enfile les bottes, le nœud rose ne bouge pas.",
+      "words": [
+        {
+          "w": "Maman",
+          "s": 0,
+          "e": 560
+        },
+        {
+          "w": "sort",
+          "s": 560,
+          "e": 620
+        },
+        {
+          "w": "les",
+          "s": 560,
+          "e": 720
+        },
+        {
+          "w": "bottes",
+          "s": 720,
+          "e": 980
+        },
+        {
+          "w": "jaunes.",
+          "s": 980,
+          "e": 1280
+        },
+        {
+          "w": "«",
+          "s": 1280,
+          "e": 1600
+        },
+        {
+          "w": "Ta",
+          "s": 1600,
+          "e": 1940
+        },
+        {
+          "w": "robe",
+          "s": 1940,
+          "e": 2140
+        },
+        {
+          "w": "bleue",
+          "s": 2140,
+          "e": 2420
+        },
+        {
+          "w": "reste",
+          "s": 2420,
+          "e": 2620
+        },
+        {
+          "w": "dessous.",
+          "s": 2620,
+          "e": 3100
+        },
+        {
+          "w": "»",
+          "s": 3100,
+          "e": 3520
+        },
+        {
+          "w": "Mila",
+          "s": 3520,
+          "e": 3760
+        },
+        {
+          "w": "enfile",
+          "s": 3760,
+          "e": 4100
+        },
+        {
+          "w": "les",
+          "s": 4100,
+          "e": 4300
+        },
+        {
+          "w": "bottes.",
+          "s": 4300,
+          "e": 4660
+        },
+        {
+          "w": "Le",
+          "s": 4880,
+          "e": 5220
+        },
+        {
+          "w": "nœud",
+          "s": 5220,
+          "e": 5480
+        },
+        {
+          "w": "rose",
+          "s": 5480,
+          "e": 5660
+        },
+        {
+          "w": "ne",
+          "s": 5660,
+          "e": 5800
+        },
+        {
+          "w": "bouge",
+          "s": 5800,
+          "e": 6060
+        },
+        {
+          "w": "pas.",
+          "s": 6060,
+          "e": 6260
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "mila_pluie/audio/p03.mp3",
+      "durationMs": 5146,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Sous le parapluie bleu, elles sortent, la pluie chante sur le tissu, Mila n'a plus peur.",
+      "words": [
+        {
+          "w": "Sous",
+          "s": 0,
+          "e": 220
+        },
+        {
+          "w": "le",
+          "s": 220,
+          "e": 380
+        },
+        {
+          "w": "parapluie",
+          "s": 380,
+          "e": 900
+        },
+        {
+          "w": "bleu,",
+          "s": 900,
+          "e": 1140
+        },
+        {
+          "w": "elles",
+          "s": 1200,
+          "e": 1320
+        },
+        {
+          "w": "sortent.",
+          "s": 1320,
+          "e": 1820
+        },
+        {
+          "w": "La",
+          "s": 2040,
+          "e": 2300
+        },
+        {
+          "w": "pluie",
+          "s": 2300,
+          "e": 2640
+        },
+        {
+          "w": "chante",
+          "s": 2640,
+          "e": 2860
+        },
+        {
+          "w": "sur",
+          "s": 2860,
+          "e": 3100
+        },
+        {
+          "w": "le",
+          "s": 3100,
+          "e": 3240
+        },
+        {
+          "w": "tissu.",
+          "s": 3240,
+          "e": 3700
+        },
+        {
+          "w": "Mila",
+          "s": 4060,
+          "e": 4340
+        },
+        {
+          "w": "n'a",
+          "s": 4340,
+          "e": 4460
+        },
+        {
+          "w": "plus",
+          "s": 4460,
+          "e": 4620
+        },
+        {
+          "w": "peur.",
+          "s": 4620,
+          "e": 4920
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "mila_pluie/audio/p04.mp3",
+      "durationMs": 6217,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Une flaque brille. Mila pose une botte dedans. Splatch ! Elle rit. Une seule flaque. Une seule Mila.",
+      "words": [
+        {
+          "w": "Une",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "flaque",
+          "s": 180,
+          "e": 500
+        },
+        {
+          "w": "brille.",
+          "s": 500,
+          "e": 760
+        },
+        {
+          "w": "Mila",
+          "s": 1140,
+          "e": 1380
+        },
+        {
+          "w": "pose",
+          "s": 1380,
+          "e": 1580
+        },
+        {
+          "w": "une",
+          "s": 1580,
+          "e": 1740
+        },
+        {
+          "w": "botte",
+          "s": 1740,
+          "e": 2000
+        },
+        {
+          "w": "dedans.",
+          "s": 2000,
+          "e": 2280
+        },
+        {
+          "w": "Splatch",
+          "s": 2680,
+          "e": 3160
+        },
+        {
+          "w": "!",
+          "s": 3160,
+          "e": 3380
+        },
+        {
+          "w": "Elle",
+          "s": 3380,
+          "e": 3700
+        },
+        {
+          "w": "rit.",
+          "s": 3700,
+          "e": 3940
+        },
+        {
+          "w": "Une",
+          "s": 4420,
+          "e": 4580
+        },
+        {
+          "w": "seule",
+          "s": 4580,
+          "e": 4760
+        },
+        {
+          "w": "flaque,",
+          "s": 4760,
+          "e": 5120
+        },
+        {
+          "w": "une",
+          "s": 5280,
+          "e": 5440
+        },
+        {
+          "w": "seule",
+          "s": 5440,
+          "e": 5680
+        },
+        {
+          "w": "Mila.",
+          "s": 5680,
+          "e": 6040
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "mila_pluie/audio/p05.mp3",
+      "durationMs": 6426,
+      "matchRatio": 0.923,
+      "precision": 0.923,
+      "missing": [
+        "attendent"
+      ],
+      "extra": [
+        "attendroportioner"
+      ],
+      "transcript": "Un escargot traverse le chemin. Mila s'arrête. « Doucement, dit maman, elles attendroportioner. »",
+      "words": [
+        {
+          "w": "Un",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "escargot",
+          "s": 160,
+          "e": 700
+        },
+        {
+          "w": "traverse",
+          "s": 700,
+          "e": 820
+        },
+        {
+          "w": "le",
+          "s": 820,
+          "e": 1340
+        },
+        {
+          "w": "chemin.",
+          "s": 1340,
+          "e": 1660
+        },
+        {
+          "w": "Mila",
+          "s": 1920,
+          "e": 2520
+        },
+        {
+          "w": "s'arrête.",
+          "s": 2520,
+          "e": 2960
+        },
+        {
+          "w": "«",
+          "s": 2960,
+          "e": 3980
+        },
+        {
+          "w": "Doucement",
+          "s": 3980,
+          "e": 4380
+        },
+        {
+          "w": "»,",
+          "s": 4380,
+          "e": 4680
+        },
+        {
+          "w": "dit",
+          "s": 4680,
+          "e": 4780
+        },
+        {
+          "w": "maman.",
+          "s": 4780,
+          "e": 5100
+        },
+        {
+          "w": "Elles",
+          "s": 5580,
+          "e": 5680
+        },
+        {
+          "w": "attendent.",
+          "s": 5680,
+          "e": 6426
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "mila_pluie/audio/p06.mp3",
+      "durationMs": 9639,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "La pluie s'arrête. Un arc-en-ciel s'ouvre. Mila compte les couleurs avec le doigt. Rouge, jaune, bleu.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 220
+        },
+        {
+          "w": "pluie",
+          "s": 220,
+          "e": 660
+        },
+        {
+          "w": "s'arrête.",
+          "s": 660,
+          "e": 1340
+        },
+        {
+          "w": "Un",
+          "s": 1900,
+          "e": 2540
+        },
+        {
+          "w": "arc-en-ciel",
+          "s": 2540,
+          "e": 3320
+        },
+        {
+          "w": "s'ouvre.",
+          "s": 3320,
+          "e": 3880
+        },
+        {
+          "w": "Mila",
+          "s": 4680,
+          "e": 5320
+        },
+        {
+          "w": "compte",
+          "s": 5320,
+          "e": 5560
+        },
+        {
+          "w": "les",
+          "s": 5560,
+          "e": 5760
+        },
+        {
+          "w": "couleurs",
+          "s": 5760,
+          "e": 6160
+        },
+        {
+          "w": "avec",
+          "s": 6160,
+          "e": 6340
+        },
+        {
+          "w": "le",
+          "s": 6340,
+          "e": 6540
+        },
+        {
+          "w": "doigt",
+          "s": 6540,
+          "e": 6800
+        },
+        {
+          "w": ":",
+          "s": 6800,
+          "e": 7240
+        },
+        {
+          "w": "rouge,",
+          "s": 7240,
+          "e": 7880
+        },
+        {
+          "w": "jaune,",
+          "s": 8260,
+          "e": 8760
+        },
+        {
+          "w": "bleu.",
+          "s": 9140,
+          "e": 9440
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "mila_pluie/audio/p07.mp3",
+      "durationMs": 5407,
+      "matchRatio": 0.95,
+      "precision": 0.95,
+      "missing": [
+        "mila"
+      ],
+      "extra": [
+        "nila"
+      ],
+      "transcript": "À la maison, les bottes sèchent, la robe bleue est un peu mouillée en bas. Nila boit un lait chaud !",
+      "words": [
+        {
+          "w": "À",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "la",
+          "s": 120,
+          "e": 260
+        },
+        {
+          "w": "maison,",
+          "s": 260,
+          "e": 600
+        },
+        {
+          "w": "les",
+          "s": 720,
+          "e": 820
+        },
+        {
+          "w": "bottes",
+          "s": 820,
+          "e": 1160
+        },
+        {
+          "w": "sèchent.",
+          "s": 1160,
+          "e": 1560
+        },
+        {
+          "w": "La",
+          "s": 1760,
+          "e": 1920
+        },
+        {
+          "w": "robe",
+          "s": 1920,
+          "e": 2220
+        },
+        {
+          "w": "bleue",
+          "s": 2220,
+          "e": 2400
+        },
+        {
+          "w": "est",
+          "s": 2400,
+          "e": 2580
+        },
+        {
+          "w": "un",
+          "s": 2580,
+          "e": 2720
+        },
+        {
+          "w": "peu",
+          "s": 2720,
+          "e": 2820
+        },
+        {
+          "w": "mouillée",
+          "s": 2820,
+          "e": 3140
+        },
+        {
+          "w": "en",
+          "s": 3140,
+          "e": 3280
+        },
+        {
+          "w": "bas.",
+          "s": 3280,
+          "e": 3440
+        },
+        {
+          "w": "Mila",
+          "s": 3440,
+          "e": 4140
+        },
+        {
+          "w": "boit",
+          "s": 4140,
+          "e": 4440
+        },
+        {
+          "w": "un",
+          "s": 4440,
+          "e": 4640
+        },
+        {
+          "w": "lait",
+          "s": 4640,
+          "e": 4940
+        },
+        {
+          "w": "chaud.",
+          "s": 4940,
+          "e": 5120
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "mila_pluie/audio/p08.mp3",
+      "durationMs": 3396,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "La pluie peut être un jeu. Mot magique, pluie.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "pluie",
+          "s": 140,
+          "e": 380
+        },
+        {
+          "w": "peut",
+          "s": 380,
+          "e": 540
+        },
+        {
+          "w": "être",
+          "s": 540,
+          "e": 760
+        },
+        {
+          "w": "un",
+          "s": 760,
+          "e": 1020
+        },
+        {
+          "w": "jeu.",
+          "s": 1020,
+          "e": 1240
+        },
+        {
+          "w": "Mot",
+          "s": 1600,
+          "e": 2000
+        },
+        {
+          "w": "magique…",
+          "s": 2000,
+          "e": 2540
+        },
+        {
+          "w": "Pluie.",
+          "s": 3000,
+          "e": 3240
+        }
+      ]
+    }
+  ]
+}
