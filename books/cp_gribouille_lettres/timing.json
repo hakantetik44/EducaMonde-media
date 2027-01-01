@@ -1,0 +1,1373 @@
+{
+  "bookId": "cp_gribouille_lettres",
+  "language": "fr",
+  "voice": "VoxCPM2 actress_D cfg=2.0",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "cp_gribouille_lettres/audio/p01.mp3",
+      "durationMs": 8777,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Gribouille l'écureuil part dans la forêt magique. Des lettres se sont perdues, il fouille sous les feuilles. Je vous retrouverai de A jusqu'à Z, promet-il.",
+      "words": [
+        {
+          "w": "Gribouille",
+          "s": 0,
+          "e": 460
+        },
+        {
+          "w": "l’écureuil",
+          "s": 460,
+          "e": 1040
+        },
+        {
+          "w": "part",
+          "s": 1040,
+          "e": 1220
+        },
+        {
+          "w": "dans",
+          "s": 1220,
+          "e": 1440
+        },
+        {
+          "w": "la",
+          "s": 1440,
+          "e": 1580
+        },
+        {
+          "w": "forêt",
+          "s": 1580,
+          "e": 1880
+        },
+        {
+          "w": "magique.",
+          "s": 1880,
+          "e": 2280
+        },
+        {
+          "w": "Des",
+          "s": 2360,
+          "e": 2820
+        },
+        {
+          "w": "lettres",
+          "s": 2820,
+          "e": 3180
+        },
+        {
+          "w": "se",
+          "s": 3180,
+          "e": 3280
+        },
+        {
+          "w": "sont",
+          "s": 3280,
+          "e": 3460
+        },
+        {
+          "w": "perdues",
+          "s": 3460,
+          "e": 4020
+        },
+        {
+          "w": "!",
+          "s": 4020,
+          "e": 4020
+        },
+        {
+          "w": "Il",
+          "s": 4020,
+          "e": 4460
+        },
+        {
+          "w": "fouille",
+          "s": 4460,
+          "e": 4780
+        },
+        {
+          "w": "sous",
+          "s": 4780,
+          "e": 4920
+        },
+        {
+          "w": "les",
+          "s": 4920,
+          "e": 5040
+        },
+        {
+          "w": "feuilles.",
+          "s": 5040,
+          "e": 5400
+        },
+        {
+          "w": "«",
+          "s": 5400,
+          "e": 5440
+        },
+        {
+          "w": "Je",
+          "s": 5440,
+          "e": 5820
+        },
+        {
+          "w": "vous",
+          "s": 5820,
+          "e": 5960
+        },
+        {
+          "w": "retrouverai,",
+          "s": 5960,
+          "e": 6500
+        },
+        {
+          "w": "de",
+          "s": 6500,
+          "e": 6620
+        },
+        {
+          "w": "A",
+          "s": 6620,
+          "e": 6800
+        },
+        {
+          "w": "jusqu’à",
+          "s": 6800,
+          "e": 7380
+        },
+        {
+          "w": "Z",
+          "s": 7380,
+          "e": 7540
+        },
+        {
+          "w": "»,",
+          "s": 7540,
+          "e": 7740
+        },
+        {
+          "w": "promet-il.",
+          "s": 7740,
+          "e": 8480
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "cp_gribouille_lettres/audio/p02.mp3",
+      "durationMs": 10527,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Dans un arbre creux, la lettre A brille. Gribouille, grimpe et la saisit. A comme arbre, une lettre trouvée. La chasse continue.",
+      "words": [
+        {
+          "w": "Dans",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "un",
+          "s": 100,
+          "e": 260
+        },
+        {
+          "w": "arbre",
+          "s": 260,
+          "e": 640
+        },
+        {
+          "w": "creux,",
+          "s": 640,
+          "e": 1020
+        },
+        {
+          "w": "la",
+          "s": 1020,
+          "e": 1620
+        },
+        {
+          "w": "lettre",
+          "s": 1620,
+          "e": 2020
+        },
+        {
+          "w": "A",
+          "s": 2020,
+          "e": 2200
+        },
+        {
+          "w": "brille.",
+          "s": 2200,
+          "e": 2800
+        },
+        {
+          "w": "Gribouille",
+          "s": 3300,
+          "e": 4060
+        },
+        {
+          "w": "grimpe",
+          "s": 4100,
+          "e": 4860
+        },
+        {
+          "w": "et",
+          "s": 4860,
+          "e": 5000
+        },
+        {
+          "w": "la",
+          "s": 5000,
+          "e": 5140
+        },
+        {
+          "w": "saisit.",
+          "s": 5140,
+          "e": 5660
+        },
+        {
+          "w": "«",
+          "s": 5660,
+          "e": 5680
+        },
+        {
+          "w": "A",
+          "s": 5680,
+          "e": 6260
+        },
+        {
+          "w": "comme",
+          "s": 6260,
+          "e": 6520
+        },
+        {
+          "w": "arbre",
+          "s": 6520,
+          "e": 7180
+        },
+        {
+          "w": "!",
+          "s": 7180,
+          "e": 7180
+        },
+        {
+          "w": "»",
+          "s": 7181,
+          "e": 7181
+        },
+        {
+          "w": "Une",
+          "s": 7180,
+          "e": 7680
+        },
+        {
+          "w": "lettre",
+          "s": 7680,
+          "e": 8220
+        },
+        {
+          "w": "trouvée.",
+          "s": 8220,
+          "e": 8700
+        },
+        {
+          "w": "La",
+          "s": 8820,
+          "e": 9440
+        },
+        {
+          "w": "chasse",
+          "s": 9440,
+          "e": 9800
+        },
+        {
+          "w": "continue.",
+          "s": 9800,
+          "e": 10060
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "cp_gribouille_lettres/audio/p03.mp3",
+      "durationMs": 10371,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "La lettre B se cache dans le buisson. Gribouille écarte les branches. B comme buisson, il rit. Chercher des lettres, c'est jouer avec les sons.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "lettre",
+          "s": 100,
+          "e": 440
+        },
+        {
+          "w": "B",
+          "s": 440,
+          "e": 520
+        },
+        {
+          "w": "se",
+          "s": 520,
+          "e": 1040
+        },
+        {
+          "w": "cache",
+          "s": 1040,
+          "e": 1380
+        },
+        {
+          "w": "dans",
+          "s": 1380,
+          "e": 1540
+        },
+        {
+          "w": "le",
+          "s": 1540,
+          "e": 1640
+        },
+        {
+          "w": "buisson.",
+          "s": 1640,
+          "e": 2020
+        },
+        {
+          "w": "Gribouille",
+          "s": 2600,
+          "e": 3200
+        },
+        {
+          "w": "écarte",
+          "s": 3200,
+          "e": 3580
+        },
+        {
+          "w": "les",
+          "s": 3580,
+          "e": 3740
+        },
+        {
+          "w": "branches.",
+          "s": 3740,
+          "e": 4020
+        },
+        {
+          "w": "«",
+          "s": 4020,
+          "e": 4320
+        },
+        {
+          "w": "B",
+          "s": 4320,
+          "e": 4700
+        },
+        {
+          "w": "comme",
+          "s": 4700,
+          "e": 5020
+        },
+        {
+          "w": "buisson",
+          "s": 5020,
+          "e": 5480
+        },
+        {
+          "w": "!",
+          "s": 5480,
+          "e": 5550
+        },
+        {
+          "w": "»",
+          "s": 5550,
+          "e": 5620
+        },
+        {
+          "w": "Il",
+          "s": 5620,
+          "e": 6100
+        },
+        {
+          "w": "rit.",
+          "s": 6100,
+          "e": 6400
+        },
+        {
+          "w": "Chercher",
+          "s": 7380,
+          "e": 7980
+        },
+        {
+          "w": "des",
+          "s": 7980,
+          "e": 8100
+        },
+        {
+          "w": "lettres,",
+          "s": 8100,
+          "e": 8560
+        },
+        {
+          "w": "c’est",
+          "s": 8560,
+          "e": 9040
+        },
+        {
+          "w": "jouer",
+          "s": 9040,
+          "e": 9220
+        },
+        {
+          "w": "avec",
+          "s": 9220,
+          "e": 9700
+        },
+        {
+          "w": "les",
+          "s": 9700,
+          "e": 9940
+        },
+        {
+          "w": "sons.",
+          "s": 9940,
+          "e": 10140
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "cp_gribouille_lettres/audio/p04.mp3",
+      "durationMs": 11337,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [
+        "deux"
+      ],
+      "transcript": "Près des champignons, voilà la lettre C, C comme champignon. Gribouille glisse C dans son sac. De deux à Y, d'autres lettres l'attendent encore.",
+      "words": [
+        {
+          "w": "Près",
+          "s": 0,
+          "e": 320
+        },
+        {
+          "w": "des",
+          "s": 320,
+          "e": 500
+        },
+        {
+          "w": "champignons,",
+          "s": 500,
+          "e": 1240
+        },
+        {
+          "w": "voilà",
+          "s": 1240,
+          "e": 1840
+        },
+        {
+          "w": "la",
+          "s": 1840,
+          "e": 2120
+        },
+        {
+          "w": "lettre",
+          "s": 2120,
+          "e": 2500
+        },
+        {
+          "w": "C.",
+          "s": 2500,
+          "e": 2580
+        },
+        {
+          "w": "«",
+          "s": 2580,
+          "e": 2840
+        },
+        {
+          "w": "C",
+          "s": 2840,
+          "e": 3280
+        },
+        {
+          "w": "comme",
+          "s": 3280,
+          "e": 3840
+        },
+        {
+          "w": "champignon",
+          "s": 3840,
+          "e": 4620
+        },
+        {
+          "w": "!",
+          "s": 4620,
+          "e": 5150
+        },
+        {
+          "w": "»",
+          "s": 5150,
+          "e": 5680
+        },
+        {
+          "w": "Gribouille",
+          "s": 5680,
+          "e": 6240
+        },
+        {
+          "w": "glisse",
+          "s": 6240,
+          "e": 6800
+        },
+        {
+          "w": "C",
+          "s": 6800,
+          "e": 7040
+        },
+        {
+          "w": "dans",
+          "s": 7040,
+          "e": 7460
+        },
+        {
+          "w": "son",
+          "s": 7460,
+          "e": 7720
+        },
+        {
+          "w": "sac.",
+          "s": 7720,
+          "e": 7960
+        },
+        {
+          "w": "De",
+          "s": 8240,
+          "e": 8780
+        },
+        {
+          "w": "D",
+          "s": 8780,
+          "e": 9000
+        },
+        {
+          "w": "à",
+          "s": 9000,
+          "e": 9160
+        },
+        {
+          "w": "Y,",
+          "s": 9160,
+          "e": 9220
+        },
+        {
+          "w": "d’autres",
+          "s": 9400,
+          "e": 9840
+        },
+        {
+          "w": "lettres",
+          "s": 9840,
+          "e": 10240
+        },
+        {
+          "w": "l’attendent",
+          "s": 10240,
+          "e": 10700
+        },
+        {
+          "w": "encore.",
+          "s": 10700,
+          "e": 10860
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "cp_gribouille_lettres/audio/p05.mp3",
+      "durationMs": 8777,
+      "matchRatio": 1.0,
+      "missing": [
+        "ami"
+      ],
+      "extra": [
+        "amis"
+      ],
+      "transcript": "Un petit lapin aide Gribouille. Ensemble, ils ramassent encore des lettres. Merci, amis ! Apprendre l'alphabet, c'est plus facile à deux.",
+      "words": [
+        {
+          "w": "Un",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "petit",
+          "s": 100,
+          "e": 340
+        },
+        {
+          "w": "lapin",
+          "s": 340,
+          "e": 800
+        },
+        {
+          "w": "aide",
+          "s": 800,
+          "e": 1140
+        },
+        {
+          "w": "Gribouille.",
+          "s": 1140,
+          "e": 1800
+        },
+        {
+          "w": "Ensemble,",
+          "s": 2400,
+          "e": 2880
+        },
+        {
+          "w": "ils",
+          "s": 2900,
+          "e": 3200
+        },
+        {
+          "w": "ramassent",
+          "s": 3200,
+          "e": 3680
+        },
+        {
+          "w": "encore",
+          "s": 3680,
+          "e": 3860
+        },
+        {
+          "w": "des",
+          "s": 3860,
+          "e": 4140
+        },
+        {
+          "w": "lettres.",
+          "s": 4140,
+          "e": 4520
+        },
+        {
+          "w": "«",
+          "s": 4520,
+          "e": 4520
+        },
+        {
+          "w": "Merci,",
+          "s": 4520,
+          "e": 4940
+        },
+        {
+          "w": "ami",
+          "s": 5000,
+          "e": 5200
+        },
+        {
+          "w": "!",
+          "s": 5200,
+          "e": 5320
+        },
+        {
+          "w": "»",
+          "s": 5320,
+          "e": 5440
+        },
+        {
+          "w": "Apprendre",
+          "s": 5440,
+          "e": 6340
+        },
+        {
+          "w": "l’alphabet,",
+          "s": 6340,
+          "e": 7020
+        },
+        {
+          "w": "c’est",
+          "s": 7180,
+          "e": 7440
+        },
+        {
+          "w": "plus",
+          "s": 7440,
+          "e": 7600
+        },
+        {
+          "w": "facile",
+          "s": 7600,
+          "e": 8100
+        },
+        {
+          "w": "à",
+          "s": 8100,
+          "e": 8240
+        },
+        {
+          "w": "deux.",
+          "s": 8240,
+          "e": 8380
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "cp_gribouille_lettres/audio/p06.mp3",
+      "durationMs": 9900,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le sac se remplit, Gribouille range bien chaque lettre, il compte presque tout l'alphabet, il manque encore la dernière, le Z.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "sac",
+          "s": 120,
+          "e": 420
+        },
+        {
+          "w": "se",
+          "s": 420,
+          "e": 640
+        },
+        {
+          "w": "remplit.",
+          "s": 640,
+          "e": 1260
+        },
+        {
+          "w": "Gribouille",
+          "s": 1320,
+          "e": 2280
+        },
+        {
+          "w": "range",
+          "s": 2280,
+          "e": 2540
+        },
+        {
+          "w": "bien",
+          "s": 2540,
+          "e": 2780
+        },
+        {
+          "w": "chaque",
+          "s": 2780,
+          "e": 3100
+        },
+        {
+          "w": "lettre.",
+          "s": 3100,
+          "e": 3620
+        },
+        {
+          "w": "Il",
+          "s": 3640,
+          "e": 4060
+        },
+        {
+          "w": "compte",
+          "s": 4060,
+          "e": 4460
+        },
+        {
+          "w": ":",
+          "s": 4460,
+          "e": 4460
+        },
+        {
+          "w": "presque",
+          "s": 4460,
+          "e": 5060
+        },
+        {
+          "w": "tout",
+          "s": 5060,
+          "e": 5520
+        },
+        {
+          "w": "l’alphabet",
+          "s": 5520,
+          "e": 6060
+        },
+        {
+          "w": "!",
+          "s": 6060,
+          "e": 6280
+        },
+        {
+          "w": "Il",
+          "s": 6280,
+          "e": 6840
+        },
+        {
+          "w": "manque",
+          "s": 6840,
+          "e": 7160
+        },
+        {
+          "w": "encore",
+          "s": 7160,
+          "e": 7780
+        },
+        {
+          "w": "la",
+          "s": 7780,
+          "e": 8320
+        },
+        {
+          "w": "dernière…",
+          "s": 8320,
+          "e": 8760
+        },
+        {
+          "w": "le",
+          "s": 8800,
+          "e": 9200
+        },
+        {
+          "w": "Z.",
+          "s": 9200,
+          "e": 9320
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "cp_gribouille_lettres/audio/p07.mp3",
+      "durationMs": 8620,
+      "matchRatio": 0.9583,
+      "missing": [
+        "est",
+        "monte"
+      ],
+      "extra": [
+        "zeche",
+        "montez"
+      ],
+      "transcript": "Le zèche tout en haut du grand sapin. Montez, gribouille, crient les oiseaux. L'écureuil grimpe avec courage. Dernière lettre de A à Z.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "Z",
+          "s": 100,
+          "e": 320
+        },
+        {
+          "w": "est",
+          "s": 320,
+          "e": 320
+        },
+        {
+          "w": "tout",
+          "s": 320,
+          "e": 460
+        },
+        {
+          "w": "en",
+          "s": 460,
+          "e": 640
+        },
+        {
+          "w": "haut",
+          "s": 640,
+          "e": 800
+        },
+        {
+          "w": "du",
+          "s": 800,
+          "e": 920
+        },
+        {
+          "w": "grand",
+          "s": 920,
+          "e": 1080
+        },
+        {
+          "w": "sapin.",
+          "s": 1080,
+          "e": 1480
+        },
+        {
+          "w": "«",
+          "s": 1480,
+          "e": 1720
+        },
+        {
+          "w": "Monte,",
+          "s": 1720,
+          "e": 2200
+        },
+        {
+          "w": "Gribouille",
+          "s": 2220,
+          "e": 2760
+        },
+        {
+          "w": "!",
+          "s": 2760,
+          "e": 2790
+        },
+        {
+          "w": "»",
+          "s": 2790,
+          "e": 2820
+        },
+        {
+          "w": "crient",
+          "s": 2820,
+          "e": 3240
+        },
+        {
+          "w": "les",
+          "s": 3240,
+          "e": 3300
+        },
+        {
+          "w": "oiseaux.",
+          "s": 3300,
+          "e": 3720
+        },
+        {
+          "w": "L’écureuil",
+          "s": 3760,
+          "e": 4660
+        },
+        {
+          "w": "grimpe",
+          "s": 4660,
+          "e": 5100
+        },
+        {
+          "w": "avec",
+          "s": 5100,
+          "e": 5220
+        },
+        {
+          "w": "courage.",
+          "s": 5220,
+          "e": 5600
+        },
+        {
+          "w": "Dernière",
+          "s": 6280,
+          "e": 6760
+        },
+        {
+          "w": "lettre",
+          "s": 6760,
+          "e": 7100
+        },
+        {
+          "w": "de",
+          "s": 7100,
+          "e": 7240
+        },
+        {
+          "w": "A",
+          "s": 7240,
+          "e": 7500
+        },
+        {
+          "w": "à",
+          "s": 7500,
+          "e": 7680
+        },
+        {
+          "w": "Z",
+          "s": 7680,
+          "e": 8060
+        },
+        {
+          "w": "!",
+          "s": 8060,
+          "e": 8620
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "cp_gribouille_lettres/audio/p08.mp3",
+      "durationMs": 9091,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Ça y est, de A à Z, l'alphabet est complet, les lettres brillent. Merci mes amis, murmure Gribouille, chaque lettre aide à lire.",
+      "words": [
+        {
+          "w": "Ça",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "y",
+          "s": 120,
+          "e": 240
+        },
+        {
+          "w": "est",
+          "s": 240,
+          "e": 480
+        },
+        {
+          "w": "!",
+          "s": 480,
+          "e": 520
+        },
+        {
+          "w": "De",
+          "s": 520,
+          "e": 880
+        },
+        {
+          "w": "A",
+          "s": 880,
+          "e": 1180
+        },
+        {
+          "w": "à",
+          "s": 1180,
+          "e": 1360
+        },
+        {
+          "w": "Z,",
+          "s": 1360,
+          "e": 1780
+        },
+        {
+          "w": "l’alphabet",
+          "s": 2020,
+          "e": 2760
+        },
+        {
+          "w": "est",
+          "s": 2760,
+          "e": 3000
+        },
+        {
+          "w": "complet.",
+          "s": 3000,
+          "e": 3320
+        },
+        {
+          "w": "Les",
+          "s": 3500,
+          "e": 3800
+        },
+        {
+          "w": "lettres",
+          "s": 3800,
+          "e": 4160
+        },
+        {
+          "w": "brillent.",
+          "s": 4160,
+          "e": 4660
+        },
+        {
+          "w": "«",
+          "s": 4660,
+          "e": 4800
+        },
+        {
+          "w": "Merci,",
+          "s": 4800,
+          "e": 5400
+        },
+        {
+          "w": "mes",
+          "s": 5400,
+          "e": 5600
+        },
+        {
+          "w": "amis",
+          "s": 5600,
+          "e": 5920
+        },
+        {
+          "w": "!",
+          "s": 5920,
+          "e": 5990
+        },
+        {
+          "w": "»",
+          "s": 5990,
+          "e": 6060
+        },
+        {
+          "w": "murmure",
+          "s": 6060,
+          "e": 6720
+        },
+        {
+          "w": "Gribouille.",
+          "s": 6720,
+          "e": 7200
+        },
+        {
+          "w": "Chaque",
+          "s": 7320,
+          "e": 7820
+        },
+        {
+          "w": "lettre",
+          "s": 7820,
+          "e": 8260
+        },
+        {
+          "w": "aide",
+          "s": 8260,
+          "e": 8460
+        },
+        {
+          "w": "à",
+          "s": 8460,
+          "e": 8600
+        },
+        {
+          "w": "lire.",
+          "s": 8600,
+          "e": 8800
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "cp_gribouille_lettres/audio/p09.mp3",
+      "durationMs": 6374,
+      "matchRatio": 1.0,
+      "missing": [
+        "demain"
+      ],
+      "extra": [
+        "seulement"
+      ],
+      "transcript": "Gribouille rêve déjà de son premier livre. Les lettres dansent dans sa tête. Seulement, il pourra lire pour de vrai.",
+      "words": [
+        {
+          "w": "Gribouille",
+          "s": 0,
+          "e": 380
+        },
+        {
+          "w": "rêve",
+          "s": 380,
+          "e": 800
+        },
+        {
+          "w": "déjà",
+          "s": 800,
+          "e": 1000
+        },
+        {
+          "w": "de",
+          "s": 1000,
+          "e": 1220
+        },
+        {
+          "w": "son",
+          "s": 1220,
+          "e": 1400
+        },
+        {
+          "w": "premier",
+          "s": 1400,
+          "e": 1800
+        },
+        {
+          "w": "livre.",
+          "s": 1800,
+          "e": 2100
+        },
+        {
+          "w": "Les",
+          "s": 2220,
+          "e": 2700
+        },
+        {
+          "w": "lettres",
+          "s": 2700,
+          "e": 3080
+        },
+        {
+          "w": "dansent",
+          "s": 3080,
+          "e": 3400
+        },
+        {
+          "w": "dans",
+          "s": 3400,
+          "e": 3480
+        },
+        {
+          "w": "sa",
+          "s": 3480,
+          "e": 3600
+        },
+        {
+          "w": "tête.",
+          "s": 3600,
+          "e": 3820
+        },
+        {
+          "w": "Demain,",
+          "s": 4260,
+          "e": 4740
+        },
+        {
+          "w": "il",
+          "s": 4740,
+          "e": 4880
+        },
+        {
+          "w": "pourra",
+          "s": 4880,
+          "e": 5100
+        },
+        {
+          "w": "lire",
+          "s": 5100,
+          "e": 5420
+        },
+        {
+          "w": "pour",
+          "s": 5420,
+          "e": 5700
+        },
+        {
+          "w": "de",
+          "s": 5700,
+          "e": 5800
+        },
+        {
+          "w": "vrai.",
+          "s": 5800,
+          "e": 6080
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "cp_gribouille_lettres/audio/p10.mp3",
+      "durationMs": 7340,
+      "matchRatio": 1.0,
+      "missing": [
+        "gribouille"
+      ],
+      "extra": [
+        "ribouille"
+      ],
+      "transcript": "dans son nid douillet. Ribouille s'endort. Le sac de lettres est bien fermé. « Bonne nuit, petit lecteur ! »",
+      "words": [
+        {
+          "w": "Dans",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "son",
+          "s": 120,
+          "e": 320
+        },
+        {
+          "w": "nid",
+          "s": 320,
+          "e": 540
+        },
+        {
+          "w": "douillet,",
+          "s": 540,
+          "e": 880
+        },
+        {
+          "w": "Gribouille",
+          "s": 1260,
+          "e": 1660
+        },
+        {
+          "w": "s’endort.",
+          "s": 1660,
+          "e": 2200
+        },
+        {
+          "w": "Le",
+          "s": 2380,
+          "e": 2780
+        },
+        {
+          "w": "sac",
+          "s": 2780,
+          "e": 3120
+        },
+        {
+          "w": "de",
+          "s": 3120,
+          "e": 3200
+        },
+        {
+          "w": "lettres",
+          "s": 3200,
+          "e": 3600
+        },
+        {
+          "w": "est",
+          "s": 3600,
+          "e": 3760
+        },
+        {
+          "w": "bien",
+          "s": 3760,
+          "e": 3960
+        },
+        {
+          "w": "fermé.",
+          "s": 3960,
+          "e": 4420
+        },
+        {
+          "w": "Bonne",
+          "s": 4840,
+          "e": 5200
+        },
+        {
+          "w": "nuit,",
+          "s": 5200,
+          "e": 5400
+        },
+        {
+          "w": "petit",
+          "s": 6220,
+          "e": 6620
+        },
+        {
+          "w": "lecteur",
+          "s": 6620,
+          "e": 7020
+        },
+        {
+          "w": "!",
+          "s": 7020,
+          "e": 7340
+        }
+      ]
+    }
+  ]
+}

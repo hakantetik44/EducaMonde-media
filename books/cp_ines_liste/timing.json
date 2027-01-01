@@ -1,0 +1,2721 @@
+{
+  "bookId": "cp_ines_liste",
+  "language": "fr",
+  "voice": "VoxCPM2 actress_D cfg=2.0",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "cp_ines_liste/audio/p01.mp3",
+      "durationMs": 13531,
+      "matchRatio": 1.0,
+      "missing": [
+        "voie"
+      ],
+      "extra": [
+        "voit"
+      ],
+      "transcript": "Le matin, maman pose une feuille sur la table. Elle écrit lentement pour qu'Inès voit chaque lettre. Inès a le même bandeau, le même gilet crème. Elle ne court pas autour de la table. Elle regarde le crayon.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "matin,",
+          "s": 120,
+          "e": 440
+        },
+        {
+          "w": "maman",
+          "s": 600,
+          "e": 1480
+        },
+        {
+          "w": "pose",
+          "s": 1480,
+          "e": 1720
+        },
+        {
+          "w": "une",
+          "s": 1720,
+          "e": 1900
+        },
+        {
+          "w": "feuille",
+          "s": 1900,
+          "e": 2220
+        },
+        {
+          "w": "sur",
+          "s": 2220,
+          "e": 2340
+        },
+        {
+          "w": "la",
+          "s": 2340,
+          "e": 2500
+        },
+        {
+          "w": "table.",
+          "s": 2500,
+          "e": 2780
+        },
+        {
+          "w": "Elle",
+          "s": 3300,
+          "e": 3780
+        },
+        {
+          "w": "écrit",
+          "s": 3780,
+          "e": 3980
+        },
+        {
+          "w": "lentement,",
+          "s": 3980,
+          "e": 4520
+        },
+        {
+          "w": "pour",
+          "s": 4520,
+          "e": 5120
+        },
+        {
+          "w": "qu'Inès",
+          "s": 5120,
+          "e": 5500
+        },
+        {
+          "w": "voie",
+          "s": 5500,
+          "e": 5760
+        },
+        {
+          "w": "chaque",
+          "s": 5760,
+          "e": 6080
+        },
+        {
+          "w": "lettre.",
+          "s": 6080,
+          "e": 6620
+        },
+        {
+          "w": "Inès",
+          "s": 6720,
+          "e": 7200
+        },
+        {
+          "w": "a",
+          "s": 7200,
+          "e": 7320
+        },
+        {
+          "w": "le",
+          "s": 7320,
+          "e": 7440
+        },
+        {
+          "w": "même",
+          "s": 7440,
+          "e": 7660
+        },
+        {
+          "w": "bandeau,",
+          "s": 7660,
+          "e": 8120
+        },
+        {
+          "w": "le",
+          "s": 8140,
+          "e": 8480
+        },
+        {
+          "w": "même",
+          "s": 8480,
+          "e": 8720
+        },
+        {
+          "w": "gilet",
+          "s": 8720,
+          "e": 9040
+        },
+        {
+          "w": "crème.",
+          "s": 9040,
+          "e": 9360
+        },
+        {
+          "w": "Elle",
+          "s": 9540,
+          "e": 10020
+        },
+        {
+          "w": "ne",
+          "s": 10020,
+          "e": 10120
+        },
+        {
+          "w": "court",
+          "s": 10120,
+          "e": 10340
+        },
+        {
+          "w": "pas",
+          "s": 10340,
+          "e": 10540
+        },
+        {
+          "w": "autour",
+          "s": 10540,
+          "e": 10740
+        },
+        {
+          "w": "de",
+          "s": 10740,
+          "e": 10940
+        },
+        {
+          "w": "la",
+          "s": 10940,
+          "e": 11000
+        },
+        {
+          "w": "table.",
+          "s": 11000,
+          "e": 11280
+        },
+        {
+          "w": "Elle",
+          "s": 11540,
+          "e": 12020
+        },
+        {
+          "w": "regarde",
+          "s": 12020,
+          "e": 12400
+        },
+        {
+          "w": "le",
+          "s": 12400,
+          "e": 12800
+        },
+        {
+          "w": "crayon.",
+          "s": 12800,
+          "e": 13320
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "cp_ines_liste/audio/p02.mp3",
+      "durationMs": 12878,
+      "matchRatio": 1.0,
+      "missing": [
+        "pommes"
+      ],
+      "extra": [
+        "pomme"
+      ],
+      "transcript": "Trois lignes, trois mots, pain en haut, lait au milieu, pomme en bas. Inès compte sur ses doigts, un, deux, trois, pas quatre, pas dix. La liste est courte et c'est voulu.",
+      "words": [
+        {
+          "w": "Trois",
+          "s": 0,
+          "e": 260
+        },
+        {
+          "w": "lignes.",
+          "s": 260,
+          "e": 660
+        },
+        {
+          "w": "Trois",
+          "s": 660,
+          "e": 1120
+        },
+        {
+          "w": "mots.",
+          "s": 1120,
+          "e": 1320
+        },
+        {
+          "w": "PAIN",
+          "s": 1420,
+          "e": 1820
+        },
+        {
+          "w": "en",
+          "s": 1820,
+          "e": 2060
+        },
+        {
+          "w": "haut.",
+          "s": 2060,
+          "e": 2320
+        },
+        {
+          "w": "LAIT",
+          "s": 2400,
+          "e": 2960
+        },
+        {
+          "w": "au",
+          "s": 2960,
+          "e": 3100
+        },
+        {
+          "w": "milieu.",
+          "s": 3100,
+          "e": 3440
+        },
+        {
+          "w": "POMMES",
+          "s": 3620,
+          "e": 4120
+        },
+        {
+          "w": "en",
+          "s": 4120,
+          "e": 4280
+        },
+        {
+          "w": "bas.",
+          "s": 4280,
+          "e": 4480
+        },
+        {
+          "w": "Inès",
+          "s": 4760,
+          "e": 5300
+        },
+        {
+          "w": "compte",
+          "s": 5300,
+          "e": 5560
+        },
+        {
+          "w": "sur",
+          "s": 5560,
+          "e": 5920
+        },
+        {
+          "w": "ses",
+          "s": 5920,
+          "e": 6120
+        },
+        {
+          "w": "doigts",
+          "s": 6120,
+          "e": 6560
+        },
+        {
+          "w": ":",
+          "s": 6560,
+          "e": 6560
+        },
+        {
+          "w": "un,",
+          "s": 6560,
+          "e": 6960
+        },
+        {
+          "w": "deux,",
+          "s": 7140,
+          "e": 7500
+        },
+        {
+          "w": "trois.",
+          "s": 7680,
+          "e": 8140
+        },
+        {
+          "w": "Pas",
+          "s": 8300,
+          "e": 8640
+        },
+        {
+          "w": "quatre.",
+          "s": 8640,
+          "e": 9020
+        },
+        {
+          "w": "Pas",
+          "s": 9160,
+          "e": 9480
+        },
+        {
+          "w": "dix.",
+          "s": 9480,
+          "e": 9760
+        },
+        {
+          "w": "La",
+          "s": 9980,
+          "e": 10520
+        },
+        {
+          "w": "liste",
+          "s": 10520,
+          "e": 11000
+        },
+        {
+          "w": "est",
+          "s": 11000,
+          "e": 11040
+        },
+        {
+          "w": "courte,",
+          "s": 11000,
+          "e": 11560
+        },
+        {
+          "w": "et",
+          "s": 11560,
+          "e": 11920
+        },
+        {
+          "w": "c'est",
+          "s": 11920,
+          "e": 12220
+        },
+        {
+          "w": "voulu.",
+          "s": 12220,
+          "e": 12580
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "cp_ines_liste/audio/p03.mp3",
+      "durationMs": 8150,
+      "matchRatio": 1.0,
+      "missing": [
+        "pain"
+      ],
+      "extra": [
+        "payne"
+      ],
+      "transcript": "Ines lit la première ligne, Payne. Elle connaît ce mot depuis la boulangerie. Elle pose le doigt sous la ligne pour ne pas descendre trop vite.",
+      "words": [
+        {
+          "w": "Inès",
+          "s": 0,
+          "e": 220
+        },
+        {
+          "w": "lit",
+          "s": 220,
+          "e": 460
+        },
+        {
+          "w": "la",
+          "s": 460,
+          "e": 720
+        },
+        {
+          "w": "première",
+          "s": 720,
+          "e": 960
+        },
+        {
+          "w": "ligne.",
+          "s": 960,
+          "e": 1300
+        },
+        {
+          "w": "«",
+          "s": 1300,
+          "e": 1440
+        },
+        {
+          "w": "Pain.",
+          "s": 1440,
+          "e": 1920
+        },
+        {
+          "w": "»",
+          "s": 1920,
+          "e": 2440
+        },
+        {
+          "w": "Elle",
+          "s": 2440,
+          "e": 2900
+        },
+        {
+          "w": "connaît",
+          "s": 2900,
+          "e": 3260
+        },
+        {
+          "w": "ce",
+          "s": 3260,
+          "e": 3320
+        },
+        {
+          "w": "mot",
+          "s": 3320,
+          "e": 3520
+        },
+        {
+          "w": "depuis",
+          "s": 3520,
+          "e": 3720
+        },
+        {
+          "w": "la",
+          "s": 3720,
+          "e": 3920
+        },
+        {
+          "w": "boulangerie.",
+          "s": 3920,
+          "e": 4480
+        },
+        {
+          "w": "Elle",
+          "s": 4520,
+          "e": 4920
+        },
+        {
+          "w": "pose",
+          "s": 4920,
+          "e": 5180
+        },
+        {
+          "w": "le",
+          "s": 5180,
+          "e": 5300
+        },
+        {
+          "w": "doigt",
+          "s": 5300,
+          "e": 5560
+        },
+        {
+          "w": "sous",
+          "s": 5560,
+          "e": 5680
+        },
+        {
+          "w": "la",
+          "s": 5680,
+          "e": 5820
+        },
+        {
+          "w": "ligne,",
+          "s": 5820,
+          "e": 6060
+        },
+        {
+          "w": "pour",
+          "s": 6060,
+          "e": 6500
+        },
+        {
+          "w": "ne",
+          "s": 6500,
+          "e": 6620
+        },
+        {
+          "w": "pas",
+          "s": 6620,
+          "e": 6800
+        },
+        {
+          "w": "descendre",
+          "s": 6800,
+          "e": 7280
+        },
+        {
+          "w": "trop",
+          "s": 7280,
+          "e": 7460
+        },
+        {
+          "w": "vite.",
+          "s": 7460,
+          "e": 7720
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "cp_ines_liste/audio/p04.mp3",
+      "durationMs": 11990,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [
+        "light",
+        "est"
+      ],
+      "transcript": "Deuxième ligne, light. Inès entend le son « est », le même que dans « mais ». « Lait » dit-elle. Maman ne donne pas la réponse avant. Elle attend la voix d'Inès.",
+      "words": [
+        {
+          "w": "Deuxième",
+          "s": 0,
+          "e": 360
+        },
+        {
+          "w": "ligne",
+          "s": 360,
+          "e": 560
+        },
+        {
+          "w": ":",
+          "s": 560,
+          "e": 800
+        },
+        {
+          "w": "LAIT.",
+          "s": 800,
+          "e": 1400
+        },
+        {
+          "w": "Inès",
+          "s": 2900,
+          "e": 3320
+        },
+        {
+          "w": "entend",
+          "s": 3320,
+          "e": 3580
+        },
+        {
+          "w": "le",
+          "s": 3580,
+          "e": 3820
+        },
+        {
+          "w": "son",
+          "s": 3820,
+          "e": 4060
+        },
+        {
+          "w": "ai,",
+          "s": 4160,
+          "e": 4340
+        },
+        {
+          "w": "le",
+          "s": 4460,
+          "e": 5060
+        },
+        {
+          "w": "même",
+          "s": 5060,
+          "e": 5220
+        },
+        {
+          "w": "que",
+          "s": 5220,
+          "e": 5400
+        },
+        {
+          "w": "dans",
+          "s": 5400,
+          "e": 5560
+        },
+        {
+          "w": "mais.",
+          "s": 5620,
+          "e": 5760
+        },
+        {
+          "w": "«",
+          "s": 5760,
+          "e": 6280
+        },
+        {
+          "w": "Lait",
+          "s": 6280,
+          "e": 6420
+        },
+        {
+          "w": "»,",
+          "s": 6420,
+          "e": 6480
+        },
+        {
+          "w": "dit-elle.",
+          "s": 6480,
+          "e": 6960
+        },
+        {
+          "w": "Maman",
+          "s": 7420,
+          "e": 7840
+        },
+        {
+          "w": "ne",
+          "s": 7840,
+          "e": 8020
+        },
+        {
+          "w": "donne",
+          "s": 8020,
+          "e": 8280
+        },
+        {
+          "w": "pas",
+          "s": 8280,
+          "e": 8500
+        },
+        {
+          "w": "la",
+          "s": 8500,
+          "e": 8640
+        },
+        {
+          "w": "réponse",
+          "s": 8640,
+          "e": 8940
+        },
+        {
+          "w": "avant.",
+          "s": 8940,
+          "e": 9380
+        },
+        {
+          "w": "Elle",
+          "s": 10000,
+          "e": 10420
+        },
+        {
+          "w": "attend",
+          "s": 10420,
+          "e": 10700
+        },
+        {
+          "w": "la",
+          "s": 10700,
+          "e": 10900
+        },
+        {
+          "w": "voix",
+          "s": 10900,
+          "e": 11100
+        },
+        {
+          "w": "d'Inès.",
+          "s": 11100,
+          "e": 11500
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "cp_ines_liste/audio/p05.mp3",
+      "durationMs": 10867,
+      "matchRatio": 0.9545,
+      "missing": [
+        "pommes",
+        "pom",
+        "mes",
+        "pommes",
+        "mots",
+        "lus"
+      ],
+      "extra": [
+        "pomme",
+        "pomme",
+        "mai",
+        "pomme",
+        "mollus"
+      ],
+      "transcript": "Troisième ligne, pomme, deux morceaux, pomme, puis mai, Inès les dit séparément, puis ensemble, pomme, trois mollus, aucun n'a été sauté.",
+      "words": [
+        {
+          "w": "Troisième",
+          "s": 0,
+          "e": 420
+        },
+        {
+          "w": "ligne",
+          "s": 420,
+          "e": 740
+        },
+        {
+          "w": ":",
+          "s": 740,
+          "e": 1000
+        },
+        {
+          "w": "POMMES.",
+          "s": 1000,
+          "e": 1540
+        },
+        {
+          "w": "Deux",
+          "s": 1660,
+          "e": 2340
+        },
+        {
+          "w": "morceaux.",
+          "s": 2340,
+          "e": 2880
+        },
+        {
+          "w": "Pom,",
+          "s": 2880,
+          "e": 3620
+        },
+        {
+          "w": "puis",
+          "s": 3740,
+          "e": 4240
+        },
+        {
+          "w": "mes.",
+          "s": 4240,
+          "e": 4500
+        },
+        {
+          "w": "Inès",
+          "s": 4600,
+          "e": 5340
+        },
+        {
+          "w": "les",
+          "s": 5340,
+          "e": 5440
+        },
+        {
+          "w": "dit",
+          "s": 5440,
+          "e": 5600
+        },
+        {
+          "w": "séparément,",
+          "s": 5600,
+          "e": 6140
+        },
+        {
+          "w": "puis",
+          "s": 6220,
+          "e": 6720
+        },
+        {
+          "w": "ensemble.",
+          "s": 6720,
+          "e": 7040
+        },
+        {
+          "w": "«",
+          "s": 7040,
+          "e": 7340
+        },
+        {
+          "w": "Pommes.",
+          "s": 7340,
+          "e": 8120
+        },
+        {
+          "w": "»",
+          "s": 8120,
+          "e": 8200
+        },
+        {
+          "w": "Trois",
+          "s": 8200,
+          "e": 8680
+        },
+        {
+          "w": "mots",
+          "s": 8680,
+          "e": 8680
+        },
+        {
+          "w": "lus.",
+          "s": 8680,
+          "e": 9120
+        },
+        {
+          "w": "Aucun",
+          "s": 9260,
+          "e": 9700
+        },
+        {
+          "w": "n'a",
+          "s": 9700,
+          "e": 10020
+        },
+        {
+          "w": "été",
+          "s": 10020,
+          "e": 10160
+        },
+        {
+          "w": "sauté.",
+          "s": 10160,
+          "e": 10560
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "cp_ines_liste/audio/p06.mp3",
+      "durationMs": 11442,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Inès reprend du haut vers le bas. Pain, lait, pommes, son doigt suit l'ordre. Si elle a envie de commencer par les pommes, elle se retient. Une liste se lit comme elle est écrite.",
+      "words": [
+        {
+          "w": "Inès",
+          "s": 0,
+          "e": 420
+        },
+        {
+          "w": "reprend",
+          "s": 420,
+          "e": 980
+        },
+        {
+          "w": "du",
+          "s": 980,
+          "e": 1120
+        },
+        {
+          "w": "haut",
+          "s": 1120,
+          "e": 1300
+        },
+        {
+          "w": "vers",
+          "s": 1300,
+          "e": 1440
+        },
+        {
+          "w": "le",
+          "s": 1440,
+          "e": 1620
+        },
+        {
+          "w": "bas.",
+          "s": 1620,
+          "e": 1820
+        },
+        {
+          "w": "Pain,",
+          "s": 2620,
+          "e": 3040
+        },
+        {
+          "w": "lait,",
+          "s": 3040,
+          "e": 3460
+        },
+        {
+          "w": "pommes.",
+          "s": 3460,
+          "e": 4040
+        },
+        {
+          "w": "Son",
+          "s": 4140,
+          "e": 4560
+        },
+        {
+          "w": "doigt",
+          "s": 4560,
+          "e": 4800
+        },
+        {
+          "w": "suit",
+          "s": 4800,
+          "e": 5020
+        },
+        {
+          "w": "l'ordre.",
+          "s": 5020,
+          "e": 5380
+        },
+        {
+          "w": "Si",
+          "s": 5720,
+          "e": 6140
+        },
+        {
+          "w": "elle",
+          "s": 6140,
+          "e": 6380
+        },
+        {
+          "w": "a",
+          "s": 6380,
+          "e": 6460
+        },
+        {
+          "w": "envie",
+          "s": 6460,
+          "e": 6680
+        },
+        {
+          "w": "de",
+          "s": 6680,
+          "e": 6880
+        },
+        {
+          "w": "commencer",
+          "s": 6880,
+          "e": 7160
+        },
+        {
+          "w": "par",
+          "s": 7160,
+          "e": 7500
+        },
+        {
+          "w": "les",
+          "s": 7500,
+          "e": 7640
+        },
+        {
+          "w": "pommes,",
+          "s": 7640,
+          "e": 7960
+        },
+        {
+          "w": "elle",
+          "s": 8000,
+          "e": 8340
+        },
+        {
+          "w": "se",
+          "s": 8340,
+          "e": 8560
+        },
+        {
+          "w": "retient.",
+          "s": 8560,
+          "e": 8980
+        },
+        {
+          "w": "Une",
+          "s": 9120,
+          "e": 9540
+        },
+        {
+          "w": "liste",
+          "s": 9540,
+          "e": 10120
+        },
+        {
+          "w": "se",
+          "s": 10120,
+          "e": 10240
+        },
+        {
+          "w": "lit",
+          "s": 10240,
+          "e": 10480
+        },
+        {
+          "w": "comme",
+          "s": 10480,
+          "e": 10620
+        },
+        {
+          "w": "elle",
+          "s": 10620,
+          "e": 10780
+        },
+        {
+          "w": "est",
+          "s": 10780,
+          "e": 10860
+        },
+        {
+          "w": "écrite.",
+          "s": 10860,
+          "e": 11140
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "cp_ines_liste/audio/p07.mp3",
+      "durationMs": 10057,
+      "matchRatio": 1.0,
+      "missing": [
+        "elles",
+        "retournent"
+      ],
+      "extra": [
+        "retourne"
+      ],
+      "transcript": "Elle retourne chez le même boulanger, toque blanche, moustache grise, tablier marine. Inès tient la feuille bien droite. Elle ne la froisse pas dans sa poche.",
+      "words": [
+        {
+          "w": "Elles",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "retournent",
+          "s": 120,
+          "e": 660
+        },
+        {
+          "w": "chez",
+          "s": 660,
+          "e": 760
+        },
+        {
+          "w": "le",
+          "s": 760,
+          "e": 900
+        },
+        {
+          "w": "même",
+          "s": 900,
+          "e": 1100
+        },
+        {
+          "w": "boulanger.",
+          "s": 1100,
+          "e": 1560
+        },
+        {
+          "w": "Toque",
+          "s": 1680,
+          "e": 2520
+        },
+        {
+          "w": "blanche,",
+          "s": 2520,
+          "e": 3080
+        },
+        {
+          "w": "moustache",
+          "s": 3140,
+          "e": 3640
+        },
+        {
+          "w": "grise,",
+          "s": 3640,
+          "e": 4080
+        },
+        {
+          "w": "tablier",
+          "s": 4100,
+          "e": 4580
+        },
+        {
+          "w": "marine.",
+          "s": 4580,
+          "e": 4820
+        },
+        {
+          "w": "Inès",
+          "s": 5480,
+          "e": 5940
+        },
+        {
+          "w": "tient",
+          "s": 5940,
+          "e": 6320
+        },
+        {
+          "w": "la",
+          "s": 6320,
+          "e": 6420
+        },
+        {
+          "w": "feuille",
+          "s": 6420,
+          "e": 6820
+        },
+        {
+          "w": "bien",
+          "s": 6820,
+          "e": 6960
+        },
+        {
+          "w": "droite.",
+          "s": 6960,
+          "e": 7260
+        },
+        {
+          "w": "Elle",
+          "s": 7680,
+          "e": 8140
+        },
+        {
+          "w": "ne",
+          "s": 8140,
+          "e": 8280
+        },
+        {
+          "w": "la",
+          "s": 8280,
+          "e": 8420
+        },
+        {
+          "w": "froisse",
+          "s": 8420,
+          "e": 8800
+        },
+        {
+          "w": "pas",
+          "s": 8800,
+          "e": 9020
+        },
+        {
+          "w": "dans",
+          "s": 9020,
+          "e": 9180
+        },
+        {
+          "w": "sa",
+          "s": 9180,
+          "e": 9340
+        },
+        {
+          "w": "poche.",
+          "s": 9340,
+          "e": 9740
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "cp_ines_liste/audio/p08.mp3",
+      "durationMs": 12304,
+      "matchRatio": 1.0,
+      "missing": [
+        "pain",
+        "pain"
+      ],
+      "extra": [
+        "payne",
+        "inel",
+        "payne"
+      ],
+      "transcript": "Payne lit Inel au comptoir. Le boulanger met une baguette dans le sac. Inès regarde la liste. Elle fait un petit trait au crayon devant Payne. Un mot fait. Il en reste deux.",
+      "words": [
+        {
+          "w": "«",
+          "s": 0,
+          "e": 0
+        },
+        {
+          "w": "Pain",
+          "s": 0,
+          "e": 320
+        },
+        {
+          "w": "»,",
+          "s": 320,
+          "e": 320
+        },
+        {
+          "w": "lit",
+          "s": 320,
+          "e": 1100
+        },
+        {
+          "w": "Inès",
+          "s": 1100,
+          "e": 1620
+        },
+        {
+          "w": "au",
+          "s": 1620,
+          "e": 1780
+        },
+        {
+          "w": "comptoir.",
+          "s": 1780,
+          "e": 2320
+        },
+        {
+          "w": "Le",
+          "s": 2740,
+          "e": 3160
+        },
+        {
+          "w": "boulanger",
+          "s": 3160,
+          "e": 3700
+        },
+        {
+          "w": "met",
+          "s": 3700,
+          "e": 3880
+        },
+        {
+          "w": "une",
+          "s": 3880,
+          "e": 4060
+        },
+        {
+          "w": "baguette",
+          "s": 4060,
+          "e": 4540
+        },
+        {
+          "w": "dans",
+          "s": 4540,
+          "e": 4680
+        },
+        {
+          "w": "le",
+          "s": 4680,
+          "e": 4760
+        },
+        {
+          "w": "sac.",
+          "s": 4760,
+          "e": 5000
+        },
+        {
+          "w": "Inès",
+          "s": 5560,
+          "e": 5980
+        },
+        {
+          "w": "regarde",
+          "s": 5980,
+          "e": 6260
+        },
+        {
+          "w": "la",
+          "s": 6260,
+          "e": 6520
+        },
+        {
+          "w": "liste.",
+          "s": 6520,
+          "e": 6980
+        },
+        {
+          "w": "Elle",
+          "s": 7100,
+          "e": 7520
+        },
+        {
+          "w": "fait",
+          "s": 7520,
+          "e": 7680
+        },
+        {
+          "w": "un",
+          "s": 7680,
+          "e": 7780
+        },
+        {
+          "w": "petit",
+          "s": 7780,
+          "e": 7960
+        },
+        {
+          "w": "trait",
+          "s": 7960,
+          "e": 8280
+        },
+        {
+          "w": "au",
+          "s": 8280,
+          "e": 8380
+        },
+        {
+          "w": "crayon",
+          "s": 8380,
+          "e": 8740
+        },
+        {
+          "w": "devant",
+          "s": 8740,
+          "e": 8900
+        },
+        {
+          "w": "PAIN.",
+          "s": 8900,
+          "e": 9380
+        },
+        {
+          "w": "Un",
+          "s": 9960,
+          "e": 10380
+        },
+        {
+          "w": "mot",
+          "s": 10380,
+          "e": 10540
+        },
+        {
+          "w": "fait.",
+          "s": 10540,
+          "e": 10720
+        },
+        {
+          "w": "Il",
+          "s": 11100,
+          "e": 11520
+        },
+        {
+          "w": "en",
+          "s": 11520,
+          "e": 11620
+        },
+        {
+          "w": "reste",
+          "s": 11620,
+          "e": 11820
+        },
+        {
+          "w": "deux.",
+          "s": 11820,
+          "e": 12000
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "cp_ines_liste/audio/p09.mp3",
+      "durationMs": 11598,
+      "matchRatio": 1.0,
+      "missing": [
+        "lait",
+        "relit"
+      ],
+      "extra": [
+        "late",
+        "relie"
+      ],
+      "transcript": "Sur le côté, une bouteille porte le mot « late ». Inès le relie. Elle prend une seule bouteille, fraîche et fermée. Elle ne la renverse pas. Maman la pose dans le sac, à côté du pain.",
+      "words": [
+        {
+          "w": "Sur",
+          "s": 0,
+          "e": 200
+        },
+        {
+          "w": "le",
+          "s": 200,
+          "e": 340
+        },
+        {
+          "w": "côté,",
+          "s": 340,
+          "e": 640
+        },
+        {
+          "w": "une",
+          "s": 880,
+          "e": 1380
+        },
+        {
+          "w": "bouteille",
+          "s": 1380,
+          "e": 1840
+        },
+        {
+          "w": "porte",
+          "s": 1840,
+          "e": 2060
+        },
+        {
+          "w": "le",
+          "s": 2060,
+          "e": 2320
+        },
+        {
+          "w": "mot",
+          "s": 2320,
+          "e": 2520
+        },
+        {
+          "w": "LAIT.",
+          "s": 2600,
+          "e": 2860
+        },
+        {
+          "w": "Inès",
+          "s": 3220,
+          "e": 3880
+        },
+        {
+          "w": "le",
+          "s": 3880,
+          "e": 3940
+        },
+        {
+          "w": "relit.",
+          "s": 3940,
+          "e": 4200
+        },
+        {
+          "w": "Elle",
+          "s": 4360,
+          "e": 4760
+        },
+        {
+          "w": "prend",
+          "s": 4760,
+          "e": 5000
+        },
+        {
+          "w": "une",
+          "s": 5000,
+          "e": 5220
+        },
+        {
+          "w": "seule",
+          "s": 5220,
+          "e": 5460
+        },
+        {
+          "w": "bouteille,",
+          "s": 5460,
+          "e": 5920
+        },
+        {
+          "w": "fraîche",
+          "s": 5940,
+          "e": 6640
+        },
+        {
+          "w": "et",
+          "s": 6640,
+          "e": 6760
+        },
+        {
+          "w": "fermée.",
+          "s": 6760,
+          "e": 7200
+        },
+        {
+          "w": "Elle",
+          "s": 7360,
+          "e": 7800
+        },
+        {
+          "w": "ne",
+          "s": 7800,
+          "e": 7900
+        },
+        {
+          "w": "la",
+          "s": 7900,
+          "e": 8020
+        },
+        {
+          "w": "renverse",
+          "s": 8020,
+          "e": 8480
+        },
+        {
+          "w": "pas.",
+          "s": 8480,
+          "e": 8660
+        },
+        {
+          "w": "Maman",
+          "s": 9060,
+          "e": 9500
+        },
+        {
+          "w": "la",
+          "s": 9500,
+          "e": 9580
+        },
+        {
+          "w": "pose",
+          "s": 9580,
+          "e": 9820
+        },
+        {
+          "w": "dans",
+          "s": 9820,
+          "e": 9960
+        },
+        {
+          "w": "le",
+          "s": 9960,
+          "e": 10020
+        },
+        {
+          "w": "sac,",
+          "s": 10020,
+          "e": 10240
+        },
+        {
+          "w": "à",
+          "s": 10380,
+          "e": 10620
+        },
+        {
+          "w": "côté",
+          "s": 10620,
+          "e": 10920
+        },
+        {
+          "w": "du",
+          "s": 10920,
+          "e": 11100
+        },
+        {
+          "w": "pain.",
+          "s": 11100,
+          "e": 11300
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "cp_ines_liste/audio/p10.mp3",
+      "durationMs": 9430,
+      "matchRatio": 1.0,
+      "missing": [
+        "pommes",
+        "relit"
+      ],
+      "extra": [
+        "pomme",
+        "relie"
+      ],
+      "transcript": "Inès vérifie, pain, oui, le trait est là, lait, oui, pomme, pas encore. Elle ne dit pas c'est fini, elle retourne la feuille et relie la dernière ligne.",
+      "words": [
+        {
+          "w": "Inès",
+          "s": 0,
+          "e": 260
+        },
+        {
+          "w": "vérifie.",
+          "s": 260,
+          "e": 700
+        },
+        {
+          "w": "Pain",
+          "s": 800,
+          "e": 1060
+        },
+        {
+          "w": ":",
+          "s": 1060,
+          "e": 1200
+        },
+        {
+          "w": "oui,",
+          "s": 1200,
+          "e": 1560
+        },
+        {
+          "w": "le",
+          "s": 1680,
+          "e": 1920
+        },
+        {
+          "w": "trait",
+          "s": 1920,
+          "e": 2220
+        },
+        {
+          "w": "est",
+          "s": 2220,
+          "e": 2360
+        },
+        {
+          "w": "là.",
+          "s": 2360,
+          "e": 2500
+        },
+        {
+          "w": "Lait",
+          "s": 2560,
+          "e": 3060
+        },
+        {
+          "w": ":",
+          "s": 3060,
+          "e": 3060
+        },
+        {
+          "w": "oui.",
+          "s": 3060,
+          "e": 3460
+        },
+        {
+          "w": "Pommes",
+          "s": 3640,
+          "e": 4200
+        },
+        {
+          "w": ":",
+          "s": 4200,
+          "e": 4320
+        },
+        {
+          "w": "pas",
+          "s": 4320,
+          "e": 4660
+        },
+        {
+          "w": "encore.",
+          "s": 4660,
+          "e": 4940
+        },
+        {
+          "w": "Elle",
+          "s": 5240,
+          "e": 5600
+        },
+        {
+          "w": "ne",
+          "s": 5600,
+          "e": 5720
+        },
+        {
+          "w": "dit",
+          "s": 5720,
+          "e": 5960
+        },
+        {
+          "w": "pas",
+          "s": 5960,
+          "e": 6120
+        },
+        {
+          "w": "«",
+          "s": 6120,
+          "e": 6120
+        },
+        {
+          "w": "c'est",
+          "s": 6120,
+          "e": 6340
+        },
+        {
+          "w": "fini",
+          "s": 6340,
+          "e": 6620
+        },
+        {
+          "w": "».",
+          "s": 6620,
+          "e": 6760
+        },
+        {
+          "w": "Elle",
+          "s": 6760,
+          "e": 7060
+        },
+        {
+          "w": "retourne",
+          "s": 7060,
+          "e": 7500
+        },
+        {
+          "w": "la",
+          "s": 7500,
+          "e": 7560
+        },
+        {
+          "w": "feuille",
+          "s": 7560,
+          "e": 7980
+        },
+        {
+          "w": "et",
+          "s": 7980,
+          "e": 8080
+        },
+        {
+          "w": "relit",
+          "s": 8080,
+          "e": 8320
+        },
+        {
+          "w": "la",
+          "s": 8320,
+          "e": 8480
+        },
+        {
+          "w": "dernière",
+          "s": 8480,
+          "e": 8780
+        },
+        {
+          "w": "ligne.",
+          "s": 8780,
+          "e": 9080
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "cp_ines_liste/audio/p11.mp3",
+      "durationMs": 12304,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [
+        "pomme"
+      ],
+      "transcript": "Près de la porte, une caisse contient des pommes rouges. Inès en compte trois. Une, deux, trois, pas cinq. Elle les met dans un sachet. Le mot pomme et les trois fruits se correspondent.",
+      "words": [
+        {
+          "w": "Près",
+          "s": 0,
+          "e": 220
+        },
+        {
+          "w": "de",
+          "s": 220,
+          "e": 300
+        },
+        {
+          "w": "la",
+          "s": 300,
+          "e": 400
+        },
+        {
+          "w": "porte,",
+          "s": 400,
+          "e": 700
+        },
+        {
+          "w": "une",
+          "s": 920,
+          "e": 1340
+        },
+        {
+          "w": "caisse",
+          "s": 1340,
+          "e": 1780
+        },
+        {
+          "w": "contient",
+          "s": 1780,
+          "e": 2220
+        },
+        {
+          "w": "des",
+          "s": 2220,
+          "e": 2320
+        },
+        {
+          "w": "pommes",
+          "s": 2320,
+          "e": 2620
+        },
+        {
+          "w": "rouges.",
+          "s": 2620,
+          "e": 3080
+        },
+        {
+          "w": "Inès",
+          "s": 3560,
+          "e": 4000
+        },
+        {
+          "w": "en",
+          "s": 4000,
+          "e": 4080
+        },
+        {
+          "w": "compte",
+          "s": 4080,
+          "e": 4340
+        },
+        {
+          "w": "trois.",
+          "s": 4340,
+          "e": 4640
+        },
+        {
+          "w": "Une,",
+          "s": 5080,
+          "e": 5520
+        },
+        {
+          "w": "deux,",
+          "s": 5620,
+          "e": 6160
+        },
+        {
+          "w": "trois.",
+          "s": 6320,
+          "e": 6900
+        },
+        {
+          "w": "Pas",
+          "s": 7040,
+          "e": 7500
+        },
+        {
+          "w": "cinq.",
+          "s": 7500,
+          "e": 7860
+        },
+        {
+          "w": "Elle",
+          "s": 8140,
+          "e": 8580
+        },
+        {
+          "w": "les",
+          "s": 8580,
+          "e": 8760
+        },
+        {
+          "w": "met",
+          "s": 8760,
+          "e": 8940
+        },
+        {
+          "w": "dans",
+          "s": 8940,
+          "e": 9060
+        },
+        {
+          "w": "un",
+          "s": 9060,
+          "e": 9220
+        },
+        {
+          "w": "sachet.",
+          "s": 9220,
+          "e": 9660
+        },
+        {
+          "w": "Le",
+          "s": 9680,
+          "e": 10040
+        },
+        {
+          "w": "mot",
+          "s": 10040,
+          "e": 10220
+        },
+        {
+          "w": "POMMES",
+          "s": 10220,
+          "e": 10620
+        },
+        {
+          "w": "et",
+          "s": 10620,
+          "e": 10820
+        },
+        {
+          "w": "les",
+          "s": 10820,
+          "e": 10880
+        },
+        {
+          "w": "trois",
+          "s": 10880,
+          "e": 11080
+        },
+        {
+          "w": "fruits",
+          "s": 11080,
+          "e": 11340
+        },
+        {
+          "w": "se",
+          "s": 11340,
+          "e": 11480
+        },
+        {
+          "w": "correspondent.",
+          "s": 11480,
+          "e": 11920
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "cp_ines_liste/audio/p12.mp3",
+      "durationMs": 8777,
+      "matchRatio": 1.0,
+      "missing": [
+        "pommes"
+      ],
+      "extra": [
+        "pomme"
+      ],
+      "transcript": "Elle relit Pomme avant de cocher, les lettres sont les mêmes que sur la feuille. Alors seulement, elle fait le troisième trait. La liste est complète, pas presque.",
+      "words": [
+        {
+          "w": "Elle",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "relit",
+          "s": 140,
+          "e": 540
+        },
+        {
+          "w": "POMMES",
+          "s": 540,
+          "e": 840
+        },
+        {
+          "w": "avant",
+          "s": 840,
+          "e": 1120
+        },
+        {
+          "w": "de",
+          "s": 1120,
+          "e": 1280
+        },
+        {
+          "w": "cocher.",
+          "s": 1280,
+          "e": 1660
+        },
+        {
+          "w": "Les",
+          "s": 1760,
+          "e": 2220
+        },
+        {
+          "w": "lettres",
+          "s": 2220,
+          "e": 2620
+        },
+        {
+          "w": "sont",
+          "s": 2620,
+          "e": 2800
+        },
+        {
+          "w": "les",
+          "s": 2800,
+          "e": 2940
+        },
+        {
+          "w": "mêmes",
+          "s": 2940,
+          "e": 3160
+        },
+        {
+          "w": "que",
+          "s": 3160,
+          "e": 3340
+        },
+        {
+          "w": "sur",
+          "s": 3340,
+          "e": 3480
+        },
+        {
+          "w": "la",
+          "s": 3480,
+          "e": 3660
+        },
+        {
+          "w": "feuille.",
+          "s": 3660,
+          "e": 4100
+        },
+        {
+          "w": "Alors",
+          "s": 4200,
+          "e": 4680
+        },
+        {
+          "w": "seulement",
+          "s": 4680,
+          "e": 5060
+        },
+        {
+          "w": "elle",
+          "s": 5220,
+          "e": 5500
+        },
+        {
+          "w": "fait",
+          "s": 5500,
+          "e": 5740
+        },
+        {
+          "w": "le",
+          "s": 5740,
+          "e": 5860
+        },
+        {
+          "w": "troisième",
+          "s": 5860,
+          "e": 6160
+        },
+        {
+          "w": "trait.",
+          "s": 6160,
+          "e": 6520
+        },
+        {
+          "w": "La",
+          "s": 6620,
+          "e": 7000
+        },
+        {
+          "w": "liste",
+          "s": 7000,
+          "e": 7340
+        },
+        {
+          "w": "est",
+          "s": 7340,
+          "e": 7380
+        },
+        {
+          "w": "complète,",
+          "s": 7340,
+          "e": 7840
+        },
+        {
+          "w": "pas",
+          "s": 7880,
+          "e": 8100
+        },
+        {
+          "w": "presque.",
+          "s": 8100,
+          "e": 8320
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "cp_ines_liste/audio/p13.mp3",
+      "durationMs": 12460,
+      "matchRatio": 1.0,
+      "missing": [
+        "pommes"
+      ],
+      "extra": [
+        "pomme"
+      ],
+      "transcript": "Au comptoir, Inès lit la liste à voix haute dans l'ordre. Pain, lait, pomme. Le boulanger écoute. Maman paye. Inès range la feuille dans le sac, pas par terre.",
+      "words": [
+        {
+          "w": "Au",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "comptoir,",
+          "s": 100,
+          "e": 620
+        },
+        {
+          "w": "Inès",
+          "s": 780,
+          "e": 1720
+        },
+        {
+          "w": "lit",
+          "s": 1720,
+          "e": 1940
+        },
+        {
+          "w": "la",
+          "s": 1940,
+          "e": 2080
+        },
+        {
+          "w": "liste",
+          "s": 2080,
+          "e": 2440
+        },
+        {
+          "w": "à",
+          "s": 2440,
+          "e": 2480
+        },
+        {
+          "w": "voix",
+          "s": 2440,
+          "e": 2620
+        },
+        {
+          "w": "haute,",
+          "s": 2620,
+          "e": 3060
+        },
+        {
+          "w": "dans",
+          "s": 3060,
+          "e": 3340
+        },
+        {
+          "w": "l'ordre.",
+          "s": 3340,
+          "e": 3700
+        },
+        {
+          "w": "Pain.",
+          "s": 3880,
+          "e": 4320
+        },
+        {
+          "w": "Lait.",
+          "s": 4460,
+          "e": 5160
+        },
+        {
+          "w": "Pommes.",
+          "s": 5400,
+          "e": 6060
+        },
+        {
+          "w": "Le",
+          "s": 6360,
+          "e": 6840
+        },
+        {
+          "w": "boulanger",
+          "s": 6840,
+          "e": 7260
+        },
+        {
+          "w": "écoute.",
+          "s": 7260,
+          "e": 7660
+        },
+        {
+          "w": "Maman",
+          "s": 8120,
+          "e": 8600
+        },
+        {
+          "w": "paye.",
+          "s": 8600,
+          "e": 9140
+        },
+        {
+          "w": "Inès",
+          "s": 9480,
+          "e": 9960
+        },
+        {
+          "w": "range",
+          "s": 9960,
+          "e": 10260
+        },
+        {
+          "w": "la",
+          "s": 10260,
+          "e": 10480
+        },
+        {
+          "w": "feuille",
+          "s": 10480,
+          "e": 10740
+        },
+        {
+          "w": "dans",
+          "s": 10740,
+          "e": 10840
+        },
+        {
+          "w": "le",
+          "s": 10840,
+          "e": 10920
+        },
+        {
+          "w": "sac,",
+          "s": 10920,
+          "e": 11180
+        },
+        {
+          "w": "pas",
+          "s": 11360,
+          "e": 11600
+        },
+        {
+          "w": "par",
+          "s": 11600,
+          "e": 11780
+        },
+        {
+          "w": "terre.",
+          "s": 11780,
+          "e": 12020
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "cp_ines_liste/audio/p14.mp3",
+      "durationMs": 11807,
+      "matchRatio": 0.9,
+      "missing": [
+        "dans",
+        "rue"
+      ],
+      "extra": [
+        "chewel",
+        "pomme",
+        "pomme",
+        "pomme",
+        "pomme",
+        "pomme"
+      ],
+      "transcript": "Inès ouvre le sac une dernière fois. La baguette, la bouteille, les trois pommes. Rien ne manque. Elle avait failli oublier les pommes)..., la chewel, la pomme, la pomme, la pomme, la pomme, la pomme. La liste l'a rattrapée.",
+      "words": [
+        {
+          "w": "Dans",
+          "s": 0,
+          "e": 0
+        },
+        {
+          "w": "la",
+          "s": 1,
+          "e": 1
+        },
+        {
+          "w": "rue,",
+          "s": 2,
+          "e": 2
+        },
+        {
+          "w": "Inès",
+          "s": 0,
+          "e": 1140
+        },
+        {
+          "w": "ouvre",
+          "s": 1140,
+          "e": 1500
+        },
+        {
+          "w": "le",
+          "s": 1500,
+          "e": 1580
+        },
+        {
+          "w": "sac",
+          "s": 1580,
+          "e": 1880
+        },
+        {
+          "w": "une",
+          "s": 1880,
+          "e": 2180
+        },
+        {
+          "w": "dernière",
+          "s": 2180,
+          "e": 2540
+        },
+        {
+          "w": "fois.",
+          "s": 2540,
+          "e": 3020
+        },
+        {
+          "w": "La",
+          "s": 3660,
+          "e": 3960
+        },
+        {
+          "w": "baguette.",
+          "s": 3960,
+          "e": 4500
+        },
+        {
+          "w": "La",
+          "s": 4540,
+          "e": 4840
+        },
+        {
+          "w": "bouteille.",
+          "s": 4840,
+          "e": 5420
+        },
+        {
+          "w": "Les",
+          "s": 5460,
+          "e": 6020
+        },
+        {
+          "w": "trois",
+          "s": 6020,
+          "e": 6240
+        },
+        {
+          "w": "pommes.",
+          "s": 6240,
+          "e": 6620
+        },
+        {
+          "w": "Rien",
+          "s": 6760,
+          "e": 7360
+        },
+        {
+          "w": "ne",
+          "s": 7360,
+          "e": 7520
+        },
+        {
+          "w": "manque.",
+          "s": 7520,
+          "e": 7800
+        },
+        {
+          "w": "Elle",
+          "s": 8440,
+          "e": 8740
+        },
+        {
+          "w": "avait",
+          "s": 8740,
+          "e": 8920
+        },
+        {
+          "w": "failli",
+          "s": 8920,
+          "e": 9280
+        },
+        {
+          "w": "oublier",
+          "s": 9280,
+          "e": 9660
+        },
+        {
+          "w": "les",
+          "s": 9660,
+          "e": 9760
+        },
+        {
+          "w": "pommes",
+          "s": 9760,
+          "e": 10180
+        },
+        {
+          "w": ":",
+          "s": 10180,
+          "e": 10660
+        },
+        {
+          "w": "la",
+          "s": 10660,
+          "e": 10700
+        },
+        {
+          "w": "liste",
+          "s": 10660,
+          "e": 10920
+        },
+        {
+          "w": "l'a",
+          "s": 10920,
+          "e": 11080
+        },
+        {
+          "w": "rattrapée.",
+          "s": 11080,
+          "e": 11540
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "cp_ines_liste/audio/p15.mp3",
+      "durationMs": 11180,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "À la maison, elle pose la feuille sur le frigo, sous un aimant. Demain, les mots seront encore là, elle pourra les relire sans que maman les réécrive.",
+      "words": [
+        {
+          "w": "À",
+          "s": 0,
+          "e": 80
+        },
+        {
+          "w": "la",
+          "s": 80,
+          "e": 280
+        },
+        {
+          "w": "maison,",
+          "s": 280,
+          "e": 700
+        },
+        {
+          "w": "elle",
+          "s": 840,
+          "e": 1340
+        },
+        {
+          "w": "pose",
+          "s": 1340,
+          "e": 1740
+        },
+        {
+          "w": "la",
+          "s": 1740,
+          "e": 2000
+        },
+        {
+          "w": "feuille",
+          "s": 2000,
+          "e": 2460
+        },
+        {
+          "w": "sur",
+          "s": 2460,
+          "e": 2600
+        },
+        {
+          "w": "le",
+          "s": 2600,
+          "e": 2760
+        },
+        {
+          "w": "frigo,",
+          "s": 2760,
+          "e": 3300
+        },
+        {
+          "w": "sous",
+          "s": 3300,
+          "e": 3900
+        },
+        {
+          "w": "un",
+          "s": 3900,
+          "e": 4200
+        },
+        {
+          "w": "aimant.",
+          "s": 4200,
+          "e": 4620
+        },
+        {
+          "w": "Demain,",
+          "s": 4860,
+          "e": 5500
+        },
+        {
+          "w": "les",
+          "s": 5520,
+          "e": 5940
+        },
+        {
+          "w": "mots",
+          "s": 5940,
+          "e": 6140
+        },
+        {
+          "w": "seront",
+          "s": 6140,
+          "e": 6440
+        },
+        {
+          "w": "encore",
+          "s": 6440,
+          "e": 6820
+        },
+        {
+          "w": "là.",
+          "s": 6820,
+          "e": 7120
+        },
+        {
+          "w": "Elle",
+          "s": 7260,
+          "e": 7660
+        },
+        {
+          "w": "pourra",
+          "s": 7660,
+          "e": 8000
+        },
+        {
+          "w": "les",
+          "s": 8000,
+          "e": 8200
+        },
+        {
+          "w": "relire",
+          "s": 8200,
+          "e": 8680
+        },
+        {
+          "w": "sans",
+          "s": 8680,
+          "e": 9100
+        },
+        {
+          "w": "que",
+          "s": 9100,
+          "e": 9320
+        },
+        {
+          "w": "maman",
+          "s": 9320,
+          "e": 9760
+        },
+        {
+          "w": "les",
+          "s": 9760,
+          "e": 10080
+        },
+        {
+          "w": "réécrive.",
+          "s": 10080,
+          "e": 10860
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "cp_ines_liste/audio/p16.mp3",
+      "durationMs": 11024,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Inès touche les trois traits. Lire une liste, ce n'est pas deviner le goûter. C'est suivre l'ordre, puis vérifier. Le mot magique reste sur la feuille.",
+      "words": [
+        {
+          "w": "Inès",
+          "s": 0,
+          "e": 460
+        },
+        {
+          "w": "touche",
+          "s": 460,
+          "e": 1060
+        },
+        {
+          "w": "les",
+          "s": 1060,
+          "e": 1180
+        },
+        {
+          "w": "trois",
+          "s": 1180,
+          "e": 1440
+        },
+        {
+          "w": "traits.",
+          "s": 1440,
+          "e": 1780
+        },
+        {
+          "w": "Lire",
+          "s": 2720,
+          "e": 3220
+        },
+        {
+          "w": "une",
+          "s": 3220,
+          "e": 3400
+        },
+        {
+          "w": "liste,",
+          "s": 3400,
+          "e": 4120
+        },
+        {
+          "w": "ce",
+          "s": 4120,
+          "e": 4460
+        },
+        {
+          "w": "n'est",
+          "s": 4460,
+          "e": 4720
+        },
+        {
+          "w": "pas",
+          "s": 4720,
+          "e": 4920
+        },
+        {
+          "w": "deviner",
+          "s": 4920,
+          "e": 5480
+        },
+        {
+          "w": "le",
+          "s": 5480,
+          "e": 5600
+        },
+        {
+          "w": "goûter.",
+          "s": 5600,
+          "e": 6000
+        },
+        {
+          "w": "C'est",
+          "s": 6080,
+          "e": 6680
+        },
+        {
+          "w": "suivre",
+          "s": 6680,
+          "e": 6900
+        },
+        {
+          "w": "l'ordre,",
+          "s": 6900,
+          "e": 7360
+        },
+        {
+          "w": "puis",
+          "s": 7440,
+          "e": 7760
+        },
+        {
+          "w": "vérifier.",
+          "s": 7760,
+          "e": 8440
+        },
+        {
+          "w": "Le",
+          "s": 8600,
+          "e": 9100
+        },
+        {
+          "w": "mot",
+          "s": 9100,
+          "e": 9300
+        },
+        {
+          "w": "magique",
+          "s": 9300,
+          "e": 9700
+        },
+        {
+          "w": "reste",
+          "s": 9700,
+          "e": 9940
+        },
+        {
+          "w": "sur",
+          "s": 9940,
+          "e": 10200
+        },
+        {
+          "w": "la",
+          "s": 10200,
+          "e": 10380
+        },
+        {
+          "w": "feuille.",
+          "s": 10380,
+          "e": 10760
+        }
+      ]
+    }
+  ]
+}

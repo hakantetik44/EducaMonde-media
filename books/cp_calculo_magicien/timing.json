@@ -1,0 +1,1426 @@
+{
+  "bookId": "cp_calculo_magicien",
+  "language": "fr",
+  "voice": "VoxCPM2 actress_D cfg=2.0",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "cp_calculo_magicien/audio/p01.mp3",
+      "durationMs": 11024,
+      "matchRatio": 1.0,
+      "missing": [
+        "dit"
+      ],
+      "extra": [],
+      "transcript": "Calculo pousse la grande porte du château des chiffres, des nombres scintillent sur les murs. Ici, on apprend en jouant d'une voix. Calculo entre Curieux.",
+      "words": [
+        {
+          "w": "Calculo",
+          "s": 0,
+          "e": 500
+        },
+        {
+          "w": "pousse",
+          "s": 500,
+          "e": 1200
+        },
+        {
+          "w": "la",
+          "s": 1200,
+          "e": 1580
+        },
+        {
+          "w": "grande",
+          "s": 1580,
+          "e": 1900
+        },
+        {
+          "w": "porte",
+          "s": 1900,
+          "e": 2280
+        },
+        {
+          "w": "du",
+          "s": 2280,
+          "e": 2540
+        },
+        {
+          "w": "Château",
+          "s": 2540,
+          "e": 2940
+        },
+        {
+          "w": "des",
+          "s": 2940,
+          "e": 3040
+        },
+        {
+          "w": "Chiffres.",
+          "s": 3040,
+          "e": 3540
+        },
+        {
+          "w": "Des",
+          "s": 3540,
+          "e": 4120
+        },
+        {
+          "w": "nombres",
+          "s": 4120,
+          "e": 4500
+        },
+        {
+          "w": "scintillent",
+          "s": 4500,
+          "e": 5140
+        },
+        {
+          "w": "sur",
+          "s": 5140,
+          "e": 5280
+        },
+        {
+          "w": "les",
+          "s": 5280,
+          "e": 5440
+        },
+        {
+          "w": "murs.",
+          "s": 5440,
+          "e": 5820
+        },
+        {
+          "w": "«",
+          "s": 5820,
+          "e": 5860
+        },
+        {
+          "w": "Ici,",
+          "s": 5860,
+          "e": 6340
+        },
+        {
+          "w": "on",
+          "s": 6500,
+          "e": 6780
+        },
+        {
+          "w": "apprend",
+          "s": 6780,
+          "e": 7180
+        },
+        {
+          "w": "en",
+          "s": 7180,
+          "e": 7240
+        },
+        {
+          "w": "jouant",
+          "s": 7240,
+          "e": 7580
+        },
+        {
+          "w": "»,",
+          "s": 7580,
+          "e": 7580
+        },
+        {
+          "w": "dit",
+          "s": 7580,
+          "e": 8000
+        },
+        {
+          "w": "une",
+          "s": 8000,
+          "e": 8100
+        },
+        {
+          "w": "voix.",
+          "s": 8100,
+          "e": 8320
+        },
+        {
+          "w": "Calculo",
+          "s": 8920,
+          "e": 9640
+        },
+        {
+          "w": "entre,",
+          "s": 9640,
+          "e": 9960
+        },
+        {
+          "w": "curieux.",
+          "s": 9960,
+          "e": 10900
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "cp_calculo_magicien/audio/p02.mp3",
+      "durationMs": 11442,
+      "matchRatio": 1.0,
+      "missing": [
+        "calculo",
+        "maths"
+      ],
+      "extra": [
+        "calcule",
+        "cinq",
+        "masses"
+      ],
+      "transcript": "Sur une table, deux pommes rouges et trois pommes vertes. Calcule au compte deux et trois, cela fait cinq. Additionner, c'est réunir. Les masses, ça se voit.",
+      "words": [
+        {
+          "w": "Sur",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "une",
+          "s": 140,
+          "e": 240
+        },
+        {
+          "w": "table",
+          "s": 240,
+          "e": 540
+        },
+        {
+          "w": ":",
+          "s": 540,
+          "e": 680
+        },
+        {
+          "w": "deux",
+          "s": 680,
+          "e": 1180
+        },
+        {
+          "w": "pommes",
+          "s": 1180,
+          "e": 1500
+        },
+        {
+          "w": "rouges",
+          "s": 1500,
+          "e": 1880
+        },
+        {
+          "w": "et",
+          "s": 1880,
+          "e": 2000
+        },
+        {
+          "w": "trois",
+          "s": 2000,
+          "e": 2240
+        },
+        {
+          "w": "pommes",
+          "s": 2240,
+          "e": 2560
+        },
+        {
+          "w": "vertes.",
+          "s": 2560,
+          "e": 2980
+        },
+        {
+          "w": "Calculo",
+          "s": 3840,
+          "e": 3920
+        },
+        {
+          "w": "compte",
+          "s": 3920,
+          "e": 4280
+        },
+        {
+          "w": ":",
+          "s": 4280,
+          "e": 4280
+        },
+        {
+          "w": "2",
+          "s": 4280,
+          "e": 4880
+        },
+        {
+          "w": "et",
+          "s": 4880,
+          "e": 5000
+        },
+        {
+          "w": "3…",
+          "s": 5000,
+          "e": 5280
+        },
+        {
+          "w": "cela",
+          "s": 5420,
+          "e": 6080
+        },
+        {
+          "w": "fait",
+          "s": 6080,
+          "e": 6320
+        },
+        {
+          "w": "5",
+          "s": 6320,
+          "e": 6640
+        },
+        {
+          "w": "!",
+          "s": 6640,
+          "e": 7340
+        },
+        {
+          "w": "Additionner,",
+          "s": 7340,
+          "e": 7920
+        },
+        {
+          "w": "c’est",
+          "s": 7940,
+          "e": 8300
+        },
+        {
+          "w": "réunir.",
+          "s": 8300,
+          "e": 8820
+        },
+        {
+          "w": "Les",
+          "s": 8840,
+          "e": 9200
+        },
+        {
+          "w": "maths,",
+          "s": 9200,
+          "e": 9860
+        },
+        {
+          "w": "ça",
+          "s": 10220,
+          "e": 10620
+        },
+        {
+          "w": "se",
+          "s": 10620,
+          "e": 10740
+        },
+        {
+          "w": "voit.",
+          "s": 10740,
+          "e": 11100
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "cp_calculo_magicien/audio/p03.mp3",
+      "durationMs": 9744,
+      "matchRatio": 1.0,
+      "missing": [
+        "etincelles",
+        "cinq",
+        "cinq",
+        "cinq"
+      ],
+      "extra": [
+        "etincelle"
+      ],
+      "transcript": "Le chiffre 5 apparaît en étincelle, 5 doigts, 5 pommes, 5 étoiles. Le même nombre peut se cacher partout. Calculo tape dans ses mains.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "chiffre",
+          "s": 140,
+          "e": 500
+        },
+        {
+          "w": "5",
+          "s": 500,
+          "e": 700
+        },
+        {
+          "w": "apparaît",
+          "s": 700,
+          "e": 1560
+        },
+        {
+          "w": "en",
+          "s": 1560,
+          "e": 1620
+        },
+        {
+          "w": "étincelles.",
+          "s": 1620,
+          "e": 2280
+        },
+        {
+          "w": "Cinq",
+          "s": 2280,
+          "e": 2760
+        },
+        {
+          "w": "doigts,",
+          "s": 2760,
+          "e": 3300
+        },
+        {
+          "w": "cinq",
+          "s": 3300,
+          "e": 3760
+        },
+        {
+          "w": "pommes,",
+          "s": 3760,
+          "e": 4220
+        },
+        {
+          "w": "cinq",
+          "s": 4280,
+          "e": 4700
+        },
+        {
+          "w": "étoiles.",
+          "s": 4700,
+          "e": 5120
+        },
+        {
+          "w": "Le",
+          "s": 5120,
+          "e": 5760
+        },
+        {
+          "w": "même",
+          "s": 5760,
+          "e": 6020
+        },
+        {
+          "w": "nombre",
+          "s": 6020,
+          "e": 6360
+        },
+        {
+          "w": "peut",
+          "s": 6360,
+          "e": 6720
+        },
+        {
+          "w": "se",
+          "s": 6720,
+          "e": 6860
+        },
+        {
+          "w": "cacher",
+          "s": 6860,
+          "e": 7200
+        },
+        {
+          "w": "partout.",
+          "s": 7200,
+          "e": 7500
+        },
+        {
+          "w": "Calculo",
+          "s": 8060,
+          "e": 8740
+        },
+        {
+          "w": "tape",
+          "s": 8740,
+          "e": 8980
+        },
+        {
+          "w": "dans",
+          "s": 8980,
+          "e": 9220
+        },
+        {
+          "w": "ses",
+          "s": 9220,
+          "e": 9400
+        },
+        {
+          "w": "mains.",
+          "s": 9400,
+          "e": 9560
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "cp_calculo_magicien/audio/p04.mp3",
+      "durationMs": 11807,
+      "matchRatio": 1.0,
+      "missing": [
+        "ses"
+      ],
+      "extra": [],
+      "transcript": "calculo partage, c'est bonbons avec un gentil dragon. Six bonbons, deux amis, trois chacun. Partager, c'est aussi calculer. Le dragon remercie avec une petite flamme joyeuse.",
+      "words": [
+        {
+          "w": "Calculo",
+          "s": 0,
+          "e": 360
+        },
+        {
+          "w": "partage",
+          "s": 360,
+          "e": 880
+        },
+        {
+          "w": "ses",
+          "s": 1360,
+          "e": 1520
+        },
+        {
+          "w": "bonbons",
+          "s": 1520,
+          "e": 1820
+        },
+        {
+          "w": "avec",
+          "s": 1820,
+          "e": 2100
+        },
+        {
+          "w": "un",
+          "s": 2100,
+          "e": 2280
+        },
+        {
+          "w": "gentil",
+          "s": 2280,
+          "e": 2600
+        },
+        {
+          "w": "dragon.",
+          "s": 2600,
+          "e": 2760
+        },
+        {
+          "w": "Six",
+          "s": 2980,
+          "e": 3440
+        },
+        {
+          "w": "bonbons,",
+          "s": 3440,
+          "e": 3920
+        },
+        {
+          "w": "deux",
+          "s": 4020,
+          "e": 4460
+        },
+        {
+          "w": "amis",
+          "s": 4460,
+          "e": 4800
+        },
+        {
+          "w": ":",
+          "s": 4800,
+          "e": 4920
+        },
+        {
+          "w": "trois",
+          "s": 4920,
+          "e": 5320
+        },
+        {
+          "w": "chacun.",
+          "s": 5320,
+          "e": 5680
+        },
+        {
+          "w": "Partager,",
+          "s": 6080,
+          "e": 6720
+        },
+        {
+          "w": "c’est",
+          "s": 6780,
+          "e": 7280
+        },
+        {
+          "w": "aussi",
+          "s": 7280,
+          "e": 7440
+        },
+        {
+          "w": "calculer.",
+          "s": 7440,
+          "e": 8120
+        },
+        {
+          "w": "Le",
+          "s": 8140,
+          "e": 8540
+        },
+        {
+          "w": "dragon",
+          "s": 8540,
+          "e": 8920
+        },
+        {
+          "w": "remercie",
+          "s": 8920,
+          "e": 9900
+        },
+        {
+          "w": "avec",
+          "s": 9900,
+          "e": 10140
+        },
+        {
+          "w": "une",
+          "s": 10140,
+          "e": 10360
+        },
+        {
+          "w": "petite",
+          "s": 10360,
+          "e": 10660
+        },
+        {
+          "w": "flamme",
+          "s": 10660,
+          "e": 11020
+        },
+        {
+          "w": "joyeuse.",
+          "s": 11020,
+          "e": 11540
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "cp_calculo_magicien/audio/p05.mp3",
+      "durationMs": 10214,
+      "matchRatio": 1.0,
+      "missing": [
+        "calculo"
+      ],
+      "extra": [
+        "calculos"
+      ],
+      "transcript": "Les chiffres dansent autour de calculos, 1, 2, 3, 4, il les suit du doigt. Compter en rythme aide la mémoire, la salle devient une fête des nombres.",
+      "words": [
+        {
+          "w": "Les",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "chiffres",
+          "s": 100,
+          "e": 500
+        },
+        {
+          "w": "dansent",
+          "s": 500,
+          "e": 900
+        },
+        {
+          "w": "autour",
+          "s": 900,
+          "e": 1040
+        },
+        {
+          "w": "de",
+          "s": 1040,
+          "e": 1260
+        },
+        {
+          "w": "Calculo",
+          "s": 1260,
+          "e": 1800
+        },
+        {
+          "w": ":",
+          "s": 1800,
+          "e": 1860
+        },
+        {
+          "w": "1,",
+          "s": 1860,
+          "e": 2320
+        },
+        {
+          "w": "2,",
+          "s": 2500,
+          "e": 2960
+        },
+        {
+          "w": "3,",
+          "s": 3120,
+          "e": 3500
+        },
+        {
+          "w": "4…",
+          "s": 3720,
+          "e": 4240
+        },
+        {
+          "w": "Il",
+          "s": 4420,
+          "e": 4940
+        },
+        {
+          "w": "les",
+          "s": 4940,
+          "e": 5120
+        },
+        {
+          "w": "suit",
+          "s": 5120,
+          "e": 5340
+        },
+        {
+          "w": "du",
+          "s": 5340,
+          "e": 5460
+        },
+        {
+          "w": "doigt.",
+          "s": 5460,
+          "e": 5740
+        },
+        {
+          "w": "Compter",
+          "s": 6080,
+          "e": 6520
+        },
+        {
+          "w": "en",
+          "s": 6520,
+          "e": 6680
+        },
+        {
+          "w": "rythme",
+          "s": 6680,
+          "e": 7140
+        },
+        {
+          "w": "aide",
+          "s": 7140,
+          "e": 7360
+        },
+        {
+          "w": "la",
+          "s": 7360,
+          "e": 7500
+        },
+        {
+          "w": "mémoire.",
+          "s": 7500,
+          "e": 8000
+        },
+        {
+          "w": "La",
+          "s": 8040,
+          "e": 8480
+        },
+        {
+          "w": "salle",
+          "s": 8480,
+          "e": 8760
+        },
+        {
+          "w": "devient",
+          "s": 8760,
+          "e": 8960
+        },
+        {
+          "w": "une",
+          "s": 8960,
+          "e": 9180
+        },
+        {
+          "w": "fête",
+          "s": 9180,
+          "e": 9480
+        },
+        {
+          "w": "des",
+          "s": 9480,
+          "e": 9580
+        },
+        {
+          "w": "nombres.",
+          "s": 9580,
+          "e": 9880
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "cp_calculo_magicien/audio/p06.mp3",
+      "durationMs": 9587,
+      "matchRatio": 1.0,
+      "missing": [
+        "carres",
+        "triangles",
+        "ronds"
+      ],
+      "extra": [
+        "carat",
+        "triangle",
+        "rond"
+      ],
+      "transcript": "Carat, triangle et rond, forment une mosaïque. Calculo trie les formes. Même nombre de côtés, même famille. La géométrie joue avec les yeux.",
+      "words": [
+        {
+          "w": "Carrés,",
+          "s": 0,
+          "e": 340
+        },
+        {
+          "w": "triangles",
+          "s": 480,
+          "e": 800
+        },
+        {
+          "w": "et",
+          "s": 800,
+          "e": 1100
+        },
+        {
+          "w": "ronds",
+          "s": 1100,
+          "e": 1260
+        },
+        {
+          "w": "forment",
+          "s": 1380,
+          "e": 1740
+        },
+        {
+          "w": "une",
+          "s": 1740,
+          "e": 1900
+        },
+        {
+          "w": "mosaïque.",
+          "s": 1900,
+          "e": 2420
+        },
+        {
+          "w": "Calculo",
+          "s": 2960,
+          "e": 3560
+        },
+        {
+          "w": "trie",
+          "s": 3560,
+          "e": 4020
+        },
+        {
+          "w": "les",
+          "s": 4020,
+          "e": 4100
+        },
+        {
+          "w": "formes.",
+          "s": 4100,
+          "e": 4520
+        },
+        {
+          "w": "Même",
+          "s": 4520,
+          "e": 5060
+        },
+        {
+          "w": "nombre",
+          "s": 5060,
+          "e": 5380
+        },
+        {
+          "w": "de",
+          "s": 5380,
+          "e": 5520
+        },
+        {
+          "w": "côtés",
+          "s": 5520,
+          "e": 5840
+        },
+        {
+          "w": "?",
+          "s": 5840,
+          "e": 5860
+        },
+        {
+          "w": "Même",
+          "s": 5860,
+          "e": 6440
+        },
+        {
+          "w": "famille",
+          "s": 6440,
+          "e": 6880
+        },
+        {
+          "w": "!",
+          "s": 6880,
+          "e": 7600
+        },
+        {
+          "w": "La",
+          "s": 7600,
+          "e": 7900
+        },
+        {
+          "w": "géométrie",
+          "s": 7900,
+          "e": 8500
+        },
+        {
+          "w": "joue",
+          "s": 8500,
+          "e": 8640
+        },
+        {
+          "w": "avec",
+          "s": 8640,
+          "e": 8860
+        },
+        {
+          "w": "les",
+          "s": 8860,
+          "e": 9040
+        },
+        {
+          "w": "yeux.",
+          "s": 9040,
+          "e": 9260
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "cp_calculo_magicien/audio/p07.mp3",
+      "durationMs": 10527,
+      "matchRatio": 1.0,
+      "missing": [
+        "vingt",
+        "vingt",
+        "hoche"
+      ],
+      "extra": [
+        "ouche"
+      ],
+      "transcript": "Devant le sage, calculo compte jusqu'à 20 sans se tromper. 20, c'est beaucoup et c'est possible. Le sage, ouche et la tête, bravo.",
+      "words": [
+        {
+          "w": "Devant",
+          "s": 0,
+          "e": 340
+        },
+        {
+          "w": "le",
+          "s": 340,
+          "e": 500
+        },
+        {
+          "w": "Sage,",
+          "s": 500,
+          "e": 840
+        },
+        {
+          "w": "Calculo",
+          "s": 1080,
+          "e": 1980
+        },
+        {
+          "w": "compte",
+          "s": 1980,
+          "e": 2220
+        },
+        {
+          "w": "jusqu’à",
+          "s": 2220,
+          "e": 2640
+        },
+        {
+          "w": "vingt",
+          "s": 2640,
+          "e": 2780
+        },
+        {
+          "w": "sans",
+          "s": 2780,
+          "e": 2980
+        },
+        {
+          "w": "se",
+          "s": 2980,
+          "e": 3140
+        },
+        {
+          "w": "tromper.",
+          "s": 3140,
+          "e": 3520
+        },
+        {
+          "w": "Vingt,",
+          "s": 3580,
+          "e": 4040
+        },
+        {
+          "w": "c’est",
+          "s": 4300,
+          "e": 4800
+        },
+        {
+          "w": "beaucoup…",
+          "s": 4800,
+          "e": 5060
+        },
+        {
+          "w": "et",
+          "s": 5060,
+          "e": 5700
+        },
+        {
+          "w": "c’est",
+          "s": 5700,
+          "e": 5980
+        },
+        {
+          "w": "possible.",
+          "s": 5980,
+          "e": 6280
+        },
+        {
+          "w": "Le",
+          "s": 6580,
+          "e": 7060
+        },
+        {
+          "w": "Sage",
+          "s": 7060,
+          "e": 7740
+        },
+        {
+          "w": "hoche",
+          "s": 8540,
+          "e": 8700
+        },
+        {
+          "w": "la",
+          "s": 8700,
+          "e": 8820
+        },
+        {
+          "w": "tête",
+          "s": 8820,
+          "e": 9120
+        },
+        {
+          "w": ":",
+          "s": 9120,
+          "e": 9300
+        },
+        {
+          "w": "bravo",
+          "s": 9300,
+          "e": 10200
+        },
+        {
+          "w": "!",
+          "s": 10200,
+          "e": 10527
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "cp_calculo_magicien/audio/p08.mp3",
+      "durationMs": 8307,
+      "matchRatio": 1.0,
+      "missing": [
+        "calculo",
+        "apprend"
+      ],
+      "extra": [
+        "quelque",
+        "apprends"
+      ],
+      "transcript": "Le sage offre une horloge magique, les aiguilles enseignent le temps. Quelque tu le apprends, les nombres servent aussi à lire l'heure. Merci, sage.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "Sage",
+          "s": 100,
+          "e": 320
+        },
+        {
+          "w": "offre",
+          "s": 320,
+          "e": 660
+        },
+        {
+          "w": "une",
+          "s": 660,
+          "e": 760
+        },
+        {
+          "w": "horloge",
+          "s": 760,
+          "e": 1160
+        },
+        {
+          "w": "magique.",
+          "s": 1160,
+          "e": 1600
+        },
+        {
+          "w": "Les",
+          "s": 1620,
+          "e": 1820
+        },
+        {
+          "w": "aiguilles",
+          "s": 1820,
+          "e": 2200
+        },
+        {
+          "w": "enseignent",
+          "s": 2200,
+          "e": 2600
+        },
+        {
+          "w": "le",
+          "s": 2600,
+          "e": 2680
+        },
+        {
+          "w": "temps.",
+          "s": 2680,
+          "e": 2900
+        },
+        {
+          "w": "Calculo",
+          "s": 3560,
+          "e": 3700
+        },
+        {
+          "w": "apprend",
+          "s": 3700,
+          "e": 4280
+        },
+        {
+          "w": ":",
+          "s": 4280,
+          "e": 4280
+        },
+        {
+          "w": "les",
+          "s": 4280,
+          "e": 4760
+        },
+        {
+          "w": "nombres",
+          "s": 4760,
+          "e": 5120
+        },
+        {
+          "w": "servent",
+          "s": 5120,
+          "e": 5560
+        },
+        {
+          "w": "aussi",
+          "s": 5560,
+          "e": 5720
+        },
+        {
+          "w": "à",
+          "s": 5720,
+          "e": 5960
+        },
+        {
+          "w": "lire",
+          "s": 5960,
+          "e": 6220
+        },
+        {
+          "w": "l’heure.",
+          "s": 6220,
+          "e": 6480
+        },
+        {
+          "w": "Merci,",
+          "s": 7020,
+          "e": 7460
+        },
+        {
+          "w": "Sage",
+          "s": 7620,
+          "e": 7900
+        },
+        {
+          "w": "!",
+          "s": 7900,
+          "e": 8307
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "cp_calculo_magicien/audio/p09.mp3",
+      "durationMs": 9744,
+      "matchRatio": 1.0,
+      "missing": [
+        "ranger",
+        "organiser"
+      ],
+      "extra": [
+        "wanger",
+        "organise"
+      ],
+      "transcript": "Au coucher du soleil, Calculo range ses livres de nombres, une place pour chaque chose. Wanger, c'est encore organisé, comme les maths.",
+      "words": [
+        {
+          "w": "Au",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "coucher",
+          "s": 100,
+          "e": 380
+        },
+        {
+          "w": "du",
+          "s": 380,
+          "e": 500
+        },
+        {
+          "w": "soleil,",
+          "s": 500,
+          "e": 1080
+        },
+        {
+          "w": "Calculo",
+          "s": 1120,
+          "e": 1920
+        },
+        {
+          "w": "range",
+          "s": 1920,
+          "e": 2260
+        },
+        {
+          "w": "ses",
+          "s": 2260,
+          "e": 2500
+        },
+        {
+          "w": "livres",
+          "s": 2500,
+          "e": 2840
+        },
+        {
+          "w": "de",
+          "s": 2840,
+          "e": 3040
+        },
+        {
+          "w": "nombres.",
+          "s": 3040,
+          "e": 3480
+        },
+        {
+          "w": "Une",
+          "s": 3500,
+          "e": 3880
+        },
+        {
+          "w": "place",
+          "s": 3880,
+          "e": 4220
+        },
+        {
+          "w": "pour",
+          "s": 4220,
+          "e": 4520
+        },
+        {
+          "w": "chaque",
+          "s": 4520,
+          "e": 4760
+        },
+        {
+          "w": "chose.",
+          "s": 4760,
+          "e": 5140
+        },
+        {
+          "w": "Ranger,",
+          "s": 5540,
+          "e": 6120
+        },
+        {
+          "w": "c’est",
+          "s": 6380,
+          "e": 7080
+        },
+        {
+          "w": "encore",
+          "s": 7080,
+          "e": 7260
+        },
+        {
+          "w": "organiser…",
+          "s": 7260,
+          "e": 8260
+        },
+        {
+          "w": "comme",
+          "s": 8260,
+          "e": 8800
+        },
+        {
+          "w": "les",
+          "s": 8800,
+          "e": 9000
+        },
+        {
+          "w": "maths.",
+          "s": 9000,
+          "e": 9260
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "cp_calculo_magicien/audio/p10.mp3",
+      "durationMs": 7027,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "La nuit, Calculo rêve de chiffres et de formes. Demain, il reviendra au château. Les nombres sont devenus ses amis.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "nuit,",
+          "s": 140,
+          "e": 360
+        },
+        {
+          "w": "Calculo",
+          "s": 540,
+          "e": 1380
+        },
+        {
+          "w": "rêve",
+          "s": 1380,
+          "e": 1760
+        },
+        {
+          "w": "de",
+          "s": 1760,
+          "e": 1840
+        },
+        {
+          "w": "chiffres",
+          "s": 1840,
+          "e": 2240
+        },
+        {
+          "w": "et",
+          "s": 2240,
+          "e": 2280
+        },
+        {
+          "w": "de",
+          "s": 2240,
+          "e": 2320
+        },
+        {
+          "w": "formes.",
+          "s": 2320,
+          "e": 2800
+        },
+        {
+          "w": "Demain,",
+          "s": 3160,
+          "e": 3680
+        },
+        {
+          "w": "il",
+          "s": 3680,
+          "e": 3800
+        },
+        {
+          "w": "reviendra",
+          "s": 3800,
+          "e": 4260
+        },
+        {
+          "w": "au",
+          "s": 4260,
+          "e": 4380
+        },
+        {
+          "w": "château.",
+          "s": 4380,
+          "e": 4760
+        },
+        {
+          "w": "Les",
+          "s": 4780,
+          "e": 5280
+        },
+        {
+          "w": "nombres",
+          "s": 5280,
+          "e": 5640
+        },
+        {
+          "w": "sont",
+          "s": 5640,
+          "e": 5840
+        },
+        {
+          "w": "devenus",
+          "s": 5840,
+          "e": 6280
+        },
+        {
+          "w": "ses",
+          "s": 6280,
+          "e": 6380
+        },
+        {
+          "w": "amis.",
+          "s": 6380,
+          "e": 6680
+        }
+      ]
+    }
+  ]
+}

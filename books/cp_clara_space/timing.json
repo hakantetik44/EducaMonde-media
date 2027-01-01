@@ -1,0 +1,1786 @@
+{
+  "bookId": "cp_clara_space",
+  "language": "fr",
+  "voice": "VoxCPM2 actress_D cfg=2.0",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "cp_clara_space/audio/p01.mp3",
+      "durationMs": 12069,
+      "matchRatio": 1.0,
+      "missing": [
+        "clara"
+      ],
+      "extra": [
+        "arr"
+      ],
+      "transcript": "Arr est aux commandes de son vaisseau. Les boutons clignotent. Elle sourit. Elle adore découvrir les mystères de la galaxie. Ceinture attachée. Casque prêt. Mission Lune, go !",
+      "words": [
+        {
+          "w": "Clara",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "est",
+          "s": 120,
+          "e": 300
+        },
+        {
+          "w": "aux",
+          "s": 300,
+          "e": 500
+        },
+        {
+          "w": "commandes",
+          "s": 500,
+          "e": 960
+        },
+        {
+          "w": "de",
+          "s": 960,
+          "e": 1020
+        },
+        {
+          "w": "son",
+          "s": 1020,
+          "e": 1160
+        },
+        {
+          "w": "vaisseau.",
+          "s": 1160,
+          "e": 1560
+        },
+        {
+          "w": "Les",
+          "s": 2280,
+          "e": 2620
+        },
+        {
+          "w": "boutons",
+          "s": 2620,
+          "e": 3000
+        },
+        {
+          "w": "clignotent.",
+          "s": 3000,
+          "e": 3560
+        },
+        {
+          "w": "Elle",
+          "s": 3580,
+          "e": 3980
+        },
+        {
+          "w": "sourit",
+          "s": 3980,
+          "e": 4560
+        },
+        {
+          "w": ":",
+          "s": 4560,
+          "e": 4780
+        },
+        {
+          "w": "elle",
+          "s": 4780,
+          "e": 5120
+        },
+        {
+          "w": "adore",
+          "s": 5120,
+          "e": 5400
+        },
+        {
+          "w": "découvrir",
+          "s": 5400,
+          "e": 5960
+        },
+        {
+          "w": "les",
+          "s": 5960,
+          "e": 6300
+        },
+        {
+          "w": "mystères",
+          "s": 6300,
+          "e": 6740
+        },
+        {
+          "w": "de",
+          "s": 6740,
+          "e": 6820
+        },
+        {
+          "w": "la",
+          "s": 6820,
+          "e": 6900
+        },
+        {
+          "w": "galaxie.",
+          "s": 6900,
+          "e": 7540
+        },
+        {
+          "w": "Ceinture",
+          "s": 7760,
+          "e": 8440
+        },
+        {
+          "w": "attachée,",
+          "s": 8440,
+          "e": 8960
+        },
+        {
+          "w": "casque",
+          "s": 9100,
+          "e": 9780
+        },
+        {
+          "w": "prêt…",
+          "s": 9780,
+          "e": 10000
+        },
+        {
+          "w": "Mission",
+          "s": 10220,
+          "e": 10780
+        },
+        {
+          "w": "«",
+          "s": 10780,
+          "e": 10780
+        },
+        {
+          "w": "Lune",
+          "s": 10780,
+          "e": 11220
+        },
+        {
+          "w": "»",
+          "s": 11220,
+          "e": 11250
+        },
+        {
+          "w": ":",
+          "s": 11250,
+          "e": 11280
+        },
+        {
+          "w": "go",
+          "s": 11280,
+          "e": 11660
+        },
+        {
+          "w": "!",
+          "s": 11660,
+          "e": 12069
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "cp_clara_space/audio/p02.mp3",
+      "durationMs": 13349,
+      "matchRatio": 1.0,
+      "missing": [
+        "rond"
+      ],
+      "extra": [
+        "ronde"
+      ],
+      "transcript": "Par le hublot ronde, Clara regarde le ciel. Le bleu devient plus sombre. Les étoiles s'allument une à une. La Terre s'éloigne doucement. Clara respire calmement. Clara vérifie ses instruments avant la suite de la mission.",
+      "words": [
+        {
+          "w": "Par",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "le",
+          "s": 100,
+          "e": 280
+        },
+        {
+          "w": "hublot",
+          "s": 280,
+          "e": 680
+        },
+        {
+          "w": "rond,",
+          "s": 680,
+          "e": 1060
+        },
+        {
+          "w": "Clara",
+          "s": 1080,
+          "e": 1480
+        },
+        {
+          "w": "regarde",
+          "s": 1480,
+          "e": 1980
+        },
+        {
+          "w": "le",
+          "s": 1980,
+          "e": 2340
+        },
+        {
+          "w": "ciel.",
+          "s": 2340,
+          "e": 2640
+        },
+        {
+          "w": "Le",
+          "s": 2780,
+          "e": 3140
+        },
+        {
+          "w": "bleu",
+          "s": 3140,
+          "e": 3500
+        },
+        {
+          "w": "devient",
+          "s": 3500,
+          "e": 3680
+        },
+        {
+          "w": "plus",
+          "s": 3680,
+          "e": 3980
+        },
+        {
+          "w": "sombre.",
+          "s": 3980,
+          "e": 4500
+        },
+        {
+          "w": "Les",
+          "s": 4540,
+          "e": 4940
+        },
+        {
+          "w": "étoiles",
+          "s": 4940,
+          "e": 5340
+        },
+        {
+          "w": "s’allument",
+          "s": 5340,
+          "e": 5720
+        },
+        {
+          "w": "une",
+          "s": 5720,
+          "e": 5980
+        },
+        {
+          "w": "à",
+          "s": 5980,
+          "e": 6120
+        },
+        {
+          "w": "une.",
+          "s": 6120,
+          "e": 6280
+        },
+        {
+          "w": "La",
+          "s": 6360,
+          "e": 6880
+        },
+        {
+          "w": "Terre",
+          "s": 6880,
+          "e": 7120
+        },
+        {
+          "w": "s’éloigne",
+          "s": 7120,
+          "e": 7660
+        },
+        {
+          "w": "doucement.",
+          "s": 7660,
+          "e": 8040
+        },
+        {
+          "w": "Clara",
+          "s": 8180,
+          "e": 8740
+        },
+        {
+          "w": "respire",
+          "s": 8740,
+          "e": 9440
+        },
+        {
+          "w": "calmement.",
+          "s": 9440,
+          "e": 9980
+        },
+        {
+          "w": "Clara",
+          "s": 10060,
+          "e": 10600
+        },
+        {
+          "w": "vérifie",
+          "s": 10600,
+          "e": 11240
+        },
+        {
+          "w": "ses",
+          "s": 11240,
+          "e": 11380
+        },
+        {
+          "w": "instruments",
+          "s": 11380,
+          "e": 11760
+        },
+        {
+          "w": "avant",
+          "s": 11760,
+          "e": 12140
+        },
+        {
+          "w": "la",
+          "s": 12140,
+          "e": 12320
+        },
+        {
+          "w": "suite",
+          "s": 12320,
+          "e": 12520
+        },
+        {
+          "w": "de",
+          "s": 12520,
+          "e": 12640
+        },
+        {
+          "w": "la",
+          "s": 12640,
+          "e": 12720
+        },
+        {
+          "w": "mission.",
+          "s": 12720,
+          "e": 12960
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "cp_clara_space/audio/p03.mp3",
+      "durationMs": 11180,
+      "matchRatio": 1.0,
+      "missing": [
+        "montent"
+      ],
+      "extra": [
+        "mentent"
+      ],
+      "transcript": "En apesanteur, Clara flotte dans le vaisseau. Ses affaires mentent aussi. Elle rit. Dans l'espace, haut et bas ne veulent plus dire grand-chose. Elle s'accroche à une poignée",
+      "words": [
+        {
+          "w": "En",
+          "s": 0,
+          "e": 80
+        },
+        {
+          "w": "apesanteur,",
+          "s": 80,
+          "e": 900
+        },
+        {
+          "w": "Clara",
+          "s": 900,
+          "e": 1460
+        },
+        {
+          "w": "flotte",
+          "s": 1460,
+          "e": 2060
+        },
+        {
+          "w": "dans",
+          "s": 2060,
+          "e": 2220
+        },
+        {
+          "w": "le",
+          "s": 2220,
+          "e": 2320
+        },
+        {
+          "w": "vaisseau.",
+          "s": 2320,
+          "e": 2800
+        },
+        {
+          "w": "Ses",
+          "s": 2820,
+          "e": 3240
+        },
+        {
+          "w": "affaires",
+          "s": 3240,
+          "e": 3680
+        },
+        {
+          "w": "montent",
+          "s": 3680,
+          "e": 4020
+        },
+        {
+          "w": "aussi",
+          "s": 4020,
+          "e": 4160
+        },
+        {
+          "w": "!",
+          "s": 4160,
+          "e": 4340
+        },
+        {
+          "w": "Elle",
+          "s": 4340,
+          "e": 4720
+        },
+        {
+          "w": "rit.",
+          "s": 4720,
+          "e": 4960
+        },
+        {
+          "w": "Dans",
+          "s": 5120,
+          "e": 5620
+        },
+        {
+          "w": "l’espace,",
+          "s": 5620,
+          "e": 5980
+        },
+        {
+          "w": "«",
+          "s": 5980,
+          "e": 6360
+        },
+        {
+          "w": "haut",
+          "s": 6360,
+          "e": 6620
+        },
+        {
+          "w": "»",
+          "s": 6620,
+          "e": 6620
+        },
+        {
+          "w": "et",
+          "s": 6620,
+          "e": 6760
+        },
+        {
+          "w": "«",
+          "s": 6760,
+          "e": 6760
+        },
+        {
+          "w": "bas",
+          "s": 6760,
+          "e": 6960
+        },
+        {
+          "w": "»",
+          "s": 6960,
+          "e": 6960
+        },
+        {
+          "w": "ne",
+          "s": 6960,
+          "e": 7140
+        },
+        {
+          "w": "veulent",
+          "s": 7140,
+          "e": 7400
+        },
+        {
+          "w": "plus",
+          "s": 7400,
+          "e": 7640
+        },
+        {
+          "w": "dire",
+          "s": 7640,
+          "e": 7960
+        },
+        {
+          "w": "grand-chose.",
+          "s": 7960,
+          "e": 8620
+        },
+        {
+          "w": "Elle",
+          "s": 8980,
+          "e": 9480
+        },
+        {
+          "w": "s’accroche",
+          "s": 9480,
+          "e": 10120
+        },
+        {
+          "w": "à",
+          "s": 10120,
+          "e": 10180
+        },
+        {
+          "w": "une",
+          "s": 10180,
+          "e": 10300
+        },
+        {
+          "w": "poignée.",
+          "s": 10300,
+          "e": 10840
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "cp_clara_space/audio/p04.mp3",
+      "durationMs": 11807,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Devant elle, la terre bleue tourne dans le noir, blanc des nuages, bleu des océans. Clara chuchote, notre maison est belle, depuis l'espace on comprend qu'il faut en prendre soin.",
+      "words": [
+        {
+          "w": "Devant",
+          "s": 0,
+          "e": 340
+        },
+        {
+          "w": "elle,",
+          "s": 340,
+          "e": 560
+        },
+        {
+          "w": "la",
+          "s": 740,
+          "e": 1100
+        },
+        {
+          "w": "Terre",
+          "s": 1100,
+          "e": 1400
+        },
+        {
+          "w": "bleue",
+          "s": 1400,
+          "e": 1840
+        },
+        {
+          "w": "tourne",
+          "s": 1840,
+          "e": 2220
+        },
+        {
+          "w": "dans",
+          "s": 2220,
+          "e": 2300
+        },
+        {
+          "w": "le",
+          "s": 2300,
+          "e": 2360
+        },
+        {
+          "w": "noir.",
+          "s": 2360,
+          "e": 2640
+        },
+        {
+          "w": "Blanc",
+          "s": 2840,
+          "e": 4000
+        },
+        {
+          "w": "des",
+          "s": 4000,
+          "e": 4200
+        },
+        {
+          "w": "nuages,",
+          "s": 4200,
+          "e": 4740
+        },
+        {
+          "w": "bleu",
+          "s": 4780,
+          "e": 5400
+        },
+        {
+          "w": "des",
+          "s": 5400,
+          "e": 5480
+        },
+        {
+          "w": "océans.",
+          "s": 5480,
+          "e": 6060
+        },
+        {
+          "w": "Clara",
+          "s": 6220,
+          "e": 6660
+        },
+        {
+          "w": "chuchote",
+          "s": 6660,
+          "e": 7400
+        },
+        {
+          "w": ":",
+          "s": 7400,
+          "e": 7430
+        },
+        {
+          "w": "«",
+          "s": 7430,
+          "e": 7460
+        },
+        {
+          "w": "Notre",
+          "s": 7460,
+          "e": 7780
+        },
+        {
+          "w": "maison",
+          "s": 7780,
+          "e": 8160
+        },
+        {
+          "w": "est",
+          "s": 8160,
+          "e": 8320
+        },
+        {
+          "w": "belle.",
+          "s": 8320,
+          "e": 8540
+        },
+        {
+          "w": "»",
+          "s": 8540,
+          "e": 8680
+        },
+        {
+          "w": "Depuis",
+          "s": 8680,
+          "e": 9360
+        },
+        {
+          "w": "l’espace,",
+          "s": 9360,
+          "e": 9740
+        },
+        {
+          "w": "on",
+          "s": 9740,
+          "e": 10060
+        },
+        {
+          "w": "comprend",
+          "s": 10060,
+          "e": 10360
+        },
+        {
+          "w": "qu’il",
+          "s": 10360,
+          "e": 10620
+        },
+        {
+          "w": "faut",
+          "s": 10620,
+          "e": 10780
+        },
+        {
+          "w": "en",
+          "s": 10780,
+          "e": 10900
+        },
+        {
+          "w": "prendre",
+          "s": 10900,
+          "e": 11100
+        },
+        {
+          "w": "soin.",
+          "s": 11100,
+          "e": 11580
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "cp_clara_space/audio/p05.mp3",
+      "durationMs": 11024,
+      "matchRatio": 1.0,
+      "missing": [
+        "crateres"
+      ],
+      "extra": [
+        "cratere"
+      ],
+      "transcript": "Sur le sol gris de la lune, Clara fait des pas légers. Poussière, cratère, silence. Sa combinaison la protège. Chaque pas laisse une empreinte. Quelle étrange plage sans mer.",
+      "words": [
+        {
+          "w": "Sur",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "le",
+          "s": 100,
+          "e": 180
+        },
+        {
+          "w": "sol",
+          "s": 180,
+          "e": 320
+        },
+        {
+          "w": "gris",
+          "s": 320,
+          "e": 600
+        },
+        {
+          "w": "de",
+          "s": 600,
+          "e": 660
+        },
+        {
+          "w": "la",
+          "s": 660,
+          "e": 720
+        },
+        {
+          "w": "Lune,",
+          "s": 720,
+          "e": 1100
+        },
+        {
+          "w": "Clara",
+          "s": 1140,
+          "e": 1700
+        },
+        {
+          "w": "fait",
+          "s": 1700,
+          "e": 1960
+        },
+        {
+          "w": "des",
+          "s": 1960,
+          "e": 2120
+        },
+        {
+          "w": "pas",
+          "s": 2120,
+          "e": 2220
+        },
+        {
+          "w": "légers.",
+          "s": 2220,
+          "e": 2580
+        },
+        {
+          "w": "Poussière,",
+          "s": 3620,
+          "e": 4020
+        },
+        {
+          "w": "cratères,",
+          "s": 4020,
+          "e": 4420
+        },
+        {
+          "w": "silence.",
+          "s": 4460,
+          "e": 4980
+        },
+        {
+          "w": "Sa",
+          "s": 5680,
+          "e": 6080
+        },
+        {
+          "w": "combinaison",
+          "s": 6080,
+          "e": 6480
+        },
+        {
+          "w": "la",
+          "s": 6480,
+          "e": 6580
+        },
+        {
+          "w": "protège.",
+          "s": 6580,
+          "e": 7160
+        },
+        {
+          "w": "Chaque",
+          "s": 7580,
+          "e": 7980
+        },
+        {
+          "w": "pas",
+          "s": 7980,
+          "e": 8080
+        },
+        {
+          "w": "laisse",
+          "s": 8080,
+          "e": 8280
+        },
+        {
+          "w": "une",
+          "s": 8280,
+          "e": 8460
+        },
+        {
+          "w": "empreinte.",
+          "s": 8460,
+          "e": 8980
+        },
+        {
+          "w": "Quelle",
+          "s": 9240,
+          "e": 9640
+        },
+        {
+          "w": "étrange",
+          "s": 9640,
+          "e": 10000
+        },
+        {
+          "w": "plage",
+          "s": 10000,
+          "e": 10360
+        },
+        {
+          "w": "sans",
+          "s": 10360,
+          "e": 10480
+        },
+        {
+          "w": "mer",
+          "s": 10480,
+          "e": 10740
+        },
+        {
+          "w": "!",
+          "s": 10740,
+          "e": 11024
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "cp_clara_space/audio/p06.mp3",
+      "durationMs": 13192,
+      "matchRatio": 1.0,
+      "missing": [
+        "etoile"
+      ],
+      "extra": [
+        "etoiles"
+      ],
+      "transcript": "Entre les roches, Clara ramasse un cristal d'étoiles brillant. Il scintille dans son gant. Un souvenir de mission, dit-elle. Elle le range précieusement. Clara vérifie ses instruments avant la suite de la mission.",
+      "words": [
+        {
+          "w": "Entre",
+          "s": 0,
+          "e": 220
+        },
+        {
+          "w": "les",
+          "s": 220,
+          "e": 400
+        },
+        {
+          "w": "roches,",
+          "s": 400,
+          "e": 920
+        },
+        {
+          "w": "Clara",
+          "s": 980,
+          "e": 1620
+        },
+        {
+          "w": "ramasse",
+          "s": 1620,
+          "e": 2180
+        },
+        {
+          "w": "un",
+          "s": 2180,
+          "e": 2320
+        },
+        {
+          "w": "cristal",
+          "s": 2320,
+          "e": 2780
+        },
+        {
+          "w": "d’étoile",
+          "s": 2780,
+          "e": 3140
+        },
+        {
+          "w": "brillant.",
+          "s": 3140,
+          "e": 3600
+        },
+        {
+          "w": "Il",
+          "s": 3760,
+          "e": 4240
+        },
+        {
+          "w": "scintille",
+          "s": 4240,
+          "e": 4700
+        },
+        {
+          "w": "dans",
+          "s": 4700,
+          "e": 4840
+        },
+        {
+          "w": "son",
+          "s": 4840,
+          "e": 5020
+        },
+        {
+          "w": "gant.",
+          "s": 5020,
+          "e": 5260
+        },
+        {
+          "w": "«",
+          "s": 5260,
+          "e": 5340
+        },
+        {
+          "w": "Un",
+          "s": 5340,
+          "e": 5720
+        },
+        {
+          "w": "souvenir",
+          "s": 5720,
+          "e": 6100
+        },
+        {
+          "w": "de",
+          "s": 6100,
+          "e": 6280
+        },
+        {
+          "w": "mission",
+          "s": 6280,
+          "e": 6540
+        },
+        {
+          "w": "»,",
+          "s": 6540,
+          "e": 6760
+        },
+        {
+          "w": "dit-elle.",
+          "s": 6760,
+          "e": 7360
+        },
+        {
+          "w": "Elle",
+          "s": 7520,
+          "e": 8000
+        },
+        {
+          "w": "le",
+          "s": 8000,
+          "e": 8120
+        },
+        {
+          "w": "range",
+          "s": 8120,
+          "e": 8460
+        },
+        {
+          "w": "précieusement.",
+          "s": 8460,
+          "e": 9420
+        },
+        {
+          "w": "Clara",
+          "s": 9640,
+          "e": 10120
+        },
+        {
+          "w": "vérifie",
+          "s": 10120,
+          "e": 10720
+        },
+        {
+          "w": "ses",
+          "s": 10720,
+          "e": 10840
+        },
+        {
+          "w": "instruments",
+          "s": 10840,
+          "e": 11240
+        },
+        {
+          "w": "avant",
+          "s": 11240,
+          "e": 11880
+        },
+        {
+          "w": "la",
+          "s": 11880,
+          "e": 12060
+        },
+        {
+          "w": "suite",
+          "s": 12060,
+          "e": 12280
+        },
+        {
+          "w": "de",
+          "s": 12280,
+          "e": 12440
+        },
+        {
+          "w": "la",
+          "s": 12440,
+          "e": 12540
+        },
+        {
+          "w": "mission.",
+          "s": 12540,
+          "e": 12780
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "cp_clara_space/audio/p07.mp3",
+      "durationMs": 14629,
+      "matchRatio": 1.0,
+      "missing": [
+        "observer"
+      ],
+      "extra": [
+        "observeur"
+      ],
+      "transcript": "Clara photographie les cratères, clique. Les images serviront au rapport de mission. Observeur, noter, partager, comme une vraie scientifique. Clara vérifie ses instruments avant la suite de la mission.",
+      "words": [
+        {
+          "w": "Clara",
+          "s": 0,
+          "e": 240
+        },
+        {
+          "w": "photographie",
+          "s": 240,
+          "e": 1020
+        },
+        {
+          "w": "les",
+          "s": 1020,
+          "e": 1120
+        },
+        {
+          "w": "cratères.",
+          "s": 1120,
+          "e": 1740
+        },
+        {
+          "w": "Clique",
+          "s": 1800,
+          "e": 2440
+        },
+        {
+          "w": "!",
+          "s": 2440,
+          "e": 2920
+        },
+        {
+          "w": "Les",
+          "s": 2920,
+          "e": 3440
+        },
+        {
+          "w": "images",
+          "s": 3440,
+          "e": 3780
+        },
+        {
+          "w": "serviront",
+          "s": 3780,
+          "e": 4600
+        },
+        {
+          "w": "au",
+          "s": 4600,
+          "e": 4760
+        },
+        {
+          "w": "rapport",
+          "s": 4760,
+          "e": 5000
+        },
+        {
+          "w": "de",
+          "s": 5000,
+          "e": 5160
+        },
+        {
+          "w": "mission.",
+          "s": 5160,
+          "e": 5380
+        },
+        {
+          "w": "Observer,",
+          "s": 6740,
+          "e": 7260
+        },
+        {
+          "w": "noter,",
+          "s": 7260,
+          "e": 7780
+        },
+        {
+          "w": "partager",
+          "s": 7820,
+          "e": 8600
+        },
+        {
+          "w": ":",
+          "s": 8600,
+          "e": 8860
+        },
+        {
+          "w": "comme",
+          "s": 8860,
+          "e": 9520
+        },
+        {
+          "w": "une",
+          "s": 9520,
+          "e": 9700
+        },
+        {
+          "w": "vraie",
+          "s": 9700,
+          "e": 10020
+        },
+        {
+          "w": "scientifique.",
+          "s": 10020,
+          "e": 10560
+        },
+        {
+          "w": "Clara",
+          "s": 10900,
+          "e": 11420
+        },
+        {
+          "w": "vérifie",
+          "s": 11420,
+          "e": 12080
+        },
+        {
+          "w": "ses",
+          "s": 12080,
+          "e": 12280
+        },
+        {
+          "w": "instruments",
+          "s": 12280,
+          "e": 12740
+        },
+        {
+          "w": "avant",
+          "s": 12740,
+          "e": 13260
+        },
+        {
+          "w": "la",
+          "s": 13260,
+          "e": 13500
+        },
+        {
+          "w": "suite",
+          "s": 13500,
+          "e": 13760
+        },
+        {
+          "w": "de",
+          "s": 13760,
+          "e": 13900
+        },
+        {
+          "w": "la",
+          "s": 13900,
+          "e": 13980
+        },
+        {
+          "w": "mission.",
+          "s": 13980,
+          "e": 14240
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "cp_clara_space/audio/p08.mp3",
+      "durationMs": 13087,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Retour. La capsule rentre dans l'atmosphère. Ça secoue un peu. Clara serre les dents, puis sourit. Bientôt, la Terre sera toute proche. Clara vérifie ses instruments avant la suite de la mission.",
+      "words": [
+        {
+          "w": "Retour",
+          "s": 0,
+          "e": 640
+        },
+        {
+          "w": "!",
+          "s": 640,
+          "e": 960
+        },
+        {
+          "w": "La",
+          "s": 960,
+          "e": 1480
+        },
+        {
+          "w": "capsule",
+          "s": 1480,
+          "e": 1820
+        },
+        {
+          "w": "rentre",
+          "s": 1820,
+          "e": 2440
+        },
+        {
+          "w": "dans",
+          "s": 2440,
+          "e": 2580
+        },
+        {
+          "w": "l’atmosphère.",
+          "s": 2580,
+          "e": 3380
+        },
+        {
+          "w": "Ça",
+          "s": 3520,
+          "e": 4040
+        },
+        {
+          "w": "secoue",
+          "s": 4040,
+          "e": 4500
+        },
+        {
+          "w": "un",
+          "s": 4500,
+          "e": 4580
+        },
+        {
+          "w": "peu.",
+          "s": 4580,
+          "e": 4780
+        },
+        {
+          "w": "Clara",
+          "s": 5400,
+          "e": 5920
+        },
+        {
+          "w": "serre",
+          "s": 5920,
+          "e": 6340
+        },
+        {
+          "w": "les",
+          "s": 6340,
+          "e": 6400
+        },
+        {
+          "w": "dents…",
+          "s": 6400,
+          "e": 6680
+        },
+        {
+          "w": "puis",
+          "s": 6700,
+          "e": 7560
+        },
+        {
+          "w": "sourit.",
+          "s": 7560,
+          "e": 8060
+        },
+        {
+          "w": "Bientôt,",
+          "s": 8260,
+          "e": 8780
+        },
+        {
+          "w": "la",
+          "s": 8840,
+          "e": 8940
+        },
+        {
+          "w": "Terre",
+          "s": 8940,
+          "e": 9120
+        },
+        {
+          "w": "sera",
+          "s": 9120,
+          "e": 9380
+        },
+        {
+          "w": "toute",
+          "s": 9380,
+          "e": 9660
+        },
+        {
+          "w": "proche.",
+          "s": 9660,
+          "e": 10140
+        },
+        {
+          "w": "Clara",
+          "s": 10200,
+          "e": 10700
+        },
+        {
+          "w": "vérifie",
+          "s": 10700,
+          "e": 11180
+        },
+        {
+          "w": "ses",
+          "s": 11180,
+          "e": 11300
+        },
+        {
+          "w": "instruments",
+          "s": 11300,
+          "e": 11660
+        },
+        {
+          "w": "avant",
+          "s": 11660,
+          "e": 11980
+        },
+        {
+          "w": "la",
+          "s": 11980,
+          "e": 12120
+        },
+        {
+          "w": "suite",
+          "s": 12120,
+          "e": 12340
+        },
+        {
+          "w": "de",
+          "s": 12340,
+          "e": 12460
+        },
+        {
+          "w": "la",
+          "s": 12460,
+          "e": 12540
+        },
+        {
+          "w": "mission.",
+          "s": 12540,
+          "e": 12780
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "cp_clara_space/audio/p09.mp3",
+      "durationMs": 14054,
+      "matchRatio": 1.0,
+      "missing": [
+        "beaute"
+      ],
+      "extra": [
+        "butee"
+      ],
+      "transcript": "Un grand parachute s'ouvre. La capsule descend vers l'océan bleu. Doucement, doucement, Clara regarde l'horizon. L'aventure se termine en butée. Clara vérifie ses instruments avant la suite de la mission.",
+      "words": [
+        {
+          "w": "Un",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "grand",
+          "s": 120,
+          "e": 280
+        },
+        {
+          "w": "parachute",
+          "s": 280,
+          "e": 800
+        },
+        {
+          "w": "s’ouvre.",
+          "s": 800,
+          "e": 1380
+        },
+        {
+          "w": "La",
+          "s": 1700,
+          "e": 2040
+        },
+        {
+          "w": "capsule",
+          "s": 2040,
+          "e": 2400
+        },
+        {
+          "w": "descend",
+          "s": 2400,
+          "e": 2740
+        },
+        {
+          "w": "vers",
+          "s": 2740,
+          "e": 3080
+        },
+        {
+          "w": "l’océan",
+          "s": 3080,
+          "e": 3560
+        },
+        {
+          "w": "bleu.",
+          "s": 3560,
+          "e": 3880
+        },
+        {
+          "w": "Doucement,",
+          "s": 4220,
+          "e": 4900
+        },
+        {
+          "w": "doucement.",
+          "s": 4920,
+          "e": 5860
+        },
+        {
+          "w": "Clara",
+          "s": 5900,
+          "e": 6700
+        },
+        {
+          "w": "regarde",
+          "s": 6700,
+          "e": 7120
+        },
+        {
+          "w": "l’horizon.",
+          "s": 7120,
+          "e": 7740
+        },
+        {
+          "w": "L’aventure",
+          "s": 7900,
+          "e": 8980
+        },
+        {
+          "w": "se",
+          "s": 8980,
+          "e": 9160
+        },
+        {
+          "w": "termine",
+          "s": 9160,
+          "e": 9740
+        },
+        {
+          "w": "en",
+          "s": 9740,
+          "e": 9840
+        },
+        {
+          "w": "beauté.",
+          "s": 9840,
+          "e": 10260
+        },
+        {
+          "w": "Clara",
+          "s": 10340,
+          "e": 10840
+        },
+        {
+          "w": "vérifie",
+          "s": 10840,
+          "e": 11560
+        },
+        {
+          "w": "ses",
+          "s": 11560,
+          "e": 11740
+        },
+        {
+          "w": "instruments",
+          "s": 11740,
+          "e": 12160
+        },
+        {
+          "w": "avant",
+          "s": 12160,
+          "e": 12640
+        },
+        {
+          "w": "la",
+          "s": 12640,
+          "e": 12800
+        },
+        {
+          "w": "suite",
+          "s": 12800,
+          "e": 13080
+        },
+        {
+          "w": "de",
+          "s": 13080,
+          "e": 13220
+        },
+        {
+          "w": "la",
+          "s": 13220,
+          "e": 13300
+        },
+        {
+          "w": "mission.",
+          "s": 13300,
+          "e": 13560
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "cp_clara_space/audio/p10.mp3",
+      "durationMs": 15595,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Splash ! Clara atterrit dans l'océan en souriant. Les secours approchent. Mission réussie. Dans sa poche, le cristal. Dans sa tête, la lune pour toujours. Clara vérifie ses instruments avant la suite de la mission.",
+      "words": [
+        {
+          "w": "Splash",
+          "s": 0,
+          "e": 600
+        },
+        {
+          "w": "!",
+          "s": 600,
+          "e": 760
+        },
+        {
+          "w": "Clara",
+          "s": 760,
+          "e": 1620
+        },
+        {
+          "w": "atterrit",
+          "s": 1620,
+          "e": 2220
+        },
+        {
+          "w": "dans",
+          "s": 2220,
+          "e": 2360
+        },
+        {
+          "w": "l’océan",
+          "s": 2360,
+          "e": 2820
+        },
+        {
+          "w": "en",
+          "s": 2820,
+          "e": 2920
+        },
+        {
+          "w": "souriant.",
+          "s": 2920,
+          "e": 3360
+        },
+        {
+          "w": "Les",
+          "s": 3460,
+          "e": 4020
+        },
+        {
+          "w": "secours",
+          "s": 4020,
+          "e": 4440
+        },
+        {
+          "w": "approchent.",
+          "s": 4440,
+          "e": 5040
+        },
+        {
+          "w": "Mission",
+          "s": 5040,
+          "e": 5700
+        },
+        {
+          "w": "réussie.",
+          "s": 5700,
+          "e": 6280
+        },
+        {
+          "w": "Dans",
+          "s": 6320,
+          "e": 6760
+        },
+        {
+          "w": "sa",
+          "s": 6760,
+          "e": 6980
+        },
+        {
+          "w": "poche,",
+          "s": 6980,
+          "e": 7520
+        },
+        {
+          "w": "le",
+          "s": 7540,
+          "e": 8100
+        },
+        {
+          "w": "cristal.",
+          "s": 8100,
+          "e": 9020
+        },
+        {
+          "w": "Dans",
+          "s": 9100,
+          "e": 9820
+        },
+        {
+          "w": "sa",
+          "s": 9820,
+          "e": 10060
+        },
+        {
+          "w": "tête,",
+          "s": 10060,
+          "e": 10360
+        },
+        {
+          "w": "la",
+          "s": 10540,
+          "e": 11040
+        },
+        {
+          "w": "Lune",
+          "s": 11040,
+          "e": 11460
+        },
+        {
+          "w": "pour",
+          "s": 11460,
+          "e": 11600
+        },
+        {
+          "w": "toujours.",
+          "s": 11600,
+          "e": 12000
+        },
+        {
+          "w": "Clara",
+          "s": 12320,
+          "e": 12800
+        },
+        {
+          "w": "vérifie",
+          "s": 12800,
+          "e": 13480
+        },
+        {
+          "w": "ses",
+          "s": 13480,
+          "e": 13620
+        },
+        {
+          "w": "instruments",
+          "s": 13620,
+          "e": 13980
+        },
+        {
+          "w": "avant",
+          "s": 13980,
+          "e": 14400
+        },
+        {
+          "w": "la",
+          "s": 14400,
+          "e": 14560
+        },
+        {
+          "w": "suite",
+          "s": 14560,
+          "e": 14800
+        },
+        {
+          "w": "de",
+          "s": 14800,
+          "e": 14980
+        },
+        {
+          "w": "la",
+          "s": 14980,
+          "e": 15040
+        },
+        {
+          "w": "mission.",
+          "s": 15040,
+          "e": 15260
+        }
+      ]
+    }
+  ]
+}

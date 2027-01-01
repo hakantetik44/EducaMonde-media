@@ -1,0 +1,1562 @@
+{
+  "bookId": "cp_maya_bees",
+  "language": "fr",
+  "voice": "VoxCPM2 actress_D cfg=2.0",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "cp_maya_bees/audio/p01.mp3",
+      "durationMs": 13035,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Maya met sa robe bleue et sort dans le jardin. À genoux dans l'herbe, elle lève sa loupe dorée. Une grande fleur rose brille. Une abeille tourne déjà tout près. Maya observe tout, tout doucement.",
+      "words": [
+        {
+          "w": "Maya",
+          "s": 0,
+          "e": 260
+        },
+        {
+          "w": "met",
+          "s": 260,
+          "e": 560
+        },
+        {
+          "w": "sa",
+          "s": 560,
+          "e": 780
+        },
+        {
+          "w": "robe",
+          "s": 780,
+          "e": 1040
+        },
+        {
+          "w": "bleue",
+          "s": 1040,
+          "e": 1440
+        },
+        {
+          "w": "et",
+          "s": 1440,
+          "e": 1520
+        },
+        {
+          "w": "sort",
+          "s": 1520,
+          "e": 1940
+        },
+        {
+          "w": "dans",
+          "s": 1940,
+          "e": 2200
+        },
+        {
+          "w": "le",
+          "s": 2200,
+          "e": 2320
+        },
+        {
+          "w": "jardin.",
+          "s": 2320,
+          "e": 2900
+        },
+        {
+          "w": "À",
+          "s": 2960,
+          "e": 3500
+        },
+        {
+          "w": "genoux",
+          "s": 3500,
+          "e": 3920
+        },
+        {
+          "w": "dans",
+          "s": 3920,
+          "e": 4020
+        },
+        {
+          "w": "l’herbe,",
+          "s": 4020,
+          "e": 4460
+        },
+        {
+          "w": "elle",
+          "s": 4460,
+          "e": 4920
+        },
+        {
+          "w": "lève",
+          "s": 4920,
+          "e": 5200
+        },
+        {
+          "w": "sa",
+          "s": 5200,
+          "e": 5300
+        },
+        {
+          "w": "loupe",
+          "s": 5300,
+          "e": 5580
+        },
+        {
+          "w": "dorée.",
+          "s": 5580,
+          "e": 5940
+        },
+        {
+          "w": "Une",
+          "s": 6300,
+          "e": 6580
+        },
+        {
+          "w": "grande",
+          "s": 6580,
+          "e": 6820
+        },
+        {
+          "w": "fleur",
+          "s": 6820,
+          "e": 7180
+        },
+        {
+          "w": "rose",
+          "s": 7180,
+          "e": 7360
+        },
+        {
+          "w": "brille.",
+          "s": 7360,
+          "e": 7800
+        },
+        {
+          "w": "Une",
+          "s": 8180,
+          "e": 8460
+        },
+        {
+          "w": "abeille",
+          "s": 8460,
+          "e": 8820
+        },
+        {
+          "w": "tourne",
+          "s": 8820,
+          "e": 9280
+        },
+        {
+          "w": "déjà",
+          "s": 9280,
+          "e": 9500
+        },
+        {
+          "w": "tout",
+          "s": 9500,
+          "e": 9880
+        },
+        {
+          "w": "près.",
+          "s": 9880,
+          "e": 10120
+        },
+        {
+          "w": "Maya",
+          "s": 10300,
+          "e": 10800
+        },
+        {
+          "w": "observe",
+          "s": 10800,
+          "e": 11320
+        },
+        {
+          "w": "tout,",
+          "s": 11320,
+          "e": 11740
+        },
+        {
+          "w": "tout",
+          "s": 11860,
+          "e": 12140
+        },
+        {
+          "w": "doucement.",
+          "s": 12140,
+          "e": 12720
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "cp_maya_bees/audio/p02.mp3",
+      "durationMs": 10867,
+      "matchRatio": 0.9643,
+      "missing": [
+        "abeille",
+        "rayee",
+        "butineuse"
+      ],
+      "extra": [
+        "abeliee",
+        "tineuse"
+      ],
+      "transcript": "Une abéliée se pose sur une marguerite. Maya ne bouge presque plus. Elle regarde les ailes vibrer et le pollen coller aux pattes. « Merci petite tineuse » murmure-t-elle.",
+      "words": [
+        {
+          "w": "Une",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "abeille",
+          "s": 120,
+          "e": 120
+        },
+        {
+          "w": "rayée",
+          "s": 120,
+          "e": 760
+        },
+        {
+          "w": "se",
+          "s": 760,
+          "e": 1020
+        },
+        {
+          "w": "pose",
+          "s": 1020,
+          "e": 1500
+        },
+        {
+          "w": "sur",
+          "s": 1500,
+          "e": 1660
+        },
+        {
+          "w": "une",
+          "s": 1660,
+          "e": 1800
+        },
+        {
+          "w": "marguerite.",
+          "s": 1800,
+          "e": 2420
+        },
+        {
+          "w": "Maya",
+          "s": 2480,
+          "e": 2980
+        },
+        {
+          "w": "ne",
+          "s": 2980,
+          "e": 3220
+        },
+        {
+          "w": "bouge",
+          "s": 3220,
+          "e": 3560
+        },
+        {
+          "w": "presque",
+          "s": 3560,
+          "e": 3680
+        },
+        {
+          "w": "plus.",
+          "s": 3680,
+          "e": 4120
+        },
+        {
+          "w": "Elle",
+          "s": 4260,
+          "e": 4640
+        },
+        {
+          "w": "regarde",
+          "s": 4640,
+          "e": 4980
+        },
+        {
+          "w": "les",
+          "s": 4980,
+          "e": 5240
+        },
+        {
+          "w": "ailes",
+          "s": 5240,
+          "e": 5540
+        },
+        {
+          "w": "vibrer",
+          "s": 5540,
+          "e": 5920
+        },
+        {
+          "w": "et",
+          "s": 5920,
+          "e": 6240
+        },
+        {
+          "w": "le",
+          "s": 6240,
+          "e": 6440
+        },
+        {
+          "w": "pollen",
+          "s": 6440,
+          "e": 6840
+        },
+        {
+          "w": "coller",
+          "s": 6840,
+          "e": 7360
+        },
+        {
+          "w": "aux",
+          "s": 7360,
+          "e": 7440
+        },
+        {
+          "w": "pattes.",
+          "s": 7440,
+          "e": 7940
+        },
+        {
+          "w": "«",
+          "s": 7940,
+          "e": 8680
+        },
+        {
+          "w": "Merci,",
+          "s": 8680,
+          "e": 9080
+        },
+        {
+          "w": "petite",
+          "s": 9080,
+          "e": 9240
+        },
+        {
+          "w": "butineuse",
+          "s": 9240,
+          "e": 9860
+        },
+        {
+          "w": "»,",
+          "s": 9860,
+          "e": 9940
+        },
+        {
+          "w": "murmure-t-elle.",
+          "s": 9940,
+          "e": 10600
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "cp_maya_bees/audio/p03.mp3",
+      "durationMs": 11285,
+      "matchRatio": 1.0,
+      "missing": [
+        "file"
+      ],
+      "extra": [
+        "nevertheless",
+        "fil"
+      ],
+      "transcript": "nevertheless. Plus loin, une ruche est suspendue à l'arbre. Maya s'approche sans crier. Les abeilles entrent et sortent en fil, la ruche est leur maison. On regarde de loin pour ne pas les déranger.",
+      "words": [
+        {
+          "w": "Plus",
+          "s": 80,
+          "e": 120
+        },
+        {
+          "w": "loin,",
+          "s": 80,
+          "e": 420
+        },
+        {
+          "w": "une",
+          "s": 480,
+          "e": 900
+        },
+        {
+          "w": "ruche",
+          "s": 900,
+          "e": 1340
+        },
+        {
+          "w": "est",
+          "s": 1340,
+          "e": 1420
+        },
+        {
+          "w": "suspendue",
+          "s": 1420,
+          "e": 2040
+        },
+        {
+          "w": "à",
+          "s": 2040,
+          "e": 2120
+        },
+        {
+          "w": "l’arbre.",
+          "s": 2120,
+          "e": 2520
+        },
+        {
+          "w": "Maya",
+          "s": 2980,
+          "e": 3540
+        },
+        {
+          "w": "s’approche",
+          "s": 3540,
+          "e": 4200
+        },
+        {
+          "w": "sans",
+          "s": 4200,
+          "e": 4320
+        },
+        {
+          "w": "crier.",
+          "s": 4320,
+          "e": 4680
+        },
+        {
+          "w": "Les",
+          "s": 4800,
+          "e": 5280
+        },
+        {
+          "w": "abeilles",
+          "s": 5280,
+          "e": 5720
+        },
+        {
+          "w": "entrent",
+          "s": 5720,
+          "e": 6080
+        },
+        {
+          "w": "et",
+          "s": 6080,
+          "e": 6200
+        },
+        {
+          "w": "sortent",
+          "s": 6200,
+          "e": 6580
+        },
+        {
+          "w": "en",
+          "s": 6580,
+          "e": 6620
+        },
+        {
+          "w": "file.",
+          "s": 6580,
+          "e": 6860
+        },
+        {
+          "w": "La",
+          "s": 6940,
+          "e": 7300
+        },
+        {
+          "w": "ruche",
+          "s": 7300,
+          "e": 7620
+        },
+        {
+          "w": "est",
+          "s": 7620,
+          "e": 7680
+        },
+        {
+          "w": "leur",
+          "s": 7680,
+          "e": 7800
+        },
+        {
+          "w": "maison.",
+          "s": 7800,
+          "e": 8080
+        },
+        {
+          "w": "On",
+          "s": 8240,
+          "e": 8540
+        },
+        {
+          "w": "regarde",
+          "s": 8540,
+          "e": 8860
+        },
+        {
+          "w": "de",
+          "s": 8860,
+          "e": 9180
+        },
+        {
+          "w": "loin",
+          "s": 9180,
+          "e": 9460
+        },
+        {
+          "w": "pour",
+          "s": 9460,
+          "e": 10020
+        },
+        {
+          "w": "ne",
+          "s": 10020,
+          "e": 10160
+        },
+        {
+          "w": "pas",
+          "s": 10160,
+          "e": 10360
+        },
+        {
+          "w": "les",
+          "s": 10360,
+          "e": 10540
+        },
+        {
+          "w": "déranger.",
+          "s": 10540,
+          "e": 11020
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "cp_maya_bees/audio/p04.mp3",
+      "durationMs": 8777,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "À l'intérieur de la ruche, les abeilles fabriquent du miel doré. Maya imagine le goût sucré. Le miel, c'est le travail de toute une équipe. Bravo abeilles !",
+      "words": [
+        {
+          "w": "À",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "l’intérieur",
+          "s": 120,
+          "e": 480
+        },
+        {
+          "w": "de",
+          "s": 480,
+          "e": 760
+        },
+        {
+          "w": "la",
+          "s": 760,
+          "e": 860
+        },
+        {
+          "w": "ruche,",
+          "s": 860,
+          "e": 1200
+        },
+        {
+          "w": "les",
+          "s": 1280,
+          "e": 1780
+        },
+        {
+          "w": "abeilles",
+          "s": 1780,
+          "e": 2160
+        },
+        {
+          "w": "fabriquent",
+          "s": 2160,
+          "e": 2560
+        },
+        {
+          "w": "du",
+          "s": 2560,
+          "e": 2680
+        },
+        {
+          "w": "miel",
+          "s": 2680,
+          "e": 2860
+        },
+        {
+          "w": "doré.",
+          "s": 2860,
+          "e": 3300
+        },
+        {
+          "w": "Maya",
+          "s": 3440,
+          "e": 3900
+        },
+        {
+          "w": "imagine",
+          "s": 3900,
+          "e": 4280
+        },
+        {
+          "w": "le",
+          "s": 4280,
+          "e": 4500
+        },
+        {
+          "w": "goût",
+          "s": 4500,
+          "e": 4700
+        },
+        {
+          "w": "sucré.",
+          "s": 4700,
+          "e": 5060
+        },
+        {
+          "w": "Le",
+          "s": 5120,
+          "e": 5580
+        },
+        {
+          "w": "miel,",
+          "s": 5580,
+          "e": 5940
+        },
+        {
+          "w": "c’est",
+          "s": 5940,
+          "e": 6260
+        },
+        {
+          "w": "le",
+          "s": 6260,
+          "e": 6300
+        },
+        {
+          "w": "travail",
+          "s": 6260,
+          "e": 6620
+        },
+        {
+          "w": "de",
+          "s": 6620,
+          "e": 6800
+        },
+        {
+          "w": "toute",
+          "s": 6800,
+          "e": 6960
+        },
+        {
+          "w": "une",
+          "s": 6960,
+          "e": 7120
+        },
+        {
+          "w": "équipe.",
+          "s": 7120,
+          "e": 7540
+        },
+        {
+          "w": "Bravo,",
+          "s": 7540,
+          "e": 7780
+        },
+        {
+          "w": "abeilles",
+          "s": 7780,
+          "e": 8440
+        },
+        {
+          "w": "!",
+          "s": 8440,
+          "e": 8777
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "cp_maya_bees/audio/p05.mp3",
+      "durationMs": 10527,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Soudain, un petit oiseau tombe dans l'herbe. Les abeilles s'envolent, un peu effrayées. Maya s'agenouille. Doucement, elle veut aider l'oiseau pour que le jardin redevienne calme.",
+      "words": [
+        {
+          "w": "Soudain,",
+          "s": 0,
+          "e": 460
+        },
+        {
+          "w": "un",
+          "s": 480,
+          "e": 720
+        },
+        {
+          "w": "petit",
+          "s": 720,
+          "e": 980
+        },
+        {
+          "w": "oiseau",
+          "s": 980,
+          "e": 1480
+        },
+        {
+          "w": "tombe",
+          "s": 1480,
+          "e": 1760
+        },
+        {
+          "w": "dans",
+          "s": 1760,
+          "e": 1900
+        },
+        {
+          "w": "l’herbe.",
+          "s": 1900,
+          "e": 2340
+        },
+        {
+          "w": "Les",
+          "s": 2360,
+          "e": 2840
+        },
+        {
+          "w": "abeilles",
+          "s": 2840,
+          "e": 3280
+        },
+        {
+          "w": "s’envolent,",
+          "s": 3280,
+          "e": 3880
+        },
+        {
+          "w": "un",
+          "s": 3880,
+          "e": 4080
+        },
+        {
+          "w": "peu",
+          "s": 4080,
+          "e": 4240
+        },
+        {
+          "w": "effrayées.",
+          "s": 4240,
+          "e": 4840
+        },
+        {
+          "w": "Maya",
+          "s": 5280,
+          "e": 5800
+        },
+        {
+          "w": "s’agenouille.",
+          "s": 5800,
+          "e": 6580
+        },
+        {
+          "w": "«",
+          "s": 6580,
+          "e": 7040
+        },
+        {
+          "w": "Doucement…",
+          "s": 7040,
+          "e": 7560
+        },
+        {
+          "w": "»",
+          "s": 7560,
+          "e": 7580
+        },
+        {
+          "w": "Elle",
+          "s": 7580,
+          "e": 7980
+        },
+        {
+          "w": "veut",
+          "s": 7980,
+          "e": 8160
+        },
+        {
+          "w": "aider",
+          "s": 8160,
+          "e": 8320
+        },
+        {
+          "w": "l’oiseau",
+          "s": 8320,
+          "e": 8760
+        },
+        {
+          "w": "pour",
+          "s": 8760,
+          "e": 8880
+        },
+        {
+          "w": "que",
+          "s": 8880,
+          "e": 9020
+        },
+        {
+          "w": "le",
+          "s": 9020,
+          "e": 9180
+        },
+        {
+          "w": "jardin",
+          "s": 9180,
+          "e": 9540
+        },
+        {
+          "w": "redevienne",
+          "s": 9540,
+          "e": 9940
+        },
+        {
+          "w": "calme.",
+          "s": 9940,
+          "e": 10340
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "cp_maya_bees/audio/p06.mp3",
+      "durationMs": 8934,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Avec de la paille et des feuilles, Maya prépare un nid doux à l'ombre. L'oiseau se blottit. Bientôt, les abeilles pourront revenir butiner en paix.",
+      "words": [
+        {
+          "w": "Avec",
+          "s": 0,
+          "e": 220
+        },
+        {
+          "w": "de",
+          "s": 220,
+          "e": 400
+        },
+        {
+          "w": "la",
+          "s": 400,
+          "e": 520
+        },
+        {
+          "w": "paille",
+          "s": 520,
+          "e": 900
+        },
+        {
+          "w": "et",
+          "s": 900,
+          "e": 980
+        },
+        {
+          "w": "des",
+          "s": 980,
+          "e": 1060
+        },
+        {
+          "w": "feuilles,",
+          "s": 1060,
+          "e": 1500
+        },
+        {
+          "w": "Maya",
+          "s": 1600,
+          "e": 2300
+        },
+        {
+          "w": "prépare",
+          "s": 2300,
+          "e": 2880
+        },
+        {
+          "w": "un",
+          "s": 2880,
+          "e": 2980
+        },
+        {
+          "w": "nid",
+          "s": 2980,
+          "e": 3160
+        },
+        {
+          "w": "doux",
+          "s": 3160,
+          "e": 3380
+        },
+        {
+          "w": "à",
+          "s": 3380,
+          "e": 3480
+        },
+        {
+          "w": "l’ombre.",
+          "s": 3480,
+          "e": 3840
+        },
+        {
+          "w": "L’oiseau",
+          "s": 3880,
+          "e": 4660
+        },
+        {
+          "w": "se",
+          "s": 4660,
+          "e": 4780
+        },
+        {
+          "w": "blottit.",
+          "s": 4780,
+          "e": 5320
+        },
+        {
+          "w": "Bientôt,",
+          "s": 6080,
+          "e": 6480
+        },
+        {
+          "w": "les",
+          "s": 6480,
+          "e": 6880
+        },
+        {
+          "w": "abeilles",
+          "s": 6880,
+          "e": 7220
+        },
+        {
+          "w": "pourront",
+          "s": 7220,
+          "e": 7560
+        },
+        {
+          "w": "revenir",
+          "s": 7560,
+          "e": 7860
+        },
+        {
+          "w": "butiner",
+          "s": 7860,
+          "e": 8380
+        },
+        {
+          "w": "en",
+          "s": 8380,
+          "e": 8540
+        },
+        {
+          "w": "paix.",
+          "s": 8540,
+          "e": 8720
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "cp_maya_bees/audio/p07.mp3",
+      "durationMs": 12617,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "L'oiseau bat des ailes. Une, deux, trois fois, il s'entraîne. Maya applaudit tout bas. Déjà, une abeille revient sur une fleur. Le jardin respire mieux.",
+      "words": [
+        {
+          "w": "L’oiseau",
+          "s": 0,
+          "e": 520
+        },
+        {
+          "w": "bat",
+          "s": 520,
+          "e": 660
+        },
+        {
+          "w": "des",
+          "s": 660,
+          "e": 820
+        },
+        {
+          "w": "ailes.",
+          "s": 820,
+          "e": 1240
+        },
+        {
+          "w": "Une,",
+          "s": 1300,
+          "e": 1780
+        },
+        {
+          "w": "deux,",
+          "s": 1940,
+          "e": 2240
+        },
+        {
+          "w": "trois",
+          "s": 2440,
+          "e": 2780
+        },
+        {
+          "w": "fois…",
+          "s": 2780,
+          "e": 3040
+        },
+        {
+          "w": "Il",
+          "s": 3200,
+          "e": 3580
+        },
+        {
+          "w": "s’entraîne.",
+          "s": 3580,
+          "e": 4260
+        },
+        {
+          "w": "Maya",
+          "s": 4340,
+          "e": 4820
+        },
+        {
+          "w": "applaudit",
+          "s": 4820,
+          "e": 5660
+        },
+        {
+          "w": "tout",
+          "s": 5660,
+          "e": 5840
+        },
+        {
+          "w": "bas.",
+          "s": 5840,
+          "e": 6040
+        },
+        {
+          "w": "Déjà,",
+          "s": 6480,
+          "e": 6960
+        },
+        {
+          "w": "une",
+          "s": 6980,
+          "e": 7500
+        },
+        {
+          "w": "abeille",
+          "s": 7500,
+          "e": 8100
+        },
+        {
+          "w": "revient",
+          "s": 8100,
+          "e": 8620
+        },
+        {
+          "w": "sur",
+          "s": 8620,
+          "e": 8780
+        },
+        {
+          "w": "une",
+          "s": 8780,
+          "e": 9000
+        },
+        {
+          "w": "fleur.",
+          "s": 9000,
+          "e": 9540
+        },
+        {
+          "w": "Le",
+          "s": 10500,
+          "e": 10980
+        },
+        {
+          "w": "jardin",
+          "s": 10980,
+          "e": 11540
+        },
+        {
+          "w": "respire",
+          "s": 11540,
+          "e": 12060
+        },
+        {
+          "w": "mieux.",
+          "s": 12060,
+          "e": 12280
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "cp_maya_bees/audio/p08.mp3",
+      "durationMs": 10710,
+      "matchRatio": 0.963,
+      "missing": [
+        "est"
+      ],
+      "extra": [],
+      "transcript": "Et hop, l'oiseau s'envole, les abeilles bourdonnent de nouveau partout, Maya lève la tête, contente. Un petit coup de main et le jardin des abeilles sauvé.",
+      "words": [
+        {
+          "w": "Et",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "hop",
+          "s": 120,
+          "e": 240
+        },
+        {
+          "w": "!",
+          "s": 240,
+          "e": 380
+        },
+        {
+          "w": "L’oiseau",
+          "s": 380,
+          "e": 940
+        },
+        {
+          "w": "s’envole.",
+          "s": 940,
+          "e": 1420
+        },
+        {
+          "w": "Les",
+          "s": 1440,
+          "e": 1880
+        },
+        {
+          "w": "abeilles",
+          "s": 1880,
+          "e": 2360
+        },
+        {
+          "w": "bourdonnent",
+          "s": 2360,
+          "e": 2840
+        },
+        {
+          "w": "de",
+          "s": 2840,
+          "e": 2900
+        },
+        {
+          "w": "nouveau",
+          "s": 2900,
+          "e": 3140
+        },
+        {
+          "w": "partout.",
+          "s": 3140,
+          "e": 3400
+        },
+        {
+          "w": "Maya",
+          "s": 3720,
+          "e": 4060
+        },
+        {
+          "w": "lève",
+          "s": 4060,
+          "e": 4420
+        },
+        {
+          "w": "la",
+          "s": 4420,
+          "e": 4520
+        },
+        {
+          "w": "tête,",
+          "s": 4520,
+          "e": 4760
+        },
+        {
+          "w": "contente.",
+          "s": 4880,
+          "e": 5480
+        },
+        {
+          "w": "Un",
+          "s": 5580,
+          "e": 6100
+        },
+        {
+          "w": "petit",
+          "s": 6100,
+          "e": 6540
+        },
+        {
+          "w": "coup",
+          "s": 6540,
+          "e": 7040
+        },
+        {
+          "w": "de",
+          "s": 7040,
+          "e": 7160
+        },
+        {
+          "w": "main…",
+          "s": 7160,
+          "e": 7520
+        },
+        {
+          "w": "et",
+          "s": 7520,
+          "e": 8320
+        },
+        {
+          "w": "le",
+          "s": 8320,
+          "e": 8760
+        },
+        {
+          "w": "jardin",
+          "s": 8760,
+          "e": 9400
+        },
+        {
+          "w": "des",
+          "s": 9400,
+          "e": 9500
+        },
+        {
+          "w": "abeilles",
+          "s": 9500,
+          "e": 10040
+        },
+        {
+          "w": "est",
+          "s": 10040,
+          "e": 10040
+        },
+        {
+          "w": "sauvé.",
+          "s": 10040,
+          "e": 10500
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "cp_maya_bees/audio/p09.mp3",
+      "durationMs": 11807,
+      "matchRatio": 1.0,
+      "missing": [
+        "semer",
+        "penser"
+      ],
+      "extra": [
+        "maire",
+        "pense"
+      ],
+      "transcript": "Maya sème des graines de tournesol en ligne. Elle arrose avec soin. Poussez bien, dit-elle. Plus tard, les fleurs nourriront les abeilles. Ce maire s'est pensé à demain.",
+      "words": [
+        {
+          "w": "Maya",
+          "s": 0,
+          "e": 300
+        },
+        {
+          "w": "sème",
+          "s": 300,
+          "e": 880
+        },
+        {
+          "w": "des",
+          "s": 880,
+          "e": 1360
+        },
+        {
+          "w": "graines",
+          "s": 1360,
+          "e": 1800
+        },
+        {
+          "w": "de",
+          "s": 1800,
+          "e": 1940
+        },
+        {
+          "w": "tournesol",
+          "s": 1940,
+          "e": 2580
+        },
+        {
+          "w": "en",
+          "s": 2580,
+          "e": 2820
+        },
+        {
+          "w": "ligne.",
+          "s": 2820,
+          "e": 3080
+        },
+        {
+          "w": "Elle",
+          "s": 3320,
+          "e": 3800
+        },
+        {
+          "w": "arrose",
+          "s": 3800,
+          "e": 4240
+        },
+        {
+          "w": "avec",
+          "s": 4240,
+          "e": 4380
+        },
+        {
+          "w": "soin.",
+          "s": 4380,
+          "e": 4820
+        },
+        {
+          "w": "«",
+          "s": 4820,
+          "e": 5080
+        },
+        {
+          "w": "Poussez",
+          "s": 5080,
+          "e": 5680
+        },
+        {
+          "w": "bien",
+          "s": 5680,
+          "e": 5860
+        },
+        {
+          "w": "»,",
+          "s": 5860,
+          "e": 6000
+        },
+        {
+          "w": "dit-elle.",
+          "s": 6000,
+          "e": 6580
+        },
+        {
+          "w": "Plus",
+          "s": 6720,
+          "e": 7260
+        },
+        {
+          "w": "tard,",
+          "s": 7260,
+          "e": 7580
+        },
+        {
+          "w": "les",
+          "s": 7760,
+          "e": 8120
+        },
+        {
+          "w": "fleurs",
+          "s": 8120,
+          "e": 8560
+        },
+        {
+          "w": "nourriront",
+          "s": 8560,
+          "e": 9120
+        },
+        {
+          "w": "les",
+          "s": 9120,
+          "e": 9200
+        },
+        {
+          "w": "abeilles.",
+          "s": 9200,
+          "e": 9680
+        },
+        {
+          "w": "Semer,",
+          "s": 10480,
+          "e": 10740
+        },
+        {
+          "w": "c’est",
+          "s": 10740,
+          "e": 10880
+        },
+        {
+          "w": "penser",
+          "s": 10880,
+          "e": 11260
+        },
+        {
+          "w": "à",
+          "s": 11260,
+          "e": 11340
+        },
+        {
+          "w": "demain.",
+          "s": 11340,
+          "e": 11560
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "cp_maya_bees/audio/p10.mp3",
+      "durationMs": 9430,
+      "matchRatio": 1.0,
+      "missing": [
+        "range"
+      ],
+      "extra": [
+        "ringe"
+      ],
+      "transcript": "Le soleil baisse, Maya ringe sa loupe et rentre goûter. Merci abeilles, merci jardin, merci tournesols. Quelle belle journée avec les butineuses !",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "soleil",
+          "s": 120,
+          "e": 580
+        },
+        {
+          "w": "baisse.",
+          "s": 580,
+          "e": 920
+        },
+        {
+          "w": "Maya",
+          "s": 1020,
+          "e": 1520
+        },
+        {
+          "w": "range",
+          "s": 1520,
+          "e": 1940
+        },
+        {
+          "w": "sa",
+          "s": 1940,
+          "e": 2040
+        },
+        {
+          "w": "loupe",
+          "s": 2040,
+          "e": 2440
+        },
+        {
+          "w": "et",
+          "s": 2440,
+          "e": 2860
+        },
+        {
+          "w": "rentre",
+          "s": 2860,
+          "e": 3320
+        },
+        {
+          "w": "goûter.",
+          "s": 3320,
+          "e": 3680
+        },
+        {
+          "w": "Merci,",
+          "s": 3760,
+          "e": 4380
+        },
+        {
+          "w": "abeilles.",
+          "s": 4380,
+          "e": 4860
+        },
+        {
+          "w": "Merci,",
+          "s": 4880,
+          "e": 5140
+        },
+        {
+          "w": "jardin.",
+          "s": 5140,
+          "e": 5600
+        },
+        {
+          "w": "Merci,",
+          "s": 5600,
+          "e": 6060
+        },
+        {
+          "w": "tournesols.",
+          "s": 6060,
+          "e": 6680
+        },
+        {
+          "w": "Quelle",
+          "s": 7220,
+          "e": 7580
+        },
+        {
+          "w": "belle",
+          "s": 7580,
+          "e": 7700
+        },
+        {
+          "w": "journée",
+          "s": 7700,
+          "e": 8040
+        },
+        {
+          "w": "avec",
+          "s": 8040,
+          "e": 8300
+        },
+        {
+          "w": "les",
+          "s": 8300,
+          "e": 8460
+        },
+        {
+          "w": "butineuses",
+          "s": 8460,
+          "e": 9040
+        },
+        {
+          "w": "!",
+          "s": 9040,
+          "e": 9430
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2810 @@
+{
+  "bookId": "cp_ines_panneau",
+  "language": "fr",
+  "voice": "VoxCPM2 actress_D cfg=2.0",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "cp_ines_panneau/audio/p01.mp3",
+      "durationMs": 11442,
+      "matchRatio": 1.0,
+      "missing": [
+        "autre",
+        "enfant"
+      ],
+      "extra": [
+        "autres",
+        "enfants"
+      ],
+      "transcript": "Inès et maman passent la grille du parc. Pas d'autres enfants dans cette histoire. Un panneau de bois est planté près de l'entrée. Inès s'arrête. Elle a appris à lever les yeux vers les mots.",
+      "words": [
+        {
+          "w": "Inès",
+          "s": 0,
+          "e": 260
+        },
+        {
+          "w": "et",
+          "s": 260,
+          "e": 400
+        },
+        {
+          "w": "maman",
+          "s": 400,
+          "e": 800
+        },
+        {
+          "w": "passent",
+          "s": 800,
+          "e": 1260
+        },
+        {
+          "w": "la",
+          "s": 1260,
+          "e": 1340
+        },
+        {
+          "w": "grille",
+          "s": 1340,
+          "e": 1580
+        },
+        {
+          "w": "du",
+          "s": 1580,
+          "e": 1740
+        },
+        {
+          "w": "parc.",
+          "s": 1740,
+          "e": 2040
+        },
+        {
+          "w": "Pas",
+          "s": 2240,
+          "e": 2680
+        },
+        {
+          "w": "d'autre",
+          "s": 2680,
+          "e": 2960
+        },
+        {
+          "w": "enfant",
+          "s": 2960,
+          "e": 3240
+        },
+        {
+          "w": "dans",
+          "s": 3240,
+          "e": 3440
+        },
+        {
+          "w": "cette",
+          "s": 3440,
+          "e": 3620
+        },
+        {
+          "w": "histoire.",
+          "s": 3620,
+          "e": 3960
+        },
+        {
+          "w": "Un",
+          "s": 4220,
+          "e": 4600
+        },
+        {
+          "w": "panneau",
+          "s": 4600,
+          "e": 5000
+        },
+        {
+          "w": "de",
+          "s": 5000,
+          "e": 5040
+        },
+        {
+          "w": "bois",
+          "s": 5020,
+          "e": 5260
+        },
+        {
+          "w": "est",
+          "s": 5260,
+          "e": 5480
+        },
+        {
+          "w": "planté",
+          "s": 5480,
+          "e": 5900
+        },
+        {
+          "w": "près",
+          "s": 5900,
+          "e": 6120
+        },
+        {
+          "w": "de",
+          "s": 6120,
+          "e": 6300
+        },
+        {
+          "w": "l'entrée.",
+          "s": 6300,
+          "e": 6680
+        },
+        {
+          "w": "Inès",
+          "s": 7620,
+          "e": 8060
+        },
+        {
+          "w": "s'arrête.",
+          "s": 8060,
+          "e": 8500
+        },
+        {
+          "w": "Elle",
+          "s": 8620,
+          "e": 9040
+        },
+        {
+          "w": "a",
+          "s": 9040,
+          "e": 9160
+        },
+        {
+          "w": "appris",
+          "s": 9160,
+          "e": 9520
+        },
+        {
+          "w": "à",
+          "s": 9520,
+          "e": 9560
+        },
+        {
+          "w": "lever",
+          "s": 9560,
+          "e": 9900
+        },
+        {
+          "w": "les",
+          "s": 9900,
+          "e": 10220
+        },
+        {
+          "w": "yeux",
+          "s": 10220,
+          "e": 10560
+        },
+        {
+          "w": "vers",
+          "s": 10560,
+          "e": 10760
+        },
+        {
+          "w": "les",
+          "s": 10760,
+          "e": 10980
+        },
+        {
+          "w": "mots.",
+          "s": 10980,
+          "e": 11160
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "cp_ines_panneau/audio/p02.mp3",
+      "durationMs": 11598,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Elle lit « on marche », deux mots, elle ne lit pas « on court ». Maman attend. Inès pose le pied sur le chemin, pas sur l'herbe. Le premier mot lui dit déjà comment avancer.",
+      "words": [
+        {
+          "w": "Elle",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "lit",
+          "s": 120,
+          "e": 280
+        },
+        {
+          "w": ":",
+          "s": 280,
+          "e": 380
+        },
+        {
+          "w": "ON",
+          "s": 380,
+          "e": 1000
+        },
+        {
+          "w": "MARCHE.",
+          "s": 1000,
+          "e": 1280
+        },
+        {
+          "w": "Deux",
+          "s": 1580,
+          "e": 2080
+        },
+        {
+          "w": "mots.",
+          "s": 2080,
+          "e": 2300
+        },
+        {
+          "w": "Elle",
+          "s": 2400,
+          "e": 2920
+        },
+        {
+          "w": "ne",
+          "s": 2920,
+          "e": 3080
+        },
+        {
+          "w": "lit",
+          "s": 3080,
+          "e": 3240
+        },
+        {
+          "w": "pas",
+          "s": 3240,
+          "e": 3400
+        },
+        {
+          "w": "«",
+          "s": 3400,
+          "e": 3460
+        },
+        {
+          "w": "on",
+          "s": 3460,
+          "e": 3640
+        },
+        {
+          "w": "court",
+          "s": 3640,
+          "e": 3760
+        },
+        {
+          "w": "».",
+          "s": 3760,
+          "e": 4440
+        },
+        {
+          "w": "Maman",
+          "s": 4440,
+          "e": 4880
+        },
+        {
+          "w": "attend.",
+          "s": 4880,
+          "e": 5080
+        },
+        {
+          "w": "Inès",
+          "s": 5480,
+          "e": 5920
+        },
+        {
+          "w": "pose",
+          "s": 5920,
+          "e": 6200
+        },
+        {
+          "w": "le",
+          "s": 6200,
+          "e": 6360
+        },
+        {
+          "w": "pied",
+          "s": 6360,
+          "e": 6580
+        },
+        {
+          "w": "sur",
+          "s": 6580,
+          "e": 6720
+        },
+        {
+          "w": "le",
+          "s": 6720,
+          "e": 6900
+        },
+        {
+          "w": "chemin,",
+          "s": 6900,
+          "e": 7180
+        },
+        {
+          "w": "pas",
+          "s": 7280,
+          "e": 7860
+        },
+        {
+          "w": "sur",
+          "s": 7860,
+          "e": 8080
+        },
+        {
+          "w": "l'herbe.",
+          "s": 8080,
+          "e": 8480
+        },
+        {
+          "w": "Le",
+          "s": 8680,
+          "e": 9120
+        },
+        {
+          "w": "premier",
+          "s": 9120,
+          "e": 9540
+        },
+        {
+          "w": "mot",
+          "s": 9540,
+          "e": 9840
+        },
+        {
+          "w": "lui",
+          "s": 9840,
+          "e": 9980
+        },
+        {
+          "w": "dit",
+          "s": 9980,
+          "e": 10220
+        },
+        {
+          "w": "déjà",
+          "s": 10220,
+          "e": 10480
+        },
+        {
+          "w": "comment",
+          "s": 10480,
+          "e": 10760
+        },
+        {
+          "w": "avancer.",
+          "s": 10760,
+          "e": 11300
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "cp_ines_panneau/audio/p03.mp3",
+      "durationMs": 10371,
+      "matchRatio": 1.0,
+      "missing": [
+        "elles",
+        "depechent"
+      ],
+      "extra": [
+        "elle",
+        "depeche"
+      ],
+      "transcript": "Le chemin est clair, entre deux bandes d'herbe, Inès marche. Son bandeau moutarde ne change pas. Maman marche à côté, manteau bleu canard, elle ne se dépêche pas.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "chemin",
+          "s": 100,
+          "e": 360
+        },
+        {
+          "w": "est",
+          "s": 360,
+          "e": 480
+        },
+        {
+          "w": "clair,",
+          "s": 480,
+          "e": 760
+        },
+        {
+          "w": "entre",
+          "s": 920,
+          "e": 1480
+        },
+        {
+          "w": "deux",
+          "s": 1480,
+          "e": 1740
+        },
+        {
+          "w": "bandes",
+          "s": 1740,
+          "e": 2080
+        },
+        {
+          "w": "d'herbe.",
+          "s": 2080,
+          "e": 2480
+        },
+        {
+          "w": "Inès",
+          "s": 2520,
+          "e": 3200
+        },
+        {
+          "w": "marche.",
+          "s": 3200,
+          "e": 3440
+        },
+        {
+          "w": "Son",
+          "s": 3840,
+          "e": 4360
+        },
+        {
+          "w": "bandeau",
+          "s": 4360,
+          "e": 4700
+        },
+        {
+          "w": "moutarde",
+          "s": 4700,
+          "e": 5080
+        },
+        {
+          "w": "ne",
+          "s": 5080,
+          "e": 5360
+        },
+        {
+          "w": "change",
+          "s": 5360,
+          "e": 5580
+        },
+        {
+          "w": "pas.",
+          "s": 5580,
+          "e": 5820
+        },
+        {
+          "w": "Maman",
+          "s": 6200,
+          "e": 6720
+        },
+        {
+          "w": "marche",
+          "s": 6720,
+          "e": 6900
+        },
+        {
+          "w": "à",
+          "s": 6900,
+          "e": 7080
+        },
+        {
+          "w": "côté,",
+          "s": 7080,
+          "e": 7340
+        },
+        {
+          "w": "manteau",
+          "s": 7500,
+          "e": 8040
+        },
+        {
+          "w": "bleu",
+          "s": 8040,
+          "e": 8300
+        },
+        {
+          "w": "canard.",
+          "s": 8300,
+          "e": 8720
+        },
+        {
+          "w": "Elles",
+          "s": 8780,
+          "e": 9300
+        },
+        {
+          "w": "ne",
+          "s": 9300,
+          "e": 9440
+        },
+        {
+          "w": "se",
+          "s": 9440,
+          "e": 9560
+        },
+        {
+          "w": "dépêchent",
+          "s": 9560,
+          "e": 9940
+        },
+        {
+          "w": "pas.",
+          "s": 9940,
+          "e": 10060
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "cp_ines_panneau/audio/p04.mp3",
+      "durationMs": 10371,
+      "matchRatio": 0.9583,
+      "missing": [
+        "lit",
+        "bloque"
+      ],
+      "extra": [
+        "lipelouse",
+        "bloc"
+      ],
+      "transcript": "Un deuxième panneau, Pélouse interdite, Inès Lipelouse. Le deuxième mot-bloc, interdite, je ne sais pas, elle ne fait pas semblant, elle demande.",
+      "words": [
+        {
+          "w": "Un",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "deuxième",
+          "s": 120,
+          "e": 400
+        },
+        {
+          "w": "panneau",
+          "s": 400,
+          "e": 880
+        },
+        {
+          "w": ":",
+          "s": 880,
+          "e": 900
+        },
+        {
+          "w": "PELOUSE",
+          "s": 900,
+          "e": 1880
+        },
+        {
+          "w": "INTERDITE.",
+          "s": 1880,
+          "e": 2660
+        },
+        {
+          "w": "Inès",
+          "s": 2680,
+          "e": 3380
+        },
+        {
+          "w": "lit",
+          "s": 3380,
+          "e": 3380
+        },
+        {
+          "w": "pelouse.",
+          "s": 3380,
+          "e": 3940
+        },
+        {
+          "w": "Le",
+          "s": 4100,
+          "e": 4580
+        },
+        {
+          "w": "deuxième",
+          "s": 4580,
+          "e": 4940
+        },
+        {
+          "w": "mot",
+          "s": 4940,
+          "e": 5120
+        },
+        {
+          "w": "bloque.",
+          "s": 5120,
+          "e": 5380
+        },
+        {
+          "w": "«",
+          "s": 5380,
+          "e": 5480
+        },
+        {
+          "w": "Interdite,",
+          "s": 5480,
+          "e": 6680
+        },
+        {
+          "w": "je",
+          "s": 6700,
+          "e": 6960
+        },
+        {
+          "w": "ne",
+          "s": 6960,
+          "e": 7080
+        },
+        {
+          "w": "sais",
+          "s": 7080,
+          "e": 7260
+        },
+        {
+          "w": "pas.",
+          "s": 7260,
+          "e": 7500
+        },
+        {
+          "w": "»",
+          "s": 7500,
+          "e": 7580
+        },
+        {
+          "w": "Elle",
+          "s": 7580,
+          "e": 8140
+        },
+        {
+          "w": "ne",
+          "s": 8140,
+          "e": 8280
+        },
+        {
+          "w": "fait",
+          "s": 8280,
+          "e": 8500
+        },
+        {
+          "w": "pas",
+          "s": 8500,
+          "e": 8640
+        },
+        {
+          "w": "semblant.",
+          "s": 8640,
+          "e": 9140
+        },
+        {
+          "w": "Elle",
+          "s": 9160,
+          "e": 9640
+        },
+        {
+          "w": "demande.",
+          "s": 9640,
+          "e": 9960
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "cp_ines_panneau/audio/p05.mp3",
+      "durationMs": 11598,
+      "matchRatio": 1.0,
+      "missing": [
+        "vert"
+      ],
+      "extra": [
+        "verre"
+      ],
+      "transcript": "Maman explique avec une phrase courte, l'herbe doit se reposer, on ne marche pas dessus. Inès regarde le verre, c'est joli et ce n'est pas un terrain de jeu. Le panneau protège quelque chose.",
+      "words": [
+        {
+          "w": "Maman",
+          "s": 0,
+          "e": 380
+        },
+        {
+          "w": "explique",
+          "s": 380,
+          "e": 1120
+        },
+        {
+          "w": "avec",
+          "s": 1120,
+          "e": 1340
+        },
+        {
+          "w": "une",
+          "s": 1340,
+          "e": 1540
+        },
+        {
+          "w": "phrase",
+          "s": 1540,
+          "e": 1860
+        },
+        {
+          "w": "courte.",
+          "s": 1860,
+          "e": 2500
+        },
+        {
+          "w": "«",
+          "s": 2500,
+          "e": 2520
+        },
+        {
+          "w": "L'herbe",
+          "s": 2520,
+          "e": 3400
+        },
+        {
+          "w": "doit",
+          "s": 3400,
+          "e": 3540
+        },
+        {
+          "w": "se",
+          "s": 3540,
+          "e": 3680
+        },
+        {
+          "w": "reposer.",
+          "s": 3680,
+          "e": 4260
+        },
+        {
+          "w": "On",
+          "s": 4360,
+          "e": 4920
+        },
+        {
+          "w": "ne",
+          "s": 4920,
+          "e": 5080
+        },
+        {
+          "w": "marche",
+          "s": 5080,
+          "e": 5340
+        },
+        {
+          "w": "pas",
+          "s": 5340,
+          "e": 5540
+        },
+        {
+          "w": "dessus.",
+          "s": 5540,
+          "e": 5800
+        },
+        {
+          "w": "»",
+          "s": 5800,
+          "e": 6080
+        },
+        {
+          "w": "Inès",
+          "s": 6080,
+          "e": 6560
+        },
+        {
+          "w": "regarde",
+          "s": 6560,
+          "e": 6820
+        },
+        {
+          "w": "le",
+          "s": 6820,
+          "e": 7080
+        },
+        {
+          "w": "vert.",
+          "s": 7080,
+          "e": 7440
+        },
+        {
+          "w": "C'est",
+          "s": 7440,
+          "e": 7800
+        },
+        {
+          "w": "joli,",
+          "s": 7800,
+          "e": 8040
+        },
+        {
+          "w": "et",
+          "s": 8040,
+          "e": 8220
+        },
+        {
+          "w": "ce",
+          "s": 8220,
+          "e": 8480
+        },
+        {
+          "w": "n'est",
+          "s": 8480,
+          "e": 8680
+        },
+        {
+          "w": "pas",
+          "s": 8680,
+          "e": 8780
+        },
+        {
+          "w": "un",
+          "s": 8780,
+          "e": 8940
+        },
+        {
+          "w": "terrain",
+          "s": 8940,
+          "e": 9160
+        },
+        {
+          "w": "de",
+          "s": 9160,
+          "e": 9300
+        },
+        {
+          "w": "jeu.",
+          "s": 9300,
+          "e": 9460
+        },
+        {
+          "w": "Le",
+          "s": 9540,
+          "e": 10020
+        },
+        {
+          "w": "panneau",
+          "s": 10020,
+          "e": 10340
+        },
+        {
+          "w": "protège",
+          "s": 10340,
+          "e": 10800
+        },
+        {
+          "w": "quelque",
+          "s": 10800,
+          "e": 10960
+        },
+        {
+          "w": "chose.",
+          "s": 10960,
+          "e": 11300
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "cp_ines_panneau/audio/p06.mp3",
+      "durationMs": 10057,
+      "matchRatio": 1.0,
+      "missing": [
+        "est"
+      ],
+      "extra": [],
+      "transcript": "En ballon rouge et sur l'herbe, près du bord, Inès a envie de courir le chercher. Elle lève le pied, puis elle le repose sur le chemin. Elle se souvient du mot interdit.",
+      "words": [
+        {
+          "w": "Un",
+          "s": 0,
+          "e": 80
+        },
+        {
+          "w": "ballon",
+          "s": 80,
+          "e": 400
+        },
+        {
+          "w": "rouge",
+          "s": 400,
+          "e": 640
+        },
+        {
+          "w": "est",
+          "s": 640,
+          "e": 820
+        },
+        {
+          "w": "sur",
+          "s": 820,
+          "e": 980
+        },
+        {
+          "w": "l'herbe,",
+          "s": 980,
+          "e": 1460
+        },
+        {
+          "w": "près",
+          "s": 1480,
+          "e": 1880
+        },
+        {
+          "w": "du",
+          "s": 1880,
+          "e": 2040
+        },
+        {
+          "w": "bord.",
+          "s": 2040,
+          "e": 2260
+        },
+        {
+          "w": "Inès",
+          "s": 2460,
+          "e": 2980
+        },
+        {
+          "w": "a",
+          "s": 2980,
+          "e": 3080
+        },
+        {
+          "w": "envie",
+          "s": 3080,
+          "e": 3280
+        },
+        {
+          "w": "de",
+          "s": 3280,
+          "e": 3440
+        },
+        {
+          "w": "courir",
+          "s": 3440,
+          "e": 3760
+        },
+        {
+          "w": "le",
+          "s": 3760,
+          "e": 3840
+        },
+        {
+          "w": "chercher.",
+          "s": 3840,
+          "e": 4120
+        },
+        {
+          "w": "Elle",
+          "s": 4420,
+          "e": 4800
+        },
+        {
+          "w": "lève",
+          "s": 4800,
+          "e": 5140
+        },
+        {
+          "w": "le",
+          "s": 5140,
+          "e": 5240
+        },
+        {
+          "w": "pied,",
+          "s": 5240,
+          "e": 5520
+        },
+        {
+          "w": "puis",
+          "s": 5620,
+          "e": 6080
+        },
+        {
+          "w": "elle",
+          "s": 6080,
+          "e": 6240
+        },
+        {
+          "w": "le",
+          "s": 6240,
+          "e": 6340
+        },
+        {
+          "w": "repose",
+          "s": 6340,
+          "e": 6780
+        },
+        {
+          "w": "sur",
+          "s": 6780,
+          "e": 6900
+        },
+        {
+          "w": "le",
+          "s": 6900,
+          "e": 7040
+        },
+        {
+          "w": "chemin.",
+          "s": 7040,
+          "e": 7340
+        },
+        {
+          "w": "Elle",
+          "s": 7960,
+          "e": 8340
+        },
+        {
+          "w": "se",
+          "s": 8340,
+          "e": 8520
+        },
+        {
+          "w": "souvient",
+          "s": 8520,
+          "e": 9020
+        },
+        {
+          "w": "du",
+          "s": 9020,
+          "e": 9120
+        },
+        {
+          "w": "mot",
+          "s": 9120,
+          "e": 9280
+        },
+        {
+          "w": "interdit.",
+          "s": 9280,
+          "e": 9820
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "cp_ines_panneau/audio/p07.mp3",
+      "durationMs": 14054,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Elle retourne au panneau et relit. Pelouse interdite. Le ballon est encore là. L'envie est encore là. La consigne aussi. Relire aide quand le corps veut aller plus vite que les mots.",
+      "words": [
+        {
+          "w": "Elle",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "retourne",
+          "s": 140,
+          "e": 680
+        },
+        {
+          "w": "au",
+          "s": 680,
+          "e": 720
+        },
+        {
+          "w": "panneau",
+          "s": 680,
+          "e": 1080
+        },
+        {
+          "w": "et",
+          "s": 1080,
+          "e": 1200
+        },
+        {
+          "w": "relit.",
+          "s": 1200,
+          "e": 1580
+        },
+        {
+          "w": "Pelouse",
+          "s": 2580,
+          "e": 3140
+        },
+        {
+          "w": "interdite.",
+          "s": 3140,
+          "e": 3700
+        },
+        {
+          "w": "Le",
+          "s": 4700,
+          "e": 4980
+        },
+        {
+          "w": "ballon",
+          "s": 4980,
+          "e": 5400
+        },
+        {
+          "w": "est",
+          "s": 5400,
+          "e": 5500
+        },
+        {
+          "w": "encore",
+          "s": 5500,
+          "e": 5740
+        },
+        {
+          "w": "là.",
+          "s": 5740,
+          "e": 6020
+        },
+        {
+          "w": "L'envie",
+          "s": 6920,
+          "e": 7800
+        },
+        {
+          "w": "est",
+          "s": 7800,
+          "e": 7920
+        },
+        {
+          "w": "encore",
+          "s": 7920,
+          "e": 8200
+        },
+        {
+          "w": "là.",
+          "s": 8200,
+          "e": 8480
+        },
+        {
+          "w": "La",
+          "s": 8640,
+          "e": 9160
+        },
+        {
+          "w": "consigne",
+          "s": 9160,
+          "e": 9760
+        },
+        {
+          "w": "aussi.",
+          "s": 9760,
+          "e": 9960
+        },
+        {
+          "w": "Relire",
+          "s": 10780,
+          "e": 11340
+        },
+        {
+          "w": "aide",
+          "s": 11340,
+          "e": 11660
+        },
+        {
+          "w": "quand",
+          "s": 11660,
+          "e": 12000
+        },
+        {
+          "w": "le",
+          "s": 12000,
+          "e": 12120
+        },
+        {
+          "w": "corps",
+          "s": 12120,
+          "e": 12400
+        },
+        {
+          "w": "veut",
+          "s": 12400,
+          "e": 12620
+        },
+        {
+          "w": "aller",
+          "s": 12620,
+          "e": 12820
+        },
+        {
+          "w": "plus",
+          "s": 12820,
+          "e": 13100
+        },
+        {
+          "w": "vite",
+          "s": 13100,
+          "e": 13380
+        },
+        {
+          "w": "que",
+          "s": 13380,
+          "e": 13480
+        },
+        {
+          "w": "les",
+          "s": 13480,
+          "e": 13620
+        },
+        {
+          "w": "mots.",
+          "s": 13620,
+          "e": 13800
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "cp_ines_panneau/audio/p08.mp3",
+      "durationMs": 12878,
+      "matchRatio": 1.0,
+      "missing": [
+        "elles",
+        "longent"
+      ],
+      "extra": [
+        "longe"
+      ],
+      "transcript": "Inès demande à maman. Ensemble, elle longe le chemin jusqu'au bord. Inès tend le bras, sans poser le pied sur l'herbe. Elle attrape le ballon et le pose sur le banc. Le chemin reste le chemin.",
+      "words": [
+        {
+          "w": "Inès",
+          "s": 0,
+          "e": 260
+        },
+        {
+          "w": "demande",
+          "s": 260,
+          "e": 580
+        },
+        {
+          "w": "à",
+          "s": 580,
+          "e": 880
+        },
+        {
+          "w": "maman.",
+          "s": 880,
+          "e": 1180
+        },
+        {
+          "w": "Ensemble,",
+          "s": 1460,
+          "e": 1980
+        },
+        {
+          "w": "elles",
+          "s": 2020,
+          "e": 2220
+        },
+        {
+          "w": "longent",
+          "s": 2220,
+          "e": 2540
+        },
+        {
+          "w": "le",
+          "s": 2540,
+          "e": 2700
+        },
+        {
+          "w": "chemin",
+          "s": 2700,
+          "e": 3000
+        },
+        {
+          "w": "jusqu'au",
+          "s": 3000,
+          "e": 3500
+        },
+        {
+          "w": "bord.",
+          "s": 3500,
+          "e": 3680
+        },
+        {
+          "w": "Inès",
+          "s": 4040,
+          "e": 4560
+        },
+        {
+          "w": "tend",
+          "s": 4560,
+          "e": 4760
+        },
+        {
+          "w": "le",
+          "s": 4760,
+          "e": 4920
+        },
+        {
+          "w": "bras",
+          "s": 4920,
+          "e": 5280
+        },
+        {
+          "w": "sans",
+          "s": 5320,
+          "e": 5640
+        },
+        {
+          "w": "poser",
+          "s": 5640,
+          "e": 5940
+        },
+        {
+          "w": "le",
+          "s": 5940,
+          "e": 6060
+        },
+        {
+          "w": "pied",
+          "s": 6060,
+          "e": 6320
+        },
+        {
+          "w": "sur",
+          "s": 6320,
+          "e": 6460
+        },
+        {
+          "w": "l'herbe.",
+          "s": 6460,
+          "e": 6940
+        },
+        {
+          "w": "Elle",
+          "s": 6980,
+          "e": 7460
+        },
+        {
+          "w": "attrape",
+          "s": 7460,
+          "e": 8080
+        },
+        {
+          "w": "le",
+          "s": 8080,
+          "e": 8200
+        },
+        {
+          "w": "ballon",
+          "s": 8200,
+          "e": 8720
+        },
+        {
+          "w": "et",
+          "s": 8720,
+          "e": 8840
+        },
+        {
+          "w": "le",
+          "s": 8840,
+          "e": 8980
+        },
+        {
+          "w": "pose",
+          "s": 8980,
+          "e": 9380
+        },
+        {
+          "w": "sur",
+          "s": 9380,
+          "e": 9660
+        },
+        {
+          "w": "le",
+          "s": 9660,
+          "e": 9840
+        },
+        {
+          "w": "banc.",
+          "s": 9840,
+          "e": 10120
+        },
+        {
+          "w": "Le",
+          "s": 10400,
+          "e": 10920
+        },
+        {
+          "w": "chemin",
+          "s": 10920,
+          "e": 11280
+        },
+        {
+          "w": "reste",
+          "s": 11280,
+          "e": 11740
+        },
+        {
+          "w": "le",
+          "s": 11740,
+          "e": 12080
+        },
+        {
+          "w": "chemin.",
+          "s": 12080,
+          "e": 12440
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "cp_ines_panneau/audio/p09.mp3",
+      "durationMs": 9900,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Plus loin, une fontaine, un petit panneau dit EAU, trois lettres. Inès les lit tout de suite. Elle sourit. Un mot court, après les longs, ça repose aussi.",
+      "words": [
+        {
+          "w": "Plus",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "loin,",
+          "s": 160,
+          "e": 400
+        },
+        {
+          "w": "une",
+          "s": 460,
+          "e": 620
+        },
+        {
+          "w": "fontaine.",
+          "s": 620,
+          "e": 1140
+        },
+        {
+          "w": "Un",
+          "s": 1180,
+          "e": 1400
+        },
+        {
+          "w": "petit",
+          "s": 1400,
+          "e": 1600
+        },
+        {
+          "w": "panneau",
+          "s": 1600,
+          "e": 2000
+        },
+        {
+          "w": "dit",
+          "s": 2000,
+          "e": 2160
+        },
+        {
+          "w": "EAU.",
+          "s": 2160,
+          "e": 2800
+        },
+        {
+          "w": "Trois",
+          "s": 3020,
+          "e": 3360
+        },
+        {
+          "w": "lettres.",
+          "s": 3360,
+          "e": 3860
+        },
+        {
+          "w": "Inès",
+          "s": 4340,
+          "e": 4780
+        },
+        {
+          "w": "les",
+          "s": 4780,
+          "e": 4900
+        },
+        {
+          "w": "lit",
+          "s": 4900,
+          "e": 5040
+        },
+        {
+          "w": "tout",
+          "s": 5040,
+          "e": 5160
+        },
+        {
+          "w": "de",
+          "s": 5160,
+          "e": 5260
+        },
+        {
+          "w": "suite.",
+          "s": 5260,
+          "e": 5500
+        },
+        {
+          "w": "Elle",
+          "s": 5680,
+          "e": 6040
+        },
+        {
+          "w": "sourit.",
+          "s": 6040,
+          "e": 6520
+        },
+        {
+          "w": "Un",
+          "s": 6720,
+          "e": 7160
+        },
+        {
+          "w": "mot",
+          "s": 7160,
+          "e": 7300
+        },
+        {
+          "w": "court,",
+          "s": 7300,
+          "e": 7580
+        },
+        {
+          "w": "après",
+          "s": 7820,
+          "e": 8160
+        },
+        {
+          "w": "les",
+          "s": 8160,
+          "e": 8360
+        },
+        {
+          "w": "longs,",
+          "s": 8360,
+          "e": 8700
+        },
+        {
+          "w": "ça",
+          "s": 8700,
+          "e": 8960
+        },
+        {
+          "w": "repose",
+          "s": 8960,
+          "e": 9360
+        },
+        {
+          "w": "aussi.",
+          "s": 9360,
+          "e": 9540
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "cp_ines_panneau/audio/p10.mp3",
+      "durationMs": 12617,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Elle boit une gorgée dans le creux de sa main, puis elle tourne le robinet. L'eau s'arrête. Maman n'a pas eu besoin de le dire, le mot EAU nomme la chose et Inès sait ne pas la gaspiller.",
+      "words": [
+        {
+          "w": "Elle",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "boit",
+          "s": 100,
+          "e": 400
+        },
+        {
+          "w": "une",
+          "s": 400,
+          "e": 680
+        },
+        {
+          "w": "gorgée",
+          "s": 680,
+          "e": 1280
+        },
+        {
+          "w": "dans",
+          "s": 1280,
+          "e": 1540
+        },
+        {
+          "w": "le",
+          "s": 1540,
+          "e": 1660
+        },
+        {
+          "w": "creux",
+          "s": 1660,
+          "e": 1980
+        },
+        {
+          "w": "de",
+          "s": 1980,
+          "e": 2020
+        },
+        {
+          "w": "sa",
+          "s": 2000,
+          "e": 2160
+        },
+        {
+          "w": "main.",
+          "s": 2160,
+          "e": 2440
+        },
+        {
+          "w": "Puis",
+          "s": 2500,
+          "e": 3220
+        },
+        {
+          "w": "elle",
+          "s": 3220,
+          "e": 3480
+        },
+        {
+          "w": "tourne",
+          "s": 3480,
+          "e": 4140
+        },
+        {
+          "w": "le",
+          "s": 4140,
+          "e": 4260
+        },
+        {
+          "w": "robinet.",
+          "s": 4260,
+          "e": 4700
+        },
+        {
+          "w": "L'eau",
+          "s": 4980,
+          "e": 5580
+        },
+        {
+          "w": "s'arrête.",
+          "s": 5580,
+          "e": 6080
+        },
+        {
+          "w": "Maman",
+          "s": 6480,
+          "e": 6960
+        },
+        {
+          "w": "n'a",
+          "s": 6960,
+          "e": 7180
+        },
+        {
+          "w": "pas",
+          "s": 7180,
+          "e": 7280
+        },
+        {
+          "w": "eu",
+          "s": 7280,
+          "e": 7380
+        },
+        {
+          "w": "besoin",
+          "s": 7380,
+          "e": 7680
+        },
+        {
+          "w": "de",
+          "s": 7680,
+          "e": 7840
+        },
+        {
+          "w": "le",
+          "s": 7840,
+          "e": 7940
+        },
+        {
+          "w": "dire",
+          "s": 7940,
+          "e": 8240
+        },
+        {
+          "w": ":",
+          "s": 8240,
+          "e": 8320
+        },
+        {
+          "w": "le",
+          "s": 8320,
+          "e": 8660
+        },
+        {
+          "w": "mot",
+          "s": 8660,
+          "e": 8880
+        },
+        {
+          "w": "EAU",
+          "s": 8880,
+          "e": 9320
+        },
+        {
+          "w": "nomme",
+          "s": 9320,
+          "e": 9740
+        },
+        {
+          "w": "la",
+          "s": 9740,
+          "e": 9800
+        },
+        {
+          "w": "chose,",
+          "s": 9800,
+          "e": 10120
+        },
+        {
+          "w": "et",
+          "s": 10120,
+          "e": 10520
+        },
+        {
+          "w": "Inès",
+          "s": 10520,
+          "e": 11040
+        },
+        {
+          "w": "sait",
+          "s": 11040,
+          "e": 11180
+        },
+        {
+          "w": "ne",
+          "s": 11180,
+          "e": 11560
+        },
+        {
+          "w": "pas",
+          "s": 11560,
+          "e": 11740
+        },
+        {
+          "w": "la",
+          "s": 11740,
+          "e": 11840
+        },
+        {
+          "w": "gaspiller.",
+          "s": 11840,
+          "e": 12300
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "cp_ines_panneau/audio/p11.mp3",
+      "durationMs": 11598,
+      "matchRatio": 1.0,
+      "missing": [
+        "pres"
+      ],
+      "extra": [
+        "apres"
+      ],
+      "transcript": "Après de la sortie, un dernier mot, merci, Inès le lit. Elle ne sait pas trop qui remercier. Maman dit, ceux qui gardent le parc. Et toi, parce que tu as lu avant de courir.",
+      "words": [
+        {
+          "w": "Près",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "de",
+          "s": 100,
+          "e": 200
+        },
+        {
+          "w": "la",
+          "s": 200,
+          "e": 300
+        },
+        {
+          "w": "sortie,",
+          "s": 300,
+          "e": 720
+        },
+        {
+          "w": "un",
+          "s": 860,
+          "e": 1100
+        },
+        {
+          "w": "dernier",
+          "s": 1100,
+          "e": 1500
+        },
+        {
+          "w": "mot",
+          "s": 1500,
+          "e": 1760
+        },
+        {
+          "w": ":",
+          "s": 1760,
+          "e": 1860
+        },
+        {
+          "w": "MERCI.",
+          "s": 1860,
+          "e": 2480
+        },
+        {
+          "w": "Inès",
+          "s": 2680,
+          "e": 3420
+        },
+        {
+          "w": "le",
+          "s": 3420,
+          "e": 3500
+        },
+        {
+          "w": "lit.",
+          "s": 3500,
+          "e": 3680
+        },
+        {
+          "w": "Elle",
+          "s": 3840,
+          "e": 4200
+        },
+        {
+          "w": "ne",
+          "s": 4200,
+          "e": 4300
+        },
+        {
+          "w": "sait",
+          "s": 4300,
+          "e": 4540
+        },
+        {
+          "w": "pas",
+          "s": 4540,
+          "e": 4720
+        },
+        {
+          "w": "trop",
+          "s": 4720,
+          "e": 4980
+        },
+        {
+          "w": "qui",
+          "s": 4980,
+          "e": 5200
+        },
+        {
+          "w": "remercier.",
+          "s": 5200,
+          "e": 5700
+        },
+        {
+          "w": "Maman",
+          "s": 6620,
+          "e": 6980
+        },
+        {
+          "w": "dit",
+          "s": 6980,
+          "e": 7160
+        },
+        {
+          "w": ":",
+          "s": 7160,
+          "e": 7210
+        },
+        {
+          "w": "«",
+          "s": 7210,
+          "e": 7260
+        },
+        {
+          "w": "Ceux",
+          "s": 7260,
+          "e": 7780
+        },
+        {
+          "w": "qui",
+          "s": 7780,
+          "e": 8000
+        },
+        {
+          "w": "gardent",
+          "s": 8000,
+          "e": 8380
+        },
+        {
+          "w": "le",
+          "s": 8380,
+          "e": 8440
+        },
+        {
+          "w": "parc.",
+          "s": 8440,
+          "e": 8700
+        },
+        {
+          "w": "Et",
+          "s": 9000,
+          "e": 9360
+        },
+        {
+          "w": "toi,",
+          "s": 9360,
+          "e": 9680
+        },
+        {
+          "w": "parce",
+          "s": 9740,
+          "e": 10120
+        },
+        {
+          "w": "que",
+          "s": 10120,
+          "e": 10280
+        },
+        {
+          "w": "tu",
+          "s": 10280,
+          "e": 10400
+        },
+        {
+          "w": "as",
+          "s": 10400,
+          "e": 10440
+        },
+        {
+          "w": "lu",
+          "s": 10440,
+          "e": 10560
+        },
+        {
+          "w": "avant",
+          "s": 10560,
+          "e": 10720
+        },
+        {
+          "w": "de",
+          "s": 10720,
+          "e": 10860
+        },
+        {
+          "w": "courir.",
+          "s": 10860,
+          "e": 11240
+        },
+        {
+          "w": "»",
+          "s": 11240,
+          "e": 11598
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "cp_ines_panneau/audio/p12.mp3",
+      "durationMs": 9430,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Sur le banc, Inès raconte les trois panneaux dans l'ordre. D'abord, on marche. Ensuite, on ne va pas sur l'herbe. Ensuite, on peut boire. Elle n'en invente pas un quatrième.",
+      "words": [
+        {
+          "w": "Sur",
+          "s": 0,
+          "e": 280
+        },
+        {
+          "w": "le",
+          "s": 280,
+          "e": 400
+        },
+        {
+          "w": "banc,",
+          "s": 400,
+          "e": 640
+        },
+        {
+          "w": "Inès",
+          "s": 1160,
+          "e": 1440
+        },
+        {
+          "w": "raconte",
+          "s": 1440,
+          "e": 1720
+        },
+        {
+          "w": "les",
+          "s": 1720,
+          "e": 1820
+        },
+        {
+          "w": "trois",
+          "s": 1820,
+          "e": 2060
+        },
+        {
+          "w": "panneaux",
+          "s": 2060,
+          "e": 2440
+        },
+        {
+          "w": "dans",
+          "s": 2440,
+          "e": 2580
+        },
+        {
+          "w": "l'ordre.",
+          "s": 2580,
+          "e": 2860
+        },
+        {
+          "w": "D'abord",
+          "s": 3000,
+          "e": 3480
+        },
+        {
+          "w": "on",
+          "s": 3480,
+          "e": 3580
+        },
+        {
+          "w": "marche.",
+          "s": 3580,
+          "e": 3820
+        },
+        {
+          "w": "Ensuite",
+          "s": 4400,
+          "e": 4680
+        },
+        {
+          "w": "on",
+          "s": 4780,
+          "e": 4920
+        },
+        {
+          "w": "ne",
+          "s": 4920,
+          "e": 5020
+        },
+        {
+          "w": "va",
+          "s": 5020,
+          "e": 5100
+        },
+        {
+          "w": "pas",
+          "s": 5100,
+          "e": 5240
+        },
+        {
+          "w": "sur",
+          "s": 5240,
+          "e": 5460
+        },
+        {
+          "w": "l'herbe.",
+          "s": 5460,
+          "e": 5920
+        },
+        {
+          "w": "Ensuite",
+          "s": 6280,
+          "e": 6560
+        },
+        {
+          "w": "on",
+          "s": 6600,
+          "e": 6740
+        },
+        {
+          "w": "peut",
+          "s": 6740,
+          "e": 6860
+        },
+        {
+          "w": "boire.",
+          "s": 6860,
+          "e": 7280
+        },
+        {
+          "w": "Elle",
+          "s": 7460,
+          "e": 7740
+        },
+        {
+          "w": "n'en",
+          "s": 7740,
+          "e": 7940
+        },
+        {
+          "w": "invente",
+          "s": 7940,
+          "e": 8260
+        },
+        {
+          "w": "pas",
+          "s": 8260,
+          "e": 8360
+        },
+        {
+          "w": "un",
+          "s": 8360,
+          "e": 8500
+        },
+        {
+          "w": "quatrième.",
+          "s": 8500,
+          "e": 9060
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "cp_ines_panneau/audio/p13.mp3",
+      "durationMs": 9744,
+      "matchRatio": 1.0,
+      "missing": [
+        "elles",
+        "restent",
+        "assises",
+        "memes",
+        "habits"
+      ],
+      "extra": [
+        "reste",
+        "assisee",
+        "habit"
+      ],
+      "transcript": "Elle reste un moment assisée. Même visage, même habit. Inès pose le ballon à côté d'elle, pas sur l'herbe. Le parc est tranquille.",
+      "words": [
+        {
+          "w": "Elles",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "restent",
+          "s": 140,
+          "e": 580
+        },
+        {
+          "w": "un",
+          "s": 580,
+          "e": 840
+        },
+        {
+          "w": "moment",
+          "s": 840,
+          "e": 1120
+        },
+        {
+          "w": "assises.",
+          "s": 1120,
+          "e": 1760
+        },
+        {
+          "w": "Même",
+          "s": 2520,
+          "e": 3000
+        },
+        {
+          "w": "visage,",
+          "s": 3000,
+          "e": 3480
+        },
+        {
+          "w": "mêmes",
+          "s": 3500,
+          "e": 4080
+        },
+        {
+          "w": "habits.",
+          "s": 4080,
+          "e": 4400
+        },
+        {
+          "w": "Inès",
+          "s": 4920,
+          "e": 5400
+        },
+        {
+          "w": "pose",
+          "s": 5400,
+          "e": 5700
+        },
+        {
+          "w": "le",
+          "s": 5700,
+          "e": 5920
+        },
+        {
+          "w": "ballon",
+          "s": 5920,
+          "e": 6260
+        },
+        {
+          "w": "à",
+          "s": 6260,
+          "e": 6320
+        },
+        {
+          "w": "côté",
+          "s": 6320,
+          "e": 6560
+        },
+        {
+          "w": "d'elle,",
+          "s": 6560,
+          "e": 6820
+        },
+        {
+          "w": "pas",
+          "s": 6920,
+          "e": 7160
+        },
+        {
+          "w": "sur",
+          "s": 7160,
+          "e": 7360
+        },
+        {
+          "w": "l'herbe.",
+          "s": 7360,
+          "e": 7760
+        },
+        {
+          "w": "Le",
+          "s": 8100,
+          "e": 8580
+        },
+        {
+          "w": "parc",
+          "s": 8580,
+          "e": 8820
+        },
+        {
+          "w": "est",
+          "s": 8820,
+          "e": 9000
+        },
+        {
+          "w": "tranquille.",
+          "s": 9000,
+          "e": 9520
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "cp_ines_panneau/audio/p14.mp3",
+      "durationMs": 8307,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Inès dit « Lire, ce n'est pas seulement le nom des choses, c'est aussi savoir quoi faire. » Maman répète la phrase plus doucement pour qu'elle reste.",
+      "words": [
+        {
+          "w": "Inès",
+          "s": 0,
+          "e": 260
+        },
+        {
+          "w": "dit",
+          "s": 260,
+          "e": 420
+        },
+        {
+          "w": ":",
+          "s": 420,
+          "e": 510
+        },
+        {
+          "w": "«",
+          "s": 510,
+          "e": 600
+        },
+        {
+          "w": "Lire,",
+          "s": 600,
+          "e": 1340
+        },
+        {
+          "w": "ce",
+          "s": 1360,
+          "e": 1480
+        },
+        {
+          "w": "n'est",
+          "s": 1480,
+          "e": 1660
+        },
+        {
+          "w": "pas",
+          "s": 1660,
+          "e": 1700
+        },
+        {
+          "w": "seulement",
+          "s": 1700,
+          "e": 1940
+        },
+        {
+          "w": "le",
+          "s": 1940,
+          "e": 2140
+        },
+        {
+          "w": "nom",
+          "s": 2140,
+          "e": 2380
+        },
+        {
+          "w": "des",
+          "s": 2380,
+          "e": 2540
+        },
+        {
+          "w": "choses.",
+          "s": 2540,
+          "e": 2780
+        },
+        {
+          "w": "C'est",
+          "s": 2980,
+          "e": 3500
+        },
+        {
+          "w": "aussi",
+          "s": 3500,
+          "e": 3660
+        },
+        {
+          "w": "savoir",
+          "s": 3660,
+          "e": 3920
+        },
+        {
+          "w": "quoi",
+          "s": 3920,
+          "e": 4200
+        },
+        {
+          "w": "faire.",
+          "s": 4200,
+          "e": 4460
+        },
+        {
+          "w": "»",
+          "s": 4460,
+          "e": 4880
+        },
+        {
+          "w": "Maman",
+          "s": 4880,
+          "e": 5240
+        },
+        {
+          "w": "répète",
+          "s": 5240,
+          "e": 5620
+        },
+        {
+          "w": "la",
+          "s": 5620,
+          "e": 5720
+        },
+        {
+          "w": "phrase,",
+          "s": 5720,
+          "e": 6080
+        },
+        {
+          "w": "plus",
+          "s": 6080,
+          "e": 6500
+        },
+        {
+          "w": "doucement,",
+          "s": 6500,
+          "e": 7020
+        },
+        {
+          "w": "pour",
+          "s": 7020,
+          "e": 7360
+        },
+        {
+          "w": "qu'elle",
+          "s": 7360,
+          "e": 7580
+        },
+        {
+          "w": "reste.",
+          "s": 7580,
+          "e": 7880
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "cp_ines_panneau/audio/p15.mp3",
+      "durationMs": 10632,
+      "matchRatio": 1.0,
+      "missing": [
+        "relit",
+        "marche"
+      ],
+      "extra": [
+        "relie",
+        "owen",
+        "marsh",
+        "elle"
+      ],
+      "transcript": "À la grille, Inès relie Owen Marsh plus vite que la première fois, mais sans avaler les lettres. Elles sortent. Le panneau reste derrière elle, utile pour le prochain enfant.",
+      "words": [
+        {
+          "w": "À",
+          "s": 0,
+          "e": 80
+        },
+        {
+          "w": "la",
+          "s": 80,
+          "e": 180
+        },
+        {
+          "w": "grille,",
+          "s": 180,
+          "e": 480
+        },
+        {
+          "w": "Inès",
+          "s": 720,
+          "e": 1440
+        },
+        {
+          "w": "relit",
+          "s": 1440,
+          "e": 1820
+        },
+        {
+          "w": "ON",
+          "s": 1820,
+          "e": 2180
+        },
+        {
+          "w": "MARCHE.",
+          "s": 2180,
+          "e": 2520
+        },
+        {
+          "w": "Plus",
+          "s": 2520,
+          "e": 3000
+        },
+        {
+          "w": "vite",
+          "s": 3000,
+          "e": 3340
+        },
+        {
+          "w": "que",
+          "s": 3340,
+          "e": 3600
+        },
+        {
+          "w": "la",
+          "s": 3600,
+          "e": 4220
+        },
+        {
+          "w": "première",
+          "s": 4220,
+          "e": 4460
+        },
+        {
+          "w": "fois,",
+          "s": 4460,
+          "e": 4760
+        },
+        {
+          "w": "mais",
+          "s": 4800,
+          "e": 4920
+        },
+        {
+          "w": "sans",
+          "s": 4920,
+          "e": 5080
+        },
+        {
+          "w": "avaler",
+          "s": 5080,
+          "e": 5400
+        },
+        {
+          "w": "les",
+          "s": 5400,
+          "e": 5500
+        },
+        {
+          "w": "lettres.",
+          "s": 5500,
+          "e": 5820
+        },
+        {
+          "w": "Elles",
+          "s": 5840,
+          "e": 6220
+        },
+        {
+          "w": "sortent.",
+          "s": 6220,
+          "e": 6520
+        },
+        {
+          "w": "Le",
+          "s": 6540,
+          "e": 7000
+        },
+        {
+          "w": "panneau",
+          "s": 7000,
+          "e": 7440
+        },
+        {
+          "w": "reste",
+          "s": 7440,
+          "e": 7620
+        },
+        {
+          "w": "derrière",
+          "s": 7620,
+          "e": 8020
+        },
+        {
+          "w": "elles,",
+          "s": 8020,
+          "e": 8420
+        },
+        {
+          "w": "utile",
+          "s": 8520,
+          "e": 9240
+        },
+        {
+          "w": "pour",
+          "s": 9240,
+          "e": 9460
+        },
+        {
+          "w": "le",
+          "s": 9460,
+          "e": 9620
+        },
+        {
+          "w": "prochain",
+          "s": 9620,
+          "e": 9960
+        },
+        {
+          "w": "enfant.",
+          "s": 9960,
+          "e": 10260
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "cp_ines_panneau/audio/p16.mp3",
+      "durationMs": 12147,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Dans la rue, Inès pense aux mots de la semaine, l'enseigne, la liste, la recette, la lettre et maintenant le panneau. Lire ouvre la ville. Le mot magique est celui qu'on plante pour les autres.",
+      "words": [
+        {
+          "w": "Dans",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "la",
+          "s": 120,
+          "e": 220
+        },
+        {
+          "w": "rue,",
+          "s": 220,
+          "e": 460
+        },
+        {
+          "w": "Inès",
+          "s": 560,
+          "e": 1300
+        },
+        {
+          "w": "pense",
+          "s": 1300,
+          "e": 1600
+        },
+        {
+          "w": "aux",
+          "s": 1600,
+          "e": 1780
+        },
+        {
+          "w": "mots",
+          "s": 1780,
+          "e": 1920
+        },
+        {
+          "w": "de",
+          "s": 1920,
+          "e": 2020
+        },
+        {
+          "w": "la",
+          "s": 2020,
+          "e": 2120
+        },
+        {
+          "w": "semaine",
+          "s": 2120,
+          "e": 2540
+        },
+        {
+          "w": ":",
+          "s": 2540,
+          "e": 2780
+        },
+        {
+          "w": "l'enseigne,",
+          "s": 2780,
+          "e": 3780
+        },
+        {
+          "w": "la",
+          "s": 3860,
+          "e": 4140
+        },
+        {
+          "w": "liste,",
+          "s": 4140,
+          "e": 4680
+        },
+        {
+          "w": "la",
+          "s": 4680,
+          "e": 5000
+        },
+        {
+          "w": "recette,",
+          "s": 5000,
+          "e": 5540
+        },
+        {
+          "w": "la",
+          "s": 5580,
+          "e": 5960
+        },
+        {
+          "w": "lettre,",
+          "s": 5960,
+          "e": 6380
+        },
+        {
+          "w": "et",
+          "s": 6380,
+          "e": 6580
+        },
+        {
+          "w": "maintenant",
+          "s": 6580,
+          "e": 7080
+        },
+        {
+          "w": "le",
+          "s": 7080,
+          "e": 7540
+        },
+        {
+          "w": "panneau.",
+          "s": 7540,
+          "e": 7960
+        },
+        {
+          "w": "Lire",
+          "s": 8160,
+          "e": 8620
+        },
+        {
+          "w": "ouvre",
+          "s": 8620,
+          "e": 8920
+        },
+        {
+          "w": "la",
+          "s": 8920,
+          "e": 9000
+        },
+        {
+          "w": "ville.",
+          "s": 9000,
+          "e": 9220
+        },
+        {
+          "w": "Le",
+          "s": 9460,
+          "e": 9920
+        },
+        {
+          "w": "mot",
+          "s": 9920,
+          "e": 10080
+        },
+        {
+          "w": "magique",
+          "s": 10080,
+          "e": 10460
+        },
+        {
+          "w": "est",
+          "s": 10460,
+          "e": 10540
+        },
+        {
+          "w": "celui",
+          "s": 10540,
+          "e": 10740
+        },
+        {
+          "w": "qu'on",
+          "s": 10740,
+          "e": 10960
+        },
+        {
+          "w": "plante",
+          "s": 10960,
+          "e": 11220
+        },
+        {
+          "w": "pour",
+          "s": 11220,
+          "e": 11420
+        },
+        {
+          "w": "les",
+          "s": 11420,
+          "e": 11580
+        },
+        {
+          "w": "autres.",
+          "s": 11580,
+          "e": 11840
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1615 @@
+{
+  "bookId": "cp_lucas_dolphin",
+  "language": "fr",
+  "voice": "VoxCPM2 actress_D cfg=2.0",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "cp_lucas_dolphin/audio/p01.mp3",
+      "durationMs": 11598,
+      "matchRatio": 0.9714,
+      "missing": [
+        "gris",
+        "surgit"
+      ],
+      "extra": [
+        "grisurgie"
+      ],
+      "transcript": "Il fait beau sur l'océan turquoise. Lucas, en short orange, est assis sur sa planche jaune. Un dauphin grisurgie à côté de lui, tout souriant. « Salut mon ami ! » Les îles vertes brillent au loin.",
+      "words": [
+        {
+          "w": "Il",
+          "s": 0,
+          "e": 80
+        },
+        {
+          "w": "fait",
+          "s": 80,
+          "e": 160
+        },
+        {
+          "w": "beau",
+          "s": 160,
+          "e": 380
+        },
+        {
+          "w": "sur",
+          "s": 380,
+          "e": 540
+        },
+        {
+          "w": "l’océan",
+          "s": 540,
+          "e": 940
+        },
+        {
+          "w": "turquoise.",
+          "s": 940,
+          "e": 1540
+        },
+        {
+          "w": "Lucas,",
+          "s": 1640,
+          "e": 2080
+        },
+        {
+          "w": "en",
+          "s": 2320,
+          "e": 2520
+        },
+        {
+          "w": "short",
+          "s": 2520,
+          "e": 2760
+        },
+        {
+          "w": "orange,",
+          "s": 2760,
+          "e": 3100
+        },
+        {
+          "w": "est",
+          "s": 3360,
+          "e": 3640
+        },
+        {
+          "w": "assis",
+          "s": 3640,
+          "e": 3980
+        },
+        {
+          "w": "sur",
+          "s": 3980,
+          "e": 4100
+        },
+        {
+          "w": "sa",
+          "s": 4100,
+          "e": 4220
+        },
+        {
+          "w": "planche",
+          "s": 4220,
+          "e": 4580
+        },
+        {
+          "w": "jaune.",
+          "s": 4580,
+          "e": 4900
+        },
+        {
+          "w": "Un",
+          "s": 4980,
+          "e": 5400
+        },
+        {
+          "w": "dauphin",
+          "s": 5400,
+          "e": 5840
+        },
+        {
+          "w": "gris",
+          "s": 5840,
+          "e": 6380
+        },
+        {
+          "w": "surgit",
+          "s": 6380,
+          "e": 6380
+        },
+        {
+          "w": "à",
+          "s": 6380,
+          "e": 6500
+        },
+        {
+          "w": "côté",
+          "s": 6500,
+          "e": 6680
+        },
+        {
+          "w": "de",
+          "s": 6680,
+          "e": 6800
+        },
+        {
+          "w": "lui,",
+          "s": 6800,
+          "e": 6900
+        },
+        {
+          "w": "tout",
+          "s": 6940,
+          "e": 7180
+        },
+        {
+          "w": "souriant.",
+          "s": 7180,
+          "e": 7680
+        },
+        {
+          "w": "«",
+          "s": 7680,
+          "e": 8560
+        },
+        {
+          "w": "Salut,",
+          "s": 8560,
+          "e": 8840
+        },
+        {
+          "w": "mon",
+          "s": 8840,
+          "e": 9020
+        },
+        {
+          "w": "ami",
+          "s": 9020,
+          "e": 9240
+        },
+        {
+          "w": "!",
+          "s": 9240,
+          "e": 9460
+        },
+        {
+          "w": "»",
+          "s": 9460,
+          "e": 9680
+        },
+        {
+          "w": "Les",
+          "s": 9680,
+          "e": 9900
+        },
+        {
+          "w": "îles",
+          "s": 9900,
+          "e": 10240
+        },
+        {
+          "w": "vertes",
+          "s": 10240,
+          "e": 10620
+        },
+        {
+          "w": "brillent",
+          "s": 10620,
+          "e": 11040
+        },
+        {
+          "w": "au",
+          "s": 11040,
+          "e": 11080
+        },
+        {
+          "w": "loin.",
+          "s": 11080,
+          "e": 11260
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "cp_lucas_dolphin/audio/p02.mp3",
+      "durationMs": 9091,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le dauphin prend de l'élan et saute hors de l'eau. Plouf ! Les gouttes brillent au soleil. Lucas tape dans ses mains. Ensemble, ils jouent sans se presser.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "dauphin",
+          "s": 100,
+          "e": 460
+        },
+        {
+          "w": "prend",
+          "s": 460,
+          "e": 640
+        },
+        {
+          "w": "de",
+          "s": 640,
+          "e": 860
+        },
+        {
+          "w": "l’élan",
+          "s": 860,
+          "e": 1220
+        },
+        {
+          "w": "et",
+          "s": 1220,
+          "e": 1360
+        },
+        {
+          "w": "saute",
+          "s": 1360,
+          "e": 1640
+        },
+        {
+          "w": "hors",
+          "s": 1640,
+          "e": 1980
+        },
+        {
+          "w": "de",
+          "s": 1980,
+          "e": 2220
+        },
+        {
+          "w": "l’eau.",
+          "s": 2220,
+          "e": 2420
+        },
+        {
+          "w": "«",
+          "s": 2420,
+          "e": 2780
+        },
+        {
+          "w": "Plouf",
+          "s": 2780,
+          "e": 3200
+        },
+        {
+          "w": "!",
+          "s": 3200,
+          "e": 3270
+        },
+        {
+          "w": "»",
+          "s": 3270,
+          "e": 3340
+        },
+        {
+          "w": "Les",
+          "s": 3340,
+          "e": 4060
+        },
+        {
+          "w": "gouttes",
+          "s": 4060,
+          "e": 4400
+        },
+        {
+          "w": "brillent",
+          "s": 4400,
+          "e": 4720
+        },
+        {
+          "w": "au",
+          "s": 4720,
+          "e": 4800
+        },
+        {
+          "w": "soleil.",
+          "s": 4800,
+          "e": 5300
+        },
+        {
+          "w": "Lucas",
+          "s": 5440,
+          "e": 5860
+        },
+        {
+          "w": "tape",
+          "s": 5860,
+          "e": 6240
+        },
+        {
+          "w": "dans",
+          "s": 6240,
+          "e": 6460
+        },
+        {
+          "w": "ses",
+          "s": 6460,
+          "e": 6660
+        },
+        {
+          "w": "mains.",
+          "s": 6660,
+          "e": 6860
+        },
+        {
+          "w": "Ensemble,",
+          "s": 7260,
+          "e": 7680
+        },
+        {
+          "w": "ils",
+          "s": 7680,
+          "e": 7860
+        },
+        {
+          "w": "jouent",
+          "s": 7860,
+          "e": 8140
+        },
+        {
+          "w": "sans",
+          "s": 8140,
+          "e": 8240
+        },
+        {
+          "w": "se",
+          "s": 8240,
+          "e": 8420
+        },
+        {
+          "w": "presser.",
+          "s": 8420,
+          "e": 8900
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "cp_lucas_dolphin/audio/p03.mp3",
+      "durationMs": 14002,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Lucas met son masque et plonge. Sous les vagues, des coraux roses forment un jardin secret. Des petits poissons filent. Le dauphin guide Lucas. Le monde sous-marin est calme et coloré.",
+      "words": [
+        {
+          "w": "Lucas",
+          "s": 0,
+          "e": 440
+        },
+        {
+          "w": "met",
+          "s": 440,
+          "e": 880
+        },
+        {
+          "w": "son",
+          "s": 880,
+          "e": 1160
+        },
+        {
+          "w": "masque",
+          "s": 1160,
+          "e": 1760
+        },
+        {
+          "w": "et",
+          "s": 1760,
+          "e": 1880
+        },
+        {
+          "w": "plonge.",
+          "s": 1880,
+          "e": 2380
+        },
+        {
+          "w": "Sous",
+          "s": 2440,
+          "e": 3000
+        },
+        {
+          "w": "les",
+          "s": 3000,
+          "e": 3060
+        },
+        {
+          "w": "vagues,",
+          "s": 3060,
+          "e": 3360
+        },
+        {
+          "w": "des",
+          "s": 3400,
+          "e": 3960
+        },
+        {
+          "w": "coraux",
+          "s": 3960,
+          "e": 4340
+        },
+        {
+          "w": "roses",
+          "s": 4340,
+          "e": 4540
+        },
+        {
+          "w": "forment",
+          "s": 4540,
+          "e": 5080
+        },
+        {
+          "w": "un",
+          "s": 5080,
+          "e": 5200
+        },
+        {
+          "w": "jardin",
+          "s": 5200,
+          "e": 5580
+        },
+        {
+          "w": "secret.",
+          "s": 5580,
+          "e": 5800
+        },
+        {
+          "w": "Des",
+          "s": 6300,
+          "e": 6680
+        },
+        {
+          "w": "petits",
+          "s": 6680,
+          "e": 6980
+        },
+        {
+          "w": "poissons",
+          "s": 6980,
+          "e": 7480
+        },
+        {
+          "w": "filent.",
+          "s": 7480,
+          "e": 7840
+        },
+        {
+          "w": "Le",
+          "s": 7840,
+          "e": 8280
+        },
+        {
+          "w": "dauphin",
+          "s": 8280,
+          "e": 8840
+        },
+        {
+          "w": "guide",
+          "s": 8840,
+          "e": 9420
+        },
+        {
+          "w": "Lucas.",
+          "s": 9420,
+          "e": 9840
+        },
+        {
+          "w": "Le",
+          "s": 10300,
+          "e": 11060
+        },
+        {
+          "w": "monde",
+          "s": 11060,
+          "e": 11380
+        },
+        {
+          "w": "sous-marin",
+          "s": 11380,
+          "e": 12160
+        },
+        {
+          "w": "est",
+          "s": 12160,
+          "e": 12480
+        },
+        {
+          "w": "calme",
+          "s": 12480,
+          "e": 13160
+        },
+        {
+          "w": "et",
+          "s": 13160,
+          "e": 13200
+        },
+        {
+          "w": "coloré.",
+          "s": 13180,
+          "e": 13700
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "cp_lucas_dolphin/audio/p04.mp3",
+      "durationMs": 13087,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Soudain, une baleine bleue traverse l'océan au loin. Elle est immense et douce. Lucas s'arrête, émerveillé. On ne la touche pas, on l'admire. Puis, le dauphin l'appelle plus loin.",
+      "words": [
+        {
+          "w": "Soudain,",
+          "s": 0,
+          "e": 600
+        },
+        {
+          "w": "une",
+          "s": 600,
+          "e": 1000
+        },
+        {
+          "w": "baleine",
+          "s": 1000,
+          "e": 1440
+        },
+        {
+          "w": "bleue",
+          "s": 1440,
+          "e": 1780
+        },
+        {
+          "w": "traverse",
+          "s": 1780,
+          "e": 2200
+        },
+        {
+          "w": "l’océan",
+          "s": 2200,
+          "e": 2860
+        },
+        {
+          "w": "au",
+          "s": 2860,
+          "e": 2940
+        },
+        {
+          "w": "loin.",
+          "s": 2940,
+          "e": 3180
+        },
+        {
+          "w": "Elle",
+          "s": 3280,
+          "e": 3680
+        },
+        {
+          "w": "est",
+          "s": 3680,
+          "e": 3840
+        },
+        {
+          "w": "immense",
+          "s": 3840,
+          "e": 4240
+        },
+        {
+          "w": "et",
+          "s": 4240,
+          "e": 4700
+        },
+        {
+          "w": "douce.",
+          "s": 4700,
+          "e": 5220
+        },
+        {
+          "w": "Lucas",
+          "s": 5600,
+          "e": 6200
+        },
+        {
+          "w": "s’arrête,",
+          "s": 6200,
+          "e": 6800
+        },
+        {
+          "w": "émerveillé.",
+          "s": 6820,
+          "e": 7800
+        },
+        {
+          "w": "On",
+          "s": 7880,
+          "e": 8300
+        },
+        {
+          "w": "ne",
+          "s": 8300,
+          "e": 8500
+        },
+        {
+          "w": "la",
+          "s": 8500,
+          "e": 8660
+        },
+        {
+          "w": "touche",
+          "s": 8660,
+          "e": 9100
+        },
+        {
+          "w": "pas",
+          "s": 9100,
+          "e": 9280
+        },
+        {
+          "w": ":",
+          "s": 9280,
+          "e": 9380
+        },
+        {
+          "w": "on",
+          "s": 9380,
+          "e": 9680
+        },
+        {
+          "w": "l’admire.",
+          "s": 9680,
+          "e": 10220
+        },
+        {
+          "w": "Puis",
+          "s": 10440,
+          "e": 11040
+        },
+        {
+          "w": "le",
+          "s": 11160,
+          "e": 11600
+        },
+        {
+          "w": "dauphin",
+          "s": 11600,
+          "e": 12020
+        },
+        {
+          "w": "l’appelle",
+          "s": 12020,
+          "e": 12280
+        },
+        {
+          "w": "plus",
+          "s": 12280,
+          "e": 12520
+        },
+        {
+          "w": "loin.",
+          "s": 12520,
+          "e": 12760
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "cp_lucas_dolphin/audio/p05.mp3",
+      "durationMs": 11285,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Au fond, un éclat doré attire l'œil. Avec le dauphin, Lucas descend. C'est un beau coquillage qui brille comme une perle. Ensemble, ils le ramassent. Quel trésor de la mer !",
+      "words": [
+        {
+          "w": "Au",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "fond,",
+          "s": 120,
+          "e": 340
+        },
+        {
+          "w": "un",
+          "s": 440,
+          "e": 680
+        },
+        {
+          "w": "éclat",
+          "s": 680,
+          "e": 1000
+        },
+        {
+          "w": "doré",
+          "s": 1000,
+          "e": 1280
+        },
+        {
+          "w": "attire",
+          "s": 1280,
+          "e": 1620
+        },
+        {
+          "w": "l’œil.",
+          "s": 1620,
+          "e": 1940
+        },
+        {
+          "w": "Avec",
+          "s": 2080,
+          "e": 2540
+        },
+        {
+          "w": "le",
+          "s": 2540,
+          "e": 2740
+        },
+        {
+          "w": "dauphin,",
+          "s": 2740,
+          "e": 3100
+        },
+        {
+          "w": "Lucas",
+          "s": 3160,
+          "e": 3440
+        },
+        {
+          "w": "descend.",
+          "s": 3440,
+          "e": 3800
+        },
+        {
+          "w": "C’est",
+          "s": 3940,
+          "e": 4460
+        },
+        {
+          "w": "un",
+          "s": 4460,
+          "e": 4580
+        },
+        {
+          "w": "beau",
+          "s": 4580,
+          "e": 4820
+        },
+        {
+          "w": "coquillage",
+          "s": 4820,
+          "e": 5420
+        },
+        {
+          "w": "qui",
+          "s": 5420,
+          "e": 5600
+        },
+        {
+          "w": "brille",
+          "s": 5600,
+          "e": 5940
+        },
+        {
+          "w": "comme",
+          "s": 5940,
+          "e": 6100
+        },
+        {
+          "w": "une",
+          "s": 6100,
+          "e": 6280
+        },
+        {
+          "w": "perle",
+          "s": 6280,
+          "e": 6760
+        },
+        {
+          "w": "!",
+          "s": 6760,
+          "e": 7240
+        },
+        {
+          "w": "Ensemble,",
+          "s": 7240,
+          "e": 7700
+        },
+        {
+          "w": "ils",
+          "s": 7760,
+          "e": 8060
+        },
+        {
+          "w": "le",
+          "s": 8060,
+          "e": 8240
+        },
+        {
+          "w": "ramassent.",
+          "s": 8240,
+          "e": 8920
+        },
+        {
+          "w": "Quel",
+          "s": 9040,
+          "e": 9500
+        },
+        {
+          "w": "trésor",
+          "s": 9500,
+          "e": 10180
+        },
+        {
+          "w": "de",
+          "s": 10180,
+          "e": 10260
+        },
+        {
+          "w": "la",
+          "s": 10260,
+          "e": 10360
+        },
+        {
+          "w": "mer",
+          "s": 10360,
+          "e": 10760
+        },
+        {
+          "w": "!",
+          "s": 10760,
+          "e": 11285
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "cp_lucas_dolphin/audio/p06.mp3",
+      "durationMs": 11024,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Sur la plage, Lucas ouvre doucement le coquillage. Dedans, une toute petite bouteille. Un parchemin est roulé à l'intérieur. Le dauphin souffle un jet d'eau content.",
+      "words": [
+        {
+          "w": "Sur",
+          "s": 0,
+          "e": 200
+        },
+        {
+          "w": "la",
+          "s": 200,
+          "e": 380
+        },
+        {
+          "w": "plage,",
+          "s": 380,
+          "e": 920
+        },
+        {
+          "w": "Lucas",
+          "s": 920,
+          "e": 1140
+        },
+        {
+          "w": "ouvre",
+          "s": 1140,
+          "e": 1680
+        },
+        {
+          "w": "doucement",
+          "s": 1680,
+          "e": 2080
+        },
+        {
+          "w": "le",
+          "s": 2080,
+          "e": 2220
+        },
+        {
+          "w": "coquillage.",
+          "s": 2220,
+          "e": 2960
+        },
+        {
+          "w": "Dedans",
+          "s": 3240,
+          "e": 3720
+        },
+        {
+          "w": ":",
+          "s": 3720,
+          "e": 3740
+        },
+        {
+          "w": "une",
+          "s": 3740,
+          "e": 4080
+        },
+        {
+          "w": "toute",
+          "s": 4080,
+          "e": 4300
+        },
+        {
+          "w": "petite",
+          "s": 4300,
+          "e": 4580
+        },
+        {
+          "w": "bouteille",
+          "s": 4580,
+          "e": 5320
+        },
+        {
+          "w": "!",
+          "s": 5320,
+          "e": 5440
+        },
+        {
+          "w": "Un",
+          "s": 5440,
+          "e": 5920
+        },
+        {
+          "w": "parchemin",
+          "s": 5920,
+          "e": 6820
+        },
+        {
+          "w": "est",
+          "s": 6820,
+          "e": 6960
+        },
+        {
+          "w": "roulé",
+          "s": 6960,
+          "e": 7420
+        },
+        {
+          "w": "à",
+          "s": 7420,
+          "e": 7520
+        },
+        {
+          "w": "l’intérieur.",
+          "s": 7520,
+          "e": 8000
+        },
+        {
+          "w": "Le",
+          "s": 8400,
+          "e": 8880
+        },
+        {
+          "w": "dauphin",
+          "s": 8880,
+          "e": 9380
+        },
+        {
+          "w": "souffle",
+          "s": 9380,
+          "e": 9820
+        },
+        {
+          "w": "un",
+          "s": 9820,
+          "e": 9880
+        },
+        {
+          "w": "jet",
+          "s": 9880,
+          "e": 10060
+        },
+        {
+          "w": "d’eau,",
+          "s": 10060,
+          "e": 10280
+        },
+        {
+          "w": "content.",
+          "s": 10280,
+          "e": 10600
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "cp_lucas_dolphin/audio/p07.mp3",
+      "durationMs": 14629,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "« Le message est une carte amicale. » Elle dit. « Votre trésor vous attend sur le sable, près des rochers. » Lucas sourit. Le dauphin semble l'applaudir. L'aventure continue. Ensemble !",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 80
+        },
+        {
+          "w": "message",
+          "s": 80,
+          "e": 560
+        },
+        {
+          "w": "est",
+          "s": 560,
+          "e": 1000
+        },
+        {
+          "w": "une",
+          "s": 1000,
+          "e": 1440
+        },
+        {
+          "w": "carte",
+          "s": 1440,
+          "e": 2080
+        },
+        {
+          "w": "amicale.",
+          "s": 2080,
+          "e": 3100
+        },
+        {
+          "w": "Elle",
+          "s": 3580,
+          "e": 3720
+        },
+        {
+          "w": "dit",
+          "s": 3720,
+          "e": 3900
+        },
+        {
+          "w": ":",
+          "s": 3900,
+          "e": 4300
+        },
+        {
+          "w": "«",
+          "s": 4300,
+          "e": 4700
+        },
+        {
+          "w": "Votre",
+          "s": 4700,
+          "e": 5200
+        },
+        {
+          "w": "trésor",
+          "s": 5200,
+          "e": 5700
+        },
+        {
+          "w": "vous",
+          "s": 5700,
+          "e": 5840
+        },
+        {
+          "w": "attend",
+          "s": 5840,
+          "e": 6100
+        },
+        {
+          "w": "sur",
+          "s": 6100,
+          "e": 6320
+        },
+        {
+          "w": "le",
+          "s": 6320,
+          "e": 6500
+        },
+        {
+          "w": "sable,",
+          "s": 6500,
+          "e": 6960
+        },
+        {
+          "w": "près",
+          "s": 6960,
+          "e": 7520
+        },
+        {
+          "w": "des",
+          "s": 7520,
+          "e": 7660
+        },
+        {
+          "w": "rochers.",
+          "s": 7660,
+          "e": 8020
+        },
+        {
+          "w": "»",
+          "s": 8020,
+          "e": 8680
+        },
+        {
+          "w": "Lucas",
+          "s": 8680,
+          "e": 9280
+        },
+        {
+          "w": "sourit.",
+          "s": 9280,
+          "e": 9820
+        },
+        {
+          "w": "Le",
+          "s": 9900,
+          "e": 10320
+        },
+        {
+          "w": "dauphin",
+          "s": 10320,
+          "e": 10740
+        },
+        {
+          "w": "semble",
+          "s": 10740,
+          "e": 10980
+        },
+        {
+          "w": "applaudir.",
+          "s": 11180,
+          "e": 11780
+        },
+        {
+          "w": "L’aventure",
+          "s": 11860,
+          "e": 12980
+        },
+        {
+          "w": "continue…",
+          "s": 12980,
+          "e": 13220
+        },
+        {
+          "w": "ensemble",
+          "s": 13560,
+          "e": 14400
+        },
+        {
+          "w": "!",
+          "s": 14400,
+          "e": 14629
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "cp_lucas_dolphin/audio/p08.mp3",
+      "durationMs": 9091,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Au soleil couchant, Lucas creuse près des rochers. Le dauphin nage tout près du bord. Le sable est tiède. Que va-t-il trouver ?",
+      "words": [
+        {
+          "w": "Au",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "soleil",
+          "s": 120,
+          "e": 460
+        },
+        {
+          "w": "couchant,",
+          "s": 460,
+          "e": 880
+        },
+        {
+          "w": "Lucas",
+          "s": 940,
+          "e": 1500
+        },
+        {
+          "w": "creuse",
+          "s": 1500,
+          "e": 2000
+        },
+        {
+          "w": "près",
+          "s": 2000,
+          "e": 2140
+        },
+        {
+          "w": "des",
+          "s": 2140,
+          "e": 2300
+        },
+        {
+          "w": "rochers.",
+          "s": 2300,
+          "e": 2660
+        },
+        {
+          "w": "Le",
+          "s": 2920,
+          "e": 3440
+        },
+        {
+          "w": "dauphin",
+          "s": 3440,
+          "e": 3880
+        },
+        {
+          "w": "nage",
+          "s": 3880,
+          "e": 4140
+        },
+        {
+          "w": "tout",
+          "s": 4140,
+          "e": 4220
+        },
+        {
+          "w": "près",
+          "s": 4220,
+          "e": 4400
+        },
+        {
+          "w": "du",
+          "s": 4400,
+          "e": 4560
+        },
+        {
+          "w": "bord.",
+          "s": 4560,
+          "e": 4760
+        },
+        {
+          "w": "Le",
+          "s": 4940,
+          "e": 5440
+        },
+        {
+          "w": "sable",
+          "s": 5440,
+          "e": 5940
+        },
+        {
+          "w": "est",
+          "s": 5940,
+          "e": 6020
+        },
+        {
+          "w": "tiède.",
+          "s": 6020,
+          "e": 6500
+        },
+        {
+          "w": "Que",
+          "s": 7260,
+          "e": 7780
+        },
+        {
+          "w": "va-t-il",
+          "s": 7780,
+          "e": 8340
+        },
+        {
+          "w": "trouver",
+          "s": 8340,
+          "e": 8620
+        },
+        {
+          "w": "?",
+          "s": 8620,
+          "e": 9091
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "cp_lucas_dolphin/audio/p09.mp3",
+      "durationMs": 10527,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [
+        "memorable"
+      ],
+      "transcript": "Dans le trou, un coquillage en forme memorable. En forme de cœur, il va avec le premier. Lucas les serre dans sa main. Merci océan, merci dauphin. Deux trésors, une belle amitié.",
+      "words": [
+        {
+          "w": "Dans",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "le",
+          "s": 120,
+          "e": 240
+        },
+        {
+          "w": "trou,",
+          "s": 240,
+          "e": 480
+        },
+        {
+          "w": "un",
+          "s": 640,
+          "e": 760
+        },
+        {
+          "w": "coquillage",
+          "s": 760,
+          "e": 1380
+        },
+        {
+          "w": "en",
+          "s": 1980,
+          "e": 2020
+        },
+        {
+          "w": "forme",
+          "s": 2020,
+          "e": 2060
+        },
+        {
+          "w": "de",
+          "s": 2020,
+          "e": 2060
+        },
+        {
+          "w": "cœur.",
+          "s": 2020,
+          "e": 2140
+        },
+        {
+          "w": "Il",
+          "s": 2280,
+          "e": 2380
+        },
+        {
+          "w": "va",
+          "s": 2380,
+          "e": 2480
+        },
+        {
+          "w": "avec",
+          "s": 2480,
+          "e": 2640
+        },
+        {
+          "w": "le",
+          "s": 2640,
+          "e": 2780
+        },
+        {
+          "w": "premier",
+          "s": 2780,
+          "e": 3220
+        },
+        {
+          "w": "!",
+          "s": 3220,
+          "e": 3740
+        },
+        {
+          "w": "Lucas",
+          "s": 3740,
+          "e": 4080
+        },
+        {
+          "w": "les",
+          "s": 4080,
+          "e": 4420
+        },
+        {
+          "w": "serre",
+          "s": 4420,
+          "e": 4740
+        },
+        {
+          "w": "dans",
+          "s": 4740,
+          "e": 4840
+        },
+        {
+          "w": "sa",
+          "s": 4840,
+          "e": 5000
+        },
+        {
+          "w": "main.",
+          "s": 5000,
+          "e": 5240
+        },
+        {
+          "w": "«",
+          "s": 5240,
+          "e": 6120
+        },
+        {
+          "w": "Merci,",
+          "s": 6120,
+          "e": 6460
+        },
+        {
+          "w": "océan.",
+          "s": 6460,
+          "e": 6800
+        },
+        {
+          "w": "Merci,",
+          "s": 6800,
+          "e": 7460
+        },
+        {
+          "w": "dauphin.",
+          "s": 7460,
+          "e": 8040
+        },
+        {
+          "w": "»",
+          "s": 8040,
+          "e": 8540
+        },
+        {
+          "w": "Deux",
+          "s": 8540,
+          "e": 8880
+        },
+        {
+          "w": "trésors,",
+          "s": 8880,
+          "e": 9220
+        },
+        {
+          "w": "une",
+          "s": 9260,
+          "e": 9580
+        },
+        {
+          "w": "belle",
+          "s": 9580,
+          "e": 9800
+        },
+        {
+          "w": "amitié.",
+          "s": 9800,
+          "e": 10220
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "cp_lucas_dolphin/audio/p10.mp3",
+      "durationMs": 8150,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "La nuit tombe, Lucas s'endort près de la tente. Dans sa poche, les deux coquillages, quelle journée parfaite avec son ami dauphin.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "nuit",
+          "s": 120,
+          "e": 360
+        },
+        {
+          "w": "tombe.",
+          "s": 360,
+          "e": 1020
+        },
+        {
+          "w": "Lucas",
+          "s": 1060,
+          "e": 1660
+        },
+        {
+          "w": "s’endort",
+          "s": 1660,
+          "e": 2420
+        },
+        {
+          "w": "près",
+          "s": 2420,
+          "e": 2580
+        },
+        {
+          "w": "de",
+          "s": 2580,
+          "e": 2780
+        },
+        {
+          "w": "la",
+          "s": 2780,
+          "e": 2880
+        },
+        {
+          "w": "tente.",
+          "s": 2880,
+          "e": 3380
+        },
+        {
+          "w": "Dans",
+          "s": 3580,
+          "e": 3980
+        },
+        {
+          "w": "sa",
+          "s": 3980,
+          "e": 4180
+        },
+        {
+          "w": "poche,",
+          "s": 4180,
+          "e": 4620
+        },
+        {
+          "w": "les",
+          "s": 4640,
+          "e": 4840
+        },
+        {
+          "w": "deux",
+          "s": 4840,
+          "e": 4980
+        },
+        {
+          "w": "coquillages.",
+          "s": 4980,
+          "e": 5580
+        },
+        {
+          "w": "Quelle",
+          "s": 5700,
+          "e": 6060
+        },
+        {
+          "w": "journée",
+          "s": 6060,
+          "e": 6340
+        },
+        {
+          "w": "parfaite",
+          "s": 6340,
+          "e": 6900
+        },
+        {
+          "w": "avec",
+          "s": 6900,
+          "e": 7040
+        },
+        {
+          "w": "son",
+          "s": 7040,
+          "e": 7220
+        },
+        {
+          "w": "ami",
+          "s": 7220,
+          "e": 7400
+        },
+        {
+          "w": "dauphin",
+          "s": 7400,
+          "e": 7820
+        },
+        {
+          "w": "!",
+          "s": 7820,
+          "e": 8150
+        }
+      ]
+    }
+  ]
+}
