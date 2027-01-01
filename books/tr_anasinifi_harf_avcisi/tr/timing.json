@@ -1,0 +1,2434 @@
+{
+  "bookId": "tr_anasinifi_harf_avcisi",
+  "language": "tr",
+  "title": "Harf Avcısı",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p01.mp3",
+      "durationMs": 14576,
+      "matchRatio": 1.0,
+      "text": "Can sabah harf kartlarını masaya dizer. A, E, İ, O, U parlar. Öğretmen der: \"Bugün ses avına çıkıyoruz.\" Can kulaklarını açar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Can",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "sabah",
+          "s": 456,
+          "e": 877
+        },
+        {
+          "w": "harf",
+          "s": 893,
+          "e": 1212
+        },
+        {
+          "w": "kartlarını",
+          "s": 1212,
+          "e": 1822
+        },
+        {
+          "w": "masaya",
+          "s": 1823,
+          "e": 2273
+        },
+        {
+          "w": "dizer.",
+          "s": 2273,
+          "e": 2781
+        },
+        {
+          "w": "A,",
+          "s": 4040,
+          "e": 4170
+        },
+        {
+          "w": "E,",
+          "s": 4418,
+          "e": 4606
+        },
+        {
+          "w": "İ,",
+          "s": 4854,
+          "e": 4984
+        },
+        {
+          "w": "O,",
+          "s": 5319,
+          "e": 5449
+        },
+        {
+          "w": "U",
+          "s": 5610,
+          "e": 5726
+        },
+        {
+          "w": "parlar.",
+          "s": 5770,
+          "e": 6365
+        },
+        {
+          "w": "Öğretmen",
+          "s": 7543,
+          "e": 8168
+        },
+        {
+          "w": "der:",
+          "s": 8168,
+          "e": 8473
+        },
+        {
+          "w": "\"Bugün",
+          "s": 8691,
+          "e": 9127
+        },
+        {
+          "w": "ses",
+          "s": 9127,
+          "e": 9403
+        },
+        {
+          "w": "avına",
+          "s": 9404,
+          "e": 9694
+        },
+        {
+          "w": "çıkıyoruz.\"",
+          "s": 9694,
+          "e": 10435
+        },
+        {
+          "w": "Can",
+          "s": 11787,
+          "e": 12121
+        },
+        {
+          "w": "kulaklarını",
+          "s": 12136,
+          "e": 12833
+        },
+        {
+          "w": "açar.",
+          "s": 12834,
+          "e": 13299
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p02.mp3",
+      "durationMs": 10867,
+      "matchRatio": 1.0,
+      "text": "Öğretmen \"aaaa\" sesini uzatır. Can ağzını açar, aynı sesi tekrarlar. Ses, harfin müziğidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "\"aaaa\"",
+          "s": 747,
+          "e": 1473
+        },
+        {
+          "w": "sesini",
+          "s": 1518,
+          "e": 1954
+        },
+        {
+          "w": "uzatır.",
+          "s": 1954,
+          "e": 2549
+        },
+        {
+          "w": "Can",
+          "s": 3779,
+          "e": 4084
+        },
+        {
+          "w": "ağzını",
+          "s": 4098,
+          "e": 4621
+        },
+        {
+          "w": "açar,",
+          "s": 4622,
+          "e": 5058
+        },
+        {
+          "w": "aynı",
+          "s": 5232,
+          "e": 5537
+        },
+        {
+          "w": "sesi",
+          "s": 5537,
+          "e": 5871
+        },
+        {
+          "w": "tekrarlar.",
+          "s": 5872,
+          "e": 6656
+        },
+        {
+          "w": "Ses,",
+          "s": 7921,
+          "e": 8371
+        },
+        {
+          "w": "harfin",
+          "s": 8459,
+          "e": 8982
+        },
+        {
+          "w": "müziğidir.",
+          "s": 8982,
+          "e": 9636
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p03.mp3",
+      "durationMs": 11572,
+      "matchRatio": 1.0,
+      "text": "A kartı havaya kalkar. Can \"arı\" der. Arı resmi kartın yanında durur. Kelime, sesi yakalar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "A",
+          "s": 108,
+          "e": 180
+        },
+        {
+          "w": "kartı",
+          "s": 297,
+          "e": 791
+        },
+        {
+          "w": "havaya",
+          "s": 805,
+          "e": 1226
+        },
+        {
+          "w": "kalkar.",
+          "s": 1241,
+          "e": 1822
+        },
+        {
+          "w": "Can",
+          "s": 3081,
+          "e": 3429
+        },
+        {
+          "w": "\"arı\"",
+          "s": 3444,
+          "e": 3691
+        },
+        {
+          "w": "der.",
+          "s": 3691,
+          "e": 4068
+        },
+        {
+          "w": "Arı",
+          "s": 5290,
+          "e": 5551
+        },
+        {
+          "w": "resmi",
+          "s": 5552,
+          "e": 6031
+        },
+        {
+          "w": "kartın",
+          "s": 6046,
+          "e": 6583
+        },
+        {
+          "w": "yanında",
+          "s": 6584,
+          "e": 7078
+        },
+        {
+          "w": "durur.",
+          "s": 7078,
+          "e": 7499
+        },
+        {
+          "w": "Kelime,",
+          "s": 8720,
+          "e": 9243
+        },
+        {
+          "w": "sesi",
+          "s": 9287,
+          "e": 9693
+        },
+        {
+          "w": "yakalar.",
+          "s": 9694,
+          "e": 10275
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p04.mp3",
+      "durationMs": 13113,
+      "matchRatio": 1.0,
+      "text": "Sınıfta arı oyuncağı dolaşır. Kim \"a\" sesini duyarsa el kaldırır. Can ilk kaldıranlardan biridir. Av, dikkat ister.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sınıfta",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "arı",
+          "s": 660,
+          "e": 921
+        },
+        {
+          "w": "oyuncağı",
+          "s": 922,
+          "e": 1503
+        },
+        {
+          "w": "dolaşır.",
+          "s": 1503,
+          "e": 2069
+        },
+        {
+          "w": "Kim",
+          "s": 3270,
+          "e": 3502
+        },
+        {
+          "w": "\"a\"",
+          "s": 3561,
+          "e": 3735
+        },
+        {
+          "w": "sesini",
+          "s": 3808,
+          "e": 4244
+        },
+        {
+          "w": "duyarsa",
+          "s": 4244,
+          "e": 4854
+        },
+        {
+          "w": "el",
+          "s": 4869,
+          "e": 5145
+        },
+        {
+          "w": "kaldırır.",
+          "s": 5159,
+          "e": 5842
+        },
+        {
+          "w": "Can",
+          "s": 7049,
+          "e": 7368
+        },
+        {
+          "w": "ilk",
+          "s": 7412,
+          "e": 7659
+        },
+        {
+          "w": "kaldıranlardan",
+          "s": 7659,
+          "e": 8720
+        },
+        {
+          "w": "biridir.",
+          "s": 8720,
+          "e": 9301
+        },
+        {
+          "w": "Av,",
+          "s": 10479,
+          "e": 10769
+        },
+        {
+          "w": "dikkat",
+          "s": 10843,
+          "e": 11322
+        },
+        {
+          "w": "ister.",
+          "s": 11337,
+          "e": 11889
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p05.mp3",
+      "durationMs": 11311,
+      "matchRatio": 1.0,
+      "text": "E kartı gelir. Can \"elma\" fısıldar. Elma resmi kırmızı parlar. Dil, sesi şekillendirir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "E",
+          "s": 108,
+          "e": 209
+        },
+        {
+          "w": "kartı",
+          "s": 282,
+          "e": 732
+        },
+        {
+          "w": "gelir.",
+          "s": 733,
+          "e": 1198
+        },
+        {
+          "w": "Can",
+          "s": 2369,
+          "e": 2703
+        },
+        {
+          "w": "\"elma\"",
+          "s": 2732,
+          "e": 3051
+        },
+        {
+          "w": "fısıldar.",
+          "s": 3052,
+          "e": 3764
+        },
+        {
+          "w": "Elma",
+          "s": 4985,
+          "e": 5333
+        },
+        {
+          "w": "resmi",
+          "s": 5348,
+          "e": 5813
+        },
+        {
+          "w": "kırmızı",
+          "s": 5843,
+          "e": 6351
+        },
+        {
+          "w": "parlar.",
+          "s": 6366,
+          "e": 6932
+        },
+        {
+          "w": "Dil,",
+          "s": 8212,
+          "e": 8589
+        },
+        {
+          "w": "sesi",
+          "s": 8648,
+          "e": 9025
+        },
+        {
+          "w": "şekillendirir.",
+          "s": 9026,
+          "e": 10072
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p06.mp3",
+      "durationMs": 10501,
+      "matchRatio": 1.0,
+      "text": "Gerçek elma masaya konur. Can ısırır, \"eee\" sesini tadarken hatırlar. Tat, sesi yapıştırır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gerçek",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "elma",
+          "s": 689,
+          "e": 1052
+        },
+        {
+          "w": "masaya",
+          "s": 1052,
+          "e": 1488
+        },
+        {
+          "w": "konur.",
+          "s": 1503,
+          "e": 1939
+        },
+        {
+          "w": "Can",
+          "s": 3183,
+          "e": 3488
+        },
+        {
+          "w": "ısırır,",
+          "s": 3502,
+          "e": 3996
+        },
+        {
+          "w": "\"eee\"",
+          "s": 4258,
+          "e": 4766
+        },
+        {
+          "w": "sesini",
+          "s": 4767,
+          "e": 5232
+        },
+        {
+          "w": "tadarken",
+          "s": 5232,
+          "e": 5842
+        },
+        {
+          "w": "hatırlar.",
+          "s": 5843,
+          "e": 6468
+        },
+        {
+          "w": "Tat,",
+          "s": 7747,
+          "e": 8052
+        },
+        {
+          "w": "sesi",
+          "s": 8125,
+          "e": 8517
+        },
+        {
+          "w": "yapıştırır.",
+          "s": 8517,
+          "e": 9258
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p07.mp3",
+      "durationMs": 10318,
+      "matchRatio": 1.0,
+      "text": "İ kartı incelenir. Can \"ip\" der. İp topu yuvarlanır. Ses kısa ama nettir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İ",
+          "s": 108,
+          "e": 180
+        },
+        {
+          "w": "kartı",
+          "s": 238,
+          "e": 732
+        },
+        {
+          "w": "incelenir.",
+          "s": 733,
+          "e": 1503
+        },
+        {
+          "w": "Can",
+          "s": 2718,
+          "e": 3052
+        },
+        {
+          "w": "\"ip\"",
+          "s": 3081,
+          "e": 3269
+        },
+        {
+          "w": "der.",
+          "s": 3299,
+          "e": 3662
+        },
+        {
+          "w": "İp",
+          "s": 4840,
+          "e": 4985
+        },
+        {
+          "w": "topu",
+          "s": 5043,
+          "e": 5377
+        },
+        {
+          "w": "yuvarlanır.",
+          "s": 5377,
+          "e": 6176
+        },
+        {
+          "w": "Ses",
+          "s": 7369,
+          "e": 7732
+        },
+        {
+          "w": "kısa",
+          "s": 7761,
+          "e": 8153
+        },
+        {
+          "w": "ama",
+          "s": 8226,
+          "e": 8487
+        },
+        {
+          "w": "nettir.",
+          "s": 8488,
+          "e": 9083
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p08.mp3",
+      "durationMs": 10162,
+      "matchRatio": 1.0,
+      "text": "İp ile daire çizilir. Çocuklar dairenin içinde \"i\" sesini fısıldar. Can daireye adım atar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İp",
+          "s": 108,
+          "e": 267
+        },
+        {
+          "w": "ile",
+          "s": 326,
+          "e": 573
+        },
+        {
+          "w": "daire",
+          "s": 573,
+          "e": 1081
+        },
+        {
+          "w": "çizilir.",
+          "s": 1081,
+          "e": 1706
+        },
+        {
+          "w": "Çocuklar",
+          "s": 2921,
+          "e": 3531
+        },
+        {
+          "w": "dairenin",
+          "s": 3531,
+          "e": 4141
+        },
+        {
+          "w": "içinde",
+          "s": 4142,
+          "e": 4578
+        },
+        {
+          "w": "\"i\"",
+          "s": 4578,
+          "e": 4766
+        },
+        {
+          "w": "sesini",
+          "s": 4767,
+          "e": 5203
+        },
+        {
+          "w": "fısıldar.",
+          "s": 5203,
+          "e": 5886
+        },
+        {
+          "w": "Can",
+          "s": 7136,
+          "e": 7455
+        },
+        {
+          "w": "daireye",
+          "s": 7470,
+          "e": 8080
+        },
+        {
+          "w": "adım",
+          "s": 8081,
+          "e": 8415
+        },
+        {
+          "w": "atar.",
+          "s": 8430,
+          "e": 8851
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p09.mp3",
+      "durationMs": 9822,
+      "matchRatio": 1.0,
+      "text": "O kartı yuvarlaktır. Can \"top\" der ama önce \"o\"'yu uzatır: \"ooo\". Dudaklar halka olur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "O",
+          "s": 108,
+          "e": 180
+        },
+        {
+          "w": "kartı",
+          "s": 253,
+          "e": 747
+        },
+        {
+          "w": "yuvarlaktır.",
+          "s": 762,
+          "e": 1706
+        },
+        {
+          "w": "Can",
+          "s": 2877,
+          "e": 3225
+        },
+        {
+          "w": "\"top\"",
+          "s": 3241,
+          "e": 3488
+        },
+        {
+          "w": "der",
+          "s": 3517,
+          "e": 3778
+        },
+        {
+          "w": "ama",
+          "s": 3822,
+          "e": 4069
+        },
+        {
+          "w": "önce",
+          "s": 4069,
+          "e": 4461
+        },
+        {
+          "w": "\"o\"'yu",
+          "s": 4476,
+          "e": 4781
+        },
+        {
+          "w": "uzatır:",
+          "s": 4781,
+          "e": 5376
+        },
+        {
+          "w": "\"ooo\".",
+          "s": 5639,
+          "e": 6045
+        },
+        {
+          "w": "Dudaklar",
+          "s": 7209,
+          "e": 7819
+        },
+        {
+          "w": "halka",
+          "s": 7819,
+          "e": 8225
+        },
+        {
+          "w": "olur.",
+          "s": 8226,
+          "e": 8589
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p10.mp3",
+      "durationMs": 9300,
+      "matchRatio": 1.0,
+      "text": "Top yuvarlanır. Can topu tutunca \"o\" sesini söyler. Oyun, sesi bedene bağlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Top",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "yuvarlanır.",
+          "s": 427,
+          "e": 1226
+        },
+        {
+          "w": "Can",
+          "s": 2456,
+          "e": 2790
+        },
+        {
+          "w": "topu",
+          "s": 2805,
+          "e": 3095
+        },
+        {
+          "w": "tutunca",
+          "s": 3095,
+          "e": 3661
+        },
+        {
+          "w": "\"o\"",
+          "s": 3691,
+          "e": 3879
+        },
+        {
+          "w": "sesini",
+          "s": 3880,
+          "e": 4316
+        },
+        {
+          "w": "söyler.",
+          "s": 4316,
+          "e": 4911
+        },
+        {
+          "w": "Oyun,",
+          "s": 6119,
+          "e": 6555
+        },
+        {
+          "w": "sesi",
+          "s": 6642,
+          "e": 7048
+        },
+        {
+          "w": "bedene",
+          "s": 7049,
+          "e": 7441
+        },
+        {
+          "w": "bağlar.",
+          "s": 7441,
+          "e": 7964
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p11.mp3",
+      "durationMs": 8934,
+      "matchRatio": 1.0,
+      "text": "U kartı gelir. Can \"üzüm\" demeden önce \"uuu\"'yu dener. Ses derin çıkar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "U",
+          "s": 108,
+          "e": 224
+        },
+        {
+          "w": "kartı",
+          "s": 282,
+          "e": 761
+        },
+        {
+          "w": "gelir.",
+          "s": 762,
+          "e": 1227
+        },
+        {
+          "w": "Can",
+          "s": 2427,
+          "e": 2746
+        },
+        {
+          "w": "\"üzüm\"",
+          "s": 2776,
+          "e": 3095
+        },
+        {
+          "w": "demeden",
+          "s": 3110,
+          "e": 3633
+        },
+        {
+          "w": "önce",
+          "s": 3648,
+          "e": 3996
+        },
+        {
+          "w": "\"uuu\"'yu",
+          "s": 3997,
+          "e": 4563
+        },
+        {
+          "w": "dener.",
+          "s": 4563,
+          "e": 5057
+        },
+        {
+          "w": "Ses",
+          "s": 6409,
+          "e": 6743
+        },
+        {
+          "w": "derin",
+          "s": 6758,
+          "e": 7121
+        },
+        {
+          "w": "çıkar.",
+          "s": 7136,
+          "e": 7615
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p12.mp3",
+      "durationMs": 11677,
+      "matchRatio": 1.0,
+      "text": "Üzüm taneleri sayılır. Her tanede hafif \"u\" fısıltısı. Can gülümser. Ses, meyveye konuk olur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Üzüm",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "taneleri",
+          "s": 456,
+          "e": 1124
+        },
+        {
+          "w": "sayılır.",
+          "s": 1125,
+          "e": 1735
+        },
+        {
+          "w": "Her",
+          "s": 2965,
+          "e": 3241
+        },
+        {
+          "w": "tanede",
+          "s": 3270,
+          "e": 3836
+        },
+        {
+          "w": "hafif",
+          "s": 3837,
+          "e": 4273
+        },
+        {
+          "w": "\"u\"",
+          "s": 4287,
+          "e": 4432
+        },
+        {
+          "w": "fısıltısı.",
+          "s": 4447,
+          "e": 5144
+        },
+        {
+          "w": "Can",
+          "s": 6337,
+          "e": 6671
+        },
+        {
+          "w": "gülümser.",
+          "s": 6686,
+          "e": 7427
+        },
+        {
+          "w": "Ses,",
+          "s": 8677,
+          "e": 9142
+        },
+        {
+          "w": "meyveye",
+          "s": 9244,
+          "e": 9723
+        },
+        {
+          "w": "konuk",
+          "s": 9738,
+          "e": 10072
+        },
+        {
+          "w": "olur.",
+          "s": 10087,
+          "e": 10435
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p13.mp3",
+      "durationMs": 13871,
+      "matchRatio": 1.0,
+      "text": "Harf avı başlar: sınıfta A harfi aranır. Can panodaki A’yı bulur. \"İşte!\" diye fısıldar. Emre alkışlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Harf",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "avı",
+          "s": 515,
+          "e": 733
+        },
+        {
+          "w": "başlar:",
+          "s": 733,
+          "e": 1328
+        },
+        {
+          "w": "sınıfta",
+          "s": 1561,
+          "e": 2142
+        },
+        {
+          "w": "A",
+          "s": 2172,
+          "e": 2360
+        },
+        {
+          "w": "harfi",
+          "s": 2390,
+          "e": 2782
+        },
+        {
+          "w": "aranır.",
+          "s": 2782,
+          "e": 3305
+        },
+        {
+          "w": "Can",
+          "s": 4520,
+          "e": 4854
+        },
+        {
+          "w": "panodaki",
+          "s": 4869,
+          "e": 5464
+        },
+        {
+          "w": "A’yı",
+          "s": 5465,
+          "e": 5828
+        },
+        {
+          "w": "bulur.",
+          "s": 5828,
+          "e": 6249
+        },
+        {
+          "w": "\"İşte!\"",
+          "s": 7470,
+          "e": 7920
+        },
+        {
+          "w": "diye",
+          "s": 9098,
+          "e": 9417
+        },
+        {
+          "w": "fısıldar.",
+          "s": 9418,
+          "e": 10130
+        },
+        {
+          "w": "Emre",
+          "s": 11351,
+          "e": 11728
+        },
+        {
+          "w": "alkışlar.",
+          "s": 11729,
+          "e": 12557
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p14.mp3",
+      "durationMs": 13113,
+      "matchRatio": 1.0,
+      "text": "Ses kutusu açılır. İçinden E yazılı kart çıkar. Can kutuya \"eee\" diye seslenir. Kutu cevap vermez ama sınıf güler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ses",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "kutusu",
+          "s": 471,
+          "e": 907
+        },
+        {
+          "w": "açılır.",
+          "s": 907,
+          "e": 1459
+        },
+        {
+          "w": "İçinden",
+          "s": 2659,
+          "e": 3254
+        },
+        {
+          "w": "E",
+          "s": 3284,
+          "e": 3458
+        },
+        {
+          "w": "yazılı",
+          "s": 3473,
+          "e": 3894
+        },
+        {
+          "w": "kart",
+          "s": 3895,
+          "e": 4214
+        },
+        {
+          "w": "çıkar.",
+          "s": 4229,
+          "e": 4679
+        },
+        {
+          "w": "Can",
+          "s": 5930,
+          "e": 6249
+        },
+        {
+          "w": "kutuya",
+          "s": 6264,
+          "e": 6729
+        },
+        {
+          "w": "\"eee\"",
+          "s": 6773,
+          "e": 7252
+        },
+        {
+          "w": "diye",
+          "s": 7252,
+          "e": 7542
+        },
+        {
+          "w": "seslenir.",
+          "s": 7543,
+          "e": 8255
+        },
+        {
+          "w": "Kutu",
+          "s": 9491,
+          "e": 9752
+        },
+        {
+          "w": "cevap",
+          "s": 9752,
+          "e": 10173
+        },
+        {
+          "w": "vermez",
+          "s": 10188,
+          "e": 10725
+        },
+        {
+          "w": "ama",
+          "s": 10784,
+          "e": 11031
+        },
+        {
+          "w": "sınıf",
+          "s": 11031,
+          "e": 11394
+        },
+        {
+          "w": "güler.",
+          "s": 11409,
+          "e": 11859
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p15.mp3",
+      "durationMs": 11546,
+      "matchRatio": 1.0,
+      "text": "Harf-eşya eşleştirme: A-arı, E-elma, İ-ip. Can üç kartı doğru dizer. Yanlış olursa düzeltir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Harf-eşya",
+          "s": 108,
+          "e": 834
+        },
+        {
+          "w": "eşleştirme:",
+          "s": 893,
+          "e": 1765
+        },
+        {
+          "w": "A-arı,",
+          "s": 2128,
+          "e": 2636
+        },
+        {
+          "w": "E-elma,",
+          "s": 2927,
+          "e": 3537
+        },
+        {
+          "w": "İ-ip.",
+          "s": 3800,
+          "e": 4221
+        },
+        {
+          "w": "Can",
+          "s": 5436,
+          "e": 5755
+        },
+        {
+          "w": "üç",
+          "s": 5799,
+          "e": 5987
+        },
+        {
+          "w": "kartı",
+          "s": 6061,
+          "e": 6482
+        },
+        {
+          "w": "doğru",
+          "s": 6482,
+          "e": 6859
+        },
+        {
+          "w": "dizer.",
+          "s": 6860,
+          "e": 7368
+        },
+        {
+          "w": "Yanlış",
+          "s": 8590,
+          "e": 9127
+        },
+        {
+          "w": "olursa",
+          "s": 9127,
+          "e": 9592
+        },
+        {
+          "w": "düzeltir.",
+          "s": 9593,
+          "e": 10319
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p16.mp3",
+      "durationMs": 12591,
+      "matchRatio": 1.0,
+      "text": "Can arkadaşına anlatır: \"A arı gibi vızıldar.\" Kelime sesi taşır. Arkadaş E’yi anlatır. Sıra adil kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Can",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "arkadaşına",
+          "s": 413,
+          "e": 1139
+        },
+        {
+          "w": "anlatır:",
+          "s": 1140,
+          "e": 1735
+        },
+        {
+          "w": "\"A",
+          "s": 2113,
+          "e": 2229
+        },
+        {
+          "w": "arı",
+          "s": 2346,
+          "e": 2549
+        },
+        {
+          "w": "gibi",
+          "s": 2550,
+          "e": 2797
+        },
+        {
+          "w": "vızıldar.\"",
+          "s": 2797,
+          "e": 3465
+        },
+        {
+          "w": "Kelime",
+          "s": 4694,
+          "e": 5130
+        },
+        {
+          "w": "sesi",
+          "s": 5130,
+          "e": 5464
+        },
+        {
+          "w": "taşır.",
+          "s": 5465,
+          "e": 5944
+        },
+        {
+          "w": "Arkadaş",
+          "s": 7151,
+          "e": 7819
+        },
+        {
+          "w": "E’yi",
+          "s": 7834,
+          "e": 8153
+        },
+        {
+          "w": "anlatır.",
+          "s": 8154,
+          "e": 8793
+        },
+        {
+          "w": "Sıra",
+          "s": 10000,
+          "e": 10377
+        },
+        {
+          "w": "adil",
+          "s": 10406,
+          "e": 10871
+        },
+        {
+          "w": "kalır.",
+          "s": 10872,
+          "e": 11322
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p17.mp3",
+      "durationMs": 11624,
+      "matchRatio": 1.0,
+      "text": "Ses şarkısı başlar: a-e-i-o-u. Can tempo tutar. Yanlış nota olunca yavaşlatır. Ritim, sesi düzeltir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ses",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "şarkısı",
+          "s": 413,
+          "e": 950
+        },
+        {
+          "w": "başlar:",
+          "s": 951,
+          "e": 1532
+        },
+        {
+          "w": "a-e-i-o-u.",
+          "s": 1852,
+          "e": 2709
+        },
+        {
+          "w": "Can",
+          "s": 2884,
+          "e": 3218
+        },
+        {
+          "w": "tempo",
+          "s": 3218,
+          "e": 3624
+        },
+        {
+          "w": "tutar.",
+          "s": 3625,
+          "e": 4061
+        },
+        {
+          "w": "Yanlış",
+          "s": 5305,
+          "e": 5857
+        },
+        {
+          "w": "nota",
+          "s": 5857,
+          "e": 6162
+        },
+        {
+          "w": "olunca",
+          "s": 6177,
+          "e": 6642
+        },
+        {
+          "w": "yavaşlatır.",
+          "s": 6642,
+          "e": 7485
+        },
+        {
+          "w": "Ritim,",
+          "s": 8691,
+          "e": 9214
+        },
+        {
+          "w": "sesi",
+          "s": 9302,
+          "e": 9679
+        },
+        {
+          "w": "düzeltir.",
+          "s": 9680,
+          "e": 10406
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p18.mp3",
+      "durationMs": 12042,
+      "matchRatio": 1.0,
+      "text": "Kâğıda büyük A çizer. Çizgi kalın, köşe net. Can kalemi kaldırır, bakınır. Harf, gözle tanınır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kâğıda",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "büyük",
+          "s": 573,
+          "e": 921
+        },
+        {
+          "w": "A",
+          "s": 951,
+          "e": 1125
+        },
+        {
+          "w": "çizer.",
+          "s": 1183,
+          "e": 1706
+        },
+        {
+          "w": "Çizgi",
+          "s": 2936,
+          "e": 3357
+        },
+        {
+          "w": "kalın,",
+          "s": 3372,
+          "e": 3837
+        },
+        {
+          "w": "köşe",
+          "s": 3968,
+          "e": 4374
+        },
+        {
+          "w": "net.",
+          "s": 4375,
+          "e": 4665
+        },
+        {
+          "w": "Can",
+          "s": 5915,
+          "e": 6220
+        },
+        {
+          "w": "kalemi",
+          "s": 6220,
+          "e": 6612
+        },
+        {
+          "w": "kaldırır,",
+          "s": 6613,
+          "e": 7267
+        },
+        {
+          "w": "bakınır.",
+          "s": 7383,
+          "e": 7993
+        },
+        {
+          "w": "Harf,",
+          "s": 9200,
+          "e": 9650
+        },
+        {
+          "w": "gözle",
+          "s": 9723,
+          "e": 10231
+        },
+        {
+          "w": "tanınır.",
+          "s": 10232,
+          "e": 10784
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p19.mp3",
+      "durationMs": 12147,
+      "matchRatio": 1.0,
+      "text": "Öğretmen sorar: \"Elma hangi sesle başlar?\" Can el kaldırır: \"E!\" Cevap nettir. Sınıf onaylar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "sorar:",
+          "s": 733,
+          "e": 1198
+        },
+        {
+          "w": "\"Elma",
+          "s": 1459,
+          "e": 1836
+        },
+        {
+          "w": "hangi",
+          "s": 1837,
+          "e": 2229
+        },
+        {
+          "w": "sesle",
+          "s": 2230,
+          "e": 2666
+        },
+        {
+          "w": "başlar?\"",
+          "s": 2666,
+          "e": 3232
+        },
+        {
+          "w": "Can",
+          "s": 4491,
+          "e": 4810
+        },
+        {
+          "w": "el",
+          "s": 4840,
+          "e": 5043
+        },
+        {
+          "w": "kaldırır:",
+          "s": 5043,
+          "e": 5740
+        },
+        {
+          "w": "\"E!\"",
+          "s": 5973,
+          "e": 6191
+        },
+        {
+          "w": "Cevap",
+          "s": 7412,
+          "e": 7862
+        },
+        {
+          "w": "nettir.",
+          "s": 7906,
+          "e": 8501
+        },
+        {
+          "w": "Sınıf",
+          "s": 9680,
+          "e": 10145
+        },
+        {
+          "w": "onaylar.",
+          "s": 10174,
+          "e": 10828
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p20.mp3",
+      "durationMs": 10919,
+      "matchRatio": 1.0,
+      "text": "Harf kitabı açılır. Sayfada sadece resimler ve büyük harfler vardır. Can parmağıyla A’yı izler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Harf",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "kitabı",
+          "s": 427,
+          "e": 877
+        },
+        {
+          "w": "açılır.",
+          "s": 878,
+          "e": 1401
+        },
+        {
+          "w": "Sayfada",
+          "s": 2601,
+          "e": 3226
+        },
+        {
+          "w": "sadece",
+          "s": 3241,
+          "e": 3822
+        },
+        {
+          "w": "resimler",
+          "s": 3822,
+          "e": 4519
+        },
+        {
+          "w": "ve",
+          "s": 4520,
+          "e": 4665
+        },
+        {
+          "w": "büyük",
+          "s": 4665,
+          "e": 4999
+        },
+        {
+          "w": "harfler",
+          "s": 5000,
+          "e": 5552
+        },
+        {
+          "w": "vardır.",
+          "s": 5552,
+          "e": 6104
+        },
+        {
+          "w": "Can",
+          "s": 7558,
+          "e": 7877
+        },
+        {
+          "w": "parmağıyla",
+          "s": 7892,
+          "e": 8662
+        },
+        {
+          "w": "A’yı",
+          "s": 8691,
+          "e": 9068
+        },
+        {
+          "w": "izler.",
+          "s": 9069,
+          "e": 9635
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p21.mp3",
+      "durationMs": 10684,
+      "matchRatio": 1.0,
+      "text": "Eve dönünce dolaptaki A harfini fark eder. Anne güler: \"Ev de bir sınıf.\" Can not defterine çizer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eve",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "dönünce",
+          "s": 384,
+          "e": 863
+        },
+        {
+          "w": "dolaptaki",
+          "s": 863,
+          "e": 1589
+        },
+        {
+          "w": "A",
+          "s": 1619,
+          "e": 1822
+        },
+        {
+          "w": "harfini",
+          "s": 1852,
+          "e": 2346
+        },
+        {
+          "w": "fark",
+          "s": 2346,
+          "e": 2665
+        },
+        {
+          "w": "eder.",
+          "s": 2666,
+          "e": 3102
+        },
+        {
+          "w": "Anne",
+          "s": 4360,
+          "e": 4679
+        },
+        {
+          "w": "güler:",
+          "s": 4680,
+          "e": 5130
+        },
+        {
+          "w": "\"Ev",
+          "s": 5392,
+          "e": 5566
+        },
+        {
+          "w": "de",
+          "s": 5595,
+          "e": 5769
+        },
+        {
+          "w": "bir",
+          "s": 5770,
+          "e": 5958
+        },
+        {
+          "w": "sınıf.\"",
+          "s": 5959,
+          "e": 6424
+        },
+        {
+          "w": "Can",
+          "s": 7616,
+          "e": 7964
+        },
+        {
+          "w": "not",
+          "s": 7994,
+          "e": 8241
+        },
+        {
+          "w": "defterine",
+          "s": 8255,
+          "e": 8894
+        },
+        {
+          "w": "çizer.",
+          "s": 8895,
+          "e": 9403
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p22.mp3",
+      "durationMs": 10998,
+      "matchRatio": 1.0,
+      "text": "Anne ile ses fotoğrafı çekerler: arı oyuncağı, elma, ip. Can albüme bakar. Gün ışığı yeterlidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Anne",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "ile",
+          "s": 442,
+          "e": 660
+        },
+        {
+          "w": "ses",
+          "s": 660,
+          "e": 950
+        },
+        {
+          "w": "fotoğrafı",
+          "s": 951,
+          "e": 1546
+        },
+        {
+          "w": "çekerler:",
+          "s": 1547,
+          "e": 2273
+        },
+        {
+          "w": "arı",
+          "s": 2535,
+          "e": 2767
+        },
+        {
+          "w": "oyuncağı,",
+          "s": 2768,
+          "e": 3436
+        },
+        {
+          "w": "elma,",
+          "s": 3581,
+          "e": 4031
+        },
+        {
+          "w": "ip.",
+          "s": 4163,
+          "e": 4366
+        },
+        {
+          "w": "Can",
+          "s": 5581,
+          "e": 5900
+        },
+        {
+          "w": "albüme",
+          "s": 5915,
+          "e": 6409
+        },
+        {
+          "w": "bakar.",
+          "s": 6409,
+          "e": 6888
+        },
+        {
+          "w": "Gün",
+          "s": 8183,
+          "e": 8459
+        },
+        {
+          "w": "ışığı",
+          "s": 8488,
+          "e": 8924
+        },
+        {
+          "w": "yeterlidir.",
+          "s": 8924,
+          "e": 9796
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p23.mp3",
+      "durationMs": 10527,
+      "matchRatio": 1.0,
+      "text": "Eller yıkanır. Kartlar toplanır. Can havluyu asar. Temizlik, avın sonudur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "yıkanır.",
+          "s": 587,
+          "e": 1139
+        },
+        {
+          "w": "Kartlar",
+          "s": 2354,
+          "e": 2935
+        },
+        {
+          "w": "toplanır.",
+          "s": 2936,
+          "e": 3604
+        },
+        {
+          "w": "Can",
+          "s": 4811,
+          "e": 5159
+        },
+        {
+          "w": "havluyu",
+          "s": 5174,
+          "e": 5784
+        },
+        {
+          "w": "asar.",
+          "s": 5784,
+          "e": 6336
+        },
+        {
+          "w": "Temizlik,",
+          "s": 7601,
+          "e": 8240
+        },
+        {
+          "w": "avın",
+          "s": 8459,
+          "e": 8749
+        },
+        {
+          "w": "sonudur.",
+          "s": 8750,
+          "e": 9302
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p24.mp3",
+      "durationMs": 10162,
+      "matchRatio": 1.0,
+      "text": "Yatmadan önce beş sesi fısıldar: a, e, i, o, u. Fısıltı sakinleştirir. Göz kapakları iner.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yatmadan",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "önce",
+          "s": 733,
+          "e": 1038
+        },
+        {
+          "w": "beş",
+          "s": 1038,
+          "e": 1299
+        },
+        {
+          "w": "sesi",
+          "s": 1300,
+          "e": 1634
+        },
+        {
+          "w": "fısıldar:",
+          "s": 1634,
+          "e": 2273
+        },
+        {
+          "w": "a,",
+          "s": 2579,
+          "e": 2767
+        },
+        {
+          "w": "e,",
+          "s": 3058,
+          "e": 3261
+        },
+        {
+          "w": "i,",
+          "s": 3567,
+          "e": 3712
+        },
+        {
+          "w": "o,",
+          "s": 4090,
+          "e": 4249
+        },
+        {
+          "w": "u.",
+          "s": 4454,
+          "e": 4642
+        },
+        {
+          "w": "Fısıltı",
+          "s": 4744,
+          "e": 5209
+        },
+        {
+          "w": "sakinleştirir.",
+          "s": 5209,
+          "e": 6226
+        },
+        {
+          "w": "Göz",
+          "s": 7456,
+          "e": 7775
+        },
+        {
+          "w": "kapakları",
+          "s": 7776,
+          "e": 8430
+        },
+        {
+          "w": "iner.",
+          "s": 8430,
+          "e": 8866
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p25.mp3",
+      "durationMs": 8725,
+      "matchRatio": 1.0,
+      "text": "Yıldız gibi parlayan bir A rüyaya girer. Can uzanır ama yakalamaz; ses yeterli kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yıldız",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "gibi",
+          "s": 631,
+          "e": 892
+        },
+        {
+          "w": "parlayan",
+          "s": 922,
+          "e": 1517
+        },
+        {
+          "w": "bir",
+          "s": 1518,
+          "e": 1736
+        },
+        {
+          "w": "A",
+          "s": 1736,
+          "e": 1924
+        },
+        {
+          "w": "rüyaya",
+          "s": 1968,
+          "e": 2476
+        },
+        {
+          "w": "girer.",
+          "s": 2477,
+          "e": 2956
+        },
+        {
+          "w": "Can",
+          "s": 4186,
+          "e": 4491
+        },
+        {
+          "w": "uzanır",
+          "s": 4520,
+          "e": 4999
+        },
+        {
+          "w": "ama",
+          "s": 5014,
+          "e": 5232
+        },
+        {
+          "w": "yakalamaz;",
+          "s": 5232,
+          "e": 5958
+        },
+        {
+          "w": "ses",
+          "s": 6148,
+          "e": 6540
+        },
+        {
+          "w": "yeterli",
+          "s": 6540,
+          "e": 7034
+        },
+        {
+          "w": "kalır.",
+          "s": 7034,
+          "e": 7470
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p26.mp3",
+      "durationMs": 10606,
+      "matchRatio": 1.0,
+      "text": "Can teşekkür eder: karta, sese, öğretmene. \"Sesler her yerde,\" der. Minnet yumuşaktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Can",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "teşekkür",
+          "s": 427,
+          "e": 993
+        },
+        {
+          "w": "eder:",
+          "s": 994,
+          "e": 1386
+        },
+        {
+          "w": "karta,",
+          "s": 1605,
+          "e": 2128
+        },
+        {
+          "w": "sese,",
+          "s": 2215,
+          "e": 2694
+        },
+        {
+          "w": "öğretmene.",
+          "s": 2869,
+          "e": 3537
+        },
+        {
+          "w": "\"Sesler",
+          "s": 4752,
+          "e": 5391
+        },
+        {
+          "w": "her",
+          "s": 5392,
+          "e": 5740
+        },
+        {
+          "w": "yerde,\"",
+          "s": 5741,
+          "e": 6278
+        },
+        {
+          "w": "der.",
+          "s": 6395,
+          "e": 6816
+        },
+        {
+          "w": "Minnet",
+          "s": 8008,
+          "e": 8473
+        },
+        {
+          "w": "yumuşaktır.",
+          "s": 8473,
+          "e": 9330
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p27.mp3",
+      "durationMs": 11624,
+      "matchRatio": 1.0,
+      "text": "Yarın için çorap seçer. Çorapta küçük E nakışı vardır. Can güler. Harf, giysiye de konuk olur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yarın",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "için",
+          "s": 486,
+          "e": 805
+        },
+        {
+          "w": "çorap",
+          "s": 805,
+          "e": 1197
+        },
+        {
+          "w": "seçer.",
+          "s": 1212,
+          "e": 1749
+        },
+        {
+          "w": "Çorapta",
+          "s": 2994,
+          "e": 3517
+        },
+        {
+          "w": "küçük",
+          "s": 3517,
+          "e": 3953
+        },
+        {
+          "w": "E",
+          "s": 3997,
+          "e": 4156
+        },
+        {
+          "w": "nakışı",
+          "s": 4171,
+          "e": 4621
+        },
+        {
+          "w": "vardır.",
+          "s": 4622,
+          "e": 5188
+        },
+        {
+          "w": "Can",
+          "s": 6351,
+          "e": 6685
+        },
+        {
+          "w": "güler.",
+          "s": 6700,
+          "e": 7194
+        },
+        {
+          "w": "Harf,",
+          "s": 8415,
+          "e": 8851
+        },
+        {
+          "w": "giysiye",
+          "s": 8895,
+          "e": 9520
+        },
+        {
+          "w": "de",
+          "s": 9520,
+          "e": 9665
+        },
+        {
+          "w": "konuk",
+          "s": 9680,
+          "e": 10028
+        },
+        {
+          "w": "olur.",
+          "s": 10029,
+          "e": 10377
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p28.mp3",
+      "durationMs": 11337,
+      "matchRatio": 1.0,
+      "text": "Gözler kapanır. Sesler rüyada sırayla yürür. Can gülümseyerek uykuya dalar. Oda loştur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gözler",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "kapanır.",
+          "s": 689,
+          "e": 1255
+        },
+        {
+          "w": "Sesler",
+          "s": 2470,
+          "e": 3153
+        },
+        {
+          "w": "rüyada",
+          "s": 3154,
+          "e": 3735
+        },
+        {
+          "w": "sırayla",
+          "s": 3735,
+          "e": 4287
+        },
+        {
+          "w": "yürür.",
+          "s": 4287,
+          "e": 4679
+        },
+        {
+          "w": "Can",
+          "s": 5886,
+          "e": 6191
+        },
+        {
+          "w": "gülümseyerek",
+          "s": 6206,
+          "e": 6976
+        },
+        {
+          "w": "uykuya",
+          "s": 7005,
+          "e": 7484
+        },
+        {
+          "w": "dalar.",
+          "s": 7485,
+          "e": 7950
+        },
+        {
+          "w": "Oda",
+          "s": 9229,
+          "e": 9519
+        },
+        {
+          "w": "loştur.",
+          "s": 9534,
+          "e": 10100
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p29.mp3",
+      "durationMs": 9117,
+      "matchRatio": 1.0,
+      "text": "Pencerede rüzgâr uğuldar. Can fısıldar: \"Bu da bir ses.\" Dinlemek büyümüştür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pencerede",
+          "s": 108,
+          "e": 762
+        },
+        {
+          "w": "rüzgâr",
+          "s": 762,
+          "e": 1256
+        },
+        {
+          "w": "uğuldar.",
+          "s": 1256,
+          "e": 1764
+        },
+        {
+          "w": "Can",
+          "s": 3023,
+          "e": 3342
+        },
+        {
+          "w": "fısıldar:",
+          "s": 3343,
+          "e": 4040
+        },
+        {
+          "w": "\"Bu",
+          "s": 4244,
+          "e": 4447
+        },
+        {
+          "w": "da",
+          "s": 4462,
+          "e": 4636
+        },
+        {
+          "w": "bir",
+          "s": 4636,
+          "e": 4824
+        },
+        {
+          "w": "ses.\"",
+          "s": 4825,
+          "e": 5304
+        },
+        {
+          "w": "Dinlemek",
+          "s": 6497,
+          "e": 7092
+        },
+        {
+          "w": "büyümüştür.",
+          "s": 7093,
+          "e": 7863
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_anasinifi_harf_avcisi/tr/audio/p30.mp3",
+      "durationMs": 8803,
+      "matchRatio": 1.0,
+      "text": "Uyku gelir. Harfler kalpte yerini bulur. İyi geceler, küçük ses avcısı.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Uyku",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "gelir.",
+          "s": 427,
+          "e": 906
+        },
+        {
+          "w": "Harfler",
+          "s": 2093,
+          "e": 2674
+        },
+        {
+          "w": "kalpte",
+          "s": 2674,
+          "e": 3153
+        },
+        {
+          "w": "yerini",
+          "s": 3154,
+          "e": 3531
+        },
+        {
+          "w": "bulur.",
+          "s": 3531,
+          "e": 3937
+        },
+        {
+          "w": "İyi",
+          "s": 5159,
+          "e": 5449
+        },
+        {
+          "w": "geceler,",
+          "s": 5450,
+          "e": 6075
+        },
+        {
+          "w": "küçük",
+          "s": 6220,
+          "e": 6612
+        },
+        {
+          "w": "ses",
+          "s": 6627,
+          "e": 6946
+        },
+        {
+          "w": "avcısı.",
+          "s": 6947,
+          "e": 7557
+        }
+      ]
+    }
+  ]
+}

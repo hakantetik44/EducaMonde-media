@@ -1,0 +1,2149 @@
+{
+  "bookId": "tr_anasinifi_trafik_isiklari",
+  "language": "tr",
+  "title": "Trafik Işıkları",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p01.mp3",
+      "durationMs": 13322,
+      "matchRatio": 1.0,
+      "text": "Emir sabah yaya yeleğini giyer. Sarı yelek parlar. Öğretmen der: \"Bugün güvenli yolu öğreneceğiz.\" Emir dikkat kesilir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Emir",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "sabah",
+          "s": 456,
+          "e": 935
+        },
+        {
+          "w": "yaya",
+          "s": 951,
+          "e": 1285
+        },
+        {
+          "w": "yeleğini",
+          "s": 1285,
+          "e": 1793
+        },
+        {
+          "w": "giyer.",
+          "s": 1794,
+          "e": 2244
+        },
+        {
+          "w": "Sarı",
+          "s": 3502,
+          "e": 3894
+        },
+        {
+          "w": "yelek",
+          "s": 3895,
+          "e": 4287
+        },
+        {
+          "w": "parlar.",
+          "s": 4302,
+          "e": 4883
+        },
+        {
+          "w": "Öğretmen",
+          "s": 6148,
+          "e": 6787
+        },
+        {
+          "w": "der:",
+          "s": 6787,
+          "e": 7092
+        },
+        {
+          "w": "\"Bugün",
+          "s": 7325,
+          "e": 7731
+        },
+        {
+          "w": "güvenli",
+          "s": 7747,
+          "e": 8241
+        },
+        {
+          "w": "yolu",
+          "s": 8241,
+          "e": 8517
+        },
+        {
+          "w": "öğreneceğiz.\"",
+          "s": 8517,
+          "e": 9418
+        },
+        {
+          "w": "Emir",
+          "s": 10668,
+          "e": 11016
+        },
+        {
+          "w": "dikkat",
+          "s": 11017,
+          "e": 11467
+        },
+        {
+          "w": "kesilir.",
+          "s": 11468,
+          "e": 12063
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p02.mp3",
+      "durationMs": 10658,
+      "matchRatio": 1.0,
+      "text": "Işık maketi masaya konur: kırmızı, sarı, yeşil. Emir kırmızıyı gösterir: \"Dur.\" Kural nettir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Işık",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "maketi",
+          "s": 442,
+          "e": 892
+        },
+        {
+          "w": "masaya",
+          "s": 893,
+          "e": 1343
+        },
+        {
+          "w": "konur:",
+          "s": 1358,
+          "e": 1779
+        },
+        {
+          "w": "kırmızı,",
+          "s": 1997,
+          "e": 2592
+        },
+        {
+          "w": "sarı,",
+          "s": 2738,
+          "e": 3159
+        },
+        {
+          "w": "yeşil.",
+          "s": 3349,
+          "e": 3843
+        },
+        {
+          "w": "Emir",
+          "s": 5043,
+          "e": 5377
+        },
+        {
+          "w": "kırmızıyı",
+          "s": 5377,
+          "e": 5987
+        },
+        {
+          "w": "gösterir:",
+          "s": 5988,
+          "e": 6656
+        },
+        {
+          "w": "\"Dur.\"",
+          "s": 6875,
+          "e": 7194
+        },
+        {
+          "w": "Kural",
+          "s": 8386,
+          "e": 8778
+        },
+        {
+          "w": "nettir.",
+          "s": 8779,
+          "e": 9404
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p03.mp3",
+      "durationMs": 11442,
+      "matchRatio": 1.0,
+      "text": "Kırmızı yanınca ayaklar durur. Emir elini kaldırır. Acele etmek, tehlikedir. Beklemek, güçtür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kırmızı",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "yanınca",
+          "s": 660,
+          "e": 1197
+        },
+        {
+          "w": "ayaklar",
+          "s": 1212,
+          "e": 1837
+        },
+        {
+          "w": "durur.",
+          "s": 1837,
+          "e": 2200
+        },
+        {
+          "w": "Emir",
+          "s": 3415,
+          "e": 3778
+        },
+        {
+          "w": "elini",
+          "s": 3779,
+          "e": 4127
+        },
+        {
+          "w": "kaldırır.",
+          "s": 4127,
+          "e": 4839
+        },
+        {
+          "w": "Acele",
+          "s": 6031,
+          "e": 6437
+        },
+        {
+          "w": "etmek,",
+          "s": 6438,
+          "e": 6903
+        },
+        {
+          "w": "tehlikedir.",
+          "s": 7020,
+          "e": 7833
+        },
+        {
+          "w": "Beklemek,",
+          "s": 8982,
+          "e": 9607
+        },
+        {
+          "w": "güçtür.",
+          "s": 9680,
+          "e": 10246
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p04.mp3",
+      "durationMs": 8934,
+      "matchRatio": 1.0,
+      "text": "Sarı uyarıdır. Emir hazırlanır ama henüz geçmez. Sarı, sabrı öğretir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sarı",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "uyarıdır.",
+          "s": 486,
+          "e": 1183
+        },
+        {
+          "w": "Emir",
+          "s": 2369,
+          "e": 2659
+        },
+        {
+          "w": "hazırlanır",
+          "s": 2659,
+          "e": 3371
+        },
+        {
+          "w": "ama",
+          "s": 3473,
+          "e": 3734
+        },
+        {
+          "w": "henüz",
+          "s": 3735,
+          "e": 4171
+        },
+        {
+          "w": "geçmez.",
+          "s": 4171,
+          "e": 4839
+        },
+        {
+          "w": "Sarı,",
+          "s": 6133,
+          "e": 6539
+        },
+        {
+          "w": "sabrı",
+          "s": 6584,
+          "e": 7034
+        },
+        {
+          "w": "öğretir.",
+          "s": 7034,
+          "e": 7688
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p05.mp3",
+      "durationMs": 10136,
+      "matchRatio": 1.0,
+      "text": "Yeşil yanınca bakılır: sağ, sol, tekrar sağ. Emir başını çevirir. Sonra adım atar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yeşil",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "yanınca",
+          "s": 544,
+          "e": 994
+        },
+        {
+          "w": "bakılır:",
+          "s": 994,
+          "e": 1546
+        },
+        {
+          "w": "sağ,",
+          "s": 1765,
+          "e": 2142
+        },
+        {
+          "w": "sol,",
+          "s": 2288,
+          "e": 2767
+        },
+        {
+          "w": "tekrar",
+          "s": 2869,
+          "e": 3406
+        },
+        {
+          "w": "sağ.",
+          "s": 3407,
+          "e": 3726
+        },
+        {
+          "w": "Emir",
+          "s": 4927,
+          "e": 5261
+        },
+        {
+          "w": "başını",
+          "s": 5261,
+          "e": 5711
+        },
+        {
+          "w": "çevirir.",
+          "s": 5712,
+          "e": 6307
+        },
+        {
+          "w": "Sonra",
+          "s": 7470,
+          "e": 7964
+        },
+        {
+          "w": "adım",
+          "s": 8008,
+          "e": 8371
+        },
+        {
+          "w": "atar.",
+          "s": 8386,
+          "e": 8822
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p06.mp3",
+      "durationMs": 12069,
+      "matchRatio": 1.0,
+      "text": "Yaya geçidinde zebra çizgileri vardır. Emir çizginin ortasında yürür. Koşmak yoktur. Adım düzenlidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yaya",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "geçidinde",
+          "s": 398,
+          "e": 1066
+        },
+        {
+          "w": "zebra",
+          "s": 1067,
+          "e": 1532
+        },
+        {
+          "w": "çizgileri",
+          "s": 1561,
+          "e": 2186
+        },
+        {
+          "w": "vardır.",
+          "s": 2186,
+          "e": 2796
+        },
+        {
+          "w": "Emir",
+          "s": 4098,
+          "e": 4446
+        },
+        {
+          "w": "çizginin",
+          "s": 4447,
+          "e": 5028
+        },
+        {
+          "w": "ortasında",
+          "s": 5058,
+          "e": 5784
+        },
+        {
+          "w": "yürür.",
+          "s": 5784,
+          "e": 6205
+        },
+        {
+          "w": "Koşmak",
+          "s": 7412,
+          "e": 7920
+        },
+        {
+          "w": "yoktur.",
+          "s": 7936,
+          "e": 8473
+        },
+        {
+          "w": "Adım",
+          "s": 9680,
+          "e": 10014
+        },
+        {
+          "w": "düzenlidir.",
+          "s": 10029,
+          "e": 10828
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p07.mp3",
+      "durationMs": 10501,
+      "matchRatio": 1.0,
+      "text": "Uzaktan araba gelir. Emir bekler. Göz teması aranır. Araç geçince yol açılır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Uzaktan",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "araba",
+          "s": 718,
+          "e": 1081
+        },
+        {
+          "w": "gelir.",
+          "s": 1081,
+          "e": 1546
+        },
+        {
+          "w": "Emir",
+          "s": 2732,
+          "e": 3080
+        },
+        {
+          "w": "bekler.",
+          "s": 3081,
+          "e": 3691
+        },
+        {
+          "w": "Göz",
+          "s": 4898,
+          "e": 5217
+        },
+        {
+          "w": "teması",
+          "s": 5218,
+          "e": 5712
+        },
+        {
+          "w": "aranır.",
+          "s": 5712,
+          "e": 6278
+        },
+        {
+          "w": "Araç",
+          "s": 7500,
+          "e": 7848
+        },
+        {
+          "w": "geçince",
+          "s": 7892,
+          "e": 8487
+        },
+        {
+          "w": "yol",
+          "s": 8488,
+          "e": 8749
+        },
+        {
+          "w": "açılır.",
+          "s": 8750,
+          "e": 9244
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p08.mp3",
+      "durationMs": 11154,
+      "matchRatio": 1.0,
+      "text": "Okul servisi durur. Kapı açılmadan sıra beklenir. Emir itmez. Servis, ortak bir kayıktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Okul",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "servisi",
+          "s": 442,
+          "e": 1023
+        },
+        {
+          "w": "durur.",
+          "s": 1023,
+          "e": 1415
+        },
+        {
+          "w": "Kapı",
+          "s": 2601,
+          "e": 2877
+        },
+        {
+          "w": "açılmadan",
+          "s": 2892,
+          "e": 3633
+        },
+        {
+          "w": "sıra",
+          "s": 3633,
+          "e": 3909
+        },
+        {
+          "w": "beklenir.",
+          "s": 3909,
+          "e": 4563
+        },
+        {
+          "w": "Emir",
+          "s": 5741,
+          "e": 6089
+        },
+        {
+          "w": "itmez.",
+          "s": 6090,
+          "e": 6671
+        },
+        {
+          "w": "Servis,",
+          "s": 7892,
+          "e": 8531
+        },
+        {
+          "w": "ortak",
+          "s": 8677,
+          "e": 9113
+        },
+        {
+          "w": "bir",
+          "s": 9127,
+          "e": 9286
+        },
+        {
+          "w": "kayıktır.",
+          "s": 9287,
+          "e": 9926
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p09.mp3",
+      "durationMs": 10188,
+      "matchRatio": 1.0,
+      "text": "Kulaklık takılı yürüyüş yasaktır. Emir kulaklığını çantaya koyar. Duymak, görmek kadar önemlidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kulaklık",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "takılı",
+          "s": 587,
+          "e": 1008
+        },
+        {
+          "w": "yürüyüş",
+          "s": 1009,
+          "e": 1532
+        },
+        {
+          "w": "yasaktır.",
+          "s": 1532,
+          "e": 2200
+        },
+        {
+          "w": "Emir",
+          "s": 3401,
+          "e": 3706
+        },
+        {
+          "w": "kulaklığını",
+          "s": 3720,
+          "e": 4403
+        },
+        {
+          "w": "çantaya",
+          "s": 4404,
+          "e": 4970
+        },
+        {
+          "w": "koyar.",
+          "s": 4985,
+          "e": 5464
+        },
+        {
+          "w": "Duymak,",
+          "s": 6729,
+          "e": 7237
+        },
+        {
+          "w": "görmek",
+          "s": 7340,
+          "e": 7848
+        },
+        {
+          "w": "kadar",
+          "s": 7848,
+          "e": 8225
+        },
+        {
+          "w": "önemlidir.",
+          "s": 8226,
+          "e": 8967
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p10.mp3",
+      "durationMs": 10083,
+      "matchRatio": 1.0,
+      "text": "El kaldırma işareti yapılır. Emir sağ elini yana açar. Sürücüye görünmek, korunmaktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "El",
+          "s": 108,
+          "e": 267
+        },
+        {
+          "w": "kaldırma",
+          "s": 326,
+          "e": 907
+        },
+        {
+          "w": "işareti",
+          "s": 907,
+          "e": 1604
+        },
+        {
+          "w": "yapılır.",
+          "s": 1605,
+          "e": 2128
+        },
+        {
+          "w": "Emir",
+          "s": 3357,
+          "e": 3705
+        },
+        {
+          "w": "sağ",
+          "s": 3706,
+          "e": 4040
+        },
+        {
+          "w": "elini",
+          "s": 4098,
+          "e": 4519
+        },
+        {
+          "w": "yana",
+          "s": 4520,
+          "e": 4825
+        },
+        {
+          "w": "açar.",
+          "s": 4825,
+          "e": 5275
+        },
+        {
+          "w": "Sürücüye",
+          "s": 6540,
+          "e": 7135
+        },
+        {
+          "w": "görünmek,",
+          "s": 7136,
+          "e": 7731
+        },
+        {
+          "w": "korunmaktır.",
+          "s": 7848,
+          "e": 8792
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p11.mp3",
+      "durationMs": 9979,
+      "matchRatio": 1.0,
+      "text": "Okul yolu tabelası incelenir. Emir tabeladaki çocukları gösterir. Tabela, sessiz öğretmendir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Okul",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "yolu",
+          "s": 456,
+          "e": 732
+        },
+        {
+          "w": "tabelası",
+          "s": 733,
+          "e": 1328
+        },
+        {
+          "w": "incelenir.",
+          "s": 1329,
+          "e": 2084
+        },
+        {
+          "w": "Emir",
+          "s": 3284,
+          "e": 3589
+        },
+        {
+          "w": "tabeladaki",
+          "s": 3590,
+          "e": 4287
+        },
+        {
+          "w": "çocukları",
+          "s": 4287,
+          "e": 4868
+        },
+        {
+          "w": "gösterir.",
+          "s": 4869,
+          "e": 5552
+        },
+        {
+          "w": "Tabela,",
+          "s": 6744,
+          "e": 7238
+        },
+        {
+          "w": "sessiz",
+          "s": 7340,
+          "e": 7892
+        },
+        {
+          "w": "öğretmendir.",
+          "s": 7892,
+          "e": 8735
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p12.mp3",
+      "durationMs": 10658,
+      "matchRatio": 1.0,
+      "text": "Bisiklet kaskı takılır. Emir kayışı bağlar. Kask, başın evi gibidir. Şaka yoktur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bisiklet",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "kaskı",
+          "s": 689,
+          "e": 1081
+        },
+        {
+          "w": "takılır.",
+          "s": 1081,
+          "e": 1633
+        },
+        {
+          "w": "Emir",
+          "s": 2848,
+          "e": 3167
+        },
+        {
+          "w": "kayışı",
+          "s": 3168,
+          "e": 3633
+        },
+        {
+          "w": "bağlar.",
+          "s": 3633,
+          "e": 4185
+        },
+        {
+          "w": "Kask,",
+          "s": 5450,
+          "e": 5871
+        },
+        {
+          "w": "başın",
+          "s": 6002,
+          "e": 6452
+        },
+        {
+          "w": "evi",
+          "s": 6468,
+          "e": 6700
+        },
+        {
+          "w": "gibidir.",
+          "s": 6700,
+          "e": 7266
+        },
+        {
+          "w": "Şaka",
+          "s": 8473,
+          "e": 8865
+        },
+        {
+          "w": "yoktur.",
+          "s": 8866,
+          "e": 9403
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p13.mp3",
+      "durationMs": 10919,
+      "matchRatio": 1.0,
+      "text": "Bisiklet park yerinde kilitlenir. Emir kilidi iki kez kontrol eder. Düzen, hırsızlığı değil kaybı önler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bisiklet",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "park",
+          "s": 704,
+          "e": 1009
+        },
+        {
+          "w": "yerinde",
+          "s": 1023,
+          "e": 1517
+        },
+        {
+          "w": "kilitlenir.",
+          "s": 1532,
+          "e": 2244
+        },
+        {
+          "w": "Emir",
+          "s": 3430,
+          "e": 3749
+        },
+        {
+          "w": "kilidi",
+          "s": 3750,
+          "e": 4229
+        },
+        {
+          "w": "iki",
+          "s": 4244,
+          "e": 4520
+        },
+        {
+          "w": "kez",
+          "s": 4520,
+          "e": 4825
+        },
+        {
+          "w": "kontrol",
+          "s": 4825,
+          "e": 5391
+        },
+        {
+          "w": "eder.",
+          "s": 5392,
+          "e": 5798
+        },
+        {
+          "w": "Düzen,",
+          "s": 7049,
+          "e": 7543
+        },
+        {
+          "w": "hırsızlığı",
+          "s": 7645,
+          "e": 8328
+        },
+        {
+          "w": "değil",
+          "s": 8328,
+          "e": 8662
+        },
+        {
+          "w": "kaybı",
+          "s": 8662,
+          "e": 9068
+        },
+        {
+          "w": "önler.",
+          "s": 9069,
+          "e": 9621
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p14.mp3",
+      "durationMs": 11494,
+      "matchRatio": 1.0,
+      "text": "Öğretmen sorar: \"Kırmızıda ne yaparız?\" Emir: \"Dururuz.\" Sınıf alkışlar. Cevap hayatı korur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "sorar:",
+          "s": 704,
+          "e": 1154
+        },
+        {
+          "w": "\"Kırmızıda",
+          "s": 1358,
+          "e": 1983
+        },
+        {
+          "w": "ne",
+          "s": 1983,
+          "e": 2186
+        },
+        {
+          "w": "yaparız?\"",
+          "s": 2186,
+          "e": 2752
+        },
+        {
+          "w": "Emir:",
+          "s": 3953,
+          "e": 4359
+        },
+        {
+          "w": "\"Dururuz.\"",
+          "s": 4520,
+          "e": 5217
+        },
+        {
+          "w": "Sınıf",
+          "s": 6366,
+          "e": 6816
+        },
+        {
+          "w": "alkışlar.",
+          "s": 6816,
+          "e": 7586
+        },
+        {
+          "w": "Cevap",
+          "s": 8837,
+          "e": 9287
+        },
+        {
+          "w": "hayatı",
+          "s": 9316,
+          "e": 9810
+        },
+        {
+          "w": "korur.",
+          "s": 9811,
+          "e": 10247
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p15.mp3",
+      "durationMs": 9848,
+      "matchRatio": 1.0,
+      "text": "Dramada biri sürücü, biri yaya olur. Emir yaya rolünde durur. Rol, kuralı bedene işler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dramada",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "biri",
+          "s": 602,
+          "e": 878
+        },
+        {
+          "w": "sürücü,",
+          "s": 878,
+          "e": 1444
+        },
+        {
+          "w": "biri",
+          "s": 1547,
+          "e": 1939
+        },
+        {
+          "w": "yaya",
+          "s": 1939,
+          "e": 2215
+        },
+        {
+          "w": "olur.",
+          "s": 2230,
+          "e": 2607
+        },
+        {
+          "w": "Emir",
+          "s": 3837,
+          "e": 4214
+        },
+        {
+          "w": "yaya",
+          "s": 4215,
+          "e": 4520
+        },
+        {
+          "w": "rolünde",
+          "s": 4520,
+          "e": 5014
+        },
+        {
+          "w": "durur.",
+          "s": 5014,
+          "e": 5406
+        },
+        {
+          "w": "Rol,",
+          "s": 6642,
+          "e": 7034
+        },
+        {
+          "w": "kuralı",
+          "s": 7093,
+          "e": 7630
+        },
+        {
+          "w": "bedene",
+          "s": 7630,
+          "e": 8022
+        },
+        {
+          "w": "işler.",
+          "s": 8023,
+          "e": 8575
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p16.mp3",
+      "durationMs": 11180,
+      "matchRatio": 1.0,
+      "text": "Kâğıda ışık çizilir: üst kırmızı, orta sarı, alt yeşil. Emir sırayı bozmaz. Renk düzeni kuraldır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kâğıda",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "ışık",
+          "s": 587,
+          "e": 921
+        },
+        {
+          "w": "çizilir:",
+          "s": 936,
+          "e": 1473
+        },
+        {
+          "w": "üst",
+          "s": 1750,
+          "e": 1997
+        },
+        {
+          "w": "kırmızı,",
+          "s": 2012,
+          "e": 2593
+        },
+        {
+          "w": "orta",
+          "s": 2840,
+          "e": 3159
+        },
+        {
+          "w": "sarı,",
+          "s": 3160,
+          "e": 3537
+        },
+        {
+          "w": "alt",
+          "s": 3785,
+          "e": 4017
+        },
+        {
+          "w": "yeşil.",
+          "s": 4032,
+          "e": 4511
+        },
+        {
+          "w": "Emir",
+          "s": 5712,
+          "e": 6060
+        },
+        {
+          "w": "sırayı",
+          "s": 6061,
+          "e": 6511
+        },
+        {
+          "w": "bozmaz.",
+          "s": 6511,
+          "e": 7194
+        },
+        {
+          "w": "Renk",
+          "s": 8386,
+          "e": 8705
+        },
+        {
+          "w": "düzeni",
+          "s": 8720,
+          "e": 9185
+        },
+        {
+          "w": "kuraldır.",
+          "s": 9200,
+          "e": 9912
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p17.mp3",
+      "durationMs": 10344,
+      "matchRatio": 1.0,
+      "text": "Emir arkadaşına anlatır: \"Önce bak, sonra geç.\" Söz, kuralı taşır. Arkadaş tekrarlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Emir",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "arkadaşına",
+          "s": 413,
+          "e": 1125
+        },
+        {
+          "w": "anlatır:",
+          "s": 1125,
+          "e": 1720
+        },
+        {
+          "w": "\"Önce",
+          "s": 2012,
+          "e": 2375
+        },
+        {
+          "w": "bak,",
+          "s": 2375,
+          "e": 2680
+        },
+        {
+          "w": "sonra",
+          "s": 2797,
+          "e": 3233
+        },
+        {
+          "w": "geç.\"",
+          "s": 3233,
+          "e": 3567
+        },
+        {
+          "w": "Söz,",
+          "s": 4898,
+          "e": 5377
+        },
+        {
+          "w": "kuralı",
+          "s": 5436,
+          "e": 5959
+        },
+        {
+          "w": "taşır.",
+          "s": 5959,
+          "e": 6438
+        },
+        {
+          "w": "Arkadaş",
+          "s": 7630,
+          "e": 8269
+        },
+        {
+          "w": "tekrarlar.",
+          "s": 8270,
+          "e": 9040
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p18.mp3",
+      "durationMs": 10893,
+      "matchRatio": 1.0,
+      "text": "Eve giderken anne ile gerçek ışıkta dururlar. Emir kırmızıyı gösterir. Uygulama, dersin ta kendisidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eve",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "giderken",
+          "s": 369,
+          "e": 1052
+        },
+        {
+          "w": "anne",
+          "s": 1096,
+          "e": 1459
+        },
+        {
+          "w": "ile",
+          "s": 1459,
+          "e": 1647
+        },
+        {
+          "w": "gerçek",
+          "s": 1648,
+          "e": 2127
+        },
+        {
+          "w": "ışıkta",
+          "s": 2143,
+          "e": 2593
+        },
+        {
+          "w": "dururlar.",
+          "s": 2593,
+          "e": 3188
+        },
+        {
+          "w": "Emir",
+          "s": 4462,
+          "e": 4796
+        },
+        {
+          "w": "kırmızıyı",
+          "s": 4811,
+          "e": 5436
+        },
+        {
+          "w": "gösterir.",
+          "s": 5436,
+          "e": 6162
+        },
+        {
+          "w": "Uygulama,",
+          "s": 7354,
+          "e": 7964
+        },
+        {
+          "w": "dersin",
+          "s": 8052,
+          "e": 8604
+        },
+        {
+          "w": "ta",
+          "s": 8604,
+          "e": 8792
+        },
+        {
+          "w": "kendisidir.",
+          "s": 8793,
+          "e": 9621
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p19.mp3",
+      "durationMs": 9352,
+      "matchRatio": 1.0,
+      "text": "Güvenli geçiş fotoğrafı çekilir. Emir yeleğiyle poz verir. Hatıra, kuralı hatırlatır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Güvenli",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "geçiş",
+          "s": 602,
+          "e": 1023
+        },
+        {
+          "w": "fotoğrafı",
+          "s": 1023,
+          "e": 1604
+        },
+        {
+          "w": "çekilir.",
+          "s": 1605,
+          "e": 2200
+        },
+        {
+          "w": "Emir",
+          "s": 3386,
+          "e": 3720
+        },
+        {
+          "w": "yeleğiyle",
+          "s": 3720,
+          "e": 4330
+        },
+        {
+          "w": "poz",
+          "s": 4360,
+          "e": 4665
+        },
+        {
+          "w": "verir.",
+          "s": 4665,
+          "e": 5071
+        },
+        {
+          "w": "Hatıra,",
+          "s": 6264,
+          "e": 6801
+        },
+        {
+          "w": "kuralı",
+          "s": 6875,
+          "e": 7383
+        },
+        {
+          "w": "hatırlatır.",
+          "s": 7383,
+          "e": 8138
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p20.mp3",
+      "durationMs": 10527,
+      "matchRatio": 1.0,
+      "text": "Eller yıkanır. Yelek asılır. Emir askıyı düzeltir. Bakım, ekipmanın parçasıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "yıkanır.",
+          "s": 587,
+          "e": 1139
+        },
+        {
+          "w": "Yelek",
+          "s": 2354,
+          "e": 2731
+        },
+        {
+          "w": "asılır.",
+          "s": 2747,
+          "e": 3299
+        },
+        {
+          "w": "Emir",
+          "s": 4505,
+          "e": 4839
+        },
+        {
+          "w": "askıyı",
+          "s": 4854,
+          "e": 5377
+        },
+        {
+          "w": "düzeltir.",
+          "s": 5377,
+          "e": 6103
+        },
+        {
+          "w": "Bakım,",
+          "s": 7296,
+          "e": 7732
+        },
+        {
+          "w": "ekipmanın",
+          "s": 7819,
+          "e": 8444
+        },
+        {
+          "w": "parçasıdır.",
+          "s": 8444,
+          "e": 9316
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p21.mp3",
+      "durationMs": 8673,
+      "matchRatio": 1.0,
+      "text": "Yatmadan önce üç rengi sayar: kırmızı, sarı, yeşil. Saymak, uykuya köprü olur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yatmadan",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "önce",
+          "s": 747,
+          "e": 1110
+        },
+        {
+          "w": "üç",
+          "s": 1125,
+          "e": 1328
+        },
+        {
+          "w": "rengi",
+          "s": 1387,
+          "e": 1750
+        },
+        {
+          "w": "sayar:",
+          "s": 1750,
+          "e": 2229
+        },
+        {
+          "w": "kırmızı,",
+          "s": 2462,
+          "e": 3072
+        },
+        {
+          "w": "sarı,",
+          "s": 3204,
+          "e": 3625
+        },
+        {
+          "w": "yeşil.",
+          "s": 3785,
+          "e": 4279
+        },
+        {
+          "w": "Saymak,",
+          "s": 5523,
+          "e": 6118
+        },
+        {
+          "w": "uykuya",
+          "s": 6264,
+          "e": 6700
+        },
+        {
+          "w": "köprü",
+          "s": 6700,
+          "e": 7106
+        },
+        {
+          "w": "olur.",
+          "s": 7107,
+          "e": 7441
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p22.mp3",
+      "durationMs": 9509,
+      "matchRatio": 1.0,
+      "text": "Rüyada ışık nazikçe yanıp söner. Emir her kırmızıda durur. Rüya bile kurala uyar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Rüyada",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "ışık",
+          "s": 747,
+          "e": 1095
+        },
+        {
+          "w": "nazikçe",
+          "s": 1111,
+          "e": 1663
+        },
+        {
+          "w": "yanıp",
+          "s": 1663,
+          "e": 1953
+        },
+        {
+          "w": "söner.",
+          "s": 1968,
+          "e": 2476
+        },
+        {
+          "w": "Emir",
+          "s": 3720,
+          "e": 4039
+        },
+        {
+          "w": "her",
+          "s": 4040,
+          "e": 4359
+        },
+        {
+          "w": "kırmızıda",
+          "s": 4360,
+          "e": 4985
+        },
+        {
+          "w": "durur.",
+          "s": 4985,
+          "e": 5391
+        },
+        {
+          "w": "Rüya",
+          "s": 6598,
+          "e": 7034
+        },
+        {
+          "w": "bile",
+          "s": 7107,
+          "e": 7383
+        },
+        {
+          "w": "kurala",
+          "s": 7412,
+          "e": 7818
+        },
+        {
+          "w": "uyar.",
+          "s": 7819,
+          "e": 8240
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p23.mp3",
+      "durationMs": 8359,
+      "matchRatio": 1.0,
+      "text": "Emir teşekkür eder: ışığa, zebra çizgisine, anne eline. \"Güvenlik sevgi,\" der.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Emir",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "teşekkür",
+          "s": 398,
+          "e": 979
+        },
+        {
+          "w": "eder:",
+          "s": 980,
+          "e": 1386
+        },
+        {
+          "w": "ışığa,",
+          "s": 1605,
+          "e": 2070
+        },
+        {
+          "w": "zebra",
+          "s": 2157,
+          "e": 2622
+        },
+        {
+          "w": "çizgisine,",
+          "s": 2637,
+          "e": 3378
+        },
+        {
+          "w": "anne",
+          "s": 3509,
+          "e": 3857
+        },
+        {
+          "w": "eline.",
+          "s": 3858,
+          "e": 4264
+        },
+        {
+          "w": "\"Güvenlik",
+          "s": 5479,
+          "e": 6016
+        },
+        {
+          "w": "sevgi,\"",
+          "s": 6017,
+          "e": 6569
+        },
+        {
+          "w": "der.",
+          "s": 6715,
+          "e": 7136
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p24.mp3",
+      "durationMs": 9535,
+      "matchRatio": 1.0,
+      "text": "Yarın için parlak çorap seçilir. Görünür olmak, korunmaktır. Çorap ayakkabıya hazırdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yarın",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "için",
+          "s": 486,
+          "e": 805
+        },
+        {
+          "w": "parlak",
+          "s": 805,
+          "e": 1270
+        },
+        {
+          "w": "çorap",
+          "s": 1300,
+          "e": 1648
+        },
+        {
+          "w": "seçilir.",
+          "s": 1663,
+          "e": 2288
+        },
+        {
+          "w": "Görünür",
+          "s": 3473,
+          "e": 3923
+        },
+        {
+          "w": "olmak,",
+          "s": 3938,
+          "e": 4374
+        },
+        {
+          "w": "korunmaktır.",
+          "s": 4462,
+          "e": 5392
+        },
+        {
+          "w": "Çorap",
+          "s": 6627,
+          "e": 6975
+        },
+        {
+          "w": "ayakkabıya",
+          "s": 7005,
+          "e": 7688
+        },
+        {
+          "w": "hazırdır.",
+          "s": 7688,
+          "e": 8342
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p25.mp3",
+      "durationMs": 8986,
+      "matchRatio": 1.0,
+      "text": "Gözler kapanır. Yol rüyada sakin akar. Emir gülümseyerek uykuya dalar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gözler",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "kapanır.",
+          "s": 689,
+          "e": 1255
+        },
+        {
+          "w": "Yol",
+          "s": 2470,
+          "e": 2760
+        },
+        {
+          "w": "rüyada",
+          "s": 2776,
+          "e": 3357
+        },
+        {
+          "w": "sakin",
+          "s": 3357,
+          "e": 3894
+        },
+        {
+          "w": "akar.",
+          "s": 3909,
+          "e": 4345
+        },
+        {
+          "w": "Emir",
+          "s": 5625,
+          "e": 5959
+        },
+        {
+          "w": "gülümseyerek",
+          "s": 5959,
+          "e": 6714
+        },
+        {
+          "w": "uykuya",
+          "s": 6744,
+          "e": 7223
+        },
+        {
+          "w": "dalar.",
+          "s": 7223,
+          "e": 7673
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p26.mp3",
+      "durationMs": 10684,
+      "matchRatio": 1.0,
+      "text": "Pencere aralanır. Uzaktan bir korna duyulur. Emir fısıldar: \"Dikkat.\" Kulak açık kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pencere",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "aralanır.",
+          "s": 645,
+          "e": 1313
+        },
+        {
+          "w": "Uzaktan",
+          "s": 2529,
+          "e": 3139
+        },
+        {
+          "w": "bir",
+          "s": 3139,
+          "e": 3313
+        },
+        {
+          "w": "korna",
+          "s": 3328,
+          "e": 3720
+        },
+        {
+          "w": "duyulur.",
+          "s": 3720,
+          "e": 4257
+        },
+        {
+          "w": "Emir",
+          "s": 5479,
+          "e": 5798
+        },
+        {
+          "w": "fısıldar:",
+          "s": 5799,
+          "e": 6467
+        },
+        {
+          "w": "\"Dikkat.\"",
+          "s": 6598,
+          "e": 7150
+        },
+        {
+          "w": "Kulak",
+          "s": 8386,
+          "e": 8691
+        },
+        {
+          "w": "açık",
+          "s": 8706,
+          "e": 9011
+        },
+        {
+          "w": "kalır.",
+          "s": 9011,
+          "e": 9447
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p27.mp3",
+      "durationMs": 6844,
+      "matchRatio": 1.0,
+      "text": "Çantaya yedek yelek mendili konur. Küçük hazırlık, büyük güvendir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çantaya",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "yedek",
+          "s": 631,
+          "e": 1023
+        },
+        {
+          "w": "yelek",
+          "s": 1023,
+          "e": 1371
+        },
+        {
+          "w": "mendili",
+          "s": 1387,
+          "e": 1837
+        },
+        {
+          "w": "konur.",
+          "s": 1837,
+          "e": 2258
+        },
+        {
+          "w": "Küçük",
+          "s": 3517,
+          "e": 3865
+        },
+        {
+          "w": "hazırlık,",
+          "s": 3866,
+          "e": 4447
+        },
+        {
+          "w": "büyük",
+          "s": 4534,
+          "e": 4911
+        },
+        {
+          "w": "güvendir.",
+          "s": 4927,
+          "e": 5610
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p28.mp3",
+      "durationMs": 11259,
+      "matchRatio": 1.0,
+      "text": "Yaya kuralları kartı çantaya konur: bak, bekle, geç. Emir kartı iki kez okur. Hatırlatıcı sessizdir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yaya",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "kuralları",
+          "s": 413,
+          "e": 965
+        },
+        {
+          "w": "kartı",
+          "s": 965,
+          "e": 1401
+        },
+        {
+          "w": "çantaya",
+          "s": 1401,
+          "e": 1909
+        },
+        {
+          "w": "konur:",
+          "s": 1925,
+          "e": 2331
+        },
+        {
+          "w": "bak,",
+          "s": 2564,
+          "e": 2927
+        },
+        {
+          "w": "bekle,",
+          "s": 3058,
+          "e": 3610
+        },
+        {
+          "w": "geç.",
+          "s": 3785,
+          "e": 4119
+        },
+        {
+          "w": "Emir",
+          "s": 5450,
+          "e": 5755
+        },
+        {
+          "w": "kartı",
+          "s": 5770,
+          "e": 6264
+        },
+        {
+          "w": "iki",
+          "s": 6279,
+          "e": 6569
+        },
+        {
+          "w": "kez",
+          "s": 6569,
+          "e": 6874
+        },
+        {
+          "w": "okur.",
+          "s": 6875,
+          "e": 7252
+        },
+        {
+          "w": "Hatırlatıcı",
+          "s": 8459,
+          "e": 9258
+        },
+        {
+          "w": "sessizdir.",
+          "s": 9258,
+          "e": 10086
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p29.mp3",
+      "durationMs": 7549,
+      "matchRatio": 1.0,
+      "text": "Dikkat kalpte yerini bulur; acele etmez. İyi geceler, güvenli Emir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dikkat",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "kalpte",
+          "s": 544,
+          "e": 1009
+        },
+        {
+          "w": "yerini",
+          "s": 1009,
+          "e": 1372
+        },
+        {
+          "w": "bulur;",
+          "s": 1372,
+          "e": 1778
+        },
+        {
+          "w": "acele",
+          "s": 2012,
+          "e": 2389
+        },
+        {
+          "w": "etmez.",
+          "s": 2390,
+          "e": 2971
+        },
+        {
+          "w": "İyi",
+          "s": 4258,
+          "e": 4548
+        },
+        {
+          "w": "geceler,",
+          "s": 4549,
+          "e": 5188
+        },
+        {
+          "w": "güvenli",
+          "s": 5290,
+          "e": 5885
+        },
+        {
+          "w": "Emir.",
+          "s": 5886,
+          "e": 6307
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_anasinifi_trafik_isiklari/tr/audio/p30.mp3",
+      "durationMs": 7941,
+      "matchRatio": 1.0,
+      "text": "Ay yolu gümüşler; ışıklar dinlenir ama kural kalır. İyi geceler, küçük yaya.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ay",
+          "s": 108,
+          "e": 326
+        },
+        {
+          "w": "yolu",
+          "s": 355,
+          "e": 602
+        },
+        {
+          "w": "gümüşler;",
+          "s": 602,
+          "e": 1270
+        },
+        {
+          "w": "ışıklar",
+          "s": 1459,
+          "e": 2040
+        },
+        {
+          "w": "dinlenir",
+          "s": 2041,
+          "e": 2564
+        },
+        {
+          "w": "ama",
+          "s": 2593,
+          "e": 2825
+        },
+        {
+          "w": "kural",
+          "s": 2826,
+          "e": 3203
+        },
+        {
+          "w": "kalır.",
+          "s": 3204,
+          "e": 3625
+        },
+        {
+          "w": "İyi",
+          "s": 4840,
+          "e": 5130
+        },
+        {
+          "w": "geceler,",
+          "s": 5130,
+          "e": 5769
+        },
+        {
+          "w": "küçük",
+          "s": 5886,
+          "e": 6292
+        },
+        {
+          "w": "yaya.",
+          "s": 6308,
+          "e": 6685
+        }
+      ]
+    }
+  ]
+}

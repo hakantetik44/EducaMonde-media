@@ -1,0 +1,2334 @@
+{
+  "bookId": "tr_minikler_dedemin_bahcesi",
+  "language": "tr",
+  "title": "Dedemin Bahçesi",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p01.mp3",
+      "durationMs": 16039,
+      "matchRatio": 1.0,
+      "text": "Dede bahçe kapısını açar. Domatesler, maydanozlar, küçük bir ağaç… Torun gözlerini kırpıştırır. \"Burası dedemin bahçesi,\" der. Yeşil bir dünya.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dede",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "bahçe",
+          "s": 442,
+          "e": 848
+        },
+        {
+          "w": "kapısını",
+          "s": 849,
+          "e": 1415
+        },
+        {
+          "w": "açar.",
+          "s": 1416,
+          "e": 1852
+        },
+        {
+          "w": "Domatesler,",
+          "s": 3110,
+          "e": 3953
+        },
+        {
+          "w": "maydanozlar,",
+          "s": 4040,
+          "e": 4984
+        },
+        {
+          "w": "küçük",
+          "s": 5072,
+          "e": 5449
+        },
+        {
+          "w": "bir",
+          "s": 5450,
+          "e": 5609
+        },
+        {
+          "w": "ağaç…",
+          "s": 5610,
+          "e": 5900
+        },
+        {
+          "w": "Torun",
+          "s": 7209,
+          "e": 7543
+        },
+        {
+          "w": "gözlerini",
+          "s": 7572,
+          "e": 8226
+        },
+        {
+          "w": "kırpıştırır.",
+          "s": 8241,
+          "e": 9113
+        },
+        {
+          "w": "\"Burası",
+          "s": 10305,
+          "e": 10755
+        },
+        {
+          "w": "dedemin",
+          "s": 10755,
+          "e": 11220
+        },
+        {
+          "w": "bahçesi,\"",
+          "s": 11220,
+          "e": 11917
+        },
+        {
+          "w": "der.",
+          "s": 12063,
+          "e": 12469
+        },
+        {
+          "w": "Yeşil",
+          "s": 13677,
+          "e": 14156
+        },
+        {
+          "w": "bir",
+          "s": 14156,
+          "e": 14301
+        },
+        {
+          "w": "dünya.",
+          "s": 14302,
+          "e": 14781
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p02.mp3",
+      "durationMs": 11285,
+      "matchRatio": 1.0,
+      "text": "Güneş şapkası takılır. Torun çizmelerini giyer. Hazırlık, toprağa saygıdır. Dede kovayı getirir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Güneş",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "şapkası",
+          "s": 515,
+          "e": 1052
+        },
+        {
+          "w": "takılır.",
+          "s": 1052,
+          "e": 1589
+        },
+        {
+          "w": "Torun",
+          "s": 2805,
+          "e": 3124
+        },
+        {
+          "w": "çizmelerini",
+          "s": 3125,
+          "e": 3909
+        },
+        {
+          "w": "giyer.",
+          "s": 3909,
+          "e": 4374
+        },
+        {
+          "w": "Hazırlık,",
+          "s": 5610,
+          "e": 6220
+        },
+        {
+          "w": "toprağa",
+          "s": 6337,
+          "e": 6831
+        },
+        {
+          "w": "saygıdır.",
+          "s": 6860,
+          "e": 7543
+        },
+        {
+          "w": "Dede",
+          "s": 8706,
+          "e": 9040
+        },
+        {
+          "w": "kovayı",
+          "s": 9055,
+          "e": 9476
+        },
+        {
+          "w": "getirir.",
+          "s": 9476,
+          "e": 10071
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p03.mp3",
+      "durationMs": 16405,
+      "matchRatio": 1.0,
+      "text": "Önce sulama. Dede kabı verir. \"Az su, kökü sever. Çok su, toprağı bozar.\" Torun dikkatle döker. Ölçülü olmak, özen demektir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Önce",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "sulama.",
+          "s": 500,
+          "e": 1052
+        },
+        {
+          "w": "Dede",
+          "s": 2311,
+          "e": 2645
+        },
+        {
+          "w": "kabı",
+          "s": 2659,
+          "e": 2978
+        },
+        {
+          "w": "verir.",
+          "s": 2979,
+          "e": 3444
+        },
+        {
+          "w": "\"Az",
+          "s": 4622,
+          "e": 4883
+        },
+        {
+          "w": "su,",
+          "s": 4898,
+          "e": 5203
+        },
+        {
+          "w": "kökü",
+          "s": 5261,
+          "e": 5609
+        },
+        {
+          "w": "sever.",
+          "s": 5610,
+          "e": 6118
+        },
+        {
+          "w": "Çok",
+          "s": 7340,
+          "e": 7587
+        },
+        {
+          "w": "su,",
+          "s": 7601,
+          "e": 7920
+        },
+        {
+          "w": "toprağı",
+          "s": 8008,
+          "e": 8574
+        },
+        {
+          "w": "bozar.\"",
+          "s": 8575,
+          "e": 9054
+        },
+        {
+          "w": "Torun",
+          "s": 10305,
+          "e": 10653
+        },
+        {
+          "w": "dikkatle",
+          "s": 10668,
+          "e": 11249
+        },
+        {
+          "w": "döker.",
+          "s": 11250,
+          "e": 11758
+        },
+        {
+          "w": "Ölçülü",
+          "s": 12979,
+          "e": 13429
+        },
+        {
+          "w": "olmak,",
+          "s": 13430,
+          "e": 13851
+        },
+        {
+          "w": "özen",
+          "s": 14040,
+          "e": 14417
+        },
+        {
+          "w": "demektir.",
+          "s": 14418,
+          "e": 15115
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p04.mp3",
+      "durationMs": 10162,
+      "matchRatio": 1.0,
+      "text": "Domates dibini nazikçe sular. Toprak kararır, kokusu yükselir. Su, görünmeyen bir yardımcıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Domates",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "dibini",
+          "s": 675,
+          "e": 1052
+        },
+        {
+          "w": "nazikçe",
+          "s": 1052,
+          "e": 1618
+        },
+        {
+          "w": "sular.",
+          "s": 1619,
+          "e": 2069
+        },
+        {
+          "w": "Toprak",
+          "s": 3372,
+          "e": 3822
+        },
+        {
+          "w": "kararır,",
+          "s": 3837,
+          "e": 4374
+        },
+        {
+          "w": "kokusu",
+          "s": 4462,
+          "e": 4956
+        },
+        {
+          "w": "yükselir.",
+          "s": 4956,
+          "e": 5595
+        },
+        {
+          "w": "Su,",
+          "s": 6758,
+          "e": 7077
+        },
+        {
+          "w": "görünmeyen",
+          "s": 7107,
+          "e": 7833
+        },
+        {
+          "w": "bir",
+          "s": 7834,
+          "e": 7993
+        },
+        {
+          "w": "yardımcıdır.",
+          "s": 7994,
+          "e": 8924
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p05.mp3",
+      "durationMs": 12748,
+      "matchRatio": 1.0,
+      "text": "Bir uğur böceği yaprağa konar. Dede: \"O dostumuz, zararlı böcekleri uzaklaştırır,\" der. Torun böceğe dokunmaz, sadece bakar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bir",
+          "s": 108,
+          "e": 340
+        },
+        {
+          "w": "uğur",
+          "s": 340,
+          "e": 616
+        },
+        {
+          "w": "böceği",
+          "s": 616,
+          "e": 1124
+        },
+        {
+          "w": "yaprağa",
+          "s": 1125,
+          "e": 1633
+        },
+        {
+          "w": "konar.",
+          "s": 1692,
+          "e": 2157
+        },
+        {
+          "w": "Dede:",
+          "s": 3430,
+          "e": 3822
+        },
+        {
+          "w": "\"O",
+          "s": 4069,
+          "e": 4170
+        },
+        {
+          "w": "dostumuz,",
+          "s": 4186,
+          "e": 4869
+        },
+        {
+          "w": "zararlı",
+          "s": 4927,
+          "e": 5392
+        },
+        {
+          "w": "böcekleri",
+          "s": 5392,
+          "e": 5973
+        },
+        {
+          "w": "uzaklaştırır,\"",
+          "s": 5973,
+          "e": 6903
+        },
+        {
+          "w": "der.",
+          "s": 7078,
+          "e": 7499
+        },
+        {
+          "w": "Torun",
+          "s": 8706,
+          "e": 9040
+        },
+        {
+          "w": "böceğe",
+          "s": 9055,
+          "e": 9432
+        },
+        {
+          "w": "dokunmaz,",
+          "s": 9447,
+          "e": 10188
+        },
+        {
+          "w": "sadece",
+          "s": 10319,
+          "e": 10914
+        },
+        {
+          "w": "bakar.",
+          "s": 10915,
+          "e": 11409
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p06.mp3",
+      "durationMs": 10083,
+      "matchRatio": 1.0,
+      "text": "Yaprakların altında minik bir salyangoz izi. Torun sadece bakar. İzlemek de öğrenmektir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yaprakların",
+          "s": 108,
+          "e": 892
+        },
+        {
+          "w": "altında",
+          "s": 907,
+          "e": 1473
+        },
+        {
+          "w": "minik",
+          "s": 1474,
+          "e": 1837
+        },
+        {
+          "w": "bir",
+          "s": 1852,
+          "e": 1997
+        },
+        {
+          "w": "salyangoz",
+          "s": 1997,
+          "e": 2781
+        },
+        {
+          "w": "izi.",
+          "s": 2782,
+          "e": 3130
+        },
+        {
+          "w": "Torun",
+          "s": 4345,
+          "e": 4708
+        },
+        {
+          "w": "sadece",
+          "s": 4723,
+          "e": 5333
+        },
+        {
+          "w": "bakar.",
+          "s": 5334,
+          "e": 5828
+        },
+        {
+          "w": "İzlemek",
+          "s": 7107,
+          "e": 7702
+        },
+        {
+          "w": "de",
+          "s": 7703,
+          "e": 7848
+        },
+        {
+          "w": "öğrenmektir.",
+          "s": 7848,
+          "e": 8792
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p07.mp3",
+      "durationMs": 12774,
+      "matchRatio": 1.0,
+      "text": "Kırmızı bir domates olgunlaşmıştır. Dede nazikçe koparır. Torun koklar: taze ve tatlı. Yemek, emekten gelir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kırmızı",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "bir",
+          "s": 616,
+          "e": 775
+        },
+        {
+          "w": "domates",
+          "s": 776,
+          "e": 1342
+        },
+        {
+          "w": "olgunlaşmıştır.",
+          "s": 1343,
+          "e": 2462
+        },
+        {
+          "w": "Dede",
+          "s": 3691,
+          "e": 4025
+        },
+        {
+          "w": "nazikçe",
+          "s": 4026,
+          "e": 4563
+        },
+        {
+          "w": "koparır.",
+          "s": 4563,
+          "e": 5129
+        },
+        {
+          "w": "Torun",
+          "s": 6337,
+          "e": 6656
+        },
+        {
+          "w": "koklar:",
+          "s": 6671,
+          "e": 7266
+        },
+        {
+          "w": "taze",
+          "s": 7485,
+          "e": 8022
+        },
+        {
+          "w": "ve",
+          "s": 8023,
+          "e": 8182
+        },
+        {
+          "w": "tatlı.",
+          "s": 8197,
+          "e": 8720
+        },
+        {
+          "w": "Yemek,",
+          "s": 9941,
+          "e": 10391
+        },
+        {
+          "w": "emekten",
+          "s": 10581,
+          "e": 11118
+        },
+        {
+          "w": "gelir.",
+          "s": 11119,
+          "e": 11540
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p08.mp3",
+      "durationMs": 11964,
+      "matchRatio": 1.0,
+      "text": "Maydanoz demeti kesilir. Yeşil koku yayılır. Torun demeti sepete koyar. Yardım, omuzları hafifletir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Maydanoz",
+          "s": 108,
+          "e": 776
+        },
+        {
+          "w": "demeti",
+          "s": 776,
+          "e": 1197
+        },
+        {
+          "w": "kesilir.",
+          "s": 1198,
+          "e": 1808
+        },
+        {
+          "w": "Yeşil",
+          "s": 3052,
+          "e": 3502
+        },
+        {
+          "w": "koku",
+          "s": 3502,
+          "e": 3850
+        },
+        {
+          "w": "yayılır.",
+          "s": 3851,
+          "e": 4417
+        },
+        {
+          "w": "Torun",
+          "s": 5625,
+          "e": 5959
+        },
+        {
+          "w": "demeti",
+          "s": 5973,
+          "e": 6409
+        },
+        {
+          "w": "sepete",
+          "s": 6409,
+          "e": 6903
+        },
+        {
+          "w": "koyar.",
+          "s": 6904,
+          "e": 7369
+        },
+        {
+          "w": "Yardım,",
+          "s": 8648,
+          "e": 9229
+        },
+        {
+          "w": "omuzları",
+          "s": 9418,
+          "e": 9941
+        },
+        {
+          "w": "hafifletir.",
+          "s": 9941,
+          "e": 10740
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p09.mp3",
+      "durationMs": 10658,
+      "matchRatio": 1.0,
+      "text": "Toprağın altından turuncu bir havuç çıkar. Torun şaşırır: \"Gizliymiş!\" Bazı nimetler sabırla bekler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Toprağın",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "altından",
+          "s": 660,
+          "e": 1314
+        },
+        {
+          "w": "turuncu",
+          "s": 1314,
+          "e": 1793
+        },
+        {
+          "w": "bir",
+          "s": 1794,
+          "e": 1939
+        },
+        {
+          "w": "havuç",
+          "s": 1939,
+          "e": 2273
+        },
+        {
+          "w": "çıkar.",
+          "s": 2317,
+          "e": 2753
+        },
+        {
+          "w": "Torun",
+          "s": 3982,
+          "e": 4316
+        },
+        {
+          "w": "şaşırır:",
+          "s": 4331,
+          "e": 4985
+        },
+        {
+          "w": "\"Gizliymiş!\"",
+          "s": 5174,
+          "e": 6017
+        },
+        {
+          "w": "Bazı",
+          "s": 7180,
+          "e": 7659
+        },
+        {
+          "w": "nimetler",
+          "s": 7659,
+          "e": 8371
+        },
+        {
+          "w": "sabırla",
+          "s": 8372,
+          "e": 8837
+        },
+        {
+          "w": "bekler.",
+          "s": 8837,
+          "e": 9360
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p10.mp3",
+      "durationMs": 11912,
+      "matchRatio": 1.0,
+      "text": "İş bitince aletler yerine konur. Hortum toplanır. Bahçe düzenli kalır. Düzen, yarını kolaylaştırır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İş",
+          "s": 108,
+          "e": 282
+        },
+        {
+          "w": "bitince",
+          "s": 355,
+          "e": 907
+        },
+        {
+          "w": "aletler",
+          "s": 907,
+          "e": 1604
+        },
+        {
+          "w": "yerine",
+          "s": 1605,
+          "e": 1982
+        },
+        {
+          "w": "konur.",
+          "s": 1997,
+          "e": 2418
+        },
+        {
+          "w": "Hortum",
+          "s": 3662,
+          "e": 4112
+        },
+        {
+          "w": "toplanır.",
+          "s": 4127,
+          "e": 4795
+        },
+        {
+          "w": "Bahçe",
+          "s": 6002,
+          "e": 6423
+        },
+        {
+          "w": "düzenli",
+          "s": 6438,
+          "e": 6975
+        },
+        {
+          "w": "kalır.",
+          "s": 6976,
+          "e": 7426
+        },
+        {
+          "w": "Düzen,",
+          "s": 8648,
+          "e": 9156
+        },
+        {
+          "w": "yarını",
+          "s": 9229,
+          "e": 9592
+        },
+        {
+          "w": "kolaylaştırır.",
+          "s": 9593,
+          "e": 10668
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p11.mp3",
+      "durationMs": 10240,
+      "matchRatio": 1.0,
+      "text": "Kürek ve tırmık askıya asılır. Torun küçük eldivenini rafa koyar. Sorumluluk, oyunun devamıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kürek",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "ve",
+          "s": 544,
+          "e": 718
+        },
+        {
+          "w": "tırmık",
+          "s": 733,
+          "e": 1139
+        },
+        {
+          "w": "askıya",
+          "s": 1154,
+          "e": 1677
+        },
+        {
+          "w": "asılır.",
+          "s": 1677,
+          "e": 2214
+        },
+        {
+          "w": "Torun",
+          "s": 3430,
+          "e": 3749
+        },
+        {
+          "w": "küçük",
+          "s": 3764,
+          "e": 4156
+        },
+        {
+          "w": "eldivenini",
+          "s": 4156,
+          "e": 4853
+        },
+        {
+          "w": "rafa",
+          "s": 4854,
+          "e": 5173
+        },
+        {
+          "w": "koyar.",
+          "s": 5174,
+          "e": 5639
+        },
+        {
+          "w": "Sorumluluk,",
+          "s": 6889,
+          "e": 7572
+        },
+        {
+          "w": "oyunun",
+          "s": 7718,
+          "e": 8110
+        },
+        {
+          "w": "devamıdır.",
+          "s": 8110,
+          "e": 8967
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p12.mp3",
+      "durationMs": 10527,
+      "matchRatio": 1.0,
+      "text": "Sepete maydanoz, domates ve havuç konur. Torun sepeti iki elle taşır. Ağırlık, emeğin ölçüsüdür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sepete",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "maydanoz,",
+          "s": 631,
+          "e": 1357
+        },
+        {
+          "w": "domates",
+          "s": 1459,
+          "e": 2069
+        },
+        {
+          "w": "ve",
+          "s": 2070,
+          "e": 2229
+        },
+        {
+          "w": "havuç",
+          "s": 2230,
+          "e": 2549
+        },
+        {
+          "w": "konur.",
+          "s": 2608,
+          "e": 3000
+        },
+        {
+          "w": "Torun",
+          "s": 4229,
+          "e": 4563
+        },
+        {
+          "w": "sepeti",
+          "s": 4563,
+          "e": 5115
+        },
+        {
+          "w": "iki",
+          "s": 5130,
+          "e": 5435
+        },
+        {
+          "w": "elle",
+          "s": 5436,
+          "e": 5784
+        },
+        {
+          "w": "taşır.",
+          "s": 5784,
+          "e": 6263
+        },
+        {
+          "w": "Ağırlık,",
+          "s": 7456,
+          "e": 8008
+        },
+        {
+          "w": "emeğin",
+          "s": 8183,
+          "e": 8560
+        },
+        {
+          "w": "ölçüsüdür.",
+          "s": 8575,
+          "e": 9316
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p13.mp3",
+      "durationMs": 9038,
+      "matchRatio": 1.0,
+      "text": "Mutfak kapısı açılır. Eller yıkanır. Bahçeden sofraya giden yol temiz başlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mutfak",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "kapısı",
+          "s": 573,
+          "e": 1009
+        },
+        {
+          "w": "açılır.",
+          "s": 1009,
+          "e": 1546
+        },
+        {
+          "w": "Eller",
+          "s": 2747,
+          "e": 3226
+        },
+        {
+          "w": "yıkanır.",
+          "s": 3226,
+          "e": 3778
+        },
+        {
+          "w": "Bahçeden",
+          "s": 4985,
+          "e": 5653
+        },
+        {
+          "w": "sofraya",
+          "s": 5654,
+          "e": 6162
+        },
+        {
+          "w": "giden",
+          "s": 6162,
+          "e": 6554
+        },
+        {
+          "w": "yol",
+          "s": 6555,
+          "e": 6787
+        },
+        {
+          "w": "temiz",
+          "s": 6787,
+          "e": 7164
+        },
+        {
+          "w": "başlar.",
+          "s": 7165,
+          "e": 7717
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p14.mp3",
+      "durationMs": 9482,
+      "matchRatio": 1.0,
+      "text": "Dede salata yapar. Torun yıkamaya yardım eder. Domates dilimleri kırmızı kırmızı parlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dede",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "salata",
+          "s": 471,
+          "e": 936
+        },
+        {
+          "w": "yapar.",
+          "s": 936,
+          "e": 1415
+        },
+        {
+          "w": "Torun",
+          "s": 2659,
+          "e": 2993
+        },
+        {
+          "w": "yıkamaya",
+          "s": 3008,
+          "e": 3531
+        },
+        {
+          "w": "yardım",
+          "s": 3531,
+          "e": 3981
+        },
+        {
+          "w": "eder.",
+          "s": 3982,
+          "e": 4374
+        },
+        {
+          "w": "Domates",
+          "s": 5581,
+          "e": 6118
+        },
+        {
+          "w": "dilimleri",
+          "s": 6119,
+          "e": 6671
+        },
+        {
+          "w": "kırmızı",
+          "s": 6700,
+          "e": 7179
+        },
+        {
+          "w": "kırmızı",
+          "s": 7180,
+          "e": 7630
+        },
+        {
+          "w": "parlar.",
+          "s": 7630,
+          "e": 8182
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p15.mp3",
+      "durationMs": 9273,
+      "matchRatio": 1.0,
+      "text": "Bir tutam tuz, bir damla zeytinyağı. Torun kaşığı karıştırır. Ölçü, tadı korur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bir",
+          "s": 108,
+          "e": 340
+        },
+        {
+          "w": "tutam",
+          "s": 340,
+          "e": 746
+        },
+        {
+          "w": "tuz,",
+          "s": 776,
+          "e": 1124
+        },
+        {
+          "w": "bir",
+          "s": 1241,
+          "e": 1488
+        },
+        {
+          "w": "damla",
+          "s": 1488,
+          "e": 1894
+        },
+        {
+          "w": "zeytinyağı.",
+          "s": 1895,
+          "e": 2738
+        },
+        {
+          "w": "Torun",
+          "s": 3968,
+          "e": 4316
+        },
+        {
+          "w": "kaşığı",
+          "s": 4331,
+          "e": 4752
+        },
+        {
+          "w": "karıştırır.",
+          "s": 4767,
+          "e": 5566
+        },
+        {
+          "w": "Ölçü,",
+          "s": 6758,
+          "e": 7223
+        },
+        {
+          "w": "tadı",
+          "s": 7267,
+          "e": 7557
+        },
+        {
+          "w": "korur.",
+          "s": 7558,
+          "e": 8023
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p16.mp3",
+      "durationMs": 9064,
+      "matchRatio": 1.0,
+      "text": "Sofra kurulur. \"Afiyet olsun,\" derler. Teşekkür, bahçeye ve dedeye uzanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sofra",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "kurulur.",
+          "s": 573,
+          "e": 1139
+        },
+        {
+          "w": "\"Afiyet",
+          "s": 2340,
+          "e": 2776
+        },
+        {
+          "w": "olsun,\"",
+          "s": 2790,
+          "e": 3327
+        },
+        {
+          "w": "derler.",
+          "s": 3444,
+          "e": 4054
+        },
+        {
+          "w": "Teşekkür,",
+          "s": 5276,
+          "e": 5973
+        },
+        {
+          "w": "bahçeye",
+          "s": 6075,
+          "e": 6714
+        },
+        {
+          "w": "ve",
+          "s": 6715,
+          "e": 6860
+        },
+        {
+          "w": "dedeye",
+          "s": 6860,
+          "e": 7266
+        },
+        {
+          "w": "uzanır.",
+          "s": 7267,
+          "e": 7833
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p17.mp3",
+      "durationMs": 9874,
+      "matchRatio": 1.0,
+      "text": "İlk lokma çıtır ve taze. Torun: \"Bu benim suladığım,\" der. Gurur, dilde değil kalptedir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İlk",
+          "s": 108,
+          "e": 340
+        },
+        {
+          "w": "lokma",
+          "s": 398,
+          "e": 834
+        },
+        {
+          "w": "çıtır",
+          "s": 834,
+          "e": 1240
+        },
+        {
+          "w": "ve",
+          "s": 1241,
+          "e": 1400
+        },
+        {
+          "w": "taze.",
+          "s": 1416,
+          "e": 1953
+        },
+        {
+          "w": "Torun:",
+          "s": 3154,
+          "e": 3575
+        },
+        {
+          "w": "\"Bu",
+          "s": 3793,
+          "e": 3967
+        },
+        {
+          "w": "benim",
+          "s": 3982,
+          "e": 4316
+        },
+        {
+          "w": "suladığım,\"",
+          "s": 4316,
+          "e": 4955
+        },
+        {
+          "w": "der.",
+          "s": 5072,
+          "e": 5493
+        },
+        {
+          "w": "Gurur,",
+          "s": 6671,
+          "e": 7092
+        },
+        {
+          "w": "dilde",
+          "s": 7194,
+          "e": 7600
+        },
+        {
+          "w": "değil",
+          "s": 7601,
+          "e": 7906
+        },
+        {
+          "w": "kalptedir.",
+          "s": 7906,
+          "e": 8647
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p18.mp3",
+      "durationMs": 10501,
+      "matchRatio": 1.0,
+      "text": "Dede ve torun bahçede kısa bir fotoğraf çektirir. Gülümsemek, hatırayı yapıştırır. Gülümsemek bulaşıcıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dede",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "ve",
+          "s": 486,
+          "e": 645
+        },
+        {
+          "w": "torun",
+          "s": 660,
+          "e": 979
+        },
+        {
+          "w": "bahçede",
+          "s": 980,
+          "e": 1532
+        },
+        {
+          "w": "kısa",
+          "s": 1561,
+          "e": 1866
+        },
+        {
+          "w": "bir",
+          "s": 1866,
+          "e": 2011
+        },
+        {
+          "w": "fotoğraf",
+          "s": 2012,
+          "e": 2535
+        },
+        {
+          "w": "çektirir.",
+          "s": 2550,
+          "e": 3204
+        },
+        {
+          "w": "Gülümsemek,",
+          "s": 4389,
+          "e": 5115
+        },
+        {
+          "w": "hatırayı",
+          "s": 5276,
+          "e": 5857
+        },
+        {
+          "w": "yapıştırır.",
+          "s": 5857,
+          "e": 6583
+        },
+        {
+          "w": "Gülümsemek",
+          "s": 7747,
+          "e": 8415
+        },
+        {
+          "w": "bulaşıcıdır.",
+          "s": 8415,
+          "e": 9272
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p19.mp3",
+      "durationMs": 11363,
+      "matchRatio": 1.0,
+      "text": "Torun defterine domates çizer: yuvarlak, kırmızı, yeşil sap. Çizmek, günü saklar. Sözler yumuşak tutulur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Torun",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "defterine",
+          "s": 427,
+          "e": 1008
+        },
+        {
+          "w": "domates",
+          "s": 1009,
+          "e": 1546
+        },
+        {
+          "w": "çizer:",
+          "s": 1547,
+          "e": 2012
+        },
+        {
+          "w": "yuvarlak,",
+          "s": 2259,
+          "e": 2840
+        },
+        {
+          "w": "kırmızı,",
+          "s": 2971,
+          "e": 3566
+        },
+        {
+          "w": "yeşil",
+          "s": 3741,
+          "e": 4118
+        },
+        {
+          "w": "sap.",
+          "s": 4119,
+          "e": 4453
+        },
+        {
+          "w": "Çizmek,",
+          "s": 5712,
+          "e": 6235
+        },
+        {
+          "w": "günü",
+          "s": 6322,
+          "e": 6656
+        },
+        {
+          "w": "saklar.",
+          "s": 6656,
+          "e": 7237
+        },
+        {
+          "w": "Sözler",
+          "s": 8473,
+          "e": 9098
+        },
+        {
+          "w": "yumuşak",
+          "s": 9098,
+          "e": 9592
+        },
+        {
+          "w": "tutulur.",
+          "s": 9607,
+          "e": 10130
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p20.mp3",
+      "durationMs": 9796,
+      "matchRatio": 1.0,
+      "text": "Akşamüstü uğur böceği yine gelir. Torun fısıldar: \"Yarın da gel.\" Dostluk, sözle büyür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Akşamüstü",
+          "s": 108,
+          "e": 892
+        },
+        {
+          "w": "uğur",
+          "s": 922,
+          "e": 1212
+        },
+        {
+          "w": "böceği",
+          "s": 1212,
+          "e": 1691
+        },
+        {
+          "w": "yine",
+          "s": 1692,
+          "e": 1997
+        },
+        {
+          "w": "gelir.",
+          "s": 1997,
+          "e": 2447
+        },
+        {
+          "w": "Torun",
+          "s": 3677,
+          "e": 4011
+        },
+        {
+          "w": "fısıldar:",
+          "s": 4026,
+          "e": 4738
+        },
+        {
+          "w": "\"Yarın",
+          "s": 4970,
+          "e": 5333
+        },
+        {
+          "w": "da",
+          "s": 5334,
+          "e": 5479
+        },
+        {
+          "w": "gel.\"",
+          "s": 5479,
+          "e": 5871
+        },
+        {
+          "w": "Dostluk,",
+          "s": 7049,
+          "e": 7615
+        },
+        {
+          "w": "sözle",
+          "s": 7718,
+          "e": 8197
+        },
+        {
+          "w": "büyür.",
+          "s": 8197,
+          "e": 8574
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p21.mp3",
+      "durationMs": 9613,
+      "matchRatio": 1.0,
+      "text": "Güneş batarken sulama kabı asılır. Bahçe uykuya hazırlanır. Sabır, gece de çalışır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Güneş",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "batarken",
+          "s": 529,
+          "e": 1212
+        },
+        {
+          "w": "sulama",
+          "s": 1212,
+          "e": 1618
+        },
+        {
+          "w": "kabı",
+          "s": 1634,
+          "e": 1910
+        },
+        {
+          "w": "asılır.",
+          "s": 1910,
+          "e": 2462
+        },
+        {
+          "w": "Bahçe",
+          "s": 3706,
+          "e": 4171
+        },
+        {
+          "w": "uykuya",
+          "s": 4186,
+          "e": 4680
+        },
+        {
+          "w": "hazırlanır.",
+          "s": 4680,
+          "e": 5435
+        },
+        {
+          "w": "Sabır,",
+          "s": 6671,
+          "e": 7179
+        },
+        {
+          "w": "gece",
+          "s": 7252,
+          "e": 7615
+        },
+        {
+          "w": "de",
+          "s": 7616,
+          "e": 7775
+        },
+        {
+          "w": "çalışır.",
+          "s": 7776,
+          "e": 8371
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p22.mp3",
+      "durationMs": 12434,
+      "matchRatio": 1.0,
+      "text": "Eve dönünce torun anneye anlatır: suladı, koptu, yıkadı, yedi. Hikâye sofrada tamamlanır. Bu duygu adı konunca küçülür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eve",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "dönünce",
+          "s": 369,
+          "e": 863
+        },
+        {
+          "w": "torun",
+          "s": 863,
+          "e": 1197
+        },
+        {
+          "w": "anneye",
+          "s": 1198,
+          "e": 1619
+        },
+        {
+          "w": "anlatır:",
+          "s": 1619,
+          "e": 2200
+        },
+        {
+          "w": "suladı,",
+          "s": 2433,
+          "e": 2985
+        },
+        {
+          "w": "koptu,",
+          "s": 3145,
+          "e": 3682
+        },
+        {
+          "w": "yıkadı,",
+          "s": 3800,
+          "e": 4265
+        },
+        {
+          "w": "yedi.",
+          "s": 4468,
+          "e": 4860
+        },
+        {
+          "w": "Hikâye",
+          "s": 6075,
+          "e": 6612
+        },
+        {
+          "w": "sofrada",
+          "s": 6613,
+          "e": 7179
+        },
+        {
+          "w": "tamamlanır.",
+          "s": 7194,
+          "e": 7978
+        },
+        {
+          "w": "Bu",
+          "s": 9215,
+          "e": 9418
+        },
+        {
+          "w": "duygu",
+          "s": 9418,
+          "e": 9824
+        },
+        {
+          "w": "adı",
+          "s": 9825,
+          "e": 10101
+        },
+        {
+          "w": "konunca",
+          "s": 10101,
+          "e": 10595
+        },
+        {
+          "w": "küçülür.",
+          "s": 10595,
+          "e": 11205
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p23.mp3",
+      "durationMs": 10710,
+      "matchRatio": 1.0,
+      "text": "Yatmadan önce dede kapıdan bakar: \"Bahçe sabır ister.\" Torun başını sallar. Söz, yastığa iner.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yatmadan",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "önce",
+          "s": 747,
+          "e": 1052
+        },
+        {
+          "w": "dede",
+          "s": 1052,
+          "e": 1357
+        },
+        {
+          "w": "kapıdan",
+          "s": 1358,
+          "e": 1852
+        },
+        {
+          "w": "bakar:",
+          "s": 1852,
+          "e": 2317
+        },
+        {
+          "w": "\"Bahçe",
+          "s": 2550,
+          "e": 2986
+        },
+        {
+          "w": "sabır",
+          "s": 2986,
+          "e": 3320
+        },
+        {
+          "w": "ister.\"",
+          "s": 3320,
+          "e": 3843
+        },
+        {
+          "w": "Torun",
+          "s": 5145,
+          "e": 5479
+        },
+        {
+          "w": "başını",
+          "s": 5494,
+          "e": 5930
+        },
+        {
+          "w": "sallar.",
+          "s": 5930,
+          "e": 6540
+        },
+        {
+          "w": "Söz,",
+          "s": 7790,
+          "e": 8298
+        },
+        {
+          "w": "yastığa",
+          "s": 8401,
+          "e": 8996
+        },
+        {
+          "w": "iner.",
+          "s": 8997,
+          "e": 9418
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p24.mp3",
+      "durationMs": 10658,
+      "matchRatio": 1.0,
+      "text": "Sabah yeniden sulama düşüncesi gelir. Torun sabırsız değildir; yarını bekler. Beklemek de bir iştir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sabah",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "yeniden",
+          "s": 602,
+          "e": 1168
+        },
+        {
+          "w": "sulama",
+          "s": 1169,
+          "e": 1561
+        },
+        {
+          "w": "düşüncesi",
+          "s": 1561,
+          "e": 2258
+        },
+        {
+          "w": "gelir.",
+          "s": 2259,
+          "e": 2709
+        },
+        {
+          "w": "Torun",
+          "s": 3953,
+          "e": 4301
+        },
+        {
+          "w": "sabırsız",
+          "s": 4302,
+          "e": 4912
+        },
+        {
+          "w": "değildir;",
+          "s": 4912,
+          "e": 5522
+        },
+        {
+          "w": "yarını",
+          "s": 5799,
+          "e": 6162
+        },
+        {
+          "w": "bekler.",
+          "s": 6162,
+          "e": 6699
+        },
+        {
+          "w": "Beklemek",
+          "s": 7950,
+          "e": 8560
+        },
+        {
+          "w": "de",
+          "s": 8561,
+          "e": 8720
+        },
+        {
+          "w": "bir",
+          "s": 8720,
+          "e": 8865
+        },
+        {
+          "w": "iştir.",
+          "s": 8866,
+          "e": 9403
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p25.mp3",
+      "durationMs": 9822,
+      "matchRatio": 1.0,
+      "text": "Küçük bir filiz saksıda görünür. Dede: \"O da büyüyecek,\" der. Büyümek, görünmeden başlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Küçük",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "bir",
+          "s": 486,
+          "e": 674
+        },
+        {
+          "w": "filiz",
+          "s": 675,
+          "e": 1009
+        },
+        {
+          "w": "saksıda",
+          "s": 1009,
+          "e": 1546
+        },
+        {
+          "w": "görünür.",
+          "s": 1547,
+          "e": 2113
+        },
+        {
+          "w": "Dede:",
+          "s": 3313,
+          "e": 3690
+        },
+        {
+          "w": "\"O",
+          "s": 3997,
+          "e": 4069
+        },
+        {
+          "w": "da",
+          "s": 4098,
+          "e": 4243
+        },
+        {
+          "w": "büyüyecek,\"",
+          "s": 4244,
+          "e": 4883
+        },
+        {
+          "w": "der.",
+          "s": 4985,
+          "e": 5435
+        },
+        {
+          "w": "Büyümek,",
+          "s": 6627,
+          "e": 7121
+        },
+        {
+          "w": "görünmeden",
+          "s": 7209,
+          "e": 7950
+        },
+        {
+          "w": "başlar.",
+          "s": 7950,
+          "e": 8531
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p26.mp3",
+      "durationMs": 11494,
+      "matchRatio": 1.0,
+      "text": "Torun kelimeleri tekrarlar: sulamak, sabır, hasat. Kelimeler, bahçeyi dilde yaşatır. İzin, dostluğu korur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Torun",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "kelimeleri",
+          "s": 427,
+          "e": 1052
+        },
+        {
+          "w": "tekrarlar:",
+          "s": 1052,
+          "e": 1807
+        },
+        {
+          "w": "sulamak,",
+          "s": 1997,
+          "e": 2578
+        },
+        {
+          "w": "sabır,",
+          "s": 2666,
+          "e": 3174
+        },
+        {
+          "w": "hasat.",
+          "s": 3334,
+          "e": 3828
+        },
+        {
+          "w": "Kelimeler,",
+          "s": 5116,
+          "e": 5799
+        },
+        {
+          "w": "bahçeyi",
+          "s": 5886,
+          "e": 6438
+        },
+        {
+          "w": "dilde",
+          "s": 6438,
+          "e": 6786
+        },
+        {
+          "w": "yaşatır.",
+          "s": 6787,
+          "e": 7382
+        },
+        {
+          "w": "İzin,",
+          "s": 8590,
+          "e": 9098
+        },
+        {
+          "w": "dostluğu",
+          "s": 9200,
+          "e": 9766
+        },
+        {
+          "w": "korur.",
+          "s": 9781,
+          "e": 10231
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p27.mp3",
+      "durationMs": 9352,
+      "matchRatio": 1.0,
+      "text": "Komşuya bir domates ikram edilir. Vermek, bahçeyi çoğaltır. Komşu teşekkür eder.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Komşuya",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "bir",
+          "s": 733,
+          "e": 907
+        },
+        {
+          "w": "domates",
+          "s": 907,
+          "e": 1488
+        },
+        {
+          "w": "ikram",
+          "s": 1503,
+          "e": 1924
+        },
+        {
+          "w": "edilir.",
+          "s": 1925,
+          "e": 2419
+        },
+        {
+          "w": "Vermek,",
+          "s": 3604,
+          "e": 4127
+        },
+        {
+          "w": "bahçeyi",
+          "s": 4244,
+          "e": 4796
+        },
+        {
+          "w": "çoğaltır.",
+          "s": 4796,
+          "e": 5479
+        },
+        {
+          "w": "Komşu",
+          "s": 6656,
+          "e": 7092
+        },
+        {
+          "w": "teşekkür",
+          "s": 7093,
+          "e": 7703
+        },
+        {
+          "w": "eder.",
+          "s": 7703,
+          "e": 8124
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p28.mp3",
+      "durationMs": 10109,
+      "matchRatio": 1.0,
+      "text": "Son turda yapraklar toplanır. Çöp değil, kompost kutusuna gider. Dönüşüm, doğanın oyunudur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Son",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "turda",
+          "s": 456,
+          "e": 819
+        },
+        {
+          "w": "yapraklar",
+          "s": 820,
+          "e": 1561
+        },
+        {
+          "w": "toplanır.",
+          "s": 1561,
+          "e": 2215
+        },
+        {
+          "w": "Çöp",
+          "s": 3444,
+          "e": 3676
+        },
+        {
+          "w": "değil,",
+          "s": 3720,
+          "e": 4141
+        },
+        {
+          "w": "kompost",
+          "s": 4244,
+          "e": 4869
+        },
+        {
+          "w": "kutusuna",
+          "s": 4869,
+          "e": 5377
+        },
+        {
+          "w": "gider.",
+          "s": 5377,
+          "e": 5871
+        },
+        {
+          "w": "Dönüşüm,",
+          "s": 7078,
+          "e": 7673
+        },
+        {
+          "w": "doğanın",
+          "s": 7761,
+          "e": 8269
+        },
+        {
+          "w": "oyunudur.",
+          "s": 8299,
+          "e": 8880
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p29.mp3",
+      "durationMs": 10945,
+      "matchRatio": 1.0,
+      "text": "Torun yıldızlara bakar ve fısıldar: \"Domatesi suladım.\" Emek, geceye de sığar. Küçük iş, büyük düzendir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Torun",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "yıldızlara",
+          "s": 442,
+          "e": 1096
+        },
+        {
+          "w": "bakar",
+          "s": 1096,
+          "e": 1546
+        },
+        {
+          "w": "ve",
+          "s": 1547,
+          "e": 1692
+        },
+        {
+          "w": "fısıldar:",
+          "s": 1692,
+          "e": 2360
+        },
+        {
+          "w": "\"Domatesi",
+          "s": 2535,
+          "e": 3174
+        },
+        {
+          "w": "suladım.\"",
+          "s": 3175,
+          "e": 3669
+        },
+        {
+          "w": "Emek,",
+          "s": 4941,
+          "e": 5318
+        },
+        {
+          "w": "geceye",
+          "s": 5436,
+          "e": 5930
+        },
+        {
+          "w": "de",
+          "s": 5930,
+          "e": 6104
+        },
+        {
+          "w": "sığar.",
+          "s": 6104,
+          "e": 6598
+        },
+        {
+          "w": "Küçük",
+          "s": 7848,
+          "e": 8240
+        },
+        {
+          "w": "iş,",
+          "s": 8270,
+          "e": 8575
+        },
+        {
+          "w": "büyük",
+          "s": 8633,
+          "e": 9010
+        },
+        {
+          "w": "düzendir.",
+          "s": 9026,
+          "e": 9723
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_minikler_dedemin_bahcesi/tr/audio/p30.mp3",
+      "durationMs": 10684,
+      "matchRatio": 1.0,
+      "text": "Uyku gelir. Dede’nin sözü kalır: bahçe sabır ister. Sabır büyütür. İyi geceler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Uyku",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "gelir.",
+          "s": 427,
+          "e": 906
+        },
+        {
+          "w": "Dede’nin",
+          "s": 2093,
+          "e": 2616
+        },
+        {
+          "w": "sözü",
+          "s": 2616,
+          "e": 2935
+        },
+        {
+          "w": "kalır:",
+          "s": 2950,
+          "e": 3386
+        },
+        {
+          "w": "bahçe",
+          "s": 3648,
+          "e": 4084
+        },
+        {
+          "w": "sabır",
+          "s": 4084,
+          "e": 4432
+        },
+        {
+          "w": "ister.",
+          "s": 4433,
+          "e": 4956
+        },
+        {
+          "w": "Sabır",
+          "s": 6206,
+          "e": 6671
+        },
+        {
+          "w": "büyütür.",
+          "s": 6671,
+          "e": 7223
+        },
+        {
+          "w": "İyi",
+          "s": 8401,
+          "e": 8735
+        },
+        {
+          "w": "geceler.",
+          "s": 8735,
+          "e": 9418
+        }
+      ]
+    }
+  ]
+}

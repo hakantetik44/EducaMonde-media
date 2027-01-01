@@ -1,0 +1,2139 @@
+{
+  "bookId": "tr_minikler_minik_kaplumbaga",
+  "language": "tr",
+  "title": "Minik Kaplumbağa",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p01.mp3",
+      "durationMs": 10580,
+      "matchRatio": 1.0,
+      "text": "Göl kenarında minik bir kaplumbağa yürür. Adımları yavaştır ama kararlıdır. Çocuk onu fark eder ve durur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Göl",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "kenarında",
+          "s": 413,
+          "e": 1067
+        },
+        {
+          "w": "minik",
+          "s": 1067,
+          "e": 1415
+        },
+        {
+          "w": "bir",
+          "s": 1430,
+          "e": 1546
+        },
+        {
+          "w": "kaplumbağa",
+          "s": 1547,
+          "e": 2244
+        },
+        {
+          "w": "yürür.",
+          "s": 2259,
+          "e": 2651
+        },
+        {
+          "w": "Adımları",
+          "s": 3866,
+          "e": 4432
+        },
+        {
+          "w": "yavaştır",
+          "s": 4433,
+          "e": 5116
+        },
+        {
+          "w": "ama",
+          "s": 5174,
+          "e": 5392
+        },
+        {
+          "w": "kararlıdır.",
+          "s": 5392,
+          "e": 6191
+        },
+        {
+          "w": "Çocuk",
+          "s": 7383,
+          "e": 7731
+        },
+        {
+          "w": "onu",
+          "s": 7747,
+          "e": 8008
+        },
+        {
+          "w": "fark",
+          "s": 8008,
+          "e": 8356
+        },
+        {
+          "w": "eder",
+          "s": 8357,
+          "e": 8778
+        },
+        {
+          "w": "ve",
+          "s": 8779,
+          "e": 8924
+        },
+        {
+          "w": "durur.",
+          "s": 8924,
+          "e": 9316
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p02.mp3",
+      "durationMs": 12225,
+      "matchRatio": 1.0,
+      "text": "Çocuk eğilir, bakar. Kaplumbağa başını çıkarır. Korkutmamak için sesini kısar. Merak, nazik olmalıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çocuk",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "eğilir,",
+          "s": 456,
+          "e": 979
+        },
+        {
+          "w": "bakar.",
+          "s": 1125,
+          "e": 1662
+        },
+        {
+          "w": "Kaplumbağa",
+          "s": 2921,
+          "e": 3604
+        },
+        {
+          "w": "başını",
+          "s": 3619,
+          "e": 4040
+        },
+        {
+          "w": "çıkarır.",
+          "s": 4040,
+          "e": 4606
+        },
+        {
+          "w": "Korkutmamak",
+          "s": 5813,
+          "e": 6568
+        },
+        {
+          "w": "için",
+          "s": 6584,
+          "e": 6932
+        },
+        {
+          "w": "sesini",
+          "s": 6933,
+          "e": 7398
+        },
+        {
+          "w": "kısar.",
+          "s": 7398,
+          "e": 7892
+        },
+        {
+          "w": "Merak,",
+          "s": 9142,
+          "e": 9592
+        },
+        {
+          "w": "nazik",
+          "s": 9781,
+          "e": 10275
+        },
+        {
+          "w": "olmalıdır.",
+          "s": 10276,
+          "e": 11002
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p03.mp3",
+      "durationMs": 10423,
+      "matchRatio": 1.0,
+      "text": "Parmak dudağa gelir: sessizlik. Kuşlar bile bir an durur gibi olur. Sessizlik, saygının sesidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Parmak",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "dudağa",
+          "s": 544,
+          "e": 907
+        },
+        {
+          "w": "gelir:",
+          "s": 936,
+          "e": 1357
+        },
+        {
+          "w": "sessizlik.",
+          "s": 1547,
+          "e": 2346
+        },
+        {
+          "w": "Kuşlar",
+          "s": 3604,
+          "e": 4112
+        },
+        {
+          "w": "bile",
+          "s": 4113,
+          "e": 4374
+        },
+        {
+          "w": "bir",
+          "s": 4375,
+          "e": 4578
+        },
+        {
+          "w": "an",
+          "s": 4578,
+          "e": 4810
+        },
+        {
+          "w": "durur",
+          "s": 4811,
+          "e": 5145
+        },
+        {
+          "w": "gibi",
+          "s": 5145,
+          "e": 5406
+        },
+        {
+          "w": "olur.",
+          "s": 5406,
+          "e": 5783
+        },
+        {
+          "w": "Sessizlik,",
+          "s": 6991,
+          "e": 7790
+        },
+        {
+          "w": "saygının",
+          "s": 7936,
+          "e": 8546
+        },
+        {
+          "w": "sesidir.",
+          "s": 8546,
+          "e": 9200
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p04.mp3",
+      "durationMs": 11598,
+      "matchRatio": 1.0,
+      "text": "Arkadaşı uzanıp dokunmak ister. Çocuk: \"Dokunmayalım, onun evi bu,\" der. İzin olmadan dokunmak doğru değildir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Arkadaşı",
+          "s": 108,
+          "e": 747
+        },
+        {
+          "w": "uzanıp",
+          "s": 747,
+          "e": 1183
+        },
+        {
+          "w": "dokunmak",
+          "s": 1198,
+          "e": 1735
+        },
+        {
+          "w": "ister.",
+          "s": 1750,
+          "e": 2302
+        },
+        {
+          "w": "Çocuk:",
+          "s": 3531,
+          "e": 3937
+        },
+        {
+          "w": "\"Dokunmayalım,",
+          "s": 4127,
+          "e": 4984
+        },
+        {
+          "w": "onun",
+          "s": 5247,
+          "e": 5566
+        },
+        {
+          "w": "evi",
+          "s": 5595,
+          "e": 5813
+        },
+        {
+          "w": "bu,\"",
+          "s": 5813,
+          "e": 6074
+        },
+        {
+          "w": "der.",
+          "s": 6162,
+          "e": 6568
+        },
+        {
+          "w": "İzin",
+          "s": 7761,
+          "e": 8080
+        },
+        {
+          "w": "olmadan",
+          "s": 8095,
+          "e": 8661
+        },
+        {
+          "w": "dokunmak",
+          "s": 8662,
+          "e": 9228
+        },
+        {
+          "w": "doğru",
+          "s": 9258,
+          "e": 9563
+        },
+        {
+          "w": "değildir.",
+          "s": 9563,
+          "e": 10217
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p05.mp3",
+      "durationMs": 9874,
+      "matchRatio": 1.0,
+      "text": "Güvenli mesafe bırakılır. Ne çok yakın, ne çok uzak. Mesafe, canlıyı rahat ettirir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Güvenli",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "mesafe",
+          "s": 602,
+          "e": 1197
+        },
+        {
+          "w": "bırakılır.",
+          "s": 1198,
+          "e": 1866
+        },
+        {
+          "w": "Ne",
+          "s": 3081,
+          "e": 3284
+        },
+        {
+          "w": "çok",
+          "s": 3284,
+          "e": 3545
+        },
+        {
+          "w": "yakın,",
+          "s": 3561,
+          "e": 4040
+        },
+        {
+          "w": "ne",
+          "s": 4156,
+          "e": 4388
+        },
+        {
+          "w": "çok",
+          "s": 4404,
+          "e": 4665
+        },
+        {
+          "w": "uzak.",
+          "s": 4665,
+          "e": 5071
+        },
+        {
+          "w": "Mesafe,",
+          "s": 6351,
+          "e": 7063
+        },
+        {
+          "w": "canlıyı",
+          "s": 7151,
+          "e": 7717
+        },
+        {
+          "w": "rahat",
+          "s": 7718,
+          "e": 8110
+        },
+        {
+          "w": "ettirir.",
+          "s": 8110,
+          "e": 8676
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p06.mp3",
+      "durationMs": 9822,
+      "matchRatio": 1.0,
+      "text": "Öğretmen bir yaprak bırakır. Kaplumbağa yavaşça yaklaşır. Beklemek, izlemenin parçasıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "bir",
+          "s": 718,
+          "e": 921
+        },
+        {
+          "w": "yaprak",
+          "s": 922,
+          "e": 1387
+        },
+        {
+          "w": "bırakır.",
+          "s": 1401,
+          "e": 1967
+        },
+        {
+          "w": "Kaplumbağa",
+          "s": 3183,
+          "e": 3866
+        },
+        {
+          "w": "yavaşça",
+          "s": 3909,
+          "e": 4446
+        },
+        {
+          "w": "yaklaşır.",
+          "s": 4447,
+          "e": 5130
+        },
+        {
+          "w": "Beklemek,",
+          "s": 6322,
+          "e": 6961
+        },
+        {
+          "w": "izlemenin",
+          "s": 7093,
+          "e": 7732
+        },
+        {
+          "w": "parçasıdır.",
+          "s": 7732,
+          "e": 8589
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p07.mp3",
+      "durationMs": 12748,
+      "matchRatio": 1.0,
+      "text": "Bir, iki, üç diye sayar. Çocuk için süre uzun gelir. Ama kaplumbağa kendi ritmindedir. Aceleye gerek yoktur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bir,",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "iki,",
+          "s": 558,
+          "e": 950
+        },
+        {
+          "w": "üç",
+          "s": 1111,
+          "e": 1285
+        },
+        {
+          "w": "diye",
+          "s": 1358,
+          "e": 1648
+        },
+        {
+          "w": "sayar.",
+          "s": 1648,
+          "e": 2142
+        },
+        {
+          "w": "Çocuk",
+          "s": 3386,
+          "e": 3734
+        },
+        {
+          "w": "için",
+          "s": 3735,
+          "e": 4083
+        },
+        {
+          "w": "süre",
+          "s": 4084,
+          "e": 4447
+        },
+        {
+          "w": "uzun",
+          "s": 4462,
+          "e": 4839
+        },
+        {
+          "w": "gelir.",
+          "s": 4854,
+          "e": 5290
+        },
+        {
+          "w": "Ama",
+          "s": 6526,
+          "e": 6758
+        },
+        {
+          "w": "kaplumbağa",
+          "s": 6758,
+          "e": 7455
+        },
+        {
+          "w": "kendi",
+          "s": 7500,
+          "e": 7906
+        },
+        {
+          "w": "ritmindedir.",
+          "s": 7906,
+          "e": 8763
+        },
+        {
+          "w": "Aceleye",
+          "s": 9970,
+          "e": 10551
+        },
+        {
+          "w": "gerek",
+          "s": 10552,
+          "e": 10929
+        },
+        {
+          "w": "yoktur.",
+          "s": 10930,
+          "e": 11482
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p08.mp3",
+      "durationMs": 11781,
+      "matchRatio": 1.0,
+      "text": "Çocuk defterine kaplumbağayı çizer: yuvarlak kabuk, dört ayak. Çizmek, hatırlamaktır. Sevgi, sessizce çoğalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çocuk",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "defterine",
+          "s": 413,
+          "e": 994
+        },
+        {
+          "w": "kaplumbağayı",
+          "s": 1009,
+          "e": 1764
+        },
+        {
+          "w": "çizer:",
+          "s": 1765,
+          "e": 2244
+        },
+        {
+          "w": "yuvarlak",
+          "s": 2491,
+          "e": 3043
+        },
+        {
+          "w": "kabuk,",
+          "s": 3058,
+          "e": 3435
+        },
+        {
+          "w": "dört",
+          "s": 3581,
+          "e": 3944
+        },
+        {
+          "w": "ayak.",
+          "s": 3945,
+          "e": 4279
+        },
+        {
+          "w": "Çizmek,",
+          "s": 5784,
+          "e": 6321
+        },
+        {
+          "w": "hatırlamaktır.",
+          "s": 6409,
+          "e": 7397
+        },
+        {
+          "w": "Sevgi,",
+          "s": 8590,
+          "e": 9171
+        },
+        {
+          "w": "sessizce",
+          "s": 9273,
+          "e": 9956
+        },
+        {
+          "w": "çoğalır.",
+          "s": 9956,
+          "e": 10522
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p09.mp3",
+      "durationMs": 9718,
+      "matchRatio": 1.0,
+      "text": "Kabuğun rengi yeşilimsi kahverengidir. Çocuk rengi adlandırır. Ayrıntı, bakınca büyür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kabuğun",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "rengi",
+          "s": 558,
+          "e": 979
+        },
+        {
+          "w": "yeşilimsi",
+          "s": 980,
+          "e": 1634
+        },
+        {
+          "w": "kahverengidir.",
+          "s": 1634,
+          "e": 2724
+        },
+        {
+          "w": "Çocuk",
+          "s": 3938,
+          "e": 4286
+        },
+        {
+          "w": "rengi",
+          "s": 4302,
+          "e": 4723
+        },
+        {
+          "w": "adlandırır.",
+          "s": 4723,
+          "e": 5580
+        },
+        {
+          "w": "Ayrıntı,",
+          "s": 6773,
+          "e": 7441
+        },
+        {
+          "w": "bakınca",
+          "s": 7500,
+          "e": 8066
+        },
+        {
+          "w": "büyür.",
+          "s": 8066,
+          "e": 8458
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p10.mp3",
+      "durationMs": 9639,
+      "matchRatio": 1.0,
+      "text": "Gölün kenarı kaygan olabilir. Çocuk geri adım atar. Güvenlik, keşfi bozmaz; korur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gölün",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "kenarı",
+          "s": 486,
+          "e": 922
+        },
+        {
+          "w": "kaygan",
+          "s": 922,
+          "e": 1445
+        },
+        {
+          "w": "olabilir.",
+          "s": 1459,
+          "e": 2098
+        },
+        {
+          "w": "Çocuk",
+          "s": 3299,
+          "e": 3662
+        },
+        {
+          "w": "geri",
+          "s": 3662,
+          "e": 3996
+        },
+        {
+          "w": "adım",
+          "s": 3997,
+          "e": 4360
+        },
+        {
+          "w": "atar.",
+          "s": 4360,
+          "e": 4781
+        },
+        {
+          "w": "Güvenlik,",
+          "s": 6031,
+          "e": 6641
+        },
+        {
+          "w": "keşfi",
+          "s": 6802,
+          "e": 7208
+        },
+        {
+          "w": "bozmaz;",
+          "s": 7209,
+          "e": 7819
+        },
+        {
+          "w": "korur.",
+          "s": 7950,
+          "e": 8400
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p11.mp3",
+      "durationMs": 9482,
+      "matchRatio": 1.0,
+      "text": "Düz bir taşın üstünde kaplumbağa durur. Güneş onu ısıtır. Doğa, kendi düzenini bilir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Düz",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "bir",
+          "s": 427,
+          "e": 601
+        },
+        {
+          "w": "taşın",
+          "s": 602,
+          "e": 979
+        },
+        {
+          "w": "üstünde",
+          "s": 994,
+          "e": 1517
+        },
+        {
+          "w": "kaplumbağa",
+          "s": 1532,
+          "e": 2200
+        },
+        {
+          "w": "durur.",
+          "s": 2244,
+          "e": 2650
+        },
+        {
+          "w": "Güneş",
+          "s": 3880,
+          "e": 4359
+        },
+        {
+          "w": "onu",
+          "s": 4375,
+          "e": 4607
+        },
+        {
+          "w": "ısıtır.",
+          "s": 4607,
+          "e": 5159
+        },
+        {
+          "w": "Doğa,",
+          "s": 6366,
+          "e": 6743
+        },
+        {
+          "w": "kendi",
+          "s": 6845,
+          "e": 7237
+        },
+        {
+          "w": "düzenini",
+          "s": 7238,
+          "e": 7804
+        },
+        {
+          "w": "bilir.",
+          "s": 7805,
+          "e": 8226
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p12.mp3",
+      "durationMs": 9091,
+      "matchRatio": 1.0,
+      "text": "Öğretmen uzaktan bir fotoğraf çeker. Flaş yok, koşuşturma yok. Nazik kayıt.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "uzaktan",
+          "s": 704,
+          "e": 1285
+        },
+        {
+          "w": "bir",
+          "s": 1285,
+          "e": 1459
+        },
+        {
+          "w": "fotoğraf",
+          "s": 1459,
+          "e": 2025
+        },
+        {
+          "w": "çeker.",
+          "s": 2055,
+          "e": 2563
+        },
+        {
+          "w": "Flaş",
+          "s": 3779,
+          "e": 4244
+        },
+        {
+          "w": "yok,",
+          "s": 4244,
+          "e": 4520
+        },
+        {
+          "w": "koşuşturma",
+          "s": 4636,
+          "e": 5362
+        },
+        {
+          "w": "yok.",
+          "s": 5363,
+          "e": 5653
+        },
+        {
+          "w": "Nazik",
+          "s": 6875,
+          "e": 7383
+        },
+        {
+          "w": "kayıt.",
+          "s": 7398,
+          "e": 7804
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p13.mp3",
+      "durationMs": 10971,
+      "matchRatio": 1.0,
+      "text": "Sınıfta çocuk anlatır: \"Yavaştı ama vazgeçmedi.\" Kelimeler, sabrı taşır. Cesaret, küçük adımda büyür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sınıfta",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "çocuk",
+          "s": 587,
+          "e": 935
+        },
+        {
+          "w": "anlatır:",
+          "s": 936,
+          "e": 1561
+        },
+        {
+          "w": "\"Yavaştı",
+          "s": 1808,
+          "e": 2403
+        },
+        {
+          "w": "ama",
+          "s": 2433,
+          "e": 2694
+        },
+        {
+          "w": "vazgeçmedi.\"",
+          "s": 2695,
+          "e": 3581
+        },
+        {
+          "w": "Kelimeler,",
+          "s": 4767,
+          "e": 5464
+        },
+        {
+          "w": "sabrı",
+          "s": 5537,
+          "e": 5973
+        },
+        {
+          "w": "taşır.",
+          "s": 5973,
+          "e": 6452
+        },
+        {
+          "w": "Cesaret,",
+          "s": 7659,
+          "e": 8400
+        },
+        {
+          "w": "küçük",
+          "s": 8531,
+          "e": 8908
+        },
+        {
+          "w": "adımda",
+          "s": 8909,
+          "e": 9345
+        },
+        {
+          "w": "büyür.",
+          "s": 9345,
+          "e": 9737
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p14.mp3",
+      "durationMs": 9352,
+      "matchRatio": 1.0,
+      "text": "Kaplumbağa puzzle’ı yapılır. Parçalar yavaş birleştirilir. Oyun, temayı tekrarlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kaplumbağa",
+          "s": 108,
+          "e": 776
+        },
+        {
+          "w": "puzzle’ı",
+          "s": 820,
+          "e": 1256
+        },
+        {
+          "w": "yapılır.",
+          "s": 1256,
+          "e": 1793
+        },
+        {
+          "w": "Parçalar",
+          "s": 3023,
+          "e": 3691
+        },
+        {
+          "w": "yavaş",
+          "s": 3691,
+          "e": 4141
+        },
+        {
+          "w": "birleştirilir.",
+          "s": 4142,
+          "e": 5086
+        },
+        {
+          "w": "Oyun,",
+          "s": 6235,
+          "e": 6656
+        },
+        {
+          "w": "temayı",
+          "s": 6715,
+          "e": 7252
+        },
+        {
+          "w": "tekrarlar.",
+          "s": 7252,
+          "e": 8051
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p15.mp3",
+      "durationMs": 9143,
+      "matchRatio": 1.0,
+      "text": "Yavaş bir ritim çalınır. Dum dum diye tempo tutulur. Tempo, adımları hatırlatır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yavaş",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "bir",
+          "s": 602,
+          "e": 790
+        },
+        {
+          "w": "ritim",
+          "s": 791,
+          "e": 1139
+        },
+        {
+          "w": "çalınır.",
+          "s": 1140,
+          "e": 1706
+        },
+        {
+          "w": "Dum",
+          "s": 2906,
+          "e": 3167
+        },
+        {
+          "w": "dum",
+          "s": 3197,
+          "e": 3458
+        },
+        {
+          "w": "diye",
+          "s": 3488,
+          "e": 3778
+        },
+        {
+          "w": "tempo",
+          "s": 3779,
+          "e": 4229
+        },
+        {
+          "w": "tutulur.",
+          "s": 4229,
+          "e": 4737
+        },
+        {
+          "w": "Tempo,",
+          "s": 5959,
+          "e": 6525
+        },
+        {
+          "w": "adımları",
+          "s": 6584,
+          "e": 7136
+        },
+        {
+          "w": "hatırlatır.",
+          "s": 7136,
+          "e": 7891
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p16.mp3",
+      "durationMs": 10109,
+      "matchRatio": 1.0,
+      "text": "Eller yıkanır. Göl kenarından sonra temizlik unutulmaz. Hijyen, doğa gezisinin parçasıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "yıkanır.",
+          "s": 587,
+          "e": 1139
+        },
+        {
+          "w": "Göl",
+          "s": 2354,
+          "e": 2659
+        },
+        {
+          "w": "kenarından",
+          "s": 2659,
+          "e": 3400
+        },
+        {
+          "w": "sonra",
+          "s": 3401,
+          "e": 3807
+        },
+        {
+          "w": "temizlik",
+          "s": 3808,
+          "e": 4345
+        },
+        {
+          "w": "unutulmaz.",
+          "s": 4360,
+          "e": 5159
+        },
+        {
+          "w": "Hijyen,",
+          "s": 6395,
+          "e": 6990
+        },
+        {
+          "w": "doğa",
+          "s": 7063,
+          "e": 7382
+        },
+        {
+          "w": "gezisinin",
+          "s": 7383,
+          "e": 7993
+        },
+        {
+          "w": "parçasıdır.",
+          "s": 7994,
+          "e": 8880
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p17.mp3",
+      "durationMs": 10318,
+      "matchRatio": 1.0,
+      "text": "Dönüş yolunda çocuk adımlarını yavaşlatır. \"Ben de kaplumbağa gibiyim,\" der. Oyun, bedende yaşar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dönüş",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "yolunda",
+          "s": 529,
+          "e": 994
+        },
+        {
+          "w": "çocuk",
+          "s": 1009,
+          "e": 1357
+        },
+        {
+          "w": "adımlarını",
+          "s": 1358,
+          "e": 1953
+        },
+        {
+          "w": "yavaşlatır.",
+          "s": 1954,
+          "e": 2767
+        },
+        {
+          "w": "\"Ben",
+          "s": 4011,
+          "e": 4301
+        },
+        {
+          "w": "de",
+          "s": 4302,
+          "e": 4432
+        },
+        {
+          "w": "kaplumbağa",
+          "s": 4447,
+          "e": 5130
+        },
+        {
+          "w": "gibiyim,\"",
+          "s": 5145,
+          "e": 5653
+        },
+        {
+          "w": "der.",
+          "s": 5813,
+          "e": 6205
+        },
+        {
+          "w": "Oyun,",
+          "s": 7398,
+          "e": 7819
+        },
+        {
+          "w": "bedende",
+          "s": 7892,
+          "e": 8473
+        },
+        {
+          "w": "yaşar.",
+          "s": 8473,
+          "e": 8981
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p18.mp3",
+      "durationMs": 8856,
+      "matchRatio": 1.0,
+      "text": "Eve gelince anne dinler. \"Sabır bir güçtür,\" der. Söz, yüreğe iner.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eve",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "gelince",
+          "s": 384,
+          "e": 965
+        },
+        {
+          "w": "anne",
+          "s": 965,
+          "e": 1357
+        },
+        {
+          "w": "dinler.",
+          "s": 1358,
+          "e": 1924
+        },
+        {
+          "w": "\"Sabır",
+          "s": 3183,
+          "e": 3604
+        },
+        {
+          "w": "bir",
+          "s": 3604,
+          "e": 3763
+        },
+        {
+          "w": "güçtür,\"",
+          "s": 3764,
+          "e": 4345
+        },
+        {
+          "w": "der.",
+          "s": 4476,
+          "e": 4868
+        },
+        {
+          "w": "Söz,",
+          "s": 6046,
+          "e": 6540
+        },
+        {
+          "w": "yüreğe",
+          "s": 6656,
+          "e": 7106
+        },
+        {
+          "w": "iner.",
+          "s": 7122,
+          "e": 7558
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p19.mp3",
+      "durationMs": 10214,
+      "matchRatio": 1.0,
+      "text": "Yatmadan önce çizim yatağın kenarına konur. Görüntü, uykuya eşlik eder. Sözler yumuşak tutulur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yatmadan",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "önce",
+          "s": 747,
+          "e": 1081
+        },
+        {
+          "w": "çizim",
+          "s": 1081,
+          "e": 1502
+        },
+        {
+          "w": "yatağın",
+          "s": 1503,
+          "e": 1939
+        },
+        {
+          "w": "kenarına",
+          "s": 1939,
+          "e": 2447
+        },
+        {
+          "w": "konur.",
+          "s": 2448,
+          "e": 2884
+        },
+        {
+          "w": "Görüntü,",
+          "s": 4142,
+          "e": 4767
+        },
+        {
+          "w": "uykuya",
+          "s": 4869,
+          "e": 5290
+        },
+        {
+          "w": "eşlik",
+          "s": 5290,
+          "e": 5696
+        },
+        {
+          "w": "eder.",
+          "s": 5697,
+          "e": 6118
+        },
+        {
+          "w": "Sözler",
+          "s": 7311,
+          "e": 7936
+        },
+        {
+          "w": "yumuşak",
+          "s": 7936,
+          "e": 8430
+        },
+        {
+          "w": "tutulur.",
+          "s": 8444,
+          "e": 8967
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p20.mp3",
+      "durationMs": 9143,
+      "matchRatio": 1.0,
+      "text": "Ay pencereden bakar. Çocuk fısıldar: \"Yavaş olmak kötü değil.\" İlerlemek yeter.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ay",
+          "s": 108,
+          "e": 296
+        },
+        {
+          "w": "pencereden",
+          "s": 326,
+          "e": 1081
+        },
+        {
+          "w": "bakar.",
+          "s": 1081,
+          "e": 1560
+        },
+        {
+          "w": "Çocuk",
+          "s": 2834,
+          "e": 3153
+        },
+        {
+          "w": "fısıldar:",
+          "s": 3154,
+          "e": 3851
+        },
+        {
+          "w": "\"Yavaş",
+          "s": 4055,
+          "e": 4476
+        },
+        {
+          "w": "olmak",
+          "s": 4476,
+          "e": 4810
+        },
+        {
+          "w": "kötü",
+          "s": 4825,
+          "e": 5115
+        },
+        {
+          "w": "değil.\"",
+          "s": 5116,
+          "e": 5537
+        },
+        {
+          "w": "İlerlemek",
+          "s": 6686,
+          "e": 7369
+        },
+        {
+          "w": "yeter.",
+          "s": 7369,
+          "e": 7892
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p21.mp3",
+      "durationMs": 8464,
+      "matchRatio": 1.0,
+      "text": "Üç yıldız sayar. Saymak, sakinleştirir. Sabır, sayıyla da büyür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Üç",
+          "s": 108,
+          "e": 267
+        },
+        {
+          "w": "yıldız",
+          "s": 340,
+          "e": 776
+        },
+        {
+          "w": "sayar.",
+          "s": 776,
+          "e": 1255
+        },
+        {
+          "w": "Saymak,",
+          "s": 2514,
+          "e": 3124
+        },
+        {
+          "w": "sakinleştirir.",
+          "s": 3212,
+          "e": 4360
+        },
+        {
+          "w": "Sabır,",
+          "s": 5523,
+          "e": 6031
+        },
+        {
+          "w": "sayıyla",
+          "s": 6090,
+          "e": 6671
+        },
+        {
+          "w": "da",
+          "s": 6671,
+          "e": 6816
+        },
+        {
+          "w": "büyür.",
+          "s": 6816,
+          "e": 7222
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p22.mp3",
+      "durationMs": 9639,
+      "matchRatio": 1.0,
+      "text": "Kısa bir doğa kitabı açılır. Sayfada başka bir kaplumbağa vardır. Kitap, dostluğu çoğaltır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kısa",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "bir",
+          "s": 427,
+          "e": 645
+        },
+        {
+          "w": "doğa",
+          "s": 645,
+          "e": 921
+        },
+        {
+          "w": "kitabı",
+          "s": 922,
+          "e": 1343
+        },
+        {
+          "w": "açılır.",
+          "s": 1343,
+          "e": 1895
+        },
+        {
+          "w": "Sayfada",
+          "s": 3110,
+          "e": 3691
+        },
+        {
+          "w": "başka",
+          "s": 3691,
+          "e": 4112
+        },
+        {
+          "w": "bir",
+          "s": 4113,
+          "e": 4258
+        },
+        {
+          "w": "kaplumbağa",
+          "s": 4273,
+          "e": 4927
+        },
+        {
+          "w": "vardır.",
+          "s": 4941,
+          "e": 5507
+        },
+        {
+          "w": "Kitap,",
+          "s": 6686,
+          "e": 7151
+        },
+        {
+          "w": "dostluğu",
+          "s": 7252,
+          "e": 7775
+        },
+        {
+          "w": "çoğaltır.",
+          "s": 7790,
+          "e": 8473
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p23.mp3",
+      "durationMs": 10109,
+      "matchRatio": 1.0,
+      "text": "Yeni bir çizimde göl, taş ve yaprak eklenir. Sahne tamamlanır. Eller işe, dil ada döner.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yeni",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "bir",
+          "s": 413,
+          "e": 572
+        },
+        {
+          "w": "çizimde",
+          "s": 573,
+          "e": 1096
+        },
+        {
+          "w": "göl,",
+          "s": 1096,
+          "e": 1444
+        },
+        {
+          "w": "taş",
+          "s": 1605,
+          "e": 2011
+        },
+        {
+          "w": "ve",
+          "s": 2012,
+          "e": 2142
+        },
+        {
+          "w": "yaprak",
+          "s": 2143,
+          "e": 2593
+        },
+        {
+          "w": "eklenir.",
+          "s": 2608,
+          "e": 3233
+        },
+        {
+          "w": "Sahne",
+          "s": 4418,
+          "e": 4912
+        },
+        {
+          "w": "tamamlanır.",
+          "s": 4912,
+          "e": 5711
+        },
+        {
+          "w": "Eller",
+          "s": 6933,
+          "e": 7339
+        },
+        {
+          "w": "işe,",
+          "s": 7340,
+          "e": 7703
+        },
+        {
+          "w": "dil",
+          "s": 7805,
+          "e": 8124
+        },
+        {
+          "w": "ada",
+          "s": 8139,
+          "e": 8342
+        },
+        {
+          "w": "döner.",
+          "s": 8343,
+          "e": 8837
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p24.mp3",
+      "durationMs": 11128,
+      "matchRatio": 1.0,
+      "text": "Teşekkür eder: kaplumbağaya, göle, öğretmene. Şükran, iznin kardeşidir. Işık yumuşak, gölge dosttur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Teşekkür",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "eder:",
+          "s": 645,
+          "e": 1037
+        },
+        {
+          "w": "kaplumbağaya,",
+          "s": 1227,
+          "e": 2113
+        },
+        {
+          "w": "göle,",
+          "s": 2201,
+          "e": 2578
+        },
+        {
+          "w": "öğretmene.",
+          "s": 2680,
+          "e": 3363
+        },
+        {
+          "w": "Şükran,",
+          "s": 4549,
+          "e": 5217
+        },
+        {
+          "w": "iznin",
+          "s": 5334,
+          "e": 5726
+        },
+        {
+          "w": "kardeşidir.",
+          "s": 5726,
+          "e": 6598
+        },
+        {
+          "w": "Işık",
+          "s": 7776,
+          "e": 8110
+        },
+        {
+          "w": "yumuşak,",
+          "s": 8125,
+          "e": 8720
+        },
+        {
+          "w": "gölge",
+          "s": 8851,
+          "e": 9301
+        },
+        {
+          "w": "dosttur.",
+          "s": 9302,
+          "e": 9883
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p25.mp3",
+      "durationMs": 9796,
+      "matchRatio": 1.0,
+      "text": "Çocuk düşünür: bazen yavaş öğrenirim. Bu da ilerleme. Karşılaştırma, yumuşak olur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çocuk",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "düşünür:",
+          "s": 442,
+          "e": 1023
+        },
+        {
+          "w": "bazen",
+          "s": 1270,
+          "e": 1851
+        },
+        {
+          "w": "yavaş",
+          "s": 1852,
+          "e": 2258
+        },
+        {
+          "w": "öğrenirim.",
+          "s": 2259,
+          "e": 2840
+        },
+        {
+          "w": "Bu",
+          "s": 4098,
+          "e": 4257
+        },
+        {
+          "w": "da",
+          "s": 4258,
+          "e": 4432
+        },
+        {
+          "w": "ilerleme.",
+          "s": 4433,
+          "e": 5145
+        },
+        {
+          "w": "Karşılaştırma,",
+          "s": 6380,
+          "e": 7513
+        },
+        {
+          "w": "yumuşak",
+          "s": 7659,
+          "e": 8182
+        },
+        {
+          "w": "olur.",
+          "s": 8197,
+          "e": 8560
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p26.mp3",
+      "durationMs": 10684,
+      "matchRatio": 1.0,
+      "text": "Oyuncak ayıya anlatır: \"Dokunmadık, bekledik.\" Anlatmak, bilgiyi yapıştırır. İzin, dostluğu korur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Oyuncak",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "ayıya",
+          "s": 602,
+          "e": 950
+        },
+        {
+          "w": "anlatır:",
+          "s": 951,
+          "e": 1532
+        },
+        {
+          "w": "\"Dokunmadık,",
+          "s": 1721,
+          "e": 2433
+        },
+        {
+          "w": "bekledik.\"",
+          "s": 2550,
+          "e": 3160
+        },
+        {
+          "w": "Anlatmak,",
+          "s": 4476,
+          "e": 5188
+        },
+        {
+          "w": "bilgiyi",
+          "s": 5290,
+          "e": 5856
+        },
+        {
+          "w": "yapıştırır.",
+          "s": 5857,
+          "e": 6583
+        },
+        {
+          "w": "İzin,",
+          "s": 7761,
+          "e": 8269
+        },
+        {
+          "w": "dostluğu",
+          "s": 8372,
+          "e": 8938
+        },
+        {
+          "w": "korur.",
+          "s": 8953,
+          "e": 9403
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p27.mp3",
+      "durationMs": 9509,
+      "matchRatio": 1.0,
+      "text": "Su içer, dişlerini fırçalar. Rutin, günü kapatır. Temizlik, sağlığın kapısıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Su",
+          "s": 108,
+          "e": 311
+        },
+        {
+          "w": "içer,",
+          "s": 326,
+          "e": 791
+        },
+        {
+          "w": "dişlerini",
+          "s": 893,
+          "e": 1547
+        },
+        {
+          "w": "fırçalar.",
+          "s": 1547,
+          "e": 2201
+        },
+        {
+          "w": "Rutin,",
+          "s": 3459,
+          "e": 4011
+        },
+        {
+          "w": "günü",
+          "s": 4069,
+          "e": 4403
+        },
+        {
+          "w": "kapatır.",
+          "s": 4404,
+          "e": 5029
+        },
+        {
+          "w": "Temizlik,",
+          "s": 6220,
+          "e": 6845
+        },
+        {
+          "w": "sağlığın",
+          "s": 6991,
+          "e": 7543
+        },
+        {
+          "w": "kapısıdır.",
+          "s": 7543,
+          "e": 8298
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p28.mp3",
+      "durationMs": 9953,
+      "matchRatio": 1.0,
+      "text": "Pencereden gece sessizdir. Göl uzaktadır ama hatıra yakındır. Hatıra, sonra anlatılır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pencereden",
+          "s": 108,
+          "e": 878
+        },
+        {
+          "w": "gece",
+          "s": 893,
+          "e": 1198
+        },
+        {
+          "w": "sessizdir.",
+          "s": 1198,
+          "e": 2026
+        },
+        {
+          "w": "Göl",
+          "s": 3255,
+          "e": 3531
+        },
+        {
+          "w": "uzaktadır",
+          "s": 3546,
+          "e": 4229
+        },
+        {
+          "w": "ama",
+          "s": 4302,
+          "e": 4549
+        },
+        {
+          "w": "hatıra",
+          "s": 4549,
+          "e": 4999
+        },
+        {
+          "w": "yakındır.",
+          "s": 5000,
+          "e": 5639
+        },
+        {
+          "w": "Hatıra,",
+          "s": 6845,
+          "e": 7426
+        },
+        {
+          "w": "sonra",
+          "s": 7485,
+          "e": 7921
+        },
+        {
+          "w": "anlatılır.",
+          "s": 7921,
+          "e": 8705
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p29.mp3",
+      "durationMs": 9744,
+      "matchRatio": 1.0,
+      "text": "Göz kapakları ağırlaşır. Kaplumbağa rüyaya yürür gibi gelir. Küçük iş, büyük düzendir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Göz",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "kapakları",
+          "s": 427,
+          "e": 1052
+        },
+        {
+          "w": "ağırlaşır.",
+          "s": 1052,
+          "e": 1851
+        },
+        {
+          "w": "Kaplumbağa",
+          "s": 3023,
+          "e": 3749
+        },
+        {
+          "w": "rüyaya",
+          "s": 3793,
+          "e": 4330
+        },
+        {
+          "w": "yürür",
+          "s": 4331,
+          "e": 4708
+        },
+        {
+          "w": "gibi",
+          "s": 4709,
+          "e": 4985
+        },
+        {
+          "w": "gelir.",
+          "s": 4985,
+          "e": 5435
+        },
+        {
+          "w": "Küçük",
+          "s": 6627,
+          "e": 7019
+        },
+        {
+          "w": "iş,",
+          "s": 7049,
+          "e": 7354
+        },
+        {
+          "w": "büyük",
+          "s": 7412,
+          "e": 7789
+        },
+        {
+          "w": "düzendir.",
+          "s": 7805,
+          "e": 8502
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_minikler_minik_kaplumbaga/tr/audio/p30.mp3",
+      "durationMs": 9587,
+      "matchRatio": 1.0,
+      "text": "Gece çocuk düşünür: yavaş da olsa ilerlemek yeter. Sabır büyümüştür. İyi geceler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gece",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "çocuk",
+          "s": 456,
+          "e": 819
+        },
+        {
+          "w": "düşünür:",
+          "s": 820,
+          "e": 1386
+        },
+        {
+          "w": "yavaş",
+          "s": 1634,
+          "e": 2040
+        },
+        {
+          "w": "da",
+          "s": 2041,
+          "e": 2171
+        },
+        {
+          "w": "olsa",
+          "s": 2172,
+          "e": 2535
+        },
+        {
+          "w": "ilerlemek",
+          "s": 2535,
+          "e": 3174
+        },
+        {
+          "w": "yeter.",
+          "s": 3175,
+          "e": 3669
+        },
+        {
+          "w": "Sabır",
+          "s": 4898,
+          "e": 5334
+        },
+        {
+          "w": "büyümüştür.",
+          "s": 5334,
+          "e": 6104
+        },
+        {
+          "w": "İyi",
+          "s": 7311,
+          "e": 7645
+        },
+        {
+          "w": "geceler.",
+          "s": 7645,
+          "e": 8328
+        }
+      ]
+    }
+  ]
+}

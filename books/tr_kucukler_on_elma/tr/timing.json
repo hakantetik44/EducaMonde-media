@@ -1,0 +1,2179 @@
+{
+  "bookId": "tr_kucukler_on_elma",
+  "language": "tr",
+  "title": "On Tane Elma",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_kucukler_on_elma/tr/audio/p01.mp3",
+      "durationMs": 12591,
+      "matchRatio": 1.0,
+      "text": "Sepette elmalar vardır. Öğretmen der: \"Birden ona sayacağız.\" Saymak düzen demektir. Çocuk sepete bakar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sepette",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "elmalar",
+          "s": 704,
+          "e": 1329
+        },
+        {
+          "w": "vardır.",
+          "s": 1329,
+          "e": 1881
+        },
+        {
+          "w": "Öğretmen",
+          "s": 3095,
+          "e": 3749
+        },
+        {
+          "w": "der:",
+          "s": 3750,
+          "e": 4040
+        },
+        {
+          "w": "\"Birden",
+          "s": 4258,
+          "e": 4781
+        },
+        {
+          "w": "ona",
+          "s": 4811,
+          "e": 5058
+        },
+        {
+          "w": "sayacağız.\"",
+          "s": 5058,
+          "e": 5871
+        },
+        {
+          "w": "Saymak",
+          "s": 7122,
+          "e": 7630
+        },
+        {
+          "w": "düzen",
+          "s": 7645,
+          "e": 8081
+        },
+        {
+          "w": "demektir.",
+          "s": 8081,
+          "e": 8735
+        },
+        {
+          "w": "Çocuk",
+          "s": 9970,
+          "e": 10318
+        },
+        {
+          "w": "sepete",
+          "s": 10319,
+          "e": 10798
+        },
+        {
+          "w": "bakar.",
+          "s": 10799,
+          "e": 11264
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_kucukler_on_elma/tr/audio/p02.mp3",
+      "durationMs": 9979,
+      "matchRatio": 1.0,
+      "text": "Bir elma masaya konur. \"Bir,\" der çocuk. Tek ve nettir. Elma kırmızıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bir",
+          "s": 108,
+          "e": 355
+        },
+        {
+          "w": "elma",
+          "s": 355,
+          "e": 703
+        },
+        {
+          "w": "masaya",
+          "s": 704,
+          "e": 1169
+        },
+        {
+          "w": "konur.",
+          "s": 1183,
+          "e": 1619
+        },
+        {
+          "w": "\"Bir,\"",
+          "s": 2863,
+          "e": 3240
+        },
+        {
+          "w": "der",
+          "s": 3284,
+          "e": 3661
+        },
+        {
+          "w": "çocuk.",
+          "s": 3662,
+          "e": 4068
+        },
+        {
+          "w": "Tek",
+          "s": 5305,
+          "e": 5552
+        },
+        {
+          "w": "ve",
+          "s": 5595,
+          "e": 5798
+        },
+        {
+          "w": "nettir.",
+          "s": 5799,
+          "e": 6424
+        },
+        {
+          "w": "Elma",
+          "s": 7616,
+          "e": 7935
+        },
+        {
+          "w": "kırmızıdır.",
+          "s": 7950,
+          "e": 8749
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_kucukler_on_elma/tr/audio/p03.mp3",
+      "durationMs": 10553,
+      "matchRatio": 1.0,
+      "text": "İkinci elma yanına gelir. \"İki,\" der çocuk. Çift gülümser. İki elma yan yanadır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İkinci",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "elma",
+          "s": 616,
+          "e": 979
+        },
+        {
+          "w": "yanına",
+          "s": 980,
+          "e": 1372
+        },
+        {
+          "w": "gelir.",
+          "s": 1372,
+          "e": 1808
+        },
+        {
+          "w": "\"İki,\"",
+          "s": 3008,
+          "e": 3356
+        },
+        {
+          "w": "der",
+          "s": 3415,
+          "e": 3778
+        },
+        {
+          "w": "çocuk.",
+          "s": 3779,
+          "e": 4185
+        },
+        {
+          "w": "Çift",
+          "s": 5406,
+          "e": 5740
+        },
+        {
+          "w": "gülümser.",
+          "s": 5755,
+          "e": 6452
+        },
+        {
+          "w": "İki",
+          "s": 7688,
+          "e": 8007
+        },
+        {
+          "w": "elma",
+          "s": 8023,
+          "e": 8415
+        },
+        {
+          "w": "yan",
+          "s": 8415,
+          "e": 8705
+        },
+        {
+          "w": "yanadır.",
+          "s": 8706,
+          "e": 9287
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_kucukler_on_elma/tr/audio/p04.mp3",
+      "durationMs": 10684,
+      "matchRatio": 1.0,
+      "text": "Üç elma üçgen gibi dizilir. Çocuk köşeleri gösterir. \"Üç,\" diye sayar. Dizi nettir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Üç",
+          "s": 108,
+          "e": 253
+        },
+        {
+          "w": "elma",
+          "s": 326,
+          "e": 660
+        },
+        {
+          "w": "üçgen",
+          "s": 660,
+          "e": 1168
+        },
+        {
+          "w": "gibi",
+          "s": 1169,
+          "e": 1416
+        },
+        {
+          "w": "dizilir.",
+          "s": 1416,
+          "e": 2026
+        },
+        {
+          "w": "Çocuk",
+          "s": 3241,
+          "e": 3575
+        },
+        {
+          "w": "köşeleri",
+          "s": 3575,
+          "e": 4170
+        },
+        {
+          "w": "gösterir.",
+          "s": 4171,
+          "e": 4854
+        },
+        {
+          "w": "\"Üç,\"",
+          "s": 6031,
+          "e": 6219
+        },
+        {
+          "w": "diye",
+          "s": 6395,
+          "e": 6772
+        },
+        {
+          "w": "sayar.",
+          "s": 6773,
+          "e": 7267
+        },
+        {
+          "w": "Dizi",
+          "s": 8488,
+          "e": 8836
+        },
+        {
+          "w": "nettir.",
+          "s": 8837,
+          "e": 9447
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_kucukler_on_elma/tr/audio/p05.mp3",
+      "durationMs": 10736,
+      "matchRatio": 1.0,
+      "text": "Dört elma kare gibi köşelere konur. Düzen görünür. Çocuk \"dört\" der. Kenarlar eşit durur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dört",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "elma",
+          "s": 456,
+          "e": 775
+        },
+        {
+          "w": "kare",
+          "s": 776,
+          "e": 1081
+        },
+        {
+          "w": "gibi",
+          "s": 1081,
+          "e": 1357
+        },
+        {
+          "w": "köşelere",
+          "s": 1372,
+          "e": 1982
+        },
+        {
+          "w": "konur.",
+          "s": 1997,
+          "e": 2418
+        },
+        {
+          "w": "Düzen",
+          "s": 3662,
+          "e": 4083
+        },
+        {
+          "w": "görünür.",
+          "s": 4084,
+          "e": 4636
+        },
+        {
+          "w": "Çocuk",
+          "s": 5843,
+          "e": 6220
+        },
+        {
+          "w": "\"dört\"",
+          "s": 6235,
+          "e": 6569
+        },
+        {
+          "w": "der.",
+          "s": 6569,
+          "e": 6917
+        },
+        {
+          "w": "Kenarlar",
+          "s": 8110,
+          "e": 8749
+        },
+        {
+          "w": "eşit",
+          "s": 8750,
+          "e": 9113
+        },
+        {
+          "w": "durur.",
+          "s": 9127,
+          "e": 9490
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_kucukler_on_elma/tr/audio/p06.mp3",
+      "durationMs": 12852,
+      "matchRatio": 1.0,
+      "text": "Beş. Bir elin parmakları kadardır. Çocuk parmak açar. Elmalar sırayla sayılır. Alkış yumuşaktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Beş.",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "Bir",
+          "s": 1715,
+          "e": 1962
+        },
+        {
+          "w": "elin",
+          "s": 1962,
+          "e": 2238
+        },
+        {
+          "w": "parmakları",
+          "s": 2238,
+          "e": 2921
+        },
+        {
+          "w": "kadardır.",
+          "s": 2921,
+          "e": 3647
+        },
+        {
+          "w": "Çocuk",
+          "s": 4840,
+          "e": 5203
+        },
+        {
+          "w": "parmak",
+          "s": 5218,
+          "e": 5654
+        },
+        {
+          "w": "açar.",
+          "s": 5668,
+          "e": 6104
+        },
+        {
+          "w": "Elmalar",
+          "s": 7325,
+          "e": 7935
+        },
+        {
+          "w": "sırayla",
+          "s": 7936,
+          "e": 8488
+        },
+        {
+          "w": "sayılır.",
+          "s": 8488,
+          "e": 9083
+        },
+        {
+          "w": "Alkış",
+          "s": 10319,
+          "e": 10842
+        },
+        {
+          "w": "yumuşaktır.",
+          "s": 10843,
+          "e": 11642
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_kucukler_on_elma/tr/audio/p07.mp3",
+      "durationMs": 11024,
+      "matchRatio": 1.0,
+      "text": "Altı elma gelir. \"Beş artı bir,\" diye söylenir. Çocuk altıncı elmayı koyar. Sayı büyür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Altı",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "elma",
+          "s": 500,
+          "e": 877
+        },
+        {
+          "w": "gelir.",
+          "s": 878,
+          "e": 1328
+        },
+        {
+          "w": "\"Beş",
+          "s": 2529,
+          "e": 2863
+        },
+        {
+          "w": "artı",
+          "s": 2863,
+          "e": 3226
+        },
+        {
+          "w": "bir,\"",
+          "s": 3241,
+          "e": 3517
+        },
+        {
+          "w": "diye",
+          "s": 3590,
+          "e": 3938
+        },
+        {
+          "w": "söylenir.",
+          "s": 3938,
+          "e": 4592
+        },
+        {
+          "w": "Çocuk",
+          "s": 5770,
+          "e": 6118
+        },
+        {
+          "w": "altıncı",
+          "s": 6133,
+          "e": 6728
+        },
+        {
+          "w": "elmayı",
+          "s": 6729,
+          "e": 7194
+        },
+        {
+          "w": "koyar.",
+          "s": 7209,
+          "e": 7659
+        },
+        {
+          "w": "Sayı",
+          "s": 8924,
+          "e": 9330
+        },
+        {
+          "w": "büyür.",
+          "s": 9331,
+          "e": 9781
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_kucukler_on_elma/tr/audio/p08.mp3",
+      "durationMs": 11546,
+      "matchRatio": 1.0,
+      "text": "Yedi elma sabırla sayılır. Ses yavaştır. Bir elma yuvarlanır, yerine konur. Sayım sürer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yedi",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "elma",
+          "s": 486,
+          "e": 878
+        },
+        {
+          "w": "sabırla",
+          "s": 878,
+          "e": 1386
+        },
+        {
+          "w": "sayılır.",
+          "s": 1387,
+          "e": 2012
+        },
+        {
+          "w": "Ses",
+          "s": 3241,
+          "e": 3647
+        },
+        {
+          "w": "yavaştır.",
+          "s": 3677,
+          "e": 4432
+        },
+        {
+          "w": "Bir",
+          "s": 5639,
+          "e": 5886
+        },
+        {
+          "w": "elma",
+          "s": 5886,
+          "e": 6205
+        },
+        {
+          "w": "yuvarlanır,",
+          "s": 6206,
+          "e": 6990
+        },
+        {
+          "w": "yerine",
+          "s": 7165,
+          "e": 7571
+        },
+        {
+          "w": "konur.",
+          "s": 7587,
+          "e": 8037
+        },
+        {
+          "w": "Sayım",
+          "s": 9258,
+          "e": 9679
+        },
+        {
+          "w": "sürer.",
+          "s": 9694,
+          "e": 10246
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_kucukler_on_elma/tr/audio/p09.mp3",
+      "durationMs": 11703,
+      "matchRatio": 1.0,
+      "text": "Sekiz elma düşünülür: iki grup dört. Çocuk grupları gösterir. \"Sekiz,\" der. Düzen yardımcı olur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sekiz",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "elma",
+          "s": 544,
+          "e": 849
+        },
+        {
+          "w": "düşünülür:",
+          "s": 849,
+          "e": 1561
+        },
+        {
+          "w": "iki",
+          "s": 1808,
+          "e": 2055
+        },
+        {
+          "w": "grup",
+          "s": 2055,
+          "e": 2374
+        },
+        {
+          "w": "dört.",
+          "s": 2390,
+          "e": 2767
+        },
+        {
+          "w": "Çocuk",
+          "s": 4026,
+          "e": 4389
+        },
+        {
+          "w": "grupları",
+          "s": 4389,
+          "e": 4926
+        },
+        {
+          "w": "gösterir.",
+          "s": 4927,
+          "e": 5639
+        },
+        {
+          "w": "\"Sekiz,\"",
+          "s": 6787,
+          "e": 7382
+        },
+        {
+          "w": "der.",
+          "s": 7441,
+          "e": 7862
+        },
+        {
+          "w": "Düzen",
+          "s": 9026,
+          "e": 9447
+        },
+        {
+          "w": "yardımcı",
+          "s": 9447,
+          "e": 10057
+        },
+        {
+          "w": "olur.",
+          "s": 10058,
+          "e": 10435
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_kucukler_on_elma/tr/audio/p10.mp3",
+      "durationMs": 10423,
+      "matchRatio": 1.0,
+      "text": "Dokuz elma. Neredeyse on olmuştur. Çocuk heyecanlanır. Son bir boşluk kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dokuz",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "elma.",
+          "s": 515,
+          "e": 936
+        },
+        {
+          "w": "Neredeyse",
+          "s": 2165,
+          "e": 2964
+        },
+        {
+          "w": "on",
+          "s": 3066,
+          "e": 3284
+        },
+        {
+          "w": "olmuştur.",
+          "s": 3299,
+          "e": 3967
+        },
+        {
+          "w": "Çocuk",
+          "s": 5188,
+          "e": 5551
+        },
+        {
+          "w": "heyecanlanır.",
+          "s": 5552,
+          "e": 6482
+        },
+        {
+          "w": "Son",
+          "s": 7688,
+          "e": 8036
+        },
+        {
+          "w": "bir",
+          "s": 8066,
+          "e": 8284
+        },
+        {
+          "w": "boşluk",
+          "s": 8284,
+          "e": 8749
+        },
+        {
+          "w": "kalır.",
+          "s": 8764,
+          "e": 9185
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_kucukler_on_elma/tr/audio/p11.mp3",
+      "durationMs": 12878,
+      "matchRatio": 1.0,
+      "text": "On. Sepet dolar. Alkış yumuşak tutulur. \"On!\" diye birlikte söylenir. Sevinç yayılır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "On.",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "Sepet",
+          "s": 1569,
+          "e": 2034
+        },
+        {
+          "w": "dolar.",
+          "s": 2034,
+          "e": 2484
+        },
+        {
+          "w": "Alkış",
+          "s": 3735,
+          "e": 4258
+        },
+        {
+          "w": "yumuşak",
+          "s": 4258,
+          "e": 4737
+        },
+        {
+          "w": "tutulur.",
+          "s": 4752,
+          "e": 5246
+        },
+        {
+          "w": "\"On!\"",
+          "s": 6438,
+          "e": 6670
+        },
+        {
+          "w": "diye",
+          "s": 7834,
+          "e": 8168
+        },
+        {
+          "w": "birlikte",
+          "s": 8168,
+          "e": 8676
+        },
+        {
+          "w": "söylenir.",
+          "s": 8677,
+          "e": 9345
+        },
+        {
+          "w": "Sevinç",
+          "s": 10537,
+          "e": 11031
+        },
+        {
+          "w": "yayılır.",
+          "s": 11046,
+          "e": 11612
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_kucukler_on_elma/tr/audio/p12.mp3",
+      "durationMs": 11729,
+      "matchRatio": 1.0,
+      "text": "Geri sayım: on, dokuz… bir. Beyin iki yönlü çalışır. Çocuk yavaş sayar. Son elma tek kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Geri",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "sayım:",
+          "s": 413,
+          "e": 849
+        },
+        {
+          "w": "on,",
+          "s": 1154,
+          "e": 1444
+        },
+        {
+          "w": "dokuz…",
+          "s": 1488,
+          "e": 2040
+        },
+        {
+          "w": "bir.",
+          "s": 2099,
+          "e": 2476
+        },
+        {
+          "w": "Beyin",
+          "s": 3677,
+          "e": 4054
+        },
+        {
+          "w": "iki",
+          "s": 4084,
+          "e": 4360
+        },
+        {
+          "w": "yönlü",
+          "s": 4360,
+          "e": 4723
+        },
+        {
+          "w": "çalışır.",
+          "s": 4723,
+          "e": 5318
+        },
+        {
+          "w": "Çocuk",
+          "s": 6540,
+          "e": 6903
+        },
+        {
+          "w": "yavaş",
+          "s": 6918,
+          "e": 7324
+        },
+        {
+          "w": "sayar.",
+          "s": 7325,
+          "e": 7804
+        },
+        {
+          "w": "Son",
+          "s": 9055,
+          "e": 9389
+        },
+        {
+          "w": "elma",
+          "s": 9418,
+          "e": 9752
+        },
+        {
+          "w": "tek",
+          "s": 9752,
+          "e": 9999
+        },
+        {
+          "w": "kalır.",
+          "s": 10000,
+          "e": 10436
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_kucukler_on_elma/tr/audio/p13.mp3",
+      "durationMs": 11651,
+      "matchRatio": 1.0,
+      "text": "Elmalar sepete toplanır. Sayı iş bitince de vardır. Çocuk sepeti iki elle tutar. Raf hazırdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Elmalar",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "sepete",
+          "s": 675,
+          "e": 1140
+        },
+        {
+          "w": "toplanır.",
+          "s": 1140,
+          "e": 1794
+        },
+        {
+          "w": "Sayı",
+          "s": 2994,
+          "e": 3357
+        },
+        {
+          "w": "iş",
+          "s": 3357,
+          "e": 3633
+        },
+        {
+          "w": "bitince",
+          "s": 3648,
+          "e": 4142
+        },
+        {
+          "w": "de",
+          "s": 4142,
+          "e": 4301
+        },
+        {
+          "w": "vardır.",
+          "s": 4302,
+          "e": 4883
+        },
+        {
+          "w": "Çocuk",
+          "s": 6075,
+          "e": 6409
+        },
+        {
+          "w": "sepeti",
+          "s": 6409,
+          "e": 6961
+        },
+        {
+          "w": "iki",
+          "s": 6976,
+          "e": 7281
+        },
+        {
+          "w": "elle",
+          "s": 7281,
+          "e": 7644
+        },
+        {
+          "w": "tutar.",
+          "s": 7645,
+          "e": 8110
+        },
+        {
+          "w": "Raf",
+          "s": 9345,
+          "e": 9708
+        },
+        {
+          "w": "hazırdır.",
+          "s": 9723,
+          "e": 10420
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_kucukler_on_elma/tr/audio/p14.mp3",
+      "durationMs": 11337,
+      "matchRatio": 1.0,
+      "text": "Kâğıda on daire boyanır. Kalem yavaş ilerler. Her daire bir elmadır. Resim tamamlanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kâğıda",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "on",
+          "s": 733,
+          "e": 994
+        },
+        {
+          "w": "daire",
+          "s": 994,
+          "e": 1444
+        },
+        {
+          "w": "boyanır.",
+          "s": 1445,
+          "e": 2011
+        },
+        {
+          "w": "Kalem",
+          "s": 3241,
+          "e": 3691
+        },
+        {
+          "w": "yavaş",
+          "s": 3720,
+          "e": 4141
+        },
+        {
+          "w": "ilerler.",
+          "s": 4142,
+          "e": 4796
+        },
+        {
+          "w": "Her",
+          "s": 6017,
+          "e": 6336
+        },
+        {
+          "w": "daire",
+          "s": 6351,
+          "e": 6845
+        },
+        {
+          "w": "bir",
+          "s": 6845,
+          "e": 7033
+        },
+        {
+          "w": "elmadır.",
+          "s": 7034,
+          "e": 7688
+        },
+        {
+          "w": "Resim",
+          "s": 8837,
+          "e": 9273
+        },
+        {
+          "w": "tamamlanır.",
+          "s": 9273,
+          "e": 10086
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_kucukler_on_elma/tr/audio/p15.mp3",
+      "durationMs": 13322,
+      "matchRatio": 1.0,
+      "text": "\"On kaçtır?\" sorusu gelir. \"İki elin parmağı,\" cevabı nettir. Çocuk parmaklarını açar. Sınıf onaylar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "\"On",
+          "s": 108,
+          "e": 282
+        },
+        {
+          "w": "kaçtır?\"",
+          "s": 326,
+          "e": 921
+        },
+        {
+          "w": "sorusu",
+          "s": 2136,
+          "e": 2644
+        },
+        {
+          "w": "gelir.",
+          "s": 2645,
+          "e": 3110
+        },
+        {
+          "w": "\"İki",
+          "s": 4302,
+          "e": 4592
+        },
+        {
+          "w": "elin",
+          "s": 4593,
+          "e": 4869
+        },
+        {
+          "w": "parmağı,\"",
+          "s": 4869,
+          "e": 5523
+        },
+        {
+          "w": "cevabı",
+          "s": 5639,
+          "e": 6191
+        },
+        {
+          "w": "nettir.",
+          "s": 6191,
+          "e": 6786
+        },
+        {
+          "w": "Çocuk",
+          "s": 7965,
+          "e": 8313
+        },
+        {
+          "w": "parmaklarını",
+          "s": 8328,
+          "e": 9156
+        },
+        {
+          "w": "açar.",
+          "s": 9156,
+          "e": 9621
+        },
+        {
+          "w": "Sınıf",
+          "s": 10857,
+          "e": 11322
+        },
+        {
+          "w": "onaylar.",
+          "s": 11351,
+          "e": 12005
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_kucukler_on_elma/tr/audio/p16.mp3",
+      "durationMs": 11363,
+      "matchRatio": 1.0,
+      "text": "Sayı kartları eşleştirilir. Doğru kart gülümsetir. Yanlış kart geri konur. Oyun adil sürer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sayı",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "kartları",
+          "s": 427,
+          "e": 993
+        },
+        {
+          "w": "eşleştirilir.",
+          "s": 994,
+          "e": 2025
+        },
+        {
+          "w": "Doğru",
+          "s": 3183,
+          "e": 3560
+        },
+        {
+          "w": "kart",
+          "s": 3561,
+          "e": 3909
+        },
+        {
+          "w": "gülümsetir.",
+          "s": 3909,
+          "e": 4722
+        },
+        {
+          "w": "Yanlış",
+          "s": 5930,
+          "e": 6482
+        },
+        {
+          "w": "kart",
+          "s": 6482,
+          "e": 6801
+        },
+        {
+          "w": "geri",
+          "s": 6816,
+          "e": 7092
+        },
+        {
+          "w": "konur.",
+          "s": 7093,
+          "e": 7514
+        },
+        {
+          "w": "Oyun",
+          "s": 8735,
+          "e": 9069
+        },
+        {
+          "w": "adil",
+          "s": 9098,
+          "e": 9534
+        },
+        {
+          "w": "sürer.",
+          "s": 9534,
+          "e": 10071
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_kucukler_on_elma/tr/audio/p17.mp3",
+      "durationMs": 10449,
+      "matchRatio": 1.0,
+      "text": "Bir elma yenir: dokuz kalır. Çıkarma tatlıdır. Çocuk \"dokuz\" der. Kabuk çöpe gider.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bir",
+          "s": 108,
+          "e": 355
+        },
+        {
+          "w": "elma",
+          "s": 355,
+          "e": 674
+        },
+        {
+          "w": "yenir:",
+          "s": 675,
+          "e": 1096
+        },
+        {
+          "w": "dokuz",
+          "s": 1270,
+          "e": 1735
+        },
+        {
+          "w": "kalır.",
+          "s": 1736,
+          "e": 2142
+        },
+        {
+          "w": "Çıkarma",
+          "s": 3343,
+          "e": 3880
+        },
+        {
+          "w": "tatlıdır.",
+          "s": 3895,
+          "e": 4563
+        },
+        {
+          "w": "Çocuk",
+          "s": 5755,
+          "e": 6103
+        },
+        {
+          "w": "\"dokuz\"",
+          "s": 6104,
+          "e": 6510
+        },
+        {
+          "w": "der.",
+          "s": 6511,
+          "e": 6859
+        },
+        {
+          "w": "Kabuk",
+          "s": 8052,
+          "e": 8400
+        },
+        {
+          "w": "çöpe",
+          "s": 8430,
+          "e": 8749
+        },
+        {
+          "w": "gider.",
+          "s": 8750,
+          "e": 9229
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_kucukler_on_elma/tr/audio/p18.mp3",
+      "durationMs": 11050,
+      "matchRatio": 1.0,
+      "text": "İki çocuk beşer elma sayar. Toplam on olur. \"Beş ve beş,\" derler. Birlikte gülerler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İki",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "çocuk",
+          "s": 398,
+          "e": 732
+        },
+        {
+          "w": "beşer",
+          "s": 747,
+          "e": 1197
+        },
+        {
+          "w": "elma",
+          "s": 1198,
+          "e": 1517
+        },
+        {
+          "w": "sayar.",
+          "s": 1518,
+          "e": 1997
+        },
+        {
+          "w": "Toplam",
+          "s": 3284,
+          "e": 3807
+        },
+        {
+          "w": "on",
+          "s": 3851,
+          "e": 4039
+        },
+        {
+          "w": "olur.",
+          "s": 4069,
+          "e": 4388
+        },
+        {
+          "w": "\"Beş",
+          "s": 5595,
+          "e": 5987
+        },
+        {
+          "w": "ve",
+          "s": 5988,
+          "e": 6147
+        },
+        {
+          "w": "beş,\"",
+          "s": 6148,
+          "e": 6613
+        },
+        {
+          "w": "derler.",
+          "s": 6671,
+          "e": 7325
+        },
+        {
+          "w": "Birlikte",
+          "s": 8517,
+          "e": 9098
+        },
+        {
+          "w": "gülerler.",
+          "s": 9098,
+          "e": 9810
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_kucukler_on_elma/tr/audio/p19.mp3",
+      "durationMs": 11938,
+      "matchRatio": 1.0,
+      "text": "Evde kaşık sayılır: birden ona. Çocuk çekmeceyi açar. On kaşık sıraya dizilir. Anne aferin der.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Evde",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "kaşık",
+          "s": 486,
+          "e": 834
+        },
+        {
+          "w": "sayılır:",
+          "s": 834,
+          "e": 1415
+        },
+        {
+          "w": "birden",
+          "s": 1619,
+          "e": 2156
+        },
+        {
+          "w": "ona.",
+          "s": 2172,
+          "e": 2491
+        },
+        {
+          "w": "Çocuk",
+          "s": 3735,
+          "e": 4098
+        },
+        {
+          "w": "çekmeceyi",
+          "s": 4113,
+          "e": 4767
+        },
+        {
+          "w": "açar.",
+          "s": 4767,
+          "e": 5217
+        },
+        {
+          "w": "On",
+          "s": 6468,
+          "e": 6642
+        },
+        {
+          "w": "kaşık",
+          "s": 6700,
+          "e": 7092
+        },
+        {
+          "w": "sıraya",
+          "s": 7093,
+          "e": 7529
+        },
+        {
+          "w": "dizilir.",
+          "s": 7529,
+          "e": 8124
+        },
+        {
+          "w": "Anne",
+          "s": 9316,
+          "e": 9679
+        },
+        {
+          "w": "aferin",
+          "s": 9694,
+          "e": 10319
+        },
+        {
+          "w": "der.",
+          "s": 10319,
+          "e": 10667
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_kucukler_on_elma/tr/audio/p20.mp3",
+      "durationMs": 11207,
+      "matchRatio": 1.0,
+      "text": "Yıldızlardan on tane saymaya çalışır. Bazısı kayar. Yeniden dener. Gece derin durur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yıldızlardan",
+          "s": 108,
+          "e": 1081
+        },
+        {
+          "w": "on",
+          "s": 1125,
+          "e": 1372
+        },
+        {
+          "w": "tane",
+          "s": 1372,
+          "e": 1764
+        },
+        {
+          "w": "saymaya",
+          "s": 1765,
+          "e": 2273
+        },
+        {
+          "w": "çalışır.",
+          "s": 2273,
+          "e": 2854
+        },
+        {
+          "w": "Bazısı",
+          "s": 4069,
+          "e": 4708
+        },
+        {
+          "w": "kayar.",
+          "s": 4709,
+          "e": 5174
+        },
+        {
+          "w": "Yeniden",
+          "s": 6453,
+          "e": 7019
+        },
+        {
+          "w": "dener.",
+          "s": 7020,
+          "e": 7485
+        },
+        {
+          "w": "Gece",
+          "s": 8750,
+          "e": 9127
+        },
+        {
+          "w": "derin",
+          "s": 9127,
+          "e": 9504
+        },
+        {
+          "w": "durur.",
+          "s": 9505,
+          "e": 9926
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_kucukler_on_elma/tr/audio/p21.mp3",
+      "durationMs": 10501,
+      "matchRatio": 1.0,
+      "text": "Eller yıkanır. Sabun köpürür. Elma kokusu gider. Musluk kapanır, havlu asılır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "yıkanır.",
+          "s": 587,
+          "e": 1139
+        },
+        {
+          "w": "Sabun",
+          "s": 2354,
+          "e": 2775
+        },
+        {
+          "w": "köpürür.",
+          "s": 2790,
+          "e": 3400
+        },
+        {
+          "w": "Elma",
+          "s": 4607,
+          "e": 4941
+        },
+        {
+          "w": "kokusu",
+          "s": 4941,
+          "e": 5435
+        },
+        {
+          "w": "gider.",
+          "s": 5436,
+          "e": 5930
+        },
+        {
+          "w": "Musluk",
+          "s": 7122,
+          "e": 7514
+        },
+        {
+          "w": "kapanır,",
+          "s": 7514,
+          "e": 8066
+        },
+        {
+          "w": "havlu",
+          "s": 8313,
+          "e": 8705
+        },
+        {
+          "w": "asılır.",
+          "s": 8706,
+          "e": 9272
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_kucukler_on_elma/tr/audio/p22.mp3",
+      "durationMs": 10736,
+      "matchRatio": 1.0,
+      "text": "Sayı kitabı açılır. Sayfalar yavaş çevrilir. On rakamı bulunur. Parmak sayfada durur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sayı",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "kitabı",
+          "s": 442,
+          "e": 892
+        },
+        {
+          "w": "açılır.",
+          "s": 893,
+          "e": 1430
+        },
+        {
+          "w": "Sayfalar",
+          "s": 2645,
+          "e": 3328
+        },
+        {
+          "w": "yavaş",
+          "s": 3328,
+          "e": 3749
+        },
+        {
+          "w": "çevrilir.",
+          "s": 3750,
+          "e": 4462
+        },
+        {
+          "w": "On",
+          "s": 5639,
+          "e": 5813
+        },
+        {
+          "w": "rakamı",
+          "s": 5872,
+          "e": 6308
+        },
+        {
+          "w": "bulunur.",
+          "s": 6308,
+          "e": 6845
+        },
+        {
+          "w": "Parmak",
+          "s": 8066,
+          "e": 8502
+        },
+        {
+          "w": "sayfada",
+          "s": 8502,
+          "e": 9083
+        },
+        {
+          "w": "durur.",
+          "s": 9084,
+          "e": 9505
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_kucukler_on_elma/tr/audio/p23.mp3",
+      "durationMs": 10527,
+      "matchRatio": 1.0,
+      "text": "Yatmadan önce ona kadar sayar. Uyku gelir. Ses yavaşlar. Gözler kapanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yatmadan",
+          "s": 108,
+          "e": 791
+        },
+        {
+          "w": "önce",
+          "s": 805,
+          "e": 1197
+        },
+        {
+          "w": "ona",
+          "s": 1256,
+          "e": 1546
+        },
+        {
+          "w": "kadar",
+          "s": 1547,
+          "e": 1983
+        },
+        {
+          "w": "sayar.",
+          "s": 1983,
+          "e": 2448
+        },
+        {
+          "w": "Uyku",
+          "s": 3720,
+          "e": 4039
+        },
+        {
+          "w": "gelir.",
+          "s": 4040,
+          "e": 4519
+        },
+        {
+          "w": "Ses",
+          "s": 5697,
+          "e": 6103
+        },
+        {
+          "w": "yavaşlar.",
+          "s": 6119,
+          "e": 6889
+        },
+        {
+          "w": "Gözler",
+          "s": 8139,
+          "e": 8720
+        },
+        {
+          "w": "kapanır.",
+          "s": 8720,
+          "e": 9286
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_kucukler_on_elma/tr/audio/p24.mp3",
+      "durationMs": 10789,
+      "matchRatio": 1.0,
+      "text": "Teşekkür eder: elmalara, parmaklara. Minnet sıcaktır. Anne kucaklar. Gün biter.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Teşekkür",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "eder:",
+          "s": 660,
+          "e": 1066
+        },
+        {
+          "w": "elmalara,",
+          "s": 1256,
+          "e": 1881
+        },
+        {
+          "w": "parmaklara.",
+          "s": 1954,
+          "e": 2753
+        },
+        {
+          "w": "Minnet",
+          "s": 3968,
+          "e": 4404
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 4404,
+          "e": 5159
+        },
+        {
+          "w": "Anne",
+          "s": 6380,
+          "e": 6699
+        },
+        {
+          "w": "kucaklar.",
+          "s": 6700,
+          "e": 7426
+        },
+        {
+          "w": "Gün",
+          "s": 8691,
+          "e": 8967
+        },
+        {
+          "w": "biter.",
+          "s": 8982,
+          "e": 9548
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_kucukler_on_elma/tr/audio/p25.mp3",
+      "durationMs": 9874,
+      "matchRatio": 1.0,
+      "text": "Uyku derinleşir. Sayılar rüyada yürür. Çocuk gülümser. Oda sessizdir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Uyku",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "derinleşir.",
+          "s": 398,
+          "e": 1197
+        },
+        {
+          "w": "Sayılar",
+          "s": 2383,
+          "e": 3022
+        },
+        {
+          "w": "rüyada",
+          "s": 3023,
+          "e": 3589
+        },
+        {
+          "w": "yürür.",
+          "s": 3590,
+          "e": 4026
+        },
+        {
+          "w": "Çocuk",
+          "s": 5232,
+          "e": 5580
+        },
+        {
+          "w": "gülümser.",
+          "s": 5581,
+          "e": 6278
+        },
+        {
+          "w": "Oda",
+          "s": 7514,
+          "e": 7819
+        },
+        {
+          "w": "sessizdir.",
+          "s": 7819,
+          "e": 8662
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_kucukler_on_elma/tr/audio/p26.mp3",
+      "durationMs": 10371,
+      "matchRatio": 1.0,
+      "text": "On tamamdır. İyi geceler, küçük sayman. Yorgan çekilir. Yıldızlar yanar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "On",
+          "s": 108,
+          "e": 296
+        },
+        {
+          "w": "tamamdır.",
+          "s": 340,
+          "e": 1037
+        },
+        {
+          "w": "İyi",
+          "s": 2252,
+          "e": 2542
+        },
+        {
+          "w": "geceler,",
+          "s": 2543,
+          "e": 3168
+        },
+        {
+          "w": "küçük",
+          "s": 3299,
+          "e": 3676
+        },
+        {
+          "w": "sayman.",
+          "s": 3677,
+          "e": 4272
+        },
+        {
+          "w": "Yorgan",
+          "s": 5465,
+          "e": 6017
+        },
+        {
+          "w": "çekilir.",
+          "s": 6017,
+          "e": 6627
+        },
+        {
+          "w": "Yıldızlar",
+          "s": 7805,
+          "e": 8633
+        },
+        {
+          "w": "yanar.",
+          "s": 8633,
+          "e": 9098
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_kucukler_on_elma/tr/audio/p27.mp3",
+      "durationMs": 11886,
+      "matchRatio": 1.0,
+      "text": "Pekiştirme: yumrukta beş, açınca on hayali. Çocuk dener. Parmaklar doğrular. Öğrenme pekişir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pekiştirme:",
+          "s": 108,
+          "e": 936
+        },
+        {
+          "w": "yumrukta",
+          "s": 1198,
+          "e": 1706
+        },
+        {
+          "w": "beş,",
+          "s": 1706,
+          "e": 2112
+        },
+        {
+          "w": "açınca",
+          "s": 2201,
+          "e": 2753
+        },
+        {
+          "w": "on",
+          "s": 2782,
+          "e": 3029
+        },
+        {
+          "w": "hayali.",
+          "s": 3029,
+          "e": 3624
+        },
+        {
+          "w": "Çocuk",
+          "s": 4825,
+          "e": 5173
+        },
+        {
+          "w": "dener.",
+          "s": 5188,
+          "e": 5667
+        },
+        {
+          "w": "Parmaklar",
+          "s": 6889,
+          "e": 7601
+        },
+        {
+          "w": "doğrular.",
+          "s": 7601,
+          "e": 8226
+        },
+        {
+          "w": "Öğrenme",
+          "s": 9462,
+          "e": 9999
+        },
+        {
+          "w": "pekişir.",
+          "s": 10014,
+          "e": 10653
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_kucukler_on_elma/tr/audio/p28.mp3",
+      "durationMs": 10423,
+      "matchRatio": 1.0,
+      "text": "Sayı şarkısı söylenir. Tempo yavaştır. Birden ona çıkılır. Alkış yumuşaktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sayı",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "şarkısı",
+          "s": 456,
+          "e": 1022
+        },
+        {
+          "w": "söylenir.",
+          "s": 1023,
+          "e": 1706
+        },
+        {
+          "w": "Tempo",
+          "s": 2906,
+          "e": 3400
+        },
+        {
+          "w": "yavaştır.",
+          "s": 3401,
+          "e": 4127
+        },
+        {
+          "w": "Birden",
+          "s": 5319,
+          "e": 5827
+        },
+        {
+          "w": "ona",
+          "s": 5857,
+          "e": 6104
+        },
+        {
+          "w": "çıkılır.",
+          "s": 6104,
+          "e": 6656
+        },
+        {
+          "w": "Alkış",
+          "s": 7877,
+          "e": 8400
+        },
+        {
+          "w": "yumuşaktır.",
+          "s": 8401,
+          "e": 9200
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_kucukler_on_elma/tr/audio/p29.mp3",
+      "durationMs": 10240,
+      "matchRatio": 1.0,
+      "text": "Gurur yumuşak olur. Gülümseme kalır. On sayısı yerleşmiştir. Çocuk mutludur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gurur",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "yumuşak",
+          "s": 500,
+          "e": 1008
+        },
+        {
+          "w": "olur.",
+          "s": 1023,
+          "e": 1400
+        },
+        {
+          "w": "Gülümseme",
+          "s": 2616,
+          "e": 3284
+        },
+        {
+          "w": "kalır.",
+          "s": 3299,
+          "e": 3749
+        },
+        {
+          "w": "On",
+          "s": 4941,
+          "e": 5115
+        },
+        {
+          "w": "sayısı",
+          "s": 5174,
+          "e": 5697
+        },
+        {
+          "w": "yerleşmiştir.",
+          "s": 5697,
+          "e": 6787
+        },
+        {
+          "w": "Çocuk",
+          "s": 8023,
+          "e": 8371
+        },
+        {
+          "w": "mutludur.",
+          "s": 8386,
+          "e": 9025
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_kucukler_on_elma/tr/audio/p30.mp3",
+      "durationMs": 10919,
+      "matchRatio": 1.0,
+      "text": "Sabah yeni sayılar vardır. İyi geceler. Küçük sayman dinlenir. Yorgan sıcaktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sabah",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "yeni",
+          "s": 616,
+          "e": 935
+        },
+        {
+          "w": "sayılar",
+          "s": 936,
+          "e": 1531
+        },
+        {
+          "w": "vardır.",
+          "s": 1532,
+          "e": 2113
+        },
+        {
+          "w": "İyi",
+          "s": 3343,
+          "e": 3677
+        },
+        {
+          "w": "geceler.",
+          "s": 3677,
+          "e": 4360
+        },
+        {
+          "w": "Küçük",
+          "s": 5581,
+          "e": 5915
+        },
+        {
+          "w": "sayman",
+          "s": 5915,
+          "e": 6452
+        },
+        {
+          "w": "dinlenir.",
+          "s": 6453,
+          "e": 7092
+        },
+        {
+          "w": "Yorgan",
+          "s": 8284,
+          "e": 8879
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 8880,
+          "e": 9635
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2009 @@
+{
+  "bookId": "tr_kucukler_saglikli",
+  "language": "tr",
+  "title": "Sağlıklı Alışkanlıklar",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_kucukler_saglikli/tr/audio/p01.mp3",
+      "durationMs": 11259,
+      "matchRatio": 1.0,
+      "text": "Sabah ayna. Diş fırçası bekler. Sağlıklı alışkanlıklar başlar. Çocuk fırçayı eline alır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sabah",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "ayna.",
+          "s": 602,
+          "e": 1052
+        },
+        {
+          "w": "Diş",
+          "s": 2311,
+          "e": 2630
+        },
+        {
+          "w": "fırçası",
+          "s": 2630,
+          "e": 3138
+        },
+        {
+          "w": "bekler.",
+          "s": 3139,
+          "e": 3691
+        },
+        {
+          "w": "Sağlıklı",
+          "s": 4927,
+          "e": 5508
+        },
+        {
+          "w": "alışkanlıklar",
+          "s": 5508,
+          "e": 6496
+        },
+        {
+          "w": "başlar.",
+          "s": 6497,
+          "e": 7049
+        },
+        {
+          "w": "Çocuk",
+          "s": 8313,
+          "e": 8676
+        },
+        {
+          "w": "fırçayı",
+          "s": 8677,
+          "e": 9243
+        },
+        {
+          "w": "eline",
+          "s": 9244,
+          "e": 9650
+        },
+        {
+          "w": "alır.",
+          "s": 9651,
+          "e": 10043
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_kucukler_saglikli/tr/audio/p02.mp3",
+      "durationMs": 11546,
+      "matchRatio": 1.0,
+      "text": "Dişler yuvarlak hareketle fırçalanır. İki dakika sabır ister. Zamanlayıcı tıklar. Köpük akar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dişler",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "yuvarlak",
+          "s": 660,
+          "e": 1183
+        },
+        {
+          "w": "hareketle",
+          "s": 1183,
+          "e": 1822
+        },
+        {
+          "w": "fırçalanır.",
+          "s": 1823,
+          "e": 2593
+        },
+        {
+          "w": "İki",
+          "s": 3808,
+          "e": 4040
+        },
+        {
+          "w": "dakika",
+          "s": 4055,
+          "e": 4578
+        },
+        {
+          "w": "sabır",
+          "s": 4578,
+          "e": 4955
+        },
+        {
+          "w": "ister.",
+          "s": 4956,
+          "e": 5522
+        },
+        {
+          "w": "Zamanlayıcı",
+          "s": 6758,
+          "e": 7557
+        },
+        {
+          "w": "tıklar.",
+          "s": 7572,
+          "e": 8095
+        },
+        {
+          "w": "Köpük",
+          "s": 9345,
+          "e": 9751
+        },
+        {
+          "w": "akar.",
+          "s": 9767,
+          "e": 10261
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_kucukler_saglikli/tr/audio/p03.mp3",
+      "durationMs": 10945,
+      "matchRatio": 1.0,
+      "text": "Eller sabunla yıkanır. Şarkı bitene kadar köpük kalır. Avuçlar ovuşturulur. Su durulanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "sabunla",
+          "s": 573,
+          "e": 1081
+        },
+        {
+          "w": "yıkanır.",
+          "s": 1081,
+          "e": 1647
+        },
+        {
+          "w": "Şarkı",
+          "s": 2863,
+          "e": 3313
+        },
+        {
+          "w": "bitene",
+          "s": 3328,
+          "e": 3749
+        },
+        {
+          "w": "kadar",
+          "s": 3750,
+          "e": 4142
+        },
+        {
+          "w": "köpük",
+          "s": 4142,
+          "e": 4476
+        },
+        {
+          "w": "kalır.",
+          "s": 4476,
+          "e": 4897
+        },
+        {
+          "w": "Avuçlar",
+          "s": 6119,
+          "e": 6744
+        },
+        {
+          "w": "ovuşturulur.",
+          "s": 6758,
+          "e": 7601
+        },
+        {
+          "w": "Su",
+          "s": 8793,
+          "e": 8981
+        },
+        {
+          "w": "durulanır.",
+          "s": 8997,
+          "e": 9694
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_kucukler_saglikli/tr/audio/p04.mp3",
+      "durationMs": 11207,
+      "matchRatio": 1.0,
+      "text": "Tırnak araları da ovulur. Ayrıntı önemlidir. Çocuk tırnaklarını gösterir. Öğretmen aferin der.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Tırnak",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "araları",
+          "s": 515,
+          "e": 965
+        },
+        {
+          "w": "da",
+          "s": 965,
+          "e": 1124
+        },
+        {
+          "w": "ovulur.",
+          "s": 1140,
+          "e": 1663
+        },
+        {
+          "w": "Ayrıntı",
+          "s": 2877,
+          "e": 3472
+        },
+        {
+          "w": "önemlidir.",
+          "s": 3473,
+          "e": 4228
+        },
+        {
+          "w": "Çocuk",
+          "s": 5406,
+          "e": 5783
+        },
+        {
+          "w": "tırnaklarını",
+          "s": 5799,
+          "e": 6525
+        },
+        {
+          "w": "gösterir.",
+          "s": 6526,
+          "e": 7209
+        },
+        {
+          "w": "Öğretmen",
+          "s": 8357,
+          "e": 8952
+        },
+        {
+          "w": "aferin",
+          "s": 8982,
+          "e": 9577
+        },
+        {
+          "w": "der.",
+          "s": 9578,
+          "e": 9926
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_kucukler_saglikli/tr/audio/p05.mp3",
+      "durationMs": 10789,
+      "matchRatio": 1.0,
+      "text": "Kahvaltıda meyve seçilir. Şeker yerine renk gelir. Elma dilimlenir. Tat taze kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kahvaltıda",
+          "s": 108,
+          "e": 921
+        },
+        {
+          "w": "meyve",
+          "s": 922,
+          "e": 1299
+        },
+        {
+          "w": "seçilir.",
+          "s": 1300,
+          "e": 1925
+        },
+        {
+          "w": "Şeker",
+          "s": 3154,
+          "e": 3691
+        },
+        {
+          "w": "yerine",
+          "s": 3691,
+          "e": 4097
+        },
+        {
+          "w": "renk",
+          "s": 4098,
+          "e": 4403
+        },
+        {
+          "w": "gelir.",
+          "s": 4404,
+          "e": 4869
+        },
+        {
+          "w": "Elma",
+          "s": 6075,
+          "e": 6438
+        },
+        {
+          "w": "dilimlenir.",
+          "s": 6438,
+          "e": 7193
+        },
+        {
+          "w": "Tat",
+          "s": 8401,
+          "e": 8633
+        },
+        {
+          "w": "taze",
+          "s": 8648,
+          "e": 9098
+        },
+        {
+          "w": "kalır.",
+          "s": 9113,
+          "e": 9534
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_kucukler_saglikli/tr/audio/p06.mp3",
+      "durationMs": 10423,
+      "matchRatio": 1.0,
+      "text": "Su şişesi doldurulur. Su dosttur. Kapak sıkı kapanır. Çocuk şişeyi çantaya koyar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Su",
+          "s": 108,
+          "e": 296
+        },
+        {
+          "w": "şişesi",
+          "s": 311,
+          "e": 819
+        },
+        {
+          "w": "doldurulur.",
+          "s": 820,
+          "e": 1561
+        },
+        {
+          "w": "Su",
+          "s": 2761,
+          "e": 2935
+        },
+        {
+          "w": "dosttur.",
+          "s": 2979,
+          "e": 3618
+        },
+        {
+          "w": "Kapak",
+          "s": 4781,
+          "e": 5173
+        },
+        {
+          "w": "sıkı",
+          "s": 5174,
+          "e": 5479
+        },
+        {
+          "w": "kapanır.",
+          "s": 5479,
+          "e": 6060
+        },
+        {
+          "w": "Çocuk",
+          "s": 7267,
+          "e": 7615
+        },
+        {
+          "w": "şişeyi",
+          "s": 7616,
+          "e": 8095
+        },
+        {
+          "w": "çantaya",
+          "s": 8095,
+          "e": 8632
+        },
+        {
+          "w": "koyar.",
+          "s": 8648,
+          "e": 9127
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_kucukler_saglikli/tr/audio/p07.mp3",
+      "durationMs": 9796,
+      "matchRatio": 1.0,
+      "text": "Kısa hareket: zıpla, dengede dur. Beden uyanır. Kalp hızlı atar, sonra sakinleşir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kısa",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "hareket:",
+          "s": 413,
+          "e": 936
+        },
+        {
+          "w": "zıpla,",
+          "s": 1140,
+          "e": 1663
+        },
+        {
+          "w": "dengede",
+          "s": 1736,
+          "e": 2273
+        },
+        {
+          "w": "dur.",
+          "s": 2273,
+          "e": 2549
+        },
+        {
+          "w": "Beden",
+          "s": 3764,
+          "e": 4185
+        },
+        {
+          "w": "uyanır.",
+          "s": 4200,
+          "e": 4708
+        },
+        {
+          "w": "Kalp",
+          "s": 5930,
+          "e": 6235
+        },
+        {
+          "w": "hızlı",
+          "s": 6264,
+          "e": 6641
+        },
+        {
+          "w": "atar,",
+          "s": 6642,
+          "e": 7107
+        },
+        {
+          "w": "sonra",
+          "s": 7252,
+          "e": 7673
+        },
+        {
+          "w": "sakinleşir.",
+          "s": 7674,
+          "e": 8560
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_kucukler_saglikli/tr/audio/p08.mp3",
+      "durationMs": 11233,
+      "matchRatio": 1.0,
+      "text": "Gece uykusu da sağlıktır. Erken yatmak planlanır. Saat gösterilir. Çocuk başını sallar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gece",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "uykusu",
+          "s": 486,
+          "e": 994
+        },
+        {
+          "w": "da",
+          "s": 994,
+          "e": 1168
+        },
+        {
+          "w": "sağlıktır.",
+          "s": 1169,
+          "e": 1953
+        },
+        {
+          "w": "Erken",
+          "s": 3139,
+          "e": 3633
+        },
+        {
+          "w": "yatmak",
+          "s": 3648,
+          "e": 4127
+        },
+        {
+          "w": "planlanır.",
+          "s": 4142,
+          "e": 4926
+        },
+        {
+          "w": "Saat",
+          "s": 6148,
+          "e": 6482
+        },
+        {
+          "w": "gösterilir.",
+          "s": 6540,
+          "e": 7339
+        },
+        {
+          "w": "Çocuk",
+          "s": 8517,
+          "e": 8865
+        },
+        {
+          "w": "başını",
+          "s": 8866,
+          "e": 9316
+        },
+        {
+          "w": "sallar.",
+          "s": 9316,
+          "e": 9926
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_kucukler_saglikli/tr/audio/p09.mp3",
+      "durationMs": 10789,
+      "matchRatio": 1.0,
+      "text": "Öksürünce dirsek kullanılır. Mikroplar uçmasın. Çocuk prova eder. Öğretmen onaylar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öksürünce",
+          "s": 108,
+          "e": 820
+        },
+        {
+          "w": "dirsek",
+          "s": 820,
+          "e": 1270
+        },
+        {
+          "w": "kullanılır.",
+          "s": 1285,
+          "e": 2011
+        },
+        {
+          "w": "Mikroplar",
+          "s": 3226,
+          "e": 3923
+        },
+        {
+          "w": "uçmasın.",
+          "s": 3924,
+          "e": 4563
+        },
+        {
+          "w": "Çocuk",
+          "s": 5755,
+          "e": 6118
+        },
+        {
+          "w": "prova",
+          "s": 6119,
+          "e": 6555
+        },
+        {
+          "w": "eder.",
+          "s": 6555,
+          "e": 7005
+        },
+        {
+          "w": "Öğretmen",
+          "s": 8197,
+          "e": 8807
+        },
+        {
+          "w": "onaylar.",
+          "s": 8837,
+          "e": 9505
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_kucukler_saglikli/tr/audio/p10.mp3",
+      "durationMs": 11572,
+      "matchRatio": 1.0,
+      "text": "Burnunu sil, çöpe at, el yıka. Zincir tamamlanır. Üç adım sırayla yapılır. Hijyen korunur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Burnunu",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "sil,",
+          "s": 602,
+          "e": 1023
+        },
+        {
+          "w": "çöpe",
+          "s": 1111,
+          "e": 1488
+        },
+        {
+          "w": "at,",
+          "s": 1503,
+          "e": 1764
+        },
+        {
+          "w": "el",
+          "s": 2012,
+          "e": 2230
+        },
+        {
+          "w": "yıka.",
+          "s": 2230,
+          "e": 2578
+        },
+        {
+          "w": "Zincir",
+          "s": 3793,
+          "e": 4345
+        },
+        {
+          "w": "tamamlanır.",
+          "s": 4345,
+          "e": 5129
+        },
+        {
+          "w": "Üç",
+          "s": 6366,
+          "e": 6511
+        },
+        {
+          "w": "adım",
+          "s": 6613,
+          "e": 6903
+        },
+        {
+          "w": "sırayla",
+          "s": 6918,
+          "e": 7426
+        },
+        {
+          "w": "yapılır.",
+          "s": 7427,
+          "e": 7964
+        },
+        {
+          "w": "Hijyen",
+          "s": 9200,
+          "e": 9723
+        },
+        {
+          "w": "korunur.",
+          "s": 9723,
+          "e": 10333
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_kucukler_saglikli/tr/audio/p11.mp3",
+      "durationMs": 10632,
+      "matchRatio": 1.0,
+      "text": "Soru: \"Yemekten önce?\" Cevap: \"El yıkarız.\" Çocuk cevaplar. Sınıf tekrarlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Soru:",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "\"Yemekten",
+          "s": 805,
+          "e": 1430
+        },
+        {
+          "w": "önce?\"",
+          "s": 1430,
+          "e": 1851
+        },
+        {
+          "w": "Cevap:",
+          "s": 3052,
+          "e": 3546
+        },
+        {
+          "w": "\"El",
+          "s": 3779,
+          "e": 3997
+        },
+        {
+          "w": "yıkarız.\"",
+          "s": 4011,
+          "e": 4636
+        },
+        {
+          "w": "Çocuk",
+          "s": 5799,
+          "e": 6147
+        },
+        {
+          "w": "cevaplar.",
+          "s": 6162,
+          "e": 6874
+        },
+        {
+          "w": "Sınıf",
+          "s": 8110,
+          "e": 8531
+        },
+        {
+          "w": "tekrarlar.",
+          "s": 8546,
+          "e": 9345
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_kucukler_saglikli/tr/audio/p12.mp3",
+      "durationMs": 11024,
+      "matchRatio": 1.0,
+      "text": "Banyo köpüğü yükselir. Temizlik eğlenceli olabilir. Oyuncak ördek yüzer. Su ılık tutulur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Banyo",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "köpüğü",
+          "s": 529,
+          "e": 965
+        },
+        {
+          "w": "yükselir.",
+          "s": 980,
+          "e": 1634
+        },
+        {
+          "w": "Temizlik",
+          "s": 2819,
+          "e": 3356
+        },
+        {
+          "w": "eğlenceli",
+          "s": 3372,
+          "e": 4055
+        },
+        {
+          "w": "olabilir.",
+          "s": 4055,
+          "e": 4709
+        },
+        {
+          "w": "Oyuncak",
+          "s": 5915,
+          "e": 6438
+        },
+        {
+          "w": "ördek",
+          "s": 6468,
+          "e": 6933
+        },
+        {
+          "w": "yüzer.",
+          "s": 6933,
+          "e": 7470
+        },
+        {
+          "w": "Su",
+          "s": 8720,
+          "e": 8938
+        },
+        {
+          "w": "ılık",
+          "s": 8982,
+          "e": 9272
+        },
+        {
+          "w": "tutulur.",
+          "s": 9287,
+          "e": 9824
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_kucukler_saglikli/tr/audio/p13.mp3",
+      "durationMs": 10371,
+      "matchRatio": 1.0,
+      "text": "Temiz tişört giyilir. Kirli sepete gider. Çocuk düğmeleri ilikler. Ayna gülümser.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Temiz",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "tişört",
+          "s": 515,
+          "e": 980
+        },
+        {
+          "w": "giyilir.",
+          "s": 994,
+          "e": 1502
+        },
+        {
+          "w": "Kirli",
+          "s": 2688,
+          "e": 3036
+        },
+        {
+          "w": "sepete",
+          "s": 3037,
+          "e": 3545
+        },
+        {
+          "w": "gider.",
+          "s": 3546,
+          "e": 4025
+        },
+        {
+          "w": "Çocuk",
+          "s": 5218,
+          "e": 5566
+        },
+        {
+          "w": "düğmeleri",
+          "s": 5566,
+          "e": 6234
+        },
+        {
+          "w": "ilikler.",
+          "s": 6235,
+          "e": 6830
+        },
+        {
+          "w": "Ayna",
+          "s": 8052,
+          "e": 8371
+        },
+        {
+          "w": "gülümser.",
+          "s": 8372,
+          "e": 9098
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_kucukler_saglikli/tr/audio/p14.mp3",
+      "durationMs": 11363,
+      "matchRatio": 1.0,
+      "text": "Tabakta yeşil yaprak vardır. Renk denge demektir. Çocuk bir yaprak yer. Lezzet taze kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Tabakta",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "yeşil",
+          "s": 631,
+          "e": 1110
+        },
+        {
+          "w": "yaprak",
+          "s": 1111,
+          "e": 1561
+        },
+        {
+          "w": "vardır.",
+          "s": 1576,
+          "e": 2171
+        },
+        {
+          "w": "Renk",
+          "s": 3357,
+          "e": 3691
+        },
+        {
+          "w": "denge",
+          "s": 3720,
+          "e": 4156
+        },
+        {
+          "w": "demektir.",
+          "s": 4156,
+          "e": 4882
+        },
+        {
+          "w": "Çocuk",
+          "s": 6133,
+          "e": 6481
+        },
+        {
+          "w": "bir",
+          "s": 6497,
+          "e": 6715
+        },
+        {
+          "w": "yaprak",
+          "s": 6715,
+          "e": 7194
+        },
+        {
+          "w": "yer.",
+          "s": 7194,
+          "e": 7513
+        },
+        {
+          "w": "Lezzet",
+          "s": 8720,
+          "e": 9272
+        },
+        {
+          "w": "taze",
+          "s": 9273,
+          "e": 9694
+        },
+        {
+          "w": "kalır.",
+          "s": 9709,
+          "e": 10115
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_kucukler_saglikli/tr/audio/p15.mp3",
+      "durationMs": 11520,
+      "matchRatio": 1.0,
+      "text": "Merdiven yürümek asansöre tercih edilir. Adımlar sayılır. Nefes düzenli kalır. Kapıya varılır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Merdiven",
+          "s": 108,
+          "e": 762
+        },
+        {
+          "w": "yürümek",
+          "s": 762,
+          "e": 1198
+        },
+        {
+          "w": "asansöre",
+          "s": 1212,
+          "e": 1909
+        },
+        {
+          "w": "tercih",
+          "s": 1910,
+          "e": 2404
+        },
+        {
+          "w": "edilir.",
+          "s": 2404,
+          "e": 2941
+        },
+        {
+          "w": "Adımlar",
+          "s": 4200,
+          "e": 4795
+        },
+        {
+          "w": "sayılır.",
+          "s": 4796,
+          "e": 5406
+        },
+        {
+          "w": "Nefes",
+          "s": 6642,
+          "e": 7063
+        },
+        {
+          "w": "düzenli",
+          "s": 7063,
+          "e": 7586
+        },
+        {
+          "w": "kalır.",
+          "s": 7587,
+          "e": 8037
+        },
+        {
+          "w": "Kapıya",
+          "s": 9244,
+          "e": 9723
+        },
+        {
+          "w": "varılır.",
+          "s": 9723,
+          "e": 10275
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_kucukler_saglikli/tr/audio/p16.mp3",
+      "durationMs": 11102,
+      "matchRatio": 1.0,
+      "text": "Eve gelince eller yıkanır. Dışarı mikrobu içeride kalmasın. Sabun köpürür. Havlu asılır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eve",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "gelince",
+          "s": 384,
+          "e": 950
+        },
+        {
+          "w": "eller",
+          "s": 951,
+          "e": 1459
+        },
+        {
+          "w": "yıkanır.",
+          "s": 1459,
+          "e": 1996
+        },
+        {
+          "w": "Dışarı",
+          "s": 3212,
+          "e": 3648
+        },
+        {
+          "w": "mikrobu",
+          "s": 3648,
+          "e": 4142
+        },
+        {
+          "w": "içeride",
+          "s": 4142,
+          "e": 4607
+        },
+        {
+          "w": "kalmasın.",
+          "s": 4622,
+          "e": 5334
+        },
+        {
+          "w": "Sabun",
+          "s": 6555,
+          "e": 6976
+        },
+        {
+          "w": "köpürür.",
+          "s": 6991,
+          "e": 7601
+        },
+        {
+          "w": "Havlu",
+          "s": 8808,
+          "e": 9273
+        },
+        {
+          "w": "asılır.",
+          "s": 9273,
+          "e": 9854
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_kucukler_saglikli/tr/audio/p17.mp3",
+      "durationMs": 11207,
+      "matchRatio": 1.0,
+      "text": "Sağlık kitabı açılır. Resimler nettir. Diş fırçası sayfası bulunur. Çocuk parmağını basar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sağlık",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "kitabı",
+          "s": 602,
+          "e": 1038
+        },
+        {
+          "w": "açılır.",
+          "s": 1038,
+          "e": 1575
+        },
+        {
+          "w": "Resimler",
+          "s": 2790,
+          "e": 3487
+        },
+        {
+          "w": "nettir.",
+          "s": 3488,
+          "e": 4083
+        },
+        {
+          "w": "Diş",
+          "s": 5290,
+          "e": 5624
+        },
+        {
+          "w": "fırçası",
+          "s": 5639,
+          "e": 6118
+        },
+        {
+          "w": "sayfası",
+          "s": 6119,
+          "e": 6700
+        },
+        {
+          "w": "bulunur.",
+          "s": 6700,
+          "e": 7194
+        },
+        {
+          "w": "Çocuk",
+          "s": 8401,
+          "e": 8735
+        },
+        {
+          "w": "parmağını",
+          "s": 8750,
+          "e": 9389
+        },
+        {
+          "w": "basar.",
+          "s": 9389,
+          "e": 9897
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_kucukler_saglikli/tr/audio/p18.mp3",
+      "durationMs": 11468,
+      "matchRatio": 1.0,
+      "text": "Niyet edilir: \"Yarın da fırçalayacağım.\" Söz yumuşak tutulur. Yıldızlar dinler. Uyku yaklaşır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Niyet",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "edilir:",
+          "s": 427,
+          "e": 935
+        },
+        {
+          "w": "\"Yarın",
+          "s": 1183,
+          "e": 1531
+        },
+        {
+          "w": "da",
+          "s": 1532,
+          "e": 1691
+        },
+        {
+          "w": "fırçalayacağım.\"",
+          "s": 1692,
+          "e": 2680
+        },
+        {
+          "w": "Söz",
+          "s": 3953,
+          "e": 4345
+        },
+        {
+          "w": "yumuşak",
+          "s": 4360,
+          "e": 4868
+        },
+        {
+          "w": "tutulur.",
+          "s": 4883,
+          "e": 5391
+        },
+        {
+          "w": "Yıldızlar",
+          "s": 6584,
+          "e": 7383
+        },
+        {
+          "w": "dinler.",
+          "s": 7383,
+          "e": 7949
+        },
+        {
+          "w": "Uyku",
+          "s": 9200,
+          "e": 9519
+        },
+        {
+          "w": "yaklaşır.",
+          "s": 9534,
+          "e": 10246
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_kucukler_saglikli/tr/audio/p19.mp3",
+      "durationMs": 9900,
+      "matchRatio": 1.0,
+      "text": "Teşekkür eder: bedene. Minnet sıcaktır. Anne kucaklar. Gün kapanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Teşekkür",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "eder:",
+          "s": 689,
+          "e": 1095
+        },
+        {
+          "w": "bedene.",
+          "s": 1270,
+          "e": 1807
+        },
+        {
+          "w": "Minnet",
+          "s": 2994,
+          "e": 3430
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 3430,
+          "e": 4185
+        },
+        {
+          "w": "Anne",
+          "s": 5406,
+          "e": 5725
+        },
+        {
+          "w": "kucaklar.",
+          "s": 5726,
+          "e": 6452
+        },
+        {
+          "w": "Gün",
+          "s": 7718,
+          "e": 7979
+        },
+        {
+          "w": "kapanır.",
+          "s": 7994,
+          "e": 8633
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_kucukler_saglikli/tr/audio/p20.mp3",
+      "durationMs": 10136,
+      "matchRatio": 1.0,
+      "text": "Yorgan çekilir. Uyku sağlığın parçasıdır. Oda loş tutulur. Gözler kapanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yorgan",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "çekilir.",
+          "s": 660,
+          "e": 1270
+        },
+        {
+          "w": "Uyku",
+          "s": 2456,
+          "e": 2761
+        },
+        {
+          "w": "sağlığın",
+          "s": 2761,
+          "e": 3371
+        },
+        {
+          "w": "parçasıdır.",
+          "s": 3386,
+          "e": 4243
+        },
+        {
+          "w": "Oda",
+          "s": 5406,
+          "e": 5696
+        },
+        {
+          "w": "loş",
+          "s": 5712,
+          "e": 6060
+        },
+        {
+          "w": "tutulur.",
+          "s": 6061,
+          "e": 6569
+        },
+        {
+          "w": "Gözler",
+          "s": 7747,
+          "e": 8328
+        },
+        {
+          "w": "kapanır.",
+          "s": 8328,
+          "e": 8894
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_kucukler_saglikli/tr/audio/p21.mp3",
+      "durationMs": 10162,
+      "matchRatio": 1.0,
+      "text": "İyi geceler denir. Oda loş kalır. Kapı aralık bırakılır. Nefes yavaşlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İyi",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "geceler",
+          "s": 442,
+          "e": 1081
+        },
+        {
+          "w": "denir.",
+          "s": 1081,
+          "e": 1531
+        },
+        {
+          "w": "Oda",
+          "s": 2761,
+          "e": 3051
+        },
+        {
+          "w": "loş",
+          "s": 3066,
+          "e": 3429
+        },
+        {
+          "w": "kalır.",
+          "s": 3430,
+          "e": 3836
+        },
+        {
+          "w": "Kapı",
+          "s": 5058,
+          "e": 5348
+        },
+        {
+          "w": "aralık",
+          "s": 5363,
+          "e": 5784
+        },
+        {
+          "w": "bırakılır.",
+          "s": 5799,
+          "e": 6438
+        },
+        {
+          "w": "Nefes",
+          "s": 7616,
+          "e": 8110
+        },
+        {
+          "w": "yavaşlar.",
+          "s": 8110,
+          "e": 8851
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_kucukler_saglikli/tr/audio/p22.mp3",
+      "durationMs": 10162,
+      "matchRatio": 1.0,
+      "text": "Temiz çorap hazırlanır. Çift bulunur. Ayakkabı yanına konur. Sabah kolaylaşır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Temiz",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "çorap",
+          "s": 500,
+          "e": 877
+        },
+        {
+          "w": "hazırlanır.",
+          "s": 893,
+          "e": 1648
+        },
+        {
+          "w": "Çift",
+          "s": 2863,
+          "e": 3182
+        },
+        {
+          "w": "bulunur.",
+          "s": 3197,
+          "e": 3734
+        },
+        {
+          "w": "Ayakkabı",
+          "s": 4912,
+          "e": 5522
+        },
+        {
+          "w": "yanına",
+          "s": 5523,
+          "e": 5944
+        },
+        {
+          "w": "konur.",
+          "s": 5959,
+          "e": 6409
+        },
+        {
+          "w": "Sabah",
+          "s": 7645,
+          "e": 8110
+        },
+        {
+          "w": "kolaylaşır.",
+          "s": 8110,
+          "e": 8909
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_kucukler_saglikli/tr/audio/p23.mp3",
+      "durationMs": 10344,
+      "matchRatio": 1.0,
+      "text": "Nemlendirici nazik sürülür. Eller yumuşar. Kapak kapanır. Çocuk \"kaygan\" der.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Nemlendirici",
+          "s": 108,
+          "e": 1038
+        },
+        {
+          "w": "nazik",
+          "s": 1038,
+          "e": 1532
+        },
+        {
+          "w": "sürülür.",
+          "s": 1532,
+          "e": 2113
+        },
+        {
+          "w": "Eller",
+          "s": 3313,
+          "e": 3821
+        },
+        {
+          "w": "yumuşar.",
+          "s": 3822,
+          "e": 4432
+        },
+        {
+          "w": "Kapak",
+          "s": 5683,
+          "e": 6060
+        },
+        {
+          "w": "kapanır.",
+          "s": 6061,
+          "e": 6642
+        },
+        {
+          "w": "Çocuk",
+          "s": 7848,
+          "e": 8211
+        },
+        {
+          "w": "\"kaygan\"",
+          "s": 8226,
+          "e": 8749
+        },
+        {
+          "w": "der.",
+          "s": 8750,
+          "e": 9084
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_kucukler_saglikli/tr/audio/p24.mp3",
+      "durationMs": 10632,
+      "matchRatio": 1.0,
+      "text": "Gülümseme parlak dişleri gösterir. Ayna cevap verir. Çocuk poz verir. Neşe yayılır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gülümseme",
+          "s": 108,
+          "e": 762
+        },
+        {
+          "w": "parlak",
+          "s": 791,
+          "e": 1227
+        },
+        {
+          "w": "dişleri",
+          "s": 1241,
+          "e": 1735
+        },
+        {
+          "w": "gösterir.",
+          "s": 1736,
+          "e": 2419
+        },
+        {
+          "w": "Ayna",
+          "s": 3604,
+          "e": 3952
+        },
+        {
+          "w": "cevap",
+          "s": 3953,
+          "e": 4389
+        },
+        {
+          "w": "verir.",
+          "s": 4404,
+          "e": 4883
+        },
+        {
+          "w": "Çocuk",
+          "s": 6075,
+          "e": 6423
+        },
+        {
+          "w": "poz",
+          "s": 6438,
+          "e": 6786
+        },
+        {
+          "w": "verir.",
+          "s": 6787,
+          "e": 7193
+        },
+        {
+          "w": "Neşe",
+          "s": 8386,
+          "e": 8807
+        },
+        {
+          "w": "yayılır.",
+          "s": 8808,
+          "e": 9374
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_kucukler_saglikli/tr/audio/p25.mp3",
+      "durationMs": 9770,
+      "matchRatio": 1.0,
+      "text": "Havlu asılır. Düzen hijyeni tamamlar. Askı doludur. Banyo düzenlidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Havlu",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "asılır.",
+          "s": 573,
+          "e": 1154
+        },
+        {
+          "w": "Düzen",
+          "s": 2369,
+          "e": 2775
+        },
+        {
+          "w": "hijyeni",
+          "s": 2776,
+          "e": 3153
+        },
+        {
+          "w": "tamamlar.",
+          "s": 3154,
+          "e": 3851
+        },
+        {
+          "w": "Askı",
+          "s": 5130,
+          "e": 5522
+        },
+        {
+          "w": "doludur.",
+          "s": 5523,
+          "e": 6075
+        },
+        {
+          "w": "Banyo",
+          "s": 7252,
+          "e": 7688
+        },
+        {
+          "w": "düzenlidir.",
+          "s": 7688,
+          "e": 8531
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_kucukler_saglikli/tr/audio/p26.mp3",
+      "durationMs": 11259,
+      "matchRatio": 1.0,
+      "text": "Başkasının fırçası kullanılmaz. Herkesin kendi fırçası vardır. Etiket okunur. Kural nettir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Başkasının",
+          "s": 108,
+          "e": 820
+        },
+        {
+          "w": "fırçası",
+          "s": 820,
+          "e": 1343
+        },
+        {
+          "w": "kullanılmaz.",
+          "s": 1358,
+          "e": 2259
+        },
+        {
+          "w": "Herkesin",
+          "s": 3444,
+          "e": 4112
+        },
+        {
+          "w": "kendi",
+          "s": 4113,
+          "e": 4549
+        },
+        {
+          "w": "fırçası",
+          "s": 4549,
+          "e": 5086
+        },
+        {
+          "w": "vardır.",
+          "s": 5087,
+          "e": 5639
+        },
+        {
+          "w": "Etiket",
+          "s": 6860,
+          "e": 7296
+        },
+        {
+          "w": "okunur.",
+          "s": 7311,
+          "e": 7834
+        },
+        {
+          "w": "Kural",
+          "s": 9026,
+          "e": 9418
+        },
+        {
+          "w": "nettir.",
+          "s": 9418,
+          "e": 10043
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_kucukler_saglikli/tr/audio/p27.mp3",
+      "durationMs": 10371,
+      "matchRatio": 1.0,
+      "text": "Son yudum su içilir. Boğaz ferahlar. Bardak lavaboya konur. Gece hazırdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Son",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "yudum",
+          "s": 471,
+          "e": 877
+        },
+        {
+          "w": "su",
+          "s": 893,
+          "e": 1111
+        },
+        {
+          "w": "içilir.",
+          "s": 1111,
+          "e": 1663
+        },
+        {
+          "w": "Boğaz",
+          "s": 2892,
+          "e": 3371
+        },
+        {
+          "w": "ferahlar.",
+          "s": 3372,
+          "e": 4069
+        },
+        {
+          "w": "Bardak",
+          "s": 5334,
+          "e": 5842
+        },
+        {
+          "w": "lavaboya",
+          "s": 5857,
+          "e": 6452
+        },
+        {
+          "w": "konur.",
+          "s": 6468,
+          "e": 6904
+        },
+        {
+          "w": "Gece",
+          "s": 8110,
+          "e": 8502
+        },
+        {
+          "w": "hazırdır.",
+          "s": 8502,
+          "e": 9185
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_kucukler_saglikli/tr/audio/p28.mp3",
+      "durationMs": 9796,
+      "matchRatio": 1.0,
+      "text": "Derin nefes alınır. Beden yumuşar. Omuzlar iner. Uyku kapıyı çalar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Derin",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "nefes",
+          "s": 486,
+          "e": 936
+        },
+        {
+          "w": "alınır.",
+          "s": 936,
+          "e": 1415
+        },
+        {
+          "w": "Beden",
+          "s": 2645,
+          "e": 3095
+        },
+        {
+          "w": "yumuşar.",
+          "s": 3095,
+          "e": 3734
+        },
+        {
+          "w": "Omuzlar",
+          "s": 5000,
+          "e": 5625
+        },
+        {
+          "w": "iner.",
+          "s": 5625,
+          "e": 6061
+        },
+        {
+          "w": "Uyku",
+          "s": 7311,
+          "e": 7630
+        },
+        {
+          "w": "kapıyı",
+          "s": 7630,
+          "e": 8051
+        },
+        {
+          "w": "çalar.",
+          "s": 8052,
+          "e": 8517
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_kucukler_saglikli/tr/audio/p29.mp3",
+      "durationMs": 9770,
+      "matchRatio": 1.0,
+      "text": "Sağlık sevgi gibidir. Büyütülür. Alışkanlık kök salar. Çocuk gülümser.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sağlık",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "sevgi",
+          "s": 602,
+          "e": 1052
+        },
+        {
+          "w": "gibidir.",
+          "s": 1052,
+          "e": 1618
+        },
+        {
+          "w": "Büyütülür.",
+          "s": 2834,
+          "e": 3546
+        },
+        {
+          "w": "Alışkanlık",
+          "s": 4709,
+          "e": 5421
+        },
+        {
+          "w": "kök",
+          "s": 5436,
+          "e": 5697
+        },
+        {
+          "w": "salar.",
+          "s": 5697,
+          "e": 6162
+        },
+        {
+          "w": "Çocuk",
+          "s": 7427,
+          "e": 7775
+        },
+        {
+          "w": "gülümser.",
+          "s": 7776,
+          "e": 8473
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_kucukler_saglikli/tr/audio/p30.mp3",
+      "durationMs": 12173,
+      "matchRatio": 1.0,
+      "text": "Alışkanlık kök salar. İyi geceler, küçük bakımcı. Dişler temiz, eller temizdir. Yorgan sıcaktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Alışkanlık",
+          "s": 108,
+          "e": 820
+        },
+        {
+          "w": "kök",
+          "s": 834,
+          "e": 1095
+        },
+        {
+          "w": "salar.",
+          "s": 1096,
+          "e": 1561
+        },
+        {
+          "w": "İyi",
+          "s": 2834,
+          "e": 3124
+        },
+        {
+          "w": "geceler,",
+          "s": 3125,
+          "e": 3750
+        },
+        {
+          "w": "küçük",
+          "s": 3866,
+          "e": 4243
+        },
+        {
+          "w": "bakımcı.",
+          "s": 4244,
+          "e": 4869
+        },
+        {
+          "w": "Dişler",
+          "s": 6090,
+          "e": 6671
+        },
+        {
+          "w": "temiz,",
+          "s": 6671,
+          "e": 7165
+        },
+        {
+          "w": "eller",
+          "s": 7238,
+          "e": 7717
+        },
+        {
+          "w": "temizdir.",
+          "s": 7718,
+          "e": 8386
+        },
+        {
+          "w": "Yorgan",
+          "s": 9578,
+          "e": 10173
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 10174,
+          "e": 10929
+        }
+      ]
+    }
+  ]
+}

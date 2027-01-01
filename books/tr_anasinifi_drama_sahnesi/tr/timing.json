@@ -1,0 +1,2034 @@
+{
+  "bookId": "tr_anasinifi_drama_sahnesi",
+  "language": "tr",
+  "title": "Drama Sahnesi",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p01.mp3",
+      "durationMs": 15099,
+      "matchRatio": 1.0,
+      "text": "Kerem sabah kostüm sandığını açar. Şapka, pelerin ve mendil parlar. Öğretmen der: \"Bugün hikâyeyi bedenle anlatacağız.\" Kerem heyecanlanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kerem",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "sabah",
+          "s": 529,
+          "e": 950
+        },
+        {
+          "w": "kostüm",
+          "s": 965,
+          "e": 1415
+        },
+        {
+          "w": "sandığını",
+          "s": 1430,
+          "e": 2069
+        },
+        {
+          "w": "açar.",
+          "s": 2070,
+          "e": 2506
+        },
+        {
+          "w": "Şapka,",
+          "s": 3779,
+          "e": 4331
+        },
+        {
+          "w": "pelerin",
+          "s": 4418,
+          "e": 4984
+        },
+        {
+          "w": "ve",
+          "s": 4985,
+          "e": 5159
+        },
+        {
+          "w": "mendil",
+          "s": 5159,
+          "e": 5609
+        },
+        {
+          "w": "parlar.",
+          "s": 5625,
+          "e": 6162
+        },
+        {
+          "w": "Öğretmen",
+          "s": 7412,
+          "e": 8051
+        },
+        {
+          "w": "der:",
+          "s": 8052,
+          "e": 8342
+        },
+        {
+          "w": "\"Bugün",
+          "s": 8604,
+          "e": 9025
+        },
+        {
+          "w": "hikâyeyi",
+          "s": 9026,
+          "e": 9636
+        },
+        {
+          "w": "bedenle",
+          "s": 9636,
+          "e": 10130
+        },
+        {
+          "w": "anlatacağız.\"",
+          "s": 10130,
+          "e": 11103
+        },
+        {
+          "w": "Kerem",
+          "s": 12470,
+          "e": 12891
+        },
+        {
+          "w": "heyecanlanır.",
+          "s": 12892,
+          "e": 13865
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p02.mp3",
+      "durationMs": 11337,
+      "matchRatio": 1.0,
+      "text": "Şapka başına konur. Kerem omuzlarını dikleştirir. Şapka, karakterin kapısıdır. Ayna gülümser.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Şapka",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "başına",
+          "s": 573,
+          "e": 1009
+        },
+        {
+          "w": "konur.",
+          "s": 1023,
+          "e": 1473
+        },
+        {
+          "w": "Kerem",
+          "s": 2703,
+          "e": 3109
+        },
+        {
+          "w": "omuzlarını",
+          "s": 3125,
+          "e": 3779
+        },
+        {
+          "w": "dikleştirir.",
+          "s": 3779,
+          "e": 4694
+        },
+        {
+          "w": "Şapka,",
+          "s": 5872,
+          "e": 6395
+        },
+        {
+          "w": "karakterin",
+          "s": 6453,
+          "e": 7121
+        },
+        {
+          "w": "kapısıdır.",
+          "s": 7122,
+          "e": 7863
+        },
+        {
+          "w": "Ayna",
+          "s": 9011,
+          "e": 9330
+        },
+        {
+          "w": "gülümser.",
+          "s": 9331,
+          "e": 10057
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p03.mp3",
+      "durationMs": 10684,
+      "matchRatio": 1.0,
+      "text": "Pelerin omuza düşer. Kerem yavaş döner. Kumaş hışırdar. Dönüş, karakteri tanıtır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pelerin",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "omuza",
+          "s": 616,
+          "e": 1037
+        },
+        {
+          "w": "düşer.",
+          "s": 1038,
+          "e": 1546
+        },
+        {
+          "w": "Kerem",
+          "s": 2776,
+          "e": 3226
+        },
+        {
+          "w": "yavaş",
+          "s": 3241,
+          "e": 3677
+        },
+        {
+          "w": "döner.",
+          "s": 3691,
+          "e": 4156
+        },
+        {
+          "w": "Kumaş",
+          "s": 5406,
+          "e": 5842
+        },
+        {
+          "w": "hışırdar.",
+          "s": 5843,
+          "e": 6540
+        },
+        {
+          "w": "Dönüş,",
+          "s": 7747,
+          "e": 8226
+        },
+        {
+          "w": "karakteri",
+          "s": 8255,
+          "e": 8894
+        },
+        {
+          "w": "tanıtır.",
+          "s": 8895,
+          "e": 9461
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p04.mp3",
+      "durationMs": 10710,
+      "matchRatio": 1.0,
+      "text": "Yüz ifadeleri çalışılır: mutlu, üzgün, şaşkın. Kerem abartmadan dener. Yüz, sözsüz dildir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yüz",
+          "s": 108,
+          "e": 355
+        },
+        {
+          "w": "ifadeleri",
+          "s": 384,
+          "e": 1067
+        },
+        {
+          "w": "çalışılır:",
+          "s": 1067,
+          "e": 1750
+        },
+        {
+          "w": "mutlu,",
+          "s": 1968,
+          "e": 2520
+        },
+        {
+          "w": "üzgün,",
+          "s": 2651,
+          "e": 3130
+        },
+        {
+          "w": "şaşkın.",
+          "s": 3189,
+          "e": 3799
+        },
+        {
+          "w": "Kerem",
+          "s": 5000,
+          "e": 5392
+        },
+        {
+          "w": "abartmadan",
+          "s": 5421,
+          "e": 6176
+        },
+        {
+          "w": "dener.",
+          "s": 6177,
+          "e": 6627
+        },
+        {
+          "w": "Yüz,",
+          "s": 7877,
+          "e": 8269
+        },
+        {
+          "w": "sözsüz",
+          "s": 8357,
+          "e": 8923
+        },
+        {
+          "w": "dildir.",
+          "s": 8924,
+          "e": 9476
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p05.mp3",
+      "durationMs": 11207,
+      "matchRatio": 1.0,
+      "text": "Ses tonu değişir: fısıltı, normal, güçlü. Kerem boğazını yormadan konuşur. Ses, karakterin rüzgârıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ses",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "tonu",
+          "s": 427,
+          "e": 717
+        },
+        {
+          "w": "değişir:",
+          "s": 718,
+          "e": 1270
+        },
+        {
+          "w": "fısıltı,",
+          "s": 1445,
+          "e": 2055
+        },
+        {
+          "w": "normal,",
+          "s": 2186,
+          "e": 2796
+        },
+        {
+          "w": "güçlü.",
+          "s": 2840,
+          "e": 3377
+        },
+        {
+          "w": "Kerem",
+          "s": 4563,
+          "e": 4969
+        },
+        {
+          "w": "boğazını",
+          "s": 4970,
+          "e": 5551
+        },
+        {
+          "w": "yormadan",
+          "s": 5552,
+          "e": 6177
+        },
+        {
+          "w": "konuşur.",
+          "s": 6177,
+          "e": 6714
+        },
+        {
+          "w": "Ses,",
+          "s": 7936,
+          "e": 8386
+        },
+        {
+          "w": "karakterin",
+          "s": 8430,
+          "e": 9171
+        },
+        {
+          "w": "rüzgârıdır.",
+          "s": 9171,
+          "e": 9970
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p06.mp3",
+      "durationMs": 8934,
+      "matchRatio": 1.0,
+      "text": "Yürüyüşler denenir: ağır kral, hızlı tavşan, temkinli kaplumbağa. Kerem ayaklarını dinler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yürüyüşler",
+          "s": 108,
+          "e": 834
+        },
+        {
+          "w": "denenir:",
+          "s": 834,
+          "e": 1328
+        },
+        {
+          "w": "ağır",
+          "s": 1590,
+          "e": 1924
+        },
+        {
+          "w": "kral,",
+          "s": 1939,
+          "e": 2389
+        },
+        {
+          "w": "hızlı",
+          "s": 2564,
+          "e": 2898
+        },
+        {
+          "w": "tavşan,",
+          "s": 2898,
+          "e": 3523
+        },
+        {
+          "w": "temkinli",
+          "s": 3581,
+          "e": 4147
+        },
+        {
+          "w": "kaplumbağa.",
+          "s": 4148,
+          "e": 4860
+        },
+        {
+          "w": "Kerem",
+          "s": 6075,
+          "e": 6467
+        },
+        {
+          "w": "ayaklarını",
+          "s": 6468,
+          "e": 7107
+        },
+        {
+          "w": "dinler.",
+          "s": 7107,
+          "e": 7673
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p07.mp3",
+      "durationMs": 9639,
+      "matchRatio": 1.0,
+      "text": "Tavşan rolünde burun titrer. Kerem abartıyı kontrol eder. Rol, alay değil saygıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Tavşan",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "rolünde",
+          "s": 675,
+          "e": 1154
+        },
+        {
+          "w": "burun",
+          "s": 1154,
+          "e": 1488
+        },
+        {
+          "w": "titrer.",
+          "s": 1503,
+          "e": 2055
+        },
+        {
+          "w": "Kerem",
+          "s": 3284,
+          "e": 3676
+        },
+        {
+          "w": "abartıyı",
+          "s": 3691,
+          "e": 4272
+        },
+        {
+          "w": "kontrol",
+          "s": 4287,
+          "e": 4882
+        },
+        {
+          "w": "eder.",
+          "s": 4883,
+          "e": 5260
+        },
+        {
+          "w": "Rol,",
+          "s": 6453,
+          "e": 6874
+        },
+        {
+          "w": "alay",
+          "s": 7020,
+          "e": 7412
+        },
+        {
+          "w": "değil",
+          "s": 7412,
+          "e": 7717
+        },
+        {
+          "w": "saygıdır.",
+          "s": 7718,
+          "e": 8415
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p08.mp3",
+      "durationMs": 9352,
+      "matchRatio": 1.0,
+      "text": "Ağaç rolünde kollar dal olur. Rüzgâr gelince sallanır. Kerem kök gibi ayakta durur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ağaç",
+          "s": 108,
+          "e": 311
+        },
+        {
+          "w": "rolünde",
+          "s": 398,
+          "e": 892
+        },
+        {
+          "w": "kollar",
+          "s": 922,
+          "e": 1416
+        },
+        {
+          "w": "dal",
+          "s": 1416,
+          "e": 1634
+        },
+        {
+          "w": "olur.",
+          "s": 1634,
+          "e": 1968
+        },
+        {
+          "w": "Rüzgâr",
+          "s": 3197,
+          "e": 3763
+        },
+        {
+          "w": "gelince",
+          "s": 3764,
+          "e": 4258
+        },
+        {
+          "w": "sallanır.",
+          "s": 4258,
+          "e": 4970
+        },
+        {
+          "w": "Kerem",
+          "s": 6177,
+          "e": 6598
+        },
+        {
+          "w": "kök",
+          "s": 6598,
+          "e": 6888
+        },
+        {
+          "w": "gibi",
+          "s": 6889,
+          "e": 7208
+        },
+        {
+          "w": "ayakta",
+          "s": 7209,
+          "e": 7703
+        },
+        {
+          "w": "durur.",
+          "s": 7703,
+          "e": 8109
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p09.mp3",
+      "durationMs": 10841,
+      "matchRatio": 1.0,
+      "text": "İkili sahne: Kerem satıcı, arkadaş müşteri. Selam, rica, teşekkür. Diyalog, nezaketi taşır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İkili",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "sahne:",
+          "s": 471,
+          "e": 994
+        },
+        {
+          "w": "Kerem",
+          "s": 1111,
+          "e": 1547
+        },
+        {
+          "w": "satıcı,",
+          "s": 1547,
+          "e": 2055
+        },
+        {
+          "w": "arkadaş",
+          "s": 2186,
+          "e": 2796
+        },
+        {
+          "w": "müşteri.",
+          "s": 2797,
+          "e": 3378
+        },
+        {
+          "w": "Selam,",
+          "s": 4593,
+          "e": 5145
+        },
+        {
+          "w": "rica,",
+          "s": 5305,
+          "e": 5784
+        },
+        {
+          "w": "teşekkür.",
+          "s": 5872,
+          "e": 6569
+        },
+        {
+          "w": "Diyalog,",
+          "s": 7747,
+          "e": 8342
+        },
+        {
+          "w": "nezaketi",
+          "s": 8459,
+          "e": 9127
+        },
+        {
+          "w": "taşır.",
+          "s": 9127,
+          "e": 9606
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p10.mp3",
+      "durationMs": 11024,
+      "matchRatio": 1.0,
+      "text": "Kısa bir hikâye kartı okunur. Kerem kartı ezberlemez, ana fikri tutar. Anlamak, ezberden önce gelir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kısa",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "bir",
+          "s": 442,
+          "e": 660
+        },
+        {
+          "w": "hikâye",
+          "s": 660,
+          "e": 1197
+        },
+        {
+          "w": "kartı",
+          "s": 1212,
+          "e": 1633
+        },
+        {
+          "w": "okunur.",
+          "s": 1634,
+          "e": 2157
+        },
+        {
+          "w": "Kerem",
+          "s": 3372,
+          "e": 3749
+        },
+        {
+          "w": "kartı",
+          "s": 3750,
+          "e": 4156
+        },
+        {
+          "w": "ezberlemez,",
+          "s": 4156,
+          "e": 5086
+        },
+        {
+          "w": "ana",
+          "s": 5276,
+          "e": 5508
+        },
+        {
+          "w": "fikri",
+          "s": 5508,
+          "e": 5842
+        },
+        {
+          "w": "tutar.",
+          "s": 5843,
+          "e": 6293
+        },
+        {
+          "w": "Anlamak,",
+          "s": 7529,
+          "e": 8124
+        },
+        {
+          "w": "ezberden",
+          "s": 8328,
+          "e": 9011
+        },
+        {
+          "w": "önce",
+          "s": 9026,
+          "e": 9331
+        },
+        {
+          "w": "gelir.",
+          "s": 9331,
+          "e": 9767
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p11.mp3",
+      "durationMs": 9639,
+      "matchRatio": 1.0,
+      "text": "Prova biter, alkış gelir. Kerem arkadaşını över. Alkış, egoyu değil emeği kutlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Prova",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "biter,",
+          "s": 471,
+          "e": 1008
+        },
+        {
+          "w": "alkış",
+          "s": 1183,
+          "e": 1648
+        },
+        {
+          "w": "gelir.",
+          "s": 1648,
+          "e": 2054
+        },
+        {
+          "w": "Kerem",
+          "s": 3226,
+          "e": 3618
+        },
+        {
+          "w": "arkadaşını",
+          "s": 3633,
+          "e": 4403
+        },
+        {
+          "w": "över.",
+          "s": 4404,
+          "e": 4869
+        },
+        {
+          "w": "Alkış,",
+          "s": 6119,
+          "e": 6671
+        },
+        {
+          "w": "egoyu",
+          "s": 6787,
+          "e": 7179
+        },
+        {
+          "w": "değil",
+          "s": 7180,
+          "e": 7514
+        },
+        {
+          "w": "emeği",
+          "s": 7514,
+          "e": 7833
+        },
+        {
+          "w": "kutlar.",
+          "s": 7848,
+          "e": 8356
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p12.mp3",
+      "durationMs": 10736,
+      "matchRatio": 1.0,
+      "text": "Öğretmen sorar: \"Rol alırken neye dikkat ederiz?\" Kerem: \"Dinleriz, sıraya uyarız.\" Kural nettir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "sorar:",
+          "s": 689,
+          "e": 1168
+        },
+        {
+          "w": "\"Rol",
+          "s": 1532,
+          "e": 1808
+        },
+        {
+          "w": "alırken",
+          "s": 1808,
+          "e": 2345
+        },
+        {
+          "w": "neye",
+          "s": 2346,
+          "e": 2593
+        },
+        {
+          "w": "dikkat",
+          "s": 2593,
+          "e": 2985
+        },
+        {
+          "w": "ederiz?\"",
+          "s": 2986,
+          "e": 3509
+        },
+        {
+          "w": "Kerem:",
+          "s": 4752,
+          "e": 5246
+        },
+        {
+          "w": "\"Dinleriz,",
+          "s": 5450,
+          "e": 6133
+        },
+        {
+          "w": "sıraya",
+          "s": 6191,
+          "e": 6685
+        },
+        {
+          "w": "uyarız.\"",
+          "s": 6686,
+          "e": 7252
+        },
+        {
+          "w": "Kural",
+          "s": 8502,
+          "e": 8894
+        },
+        {
+          "w": "nettir.",
+          "s": 8895,
+          "e": 9520
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p13.mp3",
+      "durationMs": 8594,
+      "matchRatio": 1.0,
+      "text": "Kostüm resmi çizilir: şapka, pelerin, gülümseyen yüz. Kerem resmi panoya asar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kostüm",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "resmi",
+          "s": 573,
+          "e": 994
+        },
+        {
+          "w": "çizilir:",
+          "s": 1009,
+          "e": 1517
+        },
+        {
+          "w": "şapka,",
+          "s": 1779,
+          "e": 2316
+        },
+        {
+          "w": "pelerin,",
+          "s": 2419,
+          "e": 2985
+        },
+        {
+          "w": "gülümseyen",
+          "s": 3029,
+          "e": 3784
+        },
+        {
+          "w": "yüz.",
+          "s": 3785,
+          "e": 4133
+        },
+        {
+          "w": "Kerem",
+          "s": 5406,
+          "e": 5842
+        },
+        {
+          "w": "resmi",
+          "s": 5857,
+          "e": 6336
+        },
+        {
+          "w": "panoya",
+          "s": 6380,
+          "e": 6816
+        },
+        {
+          "w": "asar.",
+          "s": 6816,
+          "e": 7310
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p14.mp3",
+      "durationMs": 9979,
+      "matchRatio": 1.0,
+      "text": "Kostümler sandığa nazikçe konur. Kerem pelerini katlar. Bakım, bir sonraki oyunu hazırlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kostümler",
+          "s": 108,
+          "e": 834
+        },
+        {
+          "w": "sandığa",
+          "s": 834,
+          "e": 1357
+        },
+        {
+          "w": "nazikçe",
+          "s": 1358,
+          "e": 1866
+        },
+        {
+          "w": "konur.",
+          "s": 1866,
+          "e": 2272
+        },
+        {
+          "w": "Kerem",
+          "s": 3502,
+          "e": 3923
+        },
+        {
+          "w": "pelerini",
+          "s": 3924,
+          "e": 4418
+        },
+        {
+          "w": "katlar.",
+          "s": 4418,
+          "e": 4999
+        },
+        {
+          "w": "Bakım,",
+          "s": 6250,
+          "e": 6700
+        },
+        {
+          "w": "bir",
+          "s": 6802,
+          "e": 7078
+        },
+        {
+          "w": "sonraki",
+          "s": 7078,
+          "e": 7630
+        },
+        {
+          "w": "oyunu",
+          "s": 7645,
+          "e": 8022
+        },
+        {
+          "w": "hazırlar.",
+          "s": 8023,
+          "e": 8677
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p15.mp3",
+      "durationMs": 8986,
+      "matchRatio": 1.0,
+      "text": "Eve dönünce mendille mini rol yapar. Anne izler. Ev, küçük bir oyun alanıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eve",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "dönünce",
+          "s": 369,
+          "e": 892
+        },
+        {
+          "w": "mendille",
+          "s": 893,
+          "e": 1488
+        },
+        {
+          "w": "mini",
+          "s": 1488,
+          "e": 1764
+        },
+        {
+          "w": "rol",
+          "s": 1765,
+          "e": 2041
+        },
+        {
+          "w": "yapar.",
+          "s": 2041,
+          "e": 2506
+        },
+        {
+          "w": "Anne",
+          "s": 3793,
+          "e": 4170
+        },
+        {
+          "w": "izler.",
+          "s": 4171,
+          "e": 4752
+        },
+        {
+          "w": "Ev,",
+          "s": 5973,
+          "e": 6220
+        },
+        {
+          "w": "küçük",
+          "s": 6293,
+          "e": 6699
+        },
+        {
+          "w": "bir",
+          "s": 6700,
+          "e": 6874
+        },
+        {
+          "w": "oyun",
+          "s": 6875,
+          "e": 7165
+        },
+        {
+          "w": "alanıdır.",
+          "s": 7180,
+          "e": 7819
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p16.mp3",
+      "durationMs": 9796,
+      "matchRatio": 1.0,
+      "text": "Şapkalı hatıra fotoğrafı çekilir. Kerem karakter pozunu abartmaz. Doğal duruş yeterlidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Şapkalı",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "hatıra",
+          "s": 660,
+          "e": 1139
+        },
+        {
+          "w": "fotoğrafı",
+          "s": 1140,
+          "e": 1735
+        },
+        {
+          "w": "çekilir.",
+          "s": 1736,
+          "e": 2346
+        },
+        {
+          "w": "Kerem",
+          "s": 3502,
+          "e": 3908
+        },
+        {
+          "w": "karakter",
+          "s": 3909,
+          "e": 4519
+        },
+        {
+          "w": "pozunu",
+          "s": 4534,
+          "e": 4984
+        },
+        {
+          "w": "abartmaz.",
+          "s": 4985,
+          "e": 5740
+        },
+        {
+          "w": "Doğal",
+          "s": 6933,
+          "e": 7383
+        },
+        {
+          "w": "duruş",
+          "s": 7383,
+          "e": 7760
+        },
+        {
+          "w": "yeterlidir.",
+          "s": 7761,
+          "e": 8589
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p17.mp3",
+      "durationMs": 8777,
+      "matchRatio": 1.0,
+      "text": "Eller yıkanır. Makyaj yok, sadece temizlik. Kerem havluyu asar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "yıkanır.",
+          "s": 587,
+          "e": 1139
+        },
+        {
+          "w": "Makyaj",
+          "s": 2354,
+          "e": 2920
+        },
+        {
+          "w": "yok,",
+          "s": 2921,
+          "e": 3197
+        },
+        {
+          "w": "sadece",
+          "s": 3372,
+          "e": 3997
+        },
+        {
+          "w": "temizlik.",
+          "s": 3997,
+          "e": 4622
+        },
+        {
+          "w": "Kerem",
+          "s": 5973,
+          "e": 6394
+        },
+        {
+          "w": "havluyu",
+          "s": 6395,
+          "e": 6932
+        },
+        {
+          "w": "asar.",
+          "s": 6933,
+          "e": 7470
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p18.mp3",
+      "durationMs": 8516,
+      "matchRatio": 1.0,
+      "text": "Yatmadan önce üç rolü sayar: tavşan, ağaç, satıcı. Saymak, uykuya köprü olur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yatmadan",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "önce",
+          "s": 747,
+          "e": 1110
+        },
+        {
+          "w": "üç",
+          "s": 1125,
+          "e": 1328
+        },
+        {
+          "w": "rolü",
+          "s": 1387,
+          "e": 1663
+        },
+        {
+          "w": "sayar:",
+          "s": 1663,
+          "e": 2157
+        },
+        {
+          "w": "tavşan,",
+          "s": 2361,
+          "e": 3058
+        },
+        {
+          "w": "ağaç,",
+          "s": 3160,
+          "e": 3450
+        },
+        {
+          "w": "satıcı.",
+          "s": 3567,
+          "e": 4133
+        },
+        {
+          "w": "Saymak,",
+          "s": 5363,
+          "e": 5958
+        },
+        {
+          "w": "uykuya",
+          "s": 6104,
+          "e": 6540
+        },
+        {
+          "w": "köprü",
+          "s": 6540,
+          "e": 6946
+        },
+        {
+          "w": "olur.",
+          "s": 6947,
+          "e": 7281
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p19.mp3",
+      "durationMs": 10292,
+      "matchRatio": 1.0,
+      "text": "Rüyada pelerin rüzgârda uçar ama Kerem düşmez. Ayaklar yerdedir. Güven, rolün köküdür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Rüyada",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "pelerin",
+          "s": 675,
+          "e": 1154
+        },
+        {
+          "w": "rüzgârda",
+          "s": 1154,
+          "e": 1808
+        },
+        {
+          "w": "uçar",
+          "s": 1808,
+          "e": 2258
+        },
+        {
+          "w": "ama",
+          "s": 2317,
+          "e": 2564
+        },
+        {
+          "w": "Kerem",
+          "s": 2564,
+          "e": 2941
+        },
+        {
+          "w": "düşmez.",
+          "s": 2942,
+          "e": 3567
+        },
+        {
+          "w": "Ayaklar",
+          "s": 5043,
+          "e": 5638
+        },
+        {
+          "w": "yerdedir.",
+          "s": 5639,
+          "e": 6351
+        },
+        {
+          "w": "Güven,",
+          "s": 7529,
+          "e": 8023
+        },
+        {
+          "w": "rolün",
+          "s": 8095,
+          "e": 8472
+        },
+        {
+          "w": "köküdür.",
+          "s": 8473,
+          "e": 9068
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p20.mp3",
+      "durationMs": 8020,
+      "matchRatio": 1.0,
+      "text": "Kerem teşekkür eder: sandığa, arkadaşa, öğretmene. \"Oyun paylaşılır,\" der.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kerem",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "teşekkür",
+          "s": 500,
+          "e": 1052
+        },
+        {
+          "w": "eder:",
+          "s": 1052,
+          "e": 1444
+        },
+        {
+          "w": "sandığa,",
+          "s": 1663,
+          "e": 2317
+        },
+        {
+          "w": "arkadaşa,",
+          "s": 2404,
+          "e": 3116
+        },
+        {
+          "w": "öğretmene.",
+          "s": 3233,
+          "e": 3901
+        },
+        {
+          "w": "\"Oyun",
+          "s": 5101,
+          "e": 5391
+        },
+        {
+          "w": "paylaşılır,\"",
+          "s": 5406,
+          "e": 6234
+        },
+        {
+          "w": "der.",
+          "s": 6366,
+          "e": 6787
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p21.mp3",
+      "durationMs": 9143,
+      "matchRatio": 1.0,
+      "text": "Yarın için kaymayan çorap seçilir. Sahne adımı güven ister. Çorap hazırdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yarın",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "için",
+          "s": 500,
+          "e": 805
+        },
+        {
+          "w": "kaymayan",
+          "s": 805,
+          "e": 1473
+        },
+        {
+          "w": "çorap",
+          "s": 1474,
+          "e": 1837
+        },
+        {
+          "w": "seçilir.",
+          "s": 1852,
+          "e": 2491
+        },
+        {
+          "w": "Sahne",
+          "s": 3691,
+          "e": 4199
+        },
+        {
+          "w": "adımı",
+          "s": 4215,
+          "e": 4636
+        },
+        {
+          "w": "güven",
+          "s": 4636,
+          "e": 5028
+        },
+        {
+          "w": "ister.",
+          "s": 5043,
+          "e": 5580
+        },
+        {
+          "w": "Çorap",
+          "s": 6831,
+          "e": 7208
+        },
+        {
+          "w": "hazırdır.",
+          "s": 7223,
+          "e": 7920
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p22.mp3",
+      "durationMs": 8464,
+      "matchRatio": 1.0,
+      "text": "Gözler kapanır. Hikâye rüyada yumuşak akar. Kerem uykuya dalar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gözler",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "kapanır.",
+          "s": 689,
+          "e": 1255
+        },
+        {
+          "w": "Hikâye",
+          "s": 2470,
+          "e": 3036
+        },
+        {
+          "w": "rüyada",
+          "s": 3037,
+          "e": 3589
+        },
+        {
+          "w": "yumuşak",
+          "s": 3590,
+          "e": 4113
+        },
+        {
+          "w": "akar.",
+          "s": 4127,
+          "e": 4563
+        },
+        {
+          "w": "Kerem",
+          "s": 5813,
+          "e": 6219
+        },
+        {
+          "w": "uykuya",
+          "s": 6235,
+          "e": 6700
+        },
+        {
+          "w": "dalar.",
+          "s": 6700,
+          "e": 7150
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p23.mp3",
+      "durationMs": 11128,
+      "matchRatio": 1.0,
+      "text": "Pencere aralanır. Perde dal gibi sallanır. Kerem fısıldar: \"Ağaç gibi.\" Oyun devam eder.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pencere",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "aralanır.",
+          "s": 645,
+          "e": 1313
+        },
+        {
+          "w": "Perde",
+          "s": 2529,
+          "e": 2950
+        },
+        {
+          "w": "dal",
+          "s": 2950,
+          "e": 3284
+        },
+        {
+          "w": "gibi",
+          "s": 3284,
+          "e": 3516
+        },
+        {
+          "w": "sallanır.",
+          "s": 3517,
+          "e": 4214
+        },
+        {
+          "w": "Kerem",
+          "s": 5436,
+          "e": 5842
+        },
+        {
+          "w": "fısıldar:",
+          "s": 5843,
+          "e": 6511
+        },
+        {
+          "w": "\"Ağaç",
+          "s": 6729,
+          "e": 6976
+        },
+        {
+          "w": "gibi.\"",
+          "s": 7034,
+          "e": 7440
+        },
+        {
+          "w": "Oyun",
+          "s": 8619,
+          "e": 8967
+        },
+        {
+          "w": "devam",
+          "s": 8982,
+          "e": 9432
+        },
+        {
+          "w": "eder.",
+          "s": 9447,
+          "e": 9853
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p24.mp3",
+      "durationMs": 8882,
+      "matchRatio": 1.0,
+      "text": "Çantaya küçük ifade kartları konur: mutlu, üzgün, şaşkın. Kartlar, sessiz provalardır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çantaya",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "küçük",
+          "s": 616,
+          "e": 950
+        },
+        {
+          "w": "ifade",
+          "s": 951,
+          "e": 1401
+        },
+        {
+          "w": "kartları",
+          "s": 1401,
+          "e": 1924
+        },
+        {
+          "w": "konur:",
+          "s": 1925,
+          "e": 2346
+        },
+        {
+          "w": "mutlu,",
+          "s": 2579,
+          "e": 3116
+        },
+        {
+          "w": "üzgün,",
+          "s": 3247,
+          "e": 3726
+        },
+        {
+          "w": "şaşkın.",
+          "s": 3770,
+          "e": 4380
+        },
+        {
+          "w": "Kartlar,",
+          "s": 5581,
+          "e": 6220
+        },
+        {
+          "w": "sessiz",
+          "s": 6279,
+          "e": 6802
+        },
+        {
+          "w": "provalardır.",
+          "s": 6802,
+          "e": 7688
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p25.mp3",
+      "durationMs": 8046,
+      "matchRatio": 1.0,
+      "text": "Cesaret kalpte yerini bulur; rol yarın yeniden açılır. İyi geceler, Kerem.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Cesaret",
+          "s": 108,
+          "e": 762
+        },
+        {
+          "w": "kalpte",
+          "s": 776,
+          "e": 1212
+        },
+        {
+          "w": "yerini",
+          "s": 1212,
+          "e": 1575
+        },
+        {
+          "w": "bulur;",
+          "s": 1576,
+          "e": 1982
+        },
+        {
+          "w": "rol",
+          "s": 2273,
+          "e": 2607
+        },
+        {
+          "w": "yarın",
+          "s": 2608,
+          "e": 2927
+        },
+        {
+          "w": "yeniden",
+          "s": 2927,
+          "e": 3392
+        },
+        {
+          "w": "açılır.",
+          "s": 3393,
+          "e": 3887
+        },
+        {
+          "w": "İyi",
+          "s": 5145,
+          "e": 5450
+        },
+        {
+          "w": "geceler,",
+          "s": 5450,
+          "e": 6104
+        },
+        {
+          "w": "Kerem.",
+          "s": 6235,
+          "e": 6743
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p26.mp3",
+      "durationMs": 8255,
+      "matchRatio": 1.0,
+      "text": "Ay perdeyi gümüşler. Şapka dinlenir. İyi geceler, küçük oyuncu.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ay",
+          "s": 108,
+          "e": 296
+        },
+        {
+          "w": "perdeyi",
+          "s": 340,
+          "e": 848
+        },
+        {
+          "w": "gümüşler.",
+          "s": 849,
+          "e": 1532
+        },
+        {
+          "w": "Şapka",
+          "s": 2761,
+          "e": 3226
+        },
+        {
+          "w": "dinlenir.",
+          "s": 3226,
+          "e": 3880
+        },
+        {
+          "w": "İyi",
+          "s": 5058,
+          "e": 5334
+        },
+        {
+          "w": "geceler,",
+          "s": 5334,
+          "e": 5959
+        },
+        {
+          "w": "küçük",
+          "s": 6075,
+          "e": 6467
+        },
+        {
+          "w": "oyuncu.",
+          "s": 6468,
+          "e": 7005
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p27.mp3",
+      "durationMs": 9874,
+      "matchRatio": 1.0,
+      "text": "Sabah için kısa ayna provası planlanır. İki dakika yeter. Plan, heyecanı düzenler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sabah",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "için",
+          "s": 515,
+          "e": 849
+        },
+        {
+          "w": "kısa",
+          "s": 863,
+          "e": 1226
+        },
+        {
+          "w": "ayna",
+          "s": 1227,
+          "e": 1590
+        },
+        {
+          "w": "provası",
+          "s": 1590,
+          "e": 2098
+        },
+        {
+          "w": "planlanır.",
+          "s": 2099,
+          "e": 2883
+        },
+        {
+          "w": "İki",
+          "s": 4098,
+          "e": 4359
+        },
+        {
+          "w": "dakika",
+          "s": 4375,
+          "e": 4927
+        },
+        {
+          "w": "yeter.",
+          "s": 4927,
+          "e": 5450
+        },
+        {
+          "w": "Plan,",
+          "s": 6686,
+          "e": 7136
+        },
+        {
+          "w": "heyecanı",
+          "s": 7223,
+          "e": 7862
+        },
+        {
+          "w": "düzenler.",
+          "s": 7863,
+          "e": 8618
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p28.mp3",
+      "durationMs": 7680,
+      "matchRatio": 1.0,
+      "text": "Ses ısınır: mırıldanma, esneme, gülümseme. Boğaz nazik tutulur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ses",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "ısınır:",
+          "s": 442,
+          "e": 950
+        },
+        {
+          "w": "mırıldanma,",
+          "s": 1183,
+          "e": 2069
+        },
+        {
+          "w": "esneme,",
+          "s": 2273,
+          "e": 2868
+        },
+        {
+          "w": "gülümseme.",
+          "s": 2956,
+          "e": 3697
+        },
+        {
+          "w": "Boğaz",
+          "s": 4927,
+          "e": 5406
+        },
+        {
+          "w": "nazik",
+          "s": 5406,
+          "e": 5871
+        },
+        {
+          "w": "tutulur.",
+          "s": 5886,
+          "e": 6409
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p29.mp3",
+      "durationMs": 7445,
+      "matchRatio": 1.0,
+      "text": "Drama büyümüştür; empati rolün en güzel hediyesidir. Kerem bunu bilir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Drama",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "büyümüştür;",
+          "s": 471,
+          "e": 1212
+        },
+        {
+          "w": "empati",
+          "s": 1488,
+          "e": 2040
+        },
+        {
+          "w": "rolün",
+          "s": 2041,
+          "e": 2418
+        },
+        {
+          "w": "en",
+          "s": 2433,
+          "e": 2651
+        },
+        {
+          "w": "güzel",
+          "s": 2666,
+          "e": 3058
+        },
+        {
+          "w": "hediyesidir.",
+          "s": 3058,
+          "e": 3828
+        },
+        {
+          "w": "Kerem",
+          "s": 5058,
+          "e": 5494
+        },
+        {
+          "w": "bunu",
+          "s": 5494,
+          "e": 5784
+        },
+        {
+          "w": "bilir.",
+          "s": 5784,
+          "e": 6220
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_anasinifi_drama_sahnesi/tr/audio/p30.mp3",
+      "durationMs": 8307,
+      "matchRatio": 1.0,
+      "text": "Perde kapanır. Alkış içeride kalır. İyi geceler, hikâye dostu.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Perde",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "kapanır.",
+          "s": 500,
+          "e": 1081
+        },
+        {
+          "w": "Alkış",
+          "s": 2296,
+          "e": 2761
+        },
+        {
+          "w": "içeride",
+          "s": 2761,
+          "e": 3226
+        },
+        {
+          "w": "kalır.",
+          "s": 3241,
+          "e": 3677
+        },
+        {
+          "w": "İyi",
+          "s": 4883,
+          "e": 5173
+        },
+        {
+          "w": "geceler,",
+          "s": 5174,
+          "e": 5813
+        },
+        {
+          "w": "hikâye",
+          "s": 5944,
+          "e": 6496
+        },
+        {
+          "w": "dostu.",
+          "s": 6497,
+          "e": 7049
+        }
+      ]
+    }
+  ]
+}

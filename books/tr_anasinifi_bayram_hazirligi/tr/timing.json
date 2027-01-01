@@ -1,0 +1,1989 @@
+{
+  "bookId": "tr_anasinifi_bayram_hazirligi",
+  "language": "tr",
+  "title": "Bayram Hazırlığı",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p01.mp3",
+      "durationMs": 13113,
+      "matchRatio": 1.0,
+      "text": "Baran sabah bayramlık gömleğini giyer. Düğmeler parlar. Anne der: \"Bugün bayram sofrası kuracağız.\" Baran gülümser.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Baran",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "sabah",
+          "s": 515,
+          "e": 921
+        },
+        {
+          "w": "bayramlık",
+          "s": 922,
+          "e": 1547
+        },
+        {
+          "w": "gömleğini",
+          "s": 1561,
+          "e": 2142
+        },
+        {
+          "w": "giyer.",
+          "s": 2143,
+          "e": 2579
+        },
+        {
+          "w": "Düğmeler",
+          "s": 3851,
+          "e": 4461
+        },
+        {
+          "w": "parlar.",
+          "s": 4476,
+          "e": 5042
+        },
+        {
+          "w": "Anne",
+          "s": 6293,
+          "e": 6612
+        },
+        {
+          "w": "der:",
+          "s": 6613,
+          "e": 6918
+        },
+        {
+          "w": "\"Bugün",
+          "s": 7136,
+          "e": 7557
+        },
+        {
+          "w": "bayram",
+          "s": 7558,
+          "e": 8066
+        },
+        {
+          "w": "sofrası",
+          "s": 8066,
+          "e": 8589
+        },
+        {
+          "w": "kuracağız.\"",
+          "s": 8590,
+          "e": 9447
+        },
+        {
+          "w": "Baran",
+          "s": 10697,
+          "e": 11118
+        },
+        {
+          "w": "gülümser.",
+          "s": 11119,
+          "e": 11816
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p02.mp3",
+      "durationMs": 11285,
+      "matchRatio": 1.0,
+      "text": "Eller yıkanır. Tırnaklar kontrol edilir. Temizlik, sofranın kapısıdır. Baran havluyu asar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "yıkanır.",
+          "s": 587,
+          "e": 1139
+        },
+        {
+          "w": "Tırnaklar",
+          "s": 2354,
+          "e": 2993
+        },
+        {
+          "w": "kontrol",
+          "s": 3008,
+          "e": 3603
+        },
+        {
+          "w": "edilir.",
+          "s": 3604,
+          "e": 4083
+        },
+        {
+          "w": "Temizlik,",
+          "s": 5247,
+          "e": 5872
+        },
+        {
+          "w": "sofranın",
+          "s": 5988,
+          "e": 6583
+        },
+        {
+          "w": "kapısıdır.",
+          "s": 6584,
+          "e": 7325
+        },
+        {
+          "w": "Baran",
+          "s": 8488,
+          "e": 8924
+        },
+        {
+          "w": "havluyu",
+          "s": 8924,
+          "e": 9461
+        },
+        {
+          "w": "asar.",
+          "s": 9462,
+          "e": 9999
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p03.mp3",
+      "durationMs": 10710,
+      "matchRatio": 1.0,
+      "text": "Ev süslenir: kısa flama, temiz örtü. Baran flamayı abartmadan asar. Sade süs, zariftir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ev",
+          "s": 108,
+          "e": 267
+        },
+        {
+          "w": "süslenir:",
+          "s": 311,
+          "e": 994
+        },
+        {
+          "w": "kısa",
+          "s": 1212,
+          "e": 1531
+        },
+        {
+          "w": "flama,",
+          "s": 1532,
+          "e": 2011
+        },
+        {
+          "w": "temiz",
+          "s": 2128,
+          "e": 2578
+        },
+        {
+          "w": "örtü.",
+          "s": 2579,
+          "e": 2985
+        },
+        {
+          "w": "Baran",
+          "s": 4186,
+          "e": 4607
+        },
+        {
+          "w": "flamayı",
+          "s": 4607,
+          "e": 5115
+        },
+        {
+          "w": "abartmadan",
+          "s": 5116,
+          "e": 5857
+        },
+        {
+          "w": "asar.",
+          "s": 5872,
+          "e": 6351
+        },
+        {
+          "w": "Sade",
+          "s": 7659,
+          "e": 8167
+        },
+        {
+          "w": "süs,",
+          "s": 8183,
+          "e": 8619
+        },
+        {
+          "w": "zariftir.",
+          "s": 8706,
+          "e": 9447
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p04.mp3",
+      "durationMs": 10841,
+      "matchRatio": 1.0,
+      "text": "Sofra kurulur. Tabaklar eşit aralıkla konur. Baran kaşıkları dizer. Düzen, davettir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sofra",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "kurulur.",
+          "s": 573,
+          "e": 1139
+        },
+        {
+          "w": "Tabaklar",
+          "s": 2340,
+          "e": 2921
+        },
+        {
+          "w": "eşit",
+          "s": 2921,
+          "e": 3269
+        },
+        {
+          "w": "aralıkla",
+          "s": 3270,
+          "e": 3778
+        },
+        {
+          "w": "konur.",
+          "s": 3793,
+          "e": 4229
+        },
+        {
+          "w": "Baran",
+          "s": 5465,
+          "e": 5871
+        },
+        {
+          "w": "kaşıkları",
+          "s": 5872,
+          "e": 6482
+        },
+        {
+          "w": "dizer.",
+          "s": 6482,
+          "e": 7005
+        },
+        {
+          "w": "Düzen,",
+          "s": 8255,
+          "e": 8749
+        },
+        {
+          "w": "davettir.",
+          "s": 8779,
+          "e": 9607
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p05.mp3",
+      "durationMs": 9404,
+      "matchRatio": 1.0,
+      "text": "Lokum tabağı gelir. Baran önce ikram etmeyi düşünür. Misafir önce, dil sonra.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Lokum",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "tabağı",
+          "s": 529,
+          "e": 979
+        },
+        {
+          "w": "gelir.",
+          "s": 980,
+          "e": 1430
+        },
+        {
+          "w": "Baran",
+          "s": 2630,
+          "e": 3022
+        },
+        {
+          "w": "önce",
+          "s": 3037,
+          "e": 3385
+        },
+        {
+          "w": "ikram",
+          "s": 3386,
+          "e": 3851
+        },
+        {
+          "w": "etmeyi",
+          "s": 3851,
+          "e": 4214
+        },
+        {
+          "w": "düşünür.",
+          "s": 4215,
+          "e": 4810
+        },
+        {
+          "w": "Misafir",
+          "s": 6017,
+          "e": 6685
+        },
+        {
+          "w": "önce,",
+          "s": 6686,
+          "e": 7194
+        },
+        {
+          "w": "dil",
+          "s": 7267,
+          "e": 7586
+        },
+        {
+          "w": "sonra.",
+          "s": 7587,
+          "e": 8081
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p06.mp3",
+      "durationMs": 11494,
+      "matchRatio": 1.0,
+      "text": "Kapı çalar. Büyükler gelir. Baran \"bayramınız kutlu olsun,\" der. Söz, bayramın anahtarıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kapı",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "çalar.",
+          "s": 413,
+          "e": 878
+        },
+        {
+          "w": "Büyükler",
+          "s": 2136,
+          "e": 2804
+        },
+        {
+          "w": "gelir.",
+          "s": 2805,
+          "e": 3241
+        },
+        {
+          "w": "Baran",
+          "s": 4418,
+          "e": 4810
+        },
+        {
+          "w": "\"bayramınız",
+          "s": 4811,
+          "e": 5537
+        },
+        {
+          "w": "kutlu",
+          "s": 5552,
+          "e": 5900
+        },
+        {
+          "w": "olsun,\"",
+          "s": 5901,
+          "e": 6409
+        },
+        {
+          "w": "der.",
+          "s": 6555,
+          "e": 6961
+        },
+        {
+          "w": "Söz,",
+          "s": 8168,
+          "e": 8633
+        },
+        {
+          "w": "bayramın",
+          "s": 8691,
+          "e": 9345
+        },
+        {
+          "w": "anahtarıdır.",
+          "s": 9360,
+          "e": 10261
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p07.mp3",
+      "durationMs": 9195,
+      "matchRatio": 1.0,
+      "text": "El öpülür, sonra kucaklaşılır. Baran sırayı bozmaz. Saygı, bedende görünür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "El",
+          "s": 108,
+          "e": 267
+        },
+        {
+          "w": "öpülür,",
+          "s": 326,
+          "e": 849
+        },
+        {
+          "w": "sonra",
+          "s": 951,
+          "e": 1372
+        },
+        {
+          "w": "kucaklaşılır.",
+          "s": 1372,
+          "e": 2345
+        },
+        {
+          "w": "Baran",
+          "s": 3561,
+          "e": 4011
+        },
+        {
+          "w": "sırayı",
+          "s": 4011,
+          "e": 4447
+        },
+        {
+          "w": "bozmaz.",
+          "s": 4447,
+          "e": 5115
+        },
+        {
+          "w": "Saygı,",
+          "s": 6322,
+          "e": 6845
+        },
+        {
+          "w": "bedende",
+          "s": 6875,
+          "e": 7427
+        },
+        {
+          "w": "görünür.",
+          "s": 7427,
+          "e": 7964
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p08.mp3",
+      "durationMs": 9221,
+      "matchRatio": 1.0,
+      "text": "Bayram harçlığı uzatılır. Baran teşekkür eder, cebine koymaz hemen; önce teşekkür tamamlanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bayram",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "harçlığı",
+          "s": 616,
+          "e": 1197
+        },
+        {
+          "w": "uzatılır.",
+          "s": 1212,
+          "e": 1924
+        },
+        {
+          "w": "Baran",
+          "s": 3139,
+          "e": 3531
+        },
+        {
+          "w": "teşekkür",
+          "s": 3531,
+          "e": 4083
+        },
+        {
+          "w": "eder,",
+          "s": 4084,
+          "e": 4461
+        },
+        {
+          "w": "cebine",
+          "s": 4636,
+          "e": 5101
+        },
+        {
+          "w": "koymaz",
+          "s": 5116,
+          "e": 5581
+        },
+        {
+          "w": "hemen;",
+          "s": 5581,
+          "e": 6075
+        },
+        {
+          "w": "önce",
+          "s": 6293,
+          "e": 6598
+        },
+        {
+          "w": "teşekkür",
+          "s": 6598,
+          "e": 7135
+        },
+        {
+          "w": "tamamlanır.",
+          "s": 7136,
+          "e": 7891
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p09.mp3",
+      "durationMs": 10292,
+      "matchRatio": 1.0,
+      "text": "Sofra sohbeti başlar. Baran ağzı doluyken konuşmaz. Dinlemek, bayramın sessiz tatlısıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sofra",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "sohbeti",
+          "s": 616,
+          "e": 1211
+        },
+        {
+          "w": "başlar.",
+          "s": 1212,
+          "e": 1778
+        },
+        {
+          "w": "Baran",
+          "s": 3052,
+          "e": 3444
+        },
+        {
+          "w": "ağzı",
+          "s": 3459,
+          "e": 3836
+        },
+        {
+          "w": "doluyken",
+          "s": 3837,
+          "e": 4447
+        },
+        {
+          "w": "konuşmaz.",
+          "s": 4447,
+          "e": 5202
+        },
+        {
+          "w": "Dinlemek,",
+          "s": 6424,
+          "e": 7005
+        },
+        {
+          "w": "bayramın",
+          "s": 7136,
+          "e": 7731
+        },
+        {
+          "w": "sessiz",
+          "s": 7732,
+          "e": 8226
+        },
+        {
+          "w": "tatlısıdır.",
+          "s": 8226,
+          "e": 9039
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p10.mp3",
+      "durationMs": 10005,
+      "matchRatio": 1.0,
+      "text": "Tuzlu ve tatlı dengelenir. Baran önce zeytini, sonra lokumu dener. Denge, mideyi korur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Tuzlu",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "ve",
+          "s": 558,
+          "e": 746
+        },
+        {
+          "w": "tatlı",
+          "s": 762,
+          "e": 1168
+        },
+        {
+          "w": "dengelenir.",
+          "s": 1169,
+          "e": 1953
+        },
+        {
+          "w": "Baran",
+          "s": 3154,
+          "e": 3546
+        },
+        {
+          "w": "önce",
+          "s": 3561,
+          "e": 3851
+        },
+        {
+          "w": "zeytini,",
+          "s": 3851,
+          "e": 4490
+        },
+        {
+          "w": "sonra",
+          "s": 4665,
+          "e": 5086
+        },
+        {
+          "w": "lokumu",
+          "s": 5087,
+          "e": 5523
+        },
+        {
+          "w": "dener.",
+          "s": 5523,
+          "e": 5988
+        },
+        {
+          "w": "Denge,",
+          "s": 7223,
+          "e": 7775
+        },
+        {
+          "w": "mideyi",
+          "s": 7848,
+          "e": 8298
+        },
+        {
+          "w": "korur.",
+          "s": 8299,
+          "e": 8749
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p11.mp3",
+      "durationMs": 8385,
+      "matchRatio": 1.0,
+      "text": "Küçük kuzen üzülünce Baran oyuncak uzatır. Bayram, sadece yemek değil paylaşımdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Küçük",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "kuzen",
+          "s": 500,
+          "e": 892
+        },
+        {
+          "w": "üzülünce",
+          "s": 893,
+          "e": 1474
+        },
+        {
+          "w": "Baran",
+          "s": 1474,
+          "e": 1880
+        },
+        {
+          "w": "oyuncak",
+          "s": 1895,
+          "e": 2374
+        },
+        {
+          "w": "uzatır.",
+          "s": 2390,
+          "e": 2985
+        },
+        {
+          "w": "Bayram,",
+          "s": 4229,
+          "e": 4795
+        },
+        {
+          "w": "sadece",
+          "s": 4927,
+          "e": 5522
+        },
+        {
+          "w": "yemek",
+          "s": 5523,
+          "e": 5886
+        },
+        {
+          "w": "değil",
+          "s": 5901,
+          "e": 6206
+        },
+        {
+          "w": "paylaşımdır.",
+          "s": 6220,
+          "e": 7092
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p12.mp3",
+      "durationMs": 11546,
+      "matchRatio": 1.0,
+      "text": "Kısa bir bayram şarkısı mırıldanılır. Tempo yavaştır. Baran el çırpar. Neşe, gürültü değildir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kısa",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "bir",
+          "s": 413,
+          "e": 616
+        },
+        {
+          "w": "bayram",
+          "s": 616,
+          "e": 1110
+        },
+        {
+          "w": "şarkısı",
+          "s": 1111,
+          "e": 1692
+        },
+        {
+          "w": "mırıldanılır.",
+          "s": 1692,
+          "e": 2520
+        },
+        {
+          "w": "Tempo",
+          "s": 3735,
+          "e": 4229
+        },
+        {
+          "w": "yavaştır.",
+          "s": 4229,
+          "e": 4955
+        },
+        {
+          "w": "Baran",
+          "s": 6148,
+          "e": 6598
+        },
+        {
+          "w": "el",
+          "s": 6627,
+          "e": 6888
+        },
+        {
+          "w": "çırpar.",
+          "s": 6889,
+          "e": 7470
+        },
+        {
+          "w": "Neşe,",
+          "s": 8706,
+          "e": 9142
+        },
+        {
+          "w": "gürültü",
+          "s": 9156,
+          "e": 9650
+        },
+        {
+          "w": "değildir.",
+          "s": 9651,
+          "e": 10290
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p13.mp3",
+      "durationMs": 10031,
+      "matchRatio": 1.0,
+      "text": "Aile fotoğrafı çekilir. Baran ortada değil, herkesle yan yana durur. Hatıra, eşit güler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Aile",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "fotoğrafı",
+          "s": 515,
+          "e": 1110
+        },
+        {
+          "w": "çekilir.",
+          "s": 1111,
+          "e": 1721
+        },
+        {
+          "w": "Baran",
+          "s": 2906,
+          "e": 3283
+        },
+        {
+          "w": "ortada",
+          "s": 3313,
+          "e": 3763
+        },
+        {
+          "w": "değil,",
+          "s": 3764,
+          "e": 4229
+        },
+        {
+          "w": "herkesle",
+          "s": 4375,
+          "e": 5072
+        },
+        {
+          "w": "yan",
+          "s": 5072,
+          "e": 5333
+        },
+        {
+          "w": "yana",
+          "s": 5334,
+          "e": 5610
+        },
+        {
+          "w": "durur.",
+          "s": 5610,
+          "e": 6031
+        },
+        {
+          "w": "Hatıra,",
+          "s": 7238,
+          "e": 7804
+        },
+        {
+          "w": "eşit",
+          "s": 7950,
+          "e": 8298
+        },
+        {
+          "w": "güler.",
+          "s": 8313,
+          "e": 8763
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p14.mp3",
+      "durationMs": 9064,
+      "matchRatio": 1.0,
+      "text": "Sofra toplanır. Baran peçeteleri çöpe atar. Yardım, bayramın devamıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sofra",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "toplanır.",
+          "s": 616,
+          "e": 1299
+        },
+        {
+          "w": "Baran",
+          "s": 2529,
+          "e": 2921
+        },
+        {
+          "w": "peçeteleri",
+          "s": 2921,
+          "e": 3618
+        },
+        {
+          "w": "çöpe",
+          "s": 3619,
+          "e": 3953
+        },
+        {
+          "w": "atar.",
+          "s": 3953,
+          "e": 4432
+        },
+        {
+          "w": "Yardım,",
+          "s": 5683,
+          "e": 6278
+        },
+        {
+          "w": "bayramın",
+          "s": 6380,
+          "e": 7005
+        },
+        {
+          "w": "devamıdır.",
+          "s": 7005,
+          "e": 7818
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p15.mp3",
+      "durationMs": 9744,
+      "matchRatio": 1.0,
+      "text": "Küçük bir el yapımı kart verilir. Baran kartı iki eliyle sunar. Hediye, kalpten çıkar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Küçük",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "bir",
+          "s": 471,
+          "e": 674
+        },
+        {
+          "w": "el",
+          "s": 675,
+          "e": 922
+        },
+        {
+          "w": "yapımı",
+          "s": 922,
+          "e": 1285
+        },
+        {
+          "w": "kart",
+          "s": 1285,
+          "e": 1619
+        },
+        {
+          "w": "verilir.",
+          "s": 1619,
+          "e": 2200
+        },
+        {
+          "w": "Baran",
+          "s": 3372,
+          "e": 3764
+        },
+        {
+          "w": "kartı",
+          "s": 3764,
+          "e": 4258
+        },
+        {
+          "w": "iki",
+          "s": 4273,
+          "e": 4592
+        },
+        {
+          "w": "eliyle",
+          "s": 4593,
+          "e": 5043
+        },
+        {
+          "w": "sunar.",
+          "s": 5043,
+          "e": 5522
+        },
+        {
+          "w": "Hediye,",
+          "s": 6787,
+          "e": 7310
+        },
+        {
+          "w": "kalpten",
+          "s": 7369,
+          "e": 7979
+        },
+        {
+          "w": "çıkar.",
+          "s": 7979,
+          "e": 8444
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p16.mp3",
+      "durationMs": 9378,
+      "matchRatio": 1.0,
+      "text": "Öğretmen ertesi gün sorar: \"Bayramda ne yaparız?\" Baran: \"Kutlar, ikram eder, yardım ederiz.\"",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "ertesi",
+          "s": 689,
+          "e": 1212
+        },
+        {
+          "w": "gün",
+          "s": 1212,
+          "e": 1459
+        },
+        {
+          "w": "sorar:",
+          "s": 1459,
+          "e": 1967
+        },
+        {
+          "w": "\"Bayramda",
+          "s": 2201,
+          "e": 2855
+        },
+        {
+          "w": "ne",
+          "s": 2855,
+          "e": 3043
+        },
+        {
+          "w": "yaparız?\"",
+          "s": 3044,
+          "e": 3610
+        },
+        {
+          "w": "Baran:",
+          "s": 4840,
+          "e": 5334
+        },
+        {
+          "w": "\"Kutlar,",
+          "s": 5523,
+          "e": 6075
+        },
+        {
+          "w": "ikram",
+          "s": 6148,
+          "e": 6569
+        },
+        {
+          "w": "eder,",
+          "s": 6569,
+          "e": 6946
+        },
+        {
+          "w": "yardım",
+          "s": 7136,
+          "e": 7601
+        },
+        {
+          "w": "ederiz.\"",
+          "s": 7601,
+          "e": 8095
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p17.mp3",
+      "durationMs": 8803,
+      "matchRatio": 1.0,
+      "text": "Bayram resmi çizilir: sofra, flama, gülümseyen yüzler. Baran resmi panoya asar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bayram",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "resmi",
+          "s": 616,
+          "e": 1037
+        },
+        {
+          "w": "çizilir:",
+          "s": 1052,
+          "e": 1618
+        },
+        {
+          "w": "sofra,",
+          "s": 1852,
+          "e": 2418
+        },
+        {
+          "w": "flama,",
+          "s": 2462,
+          "e": 2956
+        },
+        {
+          "w": "gülümseyen",
+          "s": 3058,
+          "e": 3813
+        },
+        {
+          "w": "yüzler.",
+          "s": 3814,
+          "e": 4409
+        },
+        {
+          "w": "Baran",
+          "s": 5625,
+          "e": 6046
+        },
+        {
+          "w": "resmi",
+          "s": 6046,
+          "e": 6540
+        },
+        {
+          "w": "panoya",
+          "s": 6584,
+          "e": 6990
+        },
+        {
+          "w": "asar.",
+          "s": 6991,
+          "e": 7485
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p18.mp3",
+      "durationMs": 10005,
+      "matchRatio": 1.0,
+      "text": "Eve dönünce bayramlık asılır. Baran askıyı düzeltir. Bakım, bir sonraki bayrama saygıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eve",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "dönünce",
+          "s": 384,
+          "e": 892
+        },
+        {
+          "w": "bayramlık",
+          "s": 893,
+          "e": 1576
+        },
+        {
+          "w": "asılır.",
+          "s": 1576,
+          "e": 2113
+        },
+        {
+          "w": "Baran",
+          "s": 3343,
+          "e": 3749
+        },
+        {
+          "w": "askıyı",
+          "s": 3779,
+          "e": 4287
+        },
+        {
+          "w": "düzeltir.",
+          "s": 4287,
+          "e": 5013
+        },
+        {
+          "w": "Bakım,",
+          "s": 6206,
+          "e": 6656
+        },
+        {
+          "w": "bir",
+          "s": 6758,
+          "e": 7048
+        },
+        {
+          "w": "sonraki",
+          "s": 7049,
+          "e": 7572
+        },
+        {
+          "w": "bayrama",
+          "s": 7572,
+          "e": 8066
+        },
+        {
+          "w": "saygıdır.",
+          "s": 8066,
+          "e": 8763
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p19.mp3",
+      "durationMs": 9352,
+      "matchRatio": 1.0,
+      "text": "Yatmadan önce ziyaret edilenleri sayar. İsimler rüyaya dizilir. Minnet büyür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yatmadan",
+          "s": 108,
+          "e": 747
+        },
+        {
+          "w": "önce",
+          "s": 762,
+          "e": 1096
+        },
+        {
+          "w": "ziyaret",
+          "s": 1096,
+          "e": 1662
+        },
+        {
+          "w": "edilenleri",
+          "s": 1663,
+          "e": 2302
+        },
+        {
+          "w": "sayar.",
+          "s": 2302,
+          "e": 2810
+        },
+        {
+          "w": "İsimler",
+          "s": 4127,
+          "e": 4781
+        },
+        {
+          "w": "rüyaya",
+          "s": 4781,
+          "e": 5318
+        },
+        {
+          "w": "dizilir.",
+          "s": 5319,
+          "e": 5914
+        },
+        {
+          "w": "Minnet",
+          "s": 7136,
+          "e": 7630
+        },
+        {
+          "w": "büyür.",
+          "s": 7659,
+          "e": 8109
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p20.mp3",
+      "durationMs": 8986,
+      "matchRatio": 1.0,
+      "text": "Rüyada sofra ışıldar. Baran lokumu uzatır. İkram rüyada da önce gelir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Rüyada",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "sofra",
+          "s": 733,
+          "e": 1198
+        },
+        {
+          "w": "ışıldar.",
+          "s": 1198,
+          "e": 1881
+        },
+        {
+          "w": "Baran",
+          "s": 3095,
+          "e": 3487
+        },
+        {
+          "w": "lokumu",
+          "s": 3488,
+          "e": 3924
+        },
+        {
+          "w": "uzatır.",
+          "s": 3924,
+          "e": 4519
+        },
+        {
+          "w": "İkram",
+          "s": 5741,
+          "e": 6220
+        },
+        {
+          "w": "rüyada",
+          "s": 6235,
+          "e": 6743
+        },
+        {
+          "w": "da",
+          "s": 6744,
+          "e": 6918
+        },
+        {
+          "w": "önce",
+          "s": 6918,
+          "e": 7281
+        },
+        {
+          "w": "gelir.",
+          "s": 7281,
+          "e": 7717
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p21.mp3",
+      "durationMs": 8411,
+      "matchRatio": 1.0,
+      "text": "Baran teşekkür eder: aileye, misafire, sofraya. \"Bayram paylaşmaktır,\" der.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Baran",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "teşekkür",
+          "s": 500,
+          "e": 1052
+        },
+        {
+          "w": "eder:",
+          "s": 1052,
+          "e": 1473
+        },
+        {
+          "w": "aileye,",
+          "s": 1706,
+          "e": 2301
+        },
+        {
+          "w": "misafire,",
+          "s": 2390,
+          "e": 3160
+        },
+        {
+          "w": "sofraya.",
+          "s": 3233,
+          "e": 3872
+        },
+        {
+          "w": "\"Bayram",
+          "s": 5116,
+          "e": 5610
+        },
+        {
+          "w": "paylaşmaktır,\"",
+          "s": 5625,
+          "e": 6613
+        },
+        {
+          "w": "der.",
+          "s": 6773,
+          "e": 7194
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p22.mp3",
+      "durationMs": 7210,
+      "matchRatio": 1.0,
+      "text": "Yarın için temiz çorap hazırlanır. Temizlik bayramdan sonra da sürer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yarın",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "için",
+          "s": 486,
+          "e": 820
+        },
+        {
+          "w": "temiz",
+          "s": 820,
+          "e": 1226
+        },
+        {
+          "w": "çorap",
+          "s": 1227,
+          "e": 1590
+        },
+        {
+          "w": "hazırlanır.",
+          "s": 1605,
+          "e": 2346
+        },
+        {
+          "w": "Temizlik",
+          "s": 3575,
+          "e": 4112
+        },
+        {
+          "w": "bayramdan",
+          "s": 4127,
+          "e": 4882
+        },
+        {
+          "w": "sonra",
+          "s": 4883,
+          "e": 5260
+        },
+        {
+          "w": "da",
+          "s": 5261,
+          "e": 5435
+        },
+        {
+          "w": "sürer.",
+          "s": 5436,
+          "e": 5944
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p23.mp3",
+      "durationMs": 7654,
+      "matchRatio": 1.0,
+      "text": "Gözler kapanır; ev usulca sakinleşir. Baran gülümseyerek uykuya dalar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gözler",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "kapanır;",
+          "s": 660,
+          "e": 1197
+        },
+        {
+          "w": "ev",
+          "s": 1518,
+          "e": 1692
+        },
+        {
+          "w": "usulca",
+          "s": 1721,
+          "e": 2186
+        },
+        {
+          "w": "sakinleşir.",
+          "s": 2186,
+          "e": 3043
+        },
+        {
+          "w": "Baran",
+          "s": 4244,
+          "e": 4636
+        },
+        {
+          "w": "gülümseyerek",
+          "s": 4636,
+          "e": 5377
+        },
+        {
+          "w": "uykuya",
+          "s": 5406,
+          "e": 5856
+        },
+        {
+          "w": "dalar.",
+          "s": 5857,
+          "e": 6307
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p24.mp3",
+      "durationMs": 9639,
+      "matchRatio": 1.0,
+      "text": "Pencere aralanır. Tatlı bir koku kalır. Baran fısıldar: \"Bayram bitti, sevgi kaldı.\"",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pencere",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "aralanır.",
+          "s": 645,
+          "e": 1313
+        },
+        {
+          "w": "Tatlı",
+          "s": 2529,
+          "e": 2935
+        },
+        {
+          "w": "bir",
+          "s": 2950,
+          "e": 3124
+        },
+        {
+          "w": "koku",
+          "s": 3125,
+          "e": 3415
+        },
+        {
+          "w": "kalır.",
+          "s": 3415,
+          "e": 3851
+        },
+        {
+          "w": "Baran",
+          "s": 5043,
+          "e": 5464
+        },
+        {
+          "w": "fısıldar:",
+          "s": 5465,
+          "e": 6119
+        },
+        {
+          "w": "\"Bayram",
+          "s": 6293,
+          "e": 6845
+        },
+        {
+          "w": "bitti,",
+          "s": 6845,
+          "e": 7281
+        },
+        {
+          "w": "sevgi",
+          "s": 7412,
+          "e": 7833
+        },
+        {
+          "w": "kaldı.\"",
+          "s": 7834,
+          "e": 8371
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p25.mp3",
+      "durationMs": 7053,
+      "matchRatio": 1.0,
+      "text": "Çantaya teşekkür notu konur. Not, ertesi güne uzanan bir köprüdür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çantaya",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "teşekkür",
+          "s": 660,
+          "e": 1241
+        },
+        {
+          "w": "notu",
+          "s": 1241,
+          "e": 1560
+        },
+        {
+          "w": "konur.",
+          "s": 1561,
+          "e": 1997
+        },
+        {
+          "w": "Not,",
+          "s": 3226,
+          "e": 3560
+        },
+        {
+          "w": "ertesi",
+          "s": 3691,
+          "e": 4243
+        },
+        {
+          "w": "güne",
+          "s": 4244,
+          "e": 4520
+        },
+        {
+          "w": "uzanan",
+          "s": 4520,
+          "e": 5014
+        },
+        {
+          "w": "bir",
+          "s": 5014,
+          "e": 5159
+        },
+        {
+          "w": "köprüdür.",
+          "s": 5159,
+          "e": 5842
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p26.mp3",
+      "durationMs": 7262,
+      "matchRatio": 1.0,
+      "text": "Paylaşım kalpte yerini bulur; ikram hatırlanır. İyi geceler, Baran.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Paylaşım",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "kalpte",
+          "s": 616,
+          "e": 1095
+        },
+        {
+          "w": "yerini",
+          "s": 1096,
+          "e": 1459
+        },
+        {
+          "w": "bulur;",
+          "s": 1459,
+          "e": 1851
+        },
+        {
+          "w": "ikram",
+          "s": 2055,
+          "e": 2461
+        },
+        {
+          "w": "hatırlanır.",
+          "s": 2462,
+          "e": 3188
+        },
+        {
+          "w": "İyi",
+          "s": 4375,
+          "e": 4694
+        },
+        {
+          "w": "geceler,",
+          "s": 4694,
+          "e": 5333
+        },
+        {
+          "w": "Baran.",
+          "s": 5479,
+          "e": 6016
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p27.mp3",
+      "durationMs": 8620,
+      "matchRatio": 1.0,
+      "text": "Ay sofrayı gümüşler. Tablalar dinlenir. İyi geceler, bayram çocuğu.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ay",
+          "s": 108,
+          "e": 311
+        },
+        {
+          "w": "sofrayı",
+          "s": 340,
+          "e": 892
+        },
+        {
+          "w": "gümüşler.",
+          "s": 893,
+          "e": 1576
+        },
+        {
+          "w": "Tablalar",
+          "s": 2805,
+          "e": 3430
+        },
+        {
+          "w": "dinlenir.",
+          "s": 3430,
+          "e": 4055
+        },
+        {
+          "w": "İyi",
+          "s": 5247,
+          "e": 5537
+        },
+        {
+          "w": "geceler,",
+          "s": 5537,
+          "e": 6162
+        },
+        {
+          "w": "bayram",
+          "s": 6322,
+          "e": 6874
+        },
+        {
+          "w": "çocuğu.",
+          "s": 6904,
+          "e": 7354
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p28.mp3",
+      "durationMs": 9456,
+      "matchRatio": 1.0,
+      "text": "Lokum kutusunun kapağı kapanır. Tatlı, yarın da yeterince vardır. Açgözlülük yoktur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Lokum",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "kutusunun",
+          "s": 486,
+          "e": 1038
+        },
+        {
+          "w": "kapağı",
+          "s": 1052,
+          "e": 1458
+        },
+        {
+          "w": "kapanır.",
+          "s": 1459,
+          "e": 2011
+        },
+        {
+          "w": "Tatlı,",
+          "s": 3212,
+          "e": 3749
+        },
+        {
+          "w": "yarın",
+          "s": 3866,
+          "e": 4214
+        },
+        {
+          "w": "da",
+          "s": 4215,
+          "e": 4345
+        },
+        {
+          "w": "yeterince",
+          "s": 4345,
+          "e": 4984
+        },
+        {
+          "w": "vardır.",
+          "s": 4985,
+          "e": 5610
+        },
+        {
+          "w": "Açgözlülük",
+          "s": 6845,
+          "e": 7688
+        },
+        {
+          "w": "yoktur.",
+          "s": 7703,
+          "e": 8226
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p29.mp3",
+      "durationMs": 7001,
+      "matchRatio": 1.0,
+      "text": "Bayram büyümüştür — kalpte. Sevinç paylaşılınca çoğalır ve kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bayram",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "büyümüştür",
+          "s": 616,
+          "e": 1328
+        },
+        {
+          "w": "—",
+          "s": 1328,
+          "e": 1518
+        },
+        {
+          "w": "kalpte.",
+          "s": 1518,
+          "e": 2113
+        },
+        {
+          "w": "Sevinç",
+          "s": 3313,
+          "e": 3778
+        },
+        {
+          "w": "paylaşılınca",
+          "s": 3822,
+          "e": 4650
+        },
+        {
+          "w": "çoğalır",
+          "s": 4651,
+          "e": 5174
+        },
+        {
+          "w": "ve",
+          "s": 5174,
+          "e": 5319
+        },
+        {
+          "w": "kalır.",
+          "s": 5334,
+          "e": 5770
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_anasinifi_bayram_hazirligi/tr/audio/p30.mp3",
+      "durationMs": 8202,
+      "matchRatio": 1.0,
+      "text": "Işıklar söner; kapı güvendedir ve ev sakinleşir. İyi geceler, kutlayan çocuk.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Işıklar",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "söner;",
+          "s": 675,
+          "e": 1140
+        },
+        {
+          "w": "kapı",
+          "s": 1314,
+          "e": 1590
+        },
+        {
+          "w": "güvendedir",
+          "s": 1605,
+          "e": 2360
+        },
+        {
+          "w": "ve",
+          "s": 2390,
+          "e": 2549
+        },
+        {
+          "w": "ev",
+          "s": 2550,
+          "e": 2811
+        },
+        {
+          "w": "sakinleşir.",
+          "s": 2811,
+          "e": 3668
+        },
+        {
+          "w": "İyi",
+          "s": 4898,
+          "e": 5188
+        },
+        {
+          "w": "geceler,",
+          "s": 5188,
+          "e": 5813
+        },
+        {
+          "w": "kutlayan",
+          "s": 5944,
+          "e": 6525
+        },
+        {
+          "w": "çocuk.",
+          "s": 6526,
+          "e": 6918
+        }
+      ]
+    }
+  ]
+}

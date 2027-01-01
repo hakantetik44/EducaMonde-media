@@ -1,0 +1,2679 @@
+{
+  "bookId": "tr_anasinifi_okula_hazirlik",
+  "language": "tr",
+  "title": "Okula Hazırlık",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p01.mp3",
+      "durationMs": 14498,
+      "matchRatio": 1.0,
+      "text": "Çocuk sabah mavi çantasını açar. İçine elma, suluk ve küçük bir defter koyar. Ayı oyuncağı yanı başında bekler. Hazırlık, sakin bir oyundur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çocuk",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "sabah",
+          "s": 442,
+          "e": 863
+        },
+        {
+          "w": "mavi",
+          "s": 863,
+          "e": 1269
+        },
+        {
+          "w": "çantasını",
+          "s": 1270,
+          "e": 1967
+        },
+        {
+          "w": "açar.",
+          "s": 1968,
+          "e": 2418
+        },
+        {
+          "w": "İçine",
+          "s": 3677,
+          "e": 4069
+        },
+        {
+          "w": "elma,",
+          "s": 4069,
+          "e": 4475
+        },
+        {
+          "w": "suluk",
+          "s": 4578,
+          "e": 4984
+        },
+        {
+          "w": "ve",
+          "s": 4985,
+          "e": 5144
+        },
+        {
+          "w": "küçük",
+          "s": 5159,
+          "e": 5522
+        },
+        {
+          "w": "bir",
+          "s": 5523,
+          "e": 5639
+        },
+        {
+          "w": "defter",
+          "s": 5639,
+          "e": 6176
+        },
+        {
+          "w": "koyar.",
+          "s": 6177,
+          "e": 6627
+        },
+        {
+          "w": "Ayı",
+          "s": 7863,
+          "e": 8110
+        },
+        {
+          "w": "oyuncağı",
+          "s": 8125,
+          "e": 8720
+        },
+        {
+          "w": "yanı",
+          "s": 8720,
+          "e": 8981
+        },
+        {
+          "w": "başında",
+          "s": 8982,
+          "e": 9505
+        },
+        {
+          "w": "bekler.",
+          "s": 9505,
+          "e": 10071
+        },
+        {
+          "w": "Hazırlık,",
+          "s": 11322,
+          "e": 11947
+        },
+        {
+          "w": "sakin",
+          "s": 12020,
+          "e": 12557
+        },
+        {
+          "w": "bir",
+          "s": 12572,
+          "e": 12731
+        },
+        {
+          "w": "oyundur.",
+          "s": 12732,
+          "e": 13269
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p02.mp3",
+      "durationMs": 15099,
+      "matchRatio": 1.0,
+      "text": "Masada renkli boya kalemleri durur. Çocuk yeşil kalemi tutar, kâğıda yuvarlaklar çizer. Çizgi eğri olsa da cesaret büyür. Kalem, düşüncenin dostudur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Masada",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "renkli",
+          "s": 631,
+          "e": 1081
+        },
+        {
+          "w": "boya",
+          "s": 1081,
+          "e": 1342
+        },
+        {
+          "w": "kalemleri",
+          "s": 1343,
+          "e": 1953
+        },
+        {
+          "w": "durur.",
+          "s": 1954,
+          "e": 2360
+        },
+        {
+          "w": "Çocuk",
+          "s": 3604,
+          "e": 3923
+        },
+        {
+          "w": "yeşil",
+          "s": 3938,
+          "e": 4344
+        },
+        {
+          "w": "kalemi",
+          "s": 4345,
+          "e": 4722
+        },
+        {
+          "w": "tutar,",
+          "s": 4723,
+          "e": 5173
+        },
+        {
+          "w": "kâğıda",
+          "s": 5334,
+          "e": 5784
+        },
+        {
+          "w": "yuvarlaklar",
+          "s": 5784,
+          "e": 6597
+        },
+        {
+          "w": "çizer.",
+          "s": 6598,
+          "e": 7092
+        },
+        {
+          "w": "Çizgi",
+          "s": 8284,
+          "e": 8749
+        },
+        {
+          "w": "eğri",
+          "s": 8764,
+          "e": 9141
+        },
+        {
+          "w": "olsa",
+          "s": 9156,
+          "e": 9533
+        },
+        {
+          "w": "da",
+          "s": 9534,
+          "e": 9679
+        },
+        {
+          "w": "cesaret",
+          "s": 9680,
+          "e": 10363
+        },
+        {
+          "w": "büyür.",
+          "s": 10377,
+          "e": 10783
+        },
+        {
+          "w": "Kalem,",
+          "s": 11991,
+          "e": 12456
+        },
+        {
+          "w": "düşüncenin",
+          "s": 12514,
+          "e": 13168
+        },
+        {
+          "w": "dostudur.",
+          "s": 13168,
+          "e": 13851
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p03.mp3",
+      "durationMs": 13636,
+      "matchRatio": 1.0,
+      "text": "Kapıda anne bekler. Çocuk sarı botlarıyla el sallar: \"Görüşürüz!\" Veda kısa ama sıcaktır. Kapı aralanır, bahçe ışıldar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kapıda",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "anne",
+          "s": 616,
+          "e": 979
+        },
+        {
+          "w": "bekler.",
+          "s": 980,
+          "e": 1517
+        },
+        {
+          "w": "Çocuk",
+          "s": 2790,
+          "e": 3124
+        },
+        {
+          "w": "sarı",
+          "s": 3125,
+          "e": 3401
+        },
+        {
+          "w": "botlarıyla",
+          "s": 3401,
+          "e": 4084
+        },
+        {
+          "w": "el",
+          "s": 4084,
+          "e": 4345
+        },
+        {
+          "w": "sallar:",
+          "s": 4345,
+          "e": 4940
+        },
+        {
+          "w": "\"Görüşürüz!\"",
+          "s": 5101,
+          "e": 5885
+        },
+        {
+          "w": "Veda",
+          "s": 7093,
+          "e": 7499
+        },
+        {
+          "w": "kısa",
+          "s": 7543,
+          "e": 7935
+        },
+        {
+          "w": "ama",
+          "s": 8008,
+          "e": 8269
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 8270,
+          "e": 8967
+        },
+        {
+          "w": "Kapı",
+          "s": 10174,
+          "e": 10464
+        },
+        {
+          "w": "aralanır,",
+          "s": 10465,
+          "e": 11090
+        },
+        {
+          "w": "bahçe",
+          "s": 11235,
+          "e": 11700
+        },
+        {
+          "w": "ışıldar.",
+          "s": 11715,
+          "e": 12354
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p04.mp3",
+      "durationMs": 14211,
+      "matchRatio": 1.0,
+      "text": "Sınıfta isimlik dolaplar vardır. Çocuk kalpli kartı bulur, yerine koyar. Kendi yerini bilmek, kalbi rahatlatır. Düzen, güven demektir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sınıfta",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "isimlik",
+          "s": 631,
+          "e": 1125
+        },
+        {
+          "w": "dolaplar",
+          "s": 1154,
+          "e": 1735
+        },
+        {
+          "w": "vardır.",
+          "s": 1736,
+          "e": 2288
+        },
+        {
+          "w": "Çocuk",
+          "s": 3473,
+          "e": 3821
+        },
+        {
+          "w": "kalpli",
+          "s": 3822,
+          "e": 4272
+        },
+        {
+          "w": "kartı",
+          "s": 4273,
+          "e": 4709
+        },
+        {
+          "w": "bulur,",
+          "s": 4709,
+          "e": 5115
+        },
+        {
+          "w": "yerine",
+          "s": 5276,
+          "e": 5682
+        },
+        {
+          "w": "koyar.",
+          "s": 5697,
+          "e": 6147
+        },
+        {
+          "w": "Kendi",
+          "s": 7398,
+          "e": 7819
+        },
+        {
+          "w": "yerini",
+          "s": 7819,
+          "e": 8225
+        },
+        {
+          "w": "bilmek,",
+          "s": 8226,
+          "e": 8676
+        },
+        {
+          "w": "kalbi",
+          "s": 8822,
+          "e": 9258
+        },
+        {
+          "w": "rahatlatır.",
+          "s": 9258,
+          "e": 10086
+        },
+        {
+          "w": "Düzen,",
+          "s": 11264,
+          "e": 11743
+        },
+        {
+          "w": "güven",
+          "s": 11773,
+          "e": 12223
+        },
+        {
+          "w": "demektir.",
+          "s": 12223,
+          "e": 12920
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p05.mp3",
+      "durationMs": 12565,
+      "matchRatio": 1.0,
+      "text": "Halıda çember kurulur. Çocuklar bağdaş kurup oturur. Öğretmen gülümser: \"Günaydın.\" Çember, dinlemenin yeridir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Halıda",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "çember",
+          "s": 573,
+          "e": 1096
+        },
+        {
+          "w": "kurulur.",
+          "s": 1096,
+          "e": 1604
+        },
+        {
+          "w": "Çocuklar",
+          "s": 2834,
+          "e": 3429
+        },
+        {
+          "w": "bağdaş",
+          "s": 3430,
+          "e": 3953
+        },
+        {
+          "w": "kurup",
+          "s": 3953,
+          "e": 4229
+        },
+        {
+          "w": "oturur.",
+          "s": 4244,
+          "e": 4723
+        },
+        {
+          "w": "Öğretmen",
+          "s": 5930,
+          "e": 6540
+        },
+        {
+          "w": "gülümser:",
+          "s": 6540,
+          "e": 7194
+        },
+        {
+          "w": "\"Günaydın.\"",
+          "s": 7369,
+          "e": 8153
+        },
+        {
+          "w": "Çember,",
+          "s": 9316,
+          "e": 9941
+        },
+        {
+          "w": "dinlemenin",
+          "s": 10029,
+          "e": 10741
+        },
+        {
+          "w": "yeridir.",
+          "s": 10741,
+          "e": 11336
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p06.mp3",
+      "durationMs": 12539,
+      "matchRatio": 1.0,
+      "text": "Masada el kalkar. Çocuk söz almak ister, sırasını bekler. Acele etmek yoktur. El kaldırmak, nezakettir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Masada",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "el",
+          "s": 631,
+          "e": 921
+        },
+        {
+          "w": "kalkar.",
+          "s": 936,
+          "e": 1531
+        },
+        {
+          "w": "Çocuk",
+          "s": 2805,
+          "e": 3139
+        },
+        {
+          "w": "söz",
+          "s": 3139,
+          "e": 3444
+        },
+        {
+          "w": "almak",
+          "s": 3444,
+          "e": 3778
+        },
+        {
+          "w": "ister,",
+          "s": 3793,
+          "e": 4330
+        },
+        {
+          "w": "sırasını",
+          "s": 4491,
+          "e": 5028
+        },
+        {
+          "w": "bekler.",
+          "s": 5029,
+          "e": 5566
+        },
+        {
+          "w": "Acele",
+          "s": 6787,
+          "e": 7208
+        },
+        {
+          "w": "etmek",
+          "s": 7209,
+          "e": 7630
+        },
+        {
+          "w": "yoktur.",
+          "s": 7630,
+          "e": 8153
+        },
+        {
+          "w": "El",
+          "s": 9375,
+          "e": 9549
+        },
+        {
+          "w": "kaldırmak,",
+          "s": 9607,
+          "e": 10290
+        },
+        {
+          "w": "nezakettir.",
+          "s": 10421,
+          "e": 11351
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p07.mp3",
+      "durationMs": 12748,
+      "matchRatio": 1.0,
+      "text": "Öğretmen kitabı açar. Çocuklar halıda dinler. Hikâyedeki küçük hayvanlar yürür. Sessizlik, saygının sesidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "kitabı",
+          "s": 733,
+          "e": 1198
+        },
+        {
+          "w": "açar.",
+          "s": 1198,
+          "e": 1663
+        },
+        {
+          "w": "Çocuklar",
+          "s": 2921,
+          "e": 3531
+        },
+        {
+          "w": "halıda",
+          "s": 3531,
+          "e": 3967
+        },
+        {
+          "w": "dinler.",
+          "s": 3968,
+          "e": 4549
+        },
+        {
+          "w": "Hikâyedeki",
+          "s": 5784,
+          "e": 6583
+        },
+        {
+          "w": "küçük",
+          "s": 6598,
+          "e": 6975
+        },
+        {
+          "w": "hayvanlar",
+          "s": 6976,
+          "e": 7731
+        },
+        {
+          "w": "yürür.",
+          "s": 7732,
+          "e": 8124
+        },
+        {
+          "w": "Sessizlik,",
+          "s": 9316,
+          "e": 10115
+        },
+        {
+          "w": "saygının",
+          "s": 10261,
+          "e": 10871
+        },
+        {
+          "w": "sesidir.",
+          "s": 10872,
+          "e": 11526
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p08.mp3",
+      "durationMs": 13636,
+      "matchRatio": 1.0,
+      "text": "İki çocuk pastel paylaşır. Biri tepsisini uzatır, diğeri teşekkür eder. Paylaşmak, rengi çoğaltır. Gülümseme masaya düşer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İki",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "çocuk",
+          "s": 384,
+          "e": 747
+        },
+        {
+          "w": "pastel",
+          "s": 762,
+          "e": 1285
+        },
+        {
+          "w": "paylaşır.",
+          "s": 1285,
+          "e": 1953
+        },
+        {
+          "w": "Biri",
+          "s": 3154,
+          "e": 3430
+        },
+        {
+          "w": "tepsisini",
+          "s": 3430,
+          "e": 4084
+        },
+        {
+          "w": "uzatır,",
+          "s": 4084,
+          "e": 4636
+        },
+        {
+          "w": "diğeri",
+          "s": 4811,
+          "e": 5276
+        },
+        {
+          "w": "teşekkür",
+          "s": 5276,
+          "e": 5871
+        },
+        {
+          "w": "eder.",
+          "s": 5872,
+          "e": 6278
+        },
+        {
+          "w": "Paylaşmak,",
+          "s": 7500,
+          "e": 8241
+        },
+        {
+          "w": "rengi",
+          "s": 8386,
+          "e": 8822
+        },
+        {
+          "w": "çoğaltır.",
+          "s": 8822,
+          "e": 9548
+        },
+        {
+          "w": "Gülümseme",
+          "s": 10712,
+          "e": 11366
+        },
+        {
+          "w": "masaya",
+          "s": 11366,
+          "e": 11845
+        },
+        {
+          "w": "düşer.",
+          "s": 11845,
+          "e": 12368
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p09.mp3",
+      "durationMs": 12696,
+      "matchRatio": 1.0,
+      "text": "Lavaboda eller köpürür. Sabun, parmak aralarını gezer. Su akar, mikrop gider. Temizlik, oyunun kardeşidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Lavaboda",
+          "s": 108,
+          "e": 747
+        },
+        {
+          "w": "eller",
+          "s": 762,
+          "e": 1256
+        },
+        {
+          "w": "köpürür.",
+          "s": 1256,
+          "e": 1808
+        },
+        {
+          "w": "Sabun,",
+          "s": 3008,
+          "e": 3516
+        },
+        {
+          "w": "parmak",
+          "s": 3575,
+          "e": 4025
+        },
+        {
+          "w": "aralarını",
+          "s": 4026,
+          "e": 4578
+        },
+        {
+          "w": "gezer.",
+          "s": 4578,
+          "e": 5086
+        },
+        {
+          "w": "Su",
+          "s": 6322,
+          "e": 6569
+        },
+        {
+          "w": "akar,",
+          "s": 6598,
+          "e": 7077
+        },
+        {
+          "w": "mikrop",
+          "s": 7223,
+          "e": 7731
+        },
+        {
+          "w": "gider.",
+          "s": 7747,
+          "e": 8226
+        },
+        {
+          "w": "Temizlik,",
+          "s": 9404,
+          "e": 9999
+        },
+        {
+          "w": "oyunun",
+          "s": 10203,
+          "e": 10595
+        },
+        {
+          "w": "kardeşidir.",
+          "s": 10610,
+          "e": 11482
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p10.mp3",
+      "durationMs": 12800,
+      "matchRatio": 1.0,
+      "text": "Bahçede koşu ve salıncak vardır. Çocuklar güler, sıra bekler. Kumda kova oynanır. Teneffüs, nefes demektir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bahçede",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "koşu",
+          "s": 704,
+          "e": 1140
+        },
+        {
+          "w": "ve",
+          "s": 1140,
+          "e": 1328
+        },
+        {
+          "w": "salıncak",
+          "s": 1329,
+          "e": 1910
+        },
+        {
+          "w": "vardır.",
+          "s": 1910,
+          "e": 2491
+        },
+        {
+          "w": "Çocuklar",
+          "s": 3720,
+          "e": 4359
+        },
+        {
+          "w": "güler,",
+          "s": 4360,
+          "e": 4796
+        },
+        {
+          "w": "sıra",
+          "s": 4898,
+          "e": 5246
+        },
+        {
+          "w": "bekler.",
+          "s": 5247,
+          "e": 5799
+        },
+        {
+          "w": "Kumda",
+          "s": 7020,
+          "e": 7383
+        },
+        {
+          "w": "kova",
+          "s": 7398,
+          "e": 7775
+        },
+        {
+          "w": "oynanır.",
+          "s": 7776,
+          "e": 8415
+        },
+        {
+          "w": "Teneffüs,",
+          "s": 9651,
+          "e": 10363
+        },
+        {
+          "w": "nefes",
+          "s": 10450,
+          "e": 10886
+        },
+        {
+          "w": "demektir.",
+          "s": 10886,
+          "e": 11569
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p11.mp3",
+      "durationMs": 13035,
+      "matchRatio": 1.0,
+      "text": "Oyuncaklar rafta yerini bulur. Çocuk yeşil küpü kutuya koyar. Toplamak, yarını kolaylaştırır. Yerler açılır, huzur gelir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Oyuncaklar",
+          "s": 108,
+          "e": 863
+        },
+        {
+          "w": "rafta",
+          "s": 863,
+          "e": 1255
+        },
+        {
+          "w": "yerini",
+          "s": 1256,
+          "e": 1633
+        },
+        {
+          "w": "bulur.",
+          "s": 1634,
+          "e": 2055
+        },
+        {
+          "w": "Çocuk",
+          "s": 3284,
+          "e": 3647
+        },
+        {
+          "w": "yeşil",
+          "s": 3662,
+          "e": 4068
+        },
+        {
+          "w": "küpü",
+          "s": 4069,
+          "e": 4374
+        },
+        {
+          "w": "kutuya",
+          "s": 4375,
+          "e": 4781
+        },
+        {
+          "w": "koyar.",
+          "s": 4796,
+          "e": 5275
+        },
+        {
+          "w": "Toplamak,",
+          "s": 6511,
+          "e": 7121
+        },
+        {
+          "w": "yarını",
+          "s": 7238,
+          "e": 7572
+        },
+        {
+          "w": "kolaylaştırır.",
+          "s": 7572,
+          "e": 8633
+        },
+        {
+          "w": "Yerler",
+          "s": 9811,
+          "e": 10276
+        },
+        {
+          "w": "açılır,",
+          "s": 10276,
+          "e": 10784
+        },
+        {
+          "w": "huzur",
+          "s": 10973,
+          "e": 11379
+        },
+        {
+          "w": "gelir.",
+          "s": 11380,
+          "e": 11830
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p12.mp3",
+      "durationMs": 13636,
+      "matchRatio": 1.0,
+      "text": "Öğle sofrasında pirinç, havuç ve brokoli vardır. Çocuk kaşığı dikkatle tutar. Ağzı doluyken konuşmaz. Yemek, özen ister.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğle",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "sofrasında",
+          "s": 413,
+          "e": 1154
+        },
+        {
+          "w": "pirinç,",
+          "s": 1154,
+          "e": 1633
+        },
+        {
+          "w": "havuç",
+          "s": 1837,
+          "e": 2229
+        },
+        {
+          "w": "ve",
+          "s": 2302,
+          "e": 2447
+        },
+        {
+          "w": "brokoli",
+          "s": 2448,
+          "e": 2942
+        },
+        {
+          "w": "vardır.",
+          "s": 2942,
+          "e": 3523
+        },
+        {
+          "w": "Çocuk",
+          "s": 4781,
+          "e": 5144
+        },
+        {
+          "w": "kaşığı",
+          "s": 5145,
+          "e": 5566
+        },
+        {
+          "w": "dikkatle",
+          "s": 5566,
+          "e": 6147
+        },
+        {
+          "w": "tutar.",
+          "s": 6148,
+          "e": 6598
+        },
+        {
+          "w": "Ağzı",
+          "s": 7819,
+          "e": 8182
+        },
+        {
+          "w": "doluyken",
+          "s": 8183,
+          "e": 8808
+        },
+        {
+          "w": "konuşmaz.",
+          "s": 8822,
+          "e": 9563
+        },
+        {
+          "w": "Yemek,",
+          "s": 10770,
+          "e": 11235
+        },
+        {
+          "w": "özen",
+          "s": 11453,
+          "e": 11830
+        },
+        {
+          "w": "ister.",
+          "s": 11831,
+          "e": 12368
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p13.mp3",
+      "durationMs": 13035,
+      "matchRatio": 1.0,
+      "text": "Dinlenme minderi serilir. Yastıklar bulut gibi durur. Çocuk gözlerini kapatır, nefes yavaşlar. Dinlenmek, güç toplar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dinlenme",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "minderi",
+          "s": 718,
+          "e": 1183
+        },
+        {
+          "w": "serilir.",
+          "s": 1183,
+          "e": 1808
+        },
+        {
+          "w": "Yastıklar",
+          "s": 3066,
+          "e": 3792
+        },
+        {
+          "w": "bulut",
+          "s": 3793,
+          "e": 4127
+        },
+        {
+          "w": "gibi",
+          "s": 4142,
+          "e": 4389
+        },
+        {
+          "w": "durur.",
+          "s": 4389,
+          "e": 4766
+        },
+        {
+          "w": "Çocuk",
+          "s": 5973,
+          "e": 6307
+        },
+        {
+          "w": "gözlerini",
+          "s": 6322,
+          "e": 6932
+        },
+        {
+          "w": "kapatır,",
+          "s": 6933,
+          "e": 7499
+        },
+        {
+          "w": "nefes",
+          "s": 7688,
+          "e": 8182
+        },
+        {
+          "w": "yavaşlar.",
+          "s": 8183,
+          "e": 8866
+        },
+        {
+          "w": "Dinlenmek,",
+          "s": 10130,
+          "e": 10827
+        },
+        {
+          "w": "güç",
+          "s": 10930,
+          "e": 11191
+        },
+        {
+          "w": "toplar.",
+          "s": 11250,
+          "e": 11787
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p14.mp3",
+      "durationMs": 12748,
+      "matchRatio": 1.0,
+      "text": "Şövale başında fırça dans eder. Güneş, tepe ve ırmak boyanır. Önlük boyadan korunur. Resim, duyguyu gösterir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Şövale",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "başında",
+          "s": 660,
+          "e": 1197
+        },
+        {
+          "w": "fırça",
+          "s": 1198,
+          "e": 1634
+        },
+        {
+          "w": "dans",
+          "s": 1634,
+          "e": 2026
+        },
+        {
+          "w": "eder.",
+          "s": 2026,
+          "e": 2432
+        },
+        {
+          "w": "Güneş,",
+          "s": 3648,
+          "e": 4142
+        },
+        {
+          "w": "tepe",
+          "s": 4200,
+          "e": 4592
+        },
+        {
+          "w": "ve",
+          "s": 4607,
+          "e": 4795
+        },
+        {
+          "w": "ırmak",
+          "s": 4811,
+          "e": 5217
+        },
+        {
+          "w": "boyanır.",
+          "s": 5232,
+          "e": 5798
+        },
+        {
+          "w": "Önlük",
+          "s": 7005,
+          "e": 7353
+        },
+        {
+          "w": "boyadan",
+          "s": 7369,
+          "e": 7906
+        },
+        {
+          "w": "korunur.",
+          "s": 7906,
+          "e": 8472
+        },
+        {
+          "w": "Resim,",
+          "s": 9709,
+          "e": 10261
+        },
+        {
+          "w": "duyguyu",
+          "s": 10319,
+          "e": 10813
+        },
+        {
+          "w": "gösterir.",
+          "s": 10813,
+          "e": 11496
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p15.mp3",
+      "durationMs": 12852,
+      "matchRatio": 1.0,
+      "text": "Müzik saatinde marakas sallanır. Çocuk ritme ayak uydurur. Tempo yavaş veya hızlı olabilir. Müzik, bedeni güldürür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Müzik",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "saatinde",
+          "s": 442,
+          "e": 1096
+        },
+        {
+          "w": "marakas",
+          "s": 1096,
+          "e": 1604
+        },
+        {
+          "w": "sallanır.",
+          "s": 1605,
+          "e": 2288
+        },
+        {
+          "w": "Çocuk",
+          "s": 3517,
+          "e": 3880
+        },
+        {
+          "w": "ritme",
+          "s": 3895,
+          "e": 4316
+        },
+        {
+          "w": "ayak",
+          "s": 4316,
+          "e": 4650
+        },
+        {
+          "w": "uydurur.",
+          "s": 4665,
+          "e": 5246
+        },
+        {
+          "w": "Tempo",
+          "s": 6468,
+          "e": 6947
+        },
+        {
+          "w": "yavaş",
+          "s": 6947,
+          "e": 7426
+        },
+        {
+          "w": "veya",
+          "s": 7427,
+          "e": 7775
+        },
+        {
+          "w": "hızlı",
+          "s": 7819,
+          "e": 8196
+        },
+        {
+          "w": "olabilir.",
+          "s": 8197,
+          "e": 8836
+        },
+        {
+          "w": "Müzik,",
+          "s": 10043,
+          "e": 10493
+        },
+        {
+          "w": "bedeni",
+          "s": 10566,
+          "e": 11002
+        },
+        {
+          "w": "güldürür.",
+          "s": 11002,
+          "e": 11612
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p16.mp3",
+      "durationMs": 12251,
+      "matchRatio": 1.0,
+      "text": "Ahşap bloklarla kule yükselir. Mavi küp en üste konur. Düşerse yeniden kurulur. Denemek, öğrenmektir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ahşap",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "bloklarla",
+          "s": 587,
+          "e": 1255
+        },
+        {
+          "w": "kule",
+          "s": 1270,
+          "e": 1575
+        },
+        {
+          "w": "yükselir.",
+          "s": 1576,
+          "e": 2201
+        },
+        {
+          "w": "Mavi",
+          "s": 3401,
+          "e": 3851
+        },
+        {
+          "w": "küp",
+          "s": 3866,
+          "e": 4156
+        },
+        {
+          "w": "en",
+          "s": 4200,
+          "e": 4403
+        },
+        {
+          "w": "üste",
+          "s": 4418,
+          "e": 4752
+        },
+        {
+          "w": "konur.",
+          "s": 4767,
+          "e": 5203
+        },
+        {
+          "w": "Düşerse",
+          "s": 6424,
+          "e": 7078
+        },
+        {
+          "w": "yeniden",
+          "s": 7078,
+          "e": 7630
+        },
+        {
+          "w": "kurulur.",
+          "s": 7630,
+          "e": 8182
+        },
+        {
+          "w": "Denemek,",
+          "s": 9389,
+          "e": 9926
+        },
+        {
+          "w": "öğrenmektir.",
+          "s": 10087,
+          "e": 11031
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p17.mp3",
+      "durationMs": 12722,
+      "matchRatio": 1.0,
+      "text": "Arkadaşın fermuarı takılır. Çocuk nazikçe yardım eder. Zorlamak yoktur, sabır vardır. Yardım, sıcak bir köprüdür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Arkadaşın",
+          "s": 108,
+          "e": 820
+        },
+        {
+          "w": "fermuarı",
+          "s": 820,
+          "e": 1474
+        },
+        {
+          "w": "takılır.",
+          "s": 1474,
+          "e": 2026
+        },
+        {
+          "w": "Çocuk",
+          "s": 3241,
+          "e": 3589
+        },
+        {
+          "w": "nazikçe",
+          "s": 3604,
+          "e": 4141
+        },
+        {
+          "w": "yardım",
+          "s": 4142,
+          "e": 4592
+        },
+        {
+          "w": "eder.",
+          "s": 4593,
+          "e": 4985
+        },
+        {
+          "w": "Zorlamak",
+          "s": 6191,
+          "e": 6772
+        },
+        {
+          "w": "yoktur,",
+          "s": 6787,
+          "e": 7324
+        },
+        {
+          "w": "sabır",
+          "s": 7441,
+          "e": 7862
+        },
+        {
+          "w": "vardır.",
+          "s": 7863,
+          "e": 8429
+        },
+        {
+          "w": "Yardım,",
+          "s": 9607,
+          "e": 10173
+        },
+        {
+          "w": "sıcak",
+          "s": 10247,
+          "e": 10668
+        },
+        {
+          "w": "bir",
+          "s": 10668,
+          "e": 10813
+        },
+        {
+          "w": "köprüdür.",
+          "s": 10813,
+          "e": 11496
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p18.mp3",
+      "durationMs": 12878,
+      "matchRatio": 1.0,
+      "text": "Gün bitince kapıda el sallanır. Öğretmen ve arkadaşlar vedalaşır. \"Yarın görüşürüz,\" denir. Veda, dostluğu korur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gün",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "bitince",
+          "s": 384,
+          "e": 878
+        },
+        {
+          "w": "kapıda",
+          "s": 878,
+          "e": 1343
+        },
+        {
+          "w": "el",
+          "s": 1343,
+          "e": 1604
+        },
+        {
+          "w": "sallanır.",
+          "s": 1605,
+          "e": 2288
+        },
+        {
+          "w": "Öğretmen",
+          "s": 3517,
+          "e": 4156
+        },
+        {
+          "w": "ve",
+          "s": 4156,
+          "e": 4330
+        },
+        {
+          "w": "arkadaşlar",
+          "s": 4345,
+          "e": 5275
+        },
+        {
+          "w": "vedalaşır.",
+          "s": 5276,
+          "e": 6060
+        },
+        {
+          "w": "\"Yarın",
+          "s": 7252,
+          "e": 7600
+        },
+        {
+          "w": "görüşürüz,\"",
+          "s": 7616,
+          "e": 8371
+        },
+        {
+          "w": "denir.",
+          "s": 8430,
+          "e": 8938
+        },
+        {
+          "w": "Veda,",
+          "s": 10101,
+          "e": 10566
+        },
+        {
+          "w": "dostluğu",
+          "s": 10697,
+          "e": 11205
+        },
+        {
+          "w": "korur.",
+          "s": 11220,
+          "e": 11656
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p19.mp3",
+      "durationMs": 13218,
+      "matchRatio": 1.0,
+      "text": "Evde anne dinler. Çocuk günü anlatır: çember, boya, bahçe… Sözler coşkuyla akar. Anlatmak, günü tamamlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Evde",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "anne",
+          "s": 544,
+          "e": 921
+        },
+        {
+          "w": "dinler.",
+          "s": 922,
+          "e": 1488
+        },
+        {
+          "w": "Çocuk",
+          "s": 2747,
+          "e": 3081
+        },
+        {
+          "w": "günü",
+          "s": 3081,
+          "e": 3357
+        },
+        {
+          "w": "anlatır:",
+          "s": 3357,
+          "e": 3967
+        },
+        {
+          "w": "çember,",
+          "s": 4200,
+          "e": 4810
+        },
+        {
+          "w": "boya,",
+          "s": 4912,
+          "e": 5333
+        },
+        {
+          "w": "bahçe…",
+          "s": 5406,
+          "e": 5943
+        },
+        {
+          "w": "Sözler",
+          "s": 7165,
+          "e": 7790
+        },
+        {
+          "w": "coşkuyla",
+          "s": 7790,
+          "e": 8444
+        },
+        {
+          "w": "akar.",
+          "s": 8459,
+          "e": 8938
+        },
+        {
+          "w": "Anlatmak,",
+          "s": 10159,
+          "e": 10871
+        },
+        {
+          "w": "günü",
+          "s": 10959,
+          "e": 11264
+        },
+        {
+          "w": "tamamlar.",
+          "s": 11264,
+          "e": 11947
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p20.mp3",
+      "durationMs": 13662,
+      "matchRatio": 1.0,
+      "text": "Yarınlık kıyafet masaya serilir. Sarı kazak, mavi pantolon, yeşil çorap. Düzen, sabahı kolaylaştırır. Çocuk katlamayı dener.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yarınlık",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "kıyafet",
+          "s": 660,
+          "e": 1212
+        },
+        {
+          "w": "masaya",
+          "s": 1227,
+          "e": 1706
+        },
+        {
+          "w": "serilir.",
+          "s": 1706,
+          "e": 2301
+        },
+        {
+          "w": "Sarı",
+          "s": 3517,
+          "e": 3807
+        },
+        {
+          "w": "kazak,",
+          "s": 3808,
+          "e": 4287
+        },
+        {
+          "w": "mavi",
+          "s": 4462,
+          "e": 4898
+        },
+        {
+          "w": "pantolon,",
+          "s": 4912,
+          "e": 5595
+        },
+        {
+          "w": "yeşil",
+          "s": 5712,
+          "e": 6133
+        },
+        {
+          "w": "çorap.",
+          "s": 6133,
+          "e": 6510
+        },
+        {
+          "w": "Düzen,",
+          "s": 7718,
+          "e": 8197
+        },
+        {
+          "w": "sabahı",
+          "s": 8241,
+          "e": 8720
+        },
+        {
+          "w": "kolaylaştırır.",
+          "s": 8720,
+          "e": 9766
+        },
+        {
+          "w": "Çocuk",
+          "s": 10959,
+          "e": 11307
+        },
+        {
+          "w": "katlamayı",
+          "s": 11322,
+          "e": 11917
+        },
+        {
+          "w": "dener.",
+          "s": 11918,
+          "e": 12383
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p21.mp3",
+      "durationMs": 11416,
+      "matchRatio": 1.0,
+      "text": "Gece dişler fırçalanır. Köpük ağızda dans eder. Ayna gülümser. Temiz diş, sağlıklı gülüştür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gece",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "dişler",
+          "s": 471,
+          "e": 1023
+        },
+        {
+          "w": "fırçalanır.",
+          "s": 1023,
+          "e": 1778
+        },
+        {
+          "w": "Köpük",
+          "s": 3008,
+          "e": 3356
+        },
+        {
+          "w": "ağızda",
+          "s": 3372,
+          "e": 3895
+        },
+        {
+          "w": "dans",
+          "s": 3895,
+          "e": 4287
+        },
+        {
+          "w": "eder.",
+          "s": 4287,
+          "e": 4679
+        },
+        {
+          "w": "Ayna",
+          "s": 5872,
+          "e": 6191
+        },
+        {
+          "w": "gülümser.",
+          "s": 6191,
+          "e": 6917
+        },
+        {
+          "w": "Temiz",
+          "s": 8168,
+          "e": 8560
+        },
+        {
+          "w": "diş,",
+          "s": 8561,
+          "e": 8938
+        },
+        {
+          "w": "sağlıklı",
+          "s": 8982,
+          "e": 9577
+        },
+        {
+          "w": "gülüştür.",
+          "s": 9578,
+          "e": 10188
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p22.mp3",
+      "durationMs": 13322,
+      "matchRatio": 1.0,
+      "text": "Anne yorganı çeker, masal fısıldar. Çocuk dinler, gözleri ağırlaşır. Sevgi, uykunun yastığıdır. Lamba loş yanar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Anne",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "yorganı",
+          "s": 471,
+          "e": 921
+        },
+        {
+          "w": "çeker,",
+          "s": 922,
+          "e": 1430
+        },
+        {
+          "w": "masal",
+          "s": 1619,
+          "e": 2098
+        },
+        {
+          "w": "fısıldar.",
+          "s": 2099,
+          "e": 2767
+        },
+        {
+          "w": "Çocuk",
+          "s": 3997,
+          "e": 4331
+        },
+        {
+          "w": "dinler,",
+          "s": 4345,
+          "e": 4897
+        },
+        {
+          "w": "gözleri",
+          "s": 5014,
+          "e": 5609
+        },
+        {
+          "w": "ağırlaşır.",
+          "s": 5610,
+          "e": 6336
+        },
+        {
+          "w": "Sevgi,",
+          "s": 7500,
+          "e": 8095
+        },
+        {
+          "w": "uykunun",
+          "s": 8197,
+          "e": 8705
+        },
+        {
+          "w": "yastığıdır.",
+          "s": 8720,
+          "e": 9519
+        },
+        {
+          "w": "Lamba",
+          "s": 10683,
+          "e": 11191
+        },
+        {
+          "w": "loş",
+          "s": 11206,
+          "e": 11598
+        },
+        {
+          "w": "yanar.",
+          "s": 11598,
+          "e": 12048
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p23.mp3",
+      "durationMs": 11860,
+      "matchRatio": 1.0,
+      "text": "Sabah beslenme kutusu doldurulur: sandviç, üzüm, elma, havuç. Suluk yanına konur. Dengeli yiyecek, günü taşır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sabah",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "beslenme",
+          "s": 529,
+          "e": 1139
+        },
+        {
+          "w": "kutusu",
+          "s": 1154,
+          "e": 1546
+        },
+        {
+          "w": "doldurulur:",
+          "s": 1547,
+          "e": 2244
+        },
+        {
+          "w": "sandviç,",
+          "s": 2477,
+          "e": 3131
+        },
+        {
+          "w": "üzüm,",
+          "s": 3363,
+          "e": 3726
+        },
+        {
+          "w": "elma,",
+          "s": 3901,
+          "e": 4322
+        },
+        {
+          "w": "havuç.",
+          "s": 4468,
+          "e": 4860
+        },
+        {
+          "w": "Suluk",
+          "s": 6177,
+          "e": 6569
+        },
+        {
+          "w": "yanına",
+          "s": 6584,
+          "e": 7005
+        },
+        {
+          "w": "konur.",
+          "s": 7020,
+          "e": 7470
+        },
+        {
+          "w": "Dengeli",
+          "s": 8691,
+          "e": 9228
+        },
+        {
+          "w": "yiyecek,",
+          "s": 9229,
+          "e": 9723
+        },
+        {
+          "w": "günü",
+          "s": 9854,
+          "e": 10144
+        },
+        {
+          "w": "taşır.",
+          "s": 10159,
+          "e": 10638
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p24.mp3",
+      "durationMs": 11050,
+      "matchRatio": 1.0,
+      "text": "Mavi ayakkabının bağcığı düğümlenir. Çocuk iki kez çeker, sıkı tutar. Bağımsız bağlamak, küçük bir zaferdir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mavi",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "ayakkabının",
+          "s": 558,
+          "e": 1328
+        },
+        {
+          "w": "bağcığı",
+          "s": 1329,
+          "e": 1852
+        },
+        {
+          "w": "düğümlenir.",
+          "s": 1852,
+          "e": 2549
+        },
+        {
+          "w": "Çocuk",
+          "s": 3764,
+          "e": 4127
+        },
+        {
+          "w": "iki",
+          "s": 4142,
+          "e": 4403
+        },
+        {
+          "w": "kez",
+          "s": 4418,
+          "e": 4723
+        },
+        {
+          "w": "çeker,",
+          "s": 4723,
+          "e": 5217
+        },
+        {
+          "w": "sıkı",
+          "s": 5377,
+          "e": 5711
+        },
+        {
+          "w": "tutar.",
+          "s": 5712,
+          "e": 6177
+        },
+        {
+          "w": "Bağımsız",
+          "s": 7398,
+          "e": 7964
+        },
+        {
+          "w": "bağlamak,",
+          "s": 7965,
+          "e": 8517
+        },
+        {
+          "w": "küçük",
+          "s": 8648,
+          "e": 9011
+        },
+        {
+          "w": "bir",
+          "s": 9011,
+          "e": 9127
+        },
+        {
+          "w": "zaferdir.",
+          "s": 9127,
+          "e": 9882
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p25.mp3",
+      "durationMs": 13636,
+      "matchRatio": 1.0,
+      "text": "Sınıf çizelgesine kalp etiketi yapıştırılır. Günlük işler sırayla görünür. Çocuk kendi işaretini tanır. Çizelge, yolu gösterir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sınıf",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "çizelgesine",
+          "s": 500,
+          "e": 1299
+        },
+        {
+          "w": "kalp",
+          "s": 1314,
+          "e": 1648
+        },
+        {
+          "w": "etiketi",
+          "s": 1663,
+          "e": 2157
+        },
+        {
+          "w": "yapıştırılır.",
+          "s": 2157,
+          "e": 2970
+        },
+        {
+          "w": "Günlük",
+          "s": 4171,
+          "e": 4607
+        },
+        {
+          "w": "işler",
+          "s": 4622,
+          "e": 5145
+        },
+        {
+          "w": "sırayla",
+          "s": 5145,
+          "e": 5653
+        },
+        {
+          "w": "görünür.",
+          "s": 5654,
+          "e": 6191
+        },
+        {
+          "w": "Çocuk",
+          "s": 7398,
+          "e": 7761
+        },
+        {
+          "w": "kendi",
+          "s": 7761,
+          "e": 8153
+        },
+        {
+          "w": "işaretini",
+          "s": 8154,
+          "e": 8982
+        },
+        {
+          "w": "tanır.",
+          "s": 8982,
+          "e": 9447
+        },
+        {
+          "w": "Çizelge,",
+          "s": 10668,
+          "e": 11336
+        },
+        {
+          "w": "yolu",
+          "s": 11424,
+          "e": 11743
+        },
+        {
+          "w": "gösterir.",
+          "s": 11744,
+          "e": 12427
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p26.mp3",
+      "durationMs": 13531,
+      "matchRatio": 1.0,
+      "text": "Akşam sofrasında salata ve brokoli vardır. Aile birlikte yer, su içer. Sofrada teşekkür edilir. Yemek, birlik demektir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Akşam",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "sofrasında",
+          "s": 573,
+          "e": 1343
+        },
+        {
+          "w": "salata",
+          "s": 1343,
+          "e": 1880
+        },
+        {
+          "w": "ve",
+          "s": 1895,
+          "e": 2054
+        },
+        {
+          "w": "brokoli",
+          "s": 2055,
+          "e": 2549
+        },
+        {
+          "w": "vardır.",
+          "s": 2550,
+          "e": 3131
+        },
+        {
+          "w": "Aile",
+          "s": 4418,
+          "e": 4824
+        },
+        {
+          "w": "birlikte",
+          "s": 4825,
+          "e": 5377
+        },
+        {
+          "w": "yer,",
+          "s": 5377,
+          "e": 5754
+        },
+        {
+          "w": "su",
+          "s": 5886,
+          "e": 6118
+        },
+        {
+          "w": "içer.",
+          "s": 6119,
+          "e": 6569
+        },
+        {
+          "w": "Sofrada",
+          "s": 7776,
+          "e": 8371
+        },
+        {
+          "w": "teşekkür",
+          "s": 8372,
+          "e": 8967
+        },
+        {
+          "w": "edilir.",
+          "s": 8968,
+          "e": 9447
+        },
+        {
+          "w": "Yemek,",
+          "s": 10654,
+          "e": 11090
+        },
+        {
+          "w": "birlik",
+          "s": 11191,
+          "e": 11583
+        },
+        {
+          "w": "demektir.",
+          "s": 11598,
+          "e": 12281
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p27.mp3",
+      "durationMs": 11494,
+      "matchRatio": 1.0,
+      "text": "Çocuk okul yolunu resmeder: iki arkadaş, sarı okul, güneş. Kalemler masada bekler. Resim, hatırayı tutar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çocuk",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "okul",
+          "s": 427,
+          "e": 775
+        },
+        {
+          "w": "yolunu",
+          "s": 776,
+          "e": 1139
+        },
+        {
+          "w": "resmeder:",
+          "s": 1140,
+          "e": 1808
+        },
+        {
+          "w": "iki",
+          "s": 2055,
+          "e": 2302
+        },
+        {
+          "w": "arkadaş,",
+          "s": 2302,
+          "e": 2970
+        },
+        {
+          "w": "sarı",
+          "s": 3029,
+          "e": 3348
+        },
+        {
+          "w": "okul,",
+          "s": 3349,
+          "e": 3785
+        },
+        {
+          "w": "güneş.",
+          "s": 3829,
+          "e": 4323
+        },
+        {
+          "w": "Kalemler",
+          "s": 5581,
+          "e": 6235
+        },
+        {
+          "w": "masada",
+          "s": 6235,
+          "e": 6671
+        },
+        {
+          "w": "bekler.",
+          "s": 6671,
+          "e": 7237
+        },
+        {
+          "w": "Resim,",
+          "s": 8473,
+          "e": 9039
+        },
+        {
+          "w": "hatırayı",
+          "s": 9127,
+          "e": 9722
+        },
+        {
+          "w": "tutar.",
+          "s": 9723,
+          "e": 10202
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p28.mp3",
+      "durationMs": 13140,
+      "matchRatio": 1.0,
+      "text": "Mor çanta kucaklanır. Çocuk yanağını dayar, gülümser. Çanta, yarının yol arkadaşıdır. Sevgi, eşyaya da konuk olur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mor",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "çanta",
+          "s": 413,
+          "e": 834
+        },
+        {
+          "w": "kucaklanır.",
+          "s": 834,
+          "e": 1662
+        },
+        {
+          "w": "Çocuk",
+          "s": 2892,
+          "e": 3240
+        },
+        {
+          "w": "yanağını",
+          "s": 3255,
+          "e": 3763
+        },
+        {
+          "w": "dayar,",
+          "s": 3764,
+          "e": 4214
+        },
+        {
+          "w": "gülümser.",
+          "s": 4287,
+          "e": 5042
+        },
+        {
+          "w": "Çanta,",
+          "s": 6279,
+          "e": 6773
+        },
+        {
+          "w": "yarının",
+          "s": 6875,
+          "e": 7354
+        },
+        {
+          "w": "yol",
+          "s": 7369,
+          "e": 7630
+        },
+        {
+          "w": "arkadaşıdır.",
+          "s": 7630,
+          "e": 8516
+        },
+        {
+          "w": "Sevgi,",
+          "s": 9694,
+          "e": 10289
+        },
+        {
+          "w": "eşyaya",
+          "s": 10465,
+          "e": 11046
+        },
+        {
+          "w": "da",
+          "s": 11046,
+          "e": 11176
+        },
+        {
+          "w": "konuk",
+          "s": 11191,
+          "e": 11554
+        },
+        {
+          "w": "olur.",
+          "s": 11555,
+          "e": 11903
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p29.mp3",
+      "durationMs": 13662,
+      "matchRatio": 1.0,
+      "text": "Yıldız pijamasıyla yatak sıcaktır. Ay pencereden bakar, ayı bekler. Gözler kapanır, nefes yavaşlar. Uyku, yarını büyütür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yıldız",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "pijamasıyla",
+          "s": 645,
+          "e": 1429
+        },
+        {
+          "w": "yatak",
+          "s": 1430,
+          "e": 1822
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 1823,
+          "e": 2549
+        },
+        {
+          "w": "Ay",
+          "s": 3764,
+          "e": 3952
+        },
+        {
+          "w": "pencereden",
+          "s": 3982,
+          "e": 4708
+        },
+        {
+          "w": "bakar,",
+          "s": 4709,
+          "e": 5203
+        },
+        {
+          "w": "ayı",
+          "s": 5305,
+          "e": 5523
+        },
+        {
+          "w": "bekler.",
+          "s": 5523,
+          "e": 6075
+        },
+        {
+          "w": "Gözler",
+          "s": 7311,
+          "e": 7863
+        },
+        {
+          "w": "kapanır,",
+          "s": 7863,
+          "e": 8400
+        },
+        {
+          "w": "nefes",
+          "s": 8575,
+          "e": 9083
+        },
+        {
+          "w": "yavaşlar.",
+          "s": 9084,
+          "e": 9767
+        },
+        {
+          "w": "Uyku,",
+          "s": 11031,
+          "e": 11452
+        },
+        {
+          "w": "yarını",
+          "s": 11526,
+          "e": 11903
+        },
+        {
+          "w": "büyütür.",
+          "s": 11904,
+          "e": 12441
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_anasinifi_okula_hazirlik/tr/audio/p30.mp3",
+      "durationMs": 13897,
+      "matchRatio": 1.0,
+      "text": "Hazırlık kalpte yerini bulur. Çanta, sıra, paylaşım ve dinlenme birleşir. İyi geceler, cesur anasınıfı çocuğu. Yorgan sıcaktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Hazırlık",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "kalpte",
+          "s": 689,
+          "e": 1168
+        },
+        {
+          "w": "yerini",
+          "s": 1169,
+          "e": 1546
+        },
+        {
+          "w": "bulur.",
+          "s": 1547,
+          "e": 1953
+        },
+        {
+          "w": "Çanta,",
+          "s": 3183,
+          "e": 3691
+        },
+        {
+          "w": "sıra,",
+          "s": 3750,
+          "e": 4127
+        },
+        {
+          "w": "paylaşım",
+          "s": 4200,
+          "e": 4854
+        },
+        {
+          "w": "ve",
+          "s": 4854,
+          "e": 5028
+        },
+        {
+          "w": "dinlenme",
+          "s": 5029,
+          "e": 5624
+        },
+        {
+          "w": "birleşir.",
+          "s": 5625,
+          "e": 6235
+        },
+        {
+          "w": "İyi",
+          "s": 7456,
+          "e": 7746
+        },
+        {
+          "w": "geceler,",
+          "s": 7747,
+          "e": 8386
+        },
+        {
+          "w": "cesur",
+          "s": 8561,
+          "e": 8997
+        },
+        {
+          "w": "anasınıfı",
+          "s": 9011,
+          "e": 9606
+        },
+        {
+          "w": "çocuğu.",
+          "s": 9607,
+          "e": 10086
+        },
+        {
+          "w": "Yorgan",
+          "s": 11279,
+          "e": 11874
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 11875,
+          "e": 12630
+        }
+      ]
+    }
+  ]
+}

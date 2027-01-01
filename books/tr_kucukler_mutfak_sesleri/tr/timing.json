@@ -1,0 +1,2049 @@
+{
+  "bookId": "tr_kucukler_mutfak_sesleri",
+  "language": "tr",
+  "title": "Mutfaktaki Sesler",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p01.mp3",
+      "durationMs": 12251,
+      "matchRatio": 1.0,
+      "text": "Mutfak uyanır. Tencere tıkırdar, su kaynar. Çocuk kapıda dinler. Bugün mutfak güvenliği öğrenilecektir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mutfak",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "uyanır.",
+          "s": 587,
+          "e": 1124
+        },
+        {
+          "w": "Tencere",
+          "s": 2354,
+          "e": 2877
+        },
+        {
+          "w": "tıkırdar,",
+          "s": 2892,
+          "e": 3618
+        },
+        {
+          "w": "su",
+          "s": 3750,
+          "e": 3968
+        },
+        {
+          "w": "kaynar.",
+          "s": 3968,
+          "e": 4563
+        },
+        {
+          "w": "Çocuk",
+          "s": 5813,
+          "e": 6176
+        },
+        {
+          "w": "kapıda",
+          "s": 6177,
+          "e": 6613
+        },
+        {
+          "w": "dinler.",
+          "s": 6613,
+          "e": 7194
+        },
+        {
+          "w": "Bugün",
+          "s": 8444,
+          "e": 8850
+        },
+        {
+          "w": "mutfak",
+          "s": 8866,
+          "e": 9331
+        },
+        {
+          "w": "güvenliği",
+          "s": 9331,
+          "e": 9912
+        },
+        {
+          "w": "öğrenilecektir.",
+          "s": 9927,
+          "e": 11002
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p02.mp3",
+      "durationMs": 12147,
+      "matchRatio": 1.0,
+      "text": "Sesler ayrılır: kıtır, fokur, tıss. Kulak keşiftir. Çocuk gözlerini kapatır. Anne fısıldar: \"Dinle.\"",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sesler",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "ayrılır:",
+          "s": 675,
+          "e": 1227
+        },
+        {
+          "w": "kıtır,",
+          "s": 1416,
+          "e": 1895
+        },
+        {
+          "w": "fokur,",
+          "s": 2026,
+          "e": 2563
+        },
+        {
+          "w": "tıss.",
+          "s": 2724,
+          "e": 3116
+        },
+        {
+          "w": "Kulak",
+          "s": 4258,
+          "e": 4592
+        },
+        {
+          "w": "keşiftir.",
+          "s": 4607,
+          "e": 5304
+        },
+        {
+          "w": "Çocuk",
+          "s": 6468,
+          "e": 6816
+        },
+        {
+          "w": "gözlerini",
+          "s": 6831,
+          "e": 7441
+        },
+        {
+          "w": "kapatır.",
+          "s": 7441,
+          "e": 8051
+        },
+        {
+          "w": "Anne",
+          "s": 9258,
+          "e": 9592
+        },
+        {
+          "w": "fısıldar:",
+          "s": 9593,
+          "e": 10261
+        },
+        {
+          "w": "\"Dinle.\"",
+          "s": 10406,
+          "e": 10929
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p03.mp3",
+      "durationMs": 11624,
+      "matchRatio": 1.0,
+      "text": "Ocağa yaklaşılmaz. Anne der: \"Sıcak, uzak dur.\" Mesafe güvenliktir. Çocuk bir adım geri gider.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ocağa",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "yaklaşılmaz.",
+          "s": 558,
+          "e": 1531
+        },
+        {
+          "w": "Anne",
+          "s": 2747,
+          "e": 3081
+        },
+        {
+          "w": "der:",
+          "s": 3081,
+          "e": 3415
+        },
+        {
+          "w": "\"Sıcak,",
+          "s": 3561,
+          "e": 4098
+        },
+        {
+          "w": "uzak",
+          "s": 4244,
+          "e": 4592
+        },
+        {
+          "w": "dur.\"",
+          "s": 4622,
+          "e": 4883
+        },
+        {
+          "w": "Mesafe",
+          "s": 6104,
+          "e": 6699
+        },
+        {
+          "w": "güvenliktir.",
+          "s": 6700,
+          "e": 7601
+        },
+        {
+          "w": "Çocuk",
+          "s": 8822,
+          "e": 9156
+        },
+        {
+          "w": "bir",
+          "s": 9171,
+          "e": 9389
+        },
+        {
+          "w": "adım",
+          "s": 9389,
+          "e": 9665
+        },
+        {
+          "w": "geri",
+          "s": 9680,
+          "e": 9956
+        },
+        {
+          "w": "gider.",
+          "s": 9956,
+          "e": 10406
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p04.mp3",
+      "durationMs": 10501,
+      "matchRatio": 1.0,
+      "text": "Eller yıkanır. Mutfak hijyeni başlar. Sabun köpürür. Çocuk bileklerini de ovuşturur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "yıkanır.",
+          "s": 587,
+          "e": 1139
+        },
+        {
+          "w": "Mutfak",
+          "s": 2354,
+          "e": 2833
+        },
+        {
+          "w": "hijyeni",
+          "s": 2834,
+          "e": 3240
+        },
+        {
+          "w": "başlar.",
+          "s": 3241,
+          "e": 3822
+        },
+        {
+          "w": "Sabun",
+          "s": 5072,
+          "e": 5493
+        },
+        {
+          "w": "köpürür.",
+          "s": 5508,
+          "e": 6118
+        },
+        {
+          "w": "Çocuk",
+          "s": 7325,
+          "e": 7659
+        },
+        {
+          "w": "bileklerini",
+          "s": 7659,
+          "e": 8327
+        },
+        {
+          "w": "de",
+          "s": 8328,
+          "e": 8487
+        },
+        {
+          "w": "ovuşturur.",
+          "s": 8502,
+          "e": 9243
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p05.mp3",
+      "durationMs": 10292,
+      "matchRatio": 1.0,
+      "text": "Havuç yıkanır. Çocuk peçeteyle kurular. Yardım ölçülüdür. Turuncu kabuk parlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Havuç",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "yıkanır.",
+          "s": 602,
+          "e": 1154
+        },
+        {
+          "w": "Çocuk",
+          "s": 2369,
+          "e": 2732
+        },
+        {
+          "w": "peçeteyle",
+          "s": 2732,
+          "e": 3386
+        },
+        {
+          "w": "kurular.",
+          "s": 3386,
+          "e": 3938
+        },
+        {
+          "w": "Yardım",
+          "s": 5188,
+          "e": 5682
+        },
+        {
+          "w": "ölçülüdür.",
+          "s": 5697,
+          "e": 6452
+        },
+        {
+          "w": "Turuncu",
+          "s": 7630,
+          "e": 8124
+        },
+        {
+          "w": "kabuk",
+          "s": 8125,
+          "e": 8473
+        },
+        {
+          "w": "parlar.",
+          "s": 8488,
+          "e": 9025
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p06.mp3",
+      "durationMs": 11964,
+      "matchRatio": 1.0,
+      "text": "Tahta kaşık uzatılır. Metal tencereye dokunulmaz. Çocuk kaşığı iki elle tutar. Karıştırma yavaştır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Tahta",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "kaşık",
+          "s": 515,
+          "e": 892
+        },
+        {
+          "w": "uzatılır.",
+          "s": 907,
+          "e": 1561
+        },
+        {
+          "w": "Metal",
+          "s": 2776,
+          "e": 3241
+        },
+        {
+          "w": "tencereye",
+          "s": 3241,
+          "e": 3851
+        },
+        {
+          "w": "dokunulmaz.",
+          "s": 3851,
+          "e": 4694
+        },
+        {
+          "w": "Çocuk",
+          "s": 5959,
+          "e": 6322
+        },
+        {
+          "w": "kaşığı",
+          "s": 6322,
+          "e": 6801
+        },
+        {
+          "w": "iki",
+          "s": 6831,
+          "e": 7179
+        },
+        {
+          "w": "elle",
+          "s": 7180,
+          "e": 7543
+        },
+        {
+          "w": "tutar.",
+          "s": 7558,
+          "e": 8008
+        },
+        {
+          "w": "Karıştırma",
+          "s": 9244,
+          "e": 9985
+        },
+        {
+          "w": "yavaştır.",
+          "s": 9985,
+          "e": 10726
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p07.mp3",
+      "durationMs": 11128,
+      "matchRatio": 1.0,
+      "text": "Bir tutam tuz eklenir. Ölçü tadı korur. Çocuk tuzlukla nazikçe sallar. Anne tadına bakar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bir",
+          "s": 108,
+          "e": 355
+        },
+        {
+          "w": "tutam",
+          "s": 355,
+          "e": 776
+        },
+        {
+          "w": "tuz",
+          "s": 791,
+          "e": 1038
+        },
+        {
+          "w": "eklenir.",
+          "s": 1038,
+          "e": 1663
+        },
+        {
+          "w": "Ölçü",
+          "s": 2834,
+          "e": 3240
+        },
+        {
+          "w": "tadı",
+          "s": 3241,
+          "e": 3531
+        },
+        {
+          "w": "korur.",
+          "s": 3531,
+          "e": 3996
+        },
+        {
+          "w": "Çocuk",
+          "s": 5203,
+          "e": 5551
+        },
+        {
+          "w": "tuzlukla",
+          "s": 5566,
+          "e": 6161
+        },
+        {
+          "w": "nazikçe",
+          "s": 6162,
+          "e": 6714
+        },
+        {
+          "w": "sallar.",
+          "s": 6715,
+          "e": 7310
+        },
+        {
+          "w": "Anne",
+          "s": 8546,
+          "e": 8894
+        },
+        {
+          "w": "tadına",
+          "s": 8895,
+          "e": 9301
+        },
+        {
+          "w": "bakar.",
+          "s": 9302,
+          "e": 9796
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p08.mp3",
+      "durationMs": 12330,
+      "matchRatio": 1.0,
+      "text": "Fokurtu artar. Kapak tıkırdar. Ses uyarı olabilir. Çocuk uzak durur. Anne tutacağı alır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Fokurtu",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "artar.",
+          "s": 704,
+          "e": 1270
+        },
+        {
+          "w": "Kapak",
+          "s": 2485,
+          "e": 2906
+        },
+        {
+          "w": "tıkırdar.",
+          "s": 2921,
+          "e": 3618
+        },
+        {
+          "w": "Ses",
+          "s": 4825,
+          "e": 5173
+        },
+        {
+          "w": "uyarı",
+          "s": 5203,
+          "e": 5580
+        },
+        {
+          "w": "olabilir.",
+          "s": 5581,
+          "e": 6264
+        },
+        {
+          "w": "Çocuk",
+          "s": 7441,
+          "e": 7804
+        },
+        {
+          "w": "uzak",
+          "s": 7819,
+          "e": 8196
+        },
+        {
+          "w": "durur.",
+          "s": 8212,
+          "e": 8589
+        },
+        {
+          "w": "Anne",
+          "s": 9767,
+          "e": 10086
+        },
+        {
+          "w": "tutacağı",
+          "s": 10087,
+          "e": 10668
+        },
+        {
+          "w": "alır.",
+          "s": 10668,
+          "e": 11045
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p09.mp3",
+      "durationMs": 11520,
+      "matchRatio": 1.0,
+      "text": "Anne peçeteyi tutacakla alır. Araç doğru seçilir. Çocuk izler, dokunmaz. Güvenlik önce gelir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Anne",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "peçeteyi",
+          "s": 427,
+          "e": 993
+        },
+        {
+          "w": "tutacakla",
+          "s": 994,
+          "e": 1633
+        },
+        {
+          "w": "alır.",
+          "s": 1634,
+          "e": 2026
+        },
+        {
+          "w": "Araç",
+          "s": 3241,
+          "e": 3618
+        },
+        {
+          "w": "doğru",
+          "s": 3691,
+          "e": 4054
+        },
+        {
+          "w": "seçilir.",
+          "s": 4055,
+          "e": 4680
+        },
+        {
+          "w": "Çocuk",
+          "s": 5872,
+          "e": 6235
+        },
+        {
+          "w": "izler,",
+          "s": 6250,
+          "e": 6816
+        },
+        {
+          "w": "dokunmaz.",
+          "s": 6889,
+          "e": 7717
+        },
+        {
+          "w": "Güvenlik",
+          "s": 8880,
+          "e": 9432
+        },
+        {
+          "w": "önce",
+          "s": 9476,
+          "e": 9839
+        },
+        {
+          "w": "gelir.",
+          "s": 9840,
+          "e": 10276
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p10.mp3",
+      "durationMs": 11207,
+      "matchRatio": 1.0,
+      "text": "Ekmek dilimlenir; çocuk bıçağa dokunmaz. Dilimleri dizer. Sıra düzgün olur. Sofraya gider.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ekmek",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "dilimlenir;",
+          "s": 529,
+          "e": 1183
+        },
+        {
+          "w": "çocuk",
+          "s": 1401,
+          "e": 1735
+        },
+        {
+          "w": "bıçağa",
+          "s": 1736,
+          "e": 2084
+        },
+        {
+          "w": "dokunmaz.",
+          "s": 2128,
+          "e": 2869
+        },
+        {
+          "w": "Dilimleri",
+          "s": 4055,
+          "e": 4636
+        },
+        {
+          "w": "dizer.",
+          "s": 4636,
+          "e": 5159
+        },
+        {
+          "w": "Sıra",
+          "s": 6380,
+          "e": 6743
+        },
+        {
+          "w": "düzgün",
+          "s": 6758,
+          "e": 7266
+        },
+        {
+          "w": "olur.",
+          "s": 7296,
+          "e": 7644
+        },
+        {
+          "w": "Sofraya",
+          "s": 8851,
+          "e": 9461
+        },
+        {
+          "w": "gider.",
+          "s": 9462,
+          "e": 9956
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p11.mp3",
+      "durationMs": 12251,
+      "matchRatio": 1.0,
+      "text": "\"Afiyet olsun\" prova edilir. Söz sofrayı yumuşatır. Çocuk cümleyi yüksek sesle söyler. Herkes gülümser.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "\"Afiyet",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "olsun\"",
+          "s": 573,
+          "e": 994
+        },
+        {
+          "w": "prova",
+          "s": 1009,
+          "e": 1415
+        },
+        {
+          "w": "edilir.",
+          "s": 1416,
+          "e": 1924
+        },
+        {
+          "w": "Söz",
+          "s": 3139,
+          "e": 3473
+        },
+        {
+          "w": "sofrayı",
+          "s": 3473,
+          "e": 4098
+        },
+        {
+          "w": "yumuşatır.",
+          "s": 4098,
+          "e": 4839
+        },
+        {
+          "w": "Çocuk",
+          "s": 6031,
+          "e": 6379
+        },
+        {
+          "w": "cümleyi",
+          "s": 6395,
+          "e": 6932
+        },
+        {
+          "w": "yüksek",
+          "s": 6933,
+          "e": 7354
+        },
+        {
+          "w": "sesle",
+          "s": 7354,
+          "e": 7819
+        },
+        {
+          "w": "söyler.",
+          "s": 7819,
+          "e": 8400
+        },
+        {
+          "w": "Herkes",
+          "s": 9636,
+          "e": 10231
+        },
+        {
+          "w": "gülümser.",
+          "s": 10232,
+          "e": 10958
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p12.mp3",
+      "durationMs": 9900,
+      "matchRatio": 1.0,
+      "text": "Tezgâh silinir. Kırıntılar avuçlanır. Çocuk bezi sıkar. Mutfak parlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Tezgâh",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "silinir.",
+          "s": 631,
+          "e": 1241
+        },
+        {
+          "w": "Kırıntılar",
+          "s": 2456,
+          "e": 3124
+        },
+        {
+          "w": "avuçlanır.",
+          "s": 3125,
+          "e": 3880
+        },
+        {
+          "w": "Çocuk",
+          "s": 5087,
+          "e": 5435
+        },
+        {
+          "w": "bezi",
+          "s": 5450,
+          "e": 5813
+        },
+        {
+          "w": "sıkar.",
+          "s": 5813,
+          "e": 6307
+        },
+        {
+          "w": "Mutfak",
+          "s": 7572,
+          "e": 8037
+        },
+        {
+          "w": "parlar.",
+          "s": 8052,
+          "e": 8633
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p13.mp3",
+      "durationMs": 9718,
+      "matchRatio": 1.0,
+      "text": "Su musluğu kapatılır. İsraf yoktur. Damla durur. Çocuk \"kapattım\" der.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Su",
+          "s": 108,
+          "e": 340
+        },
+        {
+          "w": "musluğu",
+          "s": 369,
+          "e": 819
+        },
+        {
+          "w": "kapatılır.",
+          "s": 834,
+          "e": 1575
+        },
+        {
+          "w": "İsraf",
+          "s": 2805,
+          "e": 3342
+        },
+        {
+          "w": "yoktur.",
+          "s": 3343,
+          "e": 3866
+        },
+        {
+          "w": "Damla",
+          "s": 5043,
+          "e": 5508
+        },
+        {
+          "w": "durur.",
+          "s": 5523,
+          "e": 5929
+        },
+        {
+          "w": "Çocuk",
+          "s": 7151,
+          "e": 7514
+        },
+        {
+          "w": "\"kapattım\"",
+          "s": 7514,
+          "e": 8139
+        },
+        {
+          "w": "der.",
+          "s": 8139,
+          "e": 8487
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p14.mp3",
+      "durationMs": 10762,
+      "matchRatio": 1.0,
+      "text": "Soru: \"Ocağa ne yaparız?\" Cevap: \"Uzak dururuz.\" Çocuk cevaplar. Anne onaylar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Soru:",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "\"Ocağa",
+          "s": 863,
+          "e": 1240
+        },
+        {
+          "w": "ne",
+          "s": 1285,
+          "e": 1459
+        },
+        {
+          "w": "yaparız?\"",
+          "s": 1459,
+          "e": 2054
+        },
+        {
+          "w": "Cevap:",
+          "s": 3212,
+          "e": 3720
+        },
+        {
+          "w": "\"Uzak",
+          "s": 3924,
+          "e": 4287
+        },
+        {
+          "w": "dururuz.\"",
+          "s": 4316,
+          "e": 4868
+        },
+        {
+          "w": "Çocuk",
+          "s": 6031,
+          "e": 6379
+        },
+        {
+          "w": "cevaplar.",
+          "s": 6395,
+          "e": 7107
+        },
+        {
+          "w": "Anne",
+          "s": 8343,
+          "e": 8735
+        },
+        {
+          "w": "onaylar.",
+          "s": 8764,
+          "e": 9476
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p15.mp3",
+      "durationMs": 10945,
+      "matchRatio": 1.0,
+      "text": "Sofra kurulur. Mutfak sesi sofraya döner. Tabaklar yan yanadır. Çocuk peçeteyi katlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sofra",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "kurulur.",
+          "s": 573,
+          "e": 1139
+        },
+        {
+          "w": "Mutfak",
+          "s": 2340,
+          "e": 2848
+        },
+        {
+          "w": "sesi",
+          "s": 2863,
+          "e": 3211
+        },
+        {
+          "w": "sofraya",
+          "s": 3212,
+          "e": 3735
+        },
+        {
+          "w": "döner.",
+          "s": 3735,
+          "e": 4214
+        },
+        {
+          "w": "Tabaklar",
+          "s": 5479,
+          "e": 6118
+        },
+        {
+          "w": "yan",
+          "s": 6119,
+          "e": 6438
+        },
+        {
+          "w": "yanadır.",
+          "s": 6438,
+          "e": 7004
+        },
+        {
+          "w": "Çocuk",
+          "s": 8183,
+          "e": 8517
+        },
+        {
+          "w": "peçeteyi",
+          "s": 8517,
+          "e": 9069
+        },
+        {
+          "w": "katlar.",
+          "s": 9069,
+          "e": 9635
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p16.mp3",
+      "durationMs": 10919,
+      "matchRatio": 1.0,
+      "text": "İlk lokma alınır. Emek lezzet olur. Çocuk çiğner, yutar. \"Afiyet olsun\" tekrarlanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İlk",
+          "s": 108,
+          "e": 340
+        },
+        {
+          "w": "lokma",
+          "s": 398,
+          "e": 819
+        },
+        {
+          "w": "alınır.",
+          "s": 820,
+          "e": 1328
+        },
+        {
+          "w": "Emek",
+          "s": 2558,
+          "e": 2906
+        },
+        {
+          "w": "lezzet",
+          "s": 2921,
+          "e": 3400
+        },
+        {
+          "w": "olur.",
+          "s": 3401,
+          "e": 3749
+        },
+        {
+          "w": "Çocuk",
+          "s": 4970,
+          "e": 5318
+        },
+        {
+          "w": "çiğner,",
+          "s": 5348,
+          "e": 5914
+        },
+        {
+          "w": "yutar.",
+          "s": 6075,
+          "e": 6612
+        },
+        {
+          "w": "\"Afiyet",
+          "s": 7848,
+          "e": 8298
+        },
+        {
+          "w": "olsun\"",
+          "s": 8313,
+          "e": 8734
+        },
+        {
+          "w": "tekrarlanır.",
+          "s": 8735,
+          "e": 9636
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p17.mp3",
+      "durationMs": 11259,
+      "matchRatio": 1.0,
+      "text": "Mutfak güvenliği kitapçığı açılır. Resimler nettir. Çocuk ocağı işaret eder. Kural pekişir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mutfak",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "güvenliği",
+          "s": 602,
+          "e": 1168
+        },
+        {
+          "w": "kitapçığı",
+          "s": 1183,
+          "e": 1764
+        },
+        {
+          "w": "açılır.",
+          "s": 1779,
+          "e": 2316
+        },
+        {
+          "w": "Resimler",
+          "s": 3517,
+          "e": 4214
+        },
+        {
+          "w": "nettir.",
+          "s": 4215,
+          "e": 4810
+        },
+        {
+          "w": "Çocuk",
+          "s": 6017,
+          "e": 6351
+        },
+        {
+          "w": "ocağı",
+          "s": 6366,
+          "e": 6816
+        },
+        {
+          "w": "işaret",
+          "s": 6816,
+          "e": 7368
+        },
+        {
+          "w": "eder.",
+          "s": 7369,
+          "e": 7790
+        },
+        {
+          "w": "Kural",
+          "s": 8982,
+          "e": 9388
+        },
+        {
+          "w": "pekişir.",
+          "s": 9389,
+          "e": 10014
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p18.mp3",
+      "durationMs": 9639,
+      "matchRatio": 1.0,
+      "text": "Yıldızlara bakar: \"Yarın da dikkatli olacağım.\" Niyet yumuşak tutulur. Gece sessizdir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yıldızlara",
+          "s": 108,
+          "e": 820
+        },
+        {
+          "w": "bakar:",
+          "s": 820,
+          "e": 1328
+        },
+        {
+          "w": "\"Yarın",
+          "s": 1648,
+          "e": 1982
+        },
+        {
+          "w": "da",
+          "s": 1983,
+          "e": 2128
+        },
+        {
+          "w": "dikkatli",
+          "s": 2128,
+          "e": 2694
+        },
+        {
+          "w": "olacağım.\"",
+          "s": 2695,
+          "e": 3305
+        },
+        {
+          "w": "Niyet",
+          "s": 4578,
+          "e": 4912
+        },
+        {
+          "w": "yumuşak",
+          "s": 4912,
+          "e": 5420
+        },
+        {
+          "w": "tutulur.",
+          "s": 5436,
+          "e": 5959
+        },
+        {
+          "w": "Gece",
+          "s": 7165,
+          "e": 7557
+        },
+        {
+          "w": "sessizdir.",
+          "s": 7558,
+          "e": 8401
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p19.mp3",
+      "durationMs": 11024,
+      "matchRatio": 1.0,
+      "text": "Teşekkür eder: anneye, yiyeceğe. Minnet sıcaktır. Anne kucaklar. Gün tatlı biter.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Teşekkür",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "eder:",
+          "s": 675,
+          "e": 1096
+        },
+        {
+          "w": "anneye,",
+          "s": 1300,
+          "e": 1823
+        },
+        {
+          "w": "yiyeceğe.",
+          "s": 1968,
+          "e": 2549
+        },
+        {
+          "w": "Minnet",
+          "s": 3750,
+          "e": 4186
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 4186,
+          "e": 4941
+        },
+        {
+          "w": "Anne",
+          "s": 6162,
+          "e": 6481
+        },
+        {
+          "w": "kucaklar.",
+          "s": 6482,
+          "e": 7208
+        },
+        {
+          "w": "Gün",
+          "s": 8473,
+          "e": 8763
+        },
+        {
+          "w": "tatlı",
+          "s": 8779,
+          "e": 9229
+        },
+        {
+          "w": "biter.",
+          "s": 9229,
+          "e": 9752
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p20.mp3",
+      "durationMs": 10580,
+      "matchRatio": 1.0,
+      "text": "Dişler fırçalanır. Yemek biter, bakım sürer. Çocuk aynaya bakar. Köpük akar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dişler",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "fırçalanır.",
+          "s": 689,
+          "e": 1444
+        },
+        {
+          "w": "Yemek",
+          "s": 2659,
+          "e": 3022
+        },
+        {
+          "w": "biter,",
+          "s": 3037,
+          "e": 3574
+        },
+        {
+          "w": "bakım",
+          "s": 3677,
+          "e": 4069
+        },
+        {
+          "w": "sürer.",
+          "s": 4069,
+          "e": 4563
+        },
+        {
+          "w": "Çocuk",
+          "s": 5784,
+          "e": 6132
+        },
+        {
+          "w": "aynaya",
+          "s": 6148,
+          "e": 6642
+        },
+        {
+          "w": "bakar.",
+          "s": 6642,
+          "e": 7121
+        },
+        {
+          "w": "Köpük",
+          "s": 8386,
+          "e": 8792
+        },
+        {
+          "w": "akar.",
+          "s": 8808,
+          "e": 9302
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p21.mp3",
+      "durationMs": 10710,
+      "matchRatio": 1.0,
+      "text": "Yatağa girer. Karnı doymuş, kuralı öğrenmiştir. Yorgan çekilir. Gözler kapanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yatağa",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "girer.",
+          "s": 573,
+          "e": 1067
+        },
+        {
+          "w": "Karnı",
+          "s": 2281,
+          "e": 2687
+        },
+        {
+          "w": "doymuş,",
+          "s": 2688,
+          "e": 3254
+        },
+        {
+          "w": "kuralı",
+          "s": 3313,
+          "e": 3850
+        },
+        {
+          "w": "öğrenmiştir.",
+          "s": 3851,
+          "e": 4752
+        },
+        {
+          "w": "Yorgan",
+          "s": 5973,
+          "e": 6525
+        },
+        {
+          "w": "çekilir.",
+          "s": 6526,
+          "e": 7136
+        },
+        {
+          "w": "Gözler",
+          "s": 8313,
+          "e": 8894
+        },
+        {
+          "w": "kapanır.",
+          "s": 8895,
+          "e": 9461
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p22.mp3",
+      "durationMs": 10475,
+      "matchRatio": 1.0,
+      "text": "İyi geceler fısıldanır. Mutfak sessizleşir. Tencereler dinlenir. Ev huzurludur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İyi",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "geceler",
+          "s": 427,
+          "e": 1022
+        },
+        {
+          "w": "fısıldanır.",
+          "s": 1023,
+          "e": 1793
+        },
+        {
+          "w": "Mutfak",
+          "s": 3008,
+          "e": 3473
+        },
+        {
+          "w": "sessizleşir.",
+          "s": 3488,
+          "e": 4418
+        },
+        {
+          "w": "Tencereler",
+          "s": 5595,
+          "e": 6350
+        },
+        {
+          "w": "dinlenir.",
+          "s": 6351,
+          "e": 6976
+        },
+        {
+          "w": "Ev",
+          "s": 8183,
+          "e": 8401
+        },
+        {
+          "w": "huzurludur.",
+          "s": 8430,
+          "e": 9273
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p23.mp3",
+      "durationMs": 11259,
+      "matchRatio": 1.0,
+      "text": "Sabah için çorap hazırlanır. Yeni gün, yeni yardım. Çoraplar yan yanadır. Ayakkabı bekler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sabah",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "için",
+          "s": 529,
+          "e": 877
+        },
+        {
+          "w": "çorap",
+          "s": 878,
+          "e": 1255
+        },
+        {
+          "w": "hazırlanır.",
+          "s": 1270,
+          "e": 2011
+        },
+        {
+          "w": "Yeni",
+          "s": 3241,
+          "e": 3575
+        },
+        {
+          "w": "gün,",
+          "s": 3575,
+          "e": 3894
+        },
+        {
+          "w": "yeni",
+          "s": 3982,
+          "e": 4316
+        },
+        {
+          "w": "yardım.",
+          "s": 4316,
+          "e": 4824
+        },
+        {
+          "w": "Çoraplar",
+          "s": 6090,
+          "e": 6744
+        },
+        {
+          "w": "yan",
+          "s": 6744,
+          "e": 7049
+        },
+        {
+          "w": "yanadır.",
+          "s": 7049,
+          "e": 7630
+        },
+        {
+          "w": "Ayakkabı",
+          "s": 8793,
+          "e": 9388
+        },
+        {
+          "w": "bekler.",
+          "s": 9389,
+          "e": 9941
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p24.mp3",
+      "durationMs": 9247,
+      "matchRatio": 1.0,
+      "text": "Kulaklık takılmaz; gerçek ses dinlenir. Kıtır ve fokur ayırt edilir. Kulak açık kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kulaklık",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "takılmaz;",
+          "s": 573,
+          "e": 1270
+        },
+        {
+          "w": "gerçek",
+          "s": 1401,
+          "e": 1909
+        },
+        {
+          "w": "ses",
+          "s": 1910,
+          "e": 2200
+        },
+        {
+          "w": "dinlenir.",
+          "s": 2201,
+          "e": 2811
+        },
+        {
+          "w": "Kıtır",
+          "s": 3982,
+          "e": 4388
+        },
+        {
+          "w": "ve",
+          "s": 4389,
+          "e": 4563
+        },
+        {
+          "w": "fokur",
+          "s": 4563,
+          "e": 4955
+        },
+        {
+          "w": "ayırt",
+          "s": 4956,
+          "e": 5290
+        },
+        {
+          "w": "edilir.",
+          "s": 5290,
+          "e": 5784
+        },
+        {
+          "w": "Kulak",
+          "s": 6947,
+          "e": 7252
+        },
+        {
+          "w": "açık",
+          "s": 7267,
+          "e": 7572
+        },
+        {
+          "w": "kalır.",
+          "s": 7572,
+          "e": 8008
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p25.mp3",
+      "durationMs": 11128,
+      "matchRatio": 1.0,
+      "text": "Mutfakta koşmak yoktur. Adımlar yavaştır. Kaygan zemin uyarıdır. Çocuk topuklarını basar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mutfakta",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "koşmak",
+          "s": 718,
+          "e": 1212
+        },
+        {
+          "w": "yoktur.",
+          "s": 1227,
+          "e": 1721
+        },
+        {
+          "w": "Adımlar",
+          "s": 2936,
+          "e": 3546
+        },
+        {
+          "w": "yavaştır.",
+          "s": 3546,
+          "e": 4258
+        },
+        {
+          "w": "Kaygan",
+          "s": 5465,
+          "e": 6002
+        },
+        {
+          "w": "zemin",
+          "s": 6002,
+          "e": 6394
+        },
+        {
+          "w": "uyarıdır.",
+          "s": 6409,
+          "e": 7077
+        },
+        {
+          "w": "Çocuk",
+          "s": 8299,
+          "e": 8633
+        },
+        {
+          "w": "topuklarını",
+          "s": 8648,
+          "e": 9331
+        },
+        {
+          "w": "basar.",
+          "s": 9331,
+          "e": 9839
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p26.mp3",
+      "durationMs": 11154,
+      "matchRatio": 1.0,
+      "text": "Alışveriş torbası taşınır. Yardım omuzları hafifletir. Çocuk hafif torbayı alır. Kapı açılır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Alışveriş",
+          "s": 108,
+          "e": 776
+        },
+        {
+          "w": "torbası",
+          "s": 776,
+          "e": 1299
+        },
+        {
+          "w": "taşınır.",
+          "s": 1300,
+          "e": 1895
+        },
+        {
+          "w": "Yardım",
+          "s": 3125,
+          "e": 3648
+        },
+        {
+          "w": "omuzları",
+          "s": 3677,
+          "e": 4229
+        },
+        {
+          "w": "hafifletir.",
+          "s": 4229,
+          "e": 5042
+        },
+        {
+          "w": "Çocuk",
+          "s": 6235,
+          "e": 6598
+        },
+        {
+          "w": "hafif",
+          "s": 6598,
+          "e": 6990
+        },
+        {
+          "w": "torbayı",
+          "s": 7005,
+          "e": 7484
+        },
+        {
+          "w": "alır.",
+          "s": 7485,
+          "e": 7877
+        },
+        {
+          "w": "Kapı",
+          "s": 9084,
+          "e": 9389
+        },
+        {
+          "w": "açılır.",
+          "s": 9389,
+          "e": 9926
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p27.mp3",
+      "durationMs": 10031,
+      "matchRatio": 1.0,
+      "text": "Peynir buzdolabına konur. Soğuk zincir korunur. Kapı kapanır. Çocuk \"soğuk\" der.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Peynir",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "buzdolabına",
+          "s": 529,
+          "e": 1241
+        },
+        {
+          "w": "konur.",
+          "s": 1256,
+          "e": 1692
+        },
+        {
+          "w": "Soğuk",
+          "s": 2936,
+          "e": 3357
+        },
+        {
+          "w": "zincir",
+          "s": 3357,
+          "e": 3836
+        },
+        {
+          "w": "korunur.",
+          "s": 3837,
+          "e": 4389
+        },
+        {
+          "w": "Kapı",
+          "s": 5595,
+          "e": 5885
+        },
+        {
+          "w": "kapanır.",
+          "s": 5886,
+          "e": 6467
+        },
+        {
+          "w": "Çocuk",
+          "s": 7674,
+          "e": 8022
+        },
+        {
+          "w": "\"soğuk\"",
+          "s": 8023,
+          "e": 8415
+        },
+        {
+          "w": "der.",
+          "s": 8415,
+          "e": 8778
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p28.mp3",
+      "durationMs": 10162,
+      "matchRatio": 1.0,
+      "text": "Gülümseme bulaşır. Mutfak ısınır. Anne ve çocuk bakışır. İş birlikte biter.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gülümseme",
+          "s": 108,
+          "e": 791
+        },
+        {
+          "w": "bulaşır.",
+          "s": 791,
+          "e": 1386
+        },
+        {
+          "w": "Mutfak",
+          "s": 2616,
+          "e": 3081
+        },
+        {
+          "w": "ısınır.",
+          "s": 3110,
+          "e": 3647
+        },
+        {
+          "w": "Anne",
+          "s": 4854,
+          "e": 5217
+        },
+        {
+          "w": "ve",
+          "s": 5218,
+          "e": 5377
+        },
+        {
+          "w": "çocuk",
+          "s": 5392,
+          "e": 5726
+        },
+        {
+          "w": "bakışır.",
+          "s": 5726,
+          "e": 6321
+        },
+        {
+          "w": "İş",
+          "s": 7543,
+          "e": 7746
+        },
+        {
+          "w": "birlikte",
+          "s": 7819,
+          "e": 8400
+        },
+        {
+          "w": "biter.",
+          "s": 8401,
+          "e": 8909
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p29.mp3",
+      "durationMs": 10162,
+      "matchRatio": 1.0,
+      "text": "Uyku derinleşir. Güven büyümüştür. Tencere rüyada tıkırdamaz. Oda loştur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Uyku",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "derinleşir.",
+          "s": 398,
+          "e": 1197
+        },
+        {
+          "w": "Güven",
+          "s": 2383,
+          "e": 2804
+        },
+        {
+          "w": "büyümüştür.",
+          "s": 2805,
+          "e": 3589
+        },
+        {
+          "w": "Tencere",
+          "s": 4825,
+          "e": 5348
+        },
+        {
+          "w": "rüyada",
+          "s": 5348,
+          "e": 5900
+        },
+        {
+          "w": "tıkırdamaz.",
+          "s": 5901,
+          "e": 6816
+        },
+        {
+          "w": "Oda",
+          "s": 8052,
+          "e": 8342
+        },
+        {
+          "w": "loştur.",
+          "s": 8357,
+          "e": 8923
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_kucukler_mutfak_sesleri/tr/audio/p30.mp3",
+      "durationMs": 11180,
+      "matchRatio": 1.0,
+      "text": "Güven büyümüştür. İyi geceler, küçük yardımcı. Kural yerleşmiştir. Yorgan sıcaktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Güven",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "büyümüştür.",
+          "s": 529,
+          "e": 1313
+        },
+        {
+          "w": "İyi",
+          "s": 2558,
+          "e": 2848
+        },
+        {
+          "w": "geceler,",
+          "s": 2848,
+          "e": 3473
+        },
+        {
+          "w": "küçük",
+          "s": 3575,
+          "e": 3981
+        },
+        {
+          "w": "yardımcı.",
+          "s": 3982,
+          "e": 4694
+        },
+        {
+          "w": "Kural",
+          "s": 5915,
+          "e": 6321
+        },
+        {
+          "w": "yerleşmiştir.",
+          "s": 6322,
+          "e": 7383
+        },
+        {
+          "w": "Yorgan",
+          "s": 8561,
+          "e": 9156
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 9156,
+          "e": 9911
+        }
+      ]
+    }
+  ]
+}

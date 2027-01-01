@@ -1,0 +1,2739 @@
+{
+  "bookId": "tr_minikler_ayi_mert",
+  "language": "tr",
+  "title": "Ayı Mert Anaokulunda",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p01.mp3",
+      "durationMs": 21786,
+      "matchRatio": 1.0,
+      "text": "Mert yumuşak kahverengi bir ayıdır. Sabah perdesini aralar; güneş yastığına düşer. Anneciği yeşil tişörtünü hazırlamıştır. \"Bugün anaokulu,\" der anne. Mert’in kalbi hafifçe hızlı atar; hem merak hem utangaçlık bir aradadır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mert",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "yumuşak",
+          "s": 413,
+          "e": 950
+        },
+        {
+          "w": "kahverengi",
+          "s": 965,
+          "e": 1720
+        },
+        {
+          "w": "bir",
+          "s": 1721,
+          "e": 1895
+        },
+        {
+          "w": "ayıdır.",
+          "s": 1895,
+          "e": 2432
+        },
+        {
+          "w": "Sabah",
+          "s": 3604,
+          "e": 4025
+        },
+        {
+          "w": "perdesini",
+          "s": 4040,
+          "e": 4694
+        },
+        {
+          "w": "aralar;",
+          "s": 4694,
+          "e": 5217
+        },
+        {
+          "w": "güneş",
+          "s": 5377,
+          "e": 5885
+        },
+        {
+          "w": "yastığına",
+          "s": 5886,
+          "e": 6438
+        },
+        {
+          "w": "düşer.",
+          "s": 6438,
+          "e": 6961
+        },
+        {
+          "w": "Anneciği",
+          "s": 8183,
+          "e": 8735
+        },
+        {
+          "w": "yeşil",
+          "s": 8735,
+          "e": 9156
+        },
+        {
+          "w": "tişörtünü",
+          "s": 9156,
+          "e": 9810
+        },
+        {
+          "w": "hazırlamıştır.",
+          "s": 9811,
+          "e": 10755
+        },
+        {
+          "w": "\"Bugün",
+          "s": 11991,
+          "e": 12383
+        },
+        {
+          "w": "anaokulu,\"",
+          "s": 12398,
+          "e": 13153
+        },
+        {
+          "w": "der",
+          "s": 13270,
+          "e": 13589
+        },
+        {
+          "w": "anne.",
+          "s": 13590,
+          "e": 14026
+        },
+        {
+          "w": "Mert’in",
+          "s": 15247,
+          "e": 15697
+        },
+        {
+          "w": "kalbi",
+          "s": 15697,
+          "e": 16133
+        },
+        {
+          "w": "hafifçe",
+          "s": 16133,
+          "e": 16670
+        },
+        {
+          "w": "hızlı",
+          "s": 16671,
+          "e": 17063
+        },
+        {
+          "w": "atar;",
+          "s": 17063,
+          "e": 17513
+        },
+        {
+          "w": "hem",
+          "s": 17834,
+          "e": 18066
+        },
+        {
+          "w": "merak",
+          "s": 18095,
+          "e": 18472
+        },
+        {
+          "w": "hem",
+          "s": 18517,
+          "e": 18778
+        },
+        {
+          "w": "utangaçlık",
+          "s": 18808,
+          "e": 19505
+        },
+        {
+          "w": "bir",
+          "s": 19505,
+          "e": 19664
+        },
+        {
+          "w": "aradadır.",
+          "s": 19665,
+          "e": 20319
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p02.mp3",
+      "durationMs": 14811,
+      "matchRatio": 1.0,
+      "text": "Mert dişlerini fırçalar, yüzünü yıkar. Aynada patilerini siler ve gülümser. Hazırlanmak, cesareti büyütür. Baba kapıda ayakkabı bağını çeker.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mert",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "dişlerini",
+          "s": 427,
+          "e": 1037
+        },
+        {
+          "w": "fırçalar,",
+          "s": 1038,
+          "e": 1735
+        },
+        {
+          "w": "yüzünü",
+          "s": 1852,
+          "e": 2302
+        },
+        {
+          "w": "yıkar.",
+          "s": 2302,
+          "e": 2752
+        },
+        {
+          "w": "Aynada",
+          "s": 4011,
+          "e": 4505
+        },
+        {
+          "w": "patilerini",
+          "s": 4505,
+          "e": 5173
+        },
+        {
+          "w": "siler",
+          "s": 5174,
+          "e": 5668
+        },
+        {
+          "w": "ve",
+          "s": 5668,
+          "e": 5813
+        },
+        {
+          "w": "gülümser.",
+          "s": 5813,
+          "e": 6481
+        },
+        {
+          "w": "Hazırlanmak,",
+          "s": 7718,
+          "e": 8590
+        },
+        {
+          "w": "cesareti",
+          "s": 8735,
+          "e": 9490
+        },
+        {
+          "w": "büyütür.",
+          "s": 9491,
+          "e": 9999
+        },
+        {
+          "w": "Baba",
+          "s": 11206,
+          "e": 11525
+        },
+        {
+          "w": "kapıda",
+          "s": 11526,
+          "e": 11991
+        },
+        {
+          "w": "ayakkabı",
+          "s": 12005,
+          "e": 12630
+        },
+        {
+          "w": "bağını",
+          "s": 12630,
+          "e": 13036
+        },
+        {
+          "w": "çeker.",
+          "s": 13037,
+          "e": 13560
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p03.mp3",
+      "durationMs": 14838,
+      "matchRatio": 1.0,
+      "text": "Kahvaltıda bal ve ekmek vardır. Mert birkaç lokma yer. Anne: \"Karnın doysun ki oyun güçlü olsun,\" der. Mert su içer, peçetesini katlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kahvaltıda",
+          "s": 108,
+          "e": 921
+        },
+        {
+          "w": "bal",
+          "s": 922,
+          "e": 1270
+        },
+        {
+          "w": "ve",
+          "s": 1270,
+          "e": 1429
+        },
+        {
+          "w": "ekmek",
+          "s": 1430,
+          "e": 1836
+        },
+        {
+          "w": "vardır.",
+          "s": 1837,
+          "e": 2447
+        },
+        {
+          "w": "Mert",
+          "s": 3662,
+          "e": 3981
+        },
+        {
+          "w": "birkaç",
+          "s": 4011,
+          "e": 4476
+        },
+        {
+          "w": "lokma",
+          "s": 4520,
+          "e": 4926
+        },
+        {
+          "w": "yer.",
+          "s": 4927,
+          "e": 5232
+        },
+        {
+          "w": "Anne:",
+          "s": 6482,
+          "e": 6903
+        },
+        {
+          "w": "\"Karnın",
+          "s": 6962,
+          "e": 7441
+        },
+        {
+          "w": "doysun",
+          "s": 7441,
+          "e": 7920
+        },
+        {
+          "w": "ki",
+          "s": 7936,
+          "e": 8110
+        },
+        {
+          "w": "oyun",
+          "s": 8125,
+          "e": 8430
+        },
+        {
+          "w": "güçlü",
+          "s": 8444,
+          "e": 8865
+        },
+        {
+          "w": "olsun,\"",
+          "s": 8866,
+          "e": 9360
+        },
+        {
+          "w": "der.",
+          "s": 9520,
+          "e": 9926
+        },
+        {
+          "w": "Mert",
+          "s": 11177,
+          "e": 11496
+        },
+        {
+          "w": "su",
+          "s": 11497,
+          "e": 11700
+        },
+        {
+          "w": "içer,",
+          "s": 11700,
+          "e": 12121
+        },
+        {
+          "w": "peçetesini",
+          "s": 12238,
+          "e": 12964
+        },
+        {
+          "w": "katlar.",
+          "s": 12965,
+          "e": 13560
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p04.mp3",
+      "durationMs": 13610,
+      "matchRatio": 1.0,
+      "text": "Kapıda baba gülümser: \"Cesur adım, yavrum.\" Mert küçük çantasını alır. Merdivenleri iner. Sokak sessiz ve aydınlıktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kapıda",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "baba",
+          "s": 529,
+          "e": 819
+        },
+        {
+          "w": "gülümser:",
+          "s": 820,
+          "e": 1474
+        },
+        {
+          "w": "\"Cesur",
+          "s": 1692,
+          "e": 2128
+        },
+        {
+          "w": "adım,",
+          "s": 2128,
+          "e": 2462
+        },
+        {
+          "w": "yavrum.\"",
+          "s": 2724,
+          "e": 3247
+        },
+        {
+          "w": "Mert",
+          "s": 4534,
+          "e": 4839
+        },
+        {
+          "w": "küçük",
+          "s": 4854,
+          "e": 5231
+        },
+        {
+          "w": "çantasını",
+          "s": 5276,
+          "e": 5959
+        },
+        {
+          "w": "alır.",
+          "s": 5959,
+          "e": 6351
+        },
+        {
+          "w": "Merdivenleri",
+          "s": 7558,
+          "e": 8473
+        },
+        {
+          "w": "iner.",
+          "s": 8473,
+          "e": 8923
+        },
+        {
+          "w": "Sokak",
+          "s": 10159,
+          "e": 10595
+        },
+        {
+          "w": "sessiz",
+          "s": 10610,
+          "e": 11235
+        },
+        {
+          "w": "ve",
+          "s": 11235,
+          "e": 11380
+        },
+        {
+          "w": "aydınlıktır.",
+          "s": 11395,
+          "e": 12325
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p05.mp3",
+      "durationMs": 14733,
+      "matchRatio": 1.0,
+      "text": "Yolda kuşlar öter. Mert anaokulunun renkli kapısını görür. Bahçede sarı çiçekler vardır. Kalbi bir kez daha hızlı atar; ama ayakları ilerler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yolda",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "kuşlar",
+          "s": 573,
+          "e": 1096
+        },
+        {
+          "w": "öter.",
+          "s": 1096,
+          "e": 1619
+        },
+        {
+          "w": "Mert",
+          "s": 2834,
+          "e": 3153
+        },
+        {
+          "w": "anaokulunun",
+          "s": 3168,
+          "e": 3938
+        },
+        {
+          "w": "renkli",
+          "s": 3938,
+          "e": 4374
+        },
+        {
+          "w": "kapısını",
+          "s": 4375,
+          "e": 4898
+        },
+        {
+          "w": "görür.",
+          "s": 4898,
+          "e": 5319
+        },
+        {
+          "w": "Bahçede",
+          "s": 6511,
+          "e": 7106
+        },
+        {
+          "w": "sarı",
+          "s": 7107,
+          "e": 7412
+        },
+        {
+          "w": "çiçekler",
+          "s": 7412,
+          "e": 8066
+        },
+        {
+          "w": "vardır.",
+          "s": 8066,
+          "e": 8618
+        },
+        {
+          "w": "Kalbi",
+          "s": 9796,
+          "e": 10232
+        },
+        {
+          "w": "bir",
+          "s": 10261,
+          "e": 10435
+        },
+        {
+          "w": "kez",
+          "s": 10450,
+          "e": 10740
+        },
+        {
+          "w": "daha",
+          "s": 10741,
+          "e": 11060
+        },
+        {
+          "w": "hızlı",
+          "s": 11061,
+          "e": 11438
+        },
+        {
+          "w": "atar;",
+          "s": 11438,
+          "e": 11903
+        },
+        {
+          "w": "ama",
+          "s": 12136,
+          "e": 12368
+        },
+        {
+          "w": "ayakları",
+          "s": 12369,
+          "e": 12863
+        },
+        {
+          "w": "ilerler.",
+          "s": 12863,
+          "e": 13488
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p06.mp3",
+      "durationMs": 17789,
+      "matchRatio": 1.0,
+      "text": "Öğretmen Leyla abla kapıda el sallar. \"Merhaba Mert! Hoş geldin.\" Mert yavaşça içeri girer. Sınıfta yuvarlak minderler, yumuşak kilimler ve kitap köşesi vardır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "Leyla",
+          "s": 718,
+          "e": 1124
+        },
+        {
+          "w": "abla",
+          "s": 1169,
+          "e": 1546
+        },
+        {
+          "w": "kapıda",
+          "s": 1561,
+          "e": 1997
+        },
+        {
+          "w": "el",
+          "s": 1997,
+          "e": 2258
+        },
+        {
+          "w": "sallar.",
+          "s": 2259,
+          "e": 2840
+        },
+        {
+          "w": "\"Merhaba",
+          "s": 4127,
+          "e": 4708
+        },
+        {
+          "w": "Mert!",
+          "s": 4709,
+          "e": 5086
+        },
+        {
+          "w": "Hoş",
+          "s": 6351,
+          "e": 6699
+        },
+        {
+          "w": "geldin.\"",
+          "s": 6700,
+          "e": 7295
+        },
+        {
+          "w": "Mert",
+          "s": 8444,
+          "e": 8763
+        },
+        {
+          "w": "yavaşça",
+          "s": 8764,
+          "e": 9345
+        },
+        {
+          "w": "içeri",
+          "s": 9345,
+          "e": 9737
+        },
+        {
+          "w": "girer.",
+          "s": 9738,
+          "e": 10174
+        },
+        {
+          "w": "Sınıfta",
+          "s": 11395,
+          "e": 11889
+        },
+        {
+          "w": "yuvarlak",
+          "s": 11889,
+          "e": 12455
+        },
+        {
+          "w": "minderler,",
+          "s": 12470,
+          "e": 13196
+        },
+        {
+          "w": "yumuşak",
+          "s": 13372,
+          "e": 13880
+        },
+        {
+          "w": "kilimler",
+          "s": 13880,
+          "e": 14475
+        },
+        {
+          "w": "ve",
+          "s": 14476,
+          "e": 14606
+        },
+        {
+          "w": "kitap",
+          "s": 14636,
+          "e": 15013
+        },
+        {
+          "w": "köşesi",
+          "s": 15029,
+          "e": 15465
+        },
+        {
+          "w": "vardır.",
+          "s": 15465,
+          "e": 16017
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p07.mp3",
+      "durationMs": 13244,
+      "matchRatio": 1.0,
+      "text": "Mert askıya çantasını asar. Askılıkta isim etiketleri vardır. Kendi ayı etiketini bulur. Düzen, kalbi rahatlatır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mert",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "askıya",
+          "s": 471,
+          "e": 1008
+        },
+        {
+          "w": "çantasını",
+          "s": 1023,
+          "e": 1735
+        },
+        {
+          "w": "asar.",
+          "s": 1736,
+          "e": 2244
+        },
+        {
+          "w": "Askılıkta",
+          "s": 3517,
+          "e": 4214
+        },
+        {
+          "w": "isim",
+          "s": 4215,
+          "e": 4563
+        },
+        {
+          "w": "etiketleri",
+          "s": 4563,
+          "e": 5217
+        },
+        {
+          "w": "vardır.",
+          "s": 5218,
+          "e": 5828
+        },
+        {
+          "w": "Kendi",
+          "s": 7107,
+          "e": 7572
+        },
+        {
+          "w": "ayı",
+          "s": 7587,
+          "e": 7892
+        },
+        {
+          "w": "etiketini",
+          "s": 7892,
+          "e": 8560
+        },
+        {
+          "w": "bulur.",
+          "s": 8561,
+          "e": 8967
+        },
+        {
+          "w": "Düzen,",
+          "s": 10188,
+          "e": 10696
+        },
+        {
+          "w": "kalbi",
+          "s": 10726,
+          "e": 11162
+        },
+        {
+          "w": "rahatlatır.",
+          "s": 11162,
+          "e": 11990
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p08.mp3",
+      "durationMs": 13113,
+      "matchRatio": 1.0,
+      "text": "Yanındaki tavşan kız \"Benim adım Lale,\" der. Mert fısıldar: \"Ben Mert.\" İkisi de gülümser. Tanışmak, korkuyu küçültür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yanındaki",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "tavşan",
+          "s": 675,
+          "e": 1212
+        },
+        {
+          "w": "kız",
+          "s": 1212,
+          "e": 1502
+        },
+        {
+          "w": "\"Benim",
+          "s": 1503,
+          "e": 1822
+        },
+        {
+          "w": "adım",
+          "s": 1823,
+          "e": 2084
+        },
+        {
+          "w": "Lale,\"",
+          "s": 2084,
+          "e": 2563
+        },
+        {
+          "w": "der.",
+          "s": 2651,
+          "e": 3043
+        },
+        {
+          "w": "Mert",
+          "s": 4287,
+          "e": 4592
+        },
+        {
+          "w": "fısıldar:",
+          "s": 4593,
+          "e": 5276
+        },
+        {
+          "w": "\"Ben",
+          "s": 5465,
+          "e": 5842
+        },
+        {
+          "w": "Mert.\"",
+          "s": 5843,
+          "e": 6206
+        },
+        {
+          "w": "İkisi",
+          "s": 7456,
+          "e": 7862
+        },
+        {
+          "w": "de",
+          "s": 7863,
+          "e": 8037
+        },
+        {
+          "w": "gülümser.",
+          "s": 8037,
+          "e": 8749
+        },
+        {
+          "w": "Tanışmak,",
+          "s": 10000,
+          "e": 10625
+        },
+        {
+          "w": "korkuyu",
+          "s": 10712,
+          "e": 11264
+        },
+        {
+          "w": "küçültür.",
+          "s": 11264,
+          "e": 11918
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p09.mp3",
+      "durationMs": 13427,
+      "matchRatio": 1.0,
+      "text": "Öğretmen çember oyunu başlatır. Herkes ismini söyler. Mert’in sırası gelince sesini yükseltir: \"Mert!\" Alkışlar duyulur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 747
+        },
+        {
+          "w": "çember",
+          "s": 747,
+          "e": 1241
+        },
+        {
+          "w": "oyunu",
+          "s": 1241,
+          "e": 1575
+        },
+        {
+          "w": "başlatır.",
+          "s": 1576,
+          "e": 2288
+        },
+        {
+          "w": "Herkes",
+          "s": 3517,
+          "e": 4083
+        },
+        {
+          "w": "ismini",
+          "s": 4113,
+          "e": 4578
+        },
+        {
+          "w": "söyler.",
+          "s": 4578,
+          "e": 5173
+        },
+        {
+          "w": "Mert’in",
+          "s": 6409,
+          "e": 6903
+        },
+        {
+          "w": "sırası",
+          "s": 6904,
+          "e": 7354
+        },
+        {
+          "w": "gelince",
+          "s": 7354,
+          "e": 7819
+        },
+        {
+          "w": "sesini",
+          "s": 7819,
+          "e": 8269
+        },
+        {
+          "w": "yükseltir:",
+          "s": 8270,
+          "e": 9040
+        },
+        {
+          "w": "\"Mert!\"",
+          "s": 9287,
+          "e": 9679
+        },
+        {
+          "w": "Alkışlar",
+          "s": 10930,
+          "e": 11685
+        },
+        {
+          "w": "duyulur.",
+          "s": 11686,
+          "e": 12209
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p10.mp3",
+      "durationMs": 12513,
+      "matchRatio": 1.0,
+      "text": "Oyuncak köşesinde küpler vardır. Mert sarı küp alır. Lale mavi küpü uzatır. Birlikte kısa bir kule yaparlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Oyuncak",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "köşesinde",
+          "s": 616,
+          "e": 1299
+        },
+        {
+          "w": "küpler",
+          "s": 1314,
+          "e": 1793
+        },
+        {
+          "w": "vardır.",
+          "s": 1794,
+          "e": 2360
+        },
+        {
+          "w": "Mert",
+          "s": 3633,
+          "e": 3952
+        },
+        {
+          "w": "sarı",
+          "s": 3953,
+          "e": 4287
+        },
+        {
+          "w": "küp",
+          "s": 4287,
+          "e": 4592
+        },
+        {
+          "w": "alır.",
+          "s": 4622,
+          "e": 4985
+        },
+        {
+          "w": "Lale",
+          "s": 6191,
+          "e": 6656
+        },
+        {
+          "w": "mavi",
+          "s": 6656,
+          "e": 7077
+        },
+        {
+          "w": "küpü",
+          "s": 7093,
+          "e": 7427
+        },
+        {
+          "w": "uzatır.",
+          "s": 7427,
+          "e": 8022
+        },
+        {
+          "w": "Birlikte",
+          "s": 9215,
+          "e": 9810
+        },
+        {
+          "w": "kısa",
+          "s": 9825,
+          "e": 10159
+        },
+        {
+          "w": "bir",
+          "s": 10159,
+          "e": 10347
+        },
+        {
+          "w": "kule",
+          "s": 10363,
+          "e": 10639
+        },
+        {
+          "w": "yaparlar.",
+          "s": 10639,
+          "e": 11249
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p11.mp3",
+      "durationMs": 14811,
+      "matchRatio": 1.0,
+      "text": "Oyun saatinde herkes aynı anda koşmak ister. Mert de koşar ama bir arkadaşına hafifçe çarpar. Arkadaşı sarsılır. Mert durur; yüzü kızarır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Oyun",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "saatinde",
+          "s": 413,
+          "e": 1081
+        },
+        {
+          "w": "herkes",
+          "s": 1081,
+          "e": 1662
+        },
+        {
+          "w": "aynı",
+          "s": 1706,
+          "e": 2040
+        },
+        {
+          "w": "anda",
+          "s": 2041,
+          "e": 2331
+        },
+        {
+          "w": "koşmak",
+          "s": 2331,
+          "e": 2781
+        },
+        {
+          "w": "ister.",
+          "s": 2797,
+          "e": 3349
+        },
+        {
+          "w": "Mert",
+          "s": 4593,
+          "e": 4912
+        },
+        {
+          "w": "de",
+          "s": 4912,
+          "e": 5071
+        },
+        {
+          "w": "koşar",
+          "s": 5072,
+          "e": 5551
+        },
+        {
+          "w": "ama",
+          "s": 5595,
+          "e": 5842
+        },
+        {
+          "w": "bir",
+          "s": 5843,
+          "e": 6031
+        },
+        {
+          "w": "arkadaşına",
+          "s": 6031,
+          "e": 6772
+        },
+        {
+          "w": "hafifçe",
+          "s": 6773,
+          "e": 7267
+        },
+        {
+          "w": "çarpar.",
+          "s": 7267,
+          "e": 7848
+        },
+        {
+          "w": "Arkadaşı",
+          "s": 9069,
+          "e": 9679
+        },
+        {
+          "w": "sarsılır.",
+          "s": 9680,
+          "e": 10421
+        },
+        {
+          "w": "Mert",
+          "s": 11627,
+          "e": 11961
+        },
+        {
+          "w": "durur;",
+          "s": 11976,
+          "e": 12382
+        },
+        {
+          "w": "yüzü",
+          "s": 12601,
+          "e": 12949
+        },
+        {
+          "w": "kızarır.",
+          "s": 12965,
+          "e": 13560
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p12.mp3",
+      "durationMs": 13035,
+      "matchRatio": 1.0,
+      "text": "Öğretmen yumuşak sesle der: \"Yavaşça yürürüz, birbirimize yer veririz.\" Mert patisini uzatır: \"Özür dilerim.\" Özür, yüreği onarır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "yumuşak",
+          "s": 704,
+          "e": 1169
+        },
+        {
+          "w": "sesle",
+          "s": 1169,
+          "e": 1605
+        },
+        {
+          "w": "der:",
+          "s": 1605,
+          "e": 1939
+        },
+        {
+          "w": "\"Yavaşça",
+          "s": 2230,
+          "e": 2738
+        },
+        {
+          "w": "yürürüz,",
+          "s": 2738,
+          "e": 3261
+        },
+        {
+          "w": "birbirimize",
+          "s": 3422,
+          "e": 4163
+        },
+        {
+          "w": "yer",
+          "s": 4163,
+          "e": 4424
+        },
+        {
+          "w": "veririz.\"",
+          "s": 4425,
+          "e": 5020
+        },
+        {
+          "w": "Mert",
+          "s": 6351,
+          "e": 6656
+        },
+        {
+          "w": "patisini",
+          "s": 6671,
+          "e": 7252
+        },
+        {
+          "w": "uzatır:",
+          "s": 7252,
+          "e": 7847
+        },
+        {
+          "w": "\"Özür",
+          "s": 8168,
+          "e": 8502
+        },
+        {
+          "w": "dilerim.\"",
+          "s": 8502,
+          "e": 9010
+        },
+        {
+          "w": "Özür,",
+          "s": 10247,
+          "e": 10726
+        },
+        {
+          "w": "yüreği",
+          "s": 10843,
+          "e": 11264
+        },
+        {
+          "w": "onarır.",
+          "s": 11264,
+          "e": 11801
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p13.mp3",
+      "durationMs": 12434,
+      "matchRatio": 1.0,
+      "text": "Sıra oyunu başlar. Ortada yumuşak bir top vardır. Mert topu bekler. Beklemek zordur ama kalbi sakinleşir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sıra",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "oyunu",
+          "s": 573,
+          "e": 965
+        },
+        {
+          "w": "başlar.",
+          "s": 965,
+          "e": 1560
+        },
+        {
+          "w": "Ortada",
+          "s": 2848,
+          "e": 3342
+        },
+        {
+          "w": "yumuşak",
+          "s": 3343,
+          "e": 3880
+        },
+        {
+          "w": "bir",
+          "s": 3895,
+          "e": 4069
+        },
+        {
+          "w": "top",
+          "s": 4084,
+          "e": 4345
+        },
+        {
+          "w": "vardır.",
+          "s": 4360,
+          "e": 4970
+        },
+        {
+          "w": "Mert",
+          "s": 6119,
+          "e": 6438
+        },
+        {
+          "w": "topu",
+          "s": 6438,
+          "e": 6728
+        },
+        {
+          "w": "bekler.",
+          "s": 6729,
+          "e": 7266
+        },
+        {
+          "w": "Beklemek",
+          "s": 8488,
+          "e": 9054
+        },
+        {
+          "w": "zordur",
+          "s": 9055,
+          "e": 9563
+        },
+        {
+          "w": "ama",
+          "s": 9665,
+          "e": 9912
+        },
+        {
+          "w": "kalbi",
+          "s": 9912,
+          "e": 10304
+        },
+        {
+          "w": "sakinleşir.",
+          "s": 10305,
+          "e": 11162
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p14.mp3",
+      "durationMs": 11259,
+      "matchRatio": 1.0,
+      "text": "Sıra gelince top Mert’e ulaşır. Mert güler ve Lale’ye nazikçe pas atar. Sabır, oyunu herkese adil kılar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sıra",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "gelince",
+          "s": 456,
+          "e": 1008
+        },
+        {
+          "w": "top",
+          "s": 1023,
+          "e": 1299
+        },
+        {
+          "w": "Mert’e",
+          "s": 1314,
+          "e": 1720
+        },
+        {
+          "w": "ulaşır.",
+          "s": 1721,
+          "e": 2273
+        },
+        {
+          "w": "Mert",
+          "s": 3488,
+          "e": 3793
+        },
+        {
+          "w": "güler",
+          "s": 3808,
+          "e": 4273
+        },
+        {
+          "w": "ve",
+          "s": 4273,
+          "e": 4403
+        },
+        {
+          "w": "Lale’ye",
+          "s": 4404,
+          "e": 4912
+        },
+        {
+          "w": "nazikçe",
+          "s": 4912,
+          "e": 5464
+        },
+        {
+          "w": "pas",
+          "s": 5479,
+          "e": 5784
+        },
+        {
+          "w": "atar.",
+          "s": 5784,
+          "e": 6205
+        },
+        {
+          "w": "Sabır,",
+          "s": 7427,
+          "e": 7921
+        },
+        {
+          "w": "oyunu",
+          "s": 8110,
+          "e": 8487
+        },
+        {
+          "w": "herkese",
+          "s": 8488,
+          "e": 9069
+        },
+        {
+          "w": "adil",
+          "s": 9069,
+          "e": 9490
+        },
+        {
+          "w": "kılar.",
+          "s": 9491,
+          "e": 9941
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p15.mp3",
+      "durationMs": 13192,
+      "matchRatio": 1.0,
+      "text": "Eller yıkanır, havlular asılır. Mert musluğu kapatmayı unutmaz. Öğretmen \"aferin\" der. Küçük işler, büyük sorumluluktur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "yıkanır,",
+          "s": 558,
+          "e": 1052
+        },
+        {
+          "w": "havlular",
+          "s": 1256,
+          "e": 1837
+        },
+        {
+          "w": "asılır.",
+          "s": 1837,
+          "e": 2360
+        },
+        {
+          "w": "Mert",
+          "s": 3561,
+          "e": 3880
+        },
+        {
+          "w": "musluğu",
+          "s": 3924,
+          "e": 4345
+        },
+        {
+          "w": "kapatmayı",
+          "s": 4345,
+          "e": 5013
+        },
+        {
+          "w": "unutmaz.",
+          "s": 5014,
+          "e": 5711
+        },
+        {
+          "w": "Öğretmen",
+          "s": 6904,
+          "e": 7499
+        },
+        {
+          "w": "\"aferin\"",
+          "s": 7529,
+          "e": 8124
+        },
+        {
+          "w": "der.",
+          "s": 8125,
+          "e": 8473
+        },
+        {
+          "w": "Küçük",
+          "s": 9694,
+          "e": 10057
+        },
+        {
+          "w": "işler,",
+          "s": 10058,
+          "e": 10610
+        },
+        {
+          "w": "büyük",
+          "s": 10697,
+          "e": 11045
+        },
+        {
+          "w": "sorumluluktur.",
+          "s": 11046,
+          "e": 11932
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p16.mp3",
+      "durationMs": 12722,
+      "matchRatio": 1.0,
+      "text": "Ara öğünde herkes oturur. Mert elmasını ısırır. Öğretmen: \"Ağzımız doluyken konuşmayız,\" der. Mert dinler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ara",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "öğünde",
+          "s": 442,
+          "e": 994
+        },
+        {
+          "w": "herkes",
+          "s": 994,
+          "e": 1560
+        },
+        {
+          "w": "oturur.",
+          "s": 1561,
+          "e": 2040
+        },
+        {
+          "w": "Mert",
+          "s": 3255,
+          "e": 3574
+        },
+        {
+          "w": "elmasını",
+          "s": 3604,
+          "e": 4199
+        },
+        {
+          "w": "ısırır.",
+          "s": 4200,
+          "e": 4752
+        },
+        {
+          "w": "Öğretmen:",
+          "s": 5944,
+          "e": 6670
+        },
+        {
+          "w": "\"Ağzımız",
+          "s": 6904,
+          "e": 7427
+        },
+        {
+          "w": "doluyken",
+          "s": 7427,
+          "e": 8008
+        },
+        {
+          "w": "konuşmayız,\"",
+          "s": 8008,
+          "e": 8778
+        },
+        {
+          "w": "der.",
+          "s": 8851,
+          "e": 9272
+        },
+        {
+          "w": "Mert",
+          "s": 10494,
+          "e": 10842
+        },
+        {
+          "w": "dinler.",
+          "s": 10857,
+          "e": 11438
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p17.mp3",
+      "durationMs": 9247,
+      "matchRatio": 1.0,
+      "text": "Mert su şişesinden içer. Masayı peçeteyle siler. Küçük işler, büyük düzendir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mert",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "su",
+          "s": 442,
+          "e": 645
+        },
+        {
+          "w": "şişesinden",
+          "s": 645,
+          "e": 1458
+        },
+        {
+          "w": "içer.",
+          "s": 1459,
+          "e": 1865
+        },
+        {
+          "w": "Masayı",
+          "s": 3095,
+          "e": 3531
+        },
+        {
+          "w": "peçeteyle",
+          "s": 3531,
+          "e": 4228
+        },
+        {
+          "w": "siler.",
+          "s": 4229,
+          "e": 4723
+        },
+        {
+          "w": "Küçük",
+          "s": 5973,
+          "e": 6350
+        },
+        {
+          "w": "işler,",
+          "s": 6351,
+          "e": 6888
+        },
+        {
+          "w": "büyük",
+          "s": 6976,
+          "e": 7339
+        },
+        {
+          "w": "düzendir.",
+          "s": 7354,
+          "e": 8037
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p18.mp3",
+      "durationMs": 14785,
+      "matchRatio": 1.0,
+      "text": "Müzik saatinde herkes el çırpar. Mert ritmi kaçırır, sonra tekrar dener. Lale ona bakıp gülümser. Yanlış yapmak öğrenmenin parçasıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Müzik",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "saatinde",
+          "s": 456,
+          "e": 1153
+        },
+        {
+          "w": "herkes",
+          "s": 1154,
+          "e": 1749
+        },
+        {
+          "w": "el",
+          "s": 1765,
+          "e": 1997
+        },
+        {
+          "w": "çırpar.",
+          "s": 2012,
+          "e": 2549
+        },
+        {
+          "w": "Mert",
+          "s": 3793,
+          "e": 4112
+        },
+        {
+          "w": "ritmi",
+          "s": 4142,
+          "e": 4505
+        },
+        {
+          "w": "kaçırır,",
+          "s": 4505,
+          "e": 5071
+        },
+        {
+          "w": "sonra",
+          "s": 5232,
+          "e": 5668
+        },
+        {
+          "w": "tekrar",
+          "s": 5668,
+          "e": 6234
+        },
+        {
+          "w": "dener.",
+          "s": 6235,
+          "e": 6671
+        },
+        {
+          "w": "Lale",
+          "s": 7906,
+          "e": 8356
+        },
+        {
+          "w": "ona",
+          "s": 8372,
+          "e": 8662
+        },
+        {
+          "w": "bakıp",
+          "s": 8662,
+          "e": 9010
+        },
+        {
+          "w": "gülümser.",
+          "s": 9026,
+          "e": 9723
+        },
+        {
+          "w": "Yanlış",
+          "s": 10988,
+          "e": 11525
+        },
+        {
+          "w": "yapmak",
+          "s": 11526,
+          "e": 11947
+        },
+        {
+          "w": "öğrenmenin",
+          "s": 11962,
+          "e": 12674
+        },
+        {
+          "w": "parçasıdır.",
+          "s": 12674,
+          "e": 13546
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p19.mp3",
+      "durationMs": 12460,
+      "matchRatio": 1.0,
+      "text": "Davul sırası gelir. Mert tokmağı yumuşak tutar. Boom-boom, dur. Öğretmen tempo gösterir; sınıf birlikte güler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Davul",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "sırası",
+          "s": 544,
+          "e": 1009
+        },
+        {
+          "w": "gelir.",
+          "s": 1009,
+          "e": 1445
+        },
+        {
+          "w": "Mert",
+          "s": 2630,
+          "e": 2935
+        },
+        {
+          "w": "tokmağı",
+          "s": 2950,
+          "e": 3487
+        },
+        {
+          "w": "yumuşak",
+          "s": 3488,
+          "e": 3996
+        },
+        {
+          "w": "tutar.",
+          "s": 4011,
+          "e": 4447
+        },
+        {
+          "w": "Boom-boom,",
+          "s": 5683,
+          "e": 6351
+        },
+        {
+          "w": "dur.",
+          "s": 6468,
+          "e": 6802
+        },
+        {
+          "w": "Öğretmen",
+          "s": 7994,
+          "e": 8633
+        },
+        {
+          "w": "tempo",
+          "s": 8633,
+          "e": 9025
+        },
+        {
+          "w": "gösterir;",
+          "s": 9026,
+          "e": 9665
+        },
+        {
+          "w": "sınıf",
+          "s": 9912,
+          "e": 10304
+        },
+        {
+          "w": "birlikte",
+          "s": 10305,
+          "e": 10784
+        },
+        {
+          "w": "güler.",
+          "s": 10784,
+          "e": 11220
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p20.mp3",
+      "durationMs": 12617,
+      "matchRatio": 1.0,
+      "text": "Bahçede salıncak vardır. Lale Mert’i çağırır: \"Gel, birlikte!\" Mert koşar. Davet edilmek, kalbi ısıtır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bahçede",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "salıncak",
+          "s": 689,
+          "e": 1314
+        },
+        {
+          "w": "vardır.",
+          "s": 1314,
+          "e": 1909
+        },
+        {
+          "w": "Lale",
+          "s": 3139,
+          "e": 3575
+        },
+        {
+          "w": "Mert’i",
+          "s": 3575,
+          "e": 3981
+        },
+        {
+          "w": "çağırır:",
+          "s": 3997,
+          "e": 4592
+        },
+        {
+          "w": "\"Gel,",
+          "s": 4781,
+          "e": 5231
+        },
+        {
+          "w": "birlikte!\"",
+          "s": 5261,
+          "e": 5929
+        },
+        {
+          "w": "Mert",
+          "s": 7093,
+          "e": 7427
+        },
+        {
+          "w": "koşar.",
+          "s": 7456,
+          "e": 8008
+        },
+        {
+          "w": "Davet",
+          "s": 9258,
+          "e": 9723
+        },
+        {
+          "w": "edilmek,",
+          "s": 9723,
+          "e": 10260
+        },
+        {
+          "w": "kalbi",
+          "s": 10392,
+          "e": 10842
+        },
+        {
+          "w": "ısıtır.",
+          "s": 10843,
+          "e": 11395
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p21.mp3",
+      "durationMs": 10527,
+      "matchRatio": 1.0,
+      "text": "Salıncakta sıra beklenir. Mert itmeden, çekmeden bekler. Beklemek zordur ama adil oyun tatlıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Salıncakta",
+          "s": 108,
+          "e": 878
+        },
+        {
+          "w": "sıra",
+          "s": 878,
+          "e": 1197
+        },
+        {
+          "w": "beklenir.",
+          "s": 1198,
+          "e": 1852
+        },
+        {
+          "w": "Mert",
+          "s": 3052,
+          "e": 3357
+        },
+        {
+          "w": "itmeden,",
+          "s": 3372,
+          "e": 4011
+        },
+        {
+          "w": "çekmeden",
+          "s": 4069,
+          "e": 4737
+        },
+        {
+          "w": "bekler.",
+          "s": 4738,
+          "e": 5275
+        },
+        {
+          "w": "Beklemek",
+          "s": 6511,
+          "e": 7077
+        },
+        {
+          "w": "zordur",
+          "s": 7078,
+          "e": 7586
+        },
+        {
+          "w": "ama",
+          "s": 7688,
+          "e": 7935
+        },
+        {
+          "w": "adil",
+          "s": 7936,
+          "e": 8357
+        },
+        {
+          "w": "oyun",
+          "s": 8357,
+          "e": 8618
+        },
+        {
+          "w": "tatlıdır.",
+          "s": 8619,
+          "e": 9302
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p22.mp3",
+      "durationMs": 10893,
+      "matchRatio": 1.0,
+      "text": "Kaydıraktan inerken Mert arkadaşına el verir. Yardım etmek, omuzları hafifletir. İkisi birlikte güler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kaydıraktan",
+          "s": 108,
+          "e": 907
+        },
+        {
+          "w": "inerken",
+          "s": 907,
+          "e": 1561
+        },
+        {
+          "w": "Mert",
+          "s": 1576,
+          "e": 1881
+        },
+        {
+          "w": "arkadaşına",
+          "s": 1910,
+          "e": 2665
+        },
+        {
+          "w": "el",
+          "s": 2666,
+          "e": 2913
+        },
+        {
+          "w": "verir.",
+          "s": 2913,
+          "e": 3363
+        },
+        {
+          "w": "Yardım",
+          "s": 4578,
+          "e": 5072
+        },
+        {
+          "w": "etmek,",
+          "s": 5072,
+          "e": 5493
+        },
+        {
+          "w": "omuzları",
+          "s": 5697,
+          "e": 6205
+        },
+        {
+          "w": "hafifletir.",
+          "s": 6206,
+          "e": 7005
+        },
+        {
+          "w": "İkisi",
+          "s": 8168,
+          "e": 8618
+        },
+        {
+          "w": "birlikte",
+          "s": 8619,
+          "e": 9171
+        },
+        {
+          "w": "güler.",
+          "s": 9171,
+          "e": 9621
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p23.mp3",
+      "durationMs": 12748,
+      "matchRatio": 1.0,
+      "text": "İçeride puzzle masası vardır. Kenar parçalarını ararlar. Sabır ister. Lale bir parçayı bulur; Mert alkışlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İçeride",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "puzzle",
+          "s": 675,
+          "e": 1067
+        },
+        {
+          "w": "masası",
+          "s": 1067,
+          "e": 1546
+        },
+        {
+          "w": "vardır.",
+          "s": 1547,
+          "e": 2128
+        },
+        {
+          "w": "Kenar",
+          "s": 3343,
+          "e": 3749
+        },
+        {
+          "w": "parçalarını",
+          "s": 3764,
+          "e": 4505
+        },
+        {
+          "w": "ararlar.",
+          "s": 4505,
+          "e": 5159
+        },
+        {
+          "w": "Sabır",
+          "s": 6409,
+          "e": 6859
+        },
+        {
+          "w": "ister.",
+          "s": 6860,
+          "e": 7441
+        },
+        {
+          "w": "Lale",
+          "s": 8677,
+          "e": 9113
+        },
+        {
+          "w": "bir",
+          "s": 9113,
+          "e": 9272
+        },
+        {
+          "w": "parçayı",
+          "s": 9287,
+          "e": 9810
+        },
+        {
+          "w": "bulur;",
+          "s": 9811,
+          "e": 10217
+        },
+        {
+          "w": "Mert",
+          "s": 10392,
+          "e": 10740
+        },
+        {
+          "w": "alkışlar.",
+          "s": 10755,
+          "e": 11467
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p24.mp3",
+      "durationMs": 9900,
+      "matchRatio": 1.0,
+      "text": "Oyun bitince oyuncaklar sepete girer. Mert iki küp taşır. Toplamak, yarını kolaylaştırır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Oyun",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "bitince",
+          "s": 413,
+          "e": 936
+        },
+        {
+          "w": "oyuncaklar",
+          "s": 951,
+          "e": 1764
+        },
+        {
+          "w": "sepete",
+          "s": 1765,
+          "e": 2244
+        },
+        {
+          "w": "girer.",
+          "s": 2244,
+          "e": 2694
+        },
+        {
+          "w": "Mert",
+          "s": 3938,
+          "e": 4286
+        },
+        {
+          "w": "iki",
+          "s": 4316,
+          "e": 4606
+        },
+        {
+          "w": "küp",
+          "s": 4622,
+          "e": 4869
+        },
+        {
+          "w": "taşır.",
+          "s": 4912,
+          "e": 5362
+        },
+        {
+          "w": "Toplamak,",
+          "s": 6555,
+          "e": 7165
+        },
+        {
+          "w": "yarını",
+          "s": 7281,
+          "e": 7615
+        },
+        {
+          "w": "kolaylaştırır.",
+          "s": 7616,
+          "e": 8677
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p25.mp3",
+      "durationMs": 11860,
+      "matchRatio": 1.0,
+      "text": "Öğretmen Mert’in çizdiği ayı resmini panoya asar. Mert gurur duyar. \"Bugün özür diledim ve sıra bekledim,\" diye düşünür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "Mert’in",
+          "s": 704,
+          "e": 1198
+        },
+        {
+          "w": "çizdiği",
+          "s": 1198,
+          "e": 1692
+        },
+        {
+          "w": "ayı",
+          "s": 1706,
+          "e": 1982
+        },
+        {
+          "w": "resmini",
+          "s": 1983,
+          "e": 2520
+        },
+        {
+          "w": "panoya",
+          "s": 2535,
+          "e": 2912
+        },
+        {
+          "w": "asar.",
+          "s": 2913,
+          "e": 3407
+        },
+        {
+          "w": "Mert",
+          "s": 4723,
+          "e": 5057
+        },
+        {
+          "w": "gurur",
+          "s": 5072,
+          "e": 5464
+        },
+        {
+          "w": "duyar.",
+          "s": 5465,
+          "e": 5901
+        },
+        {
+          "w": "\"Bugün",
+          "s": 7151,
+          "e": 7543
+        },
+        {
+          "w": "özür",
+          "s": 7572,
+          "e": 7935
+        },
+        {
+          "w": "diledim",
+          "s": 7936,
+          "e": 8430
+        },
+        {
+          "w": "ve",
+          "s": 8430,
+          "e": 8604
+        },
+        {
+          "w": "sıra",
+          "s": 8604,
+          "e": 8880
+        },
+        {
+          "w": "bekledim,\"",
+          "s": 8880,
+          "e": 9519
+        },
+        {
+          "w": "diye",
+          "s": 9694,
+          "e": 10028
+        },
+        {
+          "w": "düşünür.",
+          "s": 10029,
+          "e": 10595
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p26.mp3",
+      "durationMs": 13558,
+      "matchRatio": 1.0,
+      "text": "Günün sonunda öğretmen kısa özet yapar: tanıştık, özür diledik, sıra bekledik. Mert başını sallar. İzin, dostluğu korur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Günün",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "sonunda",
+          "s": 442,
+          "e": 921
+        },
+        {
+          "w": "öğretmen",
+          "s": 922,
+          "e": 1532
+        },
+        {
+          "w": "kısa",
+          "s": 1532,
+          "e": 1837
+        },
+        {
+          "w": "özet",
+          "s": 1837,
+          "e": 2229
+        },
+        {
+          "w": "yapar:",
+          "s": 2230,
+          "e": 2666
+        },
+        {
+          "w": "tanıştık,",
+          "s": 2898,
+          "e": 3523
+        },
+        {
+          "w": "özür",
+          "s": 3756,
+          "e": 4046
+        },
+        {
+          "w": "diledik,",
+          "s": 4047,
+          "e": 4512
+        },
+        {
+          "w": "sıra",
+          "s": 4643,
+          "e": 4948
+        },
+        {
+          "w": "bekledik.",
+          "s": 4948,
+          "e": 5514
+        },
+        {
+          "w": "Mert",
+          "s": 8037,
+          "e": 8342
+        },
+        {
+          "w": "başını",
+          "s": 8372,
+          "e": 8793
+        },
+        {
+          "w": "sallar.",
+          "s": 8793,
+          "e": 9388
+        },
+        {
+          "w": "İzin,",
+          "s": 10639,
+          "e": 11147
+        },
+        {
+          "w": "dostluğu",
+          "s": 11250,
+          "e": 11816
+        },
+        {
+          "w": "korur.",
+          "s": 11831,
+          "e": 12281
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p27.mp3",
+      "durationMs": 8594,
+      "matchRatio": 1.0,
+      "text": "Ayakkabılar giyilir. Çantalar alınır. Mert Lale’ye \"yarın görüşürüz\" der.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ayakkabılar",
+          "s": 108,
+          "e": 936
+        },
+        {
+          "w": "giyilir.",
+          "s": 936,
+          "e": 1488
+        },
+        {
+          "w": "Çantalar",
+          "s": 2645,
+          "e": 3284
+        },
+        {
+          "w": "alınır.",
+          "s": 3284,
+          "e": 3763
+        },
+        {
+          "w": "Mert",
+          "s": 5000,
+          "e": 5319
+        },
+        {
+          "w": "Lale’ye",
+          "s": 5348,
+          "e": 5943
+        },
+        {
+          "w": "\"yarın",
+          "s": 5944,
+          "e": 6278
+        },
+        {
+          "w": "görüşürüz\"",
+          "s": 6293,
+          "e": 6932
+        },
+        {
+          "w": "der.",
+          "s": 6933,
+          "e": 7310
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p28.mp3",
+      "durationMs": 12382,
+      "matchRatio": 1.0,
+      "text": "Anne kapıda bekler. \"Nasıldı?\" Mert gülümser: \"Lale vardı. Özür diledim. Topu bekledim!\"",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Anne",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "kapıda",
+          "s": 413,
+          "e": 834
+        },
+        {
+          "w": "bekler.",
+          "s": 834,
+          "e": 1400
+        },
+        {
+          "w": "\"Nasıldı?\"",
+          "s": 2674,
+          "e": 3357
+        },
+        {
+          "w": "Mert",
+          "s": 4534,
+          "e": 4853
+        },
+        {
+          "w": "gülümser:",
+          "s": 4869,
+          "e": 5581
+        },
+        {
+          "w": "\"Lale",
+          "s": 5784,
+          "e": 6263
+        },
+        {
+          "w": "vardı.",
+          "s": 6264,
+          "e": 6801
+        },
+        {
+          "w": "Özür",
+          "s": 8037,
+          "e": 8414
+        },
+        {
+          "w": "diledim.",
+          "s": 8415,
+          "e": 8996
+        },
+        {
+          "w": "Topu",
+          "s": 10232,
+          "e": 10508
+        },
+        {
+          "w": "bekledim!\"",
+          "s": 10508,
+          "e": 11133
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p29.mp3",
+      "durationMs": 11546,
+      "matchRatio": 1.0,
+      "text": "Evde çantasını askıya asar. Ellerini yıkar. Anne sıcak süt verir. Günün yorgunluğu tatlıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Evde",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "çantasını",
+          "s": 515,
+          "e": 1227
+        },
+        {
+          "w": "askıya",
+          "s": 1227,
+          "e": 1764
+        },
+        {
+          "w": "asar.",
+          "s": 1765,
+          "e": 2244
+        },
+        {
+          "w": "Ellerini",
+          "s": 3546,
+          "e": 4127
+        },
+        {
+          "w": "yıkar.",
+          "s": 4127,
+          "e": 4592
+        },
+        {
+          "w": "Anne",
+          "s": 5857,
+          "e": 6205
+        },
+        {
+          "w": "sıcak",
+          "s": 6206,
+          "e": 6627
+        },
+        {
+          "w": "süt",
+          "s": 6642,
+          "e": 6918
+        },
+        {
+          "w": "verir.",
+          "s": 6918,
+          "e": 7383
+        },
+        {
+          "w": "Günün",
+          "s": 8590,
+          "e": 8953
+        },
+        {
+          "w": "yorgunluğu",
+          "s": 8968,
+          "e": 9622
+        },
+        {
+          "w": "tatlıdır.",
+          "s": 9636,
+          "e": 10348
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_minikler_ayi_mert/tr/audio/p30.mp3",
+      "durationMs": 9822,
+      "matchRatio": 1.0,
+      "text": "Yorganın altında Mert fısıldar: \"Yarın yine gideceğim.\" Dostluk büyümüştür. İyi geceler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yorganın",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "altında",
+          "s": 689,
+          "e": 1241
+        },
+        {
+          "w": "Mert",
+          "s": 1241,
+          "e": 1546
+        },
+        {
+          "w": "fısıldar:",
+          "s": 1547,
+          "e": 2215
+        },
+        {
+          "w": "\"Yarın",
+          "s": 2491,
+          "e": 2854
+        },
+        {
+          "w": "yine",
+          "s": 2855,
+          "e": 3174
+        },
+        {
+          "w": "gideceğim.\"",
+          "s": 3175,
+          "e": 3829
+        },
+        {
+          "w": "Dostluk",
+          "s": 5072,
+          "e": 5580
+        },
+        {
+          "w": "büyümüştür.",
+          "s": 5581,
+          "e": 6365
+        },
+        {
+          "w": "İyi",
+          "s": 7558,
+          "e": 7892
+        },
+        {
+          "w": "geceler.",
+          "s": 7892,
+          "e": 8575
+        }
+      ]
+    }
+  ]
+}

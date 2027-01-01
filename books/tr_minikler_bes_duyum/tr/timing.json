@@ -1,0 +1,2379 @@
+{
+  "bookId": "tr_minikler_bes_duyum",
+  "language": "tr",
+  "title": "Beş Duyu",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p01.mp3",
+      "durationMs": 16170,
+      "matchRatio": 1.0,
+      "text": "Bahçe kapısı açılır. Çiçekler, yapraklar, yumuşak toprak… Çocuk derin bir nefes alır. Öğretmen der: \"Bugün duyularımızla gezeceğiz.\" Keşif başlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bahçe",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "kapısı",
+          "s": 544,
+          "e": 994
+        },
+        {
+          "w": "açılır.",
+          "s": 994,
+          "e": 1546
+        },
+        {
+          "w": "Çiçekler,",
+          "s": 2761,
+          "e": 3444
+        },
+        {
+          "w": "yapraklar,",
+          "s": 3502,
+          "e": 4330
+        },
+        {
+          "w": "yumuşak",
+          "s": 4433,
+          "e": 4956
+        },
+        {
+          "w": "toprak…",
+          "s": 4970,
+          "e": 5464
+        },
+        {
+          "w": "Çocuk",
+          "s": 6700,
+          "e": 7034
+        },
+        {
+          "w": "derin",
+          "s": 7049,
+          "e": 7397
+        },
+        {
+          "w": "bir",
+          "s": 7398,
+          "e": 7557
+        },
+        {
+          "w": "nefes",
+          "s": 7558,
+          "e": 7979
+        },
+        {
+          "w": "alır.",
+          "s": 7979,
+          "e": 8327
+        },
+        {
+          "w": "Öğretmen",
+          "s": 9534,
+          "e": 10144
+        },
+        {
+          "w": "der:",
+          "s": 10145,
+          "e": 10450
+        },
+        {
+          "w": "\"Bugün",
+          "s": 10668,
+          "e": 11089
+        },
+        {
+          "w": "duyularımızla",
+          "s": 11090,
+          "e": 11874
+        },
+        {
+          "w": "gezeceğiz.\"",
+          "s": 11875,
+          "e": 12645
+        },
+        {
+          "w": "Keşif",
+          "s": 13895,
+          "e": 14287
+        },
+        {
+          "w": "başlar.",
+          "s": 14287,
+          "e": 14882
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p02.mp3",
+      "durationMs": 12513,
+      "matchRatio": 1.0,
+      "text": "Ayakkabılar bağlanır. Şapka güneşten korur. Hazırlık, keşfi güvenli kılar. Çocuk elini öğretmenin eline verir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ayakkabılar",
+          "s": 108,
+          "e": 921
+        },
+        {
+          "w": "bağlanır.",
+          "s": 922,
+          "e": 1561
+        },
+        {
+          "w": "Şapka",
+          "s": 2790,
+          "e": 3240
+        },
+        {
+          "w": "güneşten",
+          "s": 3255,
+          "e": 3909
+        },
+        {
+          "w": "korur.",
+          "s": 3909,
+          "e": 4345
+        },
+        {
+          "w": "Hazırlık,",
+          "s": 5566,
+          "e": 6176
+        },
+        {
+          "w": "keşfi",
+          "s": 6308,
+          "e": 6729
+        },
+        {
+          "w": "güvenli",
+          "s": 6729,
+          "e": 7208
+        },
+        {
+          "w": "kılar.",
+          "s": 7223,
+          "e": 7644
+        },
+        {
+          "w": "Çocuk",
+          "s": 8880,
+          "e": 9228
+        },
+        {
+          "w": "elini",
+          "s": 9229,
+          "e": 9621
+        },
+        {
+          "w": "öğretmenin",
+          "s": 9622,
+          "e": 10377
+        },
+        {
+          "w": "eline",
+          "s": 10392,
+          "e": 10784
+        },
+        {
+          "w": "verir.",
+          "s": 10784,
+          "e": 11234
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p03.mp3",
+      "durationMs": 13923,
+      "matchRatio": 1.0,
+      "text": "Önce gözler. Çocuk mavi bir kelebek görür. Kelebek çiçekten çiçeğe uçar. Bakmak ile görmek farklıdır: dikkatle bakınca ayrıntı büyür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Önce",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "gözler.",
+          "s": 529,
+          "e": 1197
+        },
+        {
+          "w": "Çocuk",
+          "s": 2441,
+          "e": 2789
+        },
+        {
+          "w": "mavi",
+          "s": 2790,
+          "e": 3196
+        },
+        {
+          "w": "bir",
+          "s": 3197,
+          "e": 3327
+        },
+        {
+          "w": "kelebek",
+          "s": 3343,
+          "e": 3822
+        },
+        {
+          "w": "görür.",
+          "s": 3822,
+          "e": 4243
+        },
+        {
+          "w": "Kelebek",
+          "s": 5421,
+          "e": 5886
+        },
+        {
+          "w": "çiçekten",
+          "s": 5901,
+          "e": 6540
+        },
+        {
+          "w": "çiçeğe",
+          "s": 6540,
+          "e": 6932
+        },
+        {
+          "w": "uçar.",
+          "s": 6962,
+          "e": 7412
+        },
+        {
+          "w": "Bakmak",
+          "s": 8648,
+          "e": 9098
+        },
+        {
+          "w": "ile",
+          "s": 9113,
+          "e": 9316
+        },
+        {
+          "w": "görmek",
+          "s": 9316,
+          "e": 9737
+        },
+        {
+          "w": "farklıdır:",
+          "s": 9738,
+          "e": 10435
+        },
+        {
+          "w": "dikkatle",
+          "s": 10683,
+          "e": 11278
+        },
+        {
+          "w": "bakınca",
+          "s": 11279,
+          "e": 11758
+        },
+        {
+          "w": "ayrıntı",
+          "s": 11758,
+          "e": 12295
+        },
+        {
+          "w": "büyür.",
+          "s": 12296,
+          "e": 12644
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p04.mp3",
+      "durationMs": 11389,
+      "matchRatio": 1.0,
+      "text": "Kırmızı bir gelincik sallanır. Çocuk rengi adlandırır. \"Kırmızı,\" der. Adlandırmak, bilmektir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kırmızı",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "bir",
+          "s": 631,
+          "e": 790
+        },
+        {
+          "w": "gelincik",
+          "s": 791,
+          "e": 1314
+        },
+        {
+          "w": "sallanır.",
+          "s": 1314,
+          "e": 2011
+        },
+        {
+          "w": "Çocuk",
+          "s": 3226,
+          "e": 3574
+        },
+        {
+          "w": "rengi",
+          "s": 3590,
+          "e": 4011
+        },
+        {
+          "w": "adlandırır.",
+          "s": 4011,
+          "e": 4868
+        },
+        {
+          "w": "\"Kırmızı,\"",
+          "s": 6061,
+          "e": 6715
+        },
+        {
+          "w": "der.",
+          "s": 6831,
+          "e": 7267
+        },
+        {
+          "w": "Adlandırmak,",
+          "s": 8444,
+          "e": 9316
+        },
+        {
+          "w": "bilmektir.",
+          "s": 9389,
+          "e": 10173
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p05.mp3",
+      "durationMs": 9613,
+      "matchRatio": 1.0,
+      "text": "Sarı bir papatya açmıştır. Arı çiçeğe konar. Çocuk uzaktan bakar; arıyı korkutmaz.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sarı",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "bir",
+          "s": 442,
+          "e": 616
+        },
+        {
+          "w": "papatya",
+          "s": 631,
+          "e": 1154
+        },
+        {
+          "w": "açmıştır.",
+          "s": 1154,
+          "e": 1938
+        },
+        {
+          "w": "Arı",
+          "s": 3154,
+          "e": 3415
+        },
+        {
+          "w": "çiçeğe",
+          "s": 3415,
+          "e": 3836
+        },
+        {
+          "w": "konar.",
+          "s": 3866,
+          "e": 4345
+        },
+        {
+          "w": "Çocuk",
+          "s": 5595,
+          "e": 5900
+        },
+        {
+          "w": "uzaktan",
+          "s": 5915,
+          "e": 6510
+        },
+        {
+          "w": "bakar;",
+          "s": 6511,
+          "e": 6990
+        },
+        {
+          "w": "arıyı",
+          "s": 7209,
+          "e": 7543
+        },
+        {
+          "w": "korkutmaz.",
+          "s": 7543,
+          "e": 8371
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p06.mp3",
+      "durationMs": 14733,
+      "matchRatio": 1.0,
+      "text": "Sonra kulaklar. Rüzgâr yaprakları hışırdatır. Uzakta bir kuş öter. Çocuk gözlerini yumup dinler. Sesler bahçeyi anlatır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sonra",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "kulaklar.",
+          "s": 602,
+          "e": 1314
+        },
+        {
+          "w": "Rüzgâr",
+          "s": 2572,
+          "e": 3124
+        },
+        {
+          "w": "yaprakları",
+          "s": 3125,
+          "e": 3851
+        },
+        {
+          "w": "hışırdatır.",
+          "s": 3851,
+          "e": 4679
+        },
+        {
+          "w": "Uzakta",
+          "s": 5843,
+          "e": 6366
+        },
+        {
+          "w": "bir",
+          "s": 6366,
+          "e": 6554
+        },
+        {
+          "w": "kuş",
+          "s": 6569,
+          "e": 6859
+        },
+        {
+          "w": "öter.",
+          "s": 6875,
+          "e": 7281
+        },
+        {
+          "w": "Çocuk",
+          "s": 8488,
+          "e": 8822
+        },
+        {
+          "w": "gözlerini",
+          "s": 8837,
+          "e": 9476
+        },
+        {
+          "w": "yumup",
+          "s": 9476,
+          "e": 9810
+        },
+        {
+          "w": "dinler.",
+          "s": 9840,
+          "e": 10406
+        },
+        {
+          "w": "Sesler",
+          "s": 11642,
+          "e": 12252
+        },
+        {
+          "w": "bahçeyi",
+          "s": 12252,
+          "e": 12804
+        },
+        {
+          "w": "anlatır.",
+          "s": 12805,
+          "e": 13459
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p07.mp3",
+      "durationMs": 10658,
+      "matchRatio": 1.0,
+      "text": "Kuş yeniden öter: cik cik. Çocuk ritmi tekrarlar, fısıltıyla. Taklit etmek, dinlemenin oyunudur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kuş",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "yeniden",
+          "s": 413,
+          "e": 892
+        },
+        {
+          "w": "öter:",
+          "s": 907,
+          "e": 1386
+        },
+        {
+          "w": "cik",
+          "s": 1547,
+          "e": 1866
+        },
+        {
+          "w": "cik.",
+          "s": 1895,
+          "e": 2243
+        },
+        {
+          "w": "Çocuk",
+          "s": 3575,
+          "e": 3923
+        },
+        {
+          "w": "ritmi",
+          "s": 3938,
+          "e": 4301
+        },
+        {
+          "w": "tekrarlar,",
+          "s": 4302,
+          "e": 5072
+        },
+        {
+          "w": "fısıltıyla.",
+          "s": 5145,
+          "e": 5915
+        },
+        {
+          "w": "Taklit",
+          "s": 7136,
+          "e": 7557
+        },
+        {
+          "w": "etmek,",
+          "s": 7558,
+          "e": 7979
+        },
+        {
+          "w": "dinlemenin",
+          "s": 8110,
+          "e": 8778
+        },
+        {
+          "w": "oyunudur.",
+          "s": 8808,
+          "e": 9389
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p08.mp3",
+      "durationMs": 11624,
+      "matchRatio": 1.0,
+      "text": "Burnu çalışır. Gülün kokusu tatlıdır. Toprağın kokusu yumuşaktır. Koklamak, hatırlamaya yardım eder.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Burnu",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "çalışır.",
+          "s": 486,
+          "e": 1081
+        },
+        {
+          "w": "Gülün",
+          "s": 2296,
+          "e": 2673
+        },
+        {
+          "w": "kokusu",
+          "s": 2688,
+          "e": 3153
+        },
+        {
+          "w": "tatlıdır.",
+          "s": 3154,
+          "e": 3866
+        },
+        {
+          "w": "Toprağın",
+          "s": 5029,
+          "e": 5595
+        },
+        {
+          "w": "kokusu",
+          "s": 5595,
+          "e": 6132
+        },
+        {
+          "w": "yumuşaktır.",
+          "s": 6133,
+          "e": 6961
+        },
+        {
+          "w": "Koklamak,",
+          "s": 8154,
+          "e": 8749
+        },
+        {
+          "w": "hatırlamaya",
+          "s": 8851,
+          "e": 9563
+        },
+        {
+          "w": "yardım",
+          "s": 9563,
+          "e": 9999
+        },
+        {
+          "w": "eder.",
+          "s": 10000,
+          "e": 10392
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p09.mp3",
+      "durationMs": 10423,
+      "matchRatio": 1.0,
+      "text": "Nane yaprağını ezer gibi koklar; ferah bir koku yükselir. \"Ferah,\" der çocuk. Yeni bir kelime doğar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Nane",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "yaprağını",
+          "s": 544,
+          "e": 1110
+        },
+        {
+          "w": "ezer",
+          "s": 1111,
+          "e": 1517
+        },
+        {
+          "w": "gibi",
+          "s": 1518,
+          "e": 1750
+        },
+        {
+          "w": "koklar;",
+          "s": 1750,
+          "e": 2273
+        },
+        {
+          "w": "ferah",
+          "s": 2462,
+          "e": 2898
+        },
+        {
+          "w": "bir",
+          "s": 2898,
+          "e": 3043
+        },
+        {
+          "w": "koku",
+          "s": 3044,
+          "e": 3334
+        },
+        {
+          "w": "yükselir.",
+          "s": 3334,
+          "e": 3959
+        },
+        {
+          "w": "\"Ferah,\"",
+          "s": 5159,
+          "e": 5682
+        },
+        {
+          "w": "der",
+          "s": 5741,
+          "e": 6118
+        },
+        {
+          "w": "çocuk.",
+          "s": 6133,
+          "e": 6554
+        },
+        {
+          "w": "Yeni",
+          "s": 7805,
+          "e": 8095
+        },
+        {
+          "w": "bir",
+          "s": 8095,
+          "e": 8254
+        },
+        {
+          "w": "kelime",
+          "s": 8255,
+          "e": 8705
+        },
+        {
+          "w": "doğar.",
+          "s": 8706,
+          "e": 9156
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p10.mp3",
+      "durationMs": 12434,
+      "matchRatio": 1.0,
+      "text": "Eller toprağa dokunur: serin ve ufalanır. Yaprak pürüzsüzdür. Kabuk biraz pütürlüdür. Dokunmak, bilgi verir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "toprağa",
+          "s": 558,
+          "e": 1008
+        },
+        {
+          "w": "dokunur:",
+          "s": 1067,
+          "e": 1604
+        },
+        {
+          "w": "serin",
+          "s": 1794,
+          "e": 2259
+        },
+        {
+          "w": "ve",
+          "s": 2259,
+          "e": 2418
+        },
+        {
+          "w": "ufalanır.",
+          "s": 2433,
+          "e": 3087
+        },
+        {
+          "w": "Yaprak",
+          "s": 4287,
+          "e": 4810
+        },
+        {
+          "w": "pürüzsüzdür.",
+          "s": 4825,
+          "e": 5697
+        },
+        {
+          "w": "Kabuk",
+          "s": 6860,
+          "e": 7223
+        },
+        {
+          "w": "biraz",
+          "s": 7238,
+          "e": 7688
+        },
+        {
+          "w": "pütürlüdür.",
+          "s": 7688,
+          "e": 8400
+        },
+        {
+          "w": "Dokunmak,",
+          "s": 9549,
+          "e": 10203
+        },
+        {
+          "w": "bilgi",
+          "s": 10319,
+          "e": 10769
+        },
+        {
+          "w": "verir.",
+          "s": 10770,
+          "e": 11206
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p11.mp3",
+      "durationMs": 10815,
+      "matchRatio": 1.0,
+      "text": "Düz bir taş ile pütürlü bir kabuğu karşılaştırır. İkisi de doğadandır ama his farklıdır. Fark, öğrenmedir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Düz",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "bir",
+          "s": 442,
+          "e": 630
+        },
+        {
+          "w": "taş",
+          "s": 645,
+          "e": 979
+        },
+        {
+          "w": "ile",
+          "s": 980,
+          "e": 1198
+        },
+        {
+          "w": "pütürlü",
+          "s": 1227,
+          "e": 1663
+        },
+        {
+          "w": "bir",
+          "s": 1663,
+          "e": 1779
+        },
+        {
+          "w": "kabuğu",
+          "s": 1779,
+          "e": 2127
+        },
+        {
+          "w": "karşılaştırır.",
+          "s": 2128,
+          "e": 3174
+        },
+        {
+          "w": "İkisi",
+          "s": 4375,
+          "e": 4781
+        },
+        {
+          "w": "de",
+          "s": 4781,
+          "e": 4940
+        },
+        {
+          "w": "doğadandır",
+          "s": 4941,
+          "e": 5682
+        },
+        {
+          "w": "ama",
+          "s": 5755,
+          "e": 6002
+        },
+        {
+          "w": "his",
+          "s": 6002,
+          "e": 6263
+        },
+        {
+          "w": "farklıdır.",
+          "s": 6264,
+          "e": 6976
+        },
+        {
+          "w": "Fark,",
+          "s": 8212,
+          "e": 8633
+        },
+        {
+          "w": "öğrenmedir.",
+          "s": 8793,
+          "e": 9621
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p12.mp3",
+      "durationMs": 10762,
+      "matchRatio": 1.0,
+      "text": "Dikenli bir gövdeye dokunmaz. Öğretmen uyarır: \"Bazı bitkiler batabilir.\" Güvenlik, keşfin parçasıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dikenli",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "bir",
+          "s": 602,
+          "e": 732
+        },
+        {
+          "w": "gövdeye",
+          "s": 733,
+          "e": 1241
+        },
+        {
+          "w": "dokunmaz.",
+          "s": 1241,
+          "e": 2025
+        },
+        {
+          "w": "Öğretmen",
+          "s": 3226,
+          "e": 3807
+        },
+        {
+          "w": "uyarır:",
+          "s": 3808,
+          "e": 4287
+        },
+        {
+          "w": "\"Bazı",
+          "s": 4563,
+          "e": 5086
+        },
+        {
+          "w": "bitkiler",
+          "s": 5087,
+          "e": 5639
+        },
+        {
+          "w": "batabilir.\"",
+          "s": 5639,
+          "e": 6322
+        },
+        {
+          "w": "Güvenlik,",
+          "s": 7485,
+          "e": 8095
+        },
+        {
+          "w": "keşfin",
+          "s": 8226,
+          "e": 8720
+        },
+        {
+          "w": "parçasıdır.",
+          "s": 8720,
+          "e": 9577
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p13.mp3",
+      "durationMs": 11860,
+      "matchRatio": 1.0,
+      "text": "Eller yıkanır. Toprak gider, temizlik gelir. Sonra tatma zamanı yaklaşır. Hijyen, tadın kapısıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "yıkanır.",
+          "s": 587,
+          "e": 1139
+        },
+        {
+          "w": "Toprak",
+          "s": 2354,
+          "e": 2804
+        },
+        {
+          "w": "gider,",
+          "s": 2805,
+          "e": 3313
+        },
+        {
+          "w": "temizlik",
+          "s": 3372,
+          "e": 3953
+        },
+        {
+          "w": "gelir.",
+          "s": 3968,
+          "e": 4418
+        },
+        {
+          "w": "Sonra",
+          "s": 5595,
+          "e": 6031
+        },
+        {
+          "w": "tatma",
+          "s": 6031,
+          "e": 6452
+        },
+        {
+          "w": "zamanı",
+          "s": 6453,
+          "e": 6932
+        },
+        {
+          "w": "yaklaşır.",
+          "s": 6933,
+          "e": 7616
+        },
+        {
+          "w": "Hijyen,",
+          "s": 8837,
+          "e": 9418
+        },
+        {
+          "w": "tadın",
+          "s": 9476,
+          "e": 9853
+        },
+        {
+          "w": "kapısıdır.",
+          "s": 9869,
+          "e": 10624
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p14.mp3",
+      "durationMs": 11285,
+      "matchRatio": 1.0,
+      "text": "Öğretmen küçük bir elma dilimi uzatır. Çocuk tadına bakar: tatlı ve sulu. Tatmak için önce eller yıkanmıştır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 747
+        },
+        {
+          "w": "küçük",
+          "s": 762,
+          "e": 1139
+        },
+        {
+          "w": "bir",
+          "s": 1140,
+          "e": 1299
+        },
+        {
+          "w": "elma",
+          "s": 1300,
+          "e": 1605
+        },
+        {
+          "w": "dilimi",
+          "s": 1605,
+          "e": 1982
+        },
+        {
+          "w": "uzatır.",
+          "s": 1983,
+          "e": 2593
+        },
+        {
+          "w": "Çocuk",
+          "s": 3808,
+          "e": 4156
+        },
+        {
+          "w": "tadına",
+          "s": 4171,
+          "e": 4563
+        },
+        {
+          "w": "bakar:",
+          "s": 4563,
+          "e": 5057
+        },
+        {
+          "w": "tatlı",
+          "s": 5305,
+          "e": 5770
+        },
+        {
+          "w": "ve",
+          "s": 5770,
+          "e": 5944
+        },
+        {
+          "w": "sulu.",
+          "s": 5944,
+          "e": 6336
+        },
+        {
+          "w": "Tatmak",
+          "s": 7485,
+          "e": 7921
+        },
+        {
+          "w": "için",
+          "s": 7936,
+          "e": 8284
+        },
+        {
+          "w": "önce",
+          "s": 8299,
+          "e": 8662
+        },
+        {
+          "w": "eller",
+          "s": 8662,
+          "e": 9141
+        },
+        {
+          "w": "yıkanmıştır.",
+          "s": 9142,
+          "e": 10028
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p15.mp3",
+      "durationMs": 12225,
+      "matchRatio": 1.0,
+      "text": "Bir havuç çubuğu da vardır. Çıtır ses duyulur. Tat ve ses birlikte gelir. Beş duyu bazen aynı anda çalışır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bir",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "havuç",
+          "s": 384,
+          "e": 776
+        },
+        {
+          "w": "çubuğu",
+          "s": 834,
+          "e": 1197
+        },
+        {
+          "w": "da",
+          "s": 1198,
+          "e": 1357
+        },
+        {
+          "w": "vardır.",
+          "s": 1358,
+          "e": 1939
+        },
+        {
+          "w": "Çıtır",
+          "s": 3095,
+          "e": 3487
+        },
+        {
+          "w": "ses",
+          "s": 3488,
+          "e": 3822
+        },
+        {
+          "w": "duyulur.",
+          "s": 3822,
+          "e": 4359
+        },
+        {
+          "w": "Tat",
+          "s": 5552,
+          "e": 5813
+        },
+        {
+          "w": "ve",
+          "s": 5857,
+          "e": 6060
+        },
+        {
+          "w": "ses",
+          "s": 6061,
+          "e": 6409
+        },
+        {
+          "w": "birlikte",
+          "s": 6409,
+          "e": 6917
+        },
+        {
+          "w": "gelir.",
+          "s": 6918,
+          "e": 7354
+        },
+        {
+          "w": "Beş",
+          "s": 8561,
+          "e": 8880
+        },
+        {
+          "w": "duyu",
+          "s": 8880,
+          "e": 9170
+        },
+        {
+          "w": "bazen",
+          "s": 9171,
+          "e": 9708
+        },
+        {
+          "w": "aynı",
+          "s": 9723,
+          "e": 10071
+        },
+        {
+          "w": "anda",
+          "s": 10072,
+          "e": 10377
+        },
+        {
+          "w": "çalışır.",
+          "s": 10377,
+          "e": 10987
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p16.mp3",
+      "durationMs": 14341,
+      "matchRatio": 1.0,
+      "text": "Öğretmen sorar: \"Hangisiyle görürüz?\" Çocuk gözlerini gösterir. \"Hangisiyle duyarız?\" Kulaklarını. Bilgi, bedende yaşar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "sorar:",
+          "s": 704,
+          "e": 1198
+        },
+        {
+          "w": "\"Hangisiyle",
+          "s": 1474,
+          "e": 2157
+        },
+        {
+          "w": "görürüz?\"",
+          "s": 2157,
+          "e": 2767
+        },
+        {
+          "w": "Çocuk",
+          "s": 3982,
+          "e": 4330
+        },
+        {
+          "w": "gözlerini",
+          "s": 4345,
+          "e": 4955
+        },
+        {
+          "w": "gösterir.",
+          "s": 4956,
+          "e": 5653
+        },
+        {
+          "w": "\"Hangisiyle",
+          "s": 6845,
+          "e": 7586
+        },
+        {
+          "w": "duyarız?\"",
+          "s": 7587,
+          "e": 8197
+        },
+        {
+          "w": "Kulaklarını.",
+          "s": 9418,
+          "e": 10188
+        },
+        {
+          "w": "Bilgi,",
+          "s": 11380,
+          "e": 11859
+        },
+        {
+          "w": "bedende",
+          "s": 11933,
+          "e": 12514
+        },
+        {
+          "w": "yaşar.",
+          "s": 12514,
+          "e": 13008
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p17.mp3",
+      "durationMs": 12356,
+      "matchRatio": 1.0,
+      "text": "Kelebek yeniden geçer. Çocuk: \"Gördüm,\" der. Sonra rüzgârı duyar, gülü koklar. Aynı bahçe, beş kapı.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kelebek",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "yeniden",
+          "s": 645,
+          "e": 1168
+        },
+        {
+          "w": "geçer.",
+          "s": 1183,
+          "e": 1691
+        },
+        {
+          "w": "Çocuk:",
+          "s": 2921,
+          "e": 3371
+        },
+        {
+          "w": "\"Gördüm,\"",
+          "s": 3590,
+          "e": 4244
+        },
+        {
+          "w": "der.",
+          "s": 4316,
+          "e": 4752
+        },
+        {
+          "w": "Sonra",
+          "s": 5886,
+          "e": 6322
+        },
+        {
+          "w": "rüzgârı",
+          "s": 6322,
+          "e": 6816
+        },
+        {
+          "w": "duyar,",
+          "s": 6816,
+          "e": 7281
+        },
+        {
+          "w": "gülü",
+          "s": 7369,
+          "e": 7674
+        },
+        {
+          "w": "koklar.",
+          "s": 7674,
+          "e": 8211
+        },
+        {
+          "w": "Aynı",
+          "s": 9476,
+          "e": 9810
+        },
+        {
+          "w": "bahçe,",
+          "s": 9811,
+          "e": 10348
+        },
+        {
+          "w": "beş",
+          "s": 10392,
+          "e": 10740
+        },
+        {
+          "w": "kapı.",
+          "s": 10741,
+          "e": 11104
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p18.mp3",
+      "durationMs": 9900,
+      "matchRatio": 1.0,
+      "text": "Musluktan su içerler. Serin su boğazı rahatlatır. Su da bir tattır; sade ve temiz.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Musluktan",
+          "s": 108,
+          "e": 791
+        },
+        {
+          "w": "su",
+          "s": 791,
+          "e": 979
+        },
+        {
+          "w": "içerler.",
+          "s": 980,
+          "e": 1663
+        },
+        {
+          "w": "Serin",
+          "s": 2906,
+          "e": 3356
+        },
+        {
+          "w": "su",
+          "s": 3357,
+          "e": 3575
+        },
+        {
+          "w": "boğazı",
+          "s": 3575,
+          "e": 4069
+        },
+        {
+          "w": "rahatlatır.",
+          "s": 4069,
+          "e": 4897
+        },
+        {
+          "w": "Su",
+          "s": 6104,
+          "e": 6278
+        },
+        {
+          "w": "da",
+          "s": 6293,
+          "e": 6467
+        },
+        {
+          "w": "bir",
+          "s": 6468,
+          "e": 6656
+        },
+        {
+          "w": "tattır;",
+          "s": 6671,
+          "e": 7266
+        },
+        {
+          "w": "sade",
+          "s": 7470,
+          "e": 8007
+        },
+        {
+          "w": "ve",
+          "s": 8008,
+          "e": 8153
+        },
+        {
+          "w": "temiz.",
+          "s": 8154,
+          "e": 8691
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p19.mp3",
+      "durationMs": 11964,
+      "matchRatio": 1.0,
+      "text": "Deftere beş küçük çizim yapılır: göz, kulak, burun, el, ağız. Çizmek, hatırlamaktır. Sözler yumuşak tutulur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Deftere",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "beş",
+          "s": 616,
+          "e": 892
+        },
+        {
+          "w": "küçük",
+          "s": 893,
+          "e": 1212
+        },
+        {
+          "w": "çizim",
+          "s": 1241,
+          "e": 1575
+        },
+        {
+          "w": "yapılır:",
+          "s": 1576,
+          "e": 2099
+        },
+        {
+          "w": "göz,",
+          "s": 2331,
+          "e": 2810
+        },
+        {
+          "w": "kulak,",
+          "s": 2913,
+          "e": 3247
+        },
+        {
+          "w": "burun,",
+          "s": 3378,
+          "e": 3872
+        },
+        {
+          "w": "el,",
+          "s": 4076,
+          "e": 4410
+        },
+        {
+          "w": "ağız.",
+          "s": 4526,
+          "e": 5020
+        },
+        {
+          "w": "Çizmek,",
+          "s": 6264,
+          "e": 6801
+        },
+        {
+          "w": "hatırlamaktır.",
+          "s": 6889,
+          "e": 7877
+        },
+        {
+          "w": "Sözler",
+          "s": 9069,
+          "e": 9694
+        },
+        {
+          "w": "yumuşak",
+          "s": 9694,
+          "e": 10188
+        },
+        {
+          "w": "tutulur.",
+          "s": 10203,
+          "e": 10726
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p20.mp3",
+      "durationMs": 12460,
+      "matchRatio": 1.0,
+      "text": "Çocuk arkadaşlarına anlatır: \"Kelebek gördüm, kuş duydum, gül kokladım.\" Kelimeler keşfi taşır. Beden sakinleşir, kalp açılır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çocuk",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "arkadaşlarına",
+          "s": 427,
+          "e": 1342
+        },
+        {
+          "w": "anlatır:",
+          "s": 1343,
+          "e": 1909
+        },
+        {
+          "w": "\"Kelebek",
+          "s": 2113,
+          "e": 2592
+        },
+        {
+          "w": "gördüm,",
+          "s": 2593,
+          "e": 3087
+        },
+        {
+          "w": "kuş",
+          "s": 3262,
+          "e": 3538
+        },
+        {
+          "w": "duydum,",
+          "s": 3552,
+          "e": 4002
+        },
+        {
+          "w": "gül",
+          "s": 4163,
+          "e": 4410
+        },
+        {
+          "w": "kokladım.\"",
+          "s": 4410,
+          "e": 4976
+        },
+        {
+          "w": "Kelimeler",
+          "s": 6264,
+          "e": 6903
+        },
+        {
+          "w": "keşfi",
+          "s": 6904,
+          "e": 7310
+        },
+        {
+          "w": "taşır.",
+          "s": 7311,
+          "e": 7790
+        },
+        {
+          "w": "Beden",
+          "s": 8997,
+          "e": 9418
+        },
+        {
+          "w": "sakinleşir,",
+          "s": 9418,
+          "e": 10231
+        },
+        {
+          "w": "kalp",
+          "s": 10363,
+          "e": 10711
+        },
+        {
+          "w": "açılır.",
+          "s": 10726,
+          "e": 11220
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p21.mp3",
+      "durationMs": 9064,
+      "matchRatio": 1.0,
+      "text": "Bahçe aletleri toplanır. Kürekler yerine konur. Düzen, yarını kolaylaştırır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bahçe",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "aletleri",
+          "s": 558,
+          "e": 1212
+        },
+        {
+          "w": "toplanır.",
+          "s": 1212,
+          "e": 1880
+        },
+        {
+          "w": "Kürekler",
+          "s": 3095,
+          "e": 3749
+        },
+        {
+          "w": "yerine",
+          "s": 3750,
+          "e": 4127
+        },
+        {
+          "w": "konur.",
+          "s": 4142,
+          "e": 4578
+        },
+        {
+          "w": "Düzen,",
+          "s": 5784,
+          "e": 6292
+        },
+        {
+          "w": "yarını",
+          "s": 6366,
+          "e": 6729
+        },
+        {
+          "w": "kolaylaştırır.",
+          "s": 6729,
+          "e": 7804
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p22.mp3",
+      "durationMs": 10240,
+      "matchRatio": 1.0,
+      "text": "Sınıfa dönüşte ayakkabılar silinir. Toprak içeride dolaşmasın. Özen, eve ve okula saygıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sınıfa",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "dönüşte",
+          "s": 587,
+          "e": 1139
+        },
+        {
+          "w": "ayakkabılar",
+          "s": 1140,
+          "e": 1968
+        },
+        {
+          "w": "silinir.",
+          "s": 1968,
+          "e": 2549
+        },
+        {
+          "w": "Toprak",
+          "s": 3764,
+          "e": 4214
+        },
+        {
+          "w": "içeride",
+          "s": 4229,
+          "e": 4723
+        },
+        {
+          "w": "dolaşmasın.",
+          "s": 4723,
+          "e": 5551
+        },
+        {
+          "w": "Özen,",
+          "s": 6758,
+          "e": 7237
+        },
+        {
+          "w": "eve",
+          "s": 7354,
+          "e": 7659
+        },
+        {
+          "w": "ve",
+          "s": 7659,
+          "e": 7833
+        },
+        {
+          "w": "okula",
+          "s": 7863,
+          "e": 8269
+        },
+        {
+          "w": "saygıdır.",
+          "s": 8270,
+          "e": 8982
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p23.mp3",
+      "durationMs": 8882,
+      "matchRatio": 1.0,
+      "text": "Panoya \"Beş Duyu\" başlığı asılır. Çocuk kendi çizimini bulur. Gurur yumuşak olur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Panoya",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "\"Beş",
+          "s": 529,
+          "e": 834
+        },
+        {
+          "w": "Duyu\"",
+          "s": 834,
+          "e": 1081
+        },
+        {
+          "w": "başlığı",
+          "s": 1081,
+          "e": 1575
+        },
+        {
+          "w": "asılır.",
+          "s": 1576,
+          "e": 2142
+        },
+        {
+          "w": "Çocuk",
+          "s": 3357,
+          "e": 3734
+        },
+        {
+          "w": "kendi",
+          "s": 3735,
+          "e": 4141
+        },
+        {
+          "w": "çizimini",
+          "s": 4142,
+          "e": 4694
+        },
+        {
+          "w": "bulur.",
+          "s": 4694,
+          "e": 5115
+        },
+        {
+          "w": "Gurur",
+          "s": 6322,
+          "e": 6714
+        },
+        {
+          "w": "yumuşak",
+          "s": 6715,
+          "e": 7223
+        },
+        {
+          "w": "olur.",
+          "s": 7238,
+          "e": 7615
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p24.mp3",
+      "durationMs": 9900,
+      "matchRatio": 1.0,
+      "text": "Eve gidince çocuk anneye anlatır. Anne dinler, sorular sorar. Keşif, sohbette büyür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eve",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "gidince",
+          "s": 384,
+          "e": 936
+        },
+        {
+          "w": "çocuk",
+          "s": 936,
+          "e": 1299
+        },
+        {
+          "w": "anneye",
+          "s": 1314,
+          "e": 1779
+        },
+        {
+          "w": "anlatır.",
+          "s": 1779,
+          "e": 2433
+        },
+        {
+          "w": "Anne",
+          "s": 3691,
+          "e": 4025
+        },
+        {
+          "w": "dinler,",
+          "s": 4026,
+          "e": 4592
+        },
+        {
+          "w": "sorular",
+          "s": 4680,
+          "e": 5275
+        },
+        {
+          "w": "sorar.",
+          "s": 5276,
+          "e": 5799
+        },
+        {
+          "w": "Keşif,",
+          "s": 7049,
+          "e": 7543
+        },
+        {
+          "w": "sohbette",
+          "s": 7601,
+          "e": 8298
+        },
+        {
+          "w": "büyür.",
+          "s": 8299,
+          "e": 8676
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p25.mp3",
+      "durationMs": 10162,
+      "matchRatio": 1.0,
+      "text": "Pencereden yağmur kokusu gelir. Çocuk: \"Burnum çalışıyor,\" der. Duyular her yerde açıktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pencereden",
+          "s": 108,
+          "e": 863
+        },
+        {
+          "w": "yağmur",
+          "s": 863,
+          "e": 1299
+        },
+        {
+          "w": "kokusu",
+          "s": 1314,
+          "e": 1764
+        },
+        {
+          "w": "gelir.",
+          "s": 1765,
+          "e": 2201
+        },
+        {
+          "w": "Çocuk:",
+          "s": 3415,
+          "e": 3836
+        },
+        {
+          "w": "\"Burnum",
+          "s": 4040,
+          "e": 4476
+        },
+        {
+          "w": "çalışıyor,\"",
+          "s": 4505,
+          "e": 5231
+        },
+        {
+          "w": "der.",
+          "s": 5377,
+          "e": 5827
+        },
+        {
+          "w": "Duyular",
+          "s": 6976,
+          "e": 7513
+        },
+        {
+          "w": "her",
+          "s": 7514,
+          "e": 7848
+        },
+        {
+          "w": "yerde",
+          "s": 7848,
+          "e": 8269
+        },
+        {
+          "w": "açıktır.",
+          "s": 8270,
+          "e": 8924
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p26.mp3",
+      "durationMs": 10867,
+      "matchRatio": 1.0,
+      "text": "Akşam kısa bir şarkı: \"Gözüm görür, kulağım duyar…\" Ritim, bilgiyi yapıştırır. İzin, dostluğu korur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Akşam",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "kısa",
+          "s": 573,
+          "e": 878
+        },
+        {
+          "w": "bir",
+          "s": 878,
+          "e": 1008
+        },
+        {
+          "w": "şarkı:",
+          "s": 1009,
+          "e": 1575
+        },
+        {
+          "w": "\"Gözüm",
+          "s": 1794,
+          "e": 2215
+        },
+        {
+          "w": "görür,",
+          "s": 2230,
+          "e": 2593
+        },
+        {
+          "w": "kulağım",
+          "s": 2724,
+          "e": 3189
+        },
+        {
+          "w": "duyar…\"",
+          "s": 3189,
+          "e": 3610
+        },
+        {
+          "w": "Ritim,",
+          "s": 4811,
+          "e": 5363
+        },
+        {
+          "w": "bilgiyi",
+          "s": 5465,
+          "e": 6060
+        },
+        {
+          "w": "yapıştırır.",
+          "s": 6061,
+          "e": 6787
+        },
+        {
+          "w": "İzin,",
+          "s": 7965,
+          "e": 8473
+        },
+        {
+          "w": "dostluğu",
+          "s": 8575,
+          "e": 9141
+        },
+        {
+          "w": "korur.",
+          "s": 9156,
+          "e": 9606
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p27.mp3",
+      "durationMs": 10971,
+      "matchRatio": 1.0,
+      "text": "Pijama giyilir. Çocuk yastığa dokunur: yumuşak. \"Dokunmak,\" diye fısıldar. Gün kapanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pijama",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "giyilir.",
+          "s": 587,
+          "e": 1153
+        },
+        {
+          "w": "Çocuk",
+          "s": 2325,
+          "e": 2659
+        },
+        {
+          "w": "yastığa",
+          "s": 2674,
+          "e": 3182
+        },
+        {
+          "w": "dokunur:",
+          "s": 3183,
+          "e": 3735
+        },
+        {
+          "w": "yumuşak.",
+          "s": 3953,
+          "e": 4519
+        },
+        {
+          "w": "\"Dokunmak,\"",
+          "s": 5784,
+          "e": 6452
+        },
+        {
+          "w": "diye",
+          "s": 6540,
+          "e": 6888
+        },
+        {
+          "w": "fısıldar.",
+          "s": 6889,
+          "e": 7572
+        },
+        {
+          "w": "Gün",
+          "s": 8779,
+          "e": 9040
+        },
+        {
+          "w": "kapanır.",
+          "s": 9055,
+          "e": 9694
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p28.mp3",
+      "durationMs": 9326,
+      "matchRatio": 1.0,
+      "text": "Gece lambası yanar. Çocuk beş duyuyu parmakla sayar. Saymak, sakinleştirir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gece",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "lambası",
+          "s": 471,
+          "e": 1096
+        },
+        {
+          "w": "yanar.",
+          "s": 1096,
+          "e": 1575
+        },
+        {
+          "w": "Çocuk",
+          "s": 2863,
+          "e": 3211
+        },
+        {
+          "w": "beş",
+          "s": 3226,
+          "e": 3545
+        },
+        {
+          "w": "duyuyu",
+          "s": 3546,
+          "e": 3923
+        },
+        {
+          "w": "parmakla",
+          "s": 3924,
+          "e": 4534
+        },
+        {
+          "w": "sayar.",
+          "s": 4534,
+          "e": 5013
+        },
+        {
+          "w": "Saymak,",
+          "s": 6279,
+          "e": 6889
+        },
+        {
+          "w": "sakinleştirir.",
+          "s": 6976,
+          "e": 8124
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p29.mp3",
+      "durationMs": 10553,
+      "matchRatio": 1.0,
+      "text": "Beş duyu birlikte çalışır. Görmek, işitmek, koklamak, dokunmak, tatmak… Dünya böyle zenginleşir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Beş",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "duyu",
+          "s": 398,
+          "e": 688
+        },
+        {
+          "w": "birlikte",
+          "s": 689,
+          "e": 1226
+        },
+        {
+          "w": "çalışır.",
+          "s": 1227,
+          "e": 1822
+        },
+        {
+          "w": "Görmek,",
+          "s": 3037,
+          "e": 3545
+        },
+        {
+          "w": "işitmek,",
+          "s": 3633,
+          "e": 4185
+        },
+        {
+          "w": "koklamak,",
+          "s": 4302,
+          "e": 4927
+        },
+        {
+          "w": "dokunmak,",
+          "s": 5014,
+          "e": 5639
+        },
+        {
+          "w": "tatmak…",
+          "s": 5741,
+          "e": 6235
+        },
+        {
+          "w": "Dünya",
+          "s": 7514,
+          "e": 7964
+        },
+        {
+          "w": "böyle",
+          "s": 7979,
+          "e": 8371
+        },
+        {
+          "w": "zenginleşir.",
+          "s": 8372,
+          "e": 9287
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_minikler_bes_duyum/tr/audio/p30.mp3",
+      "durationMs": 11259,
+      "matchRatio": 1.0,
+      "text": "Uykuya dalmadan önce teşekkür eder: bahçeye, kelebeğe, gülün kokusuna. Duyular bir ekiptir. İyi geceler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Uykuya",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "dalmadan",
+          "s": 558,
+          "e": 1168
+        },
+        {
+          "w": "önce",
+          "s": 1183,
+          "e": 1488
+        },
+        {
+          "w": "teşekkür",
+          "s": 1488,
+          "e": 2040
+        },
+        {
+          "w": "eder:",
+          "s": 2041,
+          "e": 2418
+        },
+        {
+          "w": "bahçeye,",
+          "s": 2680,
+          "e": 3377
+        },
+        {
+          "w": "kelebeğe,",
+          "s": 3494,
+          "e": 4060
+        },
+        {
+          "w": "gülün",
+          "s": 4163,
+          "e": 4511
+        },
+        {
+          "w": "kokusuna.",
+          "s": 4512,
+          "e": 5122
+        },
+        {
+          "w": "Duyular",
+          "s": 6453,
+          "e": 6961
+        },
+        {
+          "w": "bir",
+          "s": 6962,
+          "e": 7136
+        },
+        {
+          "w": "ekiptir.",
+          "s": 7136,
+          "e": 7761
+        },
+        {
+          "w": "İyi",
+          "s": 8953,
+          "e": 9287
+        },
+        {
+          "w": "geceler.",
+          "s": 9287,
+          "e": 9970
+        }
+      ]
+    }
+  ]
+}

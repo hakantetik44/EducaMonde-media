@@ -1,0 +1,2034 @@
+{
+  "bookId": "tr_minikler_paylasilan_sofra",
+  "language": "tr",
+  "title": "Paylaşılan Sofra",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p01.mp3",
+      "durationMs": 13714,
+      "matchRatio": 1.0,
+      "text": "Akşam sofrası kurulur. Tabaklar, kaşıklar, ekmek sepeti vardır. Çocuk peçetesini yerine koyar. Sofra, ailenin buluşma yeridir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Akşam",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "sofrası",
+          "s": 602,
+          "e": 1154
+        },
+        {
+          "w": "kurulur.",
+          "s": 1154,
+          "e": 1648
+        },
+        {
+          "w": "Tabaklar,",
+          "s": 2863,
+          "e": 3502
+        },
+        {
+          "w": "kaşıklar,",
+          "s": 3546,
+          "e": 4258
+        },
+        {
+          "w": "ekmek",
+          "s": 4375,
+          "e": 4781
+        },
+        {
+          "w": "sepeti",
+          "s": 4781,
+          "e": 5246
+        },
+        {
+          "w": "vardır.",
+          "s": 5247,
+          "e": 5799
+        },
+        {
+          "w": "Çocuk",
+          "s": 6976,
+          "e": 7310
+        },
+        {
+          "w": "peçetesini",
+          "s": 7311,
+          "e": 8037
+        },
+        {
+          "w": "yerine",
+          "s": 8037,
+          "e": 8400
+        },
+        {
+          "w": "koyar.",
+          "s": 8415,
+          "e": 8880
+        },
+        {
+          "w": "Sofra,",
+          "s": 10159,
+          "e": 10740
+        },
+        {
+          "w": "ailenin",
+          "s": 10828,
+          "e": 11423
+        },
+        {
+          "w": "buluşma",
+          "s": 11424,
+          "e": 11918
+        },
+        {
+          "w": "yeridir.",
+          "s": 11918,
+          "e": 12499
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p02.mp3",
+      "durationMs": 9744,
+      "matchRatio": 1.0,
+      "text": "Eller yıkanır, havlu asılır. Temizlik, sofranın kapısıdır. Bu an yumuşakça yer eder.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "yıkanır,",
+          "s": 573,
+          "e": 1067
+        },
+        {
+          "w": "havlu",
+          "s": 1285,
+          "e": 1677
+        },
+        {
+          "w": "asılır.",
+          "s": 1677,
+          "e": 2214
+        },
+        {
+          "w": "Temizlik,",
+          "s": 3430,
+          "e": 4055
+        },
+        {
+          "w": "sofranın",
+          "s": 4171,
+          "e": 4766
+        },
+        {
+          "w": "kapısıdır.",
+          "s": 4767,
+          "e": 5508
+        },
+        {
+          "w": "Bu",
+          "s": 6671,
+          "e": 6874
+        },
+        {
+          "w": "an",
+          "s": 6875,
+          "e": 7122
+        },
+        {
+          "w": "yumuşakça",
+          "s": 7122,
+          "e": 7819
+        },
+        {
+          "w": "yer",
+          "s": 7819,
+          "e": 8066
+        },
+        {
+          "w": "eder.",
+          "s": 8066,
+          "e": 8487
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p03.mp3",
+      "durationMs": 11050,
+      "matchRatio": 1.0,
+      "text": "Çocuk ekmek sepetini taşır. Anne çorba koyar. Baba su doldurur. Herkesin bir işi vardır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çocuk",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "ekmek",
+          "s": 442,
+          "e": 848
+        },
+        {
+          "w": "sepetini",
+          "s": 849,
+          "e": 1415
+        },
+        {
+          "w": "taşır.",
+          "s": 1416,
+          "e": 1895
+        },
+        {
+          "w": "Anne",
+          "s": 3095,
+          "e": 3458
+        },
+        {
+          "w": "çorba",
+          "s": 3459,
+          "e": 3909
+        },
+        {
+          "w": "koyar.",
+          "s": 3924,
+          "e": 4418
+        },
+        {
+          "w": "Baba",
+          "s": 5683,
+          "e": 6046
+        },
+        {
+          "w": "su",
+          "s": 6046,
+          "e": 6234
+        },
+        {
+          "w": "doldurur.",
+          "s": 6235,
+          "e": 6889
+        },
+        {
+          "w": "Herkesin",
+          "s": 8110,
+          "e": 8793
+        },
+        {
+          "w": "bir",
+          "s": 8793,
+          "e": 8981
+        },
+        {
+          "w": "işi",
+          "s": 8982,
+          "e": 9229
+        },
+        {
+          "w": "vardır.",
+          "s": 9229,
+          "e": 9839
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p04.mp3",
+      "durationMs": 8542,
+      "matchRatio": 1.0,
+      "text": "Sandalyeler çekilir. Herkes yerini bulur. Düzen, rahatlığı getirir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sandalyeler",
+          "s": 108,
+          "e": 1081
+        },
+        {
+          "w": "çekilir.",
+          "s": 1081,
+          "e": 1720
+        },
+        {
+          "w": "Herkes",
+          "s": 2936,
+          "e": 3546
+        },
+        {
+          "w": "yerini",
+          "s": 3546,
+          "e": 3938
+        },
+        {
+          "w": "bulur.",
+          "s": 3938,
+          "e": 4359
+        },
+        {
+          "w": "Düzen,",
+          "s": 5581,
+          "e": 6075
+        },
+        {
+          "w": "rahatlığı",
+          "s": 6133,
+          "e": 6743
+        },
+        {
+          "w": "getirir.",
+          "s": 6744,
+          "e": 7325
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p05.mp3",
+      "durationMs": 10162,
+      "matchRatio": 1.0,
+      "text": "Yemeğe başlamadan teşekkür edilir. Çocuk: \"Afiyet olsun,\" der. Sözler sofrayı yumuşatır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yemeğe",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "başlamadan",
+          "s": 500,
+          "e": 1284
+        },
+        {
+          "w": "teşekkür",
+          "s": 1285,
+          "e": 1866
+        },
+        {
+          "w": "edilir.",
+          "s": 1866,
+          "e": 2345
+        },
+        {
+          "w": "Çocuk:",
+          "s": 3546,
+          "e": 3967
+        },
+        {
+          "w": "\"Afiyet",
+          "s": 4229,
+          "e": 4694
+        },
+        {
+          "w": "olsun,\"",
+          "s": 4709,
+          "e": 5217
+        },
+        {
+          "w": "der.",
+          "s": 5348,
+          "e": 5769
+        },
+        {
+          "w": "Sözler",
+          "s": 6933,
+          "e": 7558
+        },
+        {
+          "w": "sofrayı",
+          "s": 7558,
+          "e": 8168
+        },
+        {
+          "w": "yumuşatır.",
+          "s": 8168,
+          "e": 8923
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p06.mp3",
+      "durationMs": 10736,
+      "matchRatio": 1.0,
+      "text": "Çorba sıcaktır. Üflemek gerekir. Acele edince dil yanar. Sabır, lezzeti korur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çorba",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 544,
+          "e": 1314
+        },
+        {
+          "w": "Üflemek",
+          "s": 2529,
+          "e": 3037
+        },
+        {
+          "w": "gerekir.",
+          "s": 3037,
+          "e": 3647
+        },
+        {
+          "w": "Acele",
+          "s": 4825,
+          "e": 5261
+        },
+        {
+          "w": "edince",
+          "s": 5261,
+          "e": 5740
+        },
+        {
+          "w": "dil",
+          "s": 5741,
+          "e": 6046
+        },
+        {
+          "w": "yanar.",
+          "s": 6046,
+          "e": 6482
+        },
+        {
+          "w": "Sabır,",
+          "s": 7790,
+          "e": 8313
+        },
+        {
+          "w": "lezzeti",
+          "s": 8430,
+          "e": 9040
+        },
+        {
+          "w": "korur.",
+          "s": 9040,
+          "e": 9476
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p07.mp3",
+      "durationMs": 9012,
+      "matchRatio": 1.0,
+      "text": "Ekmek paylaşılır. Büyük dilim küçük kardeşe verilir. Paylaşmak, gönlü doyurur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ekmek",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "paylaşılır.",
+          "s": 529,
+          "e": 1328
+        },
+        {
+          "w": "Büyük",
+          "s": 2529,
+          "e": 2877
+        },
+        {
+          "w": "dilim",
+          "s": 2892,
+          "e": 3226
+        },
+        {
+          "w": "küçük",
+          "s": 3241,
+          "e": 3618
+        },
+        {
+          "w": "kardeşe",
+          "s": 3633,
+          "e": 4199
+        },
+        {
+          "w": "verilir.",
+          "s": 4200,
+          "e": 4752
+        },
+        {
+          "w": "Paylaşmak,",
+          "s": 5973,
+          "e": 6743
+        },
+        {
+          "w": "gönlü",
+          "s": 6831,
+          "e": 7252
+        },
+        {
+          "w": "doyurur.",
+          "s": 7252,
+          "e": 7760
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p08.mp3",
+      "durationMs": 9665,
+      "matchRatio": 1.0,
+      "text": "Salata tabağı döner. Herkes bir kepçe alır; fazla doldurmaz. Ölçü, nezakettir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Salata",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "tabağı",
+          "s": 645,
+          "e": 1081
+        },
+        {
+          "w": "döner.",
+          "s": 1081,
+          "e": 1546
+        },
+        {
+          "w": "Herkes",
+          "s": 2819,
+          "e": 3356
+        },
+        {
+          "w": "bir",
+          "s": 3372,
+          "e": 3531
+        },
+        {
+          "w": "kepçe",
+          "s": 3531,
+          "e": 3937
+        },
+        {
+          "w": "alır;",
+          "s": 3938,
+          "e": 4315
+        },
+        {
+          "w": "fazla",
+          "s": 4505,
+          "e": 5013
+        },
+        {
+          "w": "doldurmaz.",
+          "s": 5014,
+          "e": 5813
+        },
+        {
+          "w": "Ölçü,",
+          "s": 6991,
+          "e": 7441
+        },
+        {
+          "w": "nezakettir.",
+          "s": 7514,
+          "e": 8444
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p09.mp3",
+      "durationMs": 10005,
+      "matchRatio": 1.0,
+      "text": "Sofra sohbeti yumuşak tutulur. Ağzı doluyken konuşulmaz. Dinlemek de sohbetin parçasıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sofra",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "sohbeti",
+          "s": 602,
+          "e": 1227
+        },
+        {
+          "w": "yumuşak",
+          "s": 1227,
+          "e": 1750
+        },
+        {
+          "w": "tutulur.",
+          "s": 1765,
+          "e": 2288
+        },
+        {
+          "w": "Ağzı",
+          "s": 3517,
+          "e": 3880
+        },
+        {
+          "w": "doluyken",
+          "s": 3880,
+          "e": 4505
+        },
+        {
+          "w": "konuşulmaz.",
+          "s": 4505,
+          "e": 5348
+        },
+        {
+          "w": "Dinlemek",
+          "s": 6540,
+          "e": 7092
+        },
+        {
+          "w": "de",
+          "s": 7093,
+          "e": 7252
+        },
+        {
+          "w": "sohbetin",
+          "s": 7252,
+          "e": 7862
+        },
+        {
+          "w": "parçasıdır.",
+          "s": 7863,
+          "e": 8735
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p10.mp3",
+      "durationMs": 9064,
+      "matchRatio": 1.0,
+      "text": "Baba gününü anlatır. Çocuk dinler, soru sorar. Dinlemek, sevginin kulağıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Baba",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "gününü",
+          "s": 427,
+          "e": 848
+        },
+        {
+          "w": "anlatır.",
+          "s": 849,
+          "e": 1517
+        },
+        {
+          "w": "Çocuk",
+          "s": 2732,
+          "e": 3095
+        },
+        {
+          "w": "dinler,",
+          "s": 3110,
+          "e": 3676
+        },
+        {
+          "w": "soru",
+          "s": 3779,
+          "e": 4127
+        },
+        {
+          "w": "sorar.",
+          "s": 4127,
+          "e": 4621
+        },
+        {
+          "w": "Dinlemek,",
+          "s": 5857,
+          "e": 6423
+        },
+        {
+          "w": "sevginin",
+          "s": 6526,
+          "e": 7107
+        },
+        {
+          "w": "kulağıdır.",
+          "s": 7107,
+          "e": 7819
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p11.mp3",
+      "durationMs": 9430,
+      "matchRatio": 1.0,
+      "text": "Su bardağı devrilmeden tutulur. İki el güvencedir. Dikkat, küçük kazaları önler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Su",
+          "s": 108,
+          "e": 311
+        },
+        {
+          "w": "bardağı",
+          "s": 340,
+          "e": 906
+        },
+        {
+          "w": "devrilmeden",
+          "s": 907,
+          "e": 1706
+        },
+        {
+          "w": "tutulur.",
+          "s": 1706,
+          "e": 2243
+        },
+        {
+          "w": "İki",
+          "s": 3488,
+          "e": 3793
+        },
+        {
+          "w": "el",
+          "s": 3793,
+          "e": 4069
+        },
+        {
+          "w": "güvencedir.",
+          "s": 4069,
+          "e": 4868
+        },
+        {
+          "w": "Dikkat,",
+          "s": 6075,
+          "e": 6569
+        },
+        {
+          "w": "küçük",
+          "s": 6700,
+          "e": 7106
+        },
+        {
+          "w": "kazaları",
+          "s": 7107,
+          "e": 7630
+        },
+        {
+          "w": "önler.",
+          "s": 7630,
+          "e": 8167
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p12.mp3",
+      "durationMs": 9247,
+      "matchRatio": 1.0,
+      "text": "Peynir dilimi paylaşılır. \"Al, sen de ye,\" der çocuk. İkram, minik bir köprüdür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Peynir",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "dilimi",
+          "s": 529,
+          "e": 906
+        },
+        {
+          "w": "paylaşılır.",
+          "s": 922,
+          "e": 1735
+        },
+        {
+          "w": "\"Al,",
+          "s": 2950,
+          "e": 3197
+        },
+        {
+          "w": "sen",
+          "s": 3270,
+          "e": 3647
+        },
+        {
+          "w": "de",
+          "s": 3648,
+          "e": 3793
+        },
+        {
+          "w": "ye,\"",
+          "s": 3793,
+          "e": 4025
+        },
+        {
+          "w": "der",
+          "s": 4084,
+          "e": 4418
+        },
+        {
+          "w": "çocuk.",
+          "s": 4433,
+          "e": 4854
+        },
+        {
+          "w": "İkram,",
+          "s": 6119,
+          "e": 6656
+        },
+        {
+          "w": "minik",
+          "s": 6802,
+          "e": 7179
+        },
+        {
+          "w": "bir",
+          "s": 7194,
+          "e": 7339
+        },
+        {
+          "w": "köprüdür.",
+          "s": 7340,
+          "e": 8023
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p13.mp3",
+      "durationMs": 9561,
+      "matchRatio": 1.0,
+      "text": "Kardeş güler; yoğurt bıyığı olur. Peçete uzatılır. Yardım, şakayla kardeş kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kardeş",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "güler;",
+          "s": 704,
+          "e": 1125
+        },
+        {
+          "w": "yoğurt",
+          "s": 1387,
+          "e": 1837
+        },
+        {
+          "w": "bıyığı",
+          "s": 1852,
+          "e": 2186
+        },
+        {
+          "w": "olur.",
+          "s": 2201,
+          "e": 2535
+        },
+        {
+          "w": "Peçete",
+          "s": 3735,
+          "e": 4229
+        },
+        {
+          "w": "uzatılır.",
+          "s": 4244,
+          "e": 4941
+        },
+        {
+          "w": "Yardım,",
+          "s": 6133,
+          "e": 6685
+        },
+        {
+          "w": "şakayla",
+          "s": 6816,
+          "e": 7368
+        },
+        {
+          "w": "kardeş",
+          "s": 7369,
+          "e": 7921
+        },
+        {
+          "w": "kalır.",
+          "s": 7921,
+          "e": 8313
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p14.mp3",
+      "durationMs": 10318,
+      "matchRatio": 1.0,
+      "text": "Yemek bitince tabaklar tezgâha gider. Çocuk kendi bardağını götürür. Küçük katkı, büyük düzendir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yemek",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "bitince",
+          "s": 500,
+          "e": 1008
+        },
+        {
+          "w": "tabaklar",
+          "s": 1023,
+          "e": 1677
+        },
+        {
+          "w": "tezgâha",
+          "s": 1692,
+          "e": 2215
+        },
+        {
+          "w": "gider.",
+          "s": 2215,
+          "e": 2709
+        },
+        {
+          "w": "Çocuk",
+          "s": 3953,
+          "e": 4301
+        },
+        {
+          "w": "kendi",
+          "s": 4302,
+          "e": 4708
+        },
+        {
+          "w": "bardağını",
+          "s": 4709,
+          "e": 5348
+        },
+        {
+          "w": "götürür.",
+          "s": 5348,
+          "e": 5900
+        },
+        {
+          "w": "Küçük",
+          "s": 7107,
+          "e": 7455
+        },
+        {
+          "w": "katkı,",
+          "s": 7456,
+          "e": 7950
+        },
+        {
+          "w": "büyük",
+          "s": 8037,
+          "e": 8400
+        },
+        {
+          "w": "düzendir.",
+          "s": 8415,
+          "e": 9098
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p15.mp3",
+      "durationMs": 8777,
+      "matchRatio": 1.0,
+      "text": "Masa silinir. Kırıntılar avuçlanır. Sofra, sonraki buluşmaya hazırlanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Masa",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "silinir.",
+          "s": 529,
+          "e": 1154
+        },
+        {
+          "w": "Kırıntılar",
+          "s": 2354,
+          "e": 3022
+        },
+        {
+          "w": "avuçlanır.",
+          "s": 3023,
+          "e": 3778
+        },
+        {
+          "w": "Sofra,",
+          "s": 4985,
+          "e": 5537
+        },
+        {
+          "w": "sonraki",
+          "s": 5595,
+          "e": 6147
+        },
+        {
+          "w": "buluşmaya",
+          "s": 6148,
+          "e": 6773
+        },
+        {
+          "w": "hazırlanır.",
+          "s": 6773,
+          "e": 7514
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p16.mp3",
+      "durationMs": 8725,
+      "matchRatio": 1.0,
+      "text": "Artan ekmek poşete konur. İsraf edilmez. Özen, sofrayı tamamlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Artan",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "ekmek",
+          "s": 616,
+          "e": 993
+        },
+        {
+          "w": "poşete",
+          "s": 1009,
+          "e": 1503
+        },
+        {
+          "w": "konur.",
+          "s": 1503,
+          "e": 1909
+        },
+        {
+          "w": "İsraf",
+          "s": 3139,
+          "e": 3676
+        },
+        {
+          "w": "edilmez.",
+          "s": 3677,
+          "e": 4345
+        },
+        {
+          "w": "Özen,",
+          "s": 5625,
+          "e": 6090
+        },
+        {
+          "w": "sofrayı",
+          "s": 6177,
+          "e": 6743
+        },
+        {
+          "w": "tamamlar.",
+          "s": 6744,
+          "e": 7427
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p17.mp3",
+      "durationMs": 9273,
+      "matchRatio": 1.0,
+      "text": "Işıklar yumuşar. Karınlar doymuş, kalpler sakin. Huzur, tabağın ötesindedir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Işıklar",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "yumuşar.",
+          "s": 733,
+          "e": 1343
+        },
+        {
+          "w": "Karınlar",
+          "s": 2601,
+          "e": 3226
+        },
+        {
+          "w": "doymuş,",
+          "s": 3226,
+          "e": 3749
+        },
+        {
+          "w": "kalpler",
+          "s": 3837,
+          "e": 4389
+        },
+        {
+          "w": "sakin.",
+          "s": 4389,
+          "e": 5028
+        },
+        {
+          "w": "Huzur,",
+          "s": 6133,
+          "e": 6612
+        },
+        {
+          "w": "tabağın",
+          "s": 6686,
+          "e": 7165
+        },
+        {
+          "w": "ötesindedir.",
+          "s": 7180,
+          "e": 8081
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p18.mp3",
+      "durationMs": 9900,
+      "matchRatio": 1.0,
+      "text": "Kısa bir masal okunur: paylaşılan bir ekmek. Hikâye, günü yansıtır. Gülümsemek bulaşıcıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kısa",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "bir",
+          "s": 398,
+          "e": 601
+        },
+        {
+          "w": "masal",
+          "s": 602,
+          "e": 994
+        },
+        {
+          "w": "okunur:",
+          "s": 994,
+          "e": 1473
+        },
+        {
+          "w": "paylaşılan",
+          "s": 1648,
+          "e": 2432
+        },
+        {
+          "w": "bir",
+          "s": 2433,
+          "e": 2563
+        },
+        {
+          "w": "ekmek.",
+          "s": 2564,
+          "e": 3000
+        },
+        {
+          "w": "Hikâye,",
+          "s": 4200,
+          "e": 4839
+        },
+        {
+          "w": "günü",
+          "s": 4883,
+          "e": 5231
+        },
+        {
+          "w": "yansıtır.",
+          "s": 5232,
+          "e": 5944
+        },
+        {
+          "w": "Gülümsemek",
+          "s": 7151,
+          "e": 7819
+        },
+        {
+          "w": "bulaşıcıdır.",
+          "s": 7819,
+          "e": 8676
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p19.mp3",
+      "durationMs": 11285,
+      "matchRatio": 1.0,
+      "text": "Çocuk sofra resmi çizer: tabak, kaşık, gülümseyen yüzler. Kalem yavaş ilerler. Sözler yumuşak tutulur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çocuk",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "sofra",
+          "s": 427,
+          "e": 848
+        },
+        {
+          "w": "resmi",
+          "s": 849,
+          "e": 1270
+        },
+        {
+          "w": "çizer:",
+          "s": 1285,
+          "e": 1764
+        },
+        {
+          "w": "tabak,",
+          "s": 1983,
+          "e": 2433
+        },
+        {
+          "w": "kaşık,",
+          "s": 2550,
+          "e": 3000
+        },
+        {
+          "w": "gülümseyen",
+          "s": 3087,
+          "e": 3799
+        },
+        {
+          "w": "yüzler.",
+          "s": 3800,
+          "e": 4381
+        },
+        {
+          "w": "Kalem",
+          "s": 5610,
+          "e": 6060
+        },
+        {
+          "w": "yavaş",
+          "s": 6090,
+          "e": 6511
+        },
+        {
+          "w": "ilerler.",
+          "s": 6511,
+          "e": 7165
+        },
+        {
+          "w": "Sözler",
+          "s": 8386,
+          "e": 9011
+        },
+        {
+          "w": "yumuşak",
+          "s": 9011,
+          "e": 9505
+        },
+        {
+          "w": "tutulur.",
+          "s": 9520,
+          "e": 10043
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p20.mp3",
+      "durationMs": 10736,
+      "matchRatio": 1.0,
+      "text": "Anne sorar: \"Bugün ne yaptın?\" Çocuk: \"Ekmek taşıdım, teşekkür ettim.\" Beden sakinleşir, kalp açılır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Anne",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "sorar:",
+          "s": 442,
+          "e": 921
+        },
+        {
+          "w": "\"Bugün",
+          "s": 1140,
+          "e": 1590
+        },
+        {
+          "w": "ne",
+          "s": 1590,
+          "e": 1778
+        },
+        {
+          "w": "yaptın?\"",
+          "s": 1779,
+          "e": 2316
+        },
+        {
+          "w": "Çocuk:",
+          "s": 3488,
+          "e": 3865
+        },
+        {
+          "w": "\"Ekmek",
+          "s": 4040,
+          "e": 4432
+        },
+        {
+          "w": "taşıdım,",
+          "s": 4433,
+          "e": 4970
+        },
+        {
+          "w": "teşekkür",
+          "s": 5058,
+          "e": 5653
+        },
+        {
+          "w": "ettim.\"",
+          "s": 5654,
+          "e": 6075
+        },
+        {
+          "w": "Beden",
+          "s": 7281,
+          "e": 7702
+        },
+        {
+          "w": "sakinleşir,",
+          "s": 7703,
+          "e": 8516
+        },
+        {
+          "w": "kalp",
+          "s": 8648,
+          "e": 8996
+        },
+        {
+          "w": "açılır.",
+          "s": 9011,
+          "e": 9505
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p21.mp3",
+      "durationMs": 10214,
+      "matchRatio": 1.0,
+      "text": "Süt içilir. Dişler için de bir düşünce vardır; fırçalama yakındır. Yarın yeniden denenecektir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Süt",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "içilir.",
+          "s": 413,
+          "e": 950
+        },
+        {
+          "w": "Dişler",
+          "s": 2122,
+          "e": 2601
+        },
+        {
+          "w": "için",
+          "s": 2601,
+          "e": 2906
+        },
+        {
+          "w": "de",
+          "s": 2906,
+          "e": 3080
+        },
+        {
+          "w": "bir",
+          "s": 3081,
+          "e": 3255
+        },
+        {
+          "w": "düşünce",
+          "s": 3255,
+          "e": 3778
+        },
+        {
+          "w": "vardır;",
+          "s": 3779,
+          "e": 4331
+        },
+        {
+          "w": "fırçalama",
+          "s": 4505,
+          "e": 5130
+        },
+        {
+          "w": "yakındır.",
+          "s": 5130,
+          "e": 5755
+        },
+        {
+          "w": "Yarın",
+          "s": 6962,
+          "e": 7383
+        },
+        {
+          "w": "yeniden",
+          "s": 7398,
+          "e": 7950
+        },
+        {
+          "w": "denenecektir.",
+          "s": 7950,
+          "e": 8923
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p22.mp3",
+      "durationMs": 9456,
+      "matchRatio": 1.0,
+      "text": "Dişler fırçalanır. Sofra biter, bakım devam eder. Bu duygu adı konunca küçülür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dişler",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "fırçalanır.",
+          "s": 689,
+          "e": 1444
+        },
+        {
+          "w": "Sofra",
+          "s": 2659,
+          "e": 3124
+        },
+        {
+          "w": "biter,",
+          "s": 3125,
+          "e": 3633
+        },
+        {
+          "w": "bakım",
+          "s": 3764,
+          "e": 4170
+        },
+        {
+          "w": "devam",
+          "s": 4186,
+          "e": 4592
+        },
+        {
+          "w": "eder.",
+          "s": 4607,
+          "e": 4984
+        },
+        {
+          "w": "Bu",
+          "s": 6206,
+          "e": 6409
+        },
+        {
+          "w": "duygu",
+          "s": 6409,
+          "e": 6815
+        },
+        {
+          "w": "adı",
+          "s": 6816,
+          "e": 7092
+        },
+        {
+          "w": "konunca",
+          "s": 7093,
+          "e": 7587
+        },
+        {
+          "w": "küçülür.",
+          "s": 7587,
+          "e": 8197
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p23.mp3",
+      "durationMs": 11520,
+      "matchRatio": 1.0,
+      "text": "Pijama giyilir. Yorgan açılır. Sofranın sıcaklığı hâlâ içtedir. Gün kapanır; teşekkür kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pijama",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "giyilir.",
+          "s": 587,
+          "e": 1153
+        },
+        {
+          "w": "Yorgan",
+          "s": 2325,
+          "e": 2848
+        },
+        {
+          "w": "açılır.",
+          "s": 2863,
+          "e": 3357
+        },
+        {
+          "w": "Sofranın",
+          "s": 4563,
+          "e": 5217
+        },
+        {
+          "w": "sıcaklığı",
+          "s": 5218,
+          "e": 5886
+        },
+        {
+          "w": "hâlâ",
+          "s": 5901,
+          "e": 6395
+        },
+        {
+          "w": "içtedir.",
+          "s": 6453,
+          "e": 7048
+        },
+        {
+          "w": "Gün",
+          "s": 8241,
+          "e": 8473
+        },
+        {
+          "w": "kapanır;",
+          "s": 8488,
+          "e": 9069
+        },
+        {
+          "w": "teşekkür",
+          "s": 9229,
+          "e": 9839
+        },
+        {
+          "w": "kalır.",
+          "s": 9854,
+          "e": 10275
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p24.mp3",
+      "durationMs": 10292,
+      "matchRatio": 1.0,
+      "text": "Çocuk fısıldar: \"Sofra bizi birleştirir.\" Söz, yastığa iner. Işık yumuşak, gölge dosttur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çocuk",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "fısıldar:",
+          "s": 442,
+          "e": 1154
+        },
+        {
+          "w": "\"Sofra",
+          "s": 1343,
+          "e": 1808
+        },
+        {
+          "w": "bizi",
+          "s": 1808,
+          "e": 2098
+        },
+        {
+          "w": "birleştirir.\"",
+          "s": 2099,
+          "e": 2898
+        },
+        {
+          "w": "Söz,",
+          "s": 4069,
+          "e": 4577
+        },
+        {
+          "w": "yastığa",
+          "s": 4680,
+          "e": 5275
+        },
+        {
+          "w": "iner.",
+          "s": 5276,
+          "e": 5697
+        },
+        {
+          "w": "Işık",
+          "s": 6947,
+          "e": 7281
+        },
+        {
+          "w": "yumuşak,",
+          "s": 7296,
+          "e": 7891
+        },
+        {
+          "w": "gölge",
+          "s": 8023,
+          "e": 8473
+        },
+        {
+          "w": "dosttur.",
+          "s": 8473,
+          "e": 9054
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p25.mp3",
+      "durationMs": 11389,
+      "matchRatio": 1.0,
+      "text": "Teşekkür listesi yapılır: anne, baba, ekmek, çorba. Şükran, uykuyu yumuşatır. Ritim, birlikte tutulur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Teşekkür",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "listesi",
+          "s": 645,
+          "e": 1139
+        },
+        {
+          "w": "yapılır:",
+          "s": 1140,
+          "e": 1648
+        },
+        {
+          "w": "anne,",
+          "s": 1895,
+          "e": 2301
+        },
+        {
+          "w": "baba,",
+          "s": 2346,
+          "e": 2767
+        },
+        {
+          "w": "ekmek,",
+          "s": 2898,
+          "e": 3348
+        },
+        {
+          "w": "çorba.",
+          "s": 3523,
+          "e": 4017
+        },
+        {
+          "w": "Şükran,",
+          "s": 5232,
+          "e": 5900
+        },
+        {
+          "w": "uykuyu",
+          "s": 6031,
+          "e": 6510
+        },
+        {
+          "w": "yumuşatır.",
+          "s": 6511,
+          "e": 7237
+        },
+        {
+          "w": "Ritim,",
+          "s": 8430,
+          "e": 8967
+        },
+        {
+          "w": "birlikte",
+          "s": 9040,
+          "e": 9621
+        },
+        {
+          "w": "tutulur.",
+          "s": 9622,
+          "e": 10145
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p26.mp3",
+      "durationMs": 8620,
+      "matchRatio": 1.0,
+      "text": "Gece lambası yanar. Oda loş ve sıcaktır. İzin, dostluğu korur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gece",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "lambası",
+          "s": 471,
+          "e": 1096
+        },
+        {
+          "w": "yanar.",
+          "s": 1096,
+          "e": 1575
+        },
+        {
+          "w": "Oda",
+          "s": 2863,
+          "e": 3182
+        },
+        {
+          "w": "loş",
+          "s": 3197,
+          "e": 3618
+        },
+        {
+          "w": "ve",
+          "s": 3619,
+          "e": 3764
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 3764,
+          "e": 4519
+        },
+        {
+          "w": "İzin,",
+          "s": 5726,
+          "e": 6234
+        },
+        {
+          "w": "dostluğu",
+          "s": 6337,
+          "e": 6903
+        },
+        {
+          "w": "korur.",
+          "s": 6918,
+          "e": 7368
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p27.mp3",
+      "durationMs": 10632,
+      "matchRatio": 1.0,
+      "text": "Oyuncak ayıya bir dilim hayali ekmek ikram eder. Oyun, değeri tekrarlar. Temizlik, sağlığın kapısıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Oyuncak",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "ayıya",
+          "s": 602,
+          "e": 965
+        },
+        {
+          "w": "bir",
+          "s": 965,
+          "e": 1197
+        },
+        {
+          "w": "dilim",
+          "s": 1198,
+          "e": 1532
+        },
+        {
+          "w": "hayali",
+          "s": 1532,
+          "e": 2011
+        },
+        {
+          "w": "ekmek",
+          "s": 2012,
+          "e": 2360
+        },
+        {
+          "w": "ikram",
+          "s": 2361,
+          "e": 2767
+        },
+        {
+          "w": "eder.",
+          "s": 2768,
+          "e": 3145
+        },
+        {
+          "w": "Oyun,",
+          "s": 4331,
+          "e": 4752
+        },
+        {
+          "w": "değeri",
+          "s": 4825,
+          "e": 5246
+        },
+        {
+          "w": "tekrarlar.",
+          "s": 5247,
+          "e": 6075
+        },
+        {
+          "w": "Temizlik,",
+          "s": 7325,
+          "e": 7950
+        },
+        {
+          "w": "sağlığın",
+          "s": 8095,
+          "e": 8647
+        },
+        {
+          "w": "kapısıdır.",
+          "s": 8648,
+          "e": 9403
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p28.mp3",
+      "durationMs": 9169,
+      "matchRatio": 1.0,
+      "text": "Pencereden mahalle ışıkları görünür. Başka sofralar da vardır. Dünya, paylaşır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pencereden",
+          "s": 108,
+          "e": 834
+        },
+        {
+          "w": "mahalle",
+          "s": 834,
+          "e": 1342
+        },
+        {
+          "w": "ışıkları",
+          "s": 1358,
+          "e": 1939
+        },
+        {
+          "w": "görünür.",
+          "s": 1939,
+          "e": 2462
+        },
+        {
+          "w": "Başka",
+          "s": 3662,
+          "e": 4068
+        },
+        {
+          "w": "sofralar",
+          "s": 4084,
+          "e": 4767
+        },
+        {
+          "w": "da",
+          "s": 4767,
+          "e": 4897
+        },
+        {
+          "w": "vardır.",
+          "s": 4898,
+          "e": 5464
+        },
+        {
+          "w": "Dünya,",
+          "s": 6642,
+          "e": 7121
+        },
+        {
+          "w": "paylaşır.",
+          "s": 7223,
+          "e": 7935
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p29.mp3",
+      "durationMs": 9482,
+      "matchRatio": 1.0,
+      "text": "Gözler kapanır. Paylaşmak, karnı ve gönlü doyurmuştur. Küçük iş, büyük düzendir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gözler",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "kapanır.",
+          "s": 689,
+          "e": 1255
+        },
+        {
+          "w": "Paylaşmak,",
+          "s": 2470,
+          "e": 3211
+        },
+        {
+          "w": "karnı",
+          "s": 3313,
+          "e": 3763
+        },
+        {
+          "w": "ve",
+          "s": 3764,
+          "e": 3923
+        },
+        {
+          "w": "gönlü",
+          "s": 3924,
+          "e": 4316
+        },
+        {
+          "w": "doyurmuştur.",
+          "s": 4316,
+          "e": 5144
+        },
+        {
+          "w": "Küçük",
+          "s": 6366,
+          "e": 6758
+        },
+        {
+          "w": "iş,",
+          "s": 6787,
+          "e": 7092
+        },
+        {
+          "w": "büyük",
+          "s": 7151,
+          "e": 7528
+        },
+        {
+          "w": "düzendir.",
+          "s": 7543,
+          "e": 8240
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_minikler_paylasilan_sofra/tr/audio/p30.mp3",
+      "durationMs": 8908,
+      "matchRatio": 1.0,
+      "text": "Anne: \"Sofra bizi birleştirir,\" der. Çocuk uykuya dalar. İyi geceler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Anne:",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "\"Sofra",
+          "s": 675,
+          "e": 1140
+        },
+        {
+          "w": "bizi",
+          "s": 1140,
+          "e": 1445
+        },
+        {
+          "w": "birleştirir,\"",
+          "s": 1445,
+          "e": 2229
+        },
+        {
+          "w": "der.",
+          "s": 2404,
+          "e": 2854
+        },
+        {
+          "w": "Çocuk",
+          "s": 4055,
+          "e": 4418
+        },
+        {
+          "w": "uykuya",
+          "s": 4433,
+          "e": 4912
+        },
+        {
+          "w": "dalar.",
+          "s": 4912,
+          "e": 5362
+        },
+        {
+          "w": "İyi",
+          "s": 6613,
+          "e": 6947
+        },
+        {
+          "w": "geceler.",
+          "s": 6947,
+          "e": 7630
+        }
+      ]
+    }
+  ]
+}

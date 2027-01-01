@@ -1,0 +1,2104 @@
+{
+  "bookId": "tr_minikler_kirmizi_top",
+  "language": "tr",
+  "title": "Kırmızı Top",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p01.mp3",
+      "durationMs": 11494,
+      "matchRatio": 1.0,
+      "text": "Bahçe güneşlidir. Ortada parlak bir kırmızı top vardır. Çocuklar etrafına toplanır. Oyun çağırır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bahçe",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "güneşlidir.",
+          "s": 529,
+          "e": 1342
+        },
+        {
+          "w": "Ortada",
+          "s": 2558,
+          "e": 3037
+        },
+        {
+          "w": "parlak",
+          "s": 3052,
+          "e": 3502
+        },
+        {
+          "w": "bir",
+          "s": 3517,
+          "e": 3691
+        },
+        {
+          "w": "kırmızı",
+          "s": 3706,
+          "e": 4200
+        },
+        {
+          "w": "top",
+          "s": 4200,
+          "e": 4476
+        },
+        {
+          "w": "vardır.",
+          "s": 4491,
+          "e": 5072
+        },
+        {
+          "w": "Çocuklar",
+          "s": 6220,
+          "e": 6801
+        },
+        {
+          "w": "etrafına",
+          "s": 6802,
+          "e": 7354
+        },
+        {
+          "w": "toplanır.",
+          "s": 7354,
+          "e": 8022
+        },
+        {
+          "w": "Oyun",
+          "s": 9215,
+          "e": 9563
+        },
+        {
+          "w": "çağırır.",
+          "s": 9578,
+          "e": 10232
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p02.mp3",
+      "durationMs": 10475,
+      "matchRatio": 1.0,
+      "text": "Öğretmen kuralı söyler: \"Tekme değil, elle pas. Kimseye vurmadan.\" Güvenlik, oyunun temelidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "kuralı",
+          "s": 675,
+          "e": 1154
+        },
+        {
+          "w": "söyler:",
+          "s": 1154,
+          "e": 1706
+        },
+        {
+          "w": "\"Tekme",
+          "s": 1895,
+          "e": 2301
+        },
+        {
+          "w": "değil,",
+          "s": 2302,
+          "e": 2708
+        },
+        {
+          "w": "elle",
+          "s": 2869,
+          "e": 3203
+        },
+        {
+          "w": "pas.",
+          "s": 3233,
+          "e": 3625
+        },
+        {
+          "w": "Kimseye",
+          "s": 4854,
+          "e": 5420
+        },
+        {
+          "w": "vurmadan.\"",
+          "s": 5421,
+          "e": 6104
+        },
+        {
+          "w": "Güvenlik,",
+          "s": 7296,
+          "e": 7906
+        },
+        {
+          "w": "oyunun",
+          "s": 8125,
+          "e": 8531
+        },
+        {
+          "w": "temelidir.",
+          "s": 8531,
+          "e": 9272
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p03.mp3",
+      "durationMs": 10109,
+      "matchRatio": 1.0,
+      "text": "Herkes dinler, baş sallar. Anlaşmak, oyunun ilk pasıdır. Özen, görünmeyen bir ışıktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Herkes",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "dinler,",
+          "s": 689,
+          "e": 1255
+        },
+        {
+          "w": "baş",
+          "s": 1387,
+          "e": 1692
+        },
+        {
+          "w": "sallar.",
+          "s": 1692,
+          "e": 2287
+        },
+        {
+          "w": "Anlaşmak,",
+          "s": 3531,
+          "e": 4257
+        },
+        {
+          "w": "oyunun",
+          "s": 4447,
+          "e": 4839
+        },
+        {
+          "w": "ilk",
+          "s": 4869,
+          "e": 5101
+        },
+        {
+          "w": "pasıdır.",
+          "s": 5101,
+          "e": 5711
+        },
+        {
+          "w": "Özen,",
+          "s": 6875,
+          "e": 7340
+        },
+        {
+          "w": "görünmeyen",
+          "s": 7398,
+          "e": 8139
+        },
+        {
+          "w": "bir",
+          "s": 8139,
+          "e": 8269
+        },
+        {
+          "w": "ışıktır.",
+          "s": 8270,
+          "e": 8880
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p04.mp3",
+      "durationMs": 11076,
+      "matchRatio": 1.0,
+      "text": "Top Elif’ten Emre’ye geçer. Emre Mert’e atar. Sıra döner. Bekleyen çocuk da oyundadır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Top",
+          "s": 108,
+          "e": 355
+        },
+        {
+          "w": "Elif’ten",
+          "s": 398,
+          "e": 935
+        },
+        {
+          "w": "Emre’ye",
+          "s": 936,
+          "e": 1401
+        },
+        {
+          "w": "geçer.",
+          "s": 1401,
+          "e": 1909
+        },
+        {
+          "w": "Emre",
+          "s": 3139,
+          "e": 3516
+        },
+        {
+          "w": "Mert’e",
+          "s": 3517,
+          "e": 3996
+        },
+        {
+          "w": "atar.",
+          "s": 4011,
+          "e": 4490
+        },
+        {
+          "w": "Sıra",
+          "s": 5726,
+          "e": 6118
+        },
+        {
+          "w": "döner.",
+          "s": 6133,
+          "e": 6670
+        },
+        {
+          "w": "Bekleyen",
+          "s": 7950,
+          "e": 8560
+        },
+        {
+          "w": "çocuk",
+          "s": 8561,
+          "e": 8909
+        },
+        {
+          "w": "da",
+          "s": 8924,
+          "e": 9069
+        },
+        {
+          "w": "oyundadır.",
+          "s": 9069,
+          "e": 9839
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p05.mp3",
+      "durationMs": 11311,
+      "matchRatio": 1.0,
+      "text": "Bir pas kısa düşer. Kimse kızmaz. Top alınır, oyun sürer. Hata, oyunun parçasıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bir",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "pas",
+          "s": 384,
+          "e": 732
+        },
+        {
+          "w": "kısa",
+          "s": 733,
+          "e": 1052
+        },
+        {
+          "w": "düşer.",
+          "s": 1052,
+          "e": 1575
+        },
+        {
+          "w": "Kimse",
+          "s": 2834,
+          "e": 3284
+        },
+        {
+          "w": "kızmaz.",
+          "s": 3299,
+          "e": 3953
+        },
+        {
+          "w": "Top",
+          "s": 5159,
+          "e": 5406
+        },
+        {
+          "w": "alınır,",
+          "s": 5436,
+          "e": 5915
+        },
+        {
+          "w": "oyun",
+          "s": 6104,
+          "e": 6409
+        },
+        {
+          "w": "sürer.",
+          "s": 6409,
+          "e": 6946
+        },
+        {
+          "w": "Hata,",
+          "s": 8168,
+          "e": 8618
+        },
+        {
+          "w": "oyunun",
+          "s": 8779,
+          "e": 9200
+        },
+        {
+          "w": "parçasıdır.",
+          "s": 9215,
+          "e": 10101
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p06.mp3",
+      "durationMs": 9143,
+      "matchRatio": 1.0,
+      "text": "Mert topu iki elle tutar. Gözler arkadaşa bakar. Niyet, isabeti büyütür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mert",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "topu",
+          "s": 427,
+          "e": 819
+        },
+        {
+          "w": "iki",
+          "s": 834,
+          "e": 1182
+        },
+        {
+          "w": "elle",
+          "s": 1183,
+          "e": 1546
+        },
+        {
+          "w": "tutar.",
+          "s": 1561,
+          "e": 2011
+        },
+        {
+          "w": "Gözler",
+          "s": 3241,
+          "e": 3793
+        },
+        {
+          "w": "arkadaşa",
+          "s": 3793,
+          "e": 4461
+        },
+        {
+          "w": "bakar.",
+          "s": 4462,
+          "e": 4927
+        },
+        {
+          "w": "Niyet,",
+          "s": 6162,
+          "e": 6539
+        },
+        {
+          "w": "isabeti",
+          "s": 6700,
+          "e": 7339
+        },
+        {
+          "w": "büyütür.",
+          "s": 7340,
+          "e": 7877
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p07.mp3",
+      "durationMs": 11520,
+      "matchRatio": 1.0,
+      "text": "Sırasını bekleyen çocuk ayak ucunda sallanır. Beklemek zordur ama adil oyun tatlıdır. Düzen, yarını kolaylaştırır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sırasını",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "bekleyen",
+          "s": 675,
+          "e": 1270
+        },
+        {
+          "w": "çocuk",
+          "s": 1270,
+          "e": 1604
+        },
+        {
+          "w": "ayak",
+          "s": 1605,
+          "e": 1881
+        },
+        {
+          "w": "ucunda",
+          "s": 1895,
+          "e": 2331
+        },
+        {
+          "w": "sallanır.",
+          "s": 2331,
+          "e": 3028
+        },
+        {
+          "w": "Beklemek",
+          "s": 4258,
+          "e": 4824
+        },
+        {
+          "w": "zordur",
+          "s": 4825,
+          "e": 5333
+        },
+        {
+          "w": "ama",
+          "s": 5436,
+          "e": 5683
+        },
+        {
+          "w": "adil",
+          "s": 5683,
+          "e": 6104
+        },
+        {
+          "w": "oyun",
+          "s": 6104,
+          "e": 6365
+        },
+        {
+          "w": "tatlıdır.",
+          "s": 6366,
+          "e": 7049
+        },
+        {
+          "w": "Düzen,",
+          "s": 8241,
+          "e": 8749
+        },
+        {
+          "w": "yarını",
+          "s": 8822,
+          "e": 9185
+        },
+        {
+          "w": "kolaylaştırır.",
+          "s": 9186,
+          "e": 10261
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p08.mp3",
+      "durationMs": 9796,
+      "matchRatio": 1.0,
+      "text": "Yeni gelen çocuk da daireye alınır. \"Gel, sen de,\" derler. Oyun, herkese yer açar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yeni",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "gelen",
+          "s": 384,
+          "e": 805
+        },
+        {
+          "w": "çocuk",
+          "s": 805,
+          "e": 1153
+        },
+        {
+          "w": "da",
+          "s": 1169,
+          "e": 1314
+        },
+        {
+          "w": "daireye",
+          "s": 1314,
+          "e": 1880
+        },
+        {
+          "w": "alınır.",
+          "s": 1881,
+          "e": 2404
+        },
+        {
+          "w": "\"Gel,",
+          "s": 3648,
+          "e": 4054
+        },
+        {
+          "w": "sen",
+          "s": 4098,
+          "e": 4504
+        },
+        {
+          "w": "de,\"",
+          "s": 4505,
+          "e": 4723
+        },
+        {
+          "w": "derler.",
+          "s": 4811,
+          "e": 5450
+        },
+        {
+          "w": "Oyun,",
+          "s": 6671,
+          "e": 7107
+        },
+        {
+          "w": "herkese",
+          "s": 7194,
+          "e": 7819
+        },
+        {
+          "w": "yer",
+          "s": 7819,
+          "e": 8051
+        },
+        {
+          "w": "açar.",
+          "s": 8052,
+          "e": 8488
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p09.mp3",
+      "durationMs": 10945,
+      "matchRatio": 1.0,
+      "text": "Top dışarı çıkar. Kimse kızmaz. Bir çocuk koşup getirir. Yardım, skordan değerlidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Top",
+          "s": 108,
+          "e": 340
+        },
+        {
+          "w": "dışarı",
+          "s": 384,
+          "e": 820
+        },
+        {
+          "w": "çıkar.",
+          "s": 820,
+          "e": 1285
+        },
+        {
+          "w": "Kimse",
+          "s": 2529,
+          "e": 2979
+        },
+        {
+          "w": "kızmaz.",
+          "s": 2994,
+          "e": 3648
+        },
+        {
+          "w": "Bir",
+          "s": 4854,
+          "e": 5130
+        },
+        {
+          "w": "çocuk",
+          "s": 5130,
+          "e": 5493
+        },
+        {
+          "w": "koşup",
+          "s": 5494,
+          "e": 5886
+        },
+        {
+          "w": "getirir.",
+          "s": 5915,
+          "e": 6481
+        },
+        {
+          "w": "Yardım,",
+          "s": 7659,
+          "e": 8240
+        },
+        {
+          "w": "skordan",
+          "s": 8313,
+          "e": 9010
+        },
+        {
+          "w": "değerlidir.",
+          "s": 9011,
+          "e": 9723
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p10.mp3",
+      "durationMs": 10240,
+      "matchRatio": 1.0,
+      "text": "Öğretmen mola verir. Su içilir. Nefes alınır. Dinlenmek, devam etmek içindir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 762
+        },
+        {
+          "w": "mola",
+          "s": 762,
+          "e": 1110
+        },
+        {
+          "w": "verir.",
+          "s": 1111,
+          "e": 1561
+        },
+        {
+          "w": "Su",
+          "s": 2776,
+          "e": 2994
+        },
+        {
+          "w": "içilir.",
+          "s": 3008,
+          "e": 3560
+        },
+        {
+          "w": "Nefes",
+          "s": 4723,
+          "e": 5159
+        },
+        {
+          "w": "alınır.",
+          "s": 5159,
+          "e": 5624
+        },
+        {
+          "w": "Dinlenmek,",
+          "s": 6831,
+          "e": 7514
+        },
+        {
+          "w": "devam",
+          "s": 7616,
+          "e": 8066
+        },
+        {
+          "w": "etmek",
+          "s": 8066,
+          "e": 8371
+        },
+        {
+          "w": "içindir.",
+          "s": 8372,
+          "e": 8967
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p11.mp3",
+      "durationMs": 8385,
+      "matchRatio": 1.0,
+      "text": "Güneş sıcaktır. Şapka takılır. Güvenlik, sadece topta değildir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Güneş",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 515,
+          "e": 1285
+        },
+        {
+          "w": "Şapka",
+          "s": 2485,
+          "e": 2964
+        },
+        {
+          "w": "takılır.",
+          "s": 2979,
+          "e": 3531
+        },
+        {
+          "w": "Güvenlik,",
+          "s": 4723,
+          "e": 5333
+        },
+        {
+          "w": "sadece",
+          "s": 5494,
+          "e": 6104
+        },
+        {
+          "w": "topta",
+          "s": 6104,
+          "e": 6481
+        },
+        {
+          "w": "değildir.",
+          "s": 6482,
+          "e": 7121
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p12.mp3",
+      "durationMs": 9639,
+      "matchRatio": 1.0,
+      "text": "İkinci tur başlar. Paslar daha yumuşak, gülüşler daha yüksek. Pratik, işe yarar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İkinci",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "tur",
+          "s": 631,
+          "e": 878
+        },
+        {
+          "w": "başlar.",
+          "s": 878,
+          "e": 1473
+        },
+        {
+          "w": "Paslar",
+          "s": 2747,
+          "e": 3313
+        },
+        {
+          "w": "daha",
+          "s": 3313,
+          "e": 3589
+        },
+        {
+          "w": "yumuşak,",
+          "s": 3590,
+          "e": 4171
+        },
+        {
+          "w": "gülüşler",
+          "s": 4258,
+          "e": 4941
+        },
+        {
+          "w": "daha",
+          "s": 4941,
+          "e": 5202
+        },
+        {
+          "w": "yüksek.",
+          "s": 5203,
+          "e": 5697
+        },
+        {
+          "w": "Pratik,",
+          "s": 6947,
+          "e": 7470
+        },
+        {
+          "w": "işe",
+          "s": 7587,
+          "e": 7921
+        },
+        {
+          "w": "yarar.",
+          "s": 7921,
+          "e": 8386
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p13.mp3",
+      "durationMs": 9273,
+      "matchRatio": 1.0,
+      "text": "Ayaklar çizginin içinde kalır. Çizgi dışına taşmak yoktur. Sınır, oyunu korur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ayaklar",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "çizginin",
+          "s": 689,
+          "e": 1255
+        },
+        {
+          "w": "içinde",
+          "s": 1256,
+          "e": 1677
+        },
+        {
+          "w": "kalır.",
+          "s": 1692,
+          "e": 2142
+        },
+        {
+          "w": "Çizgi",
+          "s": 3357,
+          "e": 3763
+        },
+        {
+          "w": "dışına",
+          "s": 3779,
+          "e": 4215
+        },
+        {
+          "w": "taşmak",
+          "s": 4215,
+          "e": 4723
+        },
+        {
+          "w": "yoktur.",
+          "s": 4738,
+          "e": 5261
+        },
+        {
+          "w": "Sınır,",
+          "s": 6468,
+          "e": 6991
+        },
+        {
+          "w": "oyunu",
+          "s": 7209,
+          "e": 7586
+        },
+        {
+          "w": "korur.",
+          "s": 7587,
+          "e": 8052
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p14.mp3",
+      "durationMs": 9509,
+      "matchRatio": 1.0,
+      "text": "Öğretmen sorar: \"Pas nedir?\" Çocuk: \"Arkadaşa vermek.\" Kelime, eylemi bağlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "sorar:",
+          "s": 733,
+          "e": 1212
+        },
+        {
+          "w": "\"Pas",
+          "s": 1430,
+          "e": 1822
+        },
+        {
+          "w": "nedir?\"",
+          "s": 1823,
+          "e": 2273
+        },
+        {
+          "w": "Çocuk:",
+          "s": 3517,
+          "e": 3938
+        },
+        {
+          "w": "\"Arkadaşa",
+          "s": 4156,
+          "e": 4810
+        },
+        {
+          "w": "vermek.\"",
+          "s": 4811,
+          "e": 5305
+        },
+        {
+          "w": "Kelime,",
+          "s": 6598,
+          "e": 7121
+        },
+        {
+          "w": "eylemi",
+          "s": 7238,
+          "e": 7659
+        },
+        {
+          "w": "bağlar.",
+          "s": 7659,
+          "e": 8225
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p15.mp3",
+      "durationMs": 9117,
+      "matchRatio": 1.0,
+      "text": "Herkes bir pas daha yapar. Kimse dışarıda bırakılmaz. Alkış, yumuşak tutulur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Herkes",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "bir",
+          "s": 675,
+          "e": 849
+        },
+        {
+          "w": "pas",
+          "s": 878,
+          "e": 1197
+        },
+        {
+          "w": "daha",
+          "s": 1198,
+          "e": 1503
+        },
+        {
+          "w": "yapar.",
+          "s": 1503,
+          "e": 1982
+        },
+        {
+          "w": "Kimse",
+          "s": 3226,
+          "e": 3647
+        },
+        {
+          "w": "dışarıda",
+          "s": 3648,
+          "e": 4200
+        },
+        {
+          "w": "bırakılmaz.",
+          "s": 4200,
+          "e": 5013
+        },
+        {
+          "w": "Alkış,",
+          "s": 6220,
+          "e": 6786
+        },
+        {
+          "w": "yumuşak",
+          "s": 6845,
+          "e": 7368
+        },
+        {
+          "w": "tutulur.",
+          "s": 7383,
+          "e": 7891
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p16.mp3",
+      "durationMs": 8307,
+      "matchRatio": 1.0,
+      "text": "Oyun bitince top yerine konur. Bahçe toplanır. Eşya kaybolmaz.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Oyun",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "bitince",
+          "s": 413,
+          "e": 965
+        },
+        {
+          "w": "top",
+          "s": 980,
+          "e": 1241
+        },
+        {
+          "w": "yerine",
+          "s": 1270,
+          "e": 1662
+        },
+        {
+          "w": "konur.",
+          "s": 1677,
+          "e": 2127
+        },
+        {
+          "w": "Bahçe",
+          "s": 3386,
+          "e": 3836
+        },
+        {
+          "w": "toplanır.",
+          "s": 3851,
+          "e": 4519
+        },
+        {
+          "w": "Eşya",
+          "s": 5741,
+          "e": 6162
+        },
+        {
+          "w": "kaybolmaz.",
+          "s": 6220,
+          "e": 7106
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p17.mp3",
+      "durationMs": 9404,
+      "matchRatio": 1.0,
+      "text": "Koni ve yelekler de toplanır. Düzen, yarını kolaylaştırır. Yardım, eli uzatır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Koni",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "ve",
+          "s": 486,
+          "e": 645
+        },
+        {
+          "w": "yelekler",
+          "s": 645,
+          "e": 1284
+        },
+        {
+          "w": "de",
+          "s": 1285,
+          "e": 1430
+        },
+        {
+          "w": "toplanır.",
+          "s": 1445,
+          "e": 2099
+        },
+        {
+          "w": "Düzen,",
+          "s": 3313,
+          "e": 3821
+        },
+        {
+          "w": "yarını",
+          "s": 3895,
+          "e": 4258
+        },
+        {
+          "w": "kolaylaştırır.",
+          "s": 4258,
+          "e": 5333
+        },
+        {
+          "w": "Yardım,",
+          "s": 6540,
+          "e": 7150
+        },
+        {
+          "w": "eli",
+          "s": 7325,
+          "e": 7572
+        },
+        {
+          "w": "uzatır.",
+          "s": 7572,
+          "e": 8167
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p18.mp3",
+      "durationMs": 8464,
+      "matchRatio": 1.0,
+      "text": "Eller yıkanır. Ter ve toprak gider. Temizlik, oyunun son pasıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "yıkanır.",
+          "s": 587,
+          "e": 1139
+        },
+        {
+          "w": "Ter",
+          "s": 2354,
+          "e": 2688
+        },
+        {
+          "w": "ve",
+          "s": 2688,
+          "e": 2833
+        },
+        {
+          "w": "toprak",
+          "s": 2848,
+          "e": 3356
+        },
+        {
+          "w": "gider.",
+          "s": 3372,
+          "e": 3880
+        },
+        {
+          "w": "Temizlik,",
+          "s": 5058,
+          "e": 5668
+        },
+        {
+          "w": "oyunun",
+          "s": 5901,
+          "e": 6351
+        },
+        {
+          "w": "son",
+          "s": 6351,
+          "e": 6641
+        },
+        {
+          "w": "pasıdır.",
+          "s": 6642,
+          "e": 7237
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p19.mp3",
+      "durationMs": 9456,
+      "matchRatio": 1.0,
+      "text": "Panoya kırmızı top resmi asılır. Çocuk kendi çizimini tanır. Sözler yumuşak tutulur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Panoya",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "kırmızı",
+          "s": 529,
+          "e": 1066
+        },
+        {
+          "w": "top",
+          "s": 1081,
+          "e": 1342
+        },
+        {
+          "w": "resmi",
+          "s": 1372,
+          "e": 1822
+        },
+        {
+          "w": "asılır.",
+          "s": 1823,
+          "e": 2346
+        },
+        {
+          "w": "Çocuk",
+          "s": 3561,
+          "e": 3924
+        },
+        {
+          "w": "kendi",
+          "s": 3924,
+          "e": 4330
+        },
+        {
+          "w": "çizimini",
+          "s": 4331,
+          "e": 4883
+        },
+        {
+          "w": "tanır.",
+          "s": 4883,
+          "e": 5333
+        },
+        {
+          "w": "Sözler",
+          "s": 6540,
+          "e": 7165
+        },
+        {
+          "w": "yumuşak",
+          "s": 7165,
+          "e": 7659
+        },
+        {
+          "w": "tutulur.",
+          "s": 7674,
+          "e": 8197
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p20.mp3",
+      "durationMs": 12487,
+      "matchRatio": 1.0,
+      "text": "Eve dönünce anlatır: pas yaptım, sırayı bekledim, topu getirdim. Beden sakinleşir, kalp açılır. Yarın yeniden denenecektir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eve",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "dönünce",
+          "s": 369,
+          "e": 834
+        },
+        {
+          "w": "anlatır:",
+          "s": 834,
+          "e": 1444
+        },
+        {
+          "w": "pas",
+          "s": 1677,
+          "e": 2011
+        },
+        {
+          "w": "yaptım,",
+          "s": 2012,
+          "e": 2477
+        },
+        {
+          "w": "sırayı",
+          "s": 2622,
+          "e": 3014
+        },
+        {
+          "w": "bekledim,",
+          "s": 3015,
+          "e": 3596
+        },
+        {
+          "w": "topu",
+          "s": 3712,
+          "e": 3988
+        },
+        {
+          "w": "getirdim.",
+          "s": 3988,
+          "e": 4569
+        },
+        {
+          "w": "Beden",
+          "s": 5828,
+          "e": 6249
+        },
+        {
+          "w": "sakinleşir,",
+          "s": 6250,
+          "e": 7063
+        },
+        {
+          "w": "kalp",
+          "s": 7194,
+          "e": 7542
+        },
+        {
+          "w": "açılır.",
+          "s": 7558,
+          "e": 8052
+        },
+        {
+          "w": "Yarın",
+          "s": 9258,
+          "e": 9679
+        },
+        {
+          "w": "yeniden",
+          "s": 9694,
+          "e": 10246
+        },
+        {
+          "w": "denenecektir.",
+          "s": 10247,
+          "e": 11220
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p21.mp3",
+      "durationMs": 10344,
+      "matchRatio": 1.0,
+      "text": "Kâğıda kırmızı daire ve iki el çizer. Hafıza, çizgide yaşar. Yarın yeniden denenecektir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kâğıda",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "kırmızı",
+          "s": 587,
+          "e": 1081
+        },
+        {
+          "w": "daire",
+          "s": 1081,
+          "e": 1647
+        },
+        {
+          "w": "ve",
+          "s": 1663,
+          "e": 1851
+        },
+        {
+          "w": "iki",
+          "s": 1866,
+          "e": 2171
+        },
+        {
+          "w": "el",
+          "s": 2172,
+          "e": 2419
+        },
+        {
+          "w": "çizer.",
+          "s": 2419,
+          "e": 2898
+        },
+        {
+          "w": "Hafıza,",
+          "s": 4113,
+          "e": 4708
+        },
+        {
+          "w": "çizgide",
+          "s": 4840,
+          "e": 5348
+        },
+        {
+          "w": "yaşar.",
+          "s": 5348,
+          "e": 5842
+        },
+        {
+          "w": "Yarın",
+          "s": 7093,
+          "e": 7514
+        },
+        {
+          "w": "yeniden",
+          "s": 7529,
+          "e": 8081
+        },
+        {
+          "w": "denenecektir.",
+          "s": 8081,
+          "e": 9054
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p22.mp3",
+      "durationMs": 10815,
+      "matchRatio": 1.0,
+      "text": "Oyuncak ayıya nazik pas yapar. Oda içinde de kural vardır: vurmamak. Bu duygu adı konunca küçülür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Oyuncak",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "ayıya",
+          "s": 587,
+          "e": 979
+        },
+        {
+          "w": "nazik",
+          "s": 980,
+          "e": 1474
+        },
+        {
+          "w": "pas",
+          "s": 1488,
+          "e": 1793
+        },
+        {
+          "w": "yapar.",
+          "s": 1794,
+          "e": 2244
+        },
+        {
+          "w": "Oda",
+          "s": 3502,
+          "e": 3763
+        },
+        {
+          "w": "içinde",
+          "s": 3764,
+          "e": 4200
+        },
+        {
+          "w": "de",
+          "s": 4200,
+          "e": 4359
+        },
+        {
+          "w": "kural",
+          "s": 4375,
+          "e": 4796
+        },
+        {
+          "w": "vardır:",
+          "s": 4796,
+          "e": 5333
+        },
+        {
+          "w": "vurmamak.",
+          "s": 5508,
+          "e": 6162
+        },
+        {
+          "w": "Bu",
+          "s": 7587,
+          "e": 7790
+        },
+        {
+          "w": "duygu",
+          "s": 7790,
+          "e": 8196
+        },
+        {
+          "w": "adı",
+          "s": 8197,
+          "e": 8473
+        },
+        {
+          "w": "konunca",
+          "s": 8473,
+          "e": 8967
+        },
+        {
+          "w": "küçülür.",
+          "s": 8968,
+          "e": 9578
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p23.mp3",
+      "durationMs": 9953,
+      "matchRatio": 1.0,
+      "text": "Akşam yorgunluk tatlıdır. Kaslar dinlenir, kalp sakinleşir. Eller işe, dil ada döner.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Akşam",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "yorgunluk",
+          "s": 602,
+          "e": 1241
+        },
+        {
+          "w": "tatlıdır.",
+          "s": 1270,
+          "e": 1909
+        },
+        {
+          "w": "Kaslar",
+          "s": 3081,
+          "e": 3647
+        },
+        {
+          "w": "dinlenir,",
+          "s": 3648,
+          "e": 4243
+        },
+        {
+          "w": "kalp",
+          "s": 4389,
+          "e": 4708
+        },
+        {
+          "w": "sakinleşir.",
+          "s": 4723,
+          "e": 5566
+        },
+        {
+          "w": "Eller",
+          "s": 6758,
+          "e": 7164
+        },
+        {
+          "w": "işe,",
+          "s": 7165,
+          "e": 7528
+        },
+        {
+          "w": "dil",
+          "s": 7630,
+          "e": 7949
+        },
+        {
+          "w": "ada",
+          "s": 7965,
+          "e": 8168
+        },
+        {
+          "w": "döner.",
+          "s": 8168,
+          "e": 8662
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p24.mp3",
+      "durationMs": 11259,
+      "matchRatio": 1.0,
+      "text": "Yıldızlara bakar: \"Yarın yine adil oynayacağım.\" Niyet, yeni oyun hazırlar. Işık yumuşak, gölge dosttur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yıldızlara",
+          "s": 108,
+          "e": 805
+        },
+        {
+          "w": "bakar:",
+          "s": 805,
+          "e": 1313
+        },
+        {
+          "w": "\"Yarın",
+          "s": 1663,
+          "e": 2011
+        },
+        {
+          "w": "yine",
+          "s": 2012,
+          "e": 2346
+        },
+        {
+          "w": "adil",
+          "s": 2361,
+          "e": 2753
+        },
+        {
+          "w": "oynayacağım.\"",
+          "s": 2753,
+          "e": 3508
+        },
+        {
+          "w": "Niyet,",
+          "s": 4825,
+          "e": 5202
+        },
+        {
+          "w": "yeni",
+          "s": 5319,
+          "e": 5653
+        },
+        {
+          "w": "oyun",
+          "s": 5654,
+          "e": 5959
+        },
+        {
+          "w": "hazırlar.",
+          "s": 5959,
+          "e": 6656
+        },
+        {
+          "w": "Işık",
+          "s": 7921,
+          "e": 8255
+        },
+        {
+          "w": "yumuşak,",
+          "s": 8270,
+          "e": 8865
+        },
+        {
+          "w": "gölge",
+          "s": 8997,
+          "e": 9447
+        },
+        {
+          "w": "dosttur.",
+          "s": 9447,
+          "e": 10028
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p25.mp3",
+      "durationMs": 9352,
+      "matchRatio": 1.0,
+      "text": "Kısa bir oyun masalı okunur. Hikâyede top herkese ulaşır. Ritim, birlikte tutulur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kısa",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "bir",
+          "s": 442,
+          "e": 630
+        },
+        {
+          "w": "oyun",
+          "s": 631,
+          "e": 907
+        },
+        {
+          "w": "masalı",
+          "s": 922,
+          "e": 1343
+        },
+        {
+          "w": "okunur.",
+          "s": 1343,
+          "e": 1866
+        },
+        {
+          "w": "Hikâyede",
+          "s": 3110,
+          "e": 3822
+        },
+        {
+          "w": "top",
+          "s": 3837,
+          "e": 4098
+        },
+        {
+          "w": "herkese",
+          "s": 4113,
+          "e": 4636
+        },
+        {
+          "w": "ulaşır.",
+          "s": 4636,
+          "e": 5202
+        },
+        {
+          "w": "Ritim,",
+          "s": 6380,
+          "e": 6917
+        },
+        {
+          "w": "birlikte",
+          "s": 6991,
+          "e": 7572
+        },
+        {
+          "w": "tutulur.",
+          "s": 7572,
+          "e": 8095
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p26.mp3",
+      "durationMs": 12852,
+      "matchRatio": 1.0,
+      "text": "Su içer. Uyku öncesi beden rahatlar. Bugün topu paylaştı; izin, dostluğu korur. Yarın yine oynayacaklar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Su",
+          "s": 108,
+          "e": 326
+        },
+        {
+          "w": "içer.",
+          "s": 340,
+          "e": 848
+        },
+        {
+          "w": "Uyku",
+          "s": 2034,
+          "e": 2368
+        },
+        {
+          "w": "öncesi",
+          "s": 2383,
+          "e": 2978
+        },
+        {
+          "w": "beden",
+          "s": 2979,
+          "e": 3400
+        },
+        {
+          "w": "rahatlar.",
+          "s": 3401,
+          "e": 4084
+        },
+        {
+          "w": "Bugün",
+          "s": 5363,
+          "e": 5755
+        },
+        {
+          "w": "topu",
+          "s": 5755,
+          "e": 6045
+        },
+        {
+          "w": "paylaştı;",
+          "s": 6046,
+          "e": 6830
+        },
+        {
+          "w": "izin,",
+          "s": 7049,
+          "e": 7514
+        },
+        {
+          "w": "dostluğu",
+          "s": 7558,
+          "e": 8110
+        },
+        {
+          "w": "korur.",
+          "s": 8125,
+          "e": 8575
+        },
+        {
+          "w": "Yarın",
+          "s": 9781,
+          "e": 10173
+        },
+        {
+          "w": "yine",
+          "s": 10188,
+          "e": 10536
+        },
+        {
+          "w": "oynayacaklar.",
+          "s": 10552,
+          "e": 11525
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p27.mp3",
+      "durationMs": 8803,
+      "matchRatio": 1.0,
+      "text": "Dişler fırçalanır. Rutin, günü bağlar. Temizlik, sağlığın kapısıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dişler",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "fırçalanır.",
+          "s": 689,
+          "e": 1444
+        },
+        {
+          "w": "Rutin,",
+          "s": 2659,
+          "e": 3225
+        },
+        {
+          "w": "günü",
+          "s": 3299,
+          "e": 3647
+        },
+        {
+          "w": "bağlar.",
+          "s": 3648,
+          "e": 4229
+        },
+        {
+          "w": "Temizlik,",
+          "s": 5494,
+          "e": 6119
+        },
+        {
+          "w": "sağlığın",
+          "s": 6264,
+          "e": 6816
+        },
+        {
+          "w": "kapısıdır.",
+          "s": 6816,
+          "e": 7571
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p28.mp3",
+      "durationMs": 9587,
+      "matchRatio": 1.0,
+      "text": "Gece lambası yanar. Kırmızı top hayali yumuşakça döner. Hatıra, sonra anlatılır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gece",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "lambası",
+          "s": 471,
+          "e": 1096
+        },
+        {
+          "w": "yanar.",
+          "s": 1096,
+          "e": 1575
+        },
+        {
+          "w": "Kırmızı",
+          "s": 2863,
+          "e": 3371
+        },
+        {
+          "w": "top",
+          "s": 3372,
+          "e": 3633
+        },
+        {
+          "w": "hayali",
+          "s": 3648,
+          "e": 4127
+        },
+        {
+          "w": "yumuşakça",
+          "s": 4127,
+          "e": 4781
+        },
+        {
+          "w": "döner.",
+          "s": 4781,
+          "e": 5246
+        },
+        {
+          "w": "Hatıra,",
+          "s": 6482,
+          "e": 7063
+        },
+        {
+          "w": "sonra",
+          "s": 7122,
+          "e": 7558
+        },
+        {
+          "w": "anlatılır.",
+          "s": 7558,
+          "e": 8342
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p29.mp3",
+      "durationMs": 10606,
+      "matchRatio": 1.0,
+      "text": "Teşekkür eder: arkadaşa, öğretmene, topa. Şükran, oyunu tamamlar. Küçük iş, büyük düzendir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Teşekkür",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "eder:",
+          "s": 645,
+          "e": 1037
+        },
+        {
+          "w": "arkadaşa,",
+          "s": 1212,
+          "e": 1924
+        },
+        {
+          "w": "öğretmene,",
+          "s": 2026,
+          "e": 2665
+        },
+        {
+          "w": "topa.",
+          "s": 2768,
+          "e": 3145
+        },
+        {
+          "w": "Şükran,",
+          "s": 4345,
+          "e": 5013
+        },
+        {
+          "w": "oyunu",
+          "s": 5188,
+          "e": 5551
+        },
+        {
+          "w": "tamamlar.",
+          "s": 5552,
+          "e": 6249
+        },
+        {
+          "w": "Küçük",
+          "s": 7500,
+          "e": 7892
+        },
+        {
+          "w": "iş,",
+          "s": 7921,
+          "e": 8226
+        },
+        {
+          "w": "büyük",
+          "s": 8284,
+          "e": 8661
+        },
+        {
+          "w": "düzendir.",
+          "s": 8677,
+          "e": 9374
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_minikler_kirmizi_top/tr/audio/p30.mp3",
+      "durationMs": 8281,
+      "matchRatio": 1.0,
+      "text": "Fair play miniklerde de başlar. Çocuk uykuya dalar. İyi geceler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Fair",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "play",
+          "s": 471,
+          "e": 834
+        },
+        {
+          "w": "miniklerde",
+          "s": 834,
+          "e": 1488
+        },
+        {
+          "w": "de",
+          "s": 1488,
+          "e": 1633
+        },
+        {
+          "w": "başlar.",
+          "s": 1634,
+          "e": 2200
+        },
+        {
+          "w": "Çocuk",
+          "s": 3444,
+          "e": 3807
+        },
+        {
+          "w": "uykuya",
+          "s": 3822,
+          "e": 4301
+        },
+        {
+          "w": "dalar.",
+          "s": 4302,
+          "e": 4752
+        },
+        {
+          "w": "İyi",
+          "s": 6002,
+          "e": 6336
+        },
+        {
+          "w": "geceler.",
+          "s": 6337,
+          "e": 7020
+        }
+      ]
+    }
+  ]
+}

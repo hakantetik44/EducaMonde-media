@@ -1,0 +1,2319 @@
+{
+  "bookId": "tr_minikler_bayram_sabahi",
+  "language": "tr",
+  "title": "Bayram Sabahı",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p01.mp3",
+      "durationMs": 14263,
+      "matchRatio": 1.0,
+      "text": "Bayram sabahı evde tatlı bir telaş vardır. Anne sofrayı hazırlar, baba kapıyı süsler. Çocuk yeni giysisini giyer. Bugün özel bir gündür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bayram",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "sabahı",
+          "s": 616,
+          "e": 1110
+        },
+        {
+          "w": "evde",
+          "s": 1111,
+          "e": 1517
+        },
+        {
+          "w": "tatlı",
+          "s": 1532,
+          "e": 1895
+        },
+        {
+          "w": "bir",
+          "s": 1895,
+          "e": 2025
+        },
+        {
+          "w": "telaş",
+          "s": 2026,
+          "e": 2491
+        },
+        {
+          "w": "vardır.",
+          "s": 2491,
+          "e": 3057
+        },
+        {
+          "w": "Anne",
+          "s": 4244,
+          "e": 4563
+        },
+        {
+          "w": "sofrayı",
+          "s": 4563,
+          "e": 5086
+        },
+        {
+          "w": "hazırlar,",
+          "s": 5087,
+          "e": 5755
+        },
+        {
+          "w": "baba",
+          "s": 5886,
+          "e": 6234
+        },
+        {
+          "w": "kapıyı",
+          "s": 6235,
+          "e": 6641
+        },
+        {
+          "w": "süsler.",
+          "s": 6642,
+          "e": 7223
+        },
+        {
+          "w": "Çocuk",
+          "s": 8459,
+          "e": 8836
+        },
+        {
+          "w": "yeni",
+          "s": 8851,
+          "e": 9141
+        },
+        {
+          "w": "giysisini",
+          "s": 9142,
+          "e": 9810
+        },
+        {
+          "w": "giyer.",
+          "s": 9811,
+          "e": 10276
+        },
+        {
+          "w": "Bugün",
+          "s": 11497,
+          "e": 11889
+        },
+        {
+          "w": "özel",
+          "s": 11933,
+          "e": 12398
+        },
+        {
+          "w": "bir",
+          "s": 12398,
+          "e": 12514
+        },
+        {
+          "w": "gündür.",
+          "s": 12514,
+          "e": 13037
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p02.mp3",
+      "durationMs": 9691,
+      "matchRatio": 1.0,
+      "text": "Aynanın önünde düğmeler iliklenir. Saçlar taranır. Hazırlanmak, saygının ilk adımıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Aynanın",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "önünde",
+          "s": 645,
+          "e": 1095
+        },
+        {
+          "w": "düğmeler",
+          "s": 1096,
+          "e": 1677
+        },
+        {
+          "w": "iliklenir.",
+          "s": 1677,
+          "e": 2331
+        },
+        {
+          "w": "Saçlar",
+          "s": 3546,
+          "e": 4214
+        },
+        {
+          "w": "taranır.",
+          "s": 4215,
+          "e": 4767
+        },
+        {
+          "w": "Hazırlanmak,",
+          "s": 5959,
+          "e": 6831
+        },
+        {
+          "w": "saygının",
+          "s": 6933,
+          "e": 7514
+        },
+        {
+          "w": "ilk",
+          "s": 7543,
+          "e": 7790
+        },
+        {
+          "w": "adımıdır.",
+          "s": 7805,
+          "e": 8444
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p03.mp3",
+      "durationMs": 10971,
+      "matchRatio": 1.0,
+      "text": "Önce büyüklerin eli öpülür, hayır duaları alınır. Çocuk nazikçe eğilir. Saygı, kelimelerden önce duruştur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Önce",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "büyüklerin",
+          "s": 471,
+          "e": 1125
+        },
+        {
+          "w": "eli",
+          "s": 1140,
+          "e": 1358
+        },
+        {
+          "w": "öpülür,",
+          "s": 1358,
+          "e": 1910
+        },
+        {
+          "w": "hayır",
+          "s": 2084,
+          "e": 2447
+        },
+        {
+          "w": "duaları",
+          "s": 2448,
+          "e": 2898
+        },
+        {
+          "w": "alınır.",
+          "s": 2898,
+          "e": 3392
+        },
+        {
+          "w": "Çocuk",
+          "s": 4607,
+          "e": 4955
+        },
+        {
+          "w": "nazikçe",
+          "s": 4970,
+          "e": 5536
+        },
+        {
+          "w": "eğilir.",
+          "s": 5537,
+          "e": 6074
+        },
+        {
+          "w": "Saygı,",
+          "s": 7296,
+          "e": 7819
+        },
+        {
+          "w": "kelimelerden",
+          "s": 7877,
+          "e": 8778
+        },
+        {
+          "w": "önce",
+          "s": 8793,
+          "e": 9098
+        },
+        {
+          "w": "duruştur.",
+          "s": 9098,
+          "e": 9723
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p04.mp3",
+      "durationMs": 11024,
+      "matchRatio": 1.0,
+      "text": "Şeker ve lokum ikram edilir. Çocuk bir tane alır, teşekkür eder. Çok almak değil, paylaşmak bayramın ruhudur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Şeker",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "ve",
+          "s": 645,
+          "e": 790
+        },
+        {
+          "w": "lokum",
+          "s": 791,
+          "e": 1197
+        },
+        {
+          "w": "ikram",
+          "s": 1227,
+          "e": 1648
+        },
+        {
+          "w": "edilir.",
+          "s": 1648,
+          "e": 2113
+        },
+        {
+          "w": "Çocuk",
+          "s": 3343,
+          "e": 3662
+        },
+        {
+          "w": "bir",
+          "s": 3662,
+          "e": 3850
+        },
+        {
+          "w": "tane",
+          "s": 3851,
+          "e": 4243
+        },
+        {
+          "w": "alır,",
+          "s": 4244,
+          "e": 4592
+        },
+        {
+          "w": "teşekkür",
+          "s": 4680,
+          "e": 5275
+        },
+        {
+          "w": "eder.",
+          "s": 5276,
+          "e": 5697
+        },
+        {
+          "w": "Çok",
+          "s": 6875,
+          "e": 7093
+        },
+        {
+          "w": "almak",
+          "s": 7093,
+          "e": 7485
+        },
+        {
+          "w": "değil,",
+          "s": 7500,
+          "e": 7936
+        },
+        {
+          "w": "paylaşmak",
+          "s": 8023,
+          "e": 8691
+        },
+        {
+          "w": "bayramın",
+          "s": 8706,
+          "e": 9243
+        },
+        {
+          "w": "ruhudur.",
+          "s": 9244,
+          "e": 9781
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p05.mp3",
+      "durationMs": 12565,
+      "matchRatio": 1.0,
+      "text": "Komşuya gidilir. Kapı açılır, güler yüzle karşılanır. \"Bayramınız kutlu olsun.\" Ziyaret, kalpleri yakınlaştırır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Komşuya",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "gidilir.",
+          "s": 733,
+          "e": 1299
+        },
+        {
+          "w": "Kapı",
+          "s": 2470,
+          "e": 2746
+        },
+        {
+          "w": "açılır,",
+          "s": 2761,
+          "e": 3269
+        },
+        {
+          "w": "güler",
+          "s": 3372,
+          "e": 3851
+        },
+        {
+          "w": "yüzle",
+          "s": 3851,
+          "e": 4199
+        },
+        {
+          "w": "karşılanır.",
+          "s": 4200,
+          "e": 5028
+        },
+        {
+          "w": "\"Bayramınız",
+          "s": 6220,
+          "e": 6961
+        },
+        {
+          "w": "kutlu",
+          "s": 6976,
+          "e": 7324
+        },
+        {
+          "w": "olsun.\"",
+          "s": 7325,
+          "e": 7819
+        },
+        {
+          "w": "Ziyaret,",
+          "s": 9040,
+          "e": 9694
+        },
+        {
+          "w": "kalpleri",
+          "s": 9811,
+          "e": 10377
+        },
+        {
+          "w": "yakınlaştırır.",
+          "s": 10377,
+          "e": 11336
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p06.mp3",
+      "durationMs": 10083,
+      "matchRatio": 1.0,
+      "text": "Ayakkabılar kapıda çıkarılır. Ev sahibinin düzenine uyulur. Küçük nezaket, büyük rahatlıktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ayakkabılar",
+          "s": 108,
+          "e": 878
+        },
+        {
+          "w": "kapıda",
+          "s": 878,
+          "e": 1270
+        },
+        {
+          "w": "çıkarılır.",
+          "s": 1270,
+          "e": 1938
+        },
+        {
+          "w": "Ev",
+          "s": 3154,
+          "e": 3328
+        },
+        {
+          "w": "sahibinin",
+          "s": 3386,
+          "e": 4127
+        },
+        {
+          "w": "düzenine",
+          "s": 4127,
+          "e": 4708
+        },
+        {
+          "w": "uyulur.",
+          "s": 4709,
+          "e": 5246
+        },
+        {
+          "w": "Küçük",
+          "s": 6482,
+          "e": 6845
+        },
+        {
+          "w": "nezaket,",
+          "s": 6860,
+          "e": 7543
+        },
+        {
+          "w": "büyük",
+          "s": 7659,
+          "e": 8036
+        },
+        {
+          "w": "rahatlıktır.",
+          "s": 8037,
+          "e": 8850
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p07.mp3",
+      "durationMs": 10031,
+      "matchRatio": 1.0,
+      "text": "Küçük kardeşe bir oyuncak hediye edilir. Kardeş sevinir. Vermek, almaktan daha sıcak gelebilir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Küçük",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "kardeşe",
+          "s": 471,
+          "e": 1066
+        },
+        {
+          "w": "bir",
+          "s": 1067,
+          "e": 1241
+        },
+        {
+          "w": "oyuncak",
+          "s": 1241,
+          "e": 1735
+        },
+        {
+          "w": "hediye",
+          "s": 1736,
+          "e": 2128
+        },
+        {
+          "w": "edilir.",
+          "s": 2128,
+          "e": 2636
+        },
+        {
+          "w": "Kardeş",
+          "s": 3837,
+          "e": 4389
+        },
+        {
+          "w": "sevinir.",
+          "s": 4389,
+          "e": 4999
+        },
+        {
+          "w": "Vermek,",
+          "s": 6206,
+          "e": 6714
+        },
+        {
+          "w": "almaktan",
+          "s": 6831,
+          "e": 7470
+        },
+        {
+          "w": "daha",
+          "s": 7470,
+          "e": 7731
+        },
+        {
+          "w": "sıcak",
+          "s": 7732,
+          "e": 8124
+        },
+        {
+          "w": "gelebilir.",
+          "s": 8125,
+          "e": 8779
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p08.mp3",
+      "durationMs": 9691,
+      "matchRatio": 1.0,
+      "text": "Çay ve pasta ikram edilir. Çocuk bardağı iki elle tutar. Dikkat, sıcaklığa karşıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çay",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "ve",
+          "s": 442,
+          "e": 616
+        },
+        {
+          "w": "pasta",
+          "s": 631,
+          "e": 1110
+        },
+        {
+          "w": "ikram",
+          "s": 1111,
+          "e": 1576
+        },
+        {
+          "w": "edilir.",
+          "s": 1576,
+          "e": 2055
+        },
+        {
+          "w": "Çocuk",
+          "s": 3270,
+          "e": 3589
+        },
+        {
+          "w": "bardağı",
+          "s": 3590,
+          "e": 4200
+        },
+        {
+          "w": "iki",
+          "s": 4215,
+          "e": 4505
+        },
+        {
+          "w": "elle",
+          "s": 4505,
+          "e": 4868
+        },
+        {
+          "w": "tutar.",
+          "s": 4869,
+          "e": 5319
+        },
+        {
+          "w": "Dikkat,",
+          "s": 6555,
+          "e": 7078
+        },
+        {
+          "w": "sıcaklığa",
+          "s": 7136,
+          "e": 7790
+        },
+        {
+          "w": "karşıdır.",
+          "s": 7790,
+          "e": 8487
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p09.mp3",
+      "durationMs": 9744,
+      "matchRatio": 1.0,
+      "text": "Aile bir fotoğraf çektirir. Herkes gülümser. Hatıra, sonra anlatılacak bir mutluluktur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Aile",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "bir",
+          "s": 515,
+          "e": 674
+        },
+        {
+          "w": "fotoğraf",
+          "s": 675,
+          "e": 1256
+        },
+        {
+          "w": "çektirir.",
+          "s": 1285,
+          "e": 1968
+        },
+        {
+          "w": "Herkes",
+          "s": 3154,
+          "e": 3749
+        },
+        {
+          "w": "gülümser.",
+          "s": 3750,
+          "e": 4476
+        },
+        {
+          "w": "Hatıra,",
+          "s": 5726,
+          "e": 6278
+        },
+        {
+          "w": "sonra",
+          "s": 6308,
+          "e": 6729
+        },
+        {
+          "w": "anlatılacak",
+          "s": 6729,
+          "e": 7557
+        },
+        {
+          "w": "bir",
+          "s": 7558,
+          "e": 7717
+        },
+        {
+          "w": "mutluluktur.",
+          "s": 7718,
+          "e": 8473
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p10.mp3",
+      "durationMs": 12748,
+      "matchRatio": 1.0,
+      "text": "Ziyaret bitince ev toplanır. Tabaklar yıkanır. Bayram da düzen ister. Sorumluluk bayramı bozmaz, güzelleştirir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ziyaret",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "bitince",
+          "s": 733,
+          "e": 1270
+        },
+        {
+          "w": "ev",
+          "s": 1270,
+          "e": 1502
+        },
+        {
+          "w": "toplanır.",
+          "s": 1518,
+          "e": 2201
+        },
+        {
+          "w": "Tabaklar",
+          "s": 3430,
+          "e": 4025
+        },
+        {
+          "w": "yıkanır.",
+          "s": 4026,
+          "e": 4578
+        },
+        {
+          "w": "Bayram",
+          "s": 5784,
+          "e": 6292
+        },
+        {
+          "w": "da",
+          "s": 6308,
+          "e": 6438
+        },
+        {
+          "w": "düzen",
+          "s": 6438,
+          "e": 6859
+        },
+        {
+          "w": "ister.",
+          "s": 6860,
+          "e": 7412
+        },
+        {
+          "w": "Sorumluluk",
+          "s": 8648,
+          "e": 9273
+        },
+        {
+          "w": "bayramı",
+          "s": 9287,
+          "e": 9781
+        },
+        {
+          "w": "bozmaz,",
+          "s": 9781,
+          "e": 10376
+        },
+        {
+          "w": "güzelleştirir.",
+          "s": 10421,
+          "e": 11496
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p11.mp3",
+      "durationMs": 10318,
+      "matchRatio": 1.0,
+      "text": "Bir paket daha açılır: renkli boya kalemleri. Çocuk teşekkür eder. Teşekkür, hediyeyi tamamlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bir",
+          "s": 108,
+          "e": 340
+        },
+        {
+          "w": "paket",
+          "s": 355,
+          "e": 747
+        },
+        {
+          "w": "daha",
+          "s": 747,
+          "e": 1037
+        },
+        {
+          "w": "açılır:",
+          "s": 1038,
+          "e": 1561
+        },
+        {
+          "w": "renkli",
+          "s": 1808,
+          "e": 2287
+        },
+        {
+          "w": "boya",
+          "s": 2288,
+          "e": 2549
+        },
+        {
+          "w": "kalemleri.",
+          "s": 2550,
+          "e": 3276
+        },
+        {
+          "w": "Çocuk",
+          "s": 4505,
+          "e": 4839
+        },
+        {
+          "w": "teşekkür",
+          "s": 4854,
+          "e": 5464
+        },
+        {
+          "w": "eder.",
+          "s": 5465,
+          "e": 5886
+        },
+        {
+          "w": "Teşekkür,",
+          "s": 7063,
+          "e": 7760
+        },
+        {
+          "w": "hediyeyi",
+          "s": 7863,
+          "e": 8342
+        },
+        {
+          "w": "tamamlar.",
+          "s": 8343,
+          "e": 9040
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p12.mp3",
+      "durationMs": 11259,
+      "matchRatio": 1.0,
+      "text": "Kısa bir bayram resmi çizilir: güneş, aile, kapı süsü. Çizmek, günü saklar. Paylaşmak, gönlü ısıtır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kısa",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "bir",
+          "s": 398,
+          "e": 586
+        },
+        {
+          "w": "bayram",
+          "s": 587,
+          "e": 1066
+        },
+        {
+          "w": "resmi",
+          "s": 1067,
+          "e": 1459
+        },
+        {
+          "w": "çizilir:",
+          "s": 1474,
+          "e": 1997
+        },
+        {
+          "w": "güneş,",
+          "s": 2215,
+          "e": 2738
+        },
+        {
+          "w": "aile,",
+          "s": 2913,
+          "e": 3421
+        },
+        {
+          "w": "kapı",
+          "s": 3538,
+          "e": 3828
+        },
+        {
+          "w": "süsü.",
+          "s": 3829,
+          "e": 4265
+        },
+        {
+          "w": "Çizmek,",
+          "s": 5450,
+          "e": 5973
+        },
+        {
+          "w": "günü",
+          "s": 6061,
+          "e": 6395
+        },
+        {
+          "w": "saklar.",
+          "s": 6395,
+          "e": 6976
+        },
+        {
+          "w": "Paylaşmak,",
+          "s": 8212,
+          "e": 8967
+        },
+        {
+          "w": "gönlü",
+          "s": 9069,
+          "e": 9475
+        },
+        {
+          "w": "ısıtır.",
+          "s": 9476,
+          "e": 10028
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p13.mp3",
+      "durationMs": 11389,
+      "matchRatio": 1.0,
+      "text": "İkinci ziyarette merdivenler yavaş çıkılır. Acele yok; el ele yürümek vardır. Cesaret, küçük adımda büyür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İkinci",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "ziyarette",
+          "s": 573,
+          "e": 1256
+        },
+        {
+          "w": "merdivenler",
+          "s": 1256,
+          "e": 2142
+        },
+        {
+          "w": "yavaş",
+          "s": 2143,
+          "e": 2491
+        },
+        {
+          "w": "çıkılır.",
+          "s": 2491,
+          "e": 3043
+        },
+        {
+          "w": "Acele",
+          "s": 4287,
+          "e": 4723
+        },
+        {
+          "w": "yok;",
+          "s": 4723,
+          "e": 5028
+        },
+        {
+          "w": "el",
+          "s": 5334,
+          "e": 5479
+        },
+        {
+          "w": "ele",
+          "s": 5523,
+          "e": 5741
+        },
+        {
+          "w": "yürümek",
+          "s": 5741,
+          "e": 6147
+        },
+        {
+          "w": "vardır.",
+          "s": 6148,
+          "e": 6773
+        },
+        {
+          "w": "Cesaret,",
+          "s": 8081,
+          "e": 8822
+        },
+        {
+          "w": "küçük",
+          "s": 8953,
+          "e": 9330
+        },
+        {
+          "w": "adımda",
+          "s": 9331,
+          "e": 9767
+        },
+        {
+          "w": "büyür.",
+          "s": 9767,
+          "e": 10159
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p14.mp3",
+      "durationMs": 9561,
+      "matchRatio": 1.0,
+      "text": "Dede masal gibi eski bir bayram anlatır. Çocuk dinler. Dinlemek, hediyeden değerlidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dede",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "masal",
+          "s": 456,
+          "e": 950
+        },
+        {
+          "w": "gibi",
+          "s": 951,
+          "e": 1256
+        },
+        {
+          "w": "eski",
+          "s": 1270,
+          "e": 1676
+        },
+        {
+          "w": "bir",
+          "s": 1677,
+          "e": 1807
+        },
+        {
+          "w": "bayram",
+          "s": 1808,
+          "e": 2287
+        },
+        {
+          "w": "anlatır.",
+          "s": 2288,
+          "e": 2898
+        },
+        {
+          "w": "Çocuk",
+          "s": 4127,
+          "e": 4490
+        },
+        {
+          "w": "dinler.",
+          "s": 4505,
+          "e": 5071
+        },
+        {
+          "w": "Dinlemek,",
+          "s": 6293,
+          "e": 6859
+        },
+        {
+          "w": "hediyeden",
+          "s": 6976,
+          "e": 7601
+        },
+        {
+          "w": "değerlidir.",
+          "s": 7601,
+          "e": 8327
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p15.mp3",
+      "durationMs": 9169,
+      "matchRatio": 1.0,
+      "text": "Uzaktan ezan sesi duyulur. Ev bir an sessizleşir. Sessizlik de bir saygıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Uzaktan",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "ezan",
+          "s": 733,
+          "e": 1139
+        },
+        {
+          "w": "sesi",
+          "s": 1140,
+          "e": 1445
+        },
+        {
+          "w": "duyulur.",
+          "s": 1445,
+          "e": 1968
+        },
+        {
+          "w": "Ev",
+          "s": 3183,
+          "e": 3371
+        },
+        {
+          "w": "bir",
+          "s": 3430,
+          "e": 3662
+        },
+        {
+          "w": "an",
+          "s": 3662,
+          "e": 3923
+        },
+        {
+          "w": "sessizleşir.",
+          "s": 3924,
+          "e": 4883
+        },
+        {
+          "w": "Sessizlik",
+          "s": 6075,
+          "e": 6816
+        },
+        {
+          "w": "de",
+          "s": 6831,
+          "e": 7005
+        },
+        {
+          "w": "bir",
+          "s": 7005,
+          "e": 7164
+        },
+        {
+          "w": "saygıdır.",
+          "s": 7165,
+          "e": 7920
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p16.mp3",
+      "durationMs": 10057,
+      "matchRatio": 1.0,
+      "text": "Öğle sofrasında börek paylaşılır. Büyük dilim küçük kardeşe gider. Paylaşmak, gönlü doyurur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğle",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "sofrasında",
+          "s": 427,
+          "e": 1211
+        },
+        {
+          "w": "börek",
+          "s": 1212,
+          "e": 1560
+        },
+        {
+          "w": "paylaşılır.",
+          "s": 1576,
+          "e": 2389
+        },
+        {
+          "w": "Büyük",
+          "s": 3619,
+          "e": 3967
+        },
+        {
+          "w": "dilim",
+          "s": 3982,
+          "e": 4316
+        },
+        {
+          "w": "küçük",
+          "s": 4331,
+          "e": 4708
+        },
+        {
+          "w": "kardeşe",
+          "s": 4723,
+          "e": 5289
+        },
+        {
+          "w": "gider.",
+          "s": 5290,
+          "e": 5784
+        },
+        {
+          "w": "Paylaşmak,",
+          "s": 7005,
+          "e": 7775
+        },
+        {
+          "w": "gönlü",
+          "s": 7863,
+          "e": 8284
+        },
+        {
+          "w": "doyurur.",
+          "s": 8284,
+          "e": 8792
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p17.mp3",
+      "durationMs": 10083,
+      "matchRatio": 1.0,
+      "text": "Yemekten sonra eller yıkanır. Temizlik, bayramın görünmeyen süsüdür. Yardım, eli uzatır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yemekten",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "sonra",
+          "s": 733,
+          "e": 1139
+        },
+        {
+          "w": "eller",
+          "s": 1140,
+          "e": 1677
+        },
+        {
+          "w": "yıkanır.",
+          "s": 1677,
+          "e": 2200
+        },
+        {
+          "w": "Temizlik,",
+          "s": 3415,
+          "e": 4025
+        },
+        {
+          "w": "bayramın",
+          "s": 4186,
+          "e": 4767
+        },
+        {
+          "w": "görünmeyen",
+          "s": 4781,
+          "e": 5464
+        },
+        {
+          "w": "süsüdür.",
+          "s": 5465,
+          "e": 6017
+        },
+        {
+          "w": "Yardım,",
+          "s": 7209,
+          "e": 7819
+        },
+        {
+          "w": "eli",
+          "s": 7994,
+          "e": 8241
+        },
+        {
+          "w": "uzatır.",
+          "s": 8241,
+          "e": 8836
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p18.mp3",
+      "durationMs": 9430,
+      "matchRatio": 1.0,
+      "text": "Evde yumuşak bir şarkı açılır. Ayaklar hafifçe tempo tutar. Neşe, gürültü değildir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Evde",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "yumuşak",
+          "s": 500,
+          "e": 1023
+        },
+        {
+          "w": "bir",
+          "s": 1023,
+          "e": 1153
+        },
+        {
+          "w": "şarkı",
+          "s": 1154,
+          "e": 1560
+        },
+        {
+          "w": "açılır.",
+          "s": 1561,
+          "e": 2113
+        },
+        {
+          "w": "Ayaklar",
+          "s": 3328,
+          "e": 3909
+        },
+        {
+          "w": "hafifçe",
+          "s": 3909,
+          "e": 4461
+        },
+        {
+          "w": "tempo",
+          "s": 4462,
+          "e": 4912
+        },
+        {
+          "w": "tutar.",
+          "s": 4912,
+          "e": 5362
+        },
+        {
+          "w": "Neşe,",
+          "s": 6584,
+          "e": 7020
+        },
+        {
+          "w": "gürültü",
+          "s": 7034,
+          "e": 7528
+        },
+        {
+          "w": "değildir.",
+          "s": 7529,
+          "e": 8168
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p19.mp3",
+      "durationMs": 9143,
+      "matchRatio": 1.0,
+      "text": "Pencereden mahalle süsleri görünür. Bayraklar ve ışıklar. Dünya da bayramı bilir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pencereden",
+          "s": 108,
+          "e": 849
+        },
+        {
+          "w": "mahalle",
+          "s": 849,
+          "e": 1357
+        },
+        {
+          "w": "süsleri",
+          "s": 1358,
+          "e": 1866
+        },
+        {
+          "w": "görünür.",
+          "s": 1866,
+          "e": 2403
+        },
+        {
+          "w": "Bayraklar",
+          "s": 3619,
+          "e": 4360
+        },
+        {
+          "w": "ve",
+          "s": 4360,
+          "e": 4505
+        },
+        {
+          "w": "ışıklar.",
+          "s": 4520,
+          "e": 5174
+        },
+        {
+          "w": "Dünya",
+          "s": 6409,
+          "e": 6801
+        },
+        {
+          "w": "da",
+          "s": 6802,
+          "e": 6947
+        },
+        {
+          "w": "bayramı",
+          "s": 6947,
+          "e": 7484
+        },
+        {
+          "w": "bilir.",
+          "s": 7485,
+          "e": 7921
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p20.mp3",
+      "durationMs": 10710,
+      "matchRatio": 1.0,
+      "text": "Arkadaş kapıya uğrar. İki çocuk bayram şekeri paylaşır. Dostluk, paketin içinde değildir; elde büyür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Arkadaş",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "kapıya",
+          "s": 733,
+          "e": 1139
+        },
+        {
+          "w": "uğrar.",
+          "s": 1140,
+          "e": 1634
+        },
+        {
+          "w": "İki",
+          "s": 2877,
+          "e": 3153
+        },
+        {
+          "w": "çocuk",
+          "s": 3168,
+          "e": 3502
+        },
+        {
+          "w": "bayram",
+          "s": 3517,
+          "e": 4025
+        },
+        {
+          "w": "şekeri",
+          "s": 4026,
+          "e": 4462
+        },
+        {
+          "w": "paylaşır.",
+          "s": 4462,
+          "e": 5159
+        },
+        {
+          "w": "Dostluk,",
+          "s": 6366,
+          "e": 6903
+        },
+        {
+          "w": "paketin",
+          "s": 6991,
+          "e": 7514
+        },
+        {
+          "w": "içinde",
+          "s": 7514,
+          "e": 7891
+        },
+        {
+          "w": "değildir;",
+          "s": 7892,
+          "e": 8502
+        },
+        {
+          "w": "elde",
+          "s": 8750,
+          "e": 9098
+        },
+        {
+          "w": "büyür.",
+          "s": 9098,
+          "e": 9461
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p21.mp3",
+      "durationMs": 10710,
+      "matchRatio": 1.0,
+      "text": "Kutular katlanır, süsler dikkatle kaldırılır. Yarın da düzenli bir ev bekler. Yarın yeniden denenecektir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kutular",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "katlanır,",
+          "s": 544,
+          "e": 1169
+        },
+        {
+          "w": "süsler",
+          "s": 1329,
+          "e": 1895
+        },
+        {
+          "w": "dikkatle",
+          "s": 1895,
+          "e": 2389
+        },
+        {
+          "w": "kaldırılır.",
+          "s": 2390,
+          "e": 3116
+        },
+        {
+          "w": "Yarın",
+          "s": 4316,
+          "e": 4679
+        },
+        {
+          "w": "da",
+          "s": 4680,
+          "e": 4839
+        },
+        {
+          "w": "düzenli",
+          "s": 4840,
+          "e": 5363
+        },
+        {
+          "w": "bir",
+          "s": 5363,
+          "e": 5522
+        },
+        {
+          "w": "ev",
+          "s": 5523,
+          "e": 5711
+        },
+        {
+          "w": "bekler.",
+          "s": 5712,
+          "e": 6278
+        },
+        {
+          "w": "Yarın",
+          "s": 7485,
+          "e": 7906
+        },
+        {
+          "w": "yeniden",
+          "s": 7921,
+          "e": 8473
+        },
+        {
+          "w": "denenecektir.",
+          "s": 8473,
+          "e": 9446
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p22.mp3",
+      "durationMs": 13375,
+      "matchRatio": 1.0,
+      "text": "Çocuk güne dair üç şey söyler: el öptüm, ziyaret ettim, teşekkür ettim. Kelimeler, bayramı kalıcı kılar. Bu duygu adı konunca küçülür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çocuk",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "güne",
+          "s": 442,
+          "e": 718
+        },
+        {
+          "w": "dair",
+          "s": 718,
+          "e": 1110
+        },
+        {
+          "w": "üç",
+          "s": 1111,
+          "e": 1299
+        },
+        {
+          "w": "şey",
+          "s": 1314,
+          "e": 1575
+        },
+        {
+          "w": "söyler:",
+          "s": 1576,
+          "e": 2142
+        },
+        {
+          "w": "el",
+          "s": 2375,
+          "e": 2549
+        },
+        {
+          "w": "öptüm,",
+          "s": 2593,
+          "e": 3058
+        },
+        {
+          "w": "ziyaret",
+          "s": 3233,
+          "e": 3770
+        },
+        {
+          "w": "ettim,",
+          "s": 3770,
+          "e": 4220
+        },
+        {
+          "w": "teşekkür",
+          "s": 4352,
+          "e": 4904
+        },
+        {
+          "w": "ettim.",
+          "s": 4904,
+          "e": 5340
+        },
+        {
+          "w": "Kelimeler,",
+          "s": 6671,
+          "e": 7354
+        },
+        {
+          "w": "bayramı",
+          "s": 7470,
+          "e": 8022
+        },
+        {
+          "w": "kalıcı",
+          "s": 8023,
+          "e": 8429
+        },
+        {
+          "w": "kılar.",
+          "s": 8430,
+          "e": 8866
+        },
+        {
+          "w": "Bu",
+          "s": 10130,
+          "e": 10333
+        },
+        {
+          "w": "duygu",
+          "s": 10334,
+          "e": 10740
+        },
+        {
+          "w": "adı",
+          "s": 10741,
+          "e": 11017
+        },
+        {
+          "w": "konunca",
+          "s": 11017,
+          "e": 11511
+        },
+        {
+          "w": "küçülür.",
+          "s": 11511,
+          "e": 12121
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p23.mp3",
+      "durationMs": 9352,
+      "matchRatio": 1.0,
+      "text": "Akşam ışıkları yumuşar. Çocuk yorganına girer. \"Bayram kalpte kalır,\" der anne.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Akşam",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "ışıkları",
+          "s": 573,
+          "e": 1154
+        },
+        {
+          "w": "yumuşar.",
+          "s": 1154,
+          "e": 1793
+        },
+        {
+          "w": "Çocuk",
+          "s": 3052,
+          "e": 3415
+        },
+        {
+          "w": "yorganına",
+          "s": 3430,
+          "e": 4084
+        },
+        {
+          "w": "girer.",
+          "s": 4084,
+          "e": 4563
+        },
+        {
+          "w": "\"Bayram",
+          "s": 5799,
+          "e": 6278
+        },
+        {
+          "w": "kalpte",
+          "s": 6279,
+          "e": 6744
+        },
+        {
+          "w": "kalır,\"",
+          "s": 6744,
+          "e": 7180
+        },
+        {
+          "w": "der",
+          "s": 7354,
+          "e": 7688
+        },
+        {
+          "w": "anne.",
+          "s": 7688,
+          "e": 8094
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p24.mp3",
+      "durationMs": 11337,
+      "matchRatio": 1.0,
+      "text": "Yıldızlara bakar: \"Yarın yine nazik olacağım.\" Niyet, yeni bir sabah hazırlar. Işık yumuşak, gölge dosttur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yıldızlara",
+          "s": 108,
+          "e": 820
+        },
+        {
+          "w": "bakar:",
+          "s": 820,
+          "e": 1314
+        },
+        {
+          "w": "\"Yarın",
+          "s": 1663,
+          "e": 2040
+        },
+        {
+          "w": "yine",
+          "s": 2041,
+          "e": 2375
+        },
+        {
+          "w": "nazik",
+          "s": 2375,
+          "e": 2840
+        },
+        {
+          "w": "olacağım.\"",
+          "s": 2840,
+          "e": 3450
+        },
+        {
+          "w": "Niyet,",
+          "s": 4752,
+          "e": 5115
+        },
+        {
+          "w": "yeni",
+          "s": 5247,
+          "e": 5552
+        },
+        {
+          "w": "bir",
+          "s": 5552,
+          "e": 5726
+        },
+        {
+          "w": "sabah",
+          "s": 5726,
+          "e": 6118
+        },
+        {
+          "w": "hazırlar.",
+          "s": 6119,
+          "e": 6773
+        },
+        {
+          "w": "Işık",
+          "s": 8008,
+          "e": 8342
+        },
+        {
+          "w": "yumuşak,",
+          "s": 8357,
+          "e": 8952
+        },
+        {
+          "w": "gölge",
+          "s": 9084,
+          "e": 9534
+        },
+        {
+          "w": "dosttur.",
+          "s": 9534,
+          "e": 10115
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p25.mp3",
+      "durationMs": 9430,
+      "matchRatio": 1.0,
+      "text": "Çoraplar düzgünce konur. Giysi askıya asılır. Özen, bayramdan sonraya da kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çoraplar",
+          "s": 108,
+          "e": 762
+        },
+        {
+          "w": "düzgünce",
+          "s": 762,
+          "e": 1372
+        },
+        {
+          "w": "konur.",
+          "s": 1372,
+          "e": 1822
+        },
+        {
+          "w": "Giysi",
+          "s": 3052,
+          "e": 3502
+        },
+        {
+          "w": "askıya",
+          "s": 3531,
+          "e": 4112
+        },
+        {
+          "w": "asılır.",
+          "s": 4113,
+          "e": 4679
+        },
+        {
+          "w": "Özen,",
+          "s": 5886,
+          "e": 6351
+        },
+        {
+          "w": "bayramdan",
+          "s": 6395,
+          "e": 7121
+        },
+        {
+          "w": "sonraya",
+          "s": 7122,
+          "e": 7587
+        },
+        {
+          "w": "da",
+          "s": 7587,
+          "e": 7703
+        },
+        {
+          "w": "kalır.",
+          "s": 7718,
+          "e": 8168
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p26.mp3",
+      "durationMs": 8908,
+      "matchRatio": 1.0,
+      "text": "Sıcak süt içilir. Göz kapakları ağırlaşır. Huzur, karnı ve kalbi ısıtır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sıcak",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "süt",
+          "s": 587,
+          "e": 848
+        },
+        {
+          "w": "içilir.",
+          "s": 849,
+          "e": 1357
+        },
+        {
+          "w": "Göz",
+          "s": 2543,
+          "e": 2862
+        },
+        {
+          "w": "kapakları",
+          "s": 2863,
+          "e": 3488
+        },
+        {
+          "w": "ağırlaşır.",
+          "s": 3488,
+          "e": 4287
+        },
+        {
+          "w": "Huzur,",
+          "s": 5450,
+          "e": 5915
+        },
+        {
+          "w": "karnı",
+          "s": 6031,
+          "e": 6496
+        },
+        {
+          "w": "ve",
+          "s": 6497,
+          "e": 6656
+        },
+        {
+          "w": "kalbi",
+          "s": 6656,
+          "e": 7077
+        },
+        {
+          "w": "ısıtır.",
+          "s": 7078,
+          "e": 7659
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p27.mp3",
+      "durationMs": 8960,
+      "matchRatio": 1.0,
+      "text": "Kısa bir bayram masalı okunur. Ses yumuşaktır. Hikâye, uykuya el verir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kısa",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "bir",
+          "s": 427,
+          "e": 630
+        },
+        {
+          "w": "bayram",
+          "s": 631,
+          "e": 1125
+        },
+        {
+          "w": "masalı",
+          "s": 1125,
+          "e": 1531
+        },
+        {
+          "w": "okunur.",
+          "s": 1532,
+          "e": 2055
+        },
+        {
+          "w": "Ses",
+          "s": 3299,
+          "e": 3705
+        },
+        {
+          "w": "yumuşaktır.",
+          "s": 3720,
+          "e": 4577
+        },
+        {
+          "w": "Hikâye,",
+          "s": 5770,
+          "e": 6424
+        },
+        {
+          "w": "uykuya",
+          "s": 6526,
+          "e": 7005
+        },
+        {
+          "w": "el",
+          "s": 7005,
+          "e": 7281
+        },
+        {
+          "w": "verir.",
+          "s": 7281,
+          "e": 7717
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p28.mp3",
+      "durationMs": 9482,
+      "matchRatio": 1.0,
+      "text": "Gece lambası küçük bir yıldız gibi yanar. Karanlık dosttur. Hatıra, sonra anlatılır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gece",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "lambası",
+          "s": 442,
+          "e": 1067
+        },
+        {
+          "w": "küçük",
+          "s": 1081,
+          "e": 1473
+        },
+        {
+          "w": "bir",
+          "s": 1474,
+          "e": 1677
+        },
+        {
+          "w": "yıldız",
+          "s": 1677,
+          "e": 2127
+        },
+        {
+          "w": "gibi",
+          "s": 2128,
+          "e": 2375
+        },
+        {
+          "w": "yanar.",
+          "s": 2375,
+          "e": 2811
+        },
+        {
+          "w": "Karanlık",
+          "s": 4040,
+          "e": 4563
+        },
+        {
+          "w": "dosttur.",
+          "s": 4578,
+          "e": 5173
+        },
+        {
+          "w": "Hatıra,",
+          "s": 6380,
+          "e": 6961
+        },
+        {
+          "w": "sonra",
+          "s": 7020,
+          "e": 7456
+        },
+        {
+          "w": "anlatılır.",
+          "s": 7456,
+          "e": 8240
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p29.mp3",
+      "durationMs": 12199,
+      "matchRatio": 1.0,
+      "text": "Çocuk fısıldar: \"Bugün eli öptüm, şeker ikram ettim, komşuya gittim.\" Sevgi, listelenir. Küçük iş, büyük düzendir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çocuk",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "fısıldar:",
+          "s": 427,
+          "e": 1081
+        },
+        {
+          "w": "\"Bugün",
+          "s": 1270,
+          "e": 1662
+        },
+        {
+          "w": "eli",
+          "s": 1677,
+          "e": 1865
+        },
+        {
+          "w": "öptüm,",
+          "s": 1866,
+          "e": 2345
+        },
+        {
+          "w": "şeker",
+          "s": 2550,
+          "e": 2986
+        },
+        {
+          "w": "ikram",
+          "s": 2986,
+          "e": 3392
+        },
+        {
+          "w": "ettim,",
+          "s": 3393,
+          "e": 3814
+        },
+        {
+          "w": "komşuya",
+          "s": 3974,
+          "e": 4526
+        },
+        {
+          "w": "gittim.\"",
+          "s": 4526,
+          "e": 5049
+        },
+        {
+          "w": "Sevgi,",
+          "s": 6395,
+          "e": 6976
+        },
+        {
+          "w": "listelenir.",
+          "s": 7078,
+          "e": 7921
+        },
+        {
+          "w": "Küçük",
+          "s": 9098,
+          "e": 9490
+        },
+        {
+          "w": "iş,",
+          "s": 9520,
+          "e": 9825
+        },
+        {
+          "w": "büyük",
+          "s": 9883,
+          "e": 10260
+        },
+        {
+          "w": "düzendir.",
+          "s": 10276,
+          "e": 10973
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_minikler_bayram_sabahi/tr/audio/p30.mp3",
+      "durationMs": 13192,
+      "matchRatio": 1.0,
+      "text": "Uyku gelir. Bayram biter ama sevgi kalır. Çocuk yorganın altında gülümser: yarın yine paylaşacağız. İyi geceler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Uyku",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "gelir.",
+          "s": 427,
+          "e": 906
+        },
+        {
+          "w": "Bayram",
+          "s": 2093,
+          "e": 2601
+        },
+        {
+          "w": "biter",
+          "s": 2601,
+          "e": 3051
+        },
+        {
+          "w": "ama",
+          "s": 3125,
+          "e": 3372
+        },
+        {
+          "w": "sevgi",
+          "s": 3372,
+          "e": 3764
+        },
+        {
+          "w": "kalır.",
+          "s": 3764,
+          "e": 4229
+        },
+        {
+          "w": "Çocuk",
+          "s": 5450,
+          "e": 5755
+        },
+        {
+          "w": "yorganın",
+          "s": 5770,
+          "e": 6307
+        },
+        {
+          "w": "altında",
+          "s": 6322,
+          "e": 6859
+        },
+        {
+          "w": "gülümser:",
+          "s": 6860,
+          "e": 7543
+        },
+        {
+          "w": "yarın",
+          "s": 7848,
+          "e": 8211
+        },
+        {
+          "w": "yine",
+          "s": 8212,
+          "e": 8502
+        },
+        {
+          "w": "paylaşacağız.",
+          "s": 8517,
+          "e": 9519
+        },
+        {
+          "w": "İyi",
+          "s": 10915,
+          "e": 11249
+        },
+        {
+          "w": "geceler.",
+          "s": 11250,
+          "e": 11933
+        }
+      ]
+    }
+  ]
+}

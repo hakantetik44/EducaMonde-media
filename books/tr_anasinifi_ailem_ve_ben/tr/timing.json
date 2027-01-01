@@ -1,0 +1,1969 @@
+{
+  "bookId": "tr_anasinifi_ailem_ve_ben",
+  "language": "tr",
+  "title": "Ailem ve Ben",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p01.mp3",
+      "durationMs": 14655,
+      "matchRatio": 1.0,
+      "text": "Yağmur sabah aile fotoğrafına bakar. Anne, baba, kardeş ve o vardır. Öğretmen der: \"Bugün ailemizi anlatacağız.\" Yağmur gülümser.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yağmur",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "sabah",
+          "s": 587,
+          "e": 1008
+        },
+        {
+          "w": "aile",
+          "s": 1023,
+          "e": 1488
+        },
+        {
+          "w": "fotoğrafına",
+          "s": 1488,
+          "e": 2200
+        },
+        {
+          "w": "bakar.",
+          "s": 2201,
+          "e": 2680
+        },
+        {
+          "w": "Anne,",
+          "s": 3968,
+          "e": 4389
+        },
+        {
+          "w": "baba,",
+          "s": 4404,
+          "e": 4825
+        },
+        {
+          "w": "kardeş",
+          "s": 4941,
+          "e": 5580
+        },
+        {
+          "w": "ve",
+          "s": 5581,
+          "e": 5726
+        },
+        {
+          "w": "o",
+          "s": 5741,
+          "e": 5915
+        },
+        {
+          "w": "vardır.",
+          "s": 5915,
+          "e": 6496
+        },
+        {
+          "w": "Öğretmen",
+          "s": 7674,
+          "e": 8313
+        },
+        {
+          "w": "der:",
+          "s": 8313,
+          "e": 8603
+        },
+        {
+          "w": "\"Bugün",
+          "s": 8837,
+          "e": 9243
+        },
+        {
+          "w": "ailemizi",
+          "s": 9258,
+          "e": 9926
+        },
+        {
+          "w": "anlatacağız.\"",
+          "s": 9927,
+          "e": 10900
+        },
+        {
+          "w": "Yağmur",
+          "s": 12122,
+          "e": 12659
+        },
+        {
+          "w": "gülümser.",
+          "s": 12659,
+          "e": 13371
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p02.mp3",
+      "durationMs": 9718,
+      "matchRatio": 1.0,
+      "text": "Anne sabah kahvaltıyı hazırlar. Yağmur peçete dağıtır. Yardım, sevginin eli gibidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Anne",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "sabah",
+          "s": 427,
+          "e": 848
+        },
+        {
+          "w": "kahvaltıyı",
+          "s": 863,
+          "e": 1647
+        },
+        {
+          "w": "hazırlar.",
+          "s": 1648,
+          "e": 2302
+        },
+        {
+          "w": "Yağmur",
+          "s": 3604,
+          "e": 4069
+        },
+        {
+          "w": "peçete",
+          "s": 4069,
+          "e": 4519
+        },
+        {
+          "w": "dağıtır.",
+          "s": 4520,
+          "e": 5130
+        },
+        {
+          "w": "Yardım,",
+          "s": 6322,
+          "e": 6888
+        },
+        {
+          "w": "sevginin",
+          "s": 6976,
+          "e": 7630
+        },
+        {
+          "w": "eli",
+          "s": 7645,
+          "e": 7877
+        },
+        {
+          "w": "gibidir.",
+          "s": 7877,
+          "e": 8429
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p03.mp3",
+      "durationMs": 9874,
+      "matchRatio": 1.0,
+      "text": "Baba ayakkabı bağcığını gösterir. Yağmur dener, başarır. Öğretmek, ailenin dersidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Baba",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "ayakkabı",
+          "s": 427,
+          "e": 1022
+        },
+        {
+          "w": "bağcığını",
+          "s": 1023,
+          "e": 1633
+        },
+        {
+          "w": "gösterir.",
+          "s": 1634,
+          "e": 2317
+        },
+        {
+          "w": "Yağmur",
+          "s": 3517,
+          "e": 4040
+        },
+        {
+          "w": "dener,",
+          "s": 4040,
+          "e": 4534
+        },
+        {
+          "w": "başarır.",
+          "s": 4636,
+          "e": 5304
+        },
+        {
+          "w": "Öğretmek,",
+          "s": 6497,
+          "e": 7122
+        },
+        {
+          "w": "ailenin",
+          "s": 7311,
+          "e": 7877
+        },
+        {
+          "w": "dersidir.",
+          "s": 7877,
+          "e": 8632
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p04.mp3",
+      "durationMs": 9796,
+      "matchRatio": 1.0,
+      "text": "Kardeş oyuncağı ister. Yağmur sırayla oynamayı önerir. Kardeşlik, paylaşmayı büyütür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kardeş",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "oyuncağı",
+          "s": 675,
+          "e": 1183
+        },
+        {
+          "w": "ister.",
+          "s": 1183,
+          "e": 1735
+        },
+        {
+          "w": "Yağmur",
+          "s": 2950,
+          "e": 3444
+        },
+        {
+          "w": "sırayla",
+          "s": 3444,
+          "e": 3981
+        },
+        {
+          "w": "oynamayı",
+          "s": 3997,
+          "e": 4592
+        },
+        {
+          "w": "önerir.",
+          "s": 4593,
+          "e": 5145
+        },
+        {
+          "w": "Kardeşlik,",
+          "s": 6337,
+          "e": 7150
+        },
+        {
+          "w": "paylaşmayı",
+          "s": 7281,
+          "e": 8065
+        },
+        {
+          "w": "büyütür.",
+          "s": 8066,
+          "e": 8574
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p05.mp3",
+      "durationMs": 8647,
+      "matchRatio": 1.0,
+      "text": "Dede hikâye anlatır. Yağmur dizine oturur. Dinlemek, büyüğe saygıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dede",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "hikâye",
+          "s": 486,
+          "e": 1023
+        },
+        {
+          "w": "anlatır.",
+          "s": 1023,
+          "e": 1691
+        },
+        {
+          "w": "Yağmur",
+          "s": 2921,
+          "e": 3444
+        },
+        {
+          "w": "dizine",
+          "s": 3444,
+          "e": 3894
+        },
+        {
+          "w": "oturur.",
+          "s": 3895,
+          "e": 4389
+        },
+        {
+          "w": "Dinlemek,",
+          "s": 5595,
+          "e": 6176
+        },
+        {
+          "w": "büyüğe",
+          "s": 6279,
+          "e": 6715
+        },
+        {
+          "w": "saygıdır.",
+          "s": 6715,
+          "e": 7441
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p06.mp3",
+      "durationMs": 8882,
+      "matchRatio": 1.0,
+      "text": "Nine çorba koyar. Yağmur \"teşekkür ederim,\" der. Söz, sofrayı ısıtır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Nine",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "çorba",
+          "s": 471,
+          "e": 921
+        },
+        {
+          "w": "koyar.",
+          "s": 936,
+          "e": 1444
+        },
+        {
+          "w": "Yağmur",
+          "s": 2718,
+          "e": 3183
+        },
+        {
+          "w": "\"teşekkür",
+          "s": 3183,
+          "e": 3764
+        },
+        {
+          "w": "ederim,\"",
+          "s": 3764,
+          "e": 4200
+        },
+        {
+          "w": "der.",
+          "s": 4345,
+          "e": 4781
+        },
+        {
+          "w": "Söz,",
+          "s": 5973,
+          "e": 6452
+        },
+        {
+          "w": "sofrayı",
+          "s": 6526,
+          "e": 7092
+        },
+        {
+          "w": "ısıtır.",
+          "s": 7093,
+          "e": 7645
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p07.mp3",
+      "durationMs": 11285,
+      "matchRatio": 1.0,
+      "text": "Evdeki odalar gezilir: mutfak, salon, yatak odası. Yağmur her odanın işini söyler. Ev, ortak gemidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Evdeki",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "odalar",
+          "s": 587,
+          "e": 1037
+        },
+        {
+          "w": "gezilir:",
+          "s": 1038,
+          "e": 1575
+        },
+        {
+          "w": "mutfak,",
+          "s": 1823,
+          "e": 2346
+        },
+        {
+          "w": "salon,",
+          "s": 2477,
+          "e": 3014
+        },
+        {
+          "w": "yatak",
+          "s": 3116,
+          "e": 3435
+        },
+        {
+          "w": "odası.",
+          "s": 3436,
+          "e": 3930
+        },
+        {
+          "w": "Yağmur",
+          "s": 5130,
+          "e": 5653
+        },
+        {
+          "w": "her",
+          "s": 5654,
+          "e": 5959
+        },
+        {
+          "w": "odanın",
+          "s": 5959,
+          "e": 6395
+        },
+        {
+          "w": "işini",
+          "s": 6424,
+          "e": 6787
+        },
+        {
+          "w": "söyler.",
+          "s": 6787,
+          "e": 7397
+        },
+        {
+          "w": "Ev,",
+          "s": 8619,
+          "e": 8880
+        },
+        {
+          "w": "ortak",
+          "s": 9026,
+          "e": 9462
+        },
+        {
+          "w": "gemidir.",
+          "s": 9476,
+          "e": 10057
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p08.mp3",
+      "durationMs": 9352,
+      "matchRatio": 1.0,
+      "text": "Ortak temizlik: Yağmur oyuncakları toplar, kardeş minderleri dizer. İş bölünür, yük hafifler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ortak",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "temizlik:",
+          "s": 573,
+          "e": 1168
+        },
+        {
+          "w": "Yağmur",
+          "s": 1459,
+          "e": 1865
+        },
+        {
+          "w": "oyuncakları",
+          "s": 1881,
+          "e": 2549
+        },
+        {
+          "w": "toplar,",
+          "s": 2550,
+          "e": 3073
+        },
+        {
+          "w": "kardeş",
+          "s": 3218,
+          "e": 3784
+        },
+        {
+          "w": "minderleri",
+          "s": 3785,
+          "e": 4395
+        },
+        {
+          "w": "dizer.",
+          "s": 4395,
+          "e": 4903
+        },
+        {
+          "w": "İş",
+          "s": 6119,
+          "e": 6322
+        },
+        {
+          "w": "bölünür,",
+          "s": 6395,
+          "e": 6961
+        },
+        {
+          "w": "yük",
+          "s": 7122,
+          "e": 7383
+        },
+        {
+          "w": "hafifler.",
+          "s": 7383,
+          "e": 8080
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p09.mp3",
+      "durationMs": 11337,
+      "matchRatio": 1.0,
+      "text": "Sofra kurulur. Tabaklar eşit konur. Yağmur ekmek sepetini taşır. Sofra, ailenin çemberidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sofra",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "kurulur.",
+          "s": 573,
+          "e": 1139
+        },
+        {
+          "w": "Tabaklar",
+          "s": 2340,
+          "e": 2935
+        },
+        {
+          "w": "eşit",
+          "s": 2936,
+          "e": 3270
+        },
+        {
+          "w": "konur.",
+          "s": 3284,
+          "e": 3705
+        },
+        {
+          "w": "Yağmur",
+          "s": 4927,
+          "e": 5392
+        },
+        {
+          "w": "ekmek",
+          "s": 5392,
+          "e": 5784
+        },
+        {
+          "w": "sepetini",
+          "s": 5784,
+          "e": 6350
+        },
+        {
+          "w": "taşır.",
+          "s": 6366,
+          "e": 6845
+        },
+        {
+          "w": "Sofra,",
+          "s": 8037,
+          "e": 8618
+        },
+        {
+          "w": "ailenin",
+          "s": 8706,
+          "e": 9301
+        },
+        {
+          "w": "çemberidir.",
+          "s": 9302,
+          "e": 10115
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p10.mp3",
+      "durationMs": 9404,
+      "matchRatio": 1.0,
+      "text": "Herkes gününü anlatır. Yağmur sırasını bekler. Dinlemek, konuşmak kadar değerlidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Herkes",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "gününü",
+          "s": 704,
+          "e": 1125
+        },
+        {
+          "w": "anlatır.",
+          "s": 1125,
+          "e": 1793
+        },
+        {
+          "w": "Yağmur",
+          "s": 3008,
+          "e": 3487
+        },
+        {
+          "w": "sırasını",
+          "s": 3488,
+          "e": 4040
+        },
+        {
+          "w": "bekler.",
+          "s": 4040,
+          "e": 4592
+        },
+        {
+          "w": "Dinlemek,",
+          "s": 5828,
+          "e": 6409
+        },
+        {
+          "w": "konuşmak",
+          "s": 6511,
+          "e": 7063
+        },
+        {
+          "w": "kadar",
+          "s": 7078,
+          "e": 7484
+        },
+        {
+          "w": "değerlidir.",
+          "s": 7485,
+          "e": 8182
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p11.mp3",
+      "durationMs": 7549,
+      "matchRatio": 1.0,
+      "text": "Kardeş üzülünce Yağmur mendil uzatır. Empati, evin yumuşak yastığıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kardeş",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "üzülünce",
+          "s": 675,
+          "e": 1256
+        },
+        {
+          "w": "Yağmur",
+          "s": 1256,
+          "e": 1721
+        },
+        {
+          "w": "mendil",
+          "s": 1721,
+          "e": 2142
+        },
+        {
+          "w": "uzatır.",
+          "s": 2143,
+          "e": 2709
+        },
+        {
+          "w": "Empati,",
+          "s": 3938,
+          "e": 4563
+        },
+        {
+          "w": "evin",
+          "s": 4694,
+          "e": 5028
+        },
+        {
+          "w": "yumuşak",
+          "s": 5029,
+          "e": 5523
+        },
+        {
+          "w": "yastığıdır.",
+          "s": 5537,
+          "e": 6307
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p12.mp3",
+      "durationMs": 10083,
+      "matchRatio": 1.0,
+      "text": "Küçük bir kutlama: pasta yok, alkış var. Yağmur \"aferin baba,\" der. Övgü, evi büyütür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Küçük",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "bir",
+          "s": 442,
+          "e": 601
+        },
+        {
+          "w": "kutlama:",
+          "s": 616,
+          "e": 1168
+        },
+        {
+          "w": "pasta",
+          "s": 1314,
+          "e": 1793
+        },
+        {
+          "w": "yok,",
+          "s": 1794,
+          "e": 2084
+        },
+        {
+          "w": "alkış",
+          "s": 2244,
+          "e": 2709
+        },
+        {
+          "w": "var.",
+          "s": 2709,
+          "e": 2999
+        },
+        {
+          "w": "Yağmur",
+          "s": 4215,
+          "e": 4694
+        },
+        {
+          "w": "\"aferin",
+          "s": 4723,
+          "e": 5318
+        },
+        {
+          "w": "baba,\"",
+          "s": 5319,
+          "e": 5711
+        },
+        {
+          "w": "der.",
+          "s": 5813,
+          "e": 6219
+        },
+        {
+          "w": "Övgü,",
+          "s": 7412,
+          "e": 7877
+        },
+        {
+          "w": "evi",
+          "s": 7994,
+          "e": 8299
+        },
+        {
+          "w": "büyütür.",
+          "s": 8299,
+          "e": 8836
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p13.mp3",
+      "durationMs": 8934,
+      "matchRatio": 1.0,
+      "text": "Uzaktaki amca aranır. Yağmur \"merhaba,\" der. Ses, mesafeyi kısaltır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Uzaktaki",
+          "s": 108,
+          "e": 762
+        },
+        {
+          "w": "amca",
+          "s": 776,
+          "e": 1182
+        },
+        {
+          "w": "aranır.",
+          "s": 1183,
+          "e": 1720
+        },
+        {
+          "w": "Yağmur",
+          "s": 2936,
+          "e": 3415
+        },
+        {
+          "w": "\"merhaba,\"",
+          "s": 3415,
+          "e": 4069
+        },
+        {
+          "w": "der.",
+          "s": 4156,
+          "e": 4577
+        },
+        {
+          "w": "Ses,",
+          "s": 5755,
+          "e": 6220
+        },
+        {
+          "w": "mesafeyi",
+          "s": 6308,
+          "e": 7020
+        },
+        {
+          "w": "kısaltır.",
+          "s": 7020,
+          "e": 7717
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p14.mp3",
+      "durationMs": 9561,
+      "matchRatio": 1.0,
+      "text": "Aile ağacı resmi çizilir. Yağmur isimleri yazar gibi çizer. Kökler kâğıtta görünür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Aile",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "ağacı",
+          "s": 558,
+          "e": 964
+        },
+        {
+          "w": "resmi",
+          "s": 965,
+          "e": 1430
+        },
+        {
+          "w": "çizilir.",
+          "s": 1445,
+          "e": 2040
+        },
+        {
+          "w": "Yağmur",
+          "s": 3270,
+          "e": 3735
+        },
+        {
+          "w": "isimleri",
+          "s": 3735,
+          "e": 4360
+        },
+        {
+          "w": "yazar",
+          "s": 4360,
+          "e": 4810
+        },
+        {
+          "w": "gibi",
+          "s": 4811,
+          "e": 5058
+        },
+        {
+          "w": "çizer.",
+          "s": 5058,
+          "e": 5581
+        },
+        {
+          "w": "Kökler",
+          "s": 6787,
+          "e": 7295
+        },
+        {
+          "w": "kâğıtta",
+          "s": 7296,
+          "e": 7790
+        },
+        {
+          "w": "görünür.",
+          "s": 7790,
+          "e": 8342
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p15.mp3",
+      "durationMs": 10501,
+      "matchRatio": 1.0,
+      "text": "Öğretmen sorar: \"Ailede nasıl konuşuruz?\" Yağmur: \"Nazik ve sırayla.\" Kural evrenseldir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "sorar:",
+          "s": 704,
+          "e": 1169
+        },
+        {
+          "w": "\"Ailede",
+          "s": 1459,
+          "e": 1982
+        },
+        {
+          "w": "nasıl",
+          "s": 1983,
+          "e": 2375
+        },
+        {
+          "w": "konuşuruz?\"",
+          "s": 2375,
+          "e": 3101
+        },
+        {
+          "w": "Yağmur:",
+          "s": 4345,
+          "e": 4911
+        },
+        {
+          "w": "\"Nazik",
+          "s": 5159,
+          "e": 5754
+        },
+        {
+          "w": "ve",
+          "s": 5770,
+          "e": 5958
+        },
+        {
+          "w": "sırayla.\"",
+          "s": 5959,
+          "e": 6584
+        },
+        {
+          "w": "Kural",
+          "s": 7834,
+          "e": 8240
+        },
+        {
+          "w": "evrenseldir.",
+          "s": 8241,
+          "e": 9272
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p16.mp3",
+      "durationMs": 9195,
+      "matchRatio": 1.0,
+      "text": "Aile kitabı okunur. Sayfada kucaklaşma vardır. Yağmur sayfayı yavaş çevirir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Aile",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "kitabı",
+          "s": 515,
+          "e": 951
+        },
+        {
+          "w": "okunur.",
+          "s": 951,
+          "e": 1503
+        },
+        {
+          "w": "Sayfada",
+          "s": 2732,
+          "e": 3342
+        },
+        {
+          "w": "kucaklaşma",
+          "s": 3357,
+          "e": 4127
+        },
+        {
+          "w": "vardır.",
+          "s": 4127,
+          "e": 4664
+        },
+        {
+          "w": "Yağmur",
+          "s": 5828,
+          "e": 6307
+        },
+        {
+          "w": "sayfayı",
+          "s": 6308,
+          "e": 6933
+        },
+        {
+          "w": "yavaş",
+          "s": 6933,
+          "e": 7369
+        },
+        {
+          "w": "çevirir.",
+          "s": 7383,
+          "e": 7964
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p17.mp3",
+      "durationMs": 9796,
+      "matchRatio": 1.0,
+      "text": "Yatmadan önce herkese iyi geceler denir. Yağmur kapı kapı dolaşır. Söz, güven verir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yatmadan",
+          "s": 108,
+          "e": 762
+        },
+        {
+          "w": "önce",
+          "s": 776,
+          "e": 1095
+        },
+        {
+          "w": "herkese",
+          "s": 1096,
+          "e": 1735
+        },
+        {
+          "w": "iyi",
+          "s": 1736,
+          "e": 1997
+        },
+        {
+          "w": "geceler",
+          "s": 1997,
+          "e": 2578
+        },
+        {
+          "w": "denir.",
+          "s": 2579,
+          "e": 3015
+        },
+        {
+          "w": "Yağmur",
+          "s": 4287,
+          "e": 4737
+        },
+        {
+          "w": "kapı",
+          "s": 4752,
+          "e": 5028
+        },
+        {
+          "w": "kapı",
+          "s": 5029,
+          "e": 5319
+        },
+        {
+          "w": "dolaşır.",
+          "s": 5319,
+          "e": 5885
+        },
+        {
+          "w": "Söz,",
+          "s": 7078,
+          "e": 7557
+        },
+        {
+          "w": "güven",
+          "s": 7630,
+          "e": 8095
+        },
+        {
+          "w": "verir.",
+          "s": 8095,
+          "e": 8545
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p18.mp3",
+      "durationMs": 7837,
+      "matchRatio": 1.0,
+      "text": "Rüyada aile el ele durur; Yağmur ortadadır. Rüzgâr bu bağı koparamaz.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Rüyada",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "aile",
+          "s": 675,
+          "e": 1154
+        },
+        {
+          "w": "el",
+          "s": 1154,
+          "e": 1401
+        },
+        {
+          "w": "ele",
+          "s": 1401,
+          "e": 1604
+        },
+        {
+          "w": "durur;",
+          "s": 1605,
+          "e": 2011
+        },
+        {
+          "w": "Yağmur",
+          "s": 2259,
+          "e": 2709
+        },
+        {
+          "w": "ortadadır.",
+          "s": 2724,
+          "e": 3494
+        },
+        {
+          "w": "Rüzgâr",
+          "s": 4781,
+          "e": 5376
+        },
+        {
+          "w": "bu",
+          "s": 5377,
+          "e": 5522
+        },
+        {
+          "w": "bağı",
+          "s": 5523,
+          "e": 5857
+        },
+        {
+          "w": "koparamaz.",
+          "s": 5857,
+          "e": 6612
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p19.mp3",
+      "durationMs": 9273,
+      "matchRatio": 1.0,
+      "text": "Yağmur teşekkür eder: anne, baba, kardeş, dede, nine. Liste uzundur, minnet sıcaktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yağmur",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "teşekkür",
+          "s": 544,
+          "e": 1125
+        },
+        {
+          "w": "eder:",
+          "s": 1125,
+          "e": 1531
+        },
+        {
+          "w": "anne,",
+          "s": 1765,
+          "e": 2171
+        },
+        {
+          "w": "baba,",
+          "s": 2201,
+          "e": 2607
+        },
+        {
+          "w": "kardeş,",
+          "s": 2695,
+          "e": 3349
+        },
+        {
+          "w": "dede,",
+          "s": 3422,
+          "e": 3843
+        },
+        {
+          "w": "nine.",
+          "s": 3974,
+          "e": 4395
+        },
+        {
+          "w": "Liste",
+          "s": 5595,
+          "e": 6089
+        },
+        {
+          "w": "uzundur,",
+          "s": 6090,
+          "e": 6729
+        },
+        {
+          "w": "minnet",
+          "s": 6860,
+          "e": 7325
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 7325,
+          "e": 8022
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p20.mp3",
+      "durationMs": 7001,
+      "matchRatio": 1.0,
+      "text": "Yarın için kardeşin çorabı da bulunur. Yardım, sabahın parçasıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yarın",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "için",
+          "s": 500,
+          "e": 805
+        },
+        {
+          "w": "kardeşin",
+          "s": 805,
+          "e": 1473
+        },
+        {
+          "w": "çorabı",
+          "s": 1474,
+          "e": 1851
+        },
+        {
+          "w": "da",
+          "s": 1852,
+          "e": 1997
+        },
+        {
+          "w": "bulunur.",
+          "s": 1997,
+          "e": 2505
+        },
+        {
+          "w": "Yardım,",
+          "s": 3764,
+          "e": 4330
+        },
+        {
+          "w": "sabahın",
+          "s": 4404,
+          "e": 4927
+        },
+        {
+          "w": "parçasıdır.",
+          "s": 4927,
+          "e": 5799
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p21.mp3",
+      "durationMs": 7758,
+      "matchRatio": 1.0,
+      "text": "Gözler kapanır; ev usulca sakinleşir. Yağmur gülümseyerek uykuya dalar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gözler",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "kapanır;",
+          "s": 660,
+          "e": 1197
+        },
+        {
+          "w": "ev",
+          "s": 1518,
+          "e": 1692
+        },
+        {
+          "w": "usulca",
+          "s": 1721,
+          "e": 2186
+        },
+        {
+          "w": "sakinleşir.",
+          "s": 2186,
+          "e": 3043
+        },
+        {
+          "w": "Yağmur",
+          "s": 4244,
+          "e": 4723
+        },
+        {
+          "w": "gülümseyerek",
+          "s": 4723,
+          "e": 5493
+        },
+        {
+          "w": "uykuya",
+          "s": 5523,
+          "e": 6002
+        },
+        {
+          "w": "dalar.",
+          "s": 6002,
+          "e": 6452
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p22.mp3",
+      "durationMs": 9195,
+      "matchRatio": 1.0,
+      "text": "Pencere aralanır. Koridor ışığı yumuşaktır. Yağmur fısıldar: \"Ailem burada.\"",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pencere",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "aralanır.",
+          "s": 645,
+          "e": 1313
+        },
+        {
+          "w": "Koridor",
+          "s": 2529,
+          "e": 3124
+        },
+        {
+          "w": "ışığı",
+          "s": 3139,
+          "e": 3589
+        },
+        {
+          "w": "yumuşaktır.",
+          "s": 3590,
+          "e": 4403
+        },
+        {
+          "w": "Yağmur",
+          "s": 5595,
+          "e": 6045
+        },
+        {
+          "w": "fısıldar:",
+          "s": 6046,
+          "e": 6743
+        },
+        {
+          "w": "\"Ailem",
+          "s": 6976,
+          "e": 7484
+        },
+        {
+          "w": "burada.\"",
+          "s": 7485,
+          "e": 7950
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p23.mp3",
+      "durationMs": 6949,
+      "matchRatio": 1.0,
+      "text": "Çantaya küçük aile fotoğrafı konur. Hatıra, okula yolculuk eder.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çantaya",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "küçük",
+          "s": 660,
+          "e": 1037
+        },
+        {
+          "w": "aile",
+          "s": 1052,
+          "e": 1473
+        },
+        {
+          "w": "fotoğrafı",
+          "s": 1474,
+          "e": 2040
+        },
+        {
+          "w": "konur.",
+          "s": 2041,
+          "e": 2462
+        },
+        {
+          "w": "Hatıra,",
+          "s": 3691,
+          "e": 4257
+        },
+        {
+          "w": "okula",
+          "s": 4375,
+          "e": 4738
+        },
+        {
+          "w": "yolculuk",
+          "s": 4738,
+          "e": 5275
+        },
+        {
+          "w": "eder.",
+          "s": 5276,
+          "e": 5712
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p24.mp3",
+      "durationMs": 7419,
+      "matchRatio": 1.0,
+      "text": "Sevgi kalpte yerini bulur; ev sıcak kalır. İyi geceler, Yağmur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sevgi",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "kalpte",
+          "s": 573,
+          "e": 1067
+        },
+        {
+          "w": "yerini",
+          "s": 1067,
+          "e": 1444
+        },
+        {
+          "w": "bulur;",
+          "s": 1445,
+          "e": 1851
+        },
+        {
+          "w": "ev",
+          "s": 2113,
+          "e": 2287
+        },
+        {
+          "w": "sıcak",
+          "s": 2302,
+          "e": 2708
+        },
+        {
+          "w": "kalır.",
+          "s": 2709,
+          "e": 3159
+        },
+        {
+          "w": "İyi",
+          "s": 4375,
+          "e": 4694
+        },
+        {
+          "w": "geceler,",
+          "s": 4694,
+          "e": 5362
+        },
+        {
+          "w": "Yağmur.",
+          "s": 5523,
+          "e": 6162
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p25.mp3",
+      "durationMs": 8150,
+      "matchRatio": 1.0,
+      "text": "Ay evi gümüşler; kapılar dinlenir ama güven sürer. İyi geceler, aile çocuğu.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ay",
+          "s": 108,
+          "e": 296
+        },
+        {
+          "w": "evi",
+          "s": 340,
+          "e": 558
+        },
+        {
+          "w": "gümüşler;",
+          "s": 558,
+          "e": 1226
+        },
+        {
+          "w": "kapılar",
+          "s": 1387,
+          "e": 1953
+        },
+        {
+          "w": "dinlenir",
+          "s": 1954,
+          "e": 2477
+        },
+        {
+          "w": "ama",
+          "s": 2520,
+          "e": 2767
+        },
+        {
+          "w": "güven",
+          "s": 2768,
+          "e": 3160
+        },
+        {
+          "w": "sürer.",
+          "s": 3160,
+          "e": 3639
+        },
+        {
+          "w": "İyi",
+          "s": 4840,
+          "e": 5145
+        },
+        {
+          "w": "geceler,",
+          "s": 5145,
+          "e": 5813
+        },
+        {
+          "w": "aile",
+          "s": 6017,
+          "e": 6438
+        },
+        {
+          "w": "çocuğu.",
+          "s": 6453,
+          "e": 6918
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p26.mp3",
+      "durationMs": 9482,
+      "matchRatio": 1.0,
+      "text": "Oyuncak ayı yatağa konur. Kardeş de kendi oyuncağını alır. Paylaşım gecede de vardır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Oyuncak",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "ayı",
+          "s": 616,
+          "e": 906
+        },
+        {
+          "w": "yatağa",
+          "s": 907,
+          "e": 1270
+        },
+        {
+          "w": "konur.",
+          "s": 1314,
+          "e": 1750
+        },
+        {
+          "w": "Kardeş",
+          "s": 2994,
+          "e": 3546
+        },
+        {
+          "w": "de",
+          "s": 3546,
+          "e": 3720
+        },
+        {
+          "w": "kendi",
+          "s": 3735,
+          "e": 4127
+        },
+        {
+          "w": "oyuncağını",
+          "s": 4142,
+          "e": 4810
+        },
+        {
+          "w": "alır.",
+          "s": 4811,
+          "e": 5174
+        },
+        {
+          "w": "Paylaşım",
+          "s": 6395,
+          "e": 6961
+        },
+        {
+          "w": "gecede",
+          "s": 6976,
+          "e": 7426
+        },
+        {
+          "w": "de",
+          "s": 7427,
+          "e": 7586
+        },
+        {
+          "w": "vardır.",
+          "s": 7587,
+          "e": 8153
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p27.mp3",
+      "durationMs": 8516,
+      "matchRatio": 1.0,
+      "text": "Anahtar kasede durur. Düzen, aileyi korur. Yağmur kaseyi gösterir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Anahtar",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "kasede",
+          "s": 704,
+          "e": 1285
+        },
+        {
+          "w": "durur.",
+          "s": 1285,
+          "e": 1691
+        },
+        {
+          "w": "Düzen,",
+          "s": 2906,
+          "e": 3414
+        },
+        {
+          "w": "aileyi",
+          "s": 3531,
+          "e": 4054
+        },
+        {
+          "w": "korur.",
+          "s": 4055,
+          "e": 4505
+        },
+        {
+          "w": "Yağmur",
+          "s": 5697,
+          "e": 6162
+        },
+        {
+          "w": "kaseyi",
+          "s": 6162,
+          "e": 6598
+        },
+        {
+          "w": "gösterir.",
+          "s": 6598,
+          "e": 7295
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p28.mp3",
+      "durationMs": 8255,
+      "matchRatio": 1.0,
+      "text": "Balkon saksısı birlikte sulanır; su ölçülü dökülür. Ortak iş, ortak nefestir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Balkon",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "saksısı",
+          "s": 631,
+          "e": 1197
+        },
+        {
+          "w": "birlikte",
+          "s": 1198,
+          "e": 1692
+        },
+        {
+          "w": "sulanır;",
+          "s": 1692,
+          "e": 2229
+        },
+        {
+          "w": "su",
+          "s": 2462,
+          "e": 2680
+        },
+        {
+          "w": "ölçülü",
+          "s": 2680,
+          "e": 3116
+        },
+        {
+          "w": "dökülür.",
+          "s": 3116,
+          "e": 3668
+        },
+        {
+          "w": "Ortak",
+          "s": 4869,
+          "e": 5334
+        },
+        {
+          "w": "iş,",
+          "s": 5377,
+          "e": 5696
+        },
+        {
+          "w": "ortak",
+          "s": 5828,
+          "e": 6249
+        },
+        {
+          "w": "nefestir.",
+          "s": 6279,
+          "e": 7005
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p29.mp3",
+      "durationMs": 7419,
+      "matchRatio": 1.0,
+      "text": "Aile büyümüştür — kalpte. Bağlar görünmese de sağlam ve sıcaktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Aile",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "büyümüştür",
+          "s": 515,
+          "e": 1270
+        },
+        {
+          "w": "—",
+          "s": 1270,
+          "e": 1445
+        },
+        {
+          "w": "kalpte.",
+          "s": 1445,
+          "e": 2040
+        },
+        {
+          "w": "Bağlar",
+          "s": 3241,
+          "e": 3749
+        },
+        {
+          "w": "görünmese",
+          "s": 3750,
+          "e": 4404
+        },
+        {
+          "w": "de",
+          "s": 4404,
+          "e": 4578
+        },
+        {
+          "w": "sağlam",
+          "s": 4578,
+          "e": 5173
+        },
+        {
+          "w": "ve",
+          "s": 5188,
+          "e": 5347
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 5348,
+          "e": 6089
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_anasinifi_ailem_ve_ben/tr/audio/p30.mp3",
+      "durationMs": 8255,
+      "matchRatio": 1.0,
+      "text": "Ev ışığı söner; güven odada kalır ve yorgan ısınır. İyi geceler, sıcak yuva.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ev",
+          "s": 108,
+          "e": 282
+        },
+        {
+          "w": "ışığı",
+          "s": 326,
+          "e": 703
+        },
+        {
+          "w": "söner;",
+          "s": 718,
+          "e": 1226
+        },
+        {
+          "w": "güven",
+          "s": 1445,
+          "e": 1910
+        },
+        {
+          "w": "odada",
+          "s": 1939,
+          "e": 2302
+        },
+        {
+          "w": "kalır",
+          "s": 2302,
+          "e": 2694
+        },
+        {
+          "w": "ve",
+          "s": 2695,
+          "e": 2854
+        },
+        {
+          "w": "yorgan",
+          "s": 2855,
+          "e": 3334
+        },
+        {
+          "w": "ısınır.",
+          "s": 3349,
+          "e": 3843
+        },
+        {
+          "w": "İyi",
+          "s": 5058,
+          "e": 5363
+        },
+        {
+          "w": "geceler,",
+          "s": 5363,
+          "e": 6002
+        },
+        {
+          "w": "sıcak",
+          "s": 6119,
+          "e": 6569
+        },
+        {
+          "w": "yuva.",
+          "s": 6584,
+          "e": 6961
+        }
+      ]
+    }
+  ]
+}

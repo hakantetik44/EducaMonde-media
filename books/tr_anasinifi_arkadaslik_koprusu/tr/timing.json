@@ -1,0 +1,2284 @@
+{
+  "bookId": "tr_anasinifi_arkadaslik_koprusu",
+  "language": "tr",
+  "title": "Arkadaşlık Köprüsü",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p01.mp3",
+      "durationMs": 14367,
+      "matchRatio": 1.0,
+      "text": "Ege sabah sınıf kapısında durur. Yeni gelen çocuk utangaç bakar. Ege elini uzatır: \"Merhaba, ben Ege.\" Köprü, bir selamla kurulur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ege",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "sabah",
+          "s": 398,
+          "e": 848
+        },
+        {
+          "w": "sınıf",
+          "s": 849,
+          "e": 1241
+        },
+        {
+          "w": "kapısında",
+          "s": 1241,
+          "e": 1880
+        },
+        {
+          "w": "durur.",
+          "s": 1881,
+          "e": 2302
+        },
+        {
+          "w": "Yeni",
+          "s": 3531,
+          "e": 3821
+        },
+        {
+          "w": "gelen",
+          "s": 3822,
+          "e": 4243
+        },
+        {
+          "w": "çocuk",
+          "s": 4244,
+          "e": 4563
+        },
+        {
+          "w": "utangaç",
+          "s": 4578,
+          "e": 5159
+        },
+        {
+          "w": "bakar.",
+          "s": 5188,
+          "e": 5638
+        },
+        {
+          "w": "Ege",
+          "s": 6889,
+          "e": 7237
+        },
+        {
+          "w": "elini",
+          "s": 7238,
+          "e": 7601
+        },
+        {
+          "w": "uzatır:",
+          "s": 7601,
+          "e": 8211
+        },
+        {
+          "w": "\"Merhaba,",
+          "s": 8444,
+          "e": 9170
+        },
+        {
+          "w": "ben",
+          "s": 9287,
+          "e": 9621
+        },
+        {
+          "w": "Ege.\"",
+          "s": 9622,
+          "e": 9970
+        },
+        {
+          "w": "Köprü,",
+          "s": 11191,
+          "e": 11714
+        },
+        {
+          "w": "bir",
+          "s": 11744,
+          "e": 12005
+        },
+        {
+          "w": "selamla",
+          "s": 12005,
+          "e": 12542
+        },
+        {
+          "w": "kurulur.",
+          "s": 12543,
+          "e": 13095
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p02.mp3",
+      "durationMs": 11860,
+      "matchRatio": 1.0,
+      "text": "Yeni çocuğun adı Lara’dır. İkisi gülümser. Gülümseme, sözden önce gelen bir davettir. Kapı aralanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yeni",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "çocuğun",
+          "s": 413,
+          "e": 921
+        },
+        {
+          "w": "adı",
+          "s": 936,
+          "e": 1168
+        },
+        {
+          "w": "Lara’dır.",
+          "s": 1169,
+          "e": 1779
+        },
+        {
+          "w": "İkisi",
+          "s": 2994,
+          "e": 3444
+        },
+        {
+          "w": "gülümser.",
+          "s": 3444,
+          "e": 4127
+        },
+        {
+          "w": "Gülümseme,",
+          "s": 5363,
+          "e": 6133
+        },
+        {
+          "w": "sözden",
+          "s": 6264,
+          "e": 6787
+        },
+        {
+          "w": "önce",
+          "s": 6787,
+          "e": 7077
+        },
+        {
+          "w": "gelen",
+          "s": 7078,
+          "e": 7455
+        },
+        {
+          "w": "bir",
+          "s": 7456,
+          "e": 7586
+        },
+        {
+          "w": "davettir.",
+          "s": 7587,
+          "e": 8400
+        },
+        {
+          "w": "Kapı",
+          "s": 9622,
+          "e": 9956
+        },
+        {
+          "w": "aralanır.",
+          "s": 9956,
+          "e": 10624
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p03.mp3",
+      "durationMs": 11729,
+      "matchRatio": 1.0,
+      "text": "Lara askısını arar. Ege \"Şu etiket seninki,\" der. Yardım, zorlamadan yapılır. Askı bulunur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Lara",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "askısını",
+          "s": 515,
+          "e": 1212
+        },
+        {
+          "w": "arar.",
+          "s": 1212,
+          "e": 1648
+        },
+        {
+          "w": "Ege",
+          "s": 2906,
+          "e": 3225
+        },
+        {
+          "w": "\"Şu",
+          "s": 3226,
+          "e": 3429
+        },
+        {
+          "w": "etiket",
+          "s": 3430,
+          "e": 3909
+        },
+        {
+          "w": "seninki,\"",
+          "s": 3909,
+          "e": 4504
+        },
+        {
+          "w": "der.",
+          "s": 4636,
+          "e": 5057
+        },
+        {
+          "w": "Yardım,",
+          "s": 6264,
+          "e": 6874
+        },
+        {
+          "w": "zorlamadan",
+          "s": 7005,
+          "e": 7775
+        },
+        {
+          "w": "yapılır.",
+          "s": 7776,
+          "e": 8313
+        },
+        {
+          "w": "Askı",
+          "s": 9534,
+          "e": 9955
+        },
+        {
+          "w": "bulunur.",
+          "s": 9956,
+          "e": 10479
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p04.mp3",
+      "durationMs": 10736,
+      "matchRatio": 1.0,
+      "text": "Puzzle masasında Lara bir parçayı ters tutar. Ege nazikçe çevirmeyi gösterir. Öğretmek, alay etmemektir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Puzzle",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "masasında",
+          "s": 471,
+          "e": 1139
+        },
+        {
+          "w": "Lara",
+          "s": 1140,
+          "e": 1459
+        },
+        {
+          "w": "bir",
+          "s": 1459,
+          "e": 1604
+        },
+        {
+          "w": "parçayı",
+          "s": 1634,
+          "e": 2142
+        },
+        {
+          "w": "ters",
+          "s": 2143,
+          "e": 2506
+        },
+        {
+          "w": "tutar.",
+          "s": 2506,
+          "e": 2985
+        },
+        {
+          "w": "Ege",
+          "s": 4229,
+          "e": 4534
+        },
+        {
+          "w": "nazikçe",
+          "s": 4534,
+          "e": 5071
+        },
+        {
+          "w": "çevirmeyi",
+          "s": 5072,
+          "e": 5624
+        },
+        {
+          "w": "gösterir.",
+          "s": 5625,
+          "e": 6322
+        },
+        {
+          "w": "Öğretmek,",
+          "s": 7529,
+          "e": 8183
+        },
+        {
+          "w": "alay",
+          "s": 8357,
+          "e": 8705
+        },
+        {
+          "w": "etmemektir.",
+          "s": 8706,
+          "e": 9519
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p05.mp3",
+      "durationMs": 12460,
+      "matchRatio": 1.0,
+      "text": "Boyamada kırmızı kalem tek kalır. Ege \"sırayla kullanalım,\" der. Lara kabul eder. Paylaşmak, köprü tahtasıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Boyamada",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "kırmızı",
+          "s": 689,
+          "e": 1197
+        },
+        {
+          "w": "kalem",
+          "s": 1198,
+          "e": 1604
+        },
+        {
+          "w": "tek",
+          "s": 1619,
+          "e": 1851
+        },
+        {
+          "w": "kalır.",
+          "s": 1852,
+          "e": 2288
+        },
+        {
+          "w": "Ege",
+          "s": 3517,
+          "e": 3822
+        },
+        {
+          "w": "\"sırayla",
+          "s": 3822,
+          "e": 4316
+        },
+        {
+          "w": "kullanalım,\"",
+          "s": 4345,
+          "e": 5028
+        },
+        {
+          "w": "der.",
+          "s": 5188,
+          "e": 5594
+        },
+        {
+          "w": "Lara",
+          "s": 6787,
+          "e": 7150
+        },
+        {
+          "w": "kabul",
+          "s": 7151,
+          "e": 7572
+        },
+        {
+          "w": "eder.",
+          "s": 7572,
+          "e": 8008
+        },
+        {
+          "w": "Paylaşmak,",
+          "s": 9215,
+          "e": 9956
+        },
+        {
+          "w": "köprü",
+          "s": 10058,
+          "e": 10435
+        },
+        {
+          "w": "tahtasıdır.",
+          "s": 10436,
+          "e": 11279
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p06.mp3",
+      "durationMs": 11860,
+      "matchRatio": 1.0,
+      "text": "Ara öğünde Lara elmasını unutur. Ege yarısını uzatır. Peçete arada durur. İkram, nezakettir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ara",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "öğünde",
+          "s": 442,
+          "e": 950
+        },
+        {
+          "w": "Lara",
+          "s": 951,
+          "e": 1270
+        },
+        {
+          "w": "elmasını",
+          "s": 1270,
+          "e": 1880
+        },
+        {
+          "w": "unutur.",
+          "s": 1881,
+          "e": 2433
+        },
+        {
+          "w": "Ege",
+          "s": 3691,
+          "e": 4054
+        },
+        {
+          "w": "yarısını",
+          "s": 4055,
+          "e": 4650
+        },
+        {
+          "w": "uzatır.",
+          "s": 4651,
+          "e": 5261
+        },
+        {
+          "w": "Peçete",
+          "s": 6468,
+          "e": 6976
+        },
+        {
+          "w": "arada",
+          "s": 6976,
+          "e": 7382
+        },
+        {
+          "w": "durur.",
+          "s": 7383,
+          "e": 7804
+        },
+        {
+          "w": "İkram,",
+          "s": 8997,
+          "e": 9549
+        },
+        {
+          "w": "nezakettir.",
+          "s": 9694,
+          "e": 10653
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p07.mp3",
+      "durationMs": 11259,
+      "matchRatio": 1.0,
+      "text": "Lara küplerini düşürür, gözleri dolar. Ege yanında çöker: \"Birlikte toplarız.\" Üzüntü, yalnız bırakılmaz.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Lara",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "küplerini",
+          "s": 427,
+          "e": 1022
+        },
+        {
+          "w": "düşürür,",
+          "s": 1023,
+          "e": 1575
+        },
+        {
+          "w": "gözleri",
+          "s": 1736,
+          "e": 2302
+        },
+        {
+          "w": "dolar.",
+          "s": 2302,
+          "e": 2767
+        },
+        {
+          "w": "Ege",
+          "s": 4040,
+          "e": 4345
+        },
+        {
+          "w": "yanında",
+          "s": 4345,
+          "e": 4824
+        },
+        {
+          "w": "çöker:",
+          "s": 4825,
+          "e": 5333
+        },
+        {
+          "w": "\"Birlikte",
+          "s": 5552,
+          "e": 6147
+        },
+        {
+          "w": "toplarız.\"",
+          "s": 6148,
+          "e": 6831
+        },
+        {
+          "w": "Üzüntü,",
+          "s": 8037,
+          "e": 8618
+        },
+        {
+          "w": "yalnız",
+          "s": 8735,
+          "e": 9214
+        },
+        {
+          "w": "bırakılmaz.",
+          "s": 9215,
+          "e": 10058
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p08.mp3",
+      "durationMs": 12434,
+      "matchRatio": 1.0,
+      "text": "İkisi üç kez derin nefes alır. Omuzlar iner. Nefes, öfkeyi ve üzüntüyü yumuşatır. Sonra gülümserler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İkisi",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "üç",
+          "s": 616,
+          "e": 834
+        },
+        {
+          "w": "kez",
+          "s": 907,
+          "e": 1168
+        },
+        {
+          "w": "derin",
+          "s": 1169,
+          "e": 1488
+        },
+        {
+          "w": "nefes",
+          "s": 1488,
+          "e": 1924
+        },
+        {
+          "w": "alır.",
+          "s": 1925,
+          "e": 2273
+        },
+        {
+          "w": "Omuzlar",
+          "s": 3488,
+          "e": 4113
+        },
+        {
+          "w": "iner.",
+          "s": 4113,
+          "e": 4549
+        },
+        {
+          "w": "Nefes,",
+          "s": 5799,
+          "e": 6322
+        },
+        {
+          "w": "öfkeyi",
+          "s": 6438,
+          "e": 6975
+        },
+        {
+          "w": "ve",
+          "s": 6976,
+          "e": 7135
+        },
+        {
+          "w": "üzüntüyü",
+          "s": 7136,
+          "e": 7804
+        },
+        {
+          "w": "yumuşatır.",
+          "s": 7805,
+          "e": 8531
+        },
+        {
+          "w": "Sonra",
+          "s": 9723,
+          "e": 10173
+        },
+        {
+          "w": "gülümserler.",
+          "s": 10174,
+          "e": 11147
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p09.mp3",
+      "durationMs": 10423,
+      "matchRatio": 1.0,
+      "text": "Bahçede koşu oyunu başlar. Ege Lara’yı itmez, yan yana koşar. Güvenlik, dostluğun bedenidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bahçede",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "koşu",
+          "s": 704,
+          "e": 1096
+        },
+        {
+          "w": "oyunu",
+          "s": 1096,
+          "e": 1473
+        },
+        {
+          "w": "başlar.",
+          "s": 1474,
+          "e": 2055
+        },
+        {
+          "w": "Ege",
+          "s": 3328,
+          "e": 3647
+        },
+        {
+          "w": "Lara’yı",
+          "s": 3648,
+          "e": 4098
+        },
+        {
+          "w": "itmez,",
+          "s": 4098,
+          "e": 4650
+        },
+        {
+          "w": "yan",
+          "s": 4825,
+          "e": 5144
+        },
+        {
+          "w": "yana",
+          "s": 5145,
+          "e": 5421
+        },
+        {
+          "w": "koşar.",
+          "s": 5421,
+          "e": 5973
+        },
+        {
+          "w": "Güvenlik,",
+          "s": 7223,
+          "e": 7833
+        },
+        {
+          "w": "dostluğun",
+          "s": 7936,
+          "e": 8502
+        },
+        {
+          "w": "bedenidir.",
+          "s": 8502,
+          "e": 9214
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p10.mp3",
+      "durationMs": 10005,
+      "matchRatio": 1.0,
+      "text": "Kaydırakta Lara sırayı kaçırır. Ege \"senin sıran,\" diye hatırlatır. Adalet, arkadaşı korur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kaydırakta",
+          "s": 108,
+          "e": 878
+        },
+        {
+          "w": "Lara",
+          "s": 878,
+          "e": 1212
+        },
+        {
+          "w": "sırayı",
+          "s": 1212,
+          "e": 1618
+        },
+        {
+          "w": "kaçırır.",
+          "s": 1619,
+          "e": 2185
+        },
+        {
+          "w": "Ege",
+          "s": 3401,
+          "e": 3706
+        },
+        {
+          "w": "\"senin",
+          "s": 3706,
+          "e": 4098
+        },
+        {
+          "w": "sıran,\"",
+          "s": 4098,
+          "e": 4592
+        },
+        {
+          "w": "diye",
+          "s": 4665,
+          "e": 5013
+        },
+        {
+          "w": "hatırlatır.",
+          "s": 5014,
+          "e": 5769
+        },
+        {
+          "w": "Adalet,",
+          "s": 7020,
+          "e": 7615
+        },
+        {
+          "w": "arkadaşı",
+          "s": 7747,
+          "e": 8357
+        },
+        {
+          "w": "korur.",
+          "s": 8357,
+          "e": 8763
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p11.mp3",
+      "durationMs": 10344,
+      "matchRatio": 1.0,
+      "text": "Anlaşmazlık çıkar: kim birinci olacak? Ege \"taş-kâğıt-makas,\" önerir. Kural, bağırışı keser.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Anlaşmazlık",
+          "s": 108,
+          "e": 965
+        },
+        {
+          "w": "çıkar:",
+          "s": 980,
+          "e": 1430
+        },
+        {
+          "w": "kim",
+          "s": 1706,
+          "e": 1953
+        },
+        {
+          "w": "birinci",
+          "s": 1983,
+          "e": 2448
+        },
+        {
+          "w": "olacak?",
+          "s": 2448,
+          "e": 2927
+        },
+        {
+          "w": "Ege",
+          "s": 4186,
+          "e": 4476
+        },
+        {
+          "w": "\"taş-kâğıt-makas,\"",
+          "s": 4491,
+          "e": 5595
+        },
+        {
+          "w": "önerir.",
+          "s": 5712,
+          "e": 6206
+        },
+        {
+          "w": "Kural,",
+          "s": 7383,
+          "e": 7862
+        },
+        {
+          "w": "bağırışı",
+          "s": 7950,
+          "e": 8516
+        },
+        {
+          "w": "keser.",
+          "s": 8517,
+          "e": 9040
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p12.mp3",
+      "durationMs": 10397,
+      "matchRatio": 1.0,
+      "text": "Oyun bitince kısa bir \"aferin\" gelir. Ege Lara’nın çabasını över. Övgü, abartısız ve gerçektir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Oyun",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "bitince",
+          "s": 413,
+          "e": 921
+        },
+        {
+          "w": "kısa",
+          "s": 951,
+          "e": 1285
+        },
+        {
+          "w": "bir",
+          "s": 1285,
+          "e": 1473
+        },
+        {
+          "w": "\"aferin\"",
+          "s": 1474,
+          "e": 2026
+        },
+        {
+          "w": "gelir.",
+          "s": 2041,
+          "e": 2491
+        },
+        {
+          "w": "Ege",
+          "s": 3677,
+          "e": 3996
+        },
+        {
+          "w": "Lara’nın",
+          "s": 3997,
+          "e": 4491
+        },
+        {
+          "w": "çabasını",
+          "s": 4491,
+          "e": 5101
+        },
+        {
+          "w": "över.",
+          "s": 5101,
+          "e": 5551
+        },
+        {
+          "w": "Övgü,",
+          "s": 6816,
+          "e": 7252
+        },
+        {
+          "w": "abartısız",
+          "s": 7398,
+          "e": 8211
+        },
+        {
+          "w": "ve",
+          "s": 8212,
+          "e": 8357
+        },
+        {
+          "w": "gerçektir.",
+          "s": 8357,
+          "e": 9185
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p13.mp3",
+      "durationMs": 11233,
+      "matchRatio": 1.0,
+      "text": "Kitap köşesinde yan yana otururlar. Sayfa çevirirken sıraya uyarlar. Sessizlik, paylaşılmış bir hediyedir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kitap",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "köşesinde",
+          "s": 500,
+          "e": 1270
+        },
+        {
+          "w": "yan",
+          "s": 1270,
+          "e": 1589
+        },
+        {
+          "w": "yana",
+          "s": 1590,
+          "e": 1880
+        },
+        {
+          "w": "otururlar.",
+          "s": 1881,
+          "e": 2593
+        },
+        {
+          "w": "Sayfa",
+          "s": 3866,
+          "e": 4331
+        },
+        {
+          "w": "çevirirken",
+          "s": 4345,
+          "e": 5158
+        },
+        {
+          "w": "sıraya",
+          "s": 5159,
+          "e": 5580
+        },
+        {
+          "w": "uyarlar.",
+          "s": 5581,
+          "e": 6235
+        },
+        {
+          "w": "Sessizlik,",
+          "s": 7514,
+          "e": 8269
+        },
+        {
+          "w": "paylaşılmış",
+          "s": 8415,
+          "e": 9228
+        },
+        {
+          "w": "bir",
+          "s": 9229,
+          "e": 9374
+        },
+        {
+          "w": "hediyedir.",
+          "s": 9375,
+          "e": 10043
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p14.mp3",
+      "durationMs": 10136,
+      "matchRatio": 1.0,
+      "text": "Dramada Ege ağaç, Lara kuş olur. Roller değişince ikisi de güler. Rol, empatiyi büyütür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dramada",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "Ege",
+          "s": 645,
+          "e": 979
+        },
+        {
+          "w": "ağaç,",
+          "s": 980,
+          "e": 1299
+        },
+        {
+          "w": "Lara",
+          "s": 1474,
+          "e": 1822
+        },
+        {
+          "w": "kuş",
+          "s": 1837,
+          "e": 2127
+        },
+        {
+          "w": "olur.",
+          "s": 2128,
+          "e": 2433
+        },
+        {
+          "w": "Roller",
+          "s": 3648,
+          "e": 4229
+        },
+        {
+          "w": "değişince",
+          "s": 4229,
+          "e": 4897
+        },
+        {
+          "w": "ikisi",
+          "s": 4898,
+          "e": 5348
+        },
+        {
+          "w": "de",
+          "s": 5348,
+          "e": 5507
+        },
+        {
+          "w": "güler.",
+          "s": 5508,
+          "e": 5973
+        },
+        {
+          "w": "Rol,",
+          "s": 7223,
+          "e": 7629
+        },
+        {
+          "w": "empatiyi",
+          "s": 7718,
+          "e": 8372
+        },
+        {
+          "w": "büyütür.",
+          "s": 8372,
+          "e": 8895
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p15.mp3",
+      "durationMs": 9247,
+      "matchRatio": 1.0,
+      "text": "Dağılan boyalar birlikte silinir. Bez iki elde tutulur. Temizlik, ortak iştir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dağılan",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "boyalar",
+          "s": 631,
+          "e": 1154
+        },
+        {
+          "w": "birlikte",
+          "s": 1154,
+          "e": 1633
+        },
+        {
+          "w": "silinir.",
+          "s": 1634,
+          "e": 2215
+        },
+        {
+          "w": "Bez",
+          "s": 3415,
+          "e": 3778
+        },
+        {
+          "w": "iki",
+          "s": 3808,
+          "e": 4098
+        },
+        {
+          "w": "elde",
+          "s": 4098,
+          "e": 4461
+        },
+        {
+          "w": "tutulur.",
+          "s": 4462,
+          "e": 5014
+        },
+        {
+          "w": "Temizlik,",
+          "s": 6220,
+          "e": 6874
+        },
+        {
+          "w": "ortak",
+          "s": 7063,
+          "e": 7484
+        },
+        {
+          "w": "iştir.",
+          "s": 7500,
+          "e": 8023
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p16.mp3",
+      "durationMs": 11468,
+      "matchRatio": 1.0,
+      "text": "Öğretmen sorar: \"İyi arkadaş ne yapar?\" Ege: \"Dinler, paylaşır, yardım eder.\" Liste kısa ama güçlüdür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "sorar:",
+          "s": 718,
+          "e": 1183
+        },
+        {
+          "w": "\"İyi",
+          "s": 1503,
+          "e": 1808
+        },
+        {
+          "w": "arkadaş",
+          "s": 1823,
+          "e": 2477
+        },
+        {
+          "w": "ne",
+          "s": 2477,
+          "e": 2636
+        },
+        {
+          "w": "yapar?\"",
+          "s": 2637,
+          "e": 3073
+        },
+        {
+          "w": "Ege:",
+          "s": 4331,
+          "e": 4708
+        },
+        {
+          "w": "\"Dinler,",
+          "s": 4796,
+          "e": 5391
+        },
+        {
+          "w": "paylaşır,",
+          "s": 5450,
+          "e": 6133
+        },
+        {
+          "w": "yardım",
+          "s": 6264,
+          "e": 6729
+        },
+        {
+          "w": "eder.\"",
+          "s": 6729,
+          "e": 7135
+        },
+        {
+          "w": "Liste",
+          "s": 8343,
+          "e": 8822
+        },
+        {
+          "w": "kısa",
+          "s": 8837,
+          "e": 9243
+        },
+        {
+          "w": "ama",
+          "s": 9316,
+          "e": 9563
+        },
+        {
+          "w": "güçlüdür.",
+          "s": 9563,
+          "e": 10217
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p17.mp3",
+      "durationMs": 10945,
+      "matchRatio": 1.0,
+      "text": "Birlikte dostluk resmi çizilir: iki çocuk, bir köprü, güneş. Köprü ortada birleşir. Resim panoya gider.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Birlikte",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "dostluk",
+          "s": 631,
+          "e": 1110
+        },
+        {
+          "w": "resmi",
+          "s": 1111,
+          "e": 1503
+        },
+        {
+          "w": "çizilir:",
+          "s": 1518,
+          "e": 2041
+        },
+        {
+          "w": "iki",
+          "s": 2273,
+          "e": 2505
+        },
+        {
+          "w": "çocuk,",
+          "s": 2506,
+          "e": 2927
+        },
+        {
+          "w": "bir",
+          "s": 3029,
+          "e": 3217
+        },
+        {
+          "w": "köprü,",
+          "s": 3218,
+          "e": 3697
+        },
+        {
+          "w": "güneş.",
+          "s": 3770,
+          "e": 4264
+        },
+        {
+          "w": "Köprü",
+          "s": 5508,
+          "e": 5958
+        },
+        {
+          "w": "ortada",
+          "s": 5959,
+          "e": 6467
+        },
+        {
+          "w": "birleşir.",
+          "s": 6468,
+          "e": 7107
+        },
+        {
+          "w": "Resim",
+          "s": 8299,
+          "e": 8749
+        },
+        {
+          "w": "panoya",
+          "s": 8750,
+          "e": 9200
+        },
+        {
+          "w": "gider.",
+          "s": 9200,
+          "e": 9694
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p18.mp3",
+      "durationMs": 10371,
+      "matchRatio": 1.0,
+      "text": "Şarkıda isimler söylenir: \"Ege, Lara…\" Ritim, isimleri birleştirir. El çırpma ortaklaşır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Şarkıda",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "isimler",
+          "s": 704,
+          "e": 1270
+        },
+        {
+          "w": "söylenir:",
+          "s": 1270,
+          "e": 1895
+        },
+        {
+          "w": "\"Ege,",
+          "s": 2172,
+          "e": 2535
+        },
+        {
+          "w": "Lara…\"",
+          "s": 2637,
+          "e": 3058
+        },
+        {
+          "w": "Ritim,",
+          "s": 4331,
+          "e": 4868
+        },
+        {
+          "w": "isimleri",
+          "s": 4985,
+          "e": 5537
+        },
+        {
+          "w": "birleştirir.",
+          "s": 5537,
+          "e": 6394
+        },
+        {
+          "w": "El",
+          "s": 7558,
+          "e": 7761
+        },
+        {
+          "w": "çırpma",
+          "s": 7819,
+          "e": 8255
+        },
+        {
+          "w": "ortaklaşır.",
+          "s": 8255,
+          "e": 9127
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p19.mp3",
+      "durationMs": 10371,
+      "matchRatio": 1.0,
+      "text": "Eve dönünce Ege anneye anlatır: \"Bugün Lara’ya elma verdim.\" Anne dinler. Hikâye evde büyür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eve",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "dönünce",
+          "s": 369,
+          "e": 906
+        },
+        {
+          "w": "Ege",
+          "s": 907,
+          "e": 1255
+        },
+        {
+          "w": "anneye",
+          "s": 1256,
+          "e": 1706
+        },
+        {
+          "w": "anlatır:",
+          "s": 1706,
+          "e": 2301
+        },
+        {
+          "w": "\"Bugün",
+          "s": 2579,
+          "e": 2985
+        },
+        {
+          "w": "Lara’ya",
+          "s": 2986,
+          "e": 3378
+        },
+        {
+          "w": "elma",
+          "s": 3378,
+          "e": 3683
+        },
+        {
+          "w": "verdim.\"",
+          "s": 3683,
+          "e": 4206
+        },
+        {
+          "w": "Anne",
+          "s": 5625,
+          "e": 5944
+        },
+        {
+          "w": "dinler.",
+          "s": 5944,
+          "e": 6525
+        },
+        {
+          "w": "Hikâye",
+          "s": 7776,
+          "e": 8386
+        },
+        {
+          "w": "evde",
+          "s": 8386,
+          "e": 8763
+        },
+        {
+          "w": "büyür.",
+          "s": 8764,
+          "e": 9156
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p20.mp3",
+      "durationMs": 11024,
+      "matchRatio": 1.0,
+      "text": "Lara küçük bir teşekkür notu çizer: kalp ve gülümseme. Ege cebine koyar. Not, köprüyü sağlamlaştırır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Lara",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "küçük",
+          "s": 456,
+          "e": 833
+        },
+        {
+          "w": "bir",
+          "s": 834,
+          "e": 950
+        },
+        {
+          "w": "teşekkür",
+          "s": 951,
+          "e": 1546
+        },
+        {
+          "w": "notu",
+          "s": 1547,
+          "e": 1852
+        },
+        {
+          "w": "çizer:",
+          "s": 1852,
+          "e": 2331
+        },
+        {
+          "w": "kalp",
+          "s": 2564,
+          "e": 2912
+        },
+        {
+          "w": "ve",
+          "s": 2927,
+          "e": 3086
+        },
+        {
+          "w": "gülümseme.",
+          "s": 3087,
+          "e": 3770
+        },
+        {
+          "w": "Ege",
+          "s": 5014,
+          "e": 5304
+        },
+        {
+          "w": "cebine",
+          "s": 5305,
+          "e": 5784
+        },
+        {
+          "w": "koyar.",
+          "s": 5799,
+          "e": 6293
+        },
+        {
+          "w": "Not,",
+          "s": 7587,
+          "e": 7921
+        },
+        {
+          "w": "köprüyü",
+          "s": 8081,
+          "e": 8647
+        },
+        {
+          "w": "sağlamlaştırır.",
+          "s": 8648,
+          "e": 9796
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p21.mp3",
+      "durationMs": 11494,
+      "matchRatio": 1.0,
+      "text": "Eller yıkanır. Gün biter. Ege havluyu Lara’ya uzatır, sonra alır. Sıra, küçük nezakettir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "yıkanır.",
+          "s": 587,
+          "e": 1139
+        },
+        {
+          "w": "Gün",
+          "s": 2354,
+          "e": 2630
+        },
+        {
+          "w": "biter.",
+          "s": 2645,
+          "e": 3211
+        },
+        {
+          "w": "Ege",
+          "s": 4418,
+          "e": 4737
+        },
+        {
+          "w": "havluyu",
+          "s": 4738,
+          "e": 5261
+        },
+        {
+          "w": "Lara’ya",
+          "s": 5261,
+          "e": 5653
+        },
+        {
+          "w": "uzatır,",
+          "s": 5654,
+          "e": 6235
+        },
+        {
+          "w": "sonra",
+          "s": 6424,
+          "e": 6874
+        },
+        {
+          "w": "alır.",
+          "s": 6875,
+          "e": 7311
+        },
+        {
+          "w": "Sıra,",
+          "s": 8531,
+          "e": 8908
+        },
+        {
+          "w": "küçük",
+          "s": 8982,
+          "e": 9374
+        },
+        {
+          "w": "nezakettir.",
+          "s": 9389,
+          "e": 10275
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p22.mp3",
+      "durationMs": 10867,
+      "matchRatio": 1.0,
+      "text": "Yatmadan önce Ege dostluğu sayar: selam, yardım, paylaşım. Üç taş gibi dizilir. Gözler kapanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yatmadan",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "önce",
+          "s": 733,
+          "e": 1067
+        },
+        {
+          "w": "Ege",
+          "s": 1067,
+          "e": 1357
+        },
+        {
+          "w": "dostluğu",
+          "s": 1358,
+          "e": 1837
+        },
+        {
+          "w": "sayar:",
+          "s": 1837,
+          "e": 2316
+        },
+        {
+          "w": "selam,",
+          "s": 2506,
+          "e": 3058
+        },
+        {
+          "w": "yardım,",
+          "s": 3247,
+          "e": 3799
+        },
+        {
+          "w": "paylaşım.",
+          "s": 3959,
+          "e": 4613
+        },
+        {
+          "w": "Üç",
+          "s": 5872,
+          "e": 6002
+        },
+        {
+          "w": "taş",
+          "s": 6090,
+          "e": 6424
+        },
+        {
+          "w": "gibi",
+          "s": 6424,
+          "e": 6671
+        },
+        {
+          "w": "dizilir.",
+          "s": 6671,
+          "e": 7281
+        },
+        {
+          "w": "Gözler",
+          "s": 8459,
+          "e": 9040
+        },
+        {
+          "w": "kapanır.",
+          "s": 9040,
+          "e": 9606
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p23.mp3",
+      "durationMs": 9456,
+      "matchRatio": 1.0,
+      "text": "Rüyada tahta köprü parlar. İki çocuk ortada buluşur. Rüzgâr köprüyü sarsmaz.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Rüyada",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "tahta",
+          "s": 718,
+          "e": 1139
+        },
+        {
+          "w": "köprü",
+          "s": 1140,
+          "e": 1561
+        },
+        {
+          "w": "parlar.",
+          "s": 1561,
+          "e": 2127
+        },
+        {
+          "w": "İki",
+          "s": 3386,
+          "e": 3647
+        },
+        {
+          "w": "çocuk",
+          "s": 3662,
+          "e": 4054
+        },
+        {
+          "w": "ortada",
+          "s": 4069,
+          "e": 4519
+        },
+        {
+          "w": "buluşur.",
+          "s": 4520,
+          "e": 5072
+        },
+        {
+          "w": "Rüzgâr",
+          "s": 6279,
+          "e": 6831
+        },
+        {
+          "w": "köprüyü",
+          "s": 6831,
+          "e": 7426
+        },
+        {
+          "w": "sarsmaz.",
+          "s": 7427,
+          "e": 8226
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p24.mp3",
+      "durationMs": 10214,
+      "matchRatio": 1.0,
+      "text": "Ege teşekkür eder: Lara’ya, öğretmene, sıraya. \"Dostluk seçilir,\" der. Minnet yumuşaktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ege",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "teşekkür",
+          "s": 384,
+          "e": 965
+        },
+        {
+          "w": "eder:",
+          "s": 965,
+          "e": 1386
+        },
+        {
+          "w": "Lara’ya,",
+          "s": 1619,
+          "e": 2142
+        },
+        {
+          "w": "öğretmene,",
+          "s": 2244,
+          "e": 2927
+        },
+        {
+          "w": "sıraya.",
+          "s": 2986,
+          "e": 3494
+        },
+        {
+          "w": "\"Dostluk",
+          "s": 4723,
+          "e": 5246
+        },
+        {
+          "w": "seçilir,\"",
+          "s": 5261,
+          "e": 5856
+        },
+        {
+          "w": "der.",
+          "s": 6031,
+          "e": 6467
+        },
+        {
+          "w": "Minnet",
+          "s": 7630,
+          "e": 8095
+        },
+        {
+          "w": "yumuşaktır.",
+          "s": 8095,
+          "e": 8952
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p25.mp3",
+      "durationMs": 8411,
+      "matchRatio": 1.0,
+      "text": "Yarın için iki çift çorap hazırlanır; biri yedek. Yardıma hazır olmak, düşünmektir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yarın",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "için",
+          "s": 486,
+          "e": 834
+        },
+        {
+          "w": "iki",
+          "s": 849,
+          "e": 1081
+        },
+        {
+          "w": "çift",
+          "s": 1096,
+          "e": 1401
+        },
+        {
+          "w": "çorap",
+          "s": 1416,
+          "e": 1735
+        },
+        {
+          "w": "hazırlanır;",
+          "s": 1750,
+          "e": 2447
+        },
+        {
+          "w": "biri",
+          "s": 2651,
+          "e": 3014
+        },
+        {
+          "w": "yedek.",
+          "s": 3015,
+          "e": 3436
+        },
+        {
+          "w": "Yardıma",
+          "s": 4767,
+          "e": 5362
+        },
+        {
+          "w": "hazır",
+          "s": 5363,
+          "e": 5682
+        },
+        {
+          "w": "olmak,",
+          "s": 5683,
+          "e": 6089
+        },
+        {
+          "w": "düşünmektir.",
+          "s": 6191,
+          "e": 7135
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p26.mp3",
+      "durationMs": 9404,
+      "matchRatio": 1.0,
+      "text": "Gözler kapanır. Selam rüyada yeniden söylenir. Ege gülümseyerek uykuya dalar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gözler",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "kapanır.",
+          "s": 689,
+          "e": 1255
+        },
+        {
+          "w": "Selam",
+          "s": 2470,
+          "e": 2978
+        },
+        {
+          "w": "rüyada",
+          "s": 2994,
+          "e": 3546
+        },
+        {
+          "w": "yeniden",
+          "s": 3546,
+          "e": 4098
+        },
+        {
+          "w": "söylenir.",
+          "s": 4098,
+          "e": 4781
+        },
+        {
+          "w": "Ege",
+          "s": 6031,
+          "e": 6336
+        },
+        {
+          "w": "gülümseyerek",
+          "s": 6351,
+          "e": 7121
+        },
+        {
+          "w": "uykuya",
+          "s": 7151,
+          "e": 7645
+        },
+        {
+          "w": "dalar.",
+          "s": 7645,
+          "e": 8095
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p27.mp3",
+      "durationMs": 11546,
+      "matchRatio": 1.0,
+      "text": "Pencere aralanır. Serin hava girer. Ege fısıldar: \"Yarın yine yan yanayız.\" Söz, köprüdür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pencere",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "aralanır.",
+          "s": 645,
+          "e": 1313
+        },
+        {
+          "w": "Serin",
+          "s": 2529,
+          "e": 2950
+        },
+        {
+          "w": "hava",
+          "s": 2950,
+          "e": 3327
+        },
+        {
+          "w": "girer.",
+          "s": 3343,
+          "e": 3837
+        },
+        {
+          "w": "Ege",
+          "s": 5058,
+          "e": 5348
+        },
+        {
+          "w": "fısıldar:",
+          "s": 5348,
+          "e": 6045
+        },
+        {
+          "w": "\"Yarın",
+          "s": 6351,
+          "e": 6728
+        },
+        {
+          "w": "yine",
+          "s": 6729,
+          "e": 7092
+        },
+        {
+          "w": "yan",
+          "s": 7093,
+          "e": 7325
+        },
+        {
+          "w": "yanayız.\"",
+          "s": 7325,
+          "e": 7891
+        },
+        {
+          "w": "Söz,",
+          "s": 9156,
+          "e": 9606
+        },
+        {
+          "w": "köprüdür.",
+          "s": 9651,
+          "e": 10334
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p28.mp3",
+      "durationMs": 8202,
+      "matchRatio": 1.0,
+      "text": "Sabah için çantaya küçük bir paylaşımlık konur: iki kuru üzüm paketi. İkram düşünülür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sabah",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "için",
+          "s": 500,
+          "e": 834
+        },
+        {
+          "w": "çantaya",
+          "s": 834,
+          "e": 1371
+        },
+        {
+          "w": "küçük",
+          "s": 1372,
+          "e": 1735
+        },
+        {
+          "w": "bir",
+          "s": 1736,
+          "e": 1852
+        },
+        {
+          "w": "paylaşımlık",
+          "s": 1866,
+          "e": 2563
+        },
+        {
+          "w": "konur:",
+          "s": 2564,
+          "e": 2985
+        },
+        {
+          "w": "iki",
+          "s": 3247,
+          "e": 3479
+        },
+        {
+          "w": "kuru",
+          "s": 3480,
+          "e": 3741
+        },
+        {
+          "w": "üzüm",
+          "s": 3741,
+          "e": 4060
+        },
+        {
+          "w": "paketi.",
+          "s": 4061,
+          "e": 4613
+        },
+        {
+          "w": "İkram",
+          "s": 5828,
+          "e": 6278
+        },
+        {
+          "w": "düşünülür.",
+          "s": 6293,
+          "e": 6976
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p29.mp3",
+      "durationMs": 7628,
+      "matchRatio": 1.0,
+      "text": "Dostluk kalpte yerini bulur ve yarını ısıtır. İyi geceler, köprü kuran Ege.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dostluk",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "kalpte",
+          "s": 602,
+          "e": 1067
+        },
+        {
+          "w": "yerini",
+          "s": 1067,
+          "e": 1430
+        },
+        {
+          "w": "bulur",
+          "s": 1430,
+          "e": 1822
+        },
+        {
+          "w": "ve",
+          "s": 1823,
+          "e": 1982
+        },
+        {
+          "w": "yarını",
+          "s": 1983,
+          "e": 2360
+        },
+        {
+          "w": "ısıtır.",
+          "s": 2361,
+          "e": 2898
+        },
+        {
+          "w": "İyi",
+          "s": 4156,
+          "e": 4446
+        },
+        {
+          "w": "geceler,",
+          "s": 4447,
+          "e": 5072
+        },
+        {
+          "w": "köprü",
+          "s": 5218,
+          "e": 5610
+        },
+        {
+          "w": "kuran",
+          "s": 5610,
+          "e": 6016
+        },
+        {
+          "w": "Ege.",
+          "s": 6017,
+          "e": 6380
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_anasinifi_arkadaslik_koprusu/tr/audio/p30.mp3",
+      "durationMs": 7784,
+      "matchRatio": 1.0,
+      "text": "Ay camdan bakar; köprü gece de sağlamdır. İyi geceler, küçük dost.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ay",
+          "s": 108,
+          "e": 296
+        },
+        {
+          "w": "camdan",
+          "s": 311,
+          "e": 819
+        },
+        {
+          "w": "bakar;",
+          "s": 820,
+          "e": 1299
+        },
+        {
+          "w": "köprü",
+          "s": 1547,
+          "e": 1939
+        },
+        {
+          "w": "gece",
+          "s": 1939,
+          "e": 2244
+        },
+        {
+          "w": "de",
+          "s": 2244,
+          "e": 2418
+        },
+        {
+          "w": "sağlamdır.",
+          "s": 2419,
+          "e": 3262
+        },
+        {
+          "w": "İyi",
+          "s": 4636,
+          "e": 4926
+        },
+        {
+          "w": "geceler,",
+          "s": 4927,
+          "e": 5552
+        },
+        {
+          "w": "küçük",
+          "s": 5683,
+          "e": 6075
+        },
+        {
+          "w": "dost.",
+          "s": 6090,
+          "e": 6526
+        }
+      ]
+    }
+  ]
+}

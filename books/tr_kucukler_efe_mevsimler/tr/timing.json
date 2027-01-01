@@ -1,0 +1,2499 @@
+{
+  "bookId": "tr_kucukler_efe_mevsimler",
+  "language": "tr",
+  "title": "Efe ve Mevsimler",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p01.mp3",
+      "durationMs": 13035,
+      "matchRatio": 1.0,
+      "text": "Efe pencereyi açar. Hava taze, ağaç yeşildir. Öğretmen der: \"Bugün dört mevsimi gezeceğiz.\" Efe derin nefes alır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Efe",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "pencereyi",
+          "s": 427,
+          "e": 1052
+        },
+        {
+          "w": "açar.",
+          "s": 1052,
+          "e": 1502
+        },
+        {
+          "w": "Hava",
+          "s": 2747,
+          "e": 3081
+        },
+        {
+          "w": "taze,",
+          "s": 3095,
+          "e": 3676
+        },
+        {
+          "w": "ağaç",
+          "s": 3822,
+          "e": 4069
+        },
+        {
+          "w": "yeşildir.",
+          "s": 4098,
+          "e": 4795
+        },
+        {
+          "w": "Öğretmen",
+          "s": 5973,
+          "e": 6583
+        },
+        {
+          "w": "der:",
+          "s": 6584,
+          "e": 6889
+        },
+        {
+          "w": "\"Bugün",
+          "s": 7107,
+          "e": 7513
+        },
+        {
+          "w": "dört",
+          "s": 7514,
+          "e": 7819
+        },
+        {
+          "w": "mevsimi",
+          "s": 7834,
+          "e": 8342
+        },
+        {
+          "w": "gezeceğiz.\"",
+          "s": 8343,
+          "e": 9098
+        },
+        {
+          "w": "Efe",
+          "s": 10334,
+          "e": 10639
+        },
+        {
+          "w": "derin",
+          "s": 10639,
+          "e": 11002
+        },
+        {
+          "w": "nefes",
+          "s": 11002,
+          "e": 11452
+        },
+        {
+          "w": "alır.",
+          "s": 11453,
+          "e": 11801
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p02.mp3",
+      "durationMs": 13035,
+      "matchRatio": 1.0,
+      "text": "İlkbahar: çiçek açar, kuşlar döner. Efe daldaki tomurcuğu gösterir. \"Küçük yeşil bir yumru,\" der. Rüzgâr hafiftir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İlkbahar:",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "çiçek",
+          "s": 936,
+          "e": 1328
+        },
+        {
+          "w": "açar,",
+          "s": 1329,
+          "e": 1779
+        },
+        {
+          "w": "kuşlar",
+          "s": 1910,
+          "e": 2447
+        },
+        {
+          "w": "döner.",
+          "s": 2448,
+          "e": 2869
+        },
+        {
+          "w": "Efe",
+          "s": 4113,
+          "e": 4389
+        },
+        {
+          "w": "daldaki",
+          "s": 4389,
+          "e": 4941
+        },
+        {
+          "w": "tomurcuğu",
+          "s": 4941,
+          "e": 5507
+        },
+        {
+          "w": "gösterir.",
+          "s": 5508,
+          "e": 6220
+        },
+        {
+          "w": "\"Küçük",
+          "s": 7427,
+          "e": 7804
+        },
+        {
+          "w": "yeşil",
+          "s": 7819,
+          "e": 8255
+        },
+        {
+          "w": "bir",
+          "s": 8255,
+          "e": 8400
+        },
+        {
+          "w": "yumru,\"",
+          "s": 8401,
+          "e": 8866
+        },
+        {
+          "w": "der.",
+          "s": 8997,
+          "e": 9389
+        },
+        {
+          "w": "Rüzgâr",
+          "s": 10552,
+          "e": 11147
+        },
+        {
+          "w": "hafiftir.",
+          "s": 11148,
+          "e": 11802
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p03.mp3",
+      "durationMs": 13610,
+      "matchRatio": 1.0,
+      "text": "Yaz düşünülür: güneş güçlü, dondurma serindir. Efe şapka takar. \"Güneşten korunmak gerekir,\" der öğretmen. Gölge aranır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yaz",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "düşünülür:",
+          "s": 427,
+          "e": 1110
+        },
+        {
+          "w": "güneş",
+          "s": 1300,
+          "e": 1779
+        },
+        {
+          "w": "güçlü,",
+          "s": 1779,
+          "e": 2273
+        },
+        {
+          "w": "dondurma",
+          "s": 2404,
+          "e": 2985
+        },
+        {
+          "w": "serindir.",
+          "s": 2986,
+          "e": 3683
+        },
+        {
+          "w": "Efe",
+          "s": 4912,
+          "e": 5217
+        },
+        {
+          "w": "şapka",
+          "s": 5218,
+          "e": 5668
+        },
+        {
+          "w": "takar.",
+          "s": 5668,
+          "e": 6162
+        },
+        {
+          "w": "\"Güneşten",
+          "s": 7398,
+          "e": 7979
+        },
+        {
+          "w": "korunmak",
+          "s": 7979,
+          "e": 8516
+        },
+        {
+          "w": "gerekir,\"",
+          "s": 8531,
+          "e": 9068
+        },
+        {
+          "w": "der",
+          "s": 9200,
+          "e": 9476
+        },
+        {
+          "w": "öğretmen.",
+          "s": 9476,
+          "e": 10144
+        },
+        {
+          "w": "Gölge",
+          "s": 11308,
+          "e": 11787
+        },
+        {
+          "w": "aranır.",
+          "s": 11787,
+          "e": 12324
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p04.mp3",
+      "durationMs": 12643,
+      "matchRatio": 1.0,
+      "text": "Sonbahar: yapraklar sarı-kırmızı uçar. Efe bir yaprak tutar. Damarlarını inceler. Yaprağın kenarı tırtıklıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sonbahar:",
+          "s": 108,
+          "e": 820
+        },
+        {
+          "w": "yapraklar",
+          "s": 1038,
+          "e": 1779
+        },
+        {
+          "w": "sarı-kırmızı",
+          "s": 1779,
+          "e": 2505
+        },
+        {
+          "w": "uçar.",
+          "s": 2506,
+          "e": 2956
+        },
+        {
+          "w": "Efe",
+          "s": 4200,
+          "e": 4563
+        },
+        {
+          "w": "bir",
+          "s": 4563,
+          "e": 4766
+        },
+        {
+          "w": "yaprak",
+          "s": 4767,
+          "e": 5232
+        },
+        {
+          "w": "tutar.",
+          "s": 5247,
+          "e": 5712
+        },
+        {
+          "w": "Damarlarını",
+          "s": 6947,
+          "e": 7688
+        },
+        {
+          "w": "inceler.",
+          "s": 7688,
+          "e": 8356
+        },
+        {
+          "w": "Yaprağın",
+          "s": 9563,
+          "e": 10173
+        },
+        {
+          "w": "kenarı",
+          "s": 10174,
+          "e": 10624
+        },
+        {
+          "w": "tırtıklıdır.",
+          "s": 10625,
+          "e": 11453
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p05.mp3",
+      "durationMs": 12748,
+      "matchRatio": 1.0,
+      "text": "Kış: nefes buhar olur. Eldiven gerekir. Efe eldivenini giyer, parmaklarını ovuşturur. \"Kat kat giyinmek iyi,\" der.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kış:",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "nefes",
+          "s": 573,
+          "e": 1067
+        },
+        {
+          "w": "buhar",
+          "s": 1067,
+          "e": 1430
+        },
+        {
+          "w": "olur.",
+          "s": 1430,
+          "e": 1778
+        },
+        {
+          "w": "Eldiven",
+          "s": 3008,
+          "e": 3589
+        },
+        {
+          "w": "gerekir.",
+          "s": 3590,
+          "e": 4185
+        },
+        {
+          "w": "Efe",
+          "s": 5406,
+          "e": 5711
+        },
+        {
+          "w": "eldivenini",
+          "s": 5712,
+          "e": 6409
+        },
+        {
+          "w": "giyer,",
+          "s": 6409,
+          "e": 6830
+        },
+        {
+          "w": "parmaklarını",
+          "s": 6933,
+          "e": 7761
+        },
+        {
+          "w": "ovuşturur.",
+          "s": 7761,
+          "e": 8444
+        },
+        {
+          "w": "\"Kat",
+          "s": 9636,
+          "e": 9868
+        },
+        {
+          "w": "kat",
+          "s": 9898,
+          "e": 10174
+        },
+        {
+          "w": "giyinmek",
+          "s": 10188,
+          "e": 10711
+        },
+        {
+          "w": "iyi,\"",
+          "s": 10712,
+          "e": 11046
+        },
+        {
+          "w": "der.",
+          "s": 11133,
+          "e": 11539
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p06.mp3",
+      "durationMs": 13453,
+      "matchRatio": 1.0,
+      "text": "Giysi kutusu açılır: tişört yaz, mont kış. Efe eşleştirir. Yanlış çift olursa güler ve düzeltir. Sıra tamamlanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Giysi",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "kutusu",
+          "s": 515,
+          "e": 951
+        },
+        {
+          "w": "açılır:",
+          "s": 951,
+          "e": 1459
+        },
+        {
+          "w": "tişört",
+          "s": 1663,
+          "e": 2171
+        },
+        {
+          "w": "yaz,",
+          "s": 2172,
+          "e": 2564
+        },
+        {
+          "w": "mont",
+          "s": 2666,
+          "e": 3043
+        },
+        {
+          "w": "kış.",
+          "s": 3058,
+          "e": 3464
+        },
+        {
+          "w": "Efe",
+          "s": 4636,
+          "e": 4984
+        },
+        {
+          "w": "eşleştirir.",
+          "s": 4985,
+          "e": 5944
+        },
+        {
+          "w": "Yanlış",
+          "s": 7136,
+          "e": 7659
+        },
+        {
+          "w": "çift",
+          "s": 7659,
+          "e": 7964
+        },
+        {
+          "w": "olursa",
+          "s": 7979,
+          "e": 8473
+        },
+        {
+          "w": "güler",
+          "s": 8473,
+          "e": 8938
+        },
+        {
+          "w": "ve",
+          "s": 8938,
+          "e": 9083
+        },
+        {
+          "w": "düzeltir.",
+          "s": 9084,
+          "e": 9825
+        },
+        {
+          "w": "Sıra",
+          "s": 11031,
+          "e": 11394
+        },
+        {
+          "w": "tamamlanır.",
+          "s": 11409,
+          "e": 12179
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p07.mp3",
+      "durationMs": 11337,
+      "matchRatio": 1.0,
+      "text": "İlkbahar yağmuru toprağı ıslatır. Efe çizme giyer. Birikintiye bakar. Damla halka çizer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İlkbahar",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "yağmuru",
+          "s": 718,
+          "e": 1226
+        },
+        {
+          "w": "toprağı",
+          "s": 1227,
+          "e": 1750
+        },
+        {
+          "w": "ıslatır.",
+          "s": 1750,
+          "e": 2389
+        },
+        {
+          "w": "Efe",
+          "s": 3590,
+          "e": 3924
+        },
+        {
+          "w": "çizme",
+          "s": 3924,
+          "e": 4360
+        },
+        {
+          "w": "giyer.",
+          "s": 4360,
+          "e": 4825
+        },
+        {
+          "w": "Birikintiye",
+          "s": 6075,
+          "e": 6918
+        },
+        {
+          "w": "bakar.",
+          "s": 6918,
+          "e": 7397
+        },
+        {
+          "w": "Damla",
+          "s": 8648,
+          "e": 9127
+        },
+        {
+          "w": "halka",
+          "s": 9127,
+          "e": 9519
+        },
+        {
+          "w": "çizer.",
+          "s": 9520,
+          "e": 10057
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p08.mp3",
+      "durationMs": 11912,
+      "matchRatio": 1.0,
+      "text": "Yaz sofrasında karpuz kesilir. Tat tatlı, su boldur. Efe peçetesini kullanır. Mevsim tabağa da gelir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yaz",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "sofrasında",
+          "s": 413,
+          "e": 1197
+        },
+        {
+          "w": "karpuz",
+          "s": 1198,
+          "e": 1735
+        },
+        {
+          "w": "kesilir.",
+          "s": 1736,
+          "e": 2317
+        },
+        {
+          "w": "Tat",
+          "s": 3531,
+          "e": 3763
+        },
+        {
+          "w": "tatlı,",
+          "s": 3779,
+          "e": 4273
+        },
+        {
+          "w": "su",
+          "s": 4389,
+          "e": 4636
+        },
+        {
+          "w": "boldur.",
+          "s": 4636,
+          "e": 5159
+        },
+        {
+          "w": "Efe",
+          "s": 6322,
+          "e": 6598
+        },
+        {
+          "w": "peçetesini",
+          "s": 6598,
+          "e": 7324
+        },
+        {
+          "w": "kullanır.",
+          "s": 7340,
+          "e": 7950
+        },
+        {
+          "w": "Mevsim",
+          "s": 9156,
+          "e": 9664
+        },
+        {
+          "w": "tabağa",
+          "s": 9680,
+          "e": 10028
+        },
+        {
+          "w": "da",
+          "s": 10058,
+          "e": 10203
+        },
+        {
+          "w": "gelir.",
+          "s": 10203,
+          "e": 10653
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p09.mp3",
+      "durationMs": 11781,
+      "matchRatio": 1.0,
+      "text": "Sonbahar hasadı: elma sepeti. Efe bir elma taşır. Sepete nazikçe koyar. Kırmızı kabuk parlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sonbahar",
+          "s": 108,
+          "e": 776
+        },
+        {
+          "w": "hasadı:",
+          "s": 776,
+          "e": 1328
+        },
+        {
+          "w": "elma",
+          "s": 1590,
+          "e": 1938
+        },
+        {
+          "w": "sepeti.",
+          "s": 1939,
+          "e": 2491
+        },
+        {
+          "w": "Efe",
+          "s": 3677,
+          "e": 4011
+        },
+        {
+          "w": "bir",
+          "s": 4011,
+          "e": 4199
+        },
+        {
+          "w": "elma",
+          "s": 4200,
+          "e": 4519
+        },
+        {
+          "w": "taşır.",
+          "s": 4534,
+          "e": 5028
+        },
+        {
+          "w": "Sepete",
+          "s": 6250,
+          "e": 6816
+        },
+        {
+          "w": "nazikçe",
+          "s": 6816,
+          "e": 7353
+        },
+        {
+          "w": "koyar.",
+          "s": 7369,
+          "e": 7819
+        },
+        {
+          "w": "Kırmızı",
+          "s": 9055,
+          "e": 9563
+        },
+        {
+          "w": "kabuk",
+          "s": 9563,
+          "e": 9926
+        },
+        {
+          "w": "parlar.",
+          "s": 9941,
+          "e": 10493
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p10.mp3",
+      "durationMs": 13479,
+      "matchRatio": 1.0,
+      "text": "Kış bahçesinde kardan adam resmi çizilir. Gerçek kar yoksa hayal yeter. Efe şapka ve havlu ekler. Resim tamamlanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kış",
+          "s": 108,
+          "e": 355
+        },
+        {
+          "w": "bahçesinde",
+          "s": 384,
+          "e": 1168
+        },
+        {
+          "w": "kardan",
+          "s": 1183,
+          "e": 1677
+        },
+        {
+          "w": "adam",
+          "s": 1677,
+          "e": 2025
+        },
+        {
+          "w": "resmi",
+          "s": 2026,
+          "e": 2418
+        },
+        {
+          "w": "çizilir.",
+          "s": 2433,
+          "e": 3028
+        },
+        {
+          "w": "Gerçek",
+          "s": 4273,
+          "e": 4796
+        },
+        {
+          "w": "kar",
+          "s": 4811,
+          "e": 5174
+        },
+        {
+          "w": "yoksa",
+          "s": 5174,
+          "e": 5639
+        },
+        {
+          "w": "hayal",
+          "s": 5639,
+          "e": 6089
+        },
+        {
+          "w": "yeter.",
+          "s": 6090,
+          "e": 6584
+        },
+        {
+          "w": "Efe",
+          "s": 7790,
+          "e": 8095
+        },
+        {
+          "w": "şapka",
+          "s": 8095,
+          "e": 8574
+        },
+        {
+          "w": "ve",
+          "s": 8590,
+          "e": 8778
+        },
+        {
+          "w": "havlu",
+          "s": 8779,
+          "e": 9185
+        },
+        {
+          "w": "ekler.",
+          "s": 9186,
+          "e": 9723
+        },
+        {
+          "w": "Resim",
+          "s": 10959,
+          "e": 11395
+        },
+        {
+          "w": "tamamlanır.",
+          "s": 11395,
+          "e": 12208
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p11.mp3",
+      "durationMs": 12251,
+      "matchRatio": 1.0,
+      "text": "Aynı ağaç dört resimde durur: tomurcuk, yaprak, sarı, çıplak. Efe sırayı dizer. \"Ağaç değişir, yerinde kalır,\" der.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Aynı",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "ağaç",
+          "s": 486,
+          "e": 747
+        },
+        {
+          "w": "dört",
+          "s": 820,
+          "e": 1096
+        },
+        {
+          "w": "resimde",
+          "s": 1096,
+          "e": 1575
+        },
+        {
+          "w": "durur:",
+          "s": 1576,
+          "e": 1939
+        },
+        {
+          "w": "tomurcuk,",
+          "s": 2128,
+          "e": 2753
+        },
+        {
+          "w": "yaprak,",
+          "s": 2927,
+          "e": 3450
+        },
+        {
+          "w": "sarı,",
+          "s": 3567,
+          "e": 3915
+        },
+        {
+          "w": "çıplak.",
+          "s": 4032,
+          "e": 4526
+        },
+        {
+          "w": "Efe",
+          "s": 6104,
+          "e": 6423
+        },
+        {
+          "w": "sırayı",
+          "s": 6424,
+          "e": 6874
+        },
+        {
+          "w": "dizer.",
+          "s": 6875,
+          "e": 7398
+        },
+        {
+          "w": "\"Ağaç",
+          "s": 8619,
+          "e": 8837
+        },
+        {
+          "w": "değişir,",
+          "s": 8924,
+          "e": 9461
+        },
+        {
+          "w": "yerinde",
+          "s": 9549,
+          "e": 10028
+        },
+        {
+          "w": "kalır,\"",
+          "s": 10043,
+          "e": 10435
+        },
+        {
+          "w": "der.",
+          "s": 10581,
+          "e": 11002
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p12.mp3",
+      "durationMs": 12199,
+      "matchRatio": 1.0,
+      "text": "Efe anlatır: \"Kışta mont giyerim.\" Kelime giysiyi bağlar. Arkadaş yazı anlatır. İkisi sırayla konuşur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Efe",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "anlatır:",
+          "s": 427,
+          "e": 1066
+        },
+        {
+          "w": "\"Kışta",
+          "s": 1270,
+          "e": 1706
+        },
+        {
+          "w": "mont",
+          "s": 1706,
+          "e": 1996
+        },
+        {
+          "w": "giyerim.\"",
+          "s": 2012,
+          "e": 2477
+        },
+        {
+          "w": "Kelime",
+          "s": 3735,
+          "e": 4171
+        },
+        {
+          "w": "giysiyi",
+          "s": 4171,
+          "e": 4708
+        },
+        {
+          "w": "bağlar.",
+          "s": 4709,
+          "e": 5275
+        },
+        {
+          "w": "Arkadaş",
+          "s": 6569,
+          "e": 7237
+        },
+        {
+          "w": "yazı",
+          "s": 7238,
+          "e": 7543
+        },
+        {
+          "w": "anlatır.",
+          "s": 7543,
+          "e": 8182
+        },
+        {
+          "w": "İkisi",
+          "s": 9404,
+          "e": 9840
+        },
+        {
+          "w": "sırayla",
+          "s": 9840,
+          "e": 10348
+        },
+        {
+          "w": "konuşur.",
+          "s": 10363,
+          "e": 10958
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p13.mp3",
+      "durationMs": 12199,
+      "matchRatio": 1.0,
+      "text": "Mevsim şarkısı dört kıta sürer. Efe ilkbaharı yavaş söyler. Yazı canlı tutar. Tempo mevsimi taşır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mevsim",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "şarkısı",
+          "s": 602,
+          "e": 1256
+        },
+        {
+          "w": "dört",
+          "s": 1256,
+          "e": 1590
+        },
+        {
+          "w": "kıta",
+          "s": 1605,
+          "e": 1881
+        },
+        {
+          "w": "sürer.",
+          "s": 1881,
+          "e": 2389
+        },
+        {
+          "w": "Efe",
+          "s": 3604,
+          "e": 3952
+        },
+        {
+          "w": "ilkbaharı",
+          "s": 3968,
+          "e": 4680
+        },
+        {
+          "w": "yavaş",
+          "s": 4680,
+          "e": 5086
+        },
+        {
+          "w": "söyler.",
+          "s": 5087,
+          "e": 5682
+        },
+        {
+          "w": "Yazı",
+          "s": 6904,
+          "e": 7296
+        },
+        {
+          "w": "canlı",
+          "s": 7296,
+          "e": 7746
+        },
+        {
+          "w": "tutar.",
+          "s": 7747,
+          "e": 8226
+        },
+        {
+          "w": "Tempo",
+          "s": 9491,
+          "e": 9956
+        },
+        {
+          "w": "mevsimi",
+          "s": 9956,
+          "e": 10479
+        },
+        {
+          "w": "taşır.",
+          "s": 10494,
+          "e": 10973
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p14.mp3",
+      "durationMs": 13192,
+      "matchRatio": 1.0,
+      "text": "Dört kutu boyanır: pembe, sarı, turuncu, mavi. Efe fırçayı durular. Renkleri karıştırmaz. Kutular panoya gider.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dört",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "kutu",
+          "s": 427,
+          "e": 717
+        },
+        {
+          "w": "boyanır:",
+          "s": 718,
+          "e": 1241
+        },
+        {
+          "w": "pembe,",
+          "s": 1474,
+          "e": 2026
+        },
+        {
+          "w": "sarı,",
+          "s": 2084,
+          "e": 2490
+        },
+        {
+          "w": "turuncu,",
+          "s": 2622,
+          "e": 3247
+        },
+        {
+          "w": "mavi.",
+          "s": 3378,
+          "e": 3930
+        },
+        {
+          "w": "Efe",
+          "s": 5145,
+          "e": 5508
+        },
+        {
+          "w": "fırçayı",
+          "s": 5508,
+          "e": 6031
+        },
+        {
+          "w": "durular.",
+          "s": 6031,
+          "e": 6568
+        },
+        {
+          "w": "Renkleri",
+          "s": 7819,
+          "e": 8385
+        },
+        {
+          "w": "karıştırmaz.",
+          "s": 8386,
+          "e": 9345
+        },
+        {
+          "w": "Kutular",
+          "s": 10537,
+          "e": 11031
+        },
+        {
+          "w": "panoya",
+          "s": 11046,
+          "e": 11467
+        },
+        {
+          "w": "gider.",
+          "s": 11468,
+          "e": 11962
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p15.mp3",
+      "durationMs": 12173,
+      "matchRatio": 1.0,
+      "text": "Takvimde ay isimleri vardır. Efe parmağını gezdirir. \"Aralık kışa yakın,\" diye düşünür. Zaman kâğıtta yürür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Takvimde",
+          "s": 108,
+          "e": 747
+        },
+        {
+          "w": "ay",
+          "s": 747,
+          "e": 979
+        },
+        {
+          "w": "isimleri",
+          "s": 980,
+          "e": 1503
+        },
+        {
+          "w": "vardır.",
+          "s": 1503,
+          "e": 2098
+        },
+        {
+          "w": "Efe",
+          "s": 3328,
+          "e": 3618
+        },
+        {
+          "w": "parmağını",
+          "s": 3633,
+          "e": 4287
+        },
+        {
+          "w": "gezdirir.",
+          "s": 4287,
+          "e": 4984
+        },
+        {
+          "w": "\"Aralık",
+          "s": 6148,
+          "e": 6540
+        },
+        {
+          "w": "kışa",
+          "s": 6555,
+          "e": 6889
+        },
+        {
+          "w": "yakın,\"",
+          "s": 6889,
+          "e": 7383
+        },
+        {
+          "w": "diye",
+          "s": 7441,
+          "e": 7804
+        },
+        {
+          "w": "düşünür.",
+          "s": 7805,
+          "e": 8371
+        },
+        {
+          "w": "Zaman",
+          "s": 9534,
+          "e": 9970
+        },
+        {
+          "w": "kâğıtta",
+          "s": 9985,
+          "e": 10522
+        },
+        {
+          "w": "yürür.",
+          "s": 10523,
+          "e": 10929
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p16.mp3",
+      "durationMs": 12487,
+      "matchRatio": 1.0,
+      "text": "Kış eldiveni kaybolur, sonra bulunur. Efe askıya asar. \"Düzen üşümeyi önler,\" der öğretmen. Ders alınır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kış",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "eldiveni",
+          "s": 384,
+          "e": 907
+        },
+        {
+          "w": "kaybolur,",
+          "s": 907,
+          "e": 1619
+        },
+        {
+          "w": "sonra",
+          "s": 1765,
+          "e": 2201
+        },
+        {
+          "w": "bulunur.",
+          "s": 2201,
+          "e": 2709
+        },
+        {
+          "w": "Efe",
+          "s": 3938,
+          "e": 4257
+        },
+        {
+          "w": "askıya",
+          "s": 4273,
+          "e": 4854
+        },
+        {
+          "w": "asar.",
+          "s": 4869,
+          "e": 5392
+        },
+        {
+          "w": "\"Düzen",
+          "s": 6656,
+          "e": 7033
+        },
+        {
+          "w": "üşümeyi",
+          "s": 7049,
+          "e": 7528
+        },
+        {
+          "w": "önler,\"",
+          "s": 7529,
+          "e": 8066
+        },
+        {
+          "w": "der",
+          "s": 8168,
+          "e": 8458
+        },
+        {
+          "w": "öğretmen.",
+          "s": 8459,
+          "e": 9171
+        },
+        {
+          "w": "Ders",
+          "s": 10334,
+          "e": 10770
+        },
+        {
+          "w": "alınır.",
+          "s": 10770,
+          "e": 11249
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p17.mp3",
+      "durationMs": 11938,
+      "matchRatio": 1.0,
+      "text": "Yaz bahçesinde ayçiçeği boy verir. Efe boyunu ölçmeye çalışır. Çiçek ondan uzundur. İkisi de güler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yaz",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "bahçesinde",
+          "s": 442,
+          "e": 1226
+        },
+        {
+          "w": "ayçiçeği",
+          "s": 1241,
+          "e": 1909
+        },
+        {
+          "w": "boy",
+          "s": 1910,
+          "e": 2171
+        },
+        {
+          "w": "verir.",
+          "s": 2172,
+          "e": 2608
+        },
+        {
+          "w": "Efe",
+          "s": 3822,
+          "e": 4141
+        },
+        {
+          "w": "boyunu",
+          "s": 4142,
+          "e": 4578
+        },
+        {
+          "w": "ölçmeye",
+          "s": 4578,
+          "e": 5159
+        },
+        {
+          "w": "çalışır.",
+          "s": 5159,
+          "e": 5754
+        },
+        {
+          "w": "Çiçek",
+          "s": 6962,
+          "e": 7354
+        },
+        {
+          "w": "ondan",
+          "s": 7369,
+          "e": 7819
+        },
+        {
+          "w": "uzundur.",
+          "s": 7834,
+          "e": 8429
+        },
+        {
+          "w": "İkisi",
+          "s": 9636,
+          "e": 10042
+        },
+        {
+          "w": "de",
+          "s": 10043,
+          "e": 10217
+        },
+        {
+          "w": "güler.",
+          "s": 10218,
+          "e": 10683
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p18.mp3",
+      "durationMs": 12042,
+      "matchRatio": 1.0,
+      "text": "Sonbahar yaprağı deftere yapıştırılır. Tutkal az sürülür. Hatıra ince bir damar gibi kalır. Defter kapanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sonbahar",
+          "s": 108,
+          "e": 776
+        },
+        {
+          "w": "yaprağı",
+          "s": 776,
+          "e": 1284
+        },
+        {
+          "w": "deftere",
+          "s": 1285,
+          "e": 1793
+        },
+        {
+          "w": "yapıştırılır.",
+          "s": 1794,
+          "e": 2622
+        },
+        {
+          "w": "Tutkal",
+          "s": 3822,
+          "e": 4301
+        },
+        {
+          "w": "az",
+          "s": 4302,
+          "e": 4549
+        },
+        {
+          "w": "sürülür.",
+          "s": 4549,
+          "e": 5101
+        },
+        {
+          "w": "Hatıra",
+          "s": 6279,
+          "e": 6787
+        },
+        {
+          "w": "ince",
+          "s": 6802,
+          "e": 7208
+        },
+        {
+          "w": "bir",
+          "s": 7209,
+          "e": 7397
+        },
+        {
+          "w": "damar",
+          "s": 7398,
+          "e": 7804
+        },
+        {
+          "w": "gibi",
+          "s": 7805,
+          "e": 8037
+        },
+        {
+          "w": "kalır.",
+          "s": 8052,
+          "e": 8502
+        },
+        {
+          "w": "Defter",
+          "s": 9723,
+          "e": 10246
+        },
+        {
+          "w": "kapanır.",
+          "s": 10247,
+          "e": 10784
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p19.mp3",
+      "durationMs": 12591,
+      "matchRatio": 1.0,
+      "text": "Eve dönünce dolaba bakar. Yazlıklar bir yanda, kışlıklar öbür yandadır. Mevsim düzen ister. Efe sırayı korur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eve",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "dönünce",
+          "s": 398,
+          "e": 906
+        },
+        {
+          "w": "dolaba",
+          "s": 907,
+          "e": 1343
+        },
+        {
+          "w": "bakar.",
+          "s": 1343,
+          "e": 1822
+        },
+        {
+          "w": "Yazlıklar",
+          "s": 3110,
+          "e": 3851
+        },
+        {
+          "w": "bir",
+          "s": 3851,
+          "e": 3996
+        },
+        {
+          "w": "yanda,",
+          "s": 3997,
+          "e": 4433
+        },
+        {
+          "w": "kışlıklar",
+          "s": 4578,
+          "e": 5232
+        },
+        {
+          "w": "öbür",
+          "s": 5232,
+          "e": 5508
+        },
+        {
+          "w": "yandadır.",
+          "s": 5508,
+          "e": 6234
+        },
+        {
+          "w": "Mevsim",
+          "s": 7398,
+          "e": 7906
+        },
+        {
+          "w": "düzen",
+          "s": 7921,
+          "e": 8327
+        },
+        {
+          "w": "ister.",
+          "s": 8328,
+          "e": 8880
+        },
+        {
+          "w": "Efe",
+          "s": 10116,
+          "e": 10450
+        },
+        {
+          "w": "sırayı",
+          "s": 10450,
+          "e": 10900
+        },
+        {
+          "w": "korur.",
+          "s": 10915,
+          "e": 11351
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p20.mp3",
+      "durationMs": 11416,
+      "matchRatio": 1.0,
+      "text": "Aile dört mevsim fotoğrafına bakar. Gülümsemeler değişir. Sevgi aynıdır. Efe kendini tanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Aile",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "dört",
+          "s": 529,
+          "e": 834
+        },
+        {
+          "w": "mevsim",
+          "s": 849,
+          "e": 1314
+        },
+        {
+          "w": "fotoğrafına",
+          "s": 1314,
+          "e": 2011
+        },
+        {
+          "w": "bakar.",
+          "s": 2012,
+          "e": 2491
+        },
+        {
+          "w": "Gülümsemeler",
+          "s": 3764,
+          "e": 4694
+        },
+        {
+          "w": "değişir.",
+          "s": 4694,
+          "e": 5217
+        },
+        {
+          "w": "Sevgi",
+          "s": 6438,
+          "e": 6946
+        },
+        {
+          "w": "aynıdır.",
+          "s": 6962,
+          "e": 7616
+        },
+        {
+          "w": "Efe",
+          "s": 8779,
+          "e": 9127
+        },
+        {
+          "w": "kendini",
+          "s": 9127,
+          "e": 9679
+        },
+        {
+          "w": "tanır.",
+          "s": 9680,
+          "e": 10145
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p21.mp3",
+      "durationMs": 11860,
+      "matchRatio": 1.0,
+      "text": "Öğretmen sorar: \"Kar hangi mevsimde?\" Efe el kaldırır: \"Kış!\" Cevap nettir. Sınıf onaylar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "sorar:",
+          "s": 733,
+          "e": 1212
+        },
+        {
+          "w": "\"Kar",
+          "s": 1416,
+          "e": 1779
+        },
+        {
+          "w": "hangi",
+          "s": 1779,
+          "e": 2200
+        },
+        {
+          "w": "mevsimde?\"",
+          "s": 2201,
+          "e": 2913
+        },
+        {
+          "w": "Efe",
+          "s": 4142,
+          "e": 4461
+        },
+        {
+          "w": "el",
+          "s": 4462,
+          "e": 4709
+        },
+        {
+          "w": "kaldırır:",
+          "s": 4709,
+          "e": 5392
+        },
+        {
+          "w": "\"Kış!\"",
+          "s": 5566,
+          "e": 5987
+        },
+        {
+          "w": "Cevap",
+          "s": 7136,
+          "e": 7586
+        },
+        {
+          "w": "nettir.",
+          "s": 7630,
+          "e": 8225
+        },
+        {
+          "w": "Sınıf",
+          "s": 9404,
+          "e": 9869
+        },
+        {
+          "w": "onaylar.",
+          "s": 9898,
+          "e": 10552
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p22.mp3",
+      "durationMs": 10893,
+      "matchRatio": 1.0,
+      "text": "Eller yıkanır. Gezi biter. Efe havluyu katlar. Sabun köpüğü gider, musluk kapanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "yıkanır.",
+          "s": 587,
+          "e": 1139
+        },
+        {
+          "w": "Gezi",
+          "s": 2354,
+          "e": 2731
+        },
+        {
+          "w": "biter.",
+          "s": 2732,
+          "e": 3255
+        },
+        {
+          "w": "Efe",
+          "s": 4476,
+          "e": 4839
+        },
+        {
+          "w": "havluyu",
+          "s": 4840,
+          "e": 5363
+        },
+        {
+          "w": "katlar.",
+          "s": 5363,
+          "e": 5958
+        },
+        {
+          "w": "Sabun",
+          "s": 7194,
+          "e": 7586
+        },
+        {
+          "w": "köpüğü",
+          "s": 7601,
+          "e": 7978
+        },
+        {
+          "w": "gider,",
+          "s": 7994,
+          "e": 8488
+        },
+        {
+          "w": "musluk",
+          "s": 8662,
+          "e": 9098
+        },
+        {
+          "w": "kapanır.",
+          "s": 9098,
+          "e": 9664
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p23.mp3",
+      "durationMs": 12487,
+      "matchRatio": 1.0,
+      "text": "Mevsim kitabı okunur. Sayfalar yavaş çevrilir. Efe kar resmi sayfasında durur. Hikâye yumuşak ilerler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mevsim",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "kitabı",
+          "s": 602,
+          "e": 1067
+        },
+        {
+          "w": "okunur.",
+          "s": 1067,
+          "e": 1619
+        },
+        {
+          "w": "Sayfalar",
+          "s": 2863,
+          "e": 3546
+        },
+        {
+          "w": "yavaş",
+          "s": 3546,
+          "e": 3967
+        },
+        {
+          "w": "çevrilir.",
+          "s": 3968,
+          "e": 4680
+        },
+        {
+          "w": "Efe",
+          "s": 5857,
+          "e": 6162
+        },
+        {
+          "w": "kar",
+          "s": 6177,
+          "e": 6511
+        },
+        {
+          "w": "resmi",
+          "s": 6511,
+          "e": 6990
+        },
+        {
+          "w": "sayfasında",
+          "s": 6991,
+          "e": 7804
+        },
+        {
+          "w": "durur.",
+          "s": 7805,
+          "e": 8197
+        },
+        {
+          "w": "Hikâye",
+          "s": 9418,
+          "e": 10013
+        },
+        {
+          "w": "yumuşak",
+          "s": 10014,
+          "e": 10537
+        },
+        {
+          "w": "ilerler.",
+          "s": 10552,
+          "e": 11220
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p24.mp3",
+      "durationMs": 11990,
+      "matchRatio": 1.0,
+      "text": "Yatmadan önce dört mevsimi sayar: ilkbahar, yaz, sonbahar, kış. Saymak sakinleştirir. Göz kapakları iner.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yatmadan",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "önce",
+          "s": 733,
+          "e": 1052
+        },
+        {
+          "w": "dört",
+          "s": 1052,
+          "e": 1357
+        },
+        {
+          "w": "mevsimi",
+          "s": 1372,
+          "e": 1866
+        },
+        {
+          "w": "sayar:",
+          "s": 1866,
+          "e": 2360
+        },
+        {
+          "w": "ilkbahar,",
+          "s": 2608,
+          "e": 3218
+        },
+        {
+          "w": "yaz,",
+          "s": 3407,
+          "e": 3872
+        },
+        {
+          "w": "sonbahar,",
+          "s": 3916,
+          "e": 4613
+        },
+        {
+          "w": "kış.",
+          "s": 4773,
+          "e": 5223
+        },
+        {
+          "w": "Saymak",
+          "s": 6482,
+          "e": 7005
+        },
+        {
+          "w": "sakinleştirir.",
+          "s": 7020,
+          "e": 8110
+        },
+        {
+          "w": "Göz",
+          "s": 9287,
+          "e": 9606
+        },
+        {
+          "w": "kapakları",
+          "s": 9607,
+          "e": 10261
+        },
+        {
+          "w": "iner.",
+          "s": 10261,
+          "e": 10697
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p25.mp3",
+      "durationMs": 11755,
+      "matchRatio": 1.0,
+      "text": "Yıldız kış gecesinde daha net görünür. Efe camdan bakar. Nefes buğu bırakır. Gökyüzü derin durur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yıldız",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "kış",
+          "s": 631,
+          "e": 907
+        },
+        {
+          "w": "gecesinde",
+          "s": 907,
+          "e": 1604
+        },
+        {
+          "w": "daha",
+          "s": 1605,
+          "e": 1924
+        },
+        {
+          "w": "net",
+          "s": 1925,
+          "e": 2201
+        },
+        {
+          "w": "görünür.",
+          "s": 2215,
+          "e": 2723
+        },
+        {
+          "w": "Efe",
+          "s": 3938,
+          "e": 4257
+        },
+        {
+          "w": "camdan",
+          "s": 4258,
+          "e": 4810
+        },
+        {
+          "w": "bakar.",
+          "s": 4811,
+          "e": 5319
+        },
+        {
+          "w": "Nefes",
+          "s": 6584,
+          "e": 7034
+        },
+        {
+          "w": "buğu",
+          "s": 7034,
+          "e": 7266
+        },
+        {
+          "w": "bırakır.",
+          "s": 7267,
+          "e": 7862
+        },
+        {
+          "w": "Gökyüzü",
+          "s": 9113,
+          "e": 9738
+        },
+        {
+          "w": "derin",
+          "s": 9738,
+          "e": 10101
+        },
+        {
+          "w": "durur.",
+          "s": 10101,
+          "e": 10507
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p26.mp3",
+      "durationMs": 12199,
+      "matchRatio": 1.0,
+      "text": "Efe teşekkür eder: güneşe, yağmura, kara. \"Hepsi lazım,\" der. Anne kucaklar. Minnet sıcaktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Efe",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "teşekkür",
+          "s": 384,
+          "e": 965
+        },
+        {
+          "w": "eder:",
+          "s": 965,
+          "e": 1357
+        },
+        {
+          "w": "güneşe,",
+          "s": 1532,
+          "e": 2142
+        },
+        {
+          "w": "yağmura,",
+          "s": 2259,
+          "e": 2854
+        },
+        {
+          "w": "kara.",
+          "s": 2986,
+          "e": 3363
+        },
+        {
+          "w": "\"Hepsi",
+          "s": 4607,
+          "e": 5072
+        },
+        {
+          "w": "lazım,\"",
+          "s": 5072,
+          "e": 5697
+        },
+        {
+          "w": "der.",
+          "s": 5828,
+          "e": 6234
+        },
+        {
+          "w": "Anne",
+          "s": 7441,
+          "e": 7760
+        },
+        {
+          "w": "kucaklar.",
+          "s": 7761,
+          "e": 8487
+        },
+        {
+          "w": "Minnet",
+          "s": 9752,
+          "e": 10188
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 10188,
+          "e": 10943
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p27.mp3",
+      "durationMs": 12225,
+      "matchRatio": 1.0,
+      "text": "Yarın için çorap seçer: ince mi kalın mı? Hava karar verir. Efe kalın olanı alır. Ayakkabı yanına konur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yarın",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "için",
+          "s": 486,
+          "e": 776
+        },
+        {
+          "w": "çorap",
+          "s": 776,
+          "e": 1168
+        },
+        {
+          "w": "seçer:",
+          "s": 1183,
+          "e": 1720
+        },
+        {
+          "w": "ince",
+          "s": 1997,
+          "e": 2389
+        },
+        {
+          "w": "mi",
+          "s": 2390,
+          "e": 2520
+        },
+        {
+          "w": "kalın",
+          "s": 2535,
+          "e": 2898
+        },
+        {
+          "w": "mı?",
+          "s": 2898,
+          "e": 3116
+        },
+        {
+          "w": "Hava",
+          "s": 4316,
+          "e": 4693
+        },
+        {
+          "w": "karar",
+          "s": 4709,
+          "e": 5174
+        },
+        {
+          "w": "verir.",
+          "s": 5174,
+          "e": 5624
+        },
+        {
+          "w": "Efe",
+          "s": 6816,
+          "e": 7121
+        },
+        {
+          "w": "kalın",
+          "s": 7136,
+          "e": 7513
+        },
+        {
+          "w": "olanı",
+          "s": 7543,
+          "e": 7877
+        },
+        {
+          "w": "alır.",
+          "s": 7877,
+          "e": 8254
+        },
+        {
+          "w": "Ayakkabı",
+          "s": 9462,
+          "e": 10072
+        },
+        {
+          "w": "yanına",
+          "s": 10072,
+          "e": 10493
+        },
+        {
+          "w": "konur.",
+          "s": 10508,
+          "e": 10958
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p28.mp3",
+      "durationMs": 10945,
+      "matchRatio": 1.0,
+      "text": "Gözler kapanır. Mevsimler rüyada döner. Efe gülümseyerek uykuya dalar. Oda loştur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gözler",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "kapanır.",
+          "s": 689,
+          "e": 1255
+        },
+        {
+          "w": "Mevsimler",
+          "s": 2470,
+          "e": 3254
+        },
+        {
+          "w": "rüyada",
+          "s": 3255,
+          "e": 3792
+        },
+        {
+          "w": "döner.",
+          "s": 3793,
+          "e": 4272
+        },
+        {
+          "w": "Efe",
+          "s": 5537,
+          "e": 5842
+        },
+        {
+          "w": "gülümseyerek",
+          "s": 5843,
+          "e": 6598
+        },
+        {
+          "w": "uykuya",
+          "s": 6627,
+          "e": 7092
+        },
+        {
+          "w": "dalar.",
+          "s": 7093,
+          "e": 7558
+        },
+        {
+          "w": "Oda",
+          "s": 8822,
+          "e": 9112
+        },
+        {
+          "w": "loştur.",
+          "s": 9127,
+          "e": 9693
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p29.mp3",
+      "durationMs": 11833,
+      "matchRatio": 1.0,
+      "text": "Rüzgâr pencerede uğuldar. Efe fısıldar: \"Mevsimler değişir.\" Döngü anlaşılmıştır. Kalp rahattır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Rüzgâr",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "pencerede",
+          "s": 660,
+          "e": 1328
+        },
+        {
+          "w": "uğuldar.",
+          "s": 1329,
+          "e": 1895
+        },
+        {
+          "w": "Efe",
+          "s": 3168,
+          "e": 3487
+        },
+        {
+          "w": "fısıldar:",
+          "s": 3488,
+          "e": 4156
+        },
+        {
+          "w": "\"Mevsimler",
+          "s": 4316,
+          "e": 5115
+        },
+        {
+          "w": "değişir.\"",
+          "s": 5116,
+          "e": 5639
+        },
+        {
+          "w": "Döngü",
+          "s": 6845,
+          "e": 7295
+        },
+        {
+          "w": "anlaşılmıştır.",
+          "s": 7296,
+          "e": 8357
+        },
+        {
+          "w": "Kalp",
+          "s": 9563,
+          "e": 9868
+        },
+        {
+          "w": "rahattır.",
+          "s": 9898,
+          "e": 10595
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_kucukler_efe_mevsimler/tr/audio/p30.mp3",
+      "durationMs": 11546,
+      "matchRatio": 1.0,
+      "text": "Uyku gelir. Dört mevsim kalpte yerini bulur. İyi geceler, küçük gezgin. Yorgan omuzlara iner.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Uyku",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "gelir.",
+          "s": 427,
+          "e": 906
+        },
+        {
+          "w": "Dört",
+          "s": 2093,
+          "e": 2412
+        },
+        {
+          "w": "mevsim",
+          "s": 2427,
+          "e": 2892
+        },
+        {
+          "w": "kalpte",
+          "s": 2892,
+          "e": 3400
+        },
+        {
+          "w": "yerini",
+          "s": 3401,
+          "e": 3778
+        },
+        {
+          "w": "bulur.",
+          "s": 3779,
+          "e": 4185
+        },
+        {
+          "w": "İyi",
+          "s": 5406,
+          "e": 5696
+        },
+        {
+          "w": "geceler,",
+          "s": 5697,
+          "e": 6322
+        },
+        {
+          "w": "küçük",
+          "s": 6438,
+          "e": 6830
+        },
+        {
+          "w": "gezgin.",
+          "s": 6845,
+          "e": 7455
+        },
+        {
+          "w": "Yorgan",
+          "s": 8590,
+          "e": 9127
+        },
+        {
+          "w": "omuzlara",
+          "s": 9156,
+          "e": 9751
+        },
+        {
+          "w": "iner.",
+          "s": 9752,
+          "e": 10217
+        }
+      ]
+    }
+  ]
+}

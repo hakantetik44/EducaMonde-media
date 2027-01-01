@@ -1,0 +1,2094 @@
+{
+  "bookId": "tr_anasinifi_ritim_orkestrasi",
+  "language": "tr",
+  "title": "Ritim Orkestrası",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p01.mp3",
+      "durationMs": 13558,
+      "matchRatio": 1.0,
+      "text": "Melodi sabah küçük davulunu sever. Deri gerilidir, çubuklar hazırdır. Öğretmen der: \"Bugün ritim kuracağız.\" Melodi gülümser.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Melodi",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "sabah",
+          "s": 587,
+          "e": 993
+        },
+        {
+          "w": "küçük",
+          "s": 994,
+          "e": 1357
+        },
+        {
+          "w": "davulunu",
+          "s": 1372,
+          "e": 1866
+        },
+        {
+          "w": "sever.",
+          "s": 1866,
+          "e": 2345
+        },
+        {
+          "w": "Deri",
+          "s": 3575,
+          "e": 3865
+        },
+        {
+          "w": "gerilidir,",
+          "s": 3866,
+          "e": 4534
+        },
+        {
+          "w": "çubuklar",
+          "s": 4665,
+          "e": 5217
+        },
+        {
+          "w": "hazırdır.",
+          "s": 5218,
+          "e": 5857
+        },
+        {
+          "w": "Öğretmen",
+          "s": 7034,
+          "e": 7688
+        },
+        {
+          "w": "der:",
+          "s": 7688,
+          "e": 7993
+        },
+        {
+          "w": "\"Bugün",
+          "s": 8212,
+          "e": 8648
+        },
+        {
+          "w": "ritim",
+          "s": 8648,
+          "e": 8982
+        },
+        {
+          "w": "kuracağız.\"",
+          "s": 8982,
+          "e": 9839
+        },
+        {
+          "w": "Melodi",
+          "s": 11075,
+          "e": 11554
+        },
+        {
+          "w": "gülümser.",
+          "s": 11555,
+          "e": 12267
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p02.mp3",
+      "durationMs": 10553,
+      "matchRatio": 1.0,
+      "text": "İlk vuruş yumuşak olur: dum. Melodi bileğini gevşetir. Sert vuruş bozar, yumuşak vuruş konuşur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İlk",
+          "s": 108,
+          "e": 326
+        },
+        {
+          "w": "vuruş",
+          "s": 384,
+          "e": 820
+        },
+        {
+          "w": "yumuşak",
+          "s": 820,
+          "e": 1299
+        },
+        {
+          "w": "olur:",
+          "s": 1314,
+          "e": 1662
+        },
+        {
+          "w": "dum.",
+          "s": 1866,
+          "e": 2200
+        },
+        {
+          "w": "Melodi",
+          "s": 3459,
+          "e": 3924
+        },
+        {
+          "w": "bileğini",
+          "s": 3924,
+          "e": 4418
+        },
+        {
+          "w": "gevşetir.",
+          "s": 4418,
+          "e": 5115
+        },
+        {
+          "w": "Sert",
+          "s": 6380,
+          "e": 6757
+        },
+        {
+          "w": "vuruş",
+          "s": 6773,
+          "e": 7165
+        },
+        {
+          "w": "bozar,",
+          "s": 7165,
+          "e": 7688
+        },
+        {
+          "w": "yumuşak",
+          "s": 7834,
+          "e": 8386
+        },
+        {
+          "w": "vuruş",
+          "s": 8401,
+          "e": 8764
+        },
+        {
+          "w": "konuşur.",
+          "s": 8764,
+          "e": 9287
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p03.mp3",
+      "durationMs": 10162,
+      "matchRatio": 1.0,
+      "text": "El çırpma eşlik eder: çırp-çırp, dur. Melodi sınıfa tempo verir. Eller, ikinci bir davuldur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "El",
+          "s": 108,
+          "e": 296
+        },
+        {
+          "w": "çırpma",
+          "s": 355,
+          "e": 747
+        },
+        {
+          "w": "eşlik",
+          "s": 747,
+          "e": 1153
+        },
+        {
+          "w": "eder:",
+          "s": 1154,
+          "e": 1560
+        },
+        {
+          "w": "çırp-çırp,",
+          "s": 1765,
+          "e": 2360
+        },
+        {
+          "w": "dur.",
+          "s": 2491,
+          "e": 2810
+        },
+        {
+          "w": "Melodi",
+          "s": 3997,
+          "e": 4491
+        },
+        {
+          "w": "sınıfa",
+          "s": 4491,
+          "e": 4985
+        },
+        {
+          "w": "tempo",
+          "s": 4985,
+          "e": 5464
+        },
+        {
+          "w": "verir.",
+          "s": 5465,
+          "e": 5886
+        },
+        {
+          "w": "Eller,",
+          "s": 7078,
+          "e": 7601
+        },
+        {
+          "w": "ikinci",
+          "s": 7688,
+          "e": 8167
+        },
+        {
+          "w": "bir",
+          "s": 8168,
+          "e": 8313
+        },
+        {
+          "w": "davuldur.",
+          "s": 8313,
+          "e": 8952
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p04.mp3",
+      "durationMs": 10344,
+      "matchRatio": 1.0,
+      "text": "Öğretmen yavaş ritim çalar. Melodi dinler, sonra tekrarlar. Dinlemek, çalmaktan önce gelir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 747
+        },
+        {
+          "w": "yavaş",
+          "s": 762,
+          "e": 1227
+        },
+        {
+          "w": "ritim",
+          "s": 1227,
+          "e": 1575
+        },
+        {
+          "w": "çalar.",
+          "s": 1590,
+          "e": 2069
+        },
+        {
+          "w": "Melodi",
+          "s": 3343,
+          "e": 3764
+        },
+        {
+          "w": "dinler,",
+          "s": 3764,
+          "e": 4345
+        },
+        {
+          "w": "sonra",
+          "s": 4476,
+          "e": 4897
+        },
+        {
+          "w": "tekrarlar.",
+          "s": 4898,
+          "e": 5726
+        },
+        {
+          "w": "Dinlemek,",
+          "s": 6976,
+          "e": 7542
+        },
+        {
+          "w": "çalmaktan",
+          "s": 7674,
+          "e": 8371
+        },
+        {
+          "w": "önce",
+          "s": 8372,
+          "e": 8677
+        },
+        {
+          "w": "gelir.",
+          "s": 8677,
+          "e": 9113
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p05.mp3",
+      "durationMs": 11651,
+      "matchRatio": 1.0,
+      "text": "İki vuruş, bir sus. Melodi sayar: bir-iki-sus. Sus, müziğin boşluğudur. Boşluk da müziktir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İki",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "vuruş,",
+          "s": 413,
+          "e": 965
+        },
+        {
+          "w": "bir",
+          "s": 1023,
+          "e": 1313
+        },
+        {
+          "w": "sus.",
+          "s": 1314,
+          "e": 1750
+        },
+        {
+          "w": "Melodi",
+          "s": 2950,
+          "e": 3415
+        },
+        {
+          "w": "sayar:",
+          "s": 3415,
+          "e": 3923
+        },
+        {
+          "w": "bir-iki-sus.",
+          "s": 4084,
+          "e": 4985
+        },
+        {
+          "w": "Sus,",
+          "s": 6206,
+          "e": 6656
+        },
+        {
+          "w": "müziğin",
+          "s": 6758,
+          "e": 7223
+        },
+        {
+          "w": "boşluğudur.",
+          "s": 7223,
+          "e": 7949
+        },
+        {
+          "w": "Boşluk",
+          "s": 9142,
+          "e": 9592
+        },
+        {
+          "w": "da",
+          "s": 9593,
+          "e": 9752
+        },
+        {
+          "w": "müziktir.",
+          "s": 9752,
+          "e": 10420
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p06.mp3",
+      "durationMs": 10606,
+      "matchRatio": 1.0,
+      "text": "Basit melodi mırıldanılır: do-re-mi. Melodi notaları abartmadan söyler. Ses, boğazı yormaz.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Basit",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "melodi",
+          "s": 529,
+          "e": 979
+        },
+        {
+          "w": "mırıldanılır:",
+          "s": 980,
+          "e": 1823
+        },
+        {
+          "w": "do-re-mi.",
+          "s": 2026,
+          "e": 2636
+        },
+        {
+          "w": "Melodi",
+          "s": 3866,
+          "e": 4360
+        },
+        {
+          "w": "notaları",
+          "s": 4360,
+          "e": 4955
+        },
+        {
+          "w": "abartmadan",
+          "s": 4970,
+          "e": 5769
+        },
+        {
+          "w": "söyler.",
+          "s": 5770,
+          "e": 6336
+        },
+        {
+          "w": "Ses,",
+          "s": 7587,
+          "e": 8052
+        },
+        {
+          "w": "boğazı",
+          "s": 8154,
+          "e": 8691
+        },
+        {
+          "w": "yormaz.",
+          "s": 8691,
+          "e": 9345
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p07.mp3",
+      "durationMs": 11860,
+      "matchRatio": 1.0,
+      "text": "Sınıfta üçgen çalınır. Ting! Melodi vuruşu üçgenle birleştirir. Farklı sesler, aynı tempoda yürür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sınıfta",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "üçgen",
+          "s": 660,
+          "e": 1183
+        },
+        {
+          "w": "çalınır.",
+          "s": 1183,
+          "e": 1735
+        },
+        {
+          "w": "Ting!",
+          "s": 2950,
+          "e": 3284
+        },
+        {
+          "w": "Melodi",
+          "s": 4433,
+          "e": 4912
+        },
+        {
+          "w": "vuruşu",
+          "s": 4912,
+          "e": 5362
+        },
+        {
+          "w": "üçgenle",
+          "s": 5363,
+          "e": 6031
+        },
+        {
+          "w": "birleştirir.",
+          "s": 6031,
+          "e": 6888
+        },
+        {
+          "w": "Farklı",
+          "s": 8095,
+          "e": 8545
+        },
+        {
+          "w": "sesler,",
+          "s": 8546,
+          "e": 9185
+        },
+        {
+          "w": "aynı",
+          "s": 9345,
+          "e": 9650
+        },
+        {
+          "w": "tempoda",
+          "s": 9651,
+          "e": 10188
+        },
+        {
+          "w": "yürür.",
+          "s": 10188,
+          "e": 10624
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p08.mp3",
+      "durationMs": 9561,
+      "matchRatio": 1.0,
+      "text": "Şarkıda nefes alınır. Melodi cümle sonunda nefes verir. Nefes, şarkının yakıtıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Şarkıda",
+          "s": 108,
+          "e": 762
+        },
+        {
+          "w": "nefes",
+          "s": 762,
+          "e": 1241
+        },
+        {
+          "w": "alınır.",
+          "s": 1241,
+          "e": 1706
+        },
+        {
+          "w": "Melodi",
+          "s": 2921,
+          "e": 3415
+        },
+        {
+          "w": "cümle",
+          "s": 3415,
+          "e": 3836
+        },
+        {
+          "w": "sonunda",
+          "s": 3837,
+          "e": 4345
+        },
+        {
+          "w": "nefes",
+          "s": 4345,
+          "e": 4810
+        },
+        {
+          "w": "verir.",
+          "s": 4811,
+          "e": 5232
+        },
+        {
+          "w": "Nefes,",
+          "s": 6453,
+          "e": 6961
+        },
+        {
+          "w": "şarkının",
+          "s": 7034,
+          "e": 7644
+        },
+        {
+          "w": "yakıtıdır.",
+          "s": 7659,
+          "e": 8342
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p09.mp3",
+      "durationMs": 9796,
+      "matchRatio": 1.0,
+      "text": "Ayaklar ritme vurur: topuk-parmak. Melodi yerinde yürür. Ayak, yere yazılan notadır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ayaklar",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "ritme",
+          "s": 704,
+          "e": 1081
+        },
+        {
+          "w": "vurur:",
+          "s": 1081,
+          "e": 1487
+        },
+        {
+          "w": "topuk-parmak.",
+          "s": 1663,
+          "e": 2491
+        },
+        {
+          "w": "Melodi",
+          "s": 3866,
+          "e": 4389
+        },
+        {
+          "w": "yerinde",
+          "s": 4389,
+          "e": 4926
+        },
+        {
+          "w": "yürür.",
+          "s": 4927,
+          "e": 5363
+        },
+        {
+          "w": "Ayak,",
+          "s": 6584,
+          "e": 6976
+        },
+        {
+          "w": "yere",
+          "s": 7122,
+          "e": 7470
+        },
+        {
+          "w": "yazılan",
+          "s": 7470,
+          "e": 7978
+        },
+        {
+          "w": "notadır.",
+          "s": 7979,
+          "e": 8560
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p10.mp3",
+      "durationMs": 10371,
+      "matchRatio": 1.0,
+      "text": "İkili oyun: Melodi vurur, arkadaş cevaplar. Konuşma gibi ritim. Sıra, müzikal nezakettir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İkili",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "oyun:",
+          "s": 486,
+          "e": 878
+        },
+        {
+          "w": "Melodi",
+          "s": 1052,
+          "e": 1560
+        },
+        {
+          "w": "vurur,",
+          "s": 1561,
+          "e": 1953
+        },
+        {
+          "w": "arkadaş",
+          "s": 2099,
+          "e": 2680
+        },
+        {
+          "w": "cevaplar.",
+          "s": 2680,
+          "e": 3392
+        },
+        {
+          "w": "Konuşma",
+          "s": 4651,
+          "e": 5188
+        },
+        {
+          "w": "gibi",
+          "s": 5188,
+          "e": 5464
+        },
+        {
+          "w": "ritim.",
+          "s": 5465,
+          "e": 5930
+        },
+        {
+          "w": "Sıra,",
+          "s": 7180,
+          "e": 7586
+        },
+        {
+          "w": "müzikal",
+          "s": 7703,
+          "e": 8284
+        },
+        {
+          "w": "nezakettir.",
+          "s": 8284,
+          "e": 9156
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p11.mp3",
+      "durationMs": 9535,
+      "matchRatio": 1.0,
+      "text": "Öğretmen sorar: \"Tempo ne demek?\" Melodi: \"Hızın düzeni.\" Tanım kısa ve nettir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "sorar:",
+          "s": 704,
+          "e": 1169
+        },
+        {
+          "w": "\"Tempo",
+          "s": 1387,
+          "e": 1910
+        },
+        {
+          "w": "ne",
+          "s": 1925,
+          "e": 2084
+        },
+        {
+          "w": "demek?\"",
+          "s": 2084,
+          "e": 2490
+        },
+        {
+          "w": "Melodi:",
+          "s": 3837,
+          "e": 4389
+        },
+        {
+          "w": "\"Hızın",
+          "s": 4578,
+          "e": 4955
+        },
+        {
+          "w": "düzeni.\"",
+          "s": 4956,
+          "e": 5464
+        },
+        {
+          "w": "Tanım",
+          "s": 6671,
+          "e": 7005
+        },
+        {
+          "w": "kısa",
+          "s": 7034,
+          "e": 7440
+        },
+        {
+          "w": "ve",
+          "s": 7456,
+          "e": 7644
+        },
+        {
+          "w": "nettir.",
+          "s": 7645,
+          "e": 8270
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p12.mp3",
+      "durationMs": 8908,
+      "matchRatio": 1.0,
+      "text": "Ritim çizgileri çizilir: uzun çizgi güçlü vuruş, kısa çizgi hafif. Melodi defteri doldurur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ritim",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "çizgileri",
+          "s": 500,
+          "e": 1125
+        },
+        {
+          "w": "çizilir:",
+          "s": 1125,
+          "e": 1662
+        },
+        {
+          "w": "uzun",
+          "s": 1983,
+          "e": 2317
+        },
+        {
+          "w": "çizgi",
+          "s": 2317,
+          "e": 2694
+        },
+        {
+          "w": "güçlü",
+          "s": 2695,
+          "e": 3116
+        },
+        {
+          "w": "vuruş,",
+          "s": 3116,
+          "e": 3566
+        },
+        {
+          "w": "kısa",
+          "s": 3683,
+          "e": 3988
+        },
+        {
+          "w": "çizgi",
+          "s": 3988,
+          "e": 4394
+        },
+        {
+          "w": "hafif.",
+          "s": 4395,
+          "e": 4889
+        },
+        {
+          "w": "Melodi",
+          "s": 6133,
+          "e": 6554
+        },
+        {
+          "w": "defteri",
+          "s": 6555,
+          "e": 7063
+        },
+        {
+          "w": "doldurur.",
+          "s": 7063,
+          "e": 7658
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p13.mp3",
+      "durationMs": 9535,
+      "matchRatio": 1.0,
+      "text": "Şarkıya mini hareket eklenir. Melodi elleri açar, kapatır. Beden, müziği anlatır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Şarkıya",
+          "s": 108,
+          "e": 762
+        },
+        {
+          "w": "mini",
+          "s": 762,
+          "e": 1052
+        },
+        {
+          "w": "hareket",
+          "s": 1052,
+          "e": 1517
+        },
+        {
+          "w": "eklenir.",
+          "s": 1518,
+          "e": 2113
+        },
+        {
+          "w": "Melodi",
+          "s": 3299,
+          "e": 3778
+        },
+        {
+          "w": "elleri",
+          "s": 3779,
+          "e": 4258
+        },
+        {
+          "w": "açar,",
+          "s": 4258,
+          "e": 4723
+        },
+        {
+          "w": "kapatır.",
+          "s": 4825,
+          "e": 5435
+        },
+        {
+          "w": "Beden,",
+          "s": 6642,
+          "e": 7150
+        },
+        {
+          "w": "müziği",
+          "s": 7252,
+          "e": 7644
+        },
+        {
+          "w": "anlatır.",
+          "s": 7674,
+          "e": 8299
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p14.mp3",
+      "durationMs": 9979,
+      "matchRatio": 1.0,
+      "text": "Enstrümanlar kutuya nazikçe konur. Melodi davulu yere çarpmaz. Bakım, müziğin saygısıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Enstrümanlar",
+          "s": 108,
+          "e": 1038
+        },
+        {
+          "w": "kutuya",
+          "s": 1052,
+          "e": 1458
+        },
+        {
+          "w": "nazikçe",
+          "s": 1459,
+          "e": 1996
+        },
+        {
+          "w": "konur.",
+          "s": 1997,
+          "e": 2418
+        },
+        {
+          "w": "Melodi",
+          "s": 3648,
+          "e": 4113
+        },
+        {
+          "w": "davulu",
+          "s": 4113,
+          "e": 4549
+        },
+        {
+          "w": "yere",
+          "s": 4549,
+          "e": 4854
+        },
+        {
+          "w": "çarpmaz.",
+          "s": 4854,
+          "e": 5595
+        },
+        {
+          "w": "Bakım,",
+          "s": 6787,
+          "e": 7266
+        },
+        {
+          "w": "müziğin",
+          "s": 7427,
+          "e": 7892
+        },
+        {
+          "w": "saygısıdır.",
+          "s": 7892,
+          "e": 8764
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p15.mp3",
+      "durationMs": 9273,
+      "matchRatio": 1.0,
+      "text": "Melodi anlatır: \"Sus da müziğin parçası.\" Arkadaşlar baş sallar. Fikir büyür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Melodi",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "anlatır:",
+          "s": 558,
+          "e": 1197
+        },
+        {
+          "w": "\"Sus",
+          "s": 1474,
+          "e": 1808
+        },
+        {
+          "w": "da",
+          "s": 1808,
+          "e": 1967
+        },
+        {
+          "w": "müziğin",
+          "s": 1968,
+          "e": 2360
+        },
+        {
+          "w": "parçası.\"",
+          "s": 2361,
+          "e": 3044
+        },
+        {
+          "w": "Arkadaşlar",
+          "s": 4273,
+          "e": 5145
+        },
+        {
+          "w": "baş",
+          "s": 5145,
+          "e": 5406
+        },
+        {
+          "w": "sallar.",
+          "s": 5406,
+          "e": 6001
+        },
+        {
+          "w": "Fikir",
+          "s": 7238,
+          "e": 7659
+        },
+        {
+          "w": "büyür.",
+          "s": 7659,
+          "e": 8065
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p16.mp3",
+      "durationMs": 11546,
+      "matchRatio": 1.0,
+      "text": "Eve dönünce tencere kapağıyla yumuşak tempo dener. Anne kulaklık ister, Melodi kısar. Nezaket evde de vardır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eve",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "dönünce",
+          "s": 384,
+          "e": 863
+        },
+        {
+          "w": "tencere",
+          "s": 863,
+          "e": 1342
+        },
+        {
+          "w": "kapağıyla",
+          "s": 1358,
+          "e": 2012
+        },
+        {
+          "w": "yumuşak",
+          "s": 2012,
+          "e": 2520
+        },
+        {
+          "w": "tempo",
+          "s": 2550,
+          "e": 2971
+        },
+        {
+          "w": "dener.",
+          "s": 2971,
+          "e": 3421
+        },
+        {
+          "w": "Anne",
+          "s": 4694,
+          "e": 4999
+        },
+        {
+          "w": "kulaklık",
+          "s": 5000,
+          "e": 5494
+        },
+        {
+          "w": "ister,",
+          "s": 5508,
+          "e": 6045
+        },
+        {
+          "w": "Melodi",
+          "s": 6235,
+          "e": 6685
+        },
+        {
+          "w": "kısar.",
+          "s": 6700,
+          "e": 7179
+        },
+        {
+          "w": "Nezaket",
+          "s": 8444,
+          "e": 9112
+        },
+        {
+          "w": "evde",
+          "s": 9142,
+          "e": 9490
+        },
+        {
+          "w": "de",
+          "s": 9491,
+          "e": 9650
+        },
+        {
+          "w": "vardır.",
+          "s": 9651,
+          "e": 10232
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p17.mp3",
+      "durationMs": 9352,
+      "matchRatio": 1.0,
+      "text": "Davul ile hatıra fotoğrafı çekilir. Melodi çubukları çapraz tutar. Gülümseme nettir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Davul",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "ile",
+          "s": 544,
+          "e": 762
+        },
+        {
+          "w": "hatıra",
+          "s": 762,
+          "e": 1212
+        },
+        {
+          "w": "fotoğrafı",
+          "s": 1212,
+          "e": 1793
+        },
+        {
+          "w": "çekilir.",
+          "s": 1794,
+          "e": 2404
+        },
+        {
+          "w": "Melodi",
+          "s": 3604,
+          "e": 4054
+        },
+        {
+          "w": "çubukları",
+          "s": 4055,
+          "e": 4650
+        },
+        {
+          "w": "çapraz",
+          "s": 4651,
+          "e": 5188
+        },
+        {
+          "w": "tutar.",
+          "s": 5188,
+          "e": 5624
+        },
+        {
+          "w": "Gülümseme",
+          "s": 6860,
+          "e": 7499
+        },
+        {
+          "w": "nettir.",
+          "s": 7500,
+          "e": 8081
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p18.mp3",
+      "durationMs": 11468,
+      "matchRatio": 1.0,
+      "text": "Eller yıkanır. Çubuklar silinir. Melodi bezi asar. Temizlik, bir sonraki şarkıyı hazırlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "yıkanır.",
+          "s": 587,
+          "e": 1139
+        },
+        {
+          "w": "Çubuklar",
+          "s": 2354,
+          "e": 2949
+        },
+        {
+          "w": "silinir.",
+          "s": 2950,
+          "e": 3531
+        },
+        {
+          "w": "Melodi",
+          "s": 4709,
+          "e": 5217
+        },
+        {
+          "w": "bezi",
+          "s": 5218,
+          "e": 5581
+        },
+        {
+          "w": "asar.",
+          "s": 5581,
+          "e": 6118
+        },
+        {
+          "w": "Temizlik,",
+          "s": 7412,
+          "e": 8037
+        },
+        {
+          "w": "bir",
+          "s": 8197,
+          "e": 8458
+        },
+        {
+          "w": "sonraki",
+          "s": 8459,
+          "e": 8982
+        },
+        {
+          "w": "şarkıyı",
+          "s": 8982,
+          "e": 9534
+        },
+        {
+          "w": "hazırlar.",
+          "s": 9534,
+          "e": 10188
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p19.mp3",
+      "durationMs": 10945,
+      "matchRatio": 1.0,
+      "text": "Yatmadan önce kalp atışını dinler. Dum… dum… Tempo içeridedir. Gözler yumuşar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yatmadan",
+          "s": 108,
+          "e": 747
+        },
+        {
+          "w": "önce",
+          "s": 776,
+          "e": 1110
+        },
+        {
+          "w": "kalp",
+          "s": 1125,
+          "e": 1459
+        },
+        {
+          "w": "atışını",
+          "s": 1474,
+          "e": 1968
+        },
+        {
+          "w": "dinler.",
+          "s": 1968,
+          "e": 2520
+        },
+        {
+          "w": "Dum…",
+          "s": 3764,
+          "e": 4127
+        },
+        {
+          "w": "dum…",
+          "s": 4302,
+          "e": 4665
+        },
+        {
+          "w": "Tempo",
+          "s": 5915,
+          "e": 6394
+        },
+        {
+          "w": "içeridedir.",
+          "s": 6409,
+          "e": 7222
+        },
+        {
+          "w": "Gözler",
+          "s": 8386,
+          "e": 9025
+        },
+        {
+          "w": "yumuşar.",
+          "s": 9026,
+          "e": 9636
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p20.mp3",
+      "durationMs": 9822,
+      "matchRatio": 1.0,
+      "text": "Rüyada notalar yıldız gibi dizilir. Melodi onları saymadan dinler. Dinlemek yeterlidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Rüyada",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "notalar",
+          "s": 689,
+          "e": 1255
+        },
+        {
+          "w": "yıldız",
+          "s": 1256,
+          "e": 1706
+        },
+        {
+          "w": "gibi",
+          "s": 1706,
+          "e": 1938
+        },
+        {
+          "w": "dizilir.",
+          "s": 1939,
+          "e": 2549
+        },
+        {
+          "w": "Melodi",
+          "s": 3735,
+          "e": 4243
+        },
+        {
+          "w": "onları",
+          "s": 4273,
+          "e": 4723
+        },
+        {
+          "w": "saymadan",
+          "s": 4723,
+          "e": 5391
+        },
+        {
+          "w": "dinler.",
+          "s": 5392,
+          "e": 5944
+        },
+        {
+          "w": "Dinlemek",
+          "s": 7180,
+          "e": 7746
+        },
+        {
+          "w": "yeterlidir.",
+          "s": 7747,
+          "e": 8590
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p21.mp3",
+      "durationMs": 9718,
+      "matchRatio": 1.0,
+      "text": "Melodi teşekkür eder: davula, ele, kulağa. \"Müzik paylaşılır,\" der. Minnet titreşir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Melodi",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "teşekkür",
+          "s": 529,
+          "e": 1110
+        },
+        {
+          "w": "eder:",
+          "s": 1111,
+          "e": 1517
+        },
+        {
+          "w": "davula,",
+          "s": 1721,
+          "e": 2273
+        },
+        {
+          "w": "ele,",
+          "s": 2462,
+          "e": 2738
+        },
+        {
+          "w": "kulağa.",
+          "s": 2855,
+          "e": 3247
+        },
+        {
+          "w": "\"Müzik",
+          "s": 4418,
+          "e": 4766
+        },
+        {
+          "w": "paylaşılır,\"",
+          "s": 4781,
+          "e": 5580
+        },
+        {
+          "w": "der.",
+          "s": 5726,
+          "e": 6162
+        },
+        {
+          "w": "Minnet",
+          "s": 7340,
+          "e": 7790
+        },
+        {
+          "w": "titreşir.",
+          "s": 7790,
+          "e": 8487
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p22.mp3",
+      "durationMs": 10240,
+      "matchRatio": 1.0,
+      "text": "Yarın için sessiz çorap seçilir. Ayak ritmi komşuyu rahatsız etmesin diye. Düşünmek, ritimdir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yarın",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "için",
+          "s": 500,
+          "e": 819
+        },
+        {
+          "w": "sessiz",
+          "s": 820,
+          "e": 1386
+        },
+        {
+          "w": "çorap",
+          "s": 1387,
+          "e": 1750
+        },
+        {
+          "w": "seçilir.",
+          "s": 1765,
+          "e": 2375
+        },
+        {
+          "w": "Ayak",
+          "s": 3590,
+          "e": 3895
+        },
+        {
+          "w": "ritmi",
+          "s": 3924,
+          "e": 4316
+        },
+        {
+          "w": "komşuyu",
+          "s": 4316,
+          "e": 4911
+        },
+        {
+          "w": "rahatsız",
+          "s": 4912,
+          "e": 5478
+        },
+        {
+          "w": "etmesin",
+          "s": 5479,
+          "e": 5987
+        },
+        {
+          "w": "diye.",
+          "s": 5988,
+          "e": 6351
+        },
+        {
+          "w": "Düşünmek,",
+          "s": 7529,
+          "e": 8197
+        },
+        {
+          "w": "ritimdir.",
+          "s": 8299,
+          "e": 9040
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p23.mp3",
+      "durationMs": 8098,
+      "matchRatio": 1.0,
+      "text": "Gözler kapanır; son vuruş çok yumuşak iner. Melodi gülümseyerek uykuya kayar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gözler",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "kapanır;",
+          "s": 660,
+          "e": 1183
+        },
+        {
+          "w": "son",
+          "s": 1459,
+          "e": 1822
+        },
+        {
+          "w": "vuruş",
+          "s": 1823,
+          "e": 2200
+        },
+        {
+          "w": "çok",
+          "s": 2215,
+          "e": 2447
+        },
+        {
+          "w": "yumuşak",
+          "s": 2462,
+          "e": 2941
+        },
+        {
+          "w": "iner.",
+          "s": 2956,
+          "e": 3348
+        },
+        {
+          "w": "Melodi",
+          "s": 4578,
+          "e": 5043
+        },
+        {
+          "w": "gülümseyerek",
+          "s": 5043,
+          "e": 5827
+        },
+        {
+          "w": "uykuya",
+          "s": 5843,
+          "e": 6322
+        },
+        {
+          "w": "kayar.",
+          "s": 6322,
+          "e": 6772
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p24.mp3",
+      "durationMs": 9195,
+      "matchRatio": 1.0,
+      "text": "Pencerede rüzgâr ıslık çalar. Melodi fısıldar: \"Bu da bir melodi.\" Kulak açık kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pencerede",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "rüzgâr",
+          "s": 733,
+          "e": 1241
+        },
+        {
+          "w": "ıslık",
+          "s": 1241,
+          "e": 1633
+        },
+        {
+          "w": "çalar.",
+          "s": 1663,
+          "e": 2084
+        },
+        {
+          "w": "Melodi",
+          "s": 3357,
+          "e": 3793
+        },
+        {
+          "w": "fısıldar:",
+          "s": 3793,
+          "e": 4476
+        },
+        {
+          "w": "\"Bu",
+          "s": 4694,
+          "e": 4868
+        },
+        {
+          "w": "da",
+          "s": 4883,
+          "e": 5042
+        },
+        {
+          "w": "bir",
+          "s": 5043,
+          "e": 5188
+        },
+        {
+          "w": "melodi.\"",
+          "s": 5188,
+          "e": 5696
+        },
+        {
+          "w": "Kulak",
+          "s": 6904,
+          "e": 7209
+        },
+        {
+          "w": "açık",
+          "s": 7223,
+          "e": 7528
+        },
+        {
+          "w": "kalır.",
+          "s": 7529,
+          "e": 7965
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p25.mp3",
+      "durationMs": 8098,
+      "matchRatio": 1.0,
+      "text": "Çantaya küçük ritim kartı konur: çırp-çırp-sus. Hatırlatıcı, sessiz öğretmendir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çantaya",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "küçük",
+          "s": 631,
+          "e": 994
+        },
+        {
+          "w": "ritim",
+          "s": 994,
+          "e": 1342
+        },
+        {
+          "w": "kartı",
+          "s": 1343,
+          "e": 1764
+        },
+        {
+          "w": "konur:",
+          "s": 1765,
+          "e": 2157
+        },
+        {
+          "w": "çırp-çırp-sus.",
+          "s": 2375,
+          "e": 3276
+        },
+        {
+          "w": "Hatırlatıcı,",
+          "s": 4520,
+          "e": 5421
+        },
+        {
+          "w": "sessiz",
+          "s": 5508,
+          "e": 6045
+        },
+        {
+          "w": "öğretmendir.",
+          "s": 6046,
+          "e": 6903
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p26.mp3",
+      "durationMs": 7367,
+      "matchRatio": 1.0,
+      "text": "Ritim kalpte yerini bulur ve tempo sakinleşir. İyi geceler, Melodi.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ritim",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "kalpte",
+          "s": 486,
+          "e": 980
+        },
+        {
+          "w": "yerini",
+          "s": 980,
+          "e": 1343
+        },
+        {
+          "w": "bulur",
+          "s": 1343,
+          "e": 1720
+        },
+        {
+          "w": "ve",
+          "s": 1736,
+          "e": 1895
+        },
+        {
+          "w": "tempo",
+          "s": 1910,
+          "e": 2346
+        },
+        {
+          "w": "sakinleşir.",
+          "s": 2346,
+          "e": 3159
+        },
+        {
+          "w": "İyi",
+          "s": 4404,
+          "e": 4709
+        },
+        {
+          "w": "geceler,",
+          "s": 4709,
+          "e": 5363
+        },
+        {
+          "w": "Melodi.",
+          "s": 5523,
+          "e": 6118
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p27.mp3",
+      "durationMs": 8882,
+      "matchRatio": 1.0,
+      "text": "Ay tempo tutar gibi parlar. Davul dinlenir. İyi geceler, küçük ritimci.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ay",
+          "s": 108,
+          "e": 296
+        },
+        {
+          "w": "tempo",
+          "s": 311,
+          "e": 790
+        },
+        {
+          "w": "tutar",
+          "s": 791,
+          "e": 1212
+        },
+        {
+          "w": "gibi",
+          "s": 1212,
+          "e": 1459
+        },
+        {
+          "w": "parlar.",
+          "s": 1474,
+          "e": 2011
+        },
+        {
+          "w": "Davul",
+          "s": 3270,
+          "e": 3691
+        },
+        {
+          "w": "dinlenir.",
+          "s": 3691,
+          "e": 4345
+        },
+        {
+          "w": "İyi",
+          "s": 5523,
+          "e": 5813
+        },
+        {
+          "w": "geceler,",
+          "s": 5813,
+          "e": 6438
+        },
+        {
+          "w": "küçük",
+          "s": 6555,
+          "e": 6947
+        },
+        {
+          "w": "ritimci.",
+          "s": 6947,
+          "e": 7630
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p28.mp3",
+      "durationMs": 7967,
+      "matchRatio": 1.0,
+      "text": "Kulak dinlenir; sessizlik altın gibi durur. Melodi bu sessizliği sever ve korur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kulak",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "dinlenir;",
+          "s": 442,
+          "e": 1052
+        },
+        {
+          "w": "sessizlik",
+          "s": 1270,
+          "e": 1967
+        },
+        {
+          "w": "altın",
+          "s": 1968,
+          "e": 2374
+        },
+        {
+          "w": "gibi",
+          "s": 2390,
+          "e": 2637
+        },
+        {
+          "w": "durur.",
+          "s": 2637,
+          "e": 3058
+        },
+        {
+          "w": "Melodi",
+          "s": 4258,
+          "e": 4752
+        },
+        {
+          "w": "bu",
+          "s": 4752,
+          "e": 4911
+        },
+        {
+          "w": "sessizliği",
+          "s": 4912,
+          "e": 5638
+        },
+        {
+          "w": "sever",
+          "s": 5639,
+          "e": 6133
+        },
+        {
+          "w": "ve",
+          "s": 6133,
+          "e": 6249
+        },
+        {
+          "w": "korur.",
+          "s": 6264,
+          "e": 6700
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p29.mp3",
+      "durationMs": 6975,
+      "matchRatio": 1.0,
+      "text": "Sabah için kısa bir ısınma mırıldanılır. Ses ısınır, gün açılır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sabah",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "için",
+          "s": 529,
+          "e": 863
+        },
+        {
+          "w": "kısa",
+          "s": 878,
+          "e": 1226
+        },
+        {
+          "w": "bir",
+          "s": 1227,
+          "e": 1445
+        },
+        {
+          "w": "ısınma",
+          "s": 1445,
+          "e": 1881
+        },
+        {
+          "w": "mırıldanılır.",
+          "s": 1881,
+          "e": 2724
+        },
+        {
+          "w": "Ses",
+          "s": 3953,
+          "e": 4287
+        },
+        {
+          "w": "ısınır,",
+          "s": 4302,
+          "e": 4825
+        },
+        {
+          "w": "gün",
+          "s": 4941,
+          "e": 5217
+        },
+        {
+          "w": "açılır.",
+          "s": 5232,
+          "e": 5755
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_anasinifi_ritim_orkestrasi/tr/audio/p30.mp3",
+      "durationMs": 7863,
+      "matchRatio": 1.0,
+      "text": "Müzik büyümüştür; sus ve vuruş birlikte durur. İyi geceler, tempo dostu.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Müzik",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "büyümüştür;",
+          "s": 442,
+          "e": 1212
+        },
+        {
+          "w": "sus",
+          "s": 1503,
+          "e": 1909
+        },
+        {
+          "w": "ve",
+          "s": 1910,
+          "e": 2069
+        },
+        {
+          "w": "vuruş",
+          "s": 2070,
+          "e": 2462
+        },
+        {
+          "w": "birlikte",
+          "s": 2462,
+          "e": 2956
+        },
+        {
+          "w": "durur.",
+          "s": 2956,
+          "e": 3348
+        },
+        {
+          "w": "İyi",
+          "s": 4563,
+          "e": 4853
+        },
+        {
+          "w": "geceler,",
+          "s": 4854,
+          "e": 5464
+        },
+        {
+          "w": "tempo",
+          "s": 5595,
+          "e": 6074
+        },
+        {
+          "w": "dostu.",
+          "s": 6075,
+          "e": 6612
+        }
+      ]
+    }
+  ]
+}

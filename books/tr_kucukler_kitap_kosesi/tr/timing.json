@@ -1,0 +1,2129 @@
+{
+  "bookId": "tr_kucukler_kitap_kosesi",
+  "language": "tr",
+  "title": "Kitap Köşesi",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p01.mp3",
+      "durationMs": 12304,
+      "matchRatio": 1.0,
+      "text": "Kitap köşesi minderle yumuşaktır. Raf düzenli, kapaklar güler. Çocuk bir kitap seçer. Öğretmen gülümser.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kitap",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "köşesi",
+          "s": 500,
+          "e": 1023
+        },
+        {
+          "w": "minderle",
+          "s": 1023,
+          "e": 1618
+        },
+        {
+          "w": "yumuşaktır.",
+          "s": 1619,
+          "e": 2418
+        },
+        {
+          "w": "Raf",
+          "s": 3633,
+          "e": 3923
+        },
+        {
+          "w": "düzenli,",
+          "s": 3953,
+          "e": 4607
+        },
+        {
+          "w": "kapaklar",
+          "s": 4680,
+          "e": 5334
+        },
+        {
+          "w": "güler.",
+          "s": 5334,
+          "e": 5755
+        },
+        {
+          "w": "Çocuk",
+          "s": 6962,
+          "e": 7310
+        },
+        {
+          "w": "bir",
+          "s": 7325,
+          "e": 7528
+        },
+        {
+          "w": "kitap",
+          "s": 7529,
+          "e": 7935
+        },
+        {
+          "w": "seçer.",
+          "s": 7936,
+          "e": 8473
+        },
+        {
+          "w": "Öğretmen",
+          "s": 9680,
+          "e": 10319
+        },
+        {
+          "w": "gülümser.",
+          "s": 10319,
+          "e": 11016
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p02.mp3",
+      "durationMs": 11285,
+      "matchRatio": 1.0,
+      "text": "Kitap iki elle tutulur. Sayfa nazik çevrilir. Köşe kıvrılmaz. Çocuk nefesini yavaş tutar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kitap",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "iki",
+          "s": 558,
+          "e": 863
+        },
+        {
+          "w": "elle",
+          "s": 863,
+          "e": 1197
+        },
+        {
+          "w": "tutulur.",
+          "s": 1198,
+          "e": 1721
+        },
+        {
+          "w": "Sayfa",
+          "s": 2921,
+          "e": 3429
+        },
+        {
+          "w": "nazik",
+          "s": 3430,
+          "e": 3924
+        },
+        {
+          "w": "çevrilir.",
+          "s": 3953,
+          "e": 4621
+        },
+        {
+          "w": "Köşe",
+          "s": 5813,
+          "e": 6205
+        },
+        {
+          "w": "kıvrılmaz.",
+          "s": 6220,
+          "e": 7048
+        },
+        {
+          "w": "Çocuk",
+          "s": 8241,
+          "e": 8575
+        },
+        {
+          "w": "nefesini",
+          "s": 8590,
+          "e": 9185
+        },
+        {
+          "w": "yavaş",
+          "s": 9186,
+          "e": 9578
+        },
+        {
+          "w": "tutar.",
+          "s": 9578,
+          "e": 10014
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p03.mp3",
+      "durationMs": 12460,
+      "matchRatio": 1.0,
+      "text": "Resme bakılır, sonra söze geçilir. Göz hikâyeyi açar. Çocuk karakteri işaret eder. Öğretmen onaylar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Resme",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "bakılır,",
+          "s": 573,
+          "e": 1125
+        },
+        {
+          "w": "sonra",
+          "s": 1270,
+          "e": 1706
+        },
+        {
+          "w": "söze",
+          "s": 1706,
+          "e": 2054
+        },
+        {
+          "w": "geçilir.",
+          "s": 2055,
+          "e": 2665
+        },
+        {
+          "w": "Göz",
+          "s": 3880,
+          "e": 4243
+        },
+        {
+          "w": "hikâyeyi",
+          "s": 4244,
+          "e": 4941
+        },
+        {
+          "w": "açar.",
+          "s": 4941,
+          "e": 5406
+        },
+        {
+          "w": "Çocuk",
+          "s": 6656,
+          "e": 6990
+        },
+        {
+          "w": "karakteri",
+          "s": 6991,
+          "e": 7630
+        },
+        {
+          "w": "işaret",
+          "s": 7630,
+          "e": 8255
+        },
+        {
+          "w": "eder.",
+          "s": 8255,
+          "e": 8676
+        },
+        {
+          "w": "Öğretmen",
+          "s": 9869,
+          "e": 10479
+        },
+        {
+          "w": "onaylar.",
+          "s": 10508,
+          "e": 11176
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p04.mp3",
+      "durationMs": 11207,
+      "matchRatio": 1.0,
+      "text": "Sesler kısılır. Dinlemek için sessizlik gerekir. Ayaklar mindere çekilir. Hikâye başlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sesler",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "kısılır.",
+          "s": 718,
+          "e": 1270
+        },
+        {
+          "w": "Dinlemek",
+          "s": 2485,
+          "e": 3008
+        },
+        {
+          "w": "için",
+          "s": 3008,
+          "e": 3342
+        },
+        {
+          "w": "sessizlik",
+          "s": 3343,
+          "e": 4040
+        },
+        {
+          "w": "gerekir.",
+          "s": 4040,
+          "e": 4650
+        },
+        {
+          "w": "Ayaklar",
+          "s": 5886,
+          "e": 6481
+        },
+        {
+          "w": "mindere",
+          "s": 6482,
+          "e": 6932
+        },
+        {
+          "w": "çekilir.",
+          "s": 6933,
+          "e": 7558
+        },
+        {
+          "w": "Hikâye",
+          "s": 8764,
+          "e": 9301
+        },
+        {
+          "w": "başlar.",
+          "s": 9302,
+          "e": 9883
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p05.mp3",
+      "durationMs": 11598,
+      "matchRatio": 1.0,
+      "text": "Öğretmen okur. Ses iner çıkar, masal yürür. Çocuk gözlerini kırpıştırmaz. Sayfa çevrilir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "okur.",
+          "s": 747,
+          "e": 1139
+        },
+        {
+          "w": "Ses",
+          "s": 2369,
+          "e": 2761
+        },
+        {
+          "w": "iner",
+          "s": 2790,
+          "e": 3182
+        },
+        {
+          "w": "çıkar,",
+          "s": 3183,
+          "e": 3677
+        },
+        {
+          "w": "masal",
+          "s": 3837,
+          "e": 4374
+        },
+        {
+          "w": "yürür.",
+          "s": 4375,
+          "e": 4767
+        },
+        {
+          "w": "Çocuk",
+          "s": 5988,
+          "e": 6336
+        },
+        {
+          "w": "gözlerini",
+          "s": 6351,
+          "e": 6976
+        },
+        {
+          "w": "kırpıştırmaz.",
+          "s": 6991,
+          "e": 8008
+        },
+        {
+          "w": "Sayfa",
+          "s": 9186,
+          "e": 9680
+        },
+        {
+          "w": "çevrilir.",
+          "s": 9680,
+          "e": 10377
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p06.mp3",
+      "durationMs": 12356,
+      "matchRatio": 1.0,
+      "text": "Soru: \"Kahraman ne hissetti?\" Çocuk düşünür, cevaplar. \"Üzüldü, sonra sevindi,\" der. Sınıf dinler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Soru:",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "\"Kahraman",
+          "s": 645,
+          "e": 1313
+        },
+        {
+          "w": "ne",
+          "s": 1314,
+          "e": 1473
+        },
+        {
+          "w": "hissetti?\"",
+          "s": 1474,
+          "e": 2142
+        },
+        {
+          "w": "Çocuk",
+          "s": 3357,
+          "e": 3705
+        },
+        {
+          "w": "düşünür,",
+          "s": 3720,
+          "e": 4315
+        },
+        {
+          "w": "cevaplar.",
+          "s": 4462,
+          "e": 5246
+        },
+        {
+          "w": "\"Üzüldü,",
+          "s": 6497,
+          "e": 7092
+        },
+        {
+          "w": "sonra",
+          "s": 7180,
+          "e": 7630
+        },
+        {
+          "w": "sevindi,\"",
+          "s": 7630,
+          "e": 8269
+        },
+        {
+          "w": "der.",
+          "s": 8430,
+          "e": 8880
+        },
+        {
+          "w": "Sınıf",
+          "s": 10087,
+          "e": 10508
+        },
+        {
+          "w": "dinler.",
+          "s": 10523,
+          "e": 11089
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p07.mp3",
+      "durationMs": 11285,
+      "matchRatio": 1.0,
+      "text": "Hikâyeden bir resim çizilir. Kalem yavaştır. Çocuk ana karakteri boyar. Resim panoya gider.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Hikâyeden",
+          "s": 108,
+          "e": 878
+        },
+        {
+          "w": "bir",
+          "s": 878,
+          "e": 1008
+        },
+        {
+          "w": "resim",
+          "s": 1009,
+          "e": 1401
+        },
+        {
+          "w": "çizilir.",
+          "s": 1416,
+          "e": 2011
+        },
+        {
+          "w": "Kalem",
+          "s": 3197,
+          "e": 3647
+        },
+        {
+          "w": "yavaştır.",
+          "s": 3677,
+          "e": 4403
+        },
+        {
+          "w": "Çocuk",
+          "s": 5625,
+          "e": 5988
+        },
+        {
+          "w": "ana",
+          "s": 6002,
+          "e": 6278
+        },
+        {
+          "w": "karakteri",
+          "s": 6279,
+          "e": 6918
+        },
+        {
+          "w": "boyar.",
+          "s": 6918,
+          "e": 7368
+        },
+        {
+          "w": "Resim",
+          "s": 8648,
+          "e": 9098
+        },
+        {
+          "w": "panoya",
+          "s": 9098,
+          "e": 9548
+        },
+        {
+          "w": "gider.",
+          "s": 9549,
+          "e": 10043
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p08.mp3",
+      "durationMs": 10945,
+      "matchRatio": 1.0,
+      "text": "Aynı kitap yarın yeniden açılabilir. Tekrar sevgidir. Çocuk kapağı okşar. Raf bekler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Aynı",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "kitap",
+          "s": 427,
+          "e": 863
+        },
+        {
+          "w": "yarın",
+          "s": 893,
+          "e": 1270
+        },
+        {
+          "w": "yeniden",
+          "s": 1270,
+          "e": 1749
+        },
+        {
+          "w": "açılabilir.",
+          "s": 1750,
+          "e": 2534
+        },
+        {
+          "w": "Tekrar",
+          "s": 3750,
+          "e": 4258
+        },
+        {
+          "w": "sevgidir.",
+          "s": 4258,
+          "e": 4999
+        },
+        {
+          "w": "Çocuk",
+          "s": 6162,
+          "e": 6510
+        },
+        {
+          "w": "kapağı",
+          "s": 6511,
+          "e": 6961
+        },
+        {
+          "w": "okşar.",
+          "s": 6962,
+          "e": 7499
+        },
+        {
+          "w": "Raf",
+          "s": 8735,
+          "e": 9069
+        },
+        {
+          "w": "bekler.",
+          "s": 9098,
+          "e": 9679
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p09.mp3",
+      "durationMs": 9613,
+      "matchRatio": 1.0,
+      "text": "Kitap yerine konur. Sırtı görünür kalır. Etiket okunur. Düzen korunur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kitap",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "yerine",
+          "s": 544,
+          "e": 950
+        },
+        {
+          "w": "konur.",
+          "s": 965,
+          "e": 1401
+        },
+        {
+          "w": "Sırtı",
+          "s": 2630,
+          "e": 3066
+        },
+        {
+          "w": "görünür",
+          "s": 3066,
+          "e": 3545
+        },
+        {
+          "w": "kalır.",
+          "s": 3561,
+          "e": 3997
+        },
+        {
+          "w": "Etiket",
+          "s": 5203,
+          "e": 5639
+        },
+        {
+          "w": "okunur.",
+          "s": 5654,
+          "e": 6177
+        },
+        {
+          "w": "Düzen",
+          "s": 7369,
+          "e": 7775
+        },
+        {
+          "w": "korunur.",
+          "s": 7776,
+          "e": 8342
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p10.mp3",
+      "durationMs": 11233,
+      "matchRatio": 1.0,
+      "text": "\"Kitabı nasıl tutarız?\" sorusu gelir. \"İki elle, nazik,\" cevabı nettir. Çocuk prova eder.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "\"Kitabı",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "nasıl",
+          "s": 529,
+          "e": 921
+        },
+        {
+          "w": "tutarız?\"",
+          "s": 922,
+          "e": 1503
+        },
+        {
+          "w": "sorusu",
+          "s": 2688,
+          "e": 3196
+        },
+        {
+          "w": "gelir.",
+          "s": 3197,
+          "e": 3662
+        },
+        {
+          "w": "\"İki",
+          "s": 4854,
+          "e": 5159
+        },
+        {
+          "w": "elle,",
+          "s": 5159,
+          "e": 5580
+        },
+        {
+          "w": "nazik,\"",
+          "s": 5683,
+          "e": 6308
+        },
+        {
+          "w": "cevabı",
+          "s": 6409,
+          "e": 6961
+        },
+        {
+          "w": "nettir.",
+          "s": 6962,
+          "e": 7543
+        },
+        {
+          "w": "Çocuk",
+          "s": 8750,
+          "e": 9113
+        },
+        {
+          "w": "prova",
+          "s": 9113,
+          "e": 9549
+        },
+        {
+          "w": "eder.",
+          "s": 9549,
+          "e": 9999
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p11.mp3",
+      "durationMs": 10710,
+      "matchRatio": 1.0,
+      "text": "Eve kütüphane çantası gider. Omuz dengelenir. Çanta fermuarı kapanır. Yol başlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eve",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "kütüphane",
+          "s": 369,
+          "e": 1023
+        },
+        {
+          "w": "çantası",
+          "s": 1023,
+          "e": 1589
+        },
+        {
+          "w": "gider.",
+          "s": 1590,
+          "e": 2055
+        },
+        {
+          "w": "Omuz",
+          "s": 3270,
+          "e": 3589
+        },
+        {
+          "w": "dengelenir.",
+          "s": 3590,
+          "e": 4418
+        },
+        {
+          "w": "Çanta",
+          "s": 5639,
+          "e": 6075
+        },
+        {
+          "w": "fermuarı",
+          "s": 6075,
+          "e": 6714
+        },
+        {
+          "w": "kapanır.",
+          "s": 6715,
+          "e": 7281
+        },
+        {
+          "w": "Yol",
+          "s": 8502,
+          "e": 8807
+        },
+        {
+          "w": "başlar.",
+          "s": 8808,
+          "e": 9447
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p12.mp3",
+      "durationMs": 11572,
+      "matchRatio": 1.0,
+      "text": "Yatmadan önce kısa bir sayfa okunur. Ses yumuşaktır. Anne ve çocuk yan yanadır. Sayfa biter.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yatmadan",
+          "s": 108,
+          "e": 747
+        },
+        {
+          "w": "önce",
+          "s": 762,
+          "e": 1125
+        },
+        {
+          "w": "kısa",
+          "s": 1140,
+          "e": 1445
+        },
+        {
+          "w": "bir",
+          "s": 1445,
+          "e": 1619
+        },
+        {
+          "w": "sayfa",
+          "s": 1619,
+          "e": 2055
+        },
+        {
+          "w": "okunur.",
+          "s": 2055,
+          "e": 2563
+        },
+        {
+          "w": "Ses",
+          "s": 3793,
+          "e": 4199
+        },
+        {
+          "w": "yumuşaktır.",
+          "s": 4215,
+          "e": 5072
+        },
+        {
+          "w": "Anne",
+          "s": 6264,
+          "e": 6627
+        },
+        {
+          "w": "ve",
+          "s": 6627,
+          "e": 6786
+        },
+        {
+          "w": "çocuk",
+          "s": 6802,
+          "e": 7179
+        },
+        {
+          "w": "yan",
+          "s": 7194,
+          "e": 7470
+        },
+        {
+          "w": "yanadır.",
+          "s": 7470,
+          "e": 8065
+        },
+        {
+          "w": "Sayfa",
+          "s": 9287,
+          "e": 9781
+        },
+        {
+          "w": "biter.",
+          "s": 9781,
+          "e": 10318
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p13.mp3",
+      "durationMs": 11233,
+      "matchRatio": 1.0,
+      "text": "Favori karaktere yıldız çizilir. Kalem parlar. Çocuk \"bu benim kahramanım\" der. Defter kapanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Favori",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "karaktere",
+          "s": 573,
+          "e": 1270
+        },
+        {
+          "w": "yıldız",
+          "s": 1270,
+          "e": 1749
+        },
+        {
+          "w": "çizilir.",
+          "s": 1750,
+          "e": 2316
+        },
+        {
+          "w": "Kalem",
+          "s": 3502,
+          "e": 3923
+        },
+        {
+          "w": "parlar.",
+          "s": 3924,
+          "e": 4490
+        },
+        {
+          "w": "Çocuk",
+          "s": 5755,
+          "e": 6118
+        },
+        {
+          "w": "\"bu",
+          "s": 6133,
+          "e": 6321
+        },
+        {
+          "w": "benim",
+          "s": 6322,
+          "e": 6627
+        },
+        {
+          "w": "kahramanım\"",
+          "s": 6642,
+          "e": 7354
+        },
+        {
+          "w": "der.",
+          "s": 7354,
+          "e": 7702
+        },
+        {
+          "w": "Defter",
+          "s": 8909,
+          "e": 9432
+        },
+        {
+          "w": "kapanır.",
+          "s": 9433,
+          "e": 9970
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p14.mp3",
+      "durationMs": 11363,
+      "matchRatio": 1.0,
+      "text": "Teşekkür eder: yazara, okuyana. Minnet sıcaktır. Kitaba iyi geceler denir. Raf dinlenir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Teşekkür",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "eder:",
+          "s": 660,
+          "e": 1066
+        },
+        {
+          "w": "yazara,",
+          "s": 1300,
+          "e": 1823
+        },
+        {
+          "w": "okuyana.",
+          "s": 1910,
+          "e": 2476
+        },
+        {
+          "w": "Minnet",
+          "s": 3691,
+          "e": 4127
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 4127,
+          "e": 4882
+        },
+        {
+          "w": "Kitaba",
+          "s": 6104,
+          "e": 6583
+        },
+        {
+          "w": "iyi",
+          "s": 6598,
+          "e": 6859
+        },
+        {
+          "w": "geceler",
+          "s": 6860,
+          "e": 7441
+        },
+        {
+          "w": "denir.",
+          "s": 7441,
+          "e": 7891
+        },
+        {
+          "w": "Raf",
+          "s": 9113,
+          "e": 9432
+        },
+        {
+          "w": "dinlenir.",
+          "s": 9462,
+          "e": 10145
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p15.mp3",
+      "durationMs": 11494,
+      "matchRatio": 1.0,
+      "text": "Eller temizdir, sayfa temiz kalır. Sabun kokusu gider. Çocuk ellerini gösterir. Okuma sürer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "temizdir,",
+          "s": 558,
+          "e": 1226
+        },
+        {
+          "w": "sayfa",
+          "s": 1372,
+          "e": 1851
+        },
+        {
+          "w": "temiz",
+          "s": 1852,
+          "e": 2229
+        },
+        {
+          "w": "kalır.",
+          "s": 2230,
+          "e": 2636
+        },
+        {
+          "w": "Sabun",
+          "s": 3837,
+          "e": 4273
+        },
+        {
+          "w": "kokusu",
+          "s": 4287,
+          "e": 4781
+        },
+        {
+          "w": "gider.",
+          "s": 4781,
+          "e": 5275
+        },
+        {
+          "w": "Çocuk",
+          "s": 6482,
+          "e": 6816
+        },
+        {
+          "w": "ellerini",
+          "s": 6816,
+          "e": 7368
+        },
+        {
+          "w": "gösterir.",
+          "s": 7369,
+          "e": 8081
+        },
+        {
+          "w": "Okuma",
+          "s": 9273,
+          "e": 9679
+        },
+        {
+          "w": "sürer.",
+          "s": 9680,
+          "e": 10217
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p16.mp3",
+      "durationMs": 10371,
+      "matchRatio": 1.0,
+      "text": "Kitaba iyi geceler denir. Raf dinlenir. Gece lambası yanar. Uyku yaklaşır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kitaba",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "iyi",
+          "s": 602,
+          "e": 863
+        },
+        {
+          "w": "geceler",
+          "s": 863,
+          "e": 1444
+        },
+        {
+          "w": "denir.",
+          "s": 1445,
+          "e": 1895
+        },
+        {
+          "w": "Raf",
+          "s": 3125,
+          "e": 3444
+        },
+        {
+          "w": "dinlenir.",
+          "s": 3473,
+          "e": 4156
+        },
+        {
+          "w": "Gece",
+          "s": 5348,
+          "e": 5711
+        },
+        {
+          "w": "lambası",
+          "s": 5712,
+          "e": 6337
+        },
+        {
+          "w": "yanar.",
+          "s": 6337,
+          "e": 6816
+        },
+        {
+          "w": "Uyku",
+          "s": 8095,
+          "e": 8414
+        },
+        {
+          "w": "yaklaşır.",
+          "s": 8430,
+          "e": 9142
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p17.mp3",
+      "durationMs": 10867,
+      "matchRatio": 1.0,
+      "text": "Gülümseme sayfada kalır gibi olur. Çocuk kapağı okşar. Hikâye kalpte durur. Gün biter.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gülümseme",
+          "s": 108,
+          "e": 776
+        },
+        {
+          "w": "sayfada",
+          "s": 776,
+          "e": 1342
+        },
+        {
+          "w": "kalır",
+          "s": 1358,
+          "e": 1706
+        },
+        {
+          "w": "gibi",
+          "s": 1706,
+          "e": 1967
+        },
+        {
+          "w": "olur.",
+          "s": 1968,
+          "e": 2316
+        },
+        {
+          "w": "Çocuk",
+          "s": 3561,
+          "e": 3909
+        },
+        {
+          "w": "kapağı",
+          "s": 3909,
+          "e": 4359
+        },
+        {
+          "w": "okşar.",
+          "s": 4360,
+          "e": 4897
+        },
+        {
+          "w": "Hikâye",
+          "s": 6133,
+          "e": 6699
+        },
+        {
+          "w": "kalpte",
+          "s": 6700,
+          "e": 7179
+        },
+        {
+          "w": "durur.",
+          "s": 7180,
+          "e": 7557
+        },
+        {
+          "w": "Gün",
+          "s": 8764,
+          "e": 9040
+        },
+        {
+          "w": "biter.",
+          "s": 9055,
+          "e": 9621
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p18.mp3",
+      "durationMs": 10188,
+      "matchRatio": 1.0,
+      "text": "Hikâye sırası kartları dizilir: baş, orta, son. Çocuk sırayı düzeltir. Anlam netleşir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Hikâye",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "sırası",
+          "s": 602,
+          "e": 1023
+        },
+        {
+          "w": "kartları",
+          "s": 1023,
+          "e": 1517
+        },
+        {
+          "w": "dizilir:",
+          "s": 1518,
+          "e": 2055
+        },
+        {
+          "w": "baş,",
+          "s": 2302,
+          "e": 2781
+        },
+        {
+          "w": "orta,",
+          "s": 2898,
+          "e": 3319
+        },
+        {
+          "w": "son.",
+          "s": 3451,
+          "e": 3916
+        },
+        {
+          "w": "Çocuk",
+          "s": 5145,
+          "e": 5508
+        },
+        {
+          "w": "sırayı",
+          "s": 5508,
+          "e": 5914
+        },
+        {
+          "w": "düzeltir.",
+          "s": 5915,
+          "e": 6670
+        },
+        {
+          "w": "Anlam",
+          "s": 7834,
+          "e": 8299
+        },
+        {
+          "w": "netleşir.",
+          "s": 8313,
+          "e": 8967
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p19.mp3",
+      "durationMs": 10606,
+      "matchRatio": 1.0,
+      "text": "Arkadaş okurken dinlenir. Kulak hediyedir. Ağız kapalı tutulur. Alkış yumuşak gelir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Arkadaş",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "okurken",
+          "s": 747,
+          "e": 1313
+        },
+        {
+          "w": "dinlenir.",
+          "s": 1314,
+          "e": 1953
+        },
+        {
+          "w": "Kulak",
+          "s": 3154,
+          "e": 3517
+        },
+        {
+          "w": "hediyedir.",
+          "s": 3531,
+          "e": 4286
+        },
+        {
+          "w": "Ağız",
+          "s": 5450,
+          "e": 5827
+        },
+        {
+          "w": "kapalı",
+          "s": 5828,
+          "e": 6220
+        },
+        {
+          "w": "tutulur.",
+          "s": 6220,
+          "e": 6728
+        },
+        {
+          "w": "Alkış",
+          "s": 7921,
+          "e": 8444
+        },
+        {
+          "w": "yumuşak",
+          "s": 8444,
+          "e": 8938
+        },
+        {
+          "w": "gelir.",
+          "s": 8938,
+          "e": 9388
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p20.mp3",
+      "durationMs": 10762,
+      "matchRatio": 1.0,
+      "text": "Sayfa kıvrılmaz, yırtılmaz. Kural nettir. Çocuk kuralı tekrarlar. Kitap korunur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sayfa",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "kıvrılmaz,",
+          "s": 573,
+          "e": 1372
+        },
+        {
+          "w": "yırtılmaz.",
+          "s": 1474,
+          "e": 2287
+        },
+        {
+          "w": "Kural",
+          "s": 3459,
+          "e": 3851
+        },
+        {
+          "w": "nettir.",
+          "s": 3851,
+          "e": 4476
+        },
+        {
+          "w": "Çocuk",
+          "s": 5668,
+          "e": 6031
+        },
+        {
+          "w": "kuralı",
+          "s": 6031,
+          "e": 6525
+        },
+        {
+          "w": "tekrarlar.",
+          "s": 6526,
+          "e": 7325
+        },
+        {
+          "w": "Kitap",
+          "s": 8561,
+          "e": 8953
+        },
+        {
+          "w": "korunur.",
+          "s": 8968,
+          "e": 9520
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p21.mp3",
+      "durationMs": 10005,
+      "matchRatio": 1.0,
+      "text": "Gün ışığında okunur. Göz rahat eder. Perde aralanır. Harfler netleşir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gün",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "ışığında",
+          "s": 384,
+          "e": 936
+        },
+        {
+          "w": "okunur.",
+          "s": 951,
+          "e": 1532
+        },
+        {
+          "w": "Göz",
+          "s": 2761,
+          "e": 3138
+        },
+        {
+          "w": "rahat",
+          "s": 3139,
+          "e": 3560
+        },
+        {
+          "w": "eder.",
+          "s": 3575,
+          "e": 4011
+        },
+        {
+          "w": "Perde",
+          "s": 5218,
+          "e": 5654
+        },
+        {
+          "w": "aralanır.",
+          "s": 5654,
+          "e": 6322
+        },
+        {
+          "w": "Harfler",
+          "s": 7529,
+          "e": 8124
+        },
+        {
+          "w": "netleşir.",
+          "s": 8125,
+          "e": 8779
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p22.mp3",
+      "durationMs": 10919,
+      "matchRatio": 1.0,
+      "text": "Uyku gelir. Hikâye rüyaya sızar. Çocuk gülümseyerek kayar. Yorgan omuzlara iner.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Uyku",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "gelir.",
+          "s": 427,
+          "e": 906
+        },
+        {
+          "w": "Hikâye",
+          "s": 2093,
+          "e": 2688
+        },
+        {
+          "w": "rüyaya",
+          "s": 2688,
+          "e": 3269
+        },
+        {
+          "w": "sızar.",
+          "s": 3270,
+          "e": 3793
+        },
+        {
+          "w": "Çocuk",
+          "s": 5072,
+          "e": 5420
+        },
+        {
+          "w": "gülümseyerek",
+          "s": 5421,
+          "e": 6220
+        },
+        {
+          "w": "kayar.",
+          "s": 6235,
+          "e": 6685
+        },
+        {
+          "w": "Yorgan",
+          "s": 7965,
+          "e": 8502
+        },
+        {
+          "w": "omuzlara",
+          "s": 8531,
+          "e": 9126
+        },
+        {
+          "w": "iner.",
+          "s": 9127,
+          "e": 9592
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p23.mp3",
+      "durationMs": 10240,
+      "matchRatio": 1.0,
+      "text": "Yeni bir kapak keşfedilir. Merak uyanır. Renkler çağırır. Çocuk kitabı seçer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yeni",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "bir",
+          "s": 413,
+          "e": 572
+        },
+        {
+          "w": "kapak",
+          "s": 573,
+          "e": 965
+        },
+        {
+          "w": "keşfedilir.",
+          "s": 980,
+          "e": 1837
+        },
+        {
+          "w": "Merak",
+          "s": 3023,
+          "e": 3415
+        },
+        {
+          "w": "uyanır.",
+          "s": 3444,
+          "e": 3996
+        },
+        {
+          "w": "Renkler",
+          "s": 5218,
+          "e": 5813
+        },
+        {
+          "w": "çağırır.",
+          "s": 5813,
+          "e": 6438
+        },
+        {
+          "w": "Çocuk",
+          "s": 7645,
+          "e": 8008
+        },
+        {
+          "w": "kitabı",
+          "s": 8008,
+          "e": 8444
+        },
+        {
+          "w": "seçer.",
+          "s": 8444,
+          "e": 8967
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p24.mp3",
+      "durationMs": 10292,
+      "matchRatio": 1.0,
+      "text": "Kitap önerisi paylaşılır. Dostluk çoğalır. \"Bunu oku,\" denir. Arkadaş sevinir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kitap",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "önerisi",
+          "s": 544,
+          "e": 1067
+        },
+        {
+          "w": "paylaşılır.",
+          "s": 1081,
+          "e": 1880
+        },
+        {
+          "w": "Dostluk",
+          "s": 3081,
+          "e": 3589
+        },
+        {
+          "w": "çoğalır.",
+          "s": 3633,
+          "e": 4170
+        },
+        {
+          "w": "\"Bunu",
+          "s": 5377,
+          "e": 5711
+        },
+        {
+          "w": "oku,\"",
+          "s": 5712,
+          "e": 6075
+        },
+        {
+          "w": "denir.",
+          "s": 6148,
+          "e": 6627
+        },
+        {
+          "w": "Arkadaş",
+          "s": 7805,
+          "e": 8430
+        },
+        {
+          "w": "sevinir.",
+          "s": 8430,
+          "e": 9025
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p25.mp3",
+      "durationMs": 10475,
+      "matchRatio": 1.0,
+      "text": "Kapak resmi panoya asılır. Zımba dikkat ister. Resim düz durur. Sınıf bakar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kapak",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "resmi",
+          "s": 529,
+          "e": 1008
+        },
+        {
+          "w": "panoya",
+          "s": 1038,
+          "e": 1415
+        },
+        {
+          "w": "asılır.",
+          "s": 1416,
+          "e": 1939
+        },
+        {
+          "w": "Zımba",
+          "s": 3168,
+          "e": 3647
+        },
+        {
+          "w": "dikkat",
+          "s": 3662,
+          "e": 4083
+        },
+        {
+          "w": "ister.",
+          "s": 4098,
+          "e": 4650
+        },
+        {
+          "w": "Resim",
+          "s": 5872,
+          "e": 6351
+        },
+        {
+          "w": "düz",
+          "s": 6351,
+          "e": 6627
+        },
+        {
+          "w": "durur.",
+          "s": 6627,
+          "e": 7019
+        },
+        {
+          "w": "Sınıf",
+          "s": 8241,
+          "e": 8662
+        },
+        {
+          "w": "bakar.",
+          "s": 8677,
+          "e": 9171
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p26.mp3",
+      "durationMs": 11546,
+      "matchRatio": 1.0,
+      "text": "Rahat çorap, rahat okuma demektir. Ayaklar mindere gömülür. Sessizlik dosttur. Sayfa çevrilir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Rahat",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "çorap,",
+          "s": 544,
+          "e": 936
+        },
+        {
+          "w": "rahat",
+          "s": 1081,
+          "e": 1458
+        },
+        {
+          "w": "okuma",
+          "s": 1474,
+          "e": 1837
+        },
+        {
+          "w": "demektir.",
+          "s": 1837,
+          "e": 2505
+        },
+        {
+          "w": "Ayaklar",
+          "s": 3706,
+          "e": 4331
+        },
+        {
+          "w": "mindere",
+          "s": 4331,
+          "e": 4796
+        },
+        {
+          "w": "gömülür.",
+          "s": 4796,
+          "e": 5348
+        },
+        {
+          "w": "Sessizlik",
+          "s": 6555,
+          "e": 7296
+        },
+        {
+          "w": "dosttur.",
+          "s": 7311,
+          "e": 7921
+        },
+        {
+          "w": "Sayfa",
+          "s": 9113,
+          "e": 9607
+        },
+        {
+          "w": "çevrilir.",
+          "s": 9607,
+          "e": 10304
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p27.mp3",
+      "durationMs": 9613,
+      "matchRatio": 1.0,
+      "text": "Su molası verilir, sonra sayfaya dönülür. Bardak masaya konur. Hikâye devam eder.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Su",
+          "s": 108,
+          "e": 311
+        },
+        {
+          "w": "molası",
+          "s": 326,
+          "e": 762
+        },
+        {
+          "w": "verilir,",
+          "s": 762,
+          "e": 1256
+        },
+        {
+          "w": "sonra",
+          "s": 1445,
+          "e": 1881
+        },
+        {
+          "w": "sayfaya",
+          "s": 1881,
+          "e": 2433
+        },
+        {
+          "w": "dönülür.",
+          "s": 2433,
+          "e": 2941
+        },
+        {
+          "w": "Bardak",
+          "s": 4142,
+          "e": 4679
+        },
+        {
+          "w": "masaya",
+          "s": 4694,
+          "e": 5173
+        },
+        {
+          "w": "konur.",
+          "s": 5188,
+          "e": 5638
+        },
+        {
+          "w": "Hikâye",
+          "s": 6889,
+          "e": 7455
+        },
+        {
+          "w": "devam",
+          "s": 7456,
+          "e": 7906
+        },
+        {
+          "w": "eder.",
+          "s": 7921,
+          "e": 8327
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p28.mp3",
+      "durationMs": 11494,
+      "matchRatio": 1.0,
+      "text": "Sevgi sayfaları çoğalır. Her kitap yeni bir yolculuktur. Çocuk raftan birini daha alır. Gülümser.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sevgi",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "sayfaları",
+          "s": 573,
+          "e": 1256
+        },
+        {
+          "w": "çoğalır.",
+          "s": 1256,
+          "e": 1822
+        },
+        {
+          "w": "Her",
+          "s": 3008,
+          "e": 3284
+        },
+        {
+          "w": "kitap",
+          "s": 3299,
+          "e": 3749
+        },
+        {
+          "w": "yeni",
+          "s": 3779,
+          "e": 4055
+        },
+        {
+          "w": "bir",
+          "s": 4055,
+          "e": 4214
+        },
+        {
+          "w": "yolculuktur.",
+          "s": 4215,
+          "e": 5058
+        },
+        {
+          "w": "Çocuk",
+          "s": 6279,
+          "e": 6613
+        },
+        {
+          "w": "raftan",
+          "s": 6627,
+          "e": 7150
+        },
+        {
+          "w": "birini",
+          "s": 7151,
+          "e": 7528
+        },
+        {
+          "w": "daha",
+          "s": 7529,
+          "e": 7848
+        },
+        {
+          "w": "alır.",
+          "s": 7848,
+          "e": 8225
+        },
+        {
+          "w": "Gülümser.",
+          "s": 9433,
+          "e": 10217
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p29.mp3",
+      "durationMs": 10580,
+      "matchRatio": 1.0,
+      "text": "Uyku yumuşak iner. Kitap köşesi yarını bekler. Minder yerinde kalır. Oda loştur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Uyku",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "yumuşak",
+          "s": 471,
+          "e": 1023
+        },
+        {
+          "w": "iner.",
+          "s": 1052,
+          "e": 1502
+        },
+        {
+          "w": "Kitap",
+          "s": 2761,
+          "e": 3138
+        },
+        {
+          "w": "köşesi",
+          "s": 3154,
+          "e": 3691
+        },
+        {
+          "w": "yarını",
+          "s": 3691,
+          "e": 4025
+        },
+        {
+          "w": "bekler.",
+          "s": 4026,
+          "e": 4578
+        },
+        {
+          "w": "Minder",
+          "s": 5799,
+          "e": 6322
+        },
+        {
+          "w": "yerinde",
+          "s": 6322,
+          "e": 6787
+        },
+        {
+          "w": "kalır.",
+          "s": 6802,
+          "e": 7238
+        },
+        {
+          "w": "Oda",
+          "s": 8459,
+          "e": 8749
+        },
+        {
+          "w": "loştur.",
+          "s": 8764,
+          "e": 9330
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_kucukler_kitap_kosesi/tr/audio/p30.mp3",
+      "durationMs": 12095,
+      "matchRatio": 1.0,
+      "text": "Kitap köşesi kalır; yarın yine açılacaktır. İyi geceler, küçük okur. Raf güler. Yorgan sıcaktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kitap",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "köşesi",
+          "s": 471,
+          "e": 950
+        },
+        {
+          "w": "kalır;",
+          "s": 951,
+          "e": 1372
+        },
+        {
+          "w": "yarın",
+          "s": 1619,
+          "e": 1996
+        },
+        {
+          "w": "yine",
+          "s": 1997,
+          "e": 2287
+        },
+        {
+          "w": "açılacaktır.",
+          "s": 2288,
+          "e": 3189
+        },
+        {
+          "w": "İyi",
+          "s": 4404,
+          "e": 4680
+        },
+        {
+          "w": "geceler,",
+          "s": 4680,
+          "e": 5305
+        },
+        {
+          "w": "küçük",
+          "s": 5421,
+          "e": 5813
+        },
+        {
+          "w": "okur.",
+          "s": 5813,
+          "e": 6205
+        },
+        {
+          "w": "Raf",
+          "s": 7398,
+          "e": 7746
+        },
+        {
+          "w": "güler.",
+          "s": 7776,
+          "e": 8255
+        },
+        {
+          "w": "Yorgan",
+          "s": 9462,
+          "e": 10057
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 10058,
+          "e": 10813
+        }
+      ]
+    }
+  ]
+}

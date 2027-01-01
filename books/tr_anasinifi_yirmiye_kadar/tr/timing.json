@@ -1,0 +1,2364 @@
+{
+  "bookId": "tr_anasinifi_yirmiye_kadar",
+  "language": "tr",
+  "title": "Yirmiye Kadar",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p01.mp3",
+      "durationMs": 14759,
+      "matchRatio": 1.0,
+      "text": "Yıldız sabah sayma çubuklarını dizer. Birden ona kadar çubuklar parlar. Öğretmen der: \"Bugün yirmiye kadar gideceğiz.\" Yıldız derin nefes alır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yıldız",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "sabah",
+          "s": 573,
+          "e": 994
+        },
+        {
+          "w": "sayma",
+          "s": 994,
+          "e": 1400
+        },
+        {
+          "w": "çubuklarını",
+          "s": 1401,
+          "e": 2055
+        },
+        {
+          "w": "dizer.",
+          "s": 2055,
+          "e": 2549
+        },
+        {
+          "w": "Birden",
+          "s": 3779,
+          "e": 4258
+        },
+        {
+          "w": "ona",
+          "s": 4302,
+          "e": 4549
+        },
+        {
+          "w": "kadar",
+          "s": 4549,
+          "e": 4955
+        },
+        {
+          "w": "çubuklar",
+          "s": 4956,
+          "e": 5522
+        },
+        {
+          "w": "parlar.",
+          "s": 5537,
+          "e": 6103
+        },
+        {
+          "w": "Öğretmen",
+          "s": 7369,
+          "e": 8008
+        },
+        {
+          "w": "der:",
+          "s": 8008,
+          "e": 8298
+        },
+        {
+          "w": "\"Bugün",
+          "s": 8531,
+          "e": 8967
+        },
+        {
+          "w": "yirmiye",
+          "s": 8968,
+          "e": 9433
+        },
+        {
+          "w": "kadar",
+          "s": 9433,
+          "e": 9839
+        },
+        {
+          "w": "gideceğiz.\"",
+          "s": 9840,
+          "e": 10595
+        },
+        {
+          "w": "Yıldız",
+          "s": 11845,
+          "e": 12353
+        },
+        {
+          "w": "derin",
+          "s": 12354,
+          "e": 12702
+        },
+        {
+          "w": "nefes",
+          "s": 12703,
+          "e": 13153
+        },
+        {
+          "w": "alır.",
+          "s": 13154,
+          "e": 13517
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p02.mp3",
+      "durationMs": 10527,
+      "matchRatio": 1.0,
+      "text": "Bir taş masaya konur. Yıldız \"bir\" der. Tek taş, başlangıçtır. Parmak da bir olur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bir",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "taş",
+          "s": 384,
+          "e": 732
+        },
+        {
+          "w": "masaya",
+          "s": 733,
+          "e": 1183
+        },
+        {
+          "w": "konur.",
+          "s": 1198,
+          "e": 1648
+        },
+        {
+          "w": "Yıldız",
+          "s": 2892,
+          "e": 3429
+        },
+        {
+          "w": "\"bir\"",
+          "s": 3430,
+          "e": 3662
+        },
+        {
+          "w": "der.",
+          "s": 3662,
+          "e": 4025
+        },
+        {
+          "w": "Tek",
+          "s": 5203,
+          "e": 5435
+        },
+        {
+          "w": "taş,",
+          "s": 5494,
+          "e": 5886
+        },
+        {
+          "w": "başlangıçtır.",
+          "s": 5930,
+          "e": 6961
+        },
+        {
+          "w": "Parmak",
+          "s": 8139,
+          "e": 8589
+        },
+        {
+          "w": "da",
+          "s": 8604,
+          "e": 8749
+        },
+        {
+          "w": "bir",
+          "s": 8750,
+          "e": 8938
+        },
+        {
+          "w": "olur.",
+          "s": 8938,
+          "e": 9301
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p03.mp3",
+      "durationMs": 11050,
+      "matchRatio": 1.0,
+      "text": "İkinci taş eklenir. \"İki,\" der Yıldız. İki taş yan yana durur. Çift, yalnızlığı kırar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İkinci",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "taş",
+          "s": 616,
+          "e": 950
+        },
+        {
+          "w": "eklenir.",
+          "s": 951,
+          "e": 1576
+        },
+        {
+          "w": "\"İki,\"",
+          "s": 2776,
+          "e": 3124
+        },
+        {
+          "w": "der",
+          "s": 3212,
+          "e": 3589
+        },
+        {
+          "w": "Yıldız.",
+          "s": 3590,
+          "e": 4142
+        },
+        {
+          "w": "İki",
+          "s": 5290,
+          "e": 5566
+        },
+        {
+          "w": "taş",
+          "s": 5581,
+          "e": 5929
+        },
+        {
+          "w": "yan",
+          "s": 5930,
+          "e": 6206
+        },
+        {
+          "w": "yana",
+          "s": 6206,
+          "e": 6511
+        },
+        {
+          "w": "durur.",
+          "s": 6511,
+          "e": 6903
+        },
+        {
+          "w": "Çift,",
+          "s": 8125,
+          "e": 8502
+        },
+        {
+          "w": "yalnızlığı",
+          "s": 8633,
+          "e": 9316
+        },
+        {
+          "w": "kırar.",
+          "s": 9345,
+          "e": 9795
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p04.mp3",
+      "durationMs": 10083,
+      "matchRatio": 1.0,
+      "text": "Üç yaprak gelir. Yıldız parmakla sayar: bir, iki, üç. Yaprak damarları net görünür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Üç",
+          "s": 108,
+          "e": 267
+        },
+        {
+          "w": "yaprak",
+          "s": 369,
+          "e": 877
+        },
+        {
+          "w": "gelir.",
+          "s": 893,
+          "e": 1372
+        },
+        {
+          "w": "Yıldız",
+          "s": 2558,
+          "e": 3052
+        },
+        {
+          "w": "parmakla",
+          "s": 3052,
+          "e": 3633
+        },
+        {
+          "w": "sayar:",
+          "s": 3633,
+          "e": 4127
+        },
+        {
+          "w": "bir,",
+          "s": 4287,
+          "e": 4723
+        },
+        {
+          "w": "iki,",
+          "s": 4869,
+          "e": 5246
+        },
+        {
+          "w": "üç.",
+          "s": 5406,
+          "e": 5594
+        },
+        {
+          "w": "Yaprak",
+          "s": 6831,
+          "e": 7339
+        },
+        {
+          "w": "damarları",
+          "s": 7369,
+          "e": 7994
+        },
+        {
+          "w": "net",
+          "s": 7994,
+          "e": 8284
+        },
+        {
+          "w": "görünür.",
+          "s": 8299,
+          "e": 8822
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p05.mp3",
+      "durationMs": 11703,
+      "matchRatio": 1.0,
+      "text": "Dört düğme kutuya düşer. Tık tık tık tık. Yıldız her tıkta bir sayı söyler. Ses, sayıyı taşır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dört",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "düğme",
+          "s": 456,
+          "e": 833
+        },
+        {
+          "w": "kutuya",
+          "s": 849,
+          "e": 1270
+        },
+        {
+          "w": "düşer.",
+          "s": 1270,
+          "e": 1793
+        },
+        {
+          "w": "Tık",
+          "s": 3023,
+          "e": 3241
+        },
+        {
+          "w": "tık",
+          "s": 3284,
+          "e": 3531
+        },
+        {
+          "w": "tık",
+          "s": 3561,
+          "e": 3808
+        },
+        {
+          "w": "tık.",
+          "s": 3837,
+          "e": 4113
+        },
+        {
+          "w": "Yıldız",
+          "s": 5363,
+          "e": 5929
+        },
+        {
+          "w": "her",
+          "s": 5930,
+          "e": 6264
+        },
+        {
+          "w": "tıkta",
+          "s": 6279,
+          "e": 6642
+        },
+        {
+          "w": "bir",
+          "s": 6642,
+          "e": 6845
+        },
+        {
+          "w": "sayı",
+          "s": 6845,
+          "e": 7164
+        },
+        {
+          "w": "söyler.",
+          "s": 7165,
+          "e": 7746
+        },
+        {
+          "w": "Ses,",
+          "s": 8938,
+          "e": 9374
+        },
+        {
+          "w": "sayıyı",
+          "s": 9433,
+          "e": 9941
+        },
+        {
+          "w": "taşır.",
+          "s": 9941,
+          "e": 10464
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p06.mp3",
+      "durationMs": 10736,
+      "matchRatio": 1.0,
+      "text": "Beş parmak açılır. El, canlı bir sayı tablosudur. Yıldız diğer elini de gösterir ama önce beşi bitirir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Beş",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "parmak",
+          "s": 442,
+          "e": 892
+        },
+        {
+          "w": "açılır.",
+          "s": 907,
+          "e": 1415
+        },
+        {
+          "w": "El,",
+          "s": 2630,
+          "e": 2862
+        },
+        {
+          "w": "canlı",
+          "s": 2950,
+          "e": 3386
+        },
+        {
+          "w": "bir",
+          "s": 3386,
+          "e": 3560
+        },
+        {
+          "w": "sayı",
+          "s": 3561,
+          "e": 3866
+        },
+        {
+          "w": "tablosudur.",
+          "s": 3866,
+          "e": 4679
+        },
+        {
+          "w": "Yıldız",
+          "s": 5886,
+          "e": 6365
+        },
+        {
+          "w": "diğer",
+          "s": 6366,
+          "e": 6743
+        },
+        {
+          "w": "elini",
+          "s": 6744,
+          "e": 7063
+        },
+        {
+          "w": "de",
+          "s": 7063,
+          "e": 7222
+        },
+        {
+          "w": "gösterir",
+          "s": 7223,
+          "e": 7848
+        },
+        {
+          "w": "ama",
+          "s": 8023,
+          "e": 8255
+        },
+        {
+          "w": "önce",
+          "s": 8255,
+          "e": 8574
+        },
+        {
+          "w": "beşi",
+          "s": 8575,
+          "e": 8894
+        },
+        {
+          "w": "bitirir.",
+          "s": 8895,
+          "e": 9461
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p07.mp3",
+      "durationMs": 9430,
+      "matchRatio": 1.0,
+      "text": "Altı boncuk ipe dizilir. İp sallanır ama boncuklar düşmez. Yıldız yavaş sayar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Altı",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "boncuk",
+          "s": 515,
+          "e": 980
+        },
+        {
+          "w": "ipe",
+          "s": 980,
+          "e": 1227
+        },
+        {
+          "w": "dizilir.",
+          "s": 1227,
+          "e": 1808
+        },
+        {
+          "w": "İp",
+          "s": 3023,
+          "e": 3153
+        },
+        {
+          "w": "sallanır",
+          "s": 3197,
+          "e": 3836
+        },
+        {
+          "w": "ama",
+          "s": 3909,
+          "e": 4170
+        },
+        {
+          "w": "boncuklar",
+          "s": 4171,
+          "e": 4839
+        },
+        {
+          "w": "düşmez.",
+          "s": 4840,
+          "e": 5479
+        },
+        {
+          "w": "Yıldız",
+          "s": 6686,
+          "e": 7252
+        },
+        {
+          "w": "yavaş",
+          "s": 7252,
+          "e": 7658
+        },
+        {
+          "w": "sayar.",
+          "s": 7659,
+          "e": 8138
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p08.mp3",
+      "durationMs": 9874,
+      "matchRatio": 1.0,
+      "text": "Yedi yıldız çıkartması deftere yapıştırılır. Tutkal az sürülür. Yedinci yıldız köşeye konur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yedi",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "yıldız",
+          "s": 456,
+          "e": 935
+        },
+        {
+          "w": "çıkartması",
+          "s": 936,
+          "e": 1619
+        },
+        {
+          "w": "deftere",
+          "s": 1619,
+          "e": 2142
+        },
+        {
+          "w": "yapıştırılır.",
+          "s": 2143,
+          "e": 2971
+        },
+        {
+          "w": "Tutkal",
+          "s": 4171,
+          "e": 4650
+        },
+        {
+          "w": "az",
+          "s": 4651,
+          "e": 4898
+        },
+        {
+          "w": "sürülür.",
+          "s": 4898,
+          "e": 5450
+        },
+        {
+          "w": "Yedinci",
+          "s": 6627,
+          "e": 7208
+        },
+        {
+          "w": "yıldız",
+          "s": 7209,
+          "e": 7688
+        },
+        {
+          "w": "köşeye",
+          "s": 7688,
+          "e": 8153
+        },
+        {
+          "w": "konur.",
+          "s": 8168,
+          "e": 8604
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p09.mp3",
+      "durationMs": 11651,
+      "matchRatio": 1.0,
+      "text": "Sekiz küp kule olur. Kule sallanır ama düşmez. Yıldız \"sekiz\" diye fısıldar. Sabır, kuleyi tutar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sekiz",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "küp",
+          "s": 602,
+          "e": 834
+        },
+        {
+          "w": "kule",
+          "s": 878,
+          "e": 1139
+        },
+        {
+          "w": "olur.",
+          "s": 1140,
+          "e": 1503
+        },
+        {
+          "w": "Kule",
+          "s": 2747,
+          "e": 2994
+        },
+        {
+          "w": "sallanır",
+          "s": 2994,
+          "e": 3619
+        },
+        {
+          "w": "ama",
+          "s": 3648,
+          "e": 3880
+        },
+        {
+          "w": "düşmez.",
+          "s": 3880,
+          "e": 4505
+        },
+        {
+          "w": "Yıldız",
+          "s": 5712,
+          "e": 6220
+        },
+        {
+          "w": "\"sekiz\"",
+          "s": 6220,
+          "e": 6699
+        },
+        {
+          "w": "diye",
+          "s": 6700,
+          "e": 6976
+        },
+        {
+          "w": "fısıldar.",
+          "s": 6976,
+          "e": 7644
+        },
+        {
+          "w": "Sabır,",
+          "s": 8866,
+          "e": 9374
+        },
+        {
+          "w": "kuleyi",
+          "s": 9476,
+          "e": 9882
+        },
+        {
+          "w": "tutar.",
+          "s": 9883,
+          "e": 10348
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p10.mp3",
+      "durationMs": 11677,
+      "matchRatio": 1.0,
+      "text": "Dokuz taş daireye dizilir. Ortada boşluk kalır. Yıldız dairenin etrafında yürür. Dokuz tamamdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dokuz",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "taş",
+          "s": 558,
+          "e": 877
+        },
+        {
+          "w": "daireye",
+          "s": 878,
+          "e": 1459
+        },
+        {
+          "w": "dizilir.",
+          "s": 1459,
+          "e": 2011
+        },
+        {
+          "w": "Ortada",
+          "s": 3241,
+          "e": 3720
+        },
+        {
+          "w": "boşluk",
+          "s": 3720,
+          "e": 4185
+        },
+        {
+          "w": "kalır.",
+          "s": 4200,
+          "e": 4621
+        },
+        {
+          "w": "Yıldız",
+          "s": 5828,
+          "e": 6336
+        },
+        {
+          "w": "dairenin",
+          "s": 6337,
+          "e": 7005
+        },
+        {
+          "w": "etrafında",
+          "s": 7020,
+          "e": 7732
+        },
+        {
+          "w": "yürür.",
+          "s": 7732,
+          "e": 8153
+        },
+        {
+          "w": "Dokuz",
+          "s": 9360,
+          "e": 9766
+        },
+        {
+          "w": "tamamdır.",
+          "s": 9767,
+          "e": 10450
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p11.mp3",
+      "durationMs": 10292,
+      "matchRatio": 1.0,
+      "text": "On parmak iki elde açılır. Yıldız \"on!\" diye sevinir. On, ilk büyük duraktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "On",
+          "s": 108,
+          "e": 282
+        },
+        {
+          "w": "parmak",
+          "s": 340,
+          "e": 805
+        },
+        {
+          "w": "iki",
+          "s": 849,
+          "e": 1125
+        },
+        {
+          "w": "elde",
+          "s": 1125,
+          "e": 1444
+        },
+        {
+          "w": "açılır.",
+          "s": 1445,
+          "e": 1982
+        },
+        {
+          "w": "Yıldız",
+          "s": 3197,
+          "e": 3734
+        },
+        {
+          "w": "\"on!\"",
+          "s": 3764,
+          "e": 4054
+        },
+        {
+          "w": "diye",
+          "s": 5247,
+          "e": 5595
+        },
+        {
+          "w": "sevinir.",
+          "s": 5595,
+          "e": 6220
+        },
+        {
+          "w": "On,",
+          "s": 7427,
+          "e": 7674
+        },
+        {
+          "w": "ilk",
+          "s": 7819,
+          "e": 8051
+        },
+        {
+          "w": "büyük",
+          "s": 8081,
+          "e": 8415
+        },
+        {
+          "w": "duraktır.",
+          "s": 8430,
+          "e": 9055
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p12.mp3",
+      "durationMs": 10501,
+      "matchRatio": 1.0,
+      "text": "On bir: on çubuk ve bir taş. Yıldız \"on… bir\" diye yavaş birleştirir. Birleşim, yeni sayıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "On",
+          "s": 108,
+          "e": 296
+        },
+        {
+          "w": "bir:",
+          "s": 355,
+          "e": 645
+        },
+        {
+          "w": "on",
+          "s": 951,
+          "e": 1139
+        },
+        {
+          "w": "çubuk",
+          "s": 1169,
+          "e": 1546
+        },
+        {
+          "w": "ve",
+          "s": 1576,
+          "e": 1750
+        },
+        {
+          "w": "bir",
+          "s": 1750,
+          "e": 1895
+        },
+        {
+          "w": "taş.",
+          "s": 1910,
+          "e": 2331
+        },
+        {
+          "w": "Yıldız",
+          "s": 3502,
+          "e": 4010
+        },
+        {
+          "w": "\"on…",
+          "s": 4040,
+          "e": 4345
+        },
+        {
+          "w": "bir\"",
+          "s": 4433,
+          "e": 4752
+        },
+        {
+          "w": "diye",
+          "s": 4752,
+          "e": 5071
+        },
+        {
+          "w": "yavaş",
+          "s": 5072,
+          "e": 5464
+        },
+        {
+          "w": "birleştirir.",
+          "s": 5465,
+          "e": 6322
+        },
+        {
+          "w": "Birleşim,",
+          "s": 7529,
+          "e": 8226
+        },
+        {
+          "w": "yeni",
+          "s": 8328,
+          "e": 8633
+        },
+        {
+          "w": "sayıdır.",
+          "s": 8633,
+          "e": 9287
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p13.mp3",
+      "durationMs": 10658,
+      "matchRatio": 1.0,
+      "text": "On iki yumurta kartonu boş gözleriyle durur. Yıldız gözleri sayar. Karton, on ikinin evi gibidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "On",
+          "s": 108,
+          "e": 296
+        },
+        {
+          "w": "iki",
+          "s": 369,
+          "e": 616
+        },
+        {
+          "w": "yumurta",
+          "s": 631,
+          "e": 1110
+        },
+        {
+          "w": "kartonu",
+          "s": 1111,
+          "e": 1677
+        },
+        {
+          "w": "boş",
+          "s": 1677,
+          "e": 2011
+        },
+        {
+          "w": "gözleriyle",
+          "s": 2026,
+          "e": 2680
+        },
+        {
+          "w": "durur.",
+          "s": 2680,
+          "e": 3086
+        },
+        {
+          "w": "Yıldız",
+          "s": 4302,
+          "e": 4839
+        },
+        {
+          "w": "gözleri",
+          "s": 4840,
+          "e": 5392
+        },
+        {
+          "w": "sayar.",
+          "s": 5392,
+          "e": 5900
+        },
+        {
+          "w": "Karton,",
+          "s": 7165,
+          "e": 7804
+        },
+        {
+          "w": "on",
+          "s": 7936,
+          "e": 8139
+        },
+        {
+          "w": "ikinin",
+          "s": 8183,
+          "e": 8604
+        },
+        {
+          "w": "evi",
+          "s": 8604,
+          "e": 8836
+        },
+        {
+          "w": "gibidir.",
+          "s": 8837,
+          "e": 9403
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p14.mp3",
+      "durationMs": 9979,
+      "matchRatio": 1.0,
+      "text": "On üç adım koridorda atılır. Yıldız her adımda fısıldar. On üçüncü adım kapı eşiğindedir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "On",
+          "s": 108,
+          "e": 296
+        },
+        {
+          "w": "üç",
+          "s": 384,
+          "e": 543
+        },
+        {
+          "w": "adım",
+          "s": 616,
+          "e": 892
+        },
+        {
+          "w": "koridorda",
+          "s": 907,
+          "e": 1575
+        },
+        {
+          "w": "atılır.",
+          "s": 1576,
+          "e": 2128
+        },
+        {
+          "w": "Yıldız",
+          "s": 3372,
+          "e": 3938
+        },
+        {
+          "w": "her",
+          "s": 3938,
+          "e": 4185
+        },
+        {
+          "w": "adımda",
+          "s": 4186,
+          "e": 4622
+        },
+        {
+          "w": "fısıldar.",
+          "s": 4622,
+          "e": 5305
+        },
+        {
+          "w": "On",
+          "s": 6540,
+          "e": 6728
+        },
+        {
+          "w": "üçüncü",
+          "s": 6787,
+          "e": 7266
+        },
+        {
+          "w": "adım",
+          "s": 7267,
+          "e": 7586
+        },
+        {
+          "w": "kapı",
+          "s": 7601,
+          "e": 7891
+        },
+        {
+          "w": "eşiğindedir.",
+          "s": 7892,
+          "e": 8720
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p15.mp3",
+      "durationMs": 10318,
+      "matchRatio": 1.0,
+      "text": "On dört boncuk iki gruba ayrılır: yedi ve yedi. Yıldız grupları birleştirir. Toplam aynı kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "On",
+          "s": 108,
+          "e": 282
+        },
+        {
+          "w": "dört",
+          "s": 355,
+          "e": 631
+        },
+        {
+          "w": "boncuk",
+          "s": 631,
+          "e": 1110
+        },
+        {
+          "w": "iki",
+          "s": 1125,
+          "e": 1372
+        },
+        {
+          "w": "gruba",
+          "s": 1372,
+          "e": 1778
+        },
+        {
+          "w": "ayrılır:",
+          "s": 1779,
+          "e": 2360
+        },
+        {
+          "w": "yedi",
+          "s": 2637,
+          "e": 2985
+        },
+        {
+          "w": "ve",
+          "s": 2986,
+          "e": 3160
+        },
+        {
+          "w": "yedi.",
+          "s": 3160,
+          "e": 3552
+        },
+        {
+          "w": "Yıldız",
+          "s": 4767,
+          "e": 5232
+        },
+        {
+          "w": "grupları",
+          "s": 5232,
+          "e": 5740
+        },
+        {
+          "w": "birleştirir.",
+          "s": 5741,
+          "e": 6627
+        },
+        {
+          "w": "Toplam",
+          "s": 7790,
+          "e": 8269
+        },
+        {
+          "w": "aynı",
+          "s": 8284,
+          "e": 8618
+        },
+        {
+          "w": "kalır.",
+          "s": 8619,
+          "e": 9055
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p16.mp3",
+      "durationMs": 9273,
+      "matchRatio": 1.0,
+      "text": "On beş saniye kronometre tutulur. Yıldız nefes alarak bekler. Zaman da sayılır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "On",
+          "s": 108,
+          "e": 267
+        },
+        {
+          "w": "beş",
+          "s": 340,
+          "e": 601
+        },
+        {
+          "w": "saniye",
+          "s": 602,
+          "e": 1125
+        },
+        {
+          "w": "kronometre",
+          "s": 1140,
+          "e": 1866
+        },
+        {
+          "w": "tutulur.",
+          "s": 1866,
+          "e": 2389
+        },
+        {
+          "w": "Yıldız",
+          "s": 3619,
+          "e": 4171
+        },
+        {
+          "w": "nefes",
+          "s": 4171,
+          "e": 4577
+        },
+        {
+          "w": "alarak",
+          "s": 4578,
+          "e": 4984
+        },
+        {
+          "w": "bekler.",
+          "s": 5000,
+          "e": 5537
+        },
+        {
+          "w": "Zaman",
+          "s": 6773,
+          "e": 7238
+        },
+        {
+          "w": "da",
+          "s": 7252,
+          "e": 7411
+        },
+        {
+          "w": "sayılır.",
+          "s": 7412,
+          "e": 8022
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p17.mp3",
+      "durationMs": 9979,
+      "matchRatio": 1.0,
+      "text": "On altı yaprak bahçeden toplanır. Sepete nazikçe konur. Yıldız son yaprağı üstte tutar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "On",
+          "s": 108,
+          "e": 267
+        },
+        {
+          "w": "altı",
+          "s": 326,
+          "e": 674
+        },
+        {
+          "w": "yaprak",
+          "s": 675,
+          "e": 1169
+        },
+        {
+          "w": "bahçeden",
+          "s": 1183,
+          "e": 1808
+        },
+        {
+          "w": "toplanır.",
+          "s": 1808,
+          "e": 2447
+        },
+        {
+          "w": "Sepete",
+          "s": 3677,
+          "e": 4243
+        },
+        {
+          "w": "nazikçe",
+          "s": 4244,
+          "e": 4796
+        },
+        {
+          "w": "konur.",
+          "s": 4811,
+          "e": 5232
+        },
+        {
+          "w": "Yıldız",
+          "s": 6438,
+          "e": 6975
+        },
+        {
+          "w": "son",
+          "s": 6976,
+          "e": 7310
+        },
+        {
+          "w": "yaprağı",
+          "s": 7311,
+          "e": 7848
+        },
+        {
+          "w": "üstte",
+          "s": 7863,
+          "e": 8240
+        },
+        {
+          "w": "tutar.",
+          "s": 8241,
+          "e": 8691
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p18.mp3",
+      "durationMs": 10658,
+      "matchRatio": 1.0,
+      "text": "On yedi çizgi tebeşirle çizilir. Çizgiler kısa ve eşit aralıklıdır. Yıldız on yedinciyi koyulaştırır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "On",
+          "s": 108,
+          "e": 296
+        },
+        {
+          "w": "yedi",
+          "s": 326,
+          "e": 631
+        },
+        {
+          "w": "çizgi",
+          "s": 631,
+          "e": 1037
+        },
+        {
+          "w": "tebeşirle",
+          "s": 1038,
+          "e": 1692
+        },
+        {
+          "w": "çizilir.",
+          "s": 1692,
+          "e": 2273
+        },
+        {
+          "w": "Çizgiler",
+          "s": 3488,
+          "e": 4127
+        },
+        {
+          "w": "kısa",
+          "s": 4142,
+          "e": 4505
+        },
+        {
+          "w": "ve",
+          "s": 4520,
+          "e": 4694
+        },
+        {
+          "w": "eşit",
+          "s": 4694,
+          "e": 5057
+        },
+        {
+          "w": "aralıklıdır.",
+          "s": 5058,
+          "e": 5857
+        },
+        {
+          "w": "Yıldız",
+          "s": 7034,
+          "e": 7557
+        },
+        {
+          "w": "on",
+          "s": 7601,
+          "e": 7848
+        },
+        {
+          "w": "yedinciyi",
+          "s": 7848,
+          "e": 8429
+        },
+        {
+          "w": "koyulaştırır.",
+          "s": 8430,
+          "e": 9389
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p19.mp3",
+      "durationMs": 10710,
+      "matchRatio": 1.0,
+      "text": "On sekiz top yuvarlanır, sonra durur. Yıldız hepsini sepete koyar. Sayım biter, düzen başlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "On",
+          "s": 108,
+          "e": 296
+        },
+        {
+          "w": "sekiz",
+          "s": 340,
+          "e": 776
+        },
+        {
+          "w": "top",
+          "s": 776,
+          "e": 1037
+        },
+        {
+          "w": "yuvarlanır,",
+          "s": 1067,
+          "e": 1822
+        },
+        {
+          "w": "sonra",
+          "s": 1997,
+          "e": 2433
+        },
+        {
+          "w": "durur.",
+          "s": 2433,
+          "e": 2839
+        },
+        {
+          "w": "Yıldız",
+          "s": 4069,
+          "e": 4606
+        },
+        {
+          "w": "hepsini",
+          "s": 4607,
+          "e": 5130
+        },
+        {
+          "w": "sepete",
+          "s": 5130,
+          "e": 5624
+        },
+        {
+          "w": "koyar.",
+          "s": 5625,
+          "e": 6075
+        },
+        {
+          "w": "Sayım",
+          "s": 7340,
+          "e": 7732
+        },
+        {
+          "w": "biter,",
+          "s": 7747,
+          "e": 8241
+        },
+        {
+          "w": "düzen",
+          "s": 8386,
+          "e": 8851
+        },
+        {
+          "w": "başlar.",
+          "s": 8851,
+          "e": 9403
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p20.mp3",
+      "durationMs": 9953,
+      "matchRatio": 1.0,
+      "text": "On dokuz yıldız çıkartması panoya asılır. Bir yer boş kalır. \"Yirmi için yer,\" der Yıldız.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "On",
+          "s": 108,
+          "e": 282
+        },
+        {
+          "w": "dokuz",
+          "s": 355,
+          "e": 747
+        },
+        {
+          "w": "yıldız",
+          "s": 747,
+          "e": 1197
+        },
+        {
+          "w": "çıkartması",
+          "s": 1198,
+          "e": 1895
+        },
+        {
+          "w": "panoya",
+          "s": 1895,
+          "e": 2272
+        },
+        {
+          "w": "asılır.",
+          "s": 2273,
+          "e": 2796
+        },
+        {
+          "w": "Bir",
+          "s": 4040,
+          "e": 4301
+        },
+        {
+          "w": "yer",
+          "s": 4302,
+          "e": 4621
+        },
+        {
+          "w": "boş",
+          "s": 4622,
+          "e": 4941
+        },
+        {
+          "w": "kalır.",
+          "s": 4941,
+          "e": 5362
+        },
+        {
+          "w": "\"Yirmi",
+          "s": 6569,
+          "e": 6975
+        },
+        {
+          "w": "için",
+          "s": 6976,
+          "e": 7324
+        },
+        {
+          "w": "yer,\"",
+          "s": 7325,
+          "e": 7688
+        },
+        {
+          "w": "der",
+          "s": 7790,
+          "e": 8167
+        },
+        {
+          "w": "Yıldız.",
+          "s": 8168,
+          "e": 8734
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p21.mp3",
+      "durationMs": 11624,
+      "matchRatio": 1.0,
+      "text": "Yirminci yıldız yapıştırılır. Sınıf alkışlar. Yirmi, bugünün zirvesidir. Yıldız gururla bakar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yirminci",
+          "s": 108,
+          "e": 747
+        },
+        {
+          "w": "yıldız",
+          "s": 747,
+          "e": 1226
+        },
+        {
+          "w": "yapıştırılır.",
+          "s": 1227,
+          "e": 2084
+        },
+        {
+          "w": "Sınıf",
+          "s": 3284,
+          "e": 3734
+        },
+        {
+          "w": "alkışlar.",
+          "s": 3735,
+          "e": 4505
+        },
+        {
+          "w": "Yirmi,",
+          "s": 5755,
+          "e": 6249
+        },
+        {
+          "w": "bugünün",
+          "s": 6337,
+          "e": 6831
+        },
+        {
+          "w": "zirvesidir.",
+          "s": 6831,
+          "e": 7674
+        },
+        {
+          "w": "Yıldız",
+          "s": 8866,
+          "e": 9360
+        },
+        {
+          "w": "gururla",
+          "s": 9360,
+          "e": 9839
+        },
+        {
+          "w": "bakar.",
+          "s": 9840,
+          "e": 10334
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p22.mp3",
+      "durationMs": 11624,
+      "matchRatio": 1.0,
+      "text": "Öğretmen sorar: \"On’dan sonra ne gelir?\" Yıldız: \"On bir!\" Zincir bozulmaz. Cevap nettir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "sorar:",
+          "s": 733,
+          "e": 1227
+        },
+        {
+          "w": "\"On’dan",
+          "s": 1576,
+          "e": 2041
+        },
+        {
+          "w": "sonra",
+          "s": 2041,
+          "e": 2433
+        },
+        {
+          "w": "ne",
+          "s": 2433,
+          "e": 2621
+        },
+        {
+          "w": "gelir?\"",
+          "s": 2622,
+          "e": 3043
+        },
+        {
+          "w": "Yıldız:",
+          "s": 4331,
+          "e": 4912
+        },
+        {
+          "w": "\"On",
+          "s": 5101,
+          "e": 5319
+        },
+        {
+          "w": "bir!\"",
+          "s": 5334,
+          "e": 5639
+        },
+        {
+          "w": "Zincir",
+          "s": 6773,
+          "e": 7325
+        },
+        {
+          "w": "bozulmaz.",
+          "s": 7325,
+          "e": 8153
+        },
+        {
+          "w": "Cevap",
+          "s": 9331,
+          "e": 9781
+        },
+        {
+          "w": "nettir.",
+          "s": 9825,
+          "e": 10420
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p23.mp3",
+      "durationMs": 11233,
+      "matchRatio": 1.0,
+      "text": "Deftere 1’den 20’ye kadar noktalar konur. Yıldız her noktaya parmakla dokunur. Dokunmak, sayıyı sabitler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Deftere",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "1’den",
+          "s": 660,
+          "e": 1154
+        },
+        {
+          "w": "20’ye",
+          "s": 1154,
+          "e": 1619
+        },
+        {
+          "w": "kadar",
+          "s": 1634,
+          "e": 1997
+        },
+        {
+          "w": "noktalar",
+          "s": 1997,
+          "e": 2578
+        },
+        {
+          "w": "konur.",
+          "s": 2593,
+          "e": 2985
+        },
+        {
+          "w": "Yıldız",
+          "s": 4229,
+          "e": 4795
+        },
+        {
+          "w": "her",
+          "s": 4796,
+          "e": 5086
+        },
+        {
+          "w": "noktaya",
+          "s": 5087,
+          "e": 5537
+        },
+        {
+          "w": "parmakla",
+          "s": 5552,
+          "e": 6118
+        },
+        {
+          "w": "dokunur.",
+          "s": 6119,
+          "e": 6685
+        },
+        {
+          "w": "Dokunmak,",
+          "s": 7906,
+          "e": 8574
+        },
+        {
+          "w": "sayıyı",
+          "s": 8677,
+          "e": 9142
+        },
+        {
+          "w": "sabitler.",
+          "s": 9142,
+          "e": 9926
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p24.mp3",
+      "durationMs": 11886,
+      "matchRatio": 1.0,
+      "text": "Eve dönünce merdiven basamaklarını sayar. On altı basamak çıkar. Anne dinler. Ev de sayı öğretir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eve",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "dönünce",
+          "s": 384,
+          "e": 907
+        },
+        {
+          "w": "merdiven",
+          "s": 907,
+          "e": 1532
+        },
+        {
+          "w": "basamaklarını",
+          "s": 1532,
+          "e": 2360
+        },
+        {
+          "w": "sayar.",
+          "s": 2361,
+          "e": 2855
+        },
+        {
+          "w": "On",
+          "s": 4171,
+          "e": 4345
+        },
+        {
+          "w": "altı",
+          "s": 4418,
+          "e": 4752
+        },
+        {
+          "w": "basamak",
+          "s": 4752,
+          "e": 5246
+        },
+        {
+          "w": "çıkar.",
+          "s": 5276,
+          "e": 5741
+        },
+        {
+          "w": "Anne",
+          "s": 7020,
+          "e": 7339
+        },
+        {
+          "w": "dinler.",
+          "s": 7340,
+          "e": 7921
+        },
+        {
+          "w": "Ev",
+          "s": 9171,
+          "e": 9359
+        },
+        {
+          "w": "de",
+          "s": 9418,
+          "e": 9606
+        },
+        {
+          "w": "sayı",
+          "s": 9607,
+          "e": 9955
+        },
+        {
+          "w": "öğretir.",
+          "s": 9956,
+          "e": 10610
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p25.mp3",
+      "durationMs": 10841,
+      "matchRatio": 1.0,
+      "text": "Eller yıkanır. Çubuklar kutuya girer. Yıldız kapağı kapatır. Düzen, sayımın kardeşidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "yıkanır.",
+          "s": 587,
+          "e": 1139
+        },
+        {
+          "w": "Çubuklar",
+          "s": 2354,
+          "e": 2920
+        },
+        {
+          "w": "kutuya",
+          "s": 2921,
+          "e": 3327
+        },
+        {
+          "w": "girer.",
+          "s": 3328,
+          "e": 3807
+        },
+        {
+          "w": "Yıldız",
+          "s": 5043,
+          "e": 5537
+        },
+        {
+          "w": "kapağı",
+          "s": 5537,
+          "e": 5958
+        },
+        {
+          "w": "kapatır.",
+          "s": 5959,
+          "e": 6540
+        },
+        {
+          "w": "Düzen,",
+          "s": 7718,
+          "e": 8197
+        },
+        {
+          "w": "sayımın",
+          "s": 8226,
+          "e": 8720
+        },
+        {
+          "w": "kardeşidir.",
+          "s": 8720,
+          "e": 9606
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p26.mp3",
+      "durationMs": 10606,
+      "matchRatio": 1.0,
+      "text": "Yatmadan önce yirmiye kadar fısıldar. Ses yavaşlar, gözler kapanır. Sayı, uykuya köprü olur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yatmadan",
+          "s": 108,
+          "e": 776
+        },
+        {
+          "w": "önce",
+          "s": 805,
+          "e": 1168
+        },
+        {
+          "w": "yirmiye",
+          "s": 1169,
+          "e": 1663
+        },
+        {
+          "w": "kadar",
+          "s": 1677,
+          "e": 2069
+        },
+        {
+          "w": "fısıldar.",
+          "s": 2070,
+          "e": 2738
+        },
+        {
+          "w": "Ses",
+          "s": 3982,
+          "e": 4359
+        },
+        {
+          "w": "yavaşlar,",
+          "s": 4375,
+          "e": 5087
+        },
+        {
+          "w": "gözler",
+          "s": 5218,
+          "e": 5828
+        },
+        {
+          "w": "kapanır.",
+          "s": 5828,
+          "e": 6380
+        },
+        {
+          "w": "Sayı,",
+          "s": 7587,
+          "e": 8052
+        },
+        {
+          "w": "uykuya",
+          "s": 8154,
+          "e": 8604
+        },
+        {
+          "w": "köprü",
+          "s": 8604,
+          "e": 9010
+        },
+        {
+          "w": "olur.",
+          "s": 9011,
+          "e": 9359
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p27.mp3",
+      "durationMs": 10318,
+      "matchRatio": 1.0,
+      "text": "Yıldız teşekkür eder: çubuğa, taşa, öğretmene. \"Sayılar düzen demek,\" der. Minnet sıcaktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yıldız",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "teşekkür",
+          "s": 544,
+          "e": 1125
+        },
+        {
+          "w": "eder:",
+          "s": 1125,
+          "e": 1517
+        },
+        {
+          "w": "çubuğa,",
+          "s": 1750,
+          "e": 2258
+        },
+        {
+          "w": "taşa,",
+          "s": 2361,
+          "e": 2782
+        },
+        {
+          "w": "öğretmene.",
+          "s": 2927,
+          "e": 3595
+        },
+        {
+          "w": "\"Sayılar",
+          "s": 4781,
+          "e": 5376
+        },
+        {
+          "w": "düzen",
+          "s": 5377,
+          "e": 5754
+        },
+        {
+          "w": "demek,\"",
+          "s": 5755,
+          "e": 6118
+        },
+        {
+          "w": "der.",
+          "s": 6264,
+          "e": 6670
+        },
+        {
+          "w": "Minnet",
+          "s": 7863,
+          "e": 8299
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 8299,
+          "e": 9054
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p28.mp3",
+      "durationMs": 10057,
+      "matchRatio": 1.0,
+      "text": "Rüyada yirmi yıldız gökyüzünde dizilir. Yıldız onları tek tek sayar. Son yıldız parlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Rüyada",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "yirmi",
+          "s": 675,
+          "e": 1067
+        },
+        {
+          "w": "yıldız",
+          "s": 1067,
+          "e": 1517
+        },
+        {
+          "w": "gökyüzünde",
+          "s": 1518,
+          "e": 2215
+        },
+        {
+          "w": "dizilir.",
+          "s": 2215,
+          "e": 2810
+        },
+        {
+          "w": "Yıldız",
+          "s": 4040,
+          "e": 4577
+        },
+        {
+          "w": "onları",
+          "s": 4578,
+          "e": 5028
+        },
+        {
+          "w": "tek",
+          "s": 5043,
+          "e": 5333
+        },
+        {
+          "w": "tek",
+          "s": 5348,
+          "e": 5595
+        },
+        {
+          "w": "sayar.",
+          "s": 5595,
+          "e": 6074
+        },
+        {
+          "w": "Son",
+          "s": 7311,
+          "e": 7659
+        },
+        {
+          "w": "yıldız",
+          "s": 7674,
+          "e": 8168
+        },
+        {
+          "w": "parlar.",
+          "s": 8183,
+          "e": 8764
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p29.mp3",
+      "durationMs": 11259,
+      "matchRatio": 1.0,
+      "text": "Pencere aralanır. Serin hava girer. Yıldız fısıldar: \"Yirmi tamam.\" Bilgi yerleşmiştir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pencere",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "aralanır.",
+          "s": 645,
+          "e": 1313
+        },
+        {
+          "w": "Serin",
+          "s": 2529,
+          "e": 2950
+        },
+        {
+          "w": "hava",
+          "s": 2950,
+          "e": 3327
+        },
+        {
+          "w": "girer.",
+          "s": 3343,
+          "e": 3837
+        },
+        {
+          "w": "Yıldız",
+          "s": 5058,
+          "e": 5552
+        },
+        {
+          "w": "fısıldar:",
+          "s": 5552,
+          "e": 6220
+        },
+        {
+          "w": "\"Yirmi",
+          "s": 6453,
+          "e": 6801
+        },
+        {
+          "w": "tamam.\"",
+          "s": 6802,
+          "e": 7238
+        },
+        {
+          "w": "Bilgi",
+          "s": 8473,
+          "e": 8909
+        },
+        {
+          "w": "yerleşmiştir.",
+          "s": 8909,
+          "e": 9999
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_anasinifi_yirmiye_kadar/tr/audio/p30.mp3",
+      "durationMs": 8307,
+      "matchRatio": 1.0,
+      "text": "Uyku gelir. Sayılar kalpte yerini bulur. İyi geceler, küçük sayıcı.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Uyku",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "gelir.",
+          "s": 427,
+          "e": 906
+        },
+        {
+          "w": "Sayılar",
+          "s": 2093,
+          "e": 2674
+        },
+        {
+          "w": "kalpte",
+          "s": 2674,
+          "e": 3139
+        },
+        {
+          "w": "yerini",
+          "s": 3139,
+          "e": 3516
+        },
+        {
+          "w": "bulur.",
+          "s": 3517,
+          "e": 3923
+        },
+        {
+          "w": "İyi",
+          "s": 5145,
+          "e": 5435
+        },
+        {
+          "w": "geceler,",
+          "s": 5436,
+          "e": 6061
+        },
+        {
+          "w": "küçük",
+          "s": 6177,
+          "e": 6554
+        },
+        {
+          "w": "sayıcı.",
+          "s": 6555,
+          "e": 7078
+        }
+      ]
+    }
+  ]
+}

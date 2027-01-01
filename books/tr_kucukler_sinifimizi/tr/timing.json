@@ -1,0 +1,2084 @@
+{
+  "bookId": "tr_kucukler_sinifimizi",
+  "language": "tr",
+  "title": "Sınıfımızı Seviyoruz",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p01.mp3",
+      "durationMs": 12356,
+      "matchRatio": 1.0,
+      "text": "Sınıf dağınık görünür. Küpler yerde, kitaplar açıktır. Bugün sınıfımızı severek toplarız. Öğretmen el çırpar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sınıf",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "dağınık",
+          "s": 529,
+          "e": 950
+        },
+        {
+          "w": "görünür.",
+          "s": 965,
+          "e": 1502
+        },
+        {
+          "w": "Küpler",
+          "s": 2703,
+          "e": 3182
+        },
+        {
+          "w": "yerde,",
+          "s": 3183,
+          "e": 3677
+        },
+        {
+          "w": "kitaplar",
+          "s": 3720,
+          "e": 4301
+        },
+        {
+          "w": "açıktır.",
+          "s": 4302,
+          "e": 4883
+        },
+        {
+          "w": "Bugün",
+          "s": 6075,
+          "e": 6496
+        },
+        {
+          "w": "sınıfımızı",
+          "s": 6497,
+          "e": 7194
+        },
+        {
+          "w": "severek",
+          "s": 7194,
+          "e": 7688
+        },
+        {
+          "w": "toplarız.",
+          "s": 7703,
+          "e": 8371
+        },
+        {
+          "w": "Öğretmen",
+          "s": 9563,
+          "e": 10202
+        },
+        {
+          "w": "el",
+          "s": 10218,
+          "e": 10479
+        },
+        {
+          "w": "çırpar.",
+          "s": 10494,
+          "e": 11060
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p02.mp3",
+      "durationMs": 9796,
+      "matchRatio": 1.0,
+      "text": "Oyuncaklar kutuya girer. Etiket okunur. Küpler tıkırdar. Kapak kapanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Oyuncaklar",
+          "s": 108,
+          "e": 878
+        },
+        {
+          "w": "kutuya",
+          "s": 878,
+          "e": 1284
+        },
+        {
+          "w": "girer.",
+          "s": 1285,
+          "e": 1764
+        },
+        {
+          "w": "Etiket",
+          "s": 2994,
+          "e": 3430
+        },
+        {
+          "w": "okunur.",
+          "s": 3444,
+          "e": 3967
+        },
+        {
+          "w": "Küpler",
+          "s": 5159,
+          "e": 5667
+        },
+        {
+          "w": "tıkırdar.",
+          "s": 5668,
+          "e": 6380
+        },
+        {
+          "w": "Kapak",
+          "s": 7587,
+          "e": 7964
+        },
+        {
+          "w": "kapanır.",
+          "s": 7965,
+          "e": 8546
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p03.mp3",
+      "durationMs": 12669,
+      "matchRatio": 1.0,
+      "text": "Kitaplar rafa dizilir, sırtlar dışarı bakar. Etiketler okunur. Raf düzgün kalır. Çocuk son kitabı yerleştirir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kitaplar",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "rafa",
+          "s": 704,
+          "e": 1009
+        },
+        {
+          "w": "dizilir,",
+          "s": 1009,
+          "e": 1546
+        },
+        {
+          "w": "sırtlar",
+          "s": 1736,
+          "e": 2302
+        },
+        {
+          "w": "dışarı",
+          "s": 2302,
+          "e": 2694
+        },
+        {
+          "w": "bakar.",
+          "s": 2695,
+          "e": 3160
+        },
+        {
+          "w": "Etiketler",
+          "s": 4404,
+          "e": 5072
+        },
+        {
+          "w": "okunur.",
+          "s": 5072,
+          "e": 5595
+        },
+        {
+          "w": "Raf",
+          "s": 6802,
+          "e": 7121
+        },
+        {
+          "w": "düzgün",
+          "s": 7151,
+          "e": 7630
+        },
+        {
+          "w": "kalır.",
+          "s": 7645,
+          "e": 8095
+        },
+        {
+          "w": "Çocuk",
+          "s": 9316,
+          "e": 9693
+        },
+        {
+          "w": "son",
+          "s": 9709,
+          "e": 10043
+        },
+        {
+          "w": "kitabı",
+          "s": 10043,
+          "e": 10464
+        },
+        {
+          "w": "yerleştirir.",
+          "s": 10465,
+          "e": 11438
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p04.mp3",
+      "durationMs": 11807,
+      "matchRatio": 1.0,
+      "text": "Fırçalar yıkanır, kurumaya bırakılır. Su bulutlanır, sonra berraklaşır. Tezgâh silinir. Önlük asılır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Fırçalar",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "yıkanır,",
+          "s": 718,
+          "e": 1226
+        },
+        {
+          "w": "kurumaya",
+          "s": 1372,
+          "e": 1880
+        },
+        {
+          "w": "bırakılır.",
+          "s": 1881,
+          "e": 2506
+        },
+        {
+          "w": "Su",
+          "s": 3691,
+          "e": 3894
+        },
+        {
+          "w": "bulutlanır,",
+          "s": 3909,
+          "e": 4621
+        },
+        {
+          "w": "sonra",
+          "s": 4752,
+          "e": 5188
+        },
+        {
+          "w": "berraklaşır.",
+          "s": 5188,
+          "e": 6074
+        },
+        {
+          "w": "Tezgâh",
+          "s": 7267,
+          "e": 7790
+        },
+        {
+          "w": "silinir.",
+          "s": 7790,
+          "e": 8400
+        },
+        {
+          "w": "Önlük",
+          "s": 9607,
+          "e": 9984
+        },
+        {
+          "w": "asılır.",
+          "s": 10000,
+          "e": 10552
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p05.mp3",
+      "durationMs": 10971,
+      "matchRatio": 1.0,
+      "text": "Sandalyeler masaya yaklaştırılır. Ayaklar içeri çekilir. Yol açılır. Sınıf nefes alır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sandalyeler",
+          "s": 108,
+          "e": 1023
+        },
+        {
+          "w": "masaya",
+          "s": 1023,
+          "e": 1502
+        },
+        {
+          "w": "yaklaştırılır.",
+          "s": 1503,
+          "e": 2505
+        },
+        {
+          "w": "Ayaklar",
+          "s": 3735,
+          "e": 4258
+        },
+        {
+          "w": "içeri",
+          "s": 4258,
+          "e": 4606
+        },
+        {
+          "w": "çekilir.",
+          "s": 4607,
+          "e": 5232
+        },
+        {
+          "w": "Yol",
+          "s": 6409,
+          "e": 6714
+        },
+        {
+          "w": "açılır.",
+          "s": 6715,
+          "e": 7238
+        },
+        {
+          "w": "Sınıf",
+          "s": 8430,
+          "e": 8880
+        },
+        {
+          "w": "nefes",
+          "s": 8895,
+          "e": 9360
+        },
+        {
+          "w": "alır.",
+          "s": 9360,
+          "e": 9723
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p06.mp3",
+      "durationMs": 11363,
+      "matchRatio": 1.0,
+      "text": "Çöp çöpe, kâğıt geri dönüşüme gider. İki kutu vardır. Çocuk doğru kutuyu seçer. Kapaklar kapanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çöp",
+          "s": 108,
+          "e": 311
+        },
+        {
+          "w": "çöpe,",
+          "s": 384,
+          "e": 761
+        },
+        {
+          "w": "kâğıt",
+          "s": 834,
+          "e": 1255
+        },
+        {
+          "w": "geri",
+          "s": 1256,
+          "e": 1488
+        },
+        {
+          "w": "dönüşüme",
+          "s": 1488,
+          "e": 2025
+        },
+        {
+          "w": "gider.",
+          "s": 2026,
+          "e": 2520
+        },
+        {
+          "w": "İki",
+          "s": 3735,
+          "e": 4011
+        },
+        {
+          "w": "kutu",
+          "s": 4026,
+          "e": 4360
+        },
+        {
+          "w": "vardır.",
+          "s": 4360,
+          "e": 4955
+        },
+        {
+          "w": "Çocuk",
+          "s": 6090,
+          "e": 6467
+        },
+        {
+          "w": "doğru",
+          "s": 6482,
+          "e": 6830
+        },
+        {
+          "w": "kutuyu",
+          "s": 6831,
+          "e": 7237
+        },
+        {
+          "w": "seçer.",
+          "s": 7238,
+          "e": 7790
+        },
+        {
+          "w": "Kapaklar",
+          "s": 8982,
+          "e": 9577
+        },
+        {
+          "w": "kapanır.",
+          "s": 9578,
+          "e": 10130
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p07.mp3",
+      "durationMs": 9613,
+      "matchRatio": 1.0,
+      "text": "Masa silinir. Parlaklık geri gelir. Bez sıkılır. Kırıntılar kaybolur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Masa",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "silinir.",
+          "s": 529,
+          "e": 1154
+        },
+        {
+          "w": "Parlaklık",
+          "s": 2354,
+          "e": 2949
+        },
+        {
+          "w": "geri",
+          "s": 2965,
+          "e": 3226
+        },
+        {
+          "w": "gelir.",
+          "s": 3226,
+          "e": 3676
+        },
+        {
+          "w": "Bez",
+          "s": 4840,
+          "e": 5159
+        },
+        {
+          "w": "sıkılır.",
+          "s": 5159,
+          "e": 5754
+        },
+        {
+          "w": "Kırıntılar",
+          "s": 6962,
+          "e": 7674
+        },
+        {
+          "w": "kaybolur.",
+          "s": 7688,
+          "e": 8342
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p08.mp3",
+      "durationMs": 11703,
+      "matchRatio": 1.0,
+      "text": "İki çocuk birlikte süpürür. İş hafifler. Süpürge ve faraş uyumludur. Toz panoya değil, çöpe gider.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İki",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "çocuk",
+          "s": 398,
+          "e": 775
+        },
+        {
+          "w": "birlikte",
+          "s": 776,
+          "e": 1313
+        },
+        {
+          "w": "süpürür.",
+          "s": 1314,
+          "e": 1866
+        },
+        {
+          "w": "İş",
+          "s": 3066,
+          "e": 3284
+        },
+        {
+          "w": "hafifler.",
+          "s": 3299,
+          "e": 4025
+        },
+        {
+          "w": "Süpürge",
+          "s": 5218,
+          "e": 5857
+        },
+        {
+          "w": "ve",
+          "s": 5857,
+          "e": 6031
+        },
+        {
+          "w": "faraş",
+          "s": 6031,
+          "e": 6510
+        },
+        {
+          "w": "uyumludur.",
+          "s": 6526,
+          "e": 7194
+        },
+        {
+          "w": "Toz",
+          "s": 8401,
+          "e": 8677
+        },
+        {
+          "w": "panoya",
+          "s": 8677,
+          "e": 9083
+        },
+        {
+          "w": "değil,",
+          "s": 9084,
+          "e": 9520
+        },
+        {
+          "w": "çöpe",
+          "s": 9622,
+          "e": 9970
+        },
+        {
+          "w": "gider.",
+          "s": 9970,
+          "e": 10464
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p09.mp3",
+      "durationMs": 12931,
+      "matchRatio": 1.0,
+      "text": "\"Dağınık oyuncak?\" sorusu gelir. \"Yerine koyarız,\" cevabı nettir. Çocuk cevaplar. Sınıf onaylar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "\"Dağınık",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "oyuncak?\"",
+          "s": 587,
+          "e": 1168
+        },
+        {
+          "w": "sorusu",
+          "s": 2470,
+          "e": 2978
+        },
+        {
+          "w": "gelir.",
+          "s": 2979,
+          "e": 3444
+        },
+        {
+          "w": "\"Yerine",
+          "s": 4636,
+          "e": 5042
+        },
+        {
+          "w": "koyarız,\"",
+          "s": 5058,
+          "e": 5653
+        },
+        {
+          "w": "cevabı",
+          "s": 5755,
+          "e": 6336
+        },
+        {
+          "w": "nettir.",
+          "s": 6337,
+          "e": 6932
+        },
+        {
+          "w": "Çocuk",
+          "s": 8154,
+          "e": 8502
+        },
+        {
+          "w": "cevaplar.",
+          "s": 8517,
+          "e": 9229
+        },
+        {
+          "w": "Sınıf",
+          "s": 10465,
+          "e": 10930
+        },
+        {
+          "w": "onaylar.",
+          "s": 10959,
+          "e": 11613
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p10.mp3",
+      "durationMs": 11572,
+      "matchRatio": 1.0,
+      "text": "Temiz sınıfın fotoğrafı panoya asılır. Emek görünür. Çocuklar yan yana poz verir. Gurur yumuşaktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Temiz",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "sınıfın",
+          "s": 456,
+          "e": 950
+        },
+        {
+          "w": "fotoğrafı",
+          "s": 951,
+          "e": 1576
+        },
+        {
+          "w": "panoya",
+          "s": 1576,
+          "e": 1968
+        },
+        {
+          "w": "asılır.",
+          "s": 1968,
+          "e": 2534
+        },
+        {
+          "w": "Emek",
+          "s": 3750,
+          "e": 4098
+        },
+        {
+          "w": "görünür.",
+          "s": 4098,
+          "e": 4664
+        },
+        {
+          "w": "Çocuklar",
+          "s": 5857,
+          "e": 6511
+        },
+        {
+          "w": "yan",
+          "s": 6511,
+          "e": 6816
+        },
+        {
+          "w": "yana",
+          "s": 6816,
+          "e": 7121
+        },
+        {
+          "w": "poz",
+          "s": 7136,
+          "e": 7470
+        },
+        {
+          "w": "verir.",
+          "s": 7470,
+          "e": 7876
+        },
+        {
+          "w": "Gurur",
+          "s": 9069,
+          "e": 9490
+        },
+        {
+          "w": "yumuşaktır.",
+          "s": 9491,
+          "e": 10334
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p11.mp3",
+      "durationMs": 11311,
+      "matchRatio": 1.0,
+      "text": "Eve aynı alışkanlık taşınır. Oda da toplanır. Oyuncaklar sepete girer. Anne aferin der.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eve",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "aynı",
+          "s": 427,
+          "e": 833
+        },
+        {
+          "w": "alışkanlık",
+          "s": 834,
+          "e": 1560
+        },
+        {
+          "w": "taşınır.",
+          "s": 1576,
+          "e": 2171
+        },
+        {
+          "w": "Oda",
+          "s": 3401,
+          "e": 3677
+        },
+        {
+          "w": "da",
+          "s": 3677,
+          "e": 3851
+        },
+        {
+          "w": "toplanır.",
+          "s": 3851,
+          "e": 4519
+        },
+        {
+          "w": "Oyuncaklar",
+          "s": 5741,
+          "e": 6525
+        },
+        {
+          "w": "sepete",
+          "s": 6526,
+          "e": 7020
+        },
+        {
+          "w": "girer.",
+          "s": 7020,
+          "e": 7470
+        },
+        {
+          "w": "Anne",
+          "s": 8677,
+          "e": 9040
+        },
+        {
+          "w": "aferin",
+          "s": 9055,
+          "e": 9680
+        },
+        {
+          "w": "der.",
+          "s": 9680,
+          "e": 10028
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p12.mp3",
+      "durationMs": 10919,
+      "matchRatio": 1.0,
+      "text": "Niyet: \"Yarın da toplayacağım.\" Söz yumuşak tutulur. Yıldızlar dinler. Uyku yaklaşır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Niyet:",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "\"Yarın",
+          "s": 718,
+          "e": 1095
+        },
+        {
+          "w": "da",
+          "s": 1096,
+          "e": 1255
+        },
+        {
+          "w": "toplayacağım.\"",
+          "s": 1270,
+          "e": 2127
+        },
+        {
+          "w": "Söz",
+          "s": 3386,
+          "e": 3778
+        },
+        {
+          "w": "yumuşak",
+          "s": 3793,
+          "e": 4301
+        },
+        {
+          "w": "tutulur.",
+          "s": 4316,
+          "e": 4824
+        },
+        {
+          "w": "Yıldızlar",
+          "s": 6017,
+          "e": 6816
+        },
+        {
+          "w": "dinler.",
+          "s": 6816,
+          "e": 7382
+        },
+        {
+          "w": "Uyku",
+          "s": 8633,
+          "e": 8952
+        },
+        {
+          "w": "yaklaşır.",
+          "s": 8968,
+          "e": 9680
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p13.mp3",
+      "durationMs": 10632,
+      "matchRatio": 1.0,
+      "text": "Teşekkür eder: sınıfa, arkadaşa. Minnet sıcaktır. El sıkışılır. Gün biter.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Teşekkür",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "eder:",
+          "s": 645,
+          "e": 1037
+        },
+        {
+          "w": "sınıfa,",
+          "s": 1227,
+          "e": 1822
+        },
+        {
+          "w": "arkadaşa.",
+          "s": 1939,
+          "e": 2665
+        },
+        {
+          "w": "Minnet",
+          "s": 3895,
+          "e": 4331
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 4331,
+          "e": 5086
+        },
+        {
+          "w": "El",
+          "s": 6308,
+          "e": 6526
+        },
+        {
+          "w": "sıkışılır.",
+          "s": 6569,
+          "e": 7324
+        },
+        {
+          "w": "Gün",
+          "s": 8517,
+          "e": 8793
+        },
+        {
+          "w": "biter.",
+          "s": 8808,
+          "e": 9374
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p14.mp3",
+      "durationMs": 9561,
+      "matchRatio": 1.0,
+      "text": "Yatağa girer. Düzen kalpte kalır. Yorgan çekilir. Gözler kapanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yatağa",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "girer.",
+          "s": 573,
+          "e": 1067
+        },
+        {
+          "w": "Düzen",
+          "s": 2281,
+          "e": 2687
+        },
+        {
+          "w": "kalpte",
+          "s": 2688,
+          "e": 3167
+        },
+        {
+          "w": "kalır.",
+          "s": 3168,
+          "e": 3618
+        },
+        {
+          "w": "Yorgan",
+          "s": 4825,
+          "e": 5377
+        },
+        {
+          "w": "çekilir.",
+          "s": 5377,
+          "e": 5987
+        },
+        {
+          "w": "Gözler",
+          "s": 7165,
+          "e": 7746
+        },
+        {
+          "w": "kapanır.",
+          "s": 7747,
+          "e": 8313
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p15.mp3",
+      "durationMs": 10580,
+      "matchRatio": 1.0,
+      "text": "İyi geceler denir. Sınıf yarını bekler. Sandalyeler yerindedir. Gece loştur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İyi",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "geceler",
+          "s": 442,
+          "e": 1081
+        },
+        {
+          "w": "denir.",
+          "s": 1081,
+          "e": 1531
+        },
+        {
+          "w": "Sınıf",
+          "s": 2761,
+          "e": 3211
+        },
+        {
+          "w": "yarını",
+          "s": 3226,
+          "e": 3589
+        },
+        {
+          "w": "bekler.",
+          "s": 3590,
+          "e": 4156
+        },
+        {
+          "w": "Sandalyeler",
+          "s": 5406,
+          "e": 6408
+        },
+        {
+          "w": "yerindedir.",
+          "s": 6409,
+          "e": 7164
+        },
+        {
+          "w": "Gece",
+          "s": 8415,
+          "e": 8778
+        },
+        {
+          "w": "loştur.",
+          "s": 8779,
+          "e": 9345
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p16.mp3",
+      "durationMs": 10188,
+      "matchRatio": 1.0,
+      "text": "Ayı mindere konur. Yerini bulur. Etiket okunur. Köşe düzenli ve yumuşak kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ayı",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "mindere",
+          "s": 384,
+          "e": 878
+        },
+        {
+          "w": "konur.",
+          "s": 893,
+          "e": 1343
+        },
+        {
+          "w": "Yerini",
+          "s": 2572,
+          "e": 3008
+        },
+        {
+          "w": "bulur.",
+          "s": 3008,
+          "e": 3429
+        },
+        {
+          "w": "Etiket",
+          "s": 4636,
+          "e": 5072
+        },
+        {
+          "w": "okunur.",
+          "s": 5087,
+          "e": 5610
+        },
+        {
+          "w": "Köşe",
+          "s": 6802,
+          "e": 7179
+        },
+        {
+          "w": "düzenli",
+          "s": 7180,
+          "e": 7790
+        },
+        {
+          "w": "ve",
+          "s": 7790,
+          "e": 7978
+        },
+        {
+          "w": "yumuşak",
+          "s": 7979,
+          "e": 8487
+        },
+        {
+          "w": "kalır.",
+          "s": 8502,
+          "e": 8938
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p17.mp3",
+      "durationMs": 10057,
+      "matchRatio": 1.0,
+      "text": "Fırlatmak yoktur. Nazik taşımak vardır. Küp avuçta gider. Kural nettir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Fırlatmak",
+          "s": 108,
+          "e": 776
+        },
+        {
+          "w": "yoktur.",
+          "s": 791,
+          "e": 1314
+        },
+        {
+          "w": "Nazik",
+          "s": 2514,
+          "e": 3008
+        },
+        {
+          "w": "taşımak",
+          "s": 3023,
+          "e": 3531
+        },
+        {
+          "w": "vardır.",
+          "s": 3546,
+          "e": 4141
+        },
+        {
+          "w": "Küp",
+          "s": 5305,
+          "e": 5537
+        },
+        {
+          "w": "avuçta",
+          "s": 5610,
+          "e": 6133
+        },
+        {
+          "w": "gider.",
+          "s": 6133,
+          "e": 6627
+        },
+        {
+          "w": "Kural",
+          "s": 7790,
+          "e": 8182
+        },
+        {
+          "w": "nettir.",
+          "s": 8183,
+          "e": 8808
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p18.mp3",
+      "durationMs": 10057,
+      "matchRatio": 1.0,
+      "text": "Gurur yumuşak olur. Gülümseme yayılır. Temiz sınıf ısınır. Çocuklar bakışır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gurur",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "yumuşak",
+          "s": 500,
+          "e": 1008
+        },
+        {
+          "w": "olur.",
+          "s": 1023,
+          "e": 1400
+        },
+        {
+          "w": "Gülümseme",
+          "s": 2616,
+          "e": 3313
+        },
+        {
+          "w": "yayılır.",
+          "s": 3313,
+          "e": 3879
+        },
+        {
+          "w": "Temiz",
+          "s": 5101,
+          "e": 5478
+        },
+        {
+          "w": "sınıf",
+          "s": 5479,
+          "e": 5885
+        },
+        {
+          "w": "ısınır.",
+          "s": 5901,
+          "e": 6409
+        },
+        {
+          "w": "Çocuklar",
+          "s": 7616,
+          "e": 8226
+        },
+        {
+          "w": "bakışır.",
+          "s": 8226,
+          "e": 8792
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p19.mp3",
+      "durationMs": 9979,
+      "matchRatio": 1.0,
+      "text": "Uyku derinleşir. Düzen rüyada da kalır. Oda sessizdir. Nefes yavaşlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Uyku",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "derinleşir.",
+          "s": 398,
+          "e": 1197
+        },
+        {
+          "w": "Düzen",
+          "s": 2383,
+          "e": 2804
+        },
+        {
+          "w": "rüyada",
+          "s": 2805,
+          "e": 3299
+        },
+        {
+          "w": "da",
+          "s": 3299,
+          "e": 3458
+        },
+        {
+          "w": "kalır.",
+          "s": 3473,
+          "e": 3909
+        },
+        {
+          "w": "Oda",
+          "s": 5130,
+          "e": 5435
+        },
+        {
+          "w": "sessizdir.",
+          "s": 5436,
+          "e": 6279
+        },
+        {
+          "w": "Nefes",
+          "s": 7441,
+          "e": 7935
+        },
+        {
+          "w": "yavaşlar.",
+          "s": 7936,
+          "e": 8677
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p20.mp3",
+      "durationMs": 11180,
+      "matchRatio": 1.0,
+      "text": "Sevgi süpürgede de vardır. Emek görünür olunca kalp rahatlar. Çocuk gülümser. Gün biter.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sevgi",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "süpürgede",
+          "s": 573,
+          "e": 1256
+        },
+        {
+          "w": "de",
+          "s": 1256,
+          "e": 1415
+        },
+        {
+          "w": "vardır.",
+          "s": 1416,
+          "e": 2011
+        },
+        {
+          "w": "Emek",
+          "s": 3284,
+          "e": 3603
+        },
+        {
+          "w": "görünür",
+          "s": 3604,
+          "e": 4083
+        },
+        {
+          "w": "olunca",
+          "s": 4098,
+          "e": 4519
+        },
+        {
+          "w": "kalp",
+          "s": 4520,
+          "e": 4839
+        },
+        {
+          "w": "rahatlar.",
+          "s": 4854,
+          "e": 5522
+        },
+        {
+          "w": "Çocuk",
+          "s": 6787,
+          "e": 7135
+        },
+        {
+          "w": "gülümser.",
+          "s": 7136,
+          "e": 7833
+        },
+        {
+          "w": "Gün",
+          "s": 9069,
+          "e": 9345
+        },
+        {
+          "w": "biter.",
+          "s": 9360,
+          "e": 9926
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p21.mp3",
+      "durationMs": 10423,
+      "matchRatio": 1.0,
+      "text": "Kayıp çorap bulunur, yerine konur. Çift tamamlanır. Askı doludur. Düzen tamamdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kayıp",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "çorap",
+          "s": 456,
+          "e": 819
+        },
+        {
+          "w": "bulunur,",
+          "s": 820,
+          "e": 1372
+        },
+        {
+          "w": "yerine",
+          "s": 1532,
+          "e": 1938
+        },
+        {
+          "w": "konur.",
+          "s": 1954,
+          "e": 2404
+        },
+        {
+          "w": "Çift",
+          "s": 3633,
+          "e": 3938
+        },
+        {
+          "w": "tamamlanır.",
+          "s": 3953,
+          "e": 4752
+        },
+        {
+          "w": "Askı",
+          "s": 5959,
+          "e": 6351
+        },
+        {
+          "w": "doludur.",
+          "s": 6351,
+          "e": 6903
+        },
+        {
+          "w": "Düzen",
+          "s": 8081,
+          "e": 8502
+        },
+        {
+          "w": "tamamdır.",
+          "s": 8502,
+          "e": 9185
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p22.mp3",
+      "durationMs": 10658,
+      "matchRatio": 1.0,
+      "text": "Sınıf çiçeği sulanır. Az su yeter. Toprak nemlenir. Çiçek teşekkür eder gibi durur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sınıf",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "çiçeği",
+          "s": 515,
+          "e": 951
+        },
+        {
+          "w": "sulanır.",
+          "s": 951,
+          "e": 1503
+        },
+        {
+          "w": "Az",
+          "s": 2718,
+          "e": 2965
+        },
+        {
+          "w": "su",
+          "s": 2994,
+          "e": 3226
+        },
+        {
+          "w": "yeter.",
+          "s": 3241,
+          "e": 3807
+        },
+        {
+          "w": "Toprak",
+          "s": 5029,
+          "e": 5537
+        },
+        {
+          "w": "nemlenir.",
+          "s": 5566,
+          "e": 6249
+        },
+        {
+          "w": "Çiçek",
+          "s": 7427,
+          "e": 7790
+        },
+        {
+          "w": "teşekkür",
+          "s": 7790,
+          "e": 8415
+        },
+        {
+          "w": "eder",
+          "s": 8415,
+          "e": 8792
+        },
+        {
+          "w": "gibi",
+          "s": 8793,
+          "e": 9025
+        },
+        {
+          "w": "durur.",
+          "s": 9026,
+          "e": 9418
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p23.mp3",
+      "durationMs": 10684,
+      "matchRatio": 1.0,
+      "text": "Pencere kenarı tozdan arınır. Bez yavaş gezer. Işık içeri dolar. Cam berraktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pencere",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "kenarı",
+          "s": 660,
+          "e": 1125
+        },
+        {
+          "w": "tozdan",
+          "s": 1125,
+          "e": 1604
+        },
+        {
+          "w": "arınır.",
+          "s": 1605,
+          "e": 2099
+        },
+        {
+          "w": "Bez",
+          "s": 3313,
+          "e": 3676
+        },
+        {
+          "w": "yavaş",
+          "s": 3677,
+          "e": 4156
+        },
+        {
+          "w": "gezer.",
+          "s": 4171,
+          "e": 4694
+        },
+        {
+          "w": "Işık",
+          "s": 5915,
+          "e": 6249
+        },
+        {
+          "w": "içeri",
+          "s": 6264,
+          "e": 6612
+        },
+        {
+          "w": "dolar.",
+          "s": 6613,
+          "e": 7063
+        },
+        {
+          "w": "Cam",
+          "s": 8313,
+          "e": 8661
+        },
+        {
+          "w": "berraktır.",
+          "s": 8677,
+          "e": 9461
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p24.mp3",
+      "durationMs": 12147,
+      "matchRatio": 1.0,
+      "text": "Görev listesi okunur: herkes bir iş. İsimler sırayla gelir. Çocuk kendi işini seçer. Liste tamamlanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Görev",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "listesi",
+          "s": 500,
+          "e": 1023
+        },
+        {
+          "w": "okunur:",
+          "s": 1023,
+          "e": 1546
+        },
+        {
+          "w": "herkes",
+          "s": 1765,
+          "e": 2317
+        },
+        {
+          "w": "bir",
+          "s": 2317,
+          "e": 2447
+        },
+        {
+          "w": "iş.",
+          "s": 2448,
+          "e": 2796
+        },
+        {
+          "w": "İsimler",
+          "s": 3968,
+          "e": 4578
+        },
+        {
+          "w": "sırayla",
+          "s": 4578,
+          "e": 5101
+        },
+        {
+          "w": "gelir.",
+          "s": 5101,
+          "e": 5551
+        },
+        {
+          "w": "Çocuk",
+          "s": 6744,
+          "e": 7107
+        },
+        {
+          "w": "kendi",
+          "s": 7107,
+          "e": 7528
+        },
+        {
+          "w": "işini",
+          "s": 7529,
+          "e": 7921
+        },
+        {
+          "w": "seçer.",
+          "s": 7921,
+          "e": 8458
+        },
+        {
+          "w": "Liste",
+          "s": 9665,
+          "e": 10130
+        },
+        {
+          "w": "tamamlanır.",
+          "s": 10130,
+          "e": 10900
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p25.mp3",
+      "durationMs": 11938,
+      "matchRatio": 1.0,
+      "text": "Toplama şarkısı söylenir. Tempo işi hızlandırır. Oyuncaklar ritme uyar. Şarkı biter, düzen kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Toplama",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "şarkısı",
+          "s": 573,
+          "e": 1125
+        },
+        {
+          "w": "söylenir.",
+          "s": 1125,
+          "e": 1779
+        },
+        {
+          "w": "Tempo",
+          "s": 2965,
+          "e": 3473
+        },
+        {
+          "w": "işi",
+          "s": 3488,
+          "e": 3807
+        },
+        {
+          "w": "hızlandırır.",
+          "s": 3808,
+          "e": 4709
+        },
+        {
+          "w": "Oyuncaklar",
+          "s": 5915,
+          "e": 6699
+        },
+        {
+          "w": "ritme",
+          "s": 6700,
+          "e": 7077
+        },
+        {
+          "w": "uyar.",
+          "s": 7078,
+          "e": 7499
+        },
+        {
+          "w": "Şarkı",
+          "s": 8764,
+          "e": 9214
+        },
+        {
+          "w": "biter,",
+          "s": 9229,
+          "e": 9694
+        },
+        {
+          "w": "düzen",
+          "s": 9811,
+          "e": 10276
+        },
+        {
+          "w": "kalır.",
+          "s": 10276,
+          "e": 10712
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p26.mp3",
+      "durationMs": 11755,
+      "matchRatio": 1.0,
+      "text": "Çıkmadan son bakış atılır: tamam mı? Yerler boş, raflar doludur. Kapı kapanır. Koridor bekler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çıkmadan",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "son",
+          "s": 718,
+          "e": 1008
+        },
+        {
+          "w": "bakış",
+          "s": 1009,
+          "e": 1386
+        },
+        {
+          "w": "atılır:",
+          "s": 1387,
+          "e": 1852
+        },
+        {
+          "w": "tamam",
+          "s": 2055,
+          "e": 2491
+        },
+        {
+          "w": "mı?",
+          "s": 2491,
+          "e": 2709
+        },
+        {
+          "w": "Yerler",
+          "s": 3909,
+          "e": 4461
+        },
+        {
+          "w": "boş,",
+          "s": 4462,
+          "e": 4883
+        },
+        {
+          "w": "raflar",
+          "s": 4970,
+          "e": 5536
+        },
+        {
+          "w": "doludur.",
+          "s": 5537,
+          "e": 6045
+        },
+        {
+          "w": "Kapı",
+          "s": 7238,
+          "e": 7528
+        },
+        {
+          "w": "kapanır.",
+          "s": 7529,
+          "e": 8110
+        },
+        {
+          "w": "Koridor",
+          "s": 9316,
+          "e": 9926
+        },
+        {
+          "w": "bekler.",
+          "s": 9927,
+          "e": 10479
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p27.mp3",
+      "durationMs": 10083,
+      "matchRatio": 1.0,
+      "text": "Huzur yayılır. Temiz sınıf nefes aldırır. Omuzlar iner. Çocuk ferahlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Huzur",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "yayılır.",
+          "s": 544,
+          "e": 1139
+        },
+        {
+          "w": "Temiz",
+          "s": 2369,
+          "e": 2761
+        },
+        {
+          "w": "sınıf",
+          "s": 2761,
+          "e": 3167
+        },
+        {
+          "w": "nefes",
+          "s": 3183,
+          "e": 3604
+        },
+        {
+          "w": "aldırır.",
+          "s": 3604,
+          "e": 4185
+        },
+        {
+          "w": "Omuzlar",
+          "s": 5377,
+          "e": 6002
+        },
+        {
+          "w": "iner.",
+          "s": 6002,
+          "e": 6438
+        },
+        {
+          "w": "Çocuk",
+          "s": 7688,
+          "e": 8051
+        },
+        {
+          "w": "ferahlar.",
+          "s": 8052,
+          "e": 8793
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p28.mp3",
+      "durationMs": 10057,
+      "matchRatio": 1.0,
+      "text": "Süpürge asılır. Faraş yanına konur. Aletler yerini bilir. Dolap kapanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Süpürge",
+          "s": 108,
+          "e": 747
+        },
+        {
+          "w": "asılır.",
+          "s": 747,
+          "e": 1328
+        },
+        {
+          "w": "Faraş",
+          "s": 2543,
+          "e": 3051
+        },
+        {
+          "w": "yanına",
+          "s": 3052,
+          "e": 3429
+        },
+        {
+          "w": "konur.",
+          "s": 3444,
+          "e": 3894
+        },
+        {
+          "w": "Aletler",
+          "s": 5116,
+          "e": 5770
+        },
+        {
+          "w": "yerini",
+          "s": 5770,
+          "e": 6162
+        },
+        {
+          "w": "bilir.",
+          "s": 6162,
+          "e": 6598
+        },
+        {
+          "w": "Dolap",
+          "s": 7805,
+          "e": 8211
+        },
+        {
+          "w": "kapanır.",
+          "s": 8226,
+          "e": 8792
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p29.mp3",
+      "durationMs": 10684,
+      "matchRatio": 1.0,
+      "text": "Sınıf parlar. Emek görünür. Çocuklar yumuşak alkışlar. Gün tatlı bir şekilde biter.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sınıf",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "parlar.",
+          "s": 558,
+          "e": 1124
+        },
+        {
+          "w": "Emek",
+          "s": 2383,
+          "e": 2731
+        },
+        {
+          "w": "görünür.",
+          "s": 2732,
+          "e": 3298
+        },
+        {
+          "w": "Çocuklar",
+          "s": 4491,
+          "e": 5130
+        },
+        {
+          "w": "yumuşak",
+          "s": 5130,
+          "e": 5609
+        },
+        {
+          "w": "alkışlar.",
+          "s": 5610,
+          "e": 6351
+        },
+        {
+          "w": "Gün",
+          "s": 7601,
+          "e": 7877
+        },
+        {
+          "w": "tatlı",
+          "s": 7892,
+          "e": 8313
+        },
+        {
+          "w": "bir",
+          "s": 8313,
+          "e": 8429
+        },
+        {
+          "w": "şekilde",
+          "s": 8430,
+          "e": 8982
+        },
+        {
+          "w": "biter.",
+          "s": 8982,
+          "e": 9461
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_kucukler_sinifimizi/tr/audio/p30.mp3",
+      "durationMs": 11050,
+      "matchRatio": 1.0,
+      "text": "Düzen kalır. İyi geceler, küçük düzenli. Yarın yine toplanacaktır. Yorgan sıcaktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Düzen",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "kalır.",
+          "s": 529,
+          "e": 965
+        },
+        {
+          "w": "İyi",
+          "s": 2194,
+          "e": 2470
+        },
+        {
+          "w": "geceler,",
+          "s": 2470,
+          "e": 3095
+        },
+        {
+          "w": "küçük",
+          "s": 3197,
+          "e": 3560
+        },
+        {
+          "w": "düzenli.",
+          "s": 3575,
+          "e": 4214
+        },
+        {
+          "w": "Yarın",
+          "s": 5406,
+          "e": 5798
+        },
+        {
+          "w": "yine",
+          "s": 5813,
+          "e": 6132
+        },
+        {
+          "w": "toplanacaktır.",
+          "s": 6133,
+          "e": 7208
+        },
+        {
+          "w": "Yorgan",
+          "s": 8430,
+          "e": 9025
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 9026,
+          "e": 9781
+        }
+      ]
+    }
+  ]
+}

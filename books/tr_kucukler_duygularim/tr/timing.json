@@ -1,0 +1,2369 @@
+{
+  "bookId": "tr_kucukler_duygularim",
+  "language": "tr",
+  "title": "Duygularım",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_kucukler_duygularim/tr/audio/p01.mp3",
+      "durationMs": 13296,
+      "matchRatio": 1.0,
+      "text": "Çocuk aynaya bakar. Yüz bazen güler, bazen küs durur. Öğretmen der: \"Bugün duygulara isim vereceğiz.\" Merak uyanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çocuk",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "aynaya",
+          "s": 471,
+          "e": 965
+        },
+        {
+          "w": "bakar.",
+          "s": 965,
+          "e": 1444
+        },
+        {
+          "w": "Yüz",
+          "s": 2718,
+          "e": 2965
+        },
+        {
+          "w": "bazen",
+          "s": 2979,
+          "e": 3487
+        },
+        {
+          "w": "güler,",
+          "s": 3488,
+          "e": 3938
+        },
+        {
+          "w": "bazen",
+          "s": 4127,
+          "e": 4708
+        },
+        {
+          "w": "küs",
+          "s": 4709,
+          "e": 4985
+        },
+        {
+          "w": "durur.",
+          "s": 4985,
+          "e": 5377
+        },
+        {
+          "w": "Öğretmen",
+          "s": 6584,
+          "e": 7223
+        },
+        {
+          "w": "der:",
+          "s": 7223,
+          "e": 7528
+        },
+        {
+          "w": "\"Bugün",
+          "s": 7747,
+          "e": 8168
+        },
+        {
+          "w": "duygulara",
+          "s": 8168,
+          "e": 8734
+        },
+        {
+          "w": "isim",
+          "s": 8735,
+          "e": 9054
+        },
+        {
+          "w": "vereceğiz.\"",
+          "s": 9055,
+          "e": 9796
+        },
+        {
+          "w": "Merak",
+          "s": 11046,
+          "e": 11438
+        },
+        {
+          "w": "uyanır.",
+          "s": 11468,
+          "e": 12020
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_kucukler_duygularim/tr/audio/p02.mp3",
+      "durationMs": 13035,
+      "matchRatio": 1.0,
+      "text": "Mutluluk: yanaklar kalkar, gözler parlar. Çocuk mutlu bir anı söyler: salıncak. Sınıf gülümser. Anı taze kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mutluluk:",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "yanaklar",
+          "s": 878,
+          "e": 1473
+        },
+        {
+          "w": "kalkar,",
+          "s": 1488,
+          "e": 2025
+        },
+        {
+          "w": "gözler",
+          "s": 2143,
+          "e": 2709
+        },
+        {
+          "w": "parlar.",
+          "s": 2709,
+          "e": 3232
+        },
+        {
+          "w": "Çocuk",
+          "s": 4476,
+          "e": 4810
+        },
+        {
+          "w": "mutlu",
+          "s": 4825,
+          "e": 5188
+        },
+        {
+          "w": "bir",
+          "s": 5188,
+          "e": 5391
+        },
+        {
+          "w": "anı",
+          "s": 5392,
+          "e": 5595
+        },
+        {
+          "w": "söyler:",
+          "s": 5595,
+          "e": 6147
+        },
+        {
+          "w": "salıncak.",
+          "s": 6322,
+          "e": 7048
+        },
+        {
+          "w": "Sınıf",
+          "s": 8270,
+          "e": 8706
+        },
+        {
+          "w": "gülümser.",
+          "s": 8720,
+          "e": 9403
+        },
+        {
+          "w": "Anı",
+          "s": 10639,
+          "e": 10929
+        },
+        {
+          "w": "taze",
+          "s": 10930,
+          "e": 11380
+        },
+        {
+          "w": "kalır.",
+          "s": 11395,
+          "e": 11816
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_kucukler_duygularim/tr/audio/p03.mp3",
+      "durationMs": 13192,
+      "matchRatio": 1.0,
+      "text": "Üzüntü: gözler yaşarabilir. Çocuk der: \"Oyuncak kırılınca üzüldüm.\" Adlandırmak yükü hafifletir. Öğretmen dinler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Üzüntü:",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "gözler",
+          "s": 863,
+          "e": 1473
+        },
+        {
+          "w": "yaşarabilir.",
+          "s": 1474,
+          "e": 2302
+        },
+        {
+          "w": "Çocuk",
+          "s": 3488,
+          "e": 3822
+        },
+        {
+          "w": "der:",
+          "s": 3837,
+          "e": 4185
+        },
+        {
+          "w": "\"Oyuncak",
+          "s": 4505,
+          "e": 5028
+        },
+        {
+          "w": "kırılınca",
+          "s": 5029,
+          "e": 5624
+        },
+        {
+          "w": "üzüldüm.\"",
+          "s": 5625,
+          "e": 6206
+        },
+        {
+          "w": "Adlandırmak",
+          "s": 7456,
+          "e": 8328
+        },
+        {
+          "w": "yükü",
+          "s": 8343,
+          "e": 8662
+        },
+        {
+          "w": "hafifletir.",
+          "s": 8662,
+          "e": 9475
+        },
+        {
+          "w": "Öğretmen",
+          "s": 10668,
+          "e": 11322
+        },
+        {
+          "w": "dinler.",
+          "s": 11322,
+          "e": 11888
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_kucukler_duygularim/tr/audio/p04.mp3",
+      "durationMs": 12852,
+      "matchRatio": 1.0,
+      "text": "Öfke sıcak gelir. Yumruk sıkılır. Öğretmen yumuşak sesle der: \"Nefes al, söz söyle.\" Çocuk üç kez nefes alır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öfke",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "sıcak",
+          "s": 486,
+          "e": 907
+        },
+        {
+          "w": "gelir.",
+          "s": 907,
+          "e": 1372
+        },
+        {
+          "w": "Yumruk",
+          "s": 2558,
+          "e": 3023
+        },
+        {
+          "w": "sıkılır.",
+          "s": 3023,
+          "e": 3618
+        },
+        {
+          "w": "Öğretmen",
+          "s": 4811,
+          "e": 5436
+        },
+        {
+          "w": "yumuşak",
+          "s": 5436,
+          "e": 5915
+        },
+        {
+          "w": "sesle",
+          "s": 5915,
+          "e": 6351
+        },
+        {
+          "w": "der:",
+          "s": 6351,
+          "e": 6699
+        },
+        {
+          "w": "\"Nefes",
+          "s": 6918,
+          "e": 7455
+        },
+        {
+          "w": "al,",
+          "s": 7470,
+          "e": 7760
+        },
+        {
+          "w": "söz",
+          "s": 7819,
+          "e": 8167
+        },
+        {
+          "w": "söyle.\"",
+          "s": 8168,
+          "e": 8647
+        },
+        {
+          "w": "Çocuk",
+          "s": 9869,
+          "e": 10246
+        },
+        {
+          "w": "üç",
+          "s": 10276,
+          "e": 10494
+        },
+        {
+          "w": "kez",
+          "s": 10566,
+          "e": 10856
+        },
+        {
+          "w": "nefes",
+          "s": 10857,
+          "e": 11278
+        },
+        {
+          "w": "alır.",
+          "s": 11279,
+          "e": 11627
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_kucukler_duygularim/tr/audio/p05.mp3",
+      "durationMs": 12251,
+      "matchRatio": 1.0,
+      "text": "Korku karanlıkta büyüyebilir. Gece lambası yakılır. \"Korkunun da adı var,\" der öğretmen. Korku isimle küçülür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Korku",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "karanlıkta",
+          "s": 515,
+          "e": 1227
+        },
+        {
+          "w": "büyüyebilir.",
+          "s": 1227,
+          "e": 2011
+        },
+        {
+          "w": "Gece",
+          "s": 3183,
+          "e": 3546
+        },
+        {
+          "w": "lambası",
+          "s": 3546,
+          "e": 4127
+        },
+        {
+          "w": "yakılır.",
+          "s": 4127,
+          "e": 4664
+        },
+        {
+          "w": "\"Korkunun",
+          "s": 5886,
+          "e": 6452
+        },
+        {
+          "w": "da",
+          "s": 6468,
+          "e": 6627
+        },
+        {
+          "w": "adı",
+          "s": 6671,
+          "e": 6918
+        },
+        {
+          "w": "var,\"",
+          "s": 6918,
+          "e": 7252
+        },
+        {
+          "w": "der",
+          "s": 7369,
+          "e": 7674
+        },
+        {
+          "w": "öğretmen.",
+          "s": 7674,
+          "e": 8371
+        },
+        {
+          "w": "Korku",
+          "s": 9534,
+          "e": 9955
+        },
+        {
+          "w": "isimle",
+          "s": 9970,
+          "e": 10435
+        },
+        {
+          "w": "küçülür.",
+          "s": 10436,
+          "e": 11031
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_kucukler_duygularim/tr/audio/p06.mp3",
+      "durationMs": 12330,
+      "matchRatio": 1.0,
+      "text": "Nefes çalışması başlar: burundan al, ağızdan ver. Üç kez tekrarlanır. Beden yumuşar. Omuzlar iner.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Nefes",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "çalışması",
+          "s": 515,
+          "e": 1110
+        },
+        {
+          "w": "başlar:",
+          "s": 1111,
+          "e": 1663
+        },
+        {
+          "w": "burundan",
+          "s": 1852,
+          "e": 2462
+        },
+        {
+          "w": "al,",
+          "s": 2491,
+          "e": 2781
+        },
+        {
+          "w": "ağızdan",
+          "s": 2884,
+          "e": 3465
+        },
+        {
+          "w": "ver.",
+          "s": 3465,
+          "e": 3770
+        },
+        {
+          "w": "Üç",
+          "s": 5014,
+          "e": 5159
+        },
+        {
+          "w": "kez",
+          "s": 5261,
+          "e": 5537
+        },
+        {
+          "w": "tekrarlanır.",
+          "s": 5537,
+          "e": 6409
+        },
+        {
+          "w": "Beden",
+          "s": 7616,
+          "e": 8066
+        },
+        {
+          "w": "yumuşar.",
+          "s": 8066,
+          "e": 8705
+        },
+        {
+          "w": "Omuzlar",
+          "s": 9970,
+          "e": 10595
+        },
+        {
+          "w": "iner.",
+          "s": 10595,
+          "e": 11031
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_kucukler_duygularim/tr/audio/p07.mp3",
+      "durationMs": 13035,
+      "matchRatio": 1.0,
+      "text": "Sakin köşe hazırdır: minder, kitap, yumuşak ışık. Çocuk oraya oturur. Sessizlik dost gibi durur. Kalp yavaşlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sakin",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "köşe",
+          "s": 645,
+          "e": 993
+        },
+        {
+          "w": "hazırdır:",
+          "s": 994,
+          "e": 1633
+        },
+        {
+          "w": "minder,",
+          "s": 1852,
+          "e": 2491
+        },
+        {
+          "w": "kitap,",
+          "s": 2564,
+          "e": 3043
+        },
+        {
+          "w": "yumuşak",
+          "s": 3145,
+          "e": 3639
+        },
+        {
+          "w": "ışık.",
+          "s": 3654,
+          "e": 3973
+        },
+        {
+          "w": "Çocuk",
+          "s": 5290,
+          "e": 5653
+        },
+        {
+          "w": "oraya",
+          "s": 5668,
+          "e": 6060
+        },
+        {
+          "w": "oturur.",
+          "s": 6061,
+          "e": 6555
+        },
+        {
+          "w": "Sessizlik",
+          "s": 7747,
+          "e": 8473
+        },
+        {
+          "w": "dost",
+          "s": 8488,
+          "e": 8865
+        },
+        {
+          "w": "gibi",
+          "s": 8866,
+          "e": 9113
+        },
+        {
+          "w": "durur.",
+          "s": 9113,
+          "e": 9505
+        },
+        {
+          "w": "Kalp",
+          "s": 10712,
+          "e": 11017
+        },
+        {
+          "w": "yavaşlar.",
+          "s": 11046,
+          "e": 11758
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_kucukler_duygularim/tr/audio/p08.mp3",
+      "durationMs": 13322,
+      "matchRatio": 1.0,
+      "text": "Duygu resmi çizilir: sarı mutluluk, mavi üzüntü. Renk hisse eşlik eder. Çocuk kalemi yavaş tutar. Resim panoya gider.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Duygu",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "resmi",
+          "s": 471,
+          "e": 892
+        },
+        {
+          "w": "çizilir:",
+          "s": 907,
+          "e": 1473
+        },
+        {
+          "w": "sarı",
+          "s": 1692,
+          "e": 2040
+        },
+        {
+          "w": "mutluluk,",
+          "s": 2041,
+          "e": 2607
+        },
+        {
+          "w": "mavi",
+          "s": 2768,
+          "e": 3204
+        },
+        {
+          "w": "üzüntü.",
+          "s": 3204,
+          "e": 3785
+        },
+        {
+          "w": "Renk",
+          "s": 4941,
+          "e": 5260
+        },
+        {
+          "w": "hisse",
+          "s": 5276,
+          "e": 5741
+        },
+        {
+          "w": "eşlik",
+          "s": 5741,
+          "e": 6177
+        },
+        {
+          "w": "eder.",
+          "s": 6191,
+          "e": 6627
+        },
+        {
+          "w": "Çocuk",
+          "s": 7834,
+          "e": 8197
+        },
+        {
+          "w": "kalemi",
+          "s": 8197,
+          "e": 8647
+        },
+        {
+          "w": "yavaş",
+          "s": 8648,
+          "e": 9025
+        },
+        {
+          "w": "tutar.",
+          "s": 9026,
+          "e": 9462
+        },
+        {
+          "w": "Resim",
+          "s": 10697,
+          "e": 11147
+        },
+        {
+          "w": "panoya",
+          "s": 11148,
+          "e": 11598
+        },
+        {
+          "w": "gider.",
+          "s": 11598,
+          "e": 12092
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_kucukler_duygularim/tr/audio/p09.mp3",
+      "durationMs": 12643,
+      "matchRatio": 1.0,
+      "text": "Paylaşım çemberi kurulur. Herkes bir duygu söyler. Dinlemek saygıdır. Sıra gelince çocuk fısıldar: \"Bugün mutluyum.\"",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Paylaşım",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "çemberi",
+          "s": 660,
+          "e": 1197
+        },
+        {
+          "w": "kurulur.",
+          "s": 1198,
+          "e": 1735
+        },
+        {
+          "w": "Herkes",
+          "s": 2950,
+          "e": 3502
+        },
+        {
+          "w": "bir",
+          "s": 3517,
+          "e": 3720
+        },
+        {
+          "w": "duygu",
+          "s": 3720,
+          "e": 4083
+        },
+        {
+          "w": "söyler.",
+          "s": 4084,
+          "e": 4679
+        },
+        {
+          "w": "Dinlemek",
+          "s": 5886,
+          "e": 6423
+        },
+        {
+          "w": "saygıdır.",
+          "s": 6424,
+          "e": 7150
+        },
+        {
+          "w": "Sıra",
+          "s": 8343,
+          "e": 8677
+        },
+        {
+          "w": "gelince",
+          "s": 8677,
+          "e": 9156
+        },
+        {
+          "w": "çocuk",
+          "s": 9156,
+          "e": 9519
+        },
+        {
+          "w": "fısıldar:",
+          "s": 9520,
+          "e": 10188
+        },
+        {
+          "w": "\"Bugün",
+          "s": 10363,
+          "e": 10769
+        },
+        {
+          "w": "mutluyum.\"",
+          "s": 10770,
+          "e": 11336
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_kucukler_duygularim/tr/audio/p10.mp3",
+      "durationMs": 11860,
+      "matchRatio": 1.0,
+      "text": "Arkadaş üzülünce el uzatılır. \"Yanındayım,\" demek yeter. Omuz omuza dururlar. Teselli yumuşak olur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Arkadaş",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "üzülünce",
+          "s": 747,
+          "e": 1328
+        },
+        {
+          "w": "el",
+          "s": 1329,
+          "e": 1561
+        },
+        {
+          "w": "uzatılır.",
+          "s": 1576,
+          "e": 2244
+        },
+        {
+          "w": "\"Yanındayım,\"",
+          "s": 3459,
+          "e": 4185
+        },
+        {
+          "w": "demek",
+          "s": 4331,
+          "e": 4737
+        },
+        {
+          "w": "yeter.",
+          "s": 4738,
+          "e": 5261
+        },
+        {
+          "w": "Omuz",
+          "s": 6497,
+          "e": 6860
+        },
+        {
+          "w": "omuza",
+          "s": 6875,
+          "e": 7267
+        },
+        {
+          "w": "dururlar.",
+          "s": 7267,
+          "e": 7892
+        },
+        {
+          "w": "Teselli",
+          "s": 9156,
+          "e": 9722
+        },
+        {
+          "w": "yumuşak",
+          "s": 9723,
+          "e": 10231
+        },
+        {
+          "w": "olur.",
+          "s": 10247,
+          "e": 10595
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_kucukler_duygularim/tr/audio/p11.mp3",
+      "durationMs": 11964,
+      "matchRatio": 1.0,
+      "text": "Duygu kitabı açılır. Karakterler de hisseder. Çocuk resmi gösterir. Öğretmen sayfayı yavaş çevirir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Duygu",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "kitabı",
+          "s": 486,
+          "e": 965
+        },
+        {
+          "w": "açılır.",
+          "s": 965,
+          "e": 1502
+        },
+        {
+          "w": "Karakterler",
+          "s": 2703,
+          "e": 3604
+        },
+        {
+          "w": "de",
+          "s": 3604,
+          "e": 3763
+        },
+        {
+          "w": "hisseder.",
+          "s": 3764,
+          "e": 4461
+        },
+        {
+          "w": "Çocuk",
+          "s": 5683,
+          "e": 6046
+        },
+        {
+          "w": "resmi",
+          "s": 6061,
+          "e": 6540
+        },
+        {
+          "w": "gösterir.",
+          "s": 6540,
+          "e": 7281
+        },
+        {
+          "w": "Öğretmen",
+          "s": 8459,
+          "e": 9084
+        },
+        {
+          "w": "sayfayı",
+          "s": 9084,
+          "e": 9709
+        },
+        {
+          "w": "yavaş",
+          "s": 9709,
+          "e": 10130
+        },
+        {
+          "w": "çevirir.",
+          "s": 10145,
+          "e": 10726
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_kucukler_duygularim/tr/audio/p12.mp3",
+      "durationMs": 12617,
+      "matchRatio": 1.0,
+      "text": "Yüz kartları gelir: gülümse, üzgün, şaşkın. Çocuk eşleştirir. Doğru kart alkış alır. Oyun adil sürer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yüz",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "kartları",
+          "s": 384,
+          "e": 892
+        },
+        {
+          "w": "gelir:",
+          "s": 893,
+          "e": 1299
+        },
+        {
+          "w": "gülümse,",
+          "s": 1503,
+          "e": 2186
+        },
+        {
+          "w": "üzgün,",
+          "s": 2419,
+          "e": 2898
+        },
+        {
+          "w": "şaşkın.",
+          "s": 2942,
+          "e": 3567
+        },
+        {
+          "w": "Çocuk",
+          "s": 4767,
+          "e": 5115
+        },
+        {
+          "w": "eşleştirir.",
+          "s": 5116,
+          "e": 6017
+        },
+        {
+          "w": "Doğru",
+          "s": 7180,
+          "e": 7572
+        },
+        {
+          "w": "kart",
+          "s": 7572,
+          "e": 7906
+        },
+        {
+          "w": "alkış",
+          "s": 7921,
+          "e": 8400
+        },
+        {
+          "w": "alır.",
+          "s": 8401,
+          "e": 8749
+        },
+        {
+          "w": "Oyun",
+          "s": 9970,
+          "e": 10304
+        },
+        {
+          "w": "adil",
+          "s": 10334,
+          "e": 10770
+        },
+        {
+          "w": "sürer.",
+          "s": 10770,
+          "e": 11307
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_kucukler_duygularim/tr/audio/p13.mp3",
+      "durationMs": 13035,
+      "matchRatio": 1.0,
+      "text": "Öfke gelince su içer, bekler. Acele söz yaralar. Çocuk bardağı iki elle tutar. Beklemek güçtür ama işe yarar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öfke",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "gelince",
+          "s": 486,
+          "e": 1009
+        },
+        {
+          "w": "su",
+          "s": 1009,
+          "e": 1197
+        },
+        {
+          "w": "içer,",
+          "s": 1198,
+          "e": 1648
+        },
+        {
+          "w": "bekler.",
+          "s": 1779,
+          "e": 2389
+        },
+        {
+          "w": "Acele",
+          "s": 3633,
+          "e": 4098
+        },
+        {
+          "w": "söz",
+          "s": 4098,
+          "e": 4432
+        },
+        {
+          "w": "yaralar.",
+          "s": 4433,
+          "e": 5014
+        },
+        {
+          "w": "Çocuk",
+          "s": 6279,
+          "e": 6598
+        },
+        {
+          "w": "bardağı",
+          "s": 6598,
+          "e": 7208
+        },
+        {
+          "w": "iki",
+          "s": 7223,
+          "e": 7513
+        },
+        {
+          "w": "elle",
+          "s": 7514,
+          "e": 7877
+        },
+        {
+          "w": "tutar.",
+          "s": 7877,
+          "e": 8327
+        },
+        {
+          "w": "Beklemek",
+          "s": 9563,
+          "e": 10144
+        },
+        {
+          "w": "güçtür",
+          "s": 10145,
+          "e": 10697
+        },
+        {
+          "w": "ama",
+          "s": 10770,
+          "e": 11017
+        },
+        {
+          "w": "işe",
+          "s": 11017,
+          "e": 11307
+        },
+        {
+          "w": "yarar.",
+          "s": 11308,
+          "e": 11758
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_kucukler_duygularim/tr/audio/p14.mp3",
+      "durationMs": 11337,
+      "matchRatio": 1.0,
+      "text": "Yumuşak müzik çalar. Ritim kalbi yavaşlatır. Çocuk gözlerini kapatır. Müzik bitince gülümser.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yumuşak",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "müzik",
+          "s": 689,
+          "e": 1037
+        },
+        {
+          "w": "çalar.",
+          "s": 1067,
+          "e": 1503
+        },
+        {
+          "w": "Ritim",
+          "s": 2747,
+          "e": 3153
+        },
+        {
+          "w": "kalbi",
+          "s": 3154,
+          "e": 3619
+        },
+        {
+          "w": "yavaşlatır.",
+          "s": 3619,
+          "e": 4476
+        },
+        {
+          "w": "Çocuk",
+          "s": 5683,
+          "e": 6031
+        },
+        {
+          "w": "gözlerini",
+          "s": 6046,
+          "e": 6656
+        },
+        {
+          "w": "kapatır.",
+          "s": 6656,
+          "e": 7266
+        },
+        {
+          "w": "Müzik",
+          "s": 8473,
+          "e": 8850
+        },
+        {
+          "w": "bitince",
+          "s": 8866,
+          "e": 9374
+        },
+        {
+          "w": "gülümser.",
+          "s": 9375,
+          "e": 10043
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_kucukler_duygularim/tr/audio/p15.mp3",
+      "durationMs": 10710,
+      "matchRatio": 1.0,
+      "text": "Öğretmen sorar: \"Üzgünken ne yaparız?\" Çocuk cevaplar: \"Anlatırız, nefes alırız.\" Sınıf onaylar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "sorar:",
+          "s": 704,
+          "e": 1183
+        },
+        {
+          "w": "\"Üzgünken",
+          "s": 1503,
+          "e": 2200
+        },
+        {
+          "w": "ne",
+          "s": 2201,
+          "e": 2375
+        },
+        {
+          "w": "yaparız?\"",
+          "s": 2375,
+          "e": 2956
+        },
+        {
+          "w": "Çocuk",
+          "s": 4156,
+          "e": 4446
+        },
+        {
+          "w": "cevaplar:",
+          "s": 4462,
+          "e": 5159
+        },
+        {
+          "w": "\"Anlatırız,",
+          "s": 5334,
+          "e": 6075
+        },
+        {
+          "w": "nefes",
+          "s": 6162,
+          "e": 6583
+        },
+        {
+          "w": "alırız.\"",
+          "s": 6584,
+          "e": 7078
+        },
+        {
+          "w": "Sınıf",
+          "s": 8270,
+          "e": 8735
+        },
+        {
+          "w": "onaylar.",
+          "s": 8764,
+          "e": 9418
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_kucukler_duygularim/tr/audio/p16.mp3",
+      "durationMs": 13166,
+      "matchRatio": 1.0,
+      "text": "İki çocuk rol yapar: biri üzülür, diğeri dinler. Empati oyundur. Dinleyen \"anladım\" der. Rol biter, dostluk kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İki",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "çocuk",
+          "s": 398,
+          "e": 775
+        },
+        {
+          "w": "rol",
+          "s": 776,
+          "e": 1081
+        },
+        {
+          "w": "yapar:",
+          "s": 1081,
+          "e": 1517
+        },
+        {
+          "w": "biri",
+          "s": 1750,
+          "e": 2098
+        },
+        {
+          "w": "üzülür,",
+          "s": 2099,
+          "e": 2593
+        },
+        {
+          "w": "diğeri",
+          "s": 2768,
+          "e": 3247
+        },
+        {
+          "w": "dinler.",
+          "s": 3247,
+          "e": 3799
+        },
+        {
+          "w": "Empati",
+          "s": 5043,
+          "e": 5595
+        },
+        {
+          "w": "oyundur.",
+          "s": 5595,
+          "e": 6190
+        },
+        {
+          "w": "Dinleyen",
+          "s": 7398,
+          "e": 7950
+        },
+        {
+          "w": "\"anladım\"",
+          "s": 7950,
+          "e": 8444
+        },
+        {
+          "w": "der.",
+          "s": 8444,
+          "e": 8792
+        },
+        {
+          "w": "Rol",
+          "s": 10014,
+          "e": 10333
+        },
+        {
+          "w": "biter,",
+          "s": 10348,
+          "e": 10856
+        },
+        {
+          "w": "dostluk",
+          "s": 10988,
+          "e": 11511
+        },
+        {
+          "w": "kalır.",
+          "s": 11526,
+          "e": 11947
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_kucukler_duygularim/tr/audio/p17.mp3",
+      "durationMs": 11912,
+      "matchRatio": 1.0,
+      "text": "Pencereden bulut geçer. Çocuk der: \"Bulut gibi ağırım.\" Metafor yumuşaktır. Öğretmen başını sallar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pencereden",
+          "s": 108,
+          "e": 849
+        },
+        {
+          "w": "bulut",
+          "s": 849,
+          "e": 1183
+        },
+        {
+          "w": "geçer.",
+          "s": 1198,
+          "e": 1692
+        },
+        {
+          "w": "Çocuk",
+          "s": 2906,
+          "e": 3240
+        },
+        {
+          "w": "der:",
+          "s": 3255,
+          "e": 3589
+        },
+        {
+          "w": "\"Bulut",
+          "s": 3808,
+          "e": 4229
+        },
+        {
+          "w": "gibi",
+          "s": 4244,
+          "e": 4534
+        },
+        {
+          "w": "ağırım.\"",
+          "s": 4534,
+          "e": 5028
+        },
+        {
+          "w": "Metafor",
+          "s": 6279,
+          "e": 6904
+        },
+        {
+          "w": "yumuşaktır.",
+          "s": 6904,
+          "e": 7732
+        },
+        {
+          "w": "Öğretmen",
+          "s": 8924,
+          "e": 9563
+        },
+        {
+          "w": "başını",
+          "s": 9563,
+          "e": 9999
+        },
+        {
+          "w": "sallar.",
+          "s": 10000,
+          "e": 10595
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_kucukler_duygularim/tr/audio/p18.mp3",
+      "durationMs": 11311,
+      "matchRatio": 1.0,
+      "text": "Yatmadan önce üç duygu sayar: mutlu, yorgun, minnettar. Saymak sakinleştirir. Göz kapakları iner.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yatmadan",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "önce",
+          "s": 747,
+          "e": 1095
+        },
+        {
+          "w": "üç",
+          "s": 1111,
+          "e": 1314
+        },
+        {
+          "w": "duygu",
+          "s": 1387,
+          "e": 1692
+        },
+        {
+          "w": "sayar:",
+          "s": 1692,
+          "e": 2171
+        },
+        {
+          "w": "mutlu,",
+          "s": 2419,
+          "e": 2985
+        },
+        {
+          "w": "yorgun,",
+          "s": 3131,
+          "e": 3697
+        },
+        {
+          "w": "minnettar.",
+          "s": 3770,
+          "e": 4554
+        },
+        {
+          "w": "Saymak",
+          "s": 5813,
+          "e": 6336
+        },
+        {
+          "w": "sakinleştirir.",
+          "s": 6351,
+          "e": 7441
+        },
+        {
+          "w": "Göz",
+          "s": 8619,
+          "e": 8938
+        },
+        {
+          "w": "kapakları",
+          "s": 8938,
+          "e": 9592
+        },
+        {
+          "w": "iner.",
+          "s": 9593,
+          "e": 10029
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_kucukler_duygularim/tr/audio/p19.mp3",
+      "durationMs": 10815,
+      "matchRatio": 1.0,
+      "text": "Oyuncak ayıya anlatır. Söz güvenli yere dökülür. Ayı sessiz dinler. Çocuk ferahlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Oyuncak",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "ayıya",
+          "s": 616,
+          "e": 1008
+        },
+        {
+          "w": "anlatır.",
+          "s": 1009,
+          "e": 1663
+        },
+        {
+          "w": "Söz",
+          "s": 2892,
+          "e": 3269
+        },
+        {
+          "w": "güvenli",
+          "s": 3270,
+          "e": 3793
+        },
+        {
+          "w": "yere",
+          "s": 3793,
+          "e": 4083
+        },
+        {
+          "w": "dökülür.",
+          "s": 4084,
+          "e": 4650
+        },
+        {
+          "w": "Ayı",
+          "s": 5857,
+          "e": 6089
+        },
+        {
+          "w": "sessiz",
+          "s": 6090,
+          "e": 6627
+        },
+        {
+          "w": "dinler.",
+          "s": 6627,
+          "e": 7193
+        },
+        {
+          "w": "Çocuk",
+          "s": 8430,
+          "e": 8793
+        },
+        {
+          "w": "ferahlar.",
+          "s": 8793,
+          "e": 9534
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_kucukler_duygularim/tr/audio/p20.mp3",
+      "durationMs": 12722,
+      "matchRatio": 1.0,
+      "text": "Kural nettir: ağlamak serbest, vurmak yasak. Sınır duyguyu taşır. Çocuk kuralı tekrarlar. Sınıf anlaşır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kural",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "nettir:",
+          "s": 471,
+          "e": 1023
+        },
+        {
+          "w": "ağlamak",
+          "s": 1314,
+          "e": 1793
+        },
+        {
+          "w": "serbest,",
+          "s": 1794,
+          "e": 2404
+        },
+        {
+          "w": "vurmak",
+          "s": 2520,
+          "e": 2970
+        },
+        {
+          "w": "yasak.",
+          "s": 2986,
+          "e": 3436
+        },
+        {
+          "w": "Sınır",
+          "s": 4796,
+          "e": 5232
+        },
+        {
+          "w": "duyguyu",
+          "s": 5232,
+          "e": 5726
+        },
+        {
+          "w": "taşır.",
+          "s": 5726,
+          "e": 6234
+        },
+        {
+          "w": "Çocuk",
+          "s": 7441,
+          "e": 7804
+        },
+        {
+          "w": "kuralı",
+          "s": 7805,
+          "e": 8299
+        },
+        {
+          "w": "tekrarlar.",
+          "s": 8299,
+          "e": 9098
+        },
+        {
+          "w": "Sınıf",
+          "s": 10334,
+          "e": 10799
+        },
+        {
+          "w": "anlaşır.",
+          "s": 10813,
+          "e": 11481
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_kucukler_duygularim/tr/audio/p21.mp3",
+      "durationMs": 10083,
+      "matchRatio": 1.0,
+      "text": "Eller yıkanır. Etkinlik biter. Çocuk havluyu asar. Sabun kokusu kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "yıkanır.",
+          "s": 587,
+          "e": 1139
+        },
+        {
+          "w": "Etkinlik",
+          "s": 2354,
+          "e": 2949
+        },
+        {
+          "w": "biter.",
+          "s": 2965,
+          "e": 3488
+        },
+        {
+          "w": "Çocuk",
+          "s": 4709,
+          "e": 5072
+        },
+        {
+          "w": "havluyu",
+          "s": 5072,
+          "e": 5638
+        },
+        {
+          "w": "asar.",
+          "s": 5639,
+          "e": 6191
+        },
+        {
+          "w": "Sabun",
+          "s": 7427,
+          "e": 7863
+        },
+        {
+          "w": "kokusu",
+          "s": 7877,
+          "e": 8371
+        },
+        {
+          "w": "kalır.",
+          "s": 8372,
+          "e": 8808
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_kucukler_duygularim/tr/audio/p22.mp3",
+      "durationMs": 11677,
+      "matchRatio": 1.0,
+      "text": "Eve dönünce anneye anlatır. Anne dinler, yargılamaz. \"Anlatman güzel,\" der. Çocuk rahatlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eve",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "dönünce",
+          "s": 384,
+          "e": 921
+        },
+        {
+          "w": "anneye",
+          "s": 922,
+          "e": 1459
+        },
+        {
+          "w": "anlatır.",
+          "s": 1459,
+          "e": 2113
+        },
+        {
+          "w": "Anne",
+          "s": 3357,
+          "e": 3676
+        },
+        {
+          "w": "dinler,",
+          "s": 3677,
+          "e": 4229
+        },
+        {
+          "w": "yargılamaz.",
+          "s": 4360,
+          "e": 5304
+        },
+        {
+          "w": "\"Anlatman",
+          "s": 6497,
+          "e": 7194
+        },
+        {
+          "w": "güzel,\"",
+          "s": 7194,
+          "e": 7702
+        },
+        {
+          "w": "der.",
+          "s": 7718,
+          "e": 8124
+        },
+        {
+          "w": "Çocuk",
+          "s": 9345,
+          "e": 9679
+        },
+        {
+          "w": "rahatlar.",
+          "s": 9694,
+          "e": 10391
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_kucukler_duygularim/tr/audio/p23.mp3",
+      "durationMs": 12356,
+      "matchRatio": 1.0,
+      "text": "Yıldızlara bakar: \"Yarın nazik olacağım.\" Niyet yumuşak tutulur. Gece sessizdir. Yıldızlar yanıp söner.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yıldızlara",
+          "s": 108,
+          "e": 820
+        },
+        {
+          "w": "bakar:",
+          "s": 820,
+          "e": 1328
+        },
+        {
+          "w": "\"Yarın",
+          "s": 1663,
+          "e": 2026
+        },
+        {
+          "w": "nazik",
+          "s": 2026,
+          "e": 2505
+        },
+        {
+          "w": "olacağım.\"",
+          "s": 2506,
+          "e": 3101
+        },
+        {
+          "w": "Niyet",
+          "s": 4389,
+          "e": 4723
+        },
+        {
+          "w": "yumuşak",
+          "s": 4723,
+          "e": 5231
+        },
+        {
+          "w": "tutulur.",
+          "s": 5247,
+          "e": 5770
+        },
+        {
+          "w": "Gece",
+          "s": 6976,
+          "e": 7368
+        },
+        {
+          "w": "sessizdir.",
+          "s": 7369,
+          "e": 8212
+        },
+        {
+          "w": "Yıldızlar",
+          "s": 9404,
+          "e": 10217
+        },
+        {
+          "w": "yanıp",
+          "s": 10218,
+          "e": 10508
+        },
+        {
+          "w": "söner.",
+          "s": 10523,
+          "e": 11060
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_kucukler_duygularim/tr/audio/p24.mp3",
+      "durationMs": 11363,
+      "matchRatio": 1.0,
+      "text": "Teşekkür eder: kalbe, nefese, dinleyene. Minnet sıcaktır. Anne kucaklar. Gün kapanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Teşekkür",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "eder:",
+          "s": 645,
+          "e": 1051
+        },
+        {
+          "w": "kalbe,",
+          "s": 1256,
+          "e": 1793
+        },
+        {
+          "w": "nefese,",
+          "s": 1881,
+          "e": 2520
+        },
+        {
+          "w": "dinleyene.",
+          "s": 2593,
+          "e": 3247
+        },
+        {
+          "w": "Minnet",
+          "s": 4447,
+          "e": 4883
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 4883,
+          "e": 5638
+        },
+        {
+          "w": "Anne",
+          "s": 6860,
+          "e": 7179
+        },
+        {
+          "w": "kucaklar.",
+          "s": 7180,
+          "e": 7906
+        },
+        {
+          "w": "Gün",
+          "s": 9171,
+          "e": 9432
+        },
+        {
+          "w": "kapanır.",
+          "s": 9447,
+          "e": 10086
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_kucukler_duygularim/tr/audio/p25.mp3",
+      "durationMs": 10684,
+      "matchRatio": 1.0,
+      "text": "Gece lambası yanar. Korku küçülür. Çocuk yorganı çeker. Oda loş ve güvenlidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gece",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "lambası",
+          "s": 471,
+          "e": 1096
+        },
+        {
+          "w": "yanar.",
+          "s": 1096,
+          "e": 1575
+        },
+        {
+          "w": "Korku",
+          "s": 2863,
+          "e": 3269
+        },
+        {
+          "w": "küçülür.",
+          "s": 3270,
+          "e": 3865
+        },
+        {
+          "w": "Çocuk",
+          "s": 5014,
+          "e": 5377
+        },
+        {
+          "w": "yorganı",
+          "s": 5392,
+          "e": 5900
+        },
+        {
+          "w": "çeker.",
+          "s": 5901,
+          "e": 6453
+        },
+        {
+          "w": "Oda",
+          "s": 7688,
+          "e": 7993
+        },
+        {
+          "w": "loş",
+          "s": 8008,
+          "e": 8429
+        },
+        {
+          "w": "ve",
+          "s": 8430,
+          "e": 8575
+        },
+        {
+          "w": "güvenlidir.",
+          "s": 8575,
+          "e": 9388
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_kucukler_duygularim/tr/audio/p26.mp3",
+      "durationMs": 10423,
+      "matchRatio": 1.0,
+      "text": "Kısa masal okunur: öfkeli ejderha nefes alır. Çocuk güler. Masal bitince gözler uykuya kayar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kısa",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "masal",
+          "s": 398,
+          "e": 819
+        },
+        {
+          "w": "okunur:",
+          "s": 820,
+          "e": 1299
+        },
+        {
+          "w": "öfkeli",
+          "s": 1576,
+          "e": 2041
+        },
+        {
+          "w": "ejderha",
+          "s": 2041,
+          "e": 2651
+        },
+        {
+          "w": "nefes",
+          "s": 2651,
+          "e": 3072
+        },
+        {
+          "w": "alır.",
+          "s": 3073,
+          "e": 3407
+        },
+        {
+          "w": "Çocuk",
+          "s": 4607,
+          "e": 4970
+        },
+        {
+          "w": "güler.",
+          "s": 4970,
+          "e": 5449
+        },
+        {
+          "w": "Masal",
+          "s": 6656,
+          "e": 7150
+        },
+        {
+          "w": "bitince",
+          "s": 7151,
+          "e": 7645
+        },
+        {
+          "w": "gözler",
+          "s": 7645,
+          "e": 8197
+        },
+        {
+          "w": "uykuya",
+          "s": 8197,
+          "e": 8662
+        },
+        {
+          "w": "kayar.",
+          "s": 8662,
+          "e": 9127
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_kucukler_duygularim/tr/audio/p27.mp3",
+      "durationMs": 9796,
+      "matchRatio": 1.0,
+      "text": "Gözler kapanır. Duygular dinlenir. Kalp yumuşak atar. Uyku derinleşir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gözler",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "kapanır.",
+          "s": 689,
+          "e": 1255
+        },
+        {
+          "w": "Duygular",
+          "s": 2470,
+          "e": 3095
+        },
+        {
+          "w": "dinlenir.",
+          "s": 3095,
+          "e": 3720
+        },
+        {
+          "w": "Kalp",
+          "s": 4912,
+          "e": 5231
+        },
+        {
+          "w": "yumuşak",
+          "s": 5261,
+          "e": 5769
+        },
+        {
+          "w": "atar.",
+          "s": 5784,
+          "e": 6249
+        },
+        {
+          "w": "Uyku",
+          "s": 7485,
+          "e": 7775
+        },
+        {
+          "w": "derinleşir.",
+          "s": 7776,
+          "e": 8575
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_kucukler_duygularim/tr/audio/p28.mp3",
+      "durationMs": 10998,
+      "matchRatio": 1.0,
+      "text": "Huzur büyür. İsim bilmek güçtür. Çocuk fısıldar: \"Hissetmek normal.\" Yorgan sıcaktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Huzur",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "büyür.",
+          "s": 544,
+          "e": 994
+        },
+        {
+          "w": "İsim",
+          "s": 2180,
+          "e": 2543
+        },
+        {
+          "w": "bilmek",
+          "s": 2543,
+          "e": 2979
+        },
+        {
+          "w": "güçtür.",
+          "s": 2979,
+          "e": 3545
+        },
+        {
+          "w": "Çocuk",
+          "s": 4738,
+          "e": 5072
+        },
+        {
+          "w": "fısıldar:",
+          "s": 5072,
+          "e": 5769
+        },
+        {
+          "w": "\"Hissetmek",
+          "s": 5988,
+          "e": 6627
+        },
+        {
+          "w": "normal.\"",
+          "s": 6642,
+          "e": 7223
+        },
+        {
+          "w": "Yorgan",
+          "s": 8386,
+          "e": 8981
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 8982,
+          "e": 9737
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_kucukler_duygularim/tr/audio/p29.mp3",
+      "durationMs": 12487,
+      "matchRatio": 1.0,
+      "text": "Çocuk yine fısıldar: \"Yarın da anlatacağım.\" Cesaret büyümüştür. Anne kapıyı aralık bırakır. Oda sakin kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çocuk",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "yine",
+          "s": 456,
+          "e": 775
+        },
+        {
+          "w": "fısıldar:",
+          "s": 776,
+          "e": 1459
+        },
+        {
+          "w": "\"Yarın",
+          "s": 1692,
+          "e": 2040
+        },
+        {
+          "w": "da",
+          "s": 2041,
+          "e": 2171
+        },
+        {
+          "w": "anlatacağım.\"",
+          "s": 2172,
+          "e": 3000
+        },
+        {
+          "w": "Cesaret",
+          "s": 4273,
+          "e": 4956
+        },
+        {
+          "w": "büyümüştür.",
+          "s": 4970,
+          "e": 5769
+        },
+        {
+          "w": "Anne",
+          "s": 6991,
+          "e": 7310
+        },
+        {
+          "w": "kapıyı",
+          "s": 7311,
+          "e": 7732
+        },
+        {
+          "w": "aralık",
+          "s": 7732,
+          "e": 8124
+        },
+        {
+          "w": "bırakır.",
+          "s": 8125,
+          "e": 8691
+        },
+        {
+          "w": "Oda",
+          "s": 9912,
+          "e": 10217
+        },
+        {
+          "w": "sakin",
+          "s": 10218,
+          "e": 10741
+        },
+        {
+          "w": "kalır.",
+          "s": 10755,
+          "e": 11205
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_kucukler_duygularim/tr/audio/p30.mp3",
+      "durationMs": 10815,
+      "matchRatio": 1.0,
+      "text": "İyi geceler. Kalp yumuşak kalır. Duyguların adı öğrenilmiştir. Küçük yürek rahattır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İyi",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "geceler.",
+          "s": 442,
+          "e": 1125
+        },
+        {
+          "w": "Kalp",
+          "s": 2354,
+          "e": 2673
+        },
+        {
+          "w": "yumuşak",
+          "s": 2703,
+          "e": 3211
+        },
+        {
+          "w": "kalır.",
+          "s": 3226,
+          "e": 3662
+        },
+        {
+          "w": "Duyguların",
+          "s": 4883,
+          "e": 5551
+        },
+        {
+          "w": "adı",
+          "s": 5566,
+          "e": 5842
+        },
+        {
+          "w": "öğrenilmiştir.",
+          "s": 5843,
+          "e": 6860
+        },
+        {
+          "w": "Küçük",
+          "s": 8066,
+          "e": 8472
+        },
+        {
+          "w": "yürek",
+          "s": 8473,
+          "e": 8865
+        },
+        {
+          "w": "rahattır.",
+          "s": 8880,
+          "e": 9592
+        }
+      ]
+    }
+  ]
+}

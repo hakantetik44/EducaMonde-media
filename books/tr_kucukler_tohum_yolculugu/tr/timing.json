@@ -1,0 +1,2309 @@
+{
+  "bookId": "tr_kucukler_tohum_yolculugu",
+  "language": "tr",
+  "title": "Tohumun Yolculuğu",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p01.mp3",
+      "durationMs": 12565,
+      "matchRatio": 1.0,
+      "text": "Minik tohum avuçtadır. Sert ve sessiz durur. Öğretmen der: \"İçinde bir filiz saklı.\" Çocuk tohumu nazikçe tutar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Minik",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "tohum",
+          "s": 456,
+          "e": 819
+        },
+        {
+          "w": "avuçtadır.",
+          "s": 849,
+          "e": 1619
+        },
+        {
+          "w": "Sert",
+          "s": 2790,
+          "e": 3211
+        },
+        {
+          "w": "ve",
+          "s": 3241,
+          "e": 3444
+        },
+        {
+          "w": "sessiz",
+          "s": 3444,
+          "e": 3996
+        },
+        {
+          "w": "durur.",
+          "s": 3997,
+          "e": 4389
+        },
+        {
+          "w": "Öğretmen",
+          "s": 5610,
+          "e": 6249
+        },
+        {
+          "w": "der:",
+          "s": 6250,
+          "e": 6555
+        },
+        {
+          "w": "\"İçinde",
+          "s": 6758,
+          "e": 7194
+        },
+        {
+          "w": "bir",
+          "s": 7194,
+          "e": 7368
+        },
+        {
+          "w": "filiz",
+          "s": 7369,
+          "e": 7703
+        },
+        {
+          "w": "saklı.\"",
+          "s": 7703,
+          "e": 8255
+        },
+        {
+          "w": "Çocuk",
+          "s": 9476,
+          "e": 9839
+        },
+        {
+          "w": "tohumu",
+          "s": 9854,
+          "e": 10304
+        },
+        {
+          "w": "nazikçe",
+          "s": 10305,
+          "e": 10828
+        },
+        {
+          "w": "tutar.",
+          "s": 10828,
+          "e": 11278
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p02.mp3",
+      "durationMs": 12408,
+      "matchRatio": 1.0,
+      "text": "Saksıya toprak konur. Tohum nazikçe gömülür. Eller kirlenir ama iş temizdir. Çocuk toprağı hafifçe bastırır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Saksıya",
+          "s": 108,
+          "e": 762
+        },
+        {
+          "w": "toprak",
+          "s": 776,
+          "e": 1270
+        },
+        {
+          "w": "konur.",
+          "s": 1285,
+          "e": 1691
+        },
+        {
+          "w": "Tohum",
+          "s": 2921,
+          "e": 3313
+        },
+        {
+          "w": "nazikçe",
+          "s": 3357,
+          "e": 3909
+        },
+        {
+          "w": "gömülür.",
+          "s": 3909,
+          "e": 4461
+        },
+        {
+          "w": "Eller",
+          "s": 5683,
+          "e": 6119
+        },
+        {
+          "w": "kirlenir",
+          "s": 6119,
+          "e": 6671
+        },
+        {
+          "w": "ama",
+          "s": 6715,
+          "e": 6962
+        },
+        {
+          "w": "iş",
+          "s": 6962,
+          "e": 7223
+        },
+        {
+          "w": "temizdir.",
+          "s": 7223,
+          "e": 7877
+        },
+        {
+          "w": "Çocuk",
+          "s": 9069,
+          "e": 9403
+        },
+        {
+          "w": "toprağı",
+          "s": 9418,
+          "e": 9999
+        },
+        {
+          "w": "hafifçe",
+          "s": 10000,
+          "e": 10508
+        },
+        {
+          "w": "bastırır.",
+          "s": 10508,
+          "e": 11191
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p03.mp3",
+      "durationMs": 11050,
+      "matchRatio": 1.0,
+      "text": "Az su verilir. Çok su boğar. Ölçü özen demektir. Çocuk sulama kabını iki elle tutar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Az",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "su",
+          "s": 398,
+          "e": 630
+        },
+        {
+          "w": "verilir.",
+          "s": 631,
+          "e": 1197
+        },
+        {
+          "w": "Çok",
+          "s": 2412,
+          "e": 2673
+        },
+        {
+          "w": "su",
+          "s": 2688,
+          "e": 2920
+        },
+        {
+          "w": "boğar.",
+          "s": 2921,
+          "e": 3386
+        },
+        {
+          "w": "Ölçü",
+          "s": 4651,
+          "e": 5057
+        },
+        {
+          "w": "özen",
+          "s": 5058,
+          "e": 5494
+        },
+        {
+          "w": "demektir.",
+          "s": 5494,
+          "e": 6177
+        },
+        {
+          "w": "Çocuk",
+          "s": 7427,
+          "e": 7761
+        },
+        {
+          "w": "sulama",
+          "s": 7761,
+          "e": 8167
+        },
+        {
+          "w": "kabını",
+          "s": 8183,
+          "e": 8619
+        },
+        {
+          "w": "iki",
+          "s": 8633,
+          "e": 8952
+        },
+        {
+          "w": "elle",
+          "s": 8953,
+          "e": 9301
+        },
+        {
+          "w": "tutar.",
+          "s": 9302,
+          "e": 9752
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p04.mp3",
+      "durationMs": 12722,
+      "matchRatio": 1.0,
+      "text": "Saksı ışığa yaklaştırılır. Güneş görünmeyen bir yardımcıdır. Pencere kenarı seçilir. Çocuk saksıyı dikkatle taşır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Saksı",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "ışığa",
+          "s": 645,
+          "e": 1081
+        },
+        {
+          "w": "yaklaştırılır.",
+          "s": 1081,
+          "e": 2083
+        },
+        {
+          "w": "Güneş",
+          "s": 3284,
+          "e": 3720
+        },
+        {
+          "w": "görünmeyen",
+          "s": 3720,
+          "e": 4417
+        },
+        {
+          "w": "bir",
+          "s": 4418,
+          "e": 4577
+        },
+        {
+          "w": "yardımcıdır.",
+          "s": 4578,
+          "e": 5493
+        },
+        {
+          "w": "Pencere",
+          "s": 6700,
+          "e": 7237
+        },
+        {
+          "w": "kenarı",
+          "s": 7252,
+          "e": 7688
+        },
+        {
+          "w": "seçilir.",
+          "s": 7688,
+          "e": 8298
+        },
+        {
+          "w": "Çocuk",
+          "s": 9505,
+          "e": 9839
+        },
+        {
+          "w": "saksıyı",
+          "s": 9854,
+          "e": 10406
+        },
+        {
+          "w": "dikkatle",
+          "s": 10406,
+          "e": 11001
+        },
+        {
+          "w": "taşır.",
+          "s": 11002,
+          "e": 11481
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p05.mp3",
+      "durationMs": 12042,
+      "matchRatio": 1.0,
+      "text": "Her gün bakılır. İlk gün değişmez. Beklemek yolculuğun parçasıdır. Çocuk deftere \"bekledim\" yazar gibi bakar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Her",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "gün",
+          "s": 442,
+          "e": 674
+        },
+        {
+          "w": "bakılır.",
+          "s": 675,
+          "e": 1270
+        },
+        {
+          "w": "İlk",
+          "s": 2485,
+          "e": 2688
+        },
+        {
+          "w": "gün",
+          "s": 2732,
+          "e": 2979
+        },
+        {
+          "w": "değişmez.",
+          "s": 2994,
+          "e": 3735
+        },
+        {
+          "w": "Beklemek",
+          "s": 4956,
+          "e": 5551
+        },
+        {
+          "w": "yolculuğun",
+          "s": 5552,
+          "e": 6162
+        },
+        {
+          "w": "parçasıdır.",
+          "s": 6177,
+          "e": 7049
+        },
+        {
+          "w": "Çocuk",
+          "s": 8241,
+          "e": 8546
+        },
+        {
+          "w": "deftere",
+          "s": 8561,
+          "e": 9055
+        },
+        {
+          "w": "\"bekledim\"",
+          "s": 9055,
+          "e": 9607
+        },
+        {
+          "w": "yazar",
+          "s": 9607,
+          "e": 10013
+        },
+        {
+          "w": "gibi",
+          "s": 10014,
+          "e": 10261
+        },
+        {
+          "w": "bakar.",
+          "s": 10261,
+          "e": 10740
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p06.mp3",
+      "durationMs": 11755,
+      "matchRatio": 1.0,
+      "text": "Takvimde bir işaret konur. Sabır kâğıda da yazılır. Çocuk günleri sayar. Bekleyiş uzar ama umut kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Takvimde",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "bir",
+          "s": 718,
+          "e": 906
+        },
+        {
+          "w": "işaret",
+          "s": 907,
+          "e": 1444
+        },
+        {
+          "w": "konur.",
+          "s": 1445,
+          "e": 1881
+        },
+        {
+          "w": "Sabır",
+          "s": 3095,
+          "e": 3501
+        },
+        {
+          "w": "kâğıda",
+          "s": 3517,
+          "e": 3967
+        },
+        {
+          "w": "da",
+          "s": 3968,
+          "e": 4113
+        },
+        {
+          "w": "yazılır.",
+          "s": 4113,
+          "e": 4708
+        },
+        {
+          "w": "Çocuk",
+          "s": 5930,
+          "e": 6293
+        },
+        {
+          "w": "günleri",
+          "s": 6293,
+          "e": 6772
+        },
+        {
+          "w": "sayar.",
+          "s": 6773,
+          "e": 7281
+        },
+        {
+          "w": "Bekleyiş",
+          "s": 8531,
+          "e": 9141
+        },
+        {
+          "w": "uzar",
+          "s": 9142,
+          "e": 9505
+        },
+        {
+          "w": "ama",
+          "s": 9520,
+          "e": 9781
+        },
+        {
+          "w": "umut",
+          "s": 9781,
+          "e": 10071
+        },
+        {
+          "w": "kalır.",
+          "s": 10087,
+          "e": 10508
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p07.mp3",
+      "durationMs": 11102,
+      "matchRatio": 1.0,
+      "text": "Deftere çizim yapılır: tohum, toprak, su, güneş. Dört adım bir yolculuktur. Kalem yavaş ilerler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Deftere",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "çizim",
+          "s": 631,
+          "e": 994
+        },
+        {
+          "w": "yapılır:",
+          "s": 994,
+          "e": 1502
+        },
+        {
+          "w": "tohum,",
+          "s": 1736,
+          "e": 2215
+        },
+        {
+          "w": "toprak,",
+          "s": 2390,
+          "e": 2927
+        },
+        {
+          "w": "su,",
+          "s": 3073,
+          "e": 3436
+        },
+        {
+          "w": "güneş.",
+          "s": 3509,
+          "e": 4032
+        },
+        {
+          "w": "Dört",
+          "s": 5276,
+          "e": 5624
+        },
+        {
+          "w": "adım",
+          "s": 5639,
+          "e": 5944
+        },
+        {
+          "w": "bir",
+          "s": 5944,
+          "e": 6191
+        },
+        {
+          "w": "yolculuktur.",
+          "s": 6191,
+          "e": 7048
+        },
+        {
+          "w": "Kalem",
+          "s": 8284,
+          "e": 8734
+        },
+        {
+          "w": "yavaş",
+          "s": 8764,
+          "e": 9185
+        },
+        {
+          "w": "ilerler.",
+          "s": 9186,
+          "e": 9840
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p08.mp3",
+      "durationMs": 10423,
+      "matchRatio": 1.0,
+      "text": "Toprakta minik bir canlı görülebilir. Dokunulmaz; izlenir. Çocuk fısıldar: \"Merhaba, küçük dost.\"",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Toprakta",
+          "s": 108,
+          "e": 762
+        },
+        {
+          "w": "minik",
+          "s": 776,
+          "e": 1124
+        },
+        {
+          "w": "bir",
+          "s": 1140,
+          "e": 1256
+        },
+        {
+          "w": "canlı",
+          "s": 1256,
+          "e": 1662
+        },
+        {
+          "w": "görülebilir.",
+          "s": 1663,
+          "e": 2476
+        },
+        {
+          "w": "Dokunulmaz;",
+          "s": 3648,
+          "e": 4491
+        },
+        {
+          "w": "izlenir.",
+          "s": 4593,
+          "e": 5232
+        },
+        {
+          "w": "Çocuk",
+          "s": 6395,
+          "e": 6714
+        },
+        {
+          "w": "fısıldar:",
+          "s": 6715,
+          "e": 7412
+        },
+        {
+          "w": "\"Merhaba,",
+          "s": 7587,
+          "e": 8255
+        },
+        {
+          "w": "küçük",
+          "s": 8357,
+          "e": 8734
+        },
+        {
+          "w": "dost.\"",
+          "s": 8750,
+          "e": 9186
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p09.mp3",
+      "durationMs": 10789,
+      "matchRatio": 1.0,
+      "text": "Bir sabah yeşil uç görünür. Filiz! Sevinç yumuşak alkış olur. Çocuk gözlerini büyütür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bir",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "sabah",
+          "s": 369,
+          "e": 819
+        },
+        {
+          "w": "yeşil",
+          "s": 820,
+          "e": 1241
+        },
+        {
+          "w": "uç",
+          "s": 1256,
+          "e": 1444
+        },
+        {
+          "w": "görünür.",
+          "s": 1518,
+          "e": 2041
+        },
+        {
+          "w": "Filiz!",
+          "s": 3255,
+          "e": 3821
+        },
+        {
+          "w": "Sevinç",
+          "s": 5029,
+          "e": 5494
+        },
+        {
+          "w": "yumuşak",
+          "s": 5508,
+          "e": 6002
+        },
+        {
+          "w": "alkış",
+          "s": 6017,
+          "e": 6482
+        },
+        {
+          "w": "olur.",
+          "s": 6482,
+          "e": 6787
+        },
+        {
+          "w": "Çocuk",
+          "s": 8008,
+          "e": 8356
+        },
+        {
+          "w": "gözlerini",
+          "s": 8372,
+          "e": 8997
+        },
+        {
+          "w": "büyütür.",
+          "s": 8997,
+          "e": 9549
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p10.mp3",
+      "durationMs": 12251,
+      "matchRatio": 1.0,
+      "text": "Filiz boyu cetvelle bakılır. Büyüme yavaştır ama gerçektir. Çocuk ölçüyü deftere çizer. Gülümseme yayılır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Filiz",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "boyu",
+          "s": 500,
+          "e": 776
+        },
+        {
+          "w": "cetvelle",
+          "s": 776,
+          "e": 1386
+        },
+        {
+          "w": "bakılır.",
+          "s": 1387,
+          "e": 1939
+        },
+        {
+          "w": "Büyüme",
+          "s": 3168,
+          "e": 3589
+        },
+        {
+          "w": "yavaştır",
+          "s": 3590,
+          "e": 4258
+        },
+        {
+          "w": "ama",
+          "s": 4331,
+          "e": 4563
+        },
+        {
+          "w": "gerçektir.",
+          "s": 4563,
+          "e": 5376
+        },
+        {
+          "w": "Çocuk",
+          "s": 6584,
+          "e": 6932
+        },
+        {
+          "w": "ölçüyü",
+          "s": 6962,
+          "e": 7456
+        },
+        {
+          "w": "deftere",
+          "s": 7456,
+          "e": 8008
+        },
+        {
+          "w": "çizer.",
+          "s": 8008,
+          "e": 8516
+        },
+        {
+          "w": "Gülümseme",
+          "s": 9723,
+          "e": 10420
+        },
+        {
+          "w": "yayılır.",
+          "s": 10421,
+          "e": 10987
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p11.mp3",
+      "durationMs": 12565,
+      "matchRatio": 1.0,
+      "text": "Çocuk anlatır: \"Suladım, bekledim, gördüm.\" Sözler sırayla gelir. Arkadaşlar dinler. Gurur yumuşaktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çocuk",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "anlatır:",
+          "s": 427,
+          "e": 1022
+        },
+        {
+          "w": "\"Suladım,",
+          "s": 1241,
+          "e": 1807
+        },
+        {
+          "w": "bekledim,",
+          "s": 1925,
+          "e": 2579
+        },
+        {
+          "w": "gördüm.\"",
+          "s": 2768,
+          "e": 3320
+        },
+        {
+          "w": "Sözler",
+          "s": 4563,
+          "e": 5188
+        },
+        {
+          "w": "sırayla",
+          "s": 5188,
+          "e": 5711
+        },
+        {
+          "w": "gelir.",
+          "s": 5712,
+          "e": 6177
+        },
+        {
+          "w": "Arkadaşlar",
+          "s": 7383,
+          "e": 8255
+        },
+        {
+          "w": "dinler.",
+          "s": 8255,
+          "e": 8821
+        },
+        {
+          "w": "Gurur",
+          "s": 10072,
+          "e": 10493
+        },
+        {
+          "w": "yumuşaktır.",
+          "s": 10494,
+          "e": 11337
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p12.mp3",
+      "durationMs": 11703,
+      "matchRatio": 1.0,
+      "text": "Masa silinir, aletler kalkar. Düzen bakımı kolaylaştırır. Çocuk bezi sıkar. Tezgâh parlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Masa",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "silinir,",
+          "s": 500,
+          "e": 1095
+        },
+        {
+          "w": "aletler",
+          "s": 1343,
+          "e": 1924
+        },
+        {
+          "w": "kalkar.",
+          "s": 1939,
+          "e": 2462
+        },
+        {
+          "w": "Düzen",
+          "s": 3706,
+          "e": 4098
+        },
+        {
+          "w": "bakımı",
+          "s": 4098,
+          "e": 4475
+        },
+        {
+          "w": "kolaylaştırır.",
+          "s": 4491,
+          "e": 5595
+        },
+        {
+          "w": "Çocuk",
+          "s": 6802,
+          "e": 7150
+        },
+        {
+          "w": "bezi",
+          "s": 7165,
+          "e": 7528
+        },
+        {
+          "w": "sıkar.",
+          "s": 7529,
+          "e": 8023
+        },
+        {
+          "w": "Tezgâh",
+          "s": 9287,
+          "e": 9824
+        },
+        {
+          "w": "parlar.",
+          "s": 9840,
+          "e": 10421
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p13.mp3",
+      "durationMs": 10318,
+      "matchRatio": 1.0,
+      "text": "Yağmurlu günde içeride sulama yapılır. Hava değişir, ihtiyaç kalır. Çocuk camdaki damlaları izler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yağmurlu",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "günde",
+          "s": 718,
+          "e": 1081
+        },
+        {
+          "w": "içeride",
+          "s": 1081,
+          "e": 1589
+        },
+        {
+          "w": "sulama",
+          "s": 1590,
+          "e": 1982
+        },
+        {
+          "w": "yapılır.",
+          "s": 1983,
+          "e": 2520
+        },
+        {
+          "w": "Hava",
+          "s": 3764,
+          "e": 4098
+        },
+        {
+          "w": "değişir,",
+          "s": 4127,
+          "e": 4722
+        },
+        {
+          "w": "ihtiyaç",
+          "s": 4854,
+          "e": 5348
+        },
+        {
+          "w": "kalır.",
+          "s": 5377,
+          "e": 5783
+        },
+        {
+          "w": "Çocuk",
+          "s": 6962,
+          "e": 7310
+        },
+        {
+          "w": "camdaki",
+          "s": 7325,
+          "e": 7877
+        },
+        {
+          "w": "damlaları",
+          "s": 7877,
+          "e": 8487
+        },
+        {
+          "w": "izler.",
+          "s": 8488,
+          "e": 9054
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p14.mp3",
+      "durationMs": 11624,
+      "matchRatio": 1.0,
+      "text": "Büyüteçle yaprak damarı incelenir. Ayrıntı hayranlık doğurur. Çocuk \"yol gibi\" der. Öğretmen onaylar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Büyüteçle",
+          "s": 108,
+          "e": 834
+        },
+        {
+          "w": "yaprak",
+          "s": 834,
+          "e": 1328
+        },
+        {
+          "w": "damarı",
+          "s": 1343,
+          "e": 1691
+        },
+        {
+          "w": "incelenir.",
+          "s": 1692,
+          "e": 2418
+        },
+        {
+          "w": "Ayrıntı",
+          "s": 3590,
+          "e": 4142
+        },
+        {
+          "w": "hayranlık",
+          "s": 4142,
+          "e": 4796
+        },
+        {
+          "w": "doğurur.",
+          "s": 4811,
+          "e": 5348
+        },
+        {
+          "w": "Çocuk",
+          "s": 6555,
+          "e": 6918
+        },
+        {
+          "w": "\"yol",
+          "s": 6933,
+          "e": 7209
+        },
+        {
+          "w": "gibi\"",
+          "s": 7209,
+          "e": 7456
+        },
+        {
+          "w": "der.",
+          "s": 7456,
+          "e": 7819
+        },
+        {
+          "w": "Öğretmen",
+          "s": 9026,
+          "e": 9636
+        },
+        {
+          "w": "onaylar.",
+          "s": 9665,
+          "e": 10333
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p15.mp3",
+      "durationMs": 11024,
+      "matchRatio": 1.0,
+      "text": "Filiz fotoğrafı panoya asılır. Emek görünür. Çocuk kendi saksısını tanır. Sınıf alkışlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Filiz",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "fotoğrafı",
+          "s": 500,
+          "e": 1125
+        },
+        {
+          "w": "panoya",
+          "s": 1125,
+          "e": 1546
+        },
+        {
+          "w": "asılır.",
+          "s": 1547,
+          "e": 2099
+        },
+        {
+          "w": "Emek",
+          "s": 3328,
+          "e": 3676
+        },
+        {
+          "w": "görünür.",
+          "s": 3677,
+          "e": 4243
+        },
+        {
+          "w": "Çocuk",
+          "s": 5436,
+          "e": 5799
+        },
+        {
+          "w": "kendi",
+          "s": 5813,
+          "e": 6205
+        },
+        {
+          "w": "saksısını",
+          "s": 6206,
+          "e": 6874
+        },
+        {
+          "w": "tanır.",
+          "s": 6875,
+          "e": 7325
+        },
+        {
+          "w": "Sınıf",
+          "s": 8517,
+          "e": 8967
+        },
+        {
+          "w": "alkışlar.",
+          "s": 8968,
+          "e": 9738
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p16.mp3",
+      "durationMs": 11233,
+      "matchRatio": 1.0,
+      "text": "Eve küçük saksı gider. Bakım eve taşınır. Çocuk saksıyı pencereye koyar. Anne yardım eder.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eve",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "küçük",
+          "s": 384,
+          "e": 776
+        },
+        {
+          "w": "saksı",
+          "s": 776,
+          "e": 1226
+        },
+        {
+          "w": "gider.",
+          "s": 1227,
+          "e": 1706
+        },
+        {
+          "w": "Bakım",
+          "s": 2906,
+          "e": 3312
+        },
+        {
+          "w": "eve",
+          "s": 3328,
+          "e": 3575
+        },
+        {
+          "w": "taşınır.",
+          "s": 3590,
+          "e": 4171
+        },
+        {
+          "w": "Çocuk",
+          "s": 5392,
+          "e": 5740
+        },
+        {
+          "w": "saksıyı",
+          "s": 5755,
+          "e": 6336
+        },
+        {
+          "w": "pencereye",
+          "s": 6351,
+          "e": 6990
+        },
+        {
+          "w": "koyar.",
+          "s": 7005,
+          "e": 7470
+        },
+        {
+          "w": "Anne",
+          "s": 8735,
+          "e": 9083
+        },
+        {
+          "w": "yardım",
+          "s": 9084,
+          "e": 9549
+        },
+        {
+          "w": "eder.",
+          "s": 9549,
+          "e": 9970
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p17.mp3",
+      "durationMs": 11363,
+      "matchRatio": 1.0,
+      "text": "Yatmadan önce saksıya bakar. \"Yarın da su,\" der. Filiz loş odada bekler. Çocuk gülümser.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yatmadan",
+          "s": 108,
+          "e": 776
+        },
+        {
+          "w": "önce",
+          "s": 805,
+          "e": 1139
+        },
+        {
+          "w": "saksıya",
+          "s": 1140,
+          "e": 1735
+        },
+        {
+          "w": "bakar.",
+          "s": 1736,
+          "e": 2215
+        },
+        {
+          "w": "\"Yarın",
+          "s": 3517,
+          "e": 3909
+        },
+        {
+          "w": "da",
+          "s": 3909,
+          "e": 4112
+        },
+        {
+          "w": "su,\"",
+          "s": 4113,
+          "e": 4447
+        },
+        {
+          "w": "der.",
+          "s": 4549,
+          "e": 4955
+        },
+        {
+          "w": "Filiz",
+          "s": 6162,
+          "e": 6568
+        },
+        {
+          "w": "loş",
+          "s": 6569,
+          "e": 6917
+        },
+        {
+          "w": "odada",
+          "s": 6918,
+          "e": 7252
+        },
+        {
+          "w": "bekler.",
+          "s": 7252,
+          "e": 7818
+        },
+        {
+          "w": "Çocuk",
+          "s": 9055,
+          "e": 9403
+        },
+        {
+          "w": "gülümser.",
+          "s": 9404,
+          "e": 10101
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p18.mp3",
+      "durationMs": 11546,
+      "matchRatio": 1.0,
+      "text": "Yıldızlara söyler: \"Büyümek zaman ister.\" Niyet yumuşak tutulur. Gece sessizdir. Uyku yaklaşır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yıldızlara",
+          "s": 108,
+          "e": 820
+        },
+        {
+          "w": "söyler:",
+          "s": 820,
+          "e": 1401
+        },
+        {
+          "w": "\"Büyümek",
+          "s": 1619,
+          "e": 2113
+        },
+        {
+          "w": "zaman",
+          "s": 2113,
+          "e": 2476
+        },
+        {
+          "w": "ister.\"",
+          "s": 2506,
+          "e": 3043
+        },
+        {
+          "w": "Niyet",
+          "s": 4273,
+          "e": 4607
+        },
+        {
+          "w": "yumuşak",
+          "s": 4607,
+          "e": 5115
+        },
+        {
+          "w": "tutulur.",
+          "s": 5130,
+          "e": 5653
+        },
+        {
+          "w": "Gece",
+          "s": 6860,
+          "e": 7252
+        },
+        {
+          "w": "sessizdir.",
+          "s": 7252,
+          "e": 8095
+        },
+        {
+          "w": "Uyku",
+          "s": 9287,
+          "e": 9606
+        },
+        {
+          "w": "yaklaşır.",
+          "s": 9622,
+          "e": 10334
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p19.mp3",
+      "durationMs": 10945,
+      "matchRatio": 1.0,
+      "text": "Soru gelir: \"Filiz için ne gerekir?\" Cevap: su, ışık, toprak, sabır. Çocuk dört kelimeyi sayar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Soru",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "gelir:",
+          "s": 456,
+          "e": 892
+        },
+        {
+          "w": "\"Filiz",
+          "s": 1111,
+          "e": 1547
+        },
+        {
+          "w": "için",
+          "s": 1547,
+          "e": 1852
+        },
+        {
+          "w": "ne",
+          "s": 1852,
+          "e": 2011
+        },
+        {
+          "w": "gerekir?\"",
+          "s": 2012,
+          "e": 2622
+        },
+        {
+          "w": "Cevap:",
+          "s": 3866,
+          "e": 4345
+        },
+        {
+          "w": "su,",
+          "s": 4534,
+          "e": 4882
+        },
+        {
+          "w": "ışık,",
+          "s": 4970,
+          "e": 5376
+        },
+        {
+          "w": "toprak,",
+          "s": 5494,
+          "e": 6046
+        },
+        {
+          "w": "sabır.",
+          "s": 6177,
+          "e": 6714
+        },
+        {
+          "w": "Çocuk",
+          "s": 7921,
+          "e": 8284
+        },
+        {
+          "w": "dört",
+          "s": 8299,
+          "e": 8633
+        },
+        {
+          "w": "kelimeyi",
+          "s": 8648,
+          "e": 9156
+        },
+        {
+          "w": "sayar.",
+          "s": 9156,
+          "e": 9650
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p20.mp3",
+      "durationMs": 9953,
+      "matchRatio": 1.0,
+      "text": "Eller yıkanır. Toprak kokusu gider. Çocuk havluyu asar. Musluk kapanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "yıkanır.",
+          "s": 587,
+          "e": 1139
+        },
+        {
+          "w": "Toprak",
+          "s": 2354,
+          "e": 2833
+        },
+        {
+          "w": "kokusu",
+          "s": 2848,
+          "e": 3327
+        },
+        {
+          "w": "gider.",
+          "s": 3328,
+          "e": 3793
+        },
+        {
+          "w": "Çocuk",
+          "s": 4970,
+          "e": 5333
+        },
+        {
+          "w": "havluyu",
+          "s": 5334,
+          "e": 5900
+        },
+        {
+          "w": "asar.",
+          "s": 5901,
+          "e": 6453
+        },
+        {
+          "w": "Musluk",
+          "s": 7688,
+          "e": 8109
+        },
+        {
+          "w": "kapanır.",
+          "s": 8110,
+          "e": 8691
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p21.mp3",
+      "durationMs": 11886,
+      "matchRatio": 1.0,
+      "text": "Tohum masalı okunur. Sayfalar yavaş çevrilir. Çocuk filiz resminde durur. Hikâye biter, umut kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Tohum",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "masalı",
+          "s": 500,
+          "e": 965
+        },
+        {
+          "w": "okunur.",
+          "s": 965,
+          "e": 1517
+        },
+        {
+          "w": "Sayfalar",
+          "s": 2747,
+          "e": 3430
+        },
+        {
+          "w": "yavaş",
+          "s": 3430,
+          "e": 3851
+        },
+        {
+          "w": "çevrilir.",
+          "s": 3851,
+          "e": 4563
+        },
+        {
+          "w": "Çocuk",
+          "s": 5741,
+          "e": 6104
+        },
+        {
+          "w": "filiz",
+          "s": 6104,
+          "e": 6510
+        },
+        {
+          "w": "resminde",
+          "s": 6511,
+          "e": 7092
+        },
+        {
+          "w": "durur.",
+          "s": 7093,
+          "e": 7485
+        },
+        {
+          "w": "Hikâye",
+          "s": 8691,
+          "e": 9228
+        },
+        {
+          "w": "biter,",
+          "s": 9229,
+          "e": 9708
+        },
+        {
+          "w": "umut",
+          "s": 9912,
+          "e": 10202
+        },
+        {
+          "w": "kalır.",
+          "s": 10218,
+          "e": 10639
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p22.mp3",
+      "durationMs": 11154,
+      "matchRatio": 1.0,
+      "text": "Teşekkür eder: toprağa, suya, güneşe. Minnet sıcaktır. Anne kucaklar. Gün kapanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Teşekkür",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "eder:",
+          "s": 645,
+          "e": 1066
+        },
+        {
+          "w": "toprağa,",
+          "s": 1285,
+          "e": 1822
+        },
+        {
+          "w": "suya,",
+          "s": 1939,
+          "e": 2375
+        },
+        {
+          "w": "güneşe.",
+          "s": 2462,
+          "e": 3014
+        },
+        {
+          "w": "Minnet",
+          "s": 4229,
+          "e": 4665
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 4665,
+          "e": 5420
+        },
+        {
+          "w": "Anne",
+          "s": 6642,
+          "e": 6961
+        },
+        {
+          "w": "kucaklar.",
+          "s": 6962,
+          "e": 7688
+        },
+        {
+          "w": "Gün",
+          "s": 8953,
+          "e": 9214
+        },
+        {
+          "w": "kapanır.",
+          "s": 9229,
+          "e": 9868
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p23.mp3",
+      "durationMs": 12147,
+      "matchRatio": 1.0,
+      "text": "Önce-sonra resmi çizilir: tohum / filiz. İki kutu yan yanadır. Çocuk farkı gösterir. Kalem bırakılır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Önce-sonra",
+          "s": 108,
+          "e": 791
+        },
+        {
+          "w": "resmi",
+          "s": 791,
+          "e": 1227
+        },
+        {
+          "w": "çizilir:",
+          "s": 1241,
+          "e": 1793
+        },
+        {
+          "w": "tohum",
+          "s": 2084,
+          "e": 2534
+        },
+        {
+          "w": "/",
+          "s": 2534,
+          "e": 2637
+        },
+        {
+          "w": "filiz.",
+          "s": 2637,
+          "e": 3174
+        },
+        {
+          "w": "İki",
+          "s": 4418,
+          "e": 4694
+        },
+        {
+          "w": "kutu",
+          "s": 4709,
+          "e": 5072
+        },
+        {
+          "w": "yan",
+          "s": 5072,
+          "e": 5377
+        },
+        {
+          "w": "yanadır.",
+          "s": 5377,
+          "e": 5987
+        },
+        {
+          "w": "Çocuk",
+          "s": 7165,
+          "e": 7528
+        },
+        {
+          "w": "farkı",
+          "s": 7529,
+          "e": 7950
+        },
+        {
+          "w": "gösterir.",
+          "s": 7950,
+          "e": 8662
+        },
+        {
+          "w": "Kalem",
+          "s": 9825,
+          "e": 10231
+        },
+        {
+          "w": "bırakılır.",
+          "s": 10232,
+          "e": 10900
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p24.mp3",
+      "durationMs": 11572,
+      "matchRatio": 1.0,
+      "text": "Arkadaşa sulama sırası verilir. Paylaşmak bakımı çoğaltır. İki çocuk gülümser. Saksı mutlu kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Arkadaşa",
+          "s": 108,
+          "e": 776
+        },
+        {
+          "w": "sulama",
+          "s": 776,
+          "e": 1226
+        },
+        {
+          "w": "sırası",
+          "s": 1227,
+          "e": 1677
+        },
+        {
+          "w": "verilir.",
+          "s": 1677,
+          "e": 2243
+        },
+        {
+          "w": "Paylaşmak",
+          "s": 3459,
+          "e": 4127
+        },
+        {
+          "w": "bakımı",
+          "s": 4142,
+          "e": 4548
+        },
+        {
+          "w": "çoğaltır.",
+          "s": 4563,
+          "e": 5275
+        },
+        {
+          "w": "İki",
+          "s": 6468,
+          "e": 6744
+        },
+        {
+          "w": "çocuk",
+          "s": 6744,
+          "e": 7107
+        },
+        {
+          "w": "gülümser.",
+          "s": 7107,
+          "e": 7775
+        },
+        {
+          "w": "Saksı",
+          "s": 8997,
+          "e": 9520
+        },
+        {
+          "w": "mutlu",
+          "s": 9520,
+          "e": 9897
+        },
+        {
+          "w": "kalır.",
+          "s": 9898,
+          "e": 10334
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p25.mp3",
+      "durationMs": 11624,
+      "matchRatio": 1.0,
+      "text": "Filiz çekilmez, koparılmaz. Saygı canlıya aittir. Çocuk ellerini cebine koyar. Kural nettir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Filiz",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "çekilmez,",
+          "s": 486,
+          "e": 1212
+        },
+        {
+          "w": "koparılmaz.",
+          "s": 1285,
+          "e": 2157
+        },
+        {
+          "w": "Saygı",
+          "s": 3343,
+          "e": 3808
+        },
+        {
+          "w": "canlıya",
+          "s": 3808,
+          "e": 4360
+        },
+        {
+          "w": "aittir.",
+          "s": 4360,
+          "e": 5072
+        },
+        {
+          "w": "Çocuk",
+          "s": 6250,
+          "e": 6584
+        },
+        {
+          "w": "ellerini",
+          "s": 6598,
+          "e": 7164
+        },
+        {
+          "w": "cebine",
+          "s": 7165,
+          "e": 7601
+        },
+        {
+          "w": "koyar.",
+          "s": 7616,
+          "e": 8081
+        },
+        {
+          "w": "Kural",
+          "s": 9375,
+          "e": 9767
+        },
+        {
+          "w": "nettir.",
+          "s": 9767,
+          "e": 10392
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p26.mp3",
+      "durationMs": 10449,
+      "matchRatio": 1.0,
+      "text": "Uyku gelir. Filiz karanlıkta da çalışır. Çocuk bunu bilerek gülümser. Yorgan çekilir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Uyku",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "gelir.",
+          "s": 427,
+          "e": 906
+        },
+        {
+          "w": "Filiz",
+          "s": 2093,
+          "e": 2485
+        },
+        {
+          "w": "karanlıkta",
+          "s": 2485,
+          "e": 3139
+        },
+        {
+          "w": "da",
+          "s": 3139,
+          "e": 3284
+        },
+        {
+          "w": "çalışır.",
+          "s": 3284,
+          "e": 3879
+        },
+        {
+          "w": "Çocuk",
+          "s": 5072,
+          "e": 5420
+        },
+        {
+          "w": "bunu",
+          "s": 5421,
+          "e": 5740
+        },
+        {
+          "w": "bilerek",
+          "s": 5741,
+          "e": 6177
+        },
+        {
+          "w": "gülümser.",
+          "s": 6177,
+          "e": 6845
+        },
+        {
+          "w": "Yorgan",
+          "s": 8081,
+          "e": 8633
+        },
+        {
+          "w": "çekilir.",
+          "s": 8633,
+          "e": 9243
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p27.mp3",
+      "durationMs": 10684,
+      "matchRatio": 1.0,
+      "text": "Çocuk fısıldar: \"Küçükken de yolculuk var.\" Filiz umuttur. İyi geceler. Oda loştur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çocuk",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "fısıldar:",
+          "s": 427,
+          "e": 1095
+        },
+        {
+          "w": "\"Küçükken",
+          "s": 1270,
+          "e": 1895
+        },
+        {
+          "w": "de",
+          "s": 1895,
+          "e": 2025
+        },
+        {
+          "w": "yolculuk",
+          "s": 2026,
+          "e": 2563
+        },
+        {
+          "w": "var.\"",
+          "s": 2564,
+          "e": 2898
+        },
+        {
+          "w": "Filiz",
+          "s": 4142,
+          "e": 4548
+        },
+        {
+          "w": "umuttur.",
+          "s": 4549,
+          "e": 5144
+        },
+        {
+          "w": "İyi",
+          "s": 6337,
+          "e": 6671
+        },
+        {
+          "w": "geceler.",
+          "s": 6671,
+          "e": 7354
+        },
+        {
+          "w": "Oda",
+          "s": 8575,
+          "e": 8865
+        },
+        {
+          "w": "loştur.",
+          "s": 8880,
+          "e": 9446
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p28.mp3",
+      "durationMs": 10057,
+      "matchRatio": 1.0,
+      "text": "Sabah bir yudum su bitkiye, bir yudum kendine verilir. İki yudum, iki özen. Gün başlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sabah",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "bir",
+          "s": 544,
+          "e": 776
+        },
+        {
+          "w": "yudum",
+          "s": 776,
+          "e": 1124
+        },
+        {
+          "w": "su",
+          "s": 1140,
+          "e": 1343
+        },
+        {
+          "w": "bitkiye,",
+          "s": 1343,
+          "e": 1909
+        },
+        {
+          "w": "bir",
+          "s": 2041,
+          "e": 2331
+        },
+        {
+          "w": "yudum",
+          "s": 2331,
+          "e": 2636
+        },
+        {
+          "w": "kendine",
+          "s": 2651,
+          "e": 3145
+        },
+        {
+          "w": "verilir.",
+          "s": 3145,
+          "e": 3697
+        },
+        {
+          "w": "İki",
+          "s": 4927,
+          "e": 5246
+        },
+        {
+          "w": "yudum,",
+          "s": 5261,
+          "e": 5697
+        },
+        {
+          "w": "iki",
+          "s": 5901,
+          "e": 6206
+        },
+        {
+          "w": "özen.",
+          "s": 6206,
+          "e": 6700
+        },
+        {
+          "w": "Gün",
+          "s": 7863,
+          "e": 8124
+        },
+        {
+          "w": "başlar.",
+          "s": 8139,
+          "e": 8764
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p29.mp3",
+      "durationMs": 12147,
+      "matchRatio": 1.0,
+      "text": "Yolculuk bitmez; büyüme sürer. Çocuk saksıya bakar. Yeşil uç biraz uzamıştır. Sevinç sessiz kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yolculuk",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "bitmez;",
+          "s": 689,
+          "e": 1314
+        },
+        {
+          "w": "büyüme",
+          "s": 1430,
+          "e": 1880
+        },
+        {
+          "w": "sürer.",
+          "s": 1881,
+          "e": 2375
+        },
+        {
+          "w": "Çocuk",
+          "s": 3604,
+          "e": 3952
+        },
+        {
+          "w": "saksıya",
+          "s": 3953,
+          "e": 4519
+        },
+        {
+          "w": "bakar.",
+          "s": 4520,
+          "e": 4999
+        },
+        {
+          "w": "Yeşil",
+          "s": 6264,
+          "e": 6743
+        },
+        {
+          "w": "uç",
+          "s": 6758,
+          "e": 6961
+        },
+        {
+          "w": "biraz",
+          "s": 7034,
+          "e": 7455
+        },
+        {
+          "w": "uzamıştır.",
+          "s": 7456,
+          "e": 8197
+        },
+        {
+          "w": "Sevinç",
+          "s": 9404,
+          "e": 9883
+        },
+        {
+          "w": "sessiz",
+          "s": 9883,
+          "e": 10449
+        },
+        {
+          "w": "kalır.",
+          "s": 10450,
+          "e": 10871
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_kucukler_tohum_yolculugu/tr/audio/p30.mp3",
+      "durationMs": 10580,
+      "matchRatio": 1.0,
+      "text": "Filiz umuttur. İyi geceler, küçük bahçıvan. Toprak dinlenir. Yıldızlar yanar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Filiz",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "umuttur.",
+          "s": 515,
+          "e": 1110
+        },
+        {
+          "w": "İyi",
+          "s": 2311,
+          "e": 2601
+        },
+        {
+          "w": "geceler,",
+          "s": 2601,
+          "e": 3226
+        },
+        {
+          "w": "küçük",
+          "s": 3357,
+          "e": 3749
+        },
+        {
+          "w": "bahçıvan.",
+          "s": 3750,
+          "e": 4462
+        },
+        {
+          "w": "Toprak",
+          "s": 5668,
+          "e": 6147
+        },
+        {
+          "w": "dinlenir.",
+          "s": 6162,
+          "e": 6801
+        },
+        {
+          "w": "Yıldızlar",
+          "s": 7994,
+          "e": 8822
+        },
+        {
+          "w": "yanar.",
+          "s": 8822,
+          "e": 9287
+        }
+      ]
+    }
+  ]
+}

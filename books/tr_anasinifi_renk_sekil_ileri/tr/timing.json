@@ -1,0 +1,2069 @@
+{
+  "bookId": "tr_anasinifi_renk_sekil_ileri",
+  "language": "tr",
+  "title": "Renk ve Şekil İleri",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p01.mp3",
+      "durationMs": 15491,
+      "matchRatio": 1.0,
+      "text": "Elina sabah ileri şekil kutusunu açar. Dikdörtgen, oval, beşgen kartları parlar. Öğretmen der: \"Bugün şekilleri derinleştireceğiz.\" Elina masaya oturur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Elina",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "sabah",
+          "s": 500,
+          "e": 906
+        },
+        {
+          "w": "ileri",
+          "s": 922,
+          "e": 1256
+        },
+        {
+          "w": "şekil",
+          "s": 1256,
+          "e": 1633
+        },
+        {
+          "w": "kutusunu",
+          "s": 1634,
+          "e": 2157
+        },
+        {
+          "w": "açar.",
+          "s": 2157,
+          "e": 2593
+        },
+        {
+          "w": "Dikdörtgen,",
+          "s": 3837,
+          "e": 4694
+        },
+        {
+          "w": "oval,",
+          "s": 4811,
+          "e": 5247
+        },
+        {
+          "w": "beşgen",
+          "s": 5319,
+          "e": 5856
+        },
+        {
+          "w": "kartları",
+          "s": 5857,
+          "e": 6380
+        },
+        {
+          "w": "parlar.",
+          "s": 6380,
+          "e": 6932
+        },
+        {
+          "w": "Öğretmen",
+          "s": 8183,
+          "e": 8793
+        },
+        {
+          "w": "der:",
+          "s": 8793,
+          "e": 9098
+        },
+        {
+          "w": "\"Bugün",
+          "s": 9331,
+          "e": 9737
+        },
+        {
+          "w": "şekilleri",
+          "s": 9738,
+          "e": 10304
+        },
+        {
+          "w": "derinleştireceğiz.\"",
+          "s": 10305,
+          "e": 11598
+        },
+        {
+          "w": "Elina",
+          "s": 12848,
+          "e": 13254
+        },
+        {
+          "w": "masaya",
+          "s": 13255,
+          "e": 13720
+        },
+        {
+          "w": "oturur.",
+          "s": 13735,
+          "e": 14229
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p02.mp3",
+      "durationMs": 10449,
+      "matchRatio": 1.0,
+      "text": "Dikdörtgen: dört kenar, karşı kenarlar eşit. Elina kapıyı gösterir. Kapı, dikdörtgene benzer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dikdörtgen:",
+          "s": 108,
+          "e": 1009
+        },
+        {
+          "w": "dört",
+          "s": 1154,
+          "e": 1473
+        },
+        {
+          "w": "kenar,",
+          "s": 1488,
+          "e": 1938
+        },
+        {
+          "w": "karşı",
+          "s": 2041,
+          "e": 2506
+        },
+        {
+          "w": "kenarlar",
+          "s": 2506,
+          "e": 3087
+        },
+        {
+          "w": "eşit.",
+          "s": 3087,
+          "e": 3435
+        },
+        {
+          "w": "Elina",
+          "s": 4680,
+          "e": 5057
+        },
+        {
+          "w": "kapıyı",
+          "s": 5058,
+          "e": 5479
+        },
+        {
+          "w": "gösterir.",
+          "s": 5479,
+          "e": 6191
+        },
+        {
+          "w": "Kapı,",
+          "s": 7354,
+          "e": 7702
+        },
+        {
+          "w": "dikdörtgene",
+          "s": 7776,
+          "e": 8589
+        },
+        {
+          "w": "benzer.",
+          "s": 8590,
+          "e": 9171
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p03.mp3",
+      "durationMs": 10658,
+      "matchRatio": 1.0,
+      "text": "Oval yumurtaya benzer. Elina yumurtayı ezer gibi tutmaz, çizer. Oval, dairenin uzamış hâlidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Oval",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "yumurtaya",
+          "s": 500,
+          "e": 1125
+        },
+        {
+          "w": "benzer.",
+          "s": 1125,
+          "e": 1735
+        },
+        {
+          "w": "Elina",
+          "s": 2979,
+          "e": 3371
+        },
+        {
+          "w": "yumurtayı",
+          "s": 3372,
+          "e": 4011
+        },
+        {
+          "w": "ezer",
+          "s": 4011,
+          "e": 4447
+        },
+        {
+          "w": "gibi",
+          "s": 4447,
+          "e": 4679
+        },
+        {
+          "w": "tutmaz,",
+          "s": 4694,
+          "e": 5246
+        },
+        {
+          "w": "çizer.",
+          "s": 5319,
+          "e": 5842
+        },
+        {
+          "w": "Oval,",
+          "s": 7063,
+          "e": 7513
+        },
+        {
+          "w": "dairenin",
+          "s": 7572,
+          "e": 8240
+        },
+        {
+          "w": "uzamış",
+          "s": 8255,
+          "e": 8763
+        },
+        {
+          "w": "hâlidir.",
+          "s": 8764,
+          "e": 9345
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p04.mp3",
+      "durationMs": 11860,
+      "matchRatio": 1.0,
+      "text": "Beşgen: beş kenar. Elina parmakla sayar. Kenarları yavaşça izler. Sayı, şekli kilitler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Beşgen:",
+          "s": 108,
+          "e": 820
+        },
+        {
+          "w": "beş",
+          "s": 1009,
+          "e": 1372
+        },
+        {
+          "w": "kenar.",
+          "s": 1387,
+          "e": 1852
+        },
+        {
+          "w": "Elina",
+          "s": 3095,
+          "e": 3501
+        },
+        {
+          "w": "parmakla",
+          "s": 3517,
+          "e": 4156
+        },
+        {
+          "w": "sayar.",
+          "s": 4156,
+          "e": 4664
+        },
+        {
+          "w": "Kenarları",
+          "s": 5915,
+          "e": 6569
+        },
+        {
+          "w": "yavaşça",
+          "s": 6569,
+          "e": 7194
+        },
+        {
+          "w": "izler.",
+          "s": 7194,
+          "e": 7775
+        },
+        {
+          "w": "Sayı,",
+          "s": 9011,
+          "e": 9432
+        },
+        {
+          "w": "şekli",
+          "s": 9491,
+          "e": 9927
+        },
+        {
+          "w": "kilitler.",
+          "s": 9941,
+          "e": 10595
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p05.mp3",
+      "durationMs": 11076,
+      "matchRatio": 1.0,
+      "text": "Kırmızı dikdörtgen kart seçilir. Elina rengi söyler, şekli söyler: \"kırmızı dikdörtgen\". İki bilgi birleşir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kırmızı",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "dikdörtgen",
+          "s": 587,
+          "e": 1357
+        },
+        {
+          "w": "kart",
+          "s": 1358,
+          "e": 1677
+        },
+        {
+          "w": "seçilir.",
+          "s": 1677,
+          "e": 2287
+        },
+        {
+          "w": "Elina",
+          "s": 3488,
+          "e": 3880
+        },
+        {
+          "w": "rengi",
+          "s": 3880,
+          "e": 4243
+        },
+        {
+          "w": "söyler,",
+          "s": 4244,
+          "e": 4810
+        },
+        {
+          "w": "şekli",
+          "s": 4927,
+          "e": 5304
+        },
+        {
+          "w": "söyler:",
+          "s": 5305,
+          "e": 5857
+        },
+        {
+          "w": "\"kırmızı",
+          "s": 6061,
+          "e": 6540
+        },
+        {
+          "w": "dikdörtgen\".",
+          "s": 6540,
+          "e": 7412
+        },
+        {
+          "w": "İki",
+          "s": 8561,
+          "e": 8822
+        },
+        {
+          "w": "bilgi",
+          "s": 8837,
+          "e": 9214
+        },
+        {
+          "w": "birleşir.",
+          "s": 9215,
+          "e": 9854
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p06.mp3",
+      "durationMs": 10109,
+      "matchRatio": 1.0,
+      "text": "Mavi oval kart gelir. Elina gökyüzündeki balona benzetir. Benzetme, hafızayı güçlendirir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mavi",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "oval",
+          "s": 602,
+          "e": 979
+        },
+        {
+          "w": "kart",
+          "s": 980,
+          "e": 1314
+        },
+        {
+          "w": "gelir.",
+          "s": 1329,
+          "e": 1794
+        },
+        {
+          "w": "Elina",
+          "s": 2979,
+          "e": 3356
+        },
+        {
+          "w": "gökyüzündeki",
+          "s": 3357,
+          "e": 4200
+        },
+        {
+          "w": "balona",
+          "s": 4200,
+          "e": 4606
+        },
+        {
+          "w": "benzetir.",
+          "s": 4607,
+          "e": 5319
+        },
+        {
+          "w": "Benzetme,",
+          "s": 6598,
+          "e": 7368
+        },
+        {
+          "w": "hafızayı",
+          "s": 7441,
+          "e": 8022
+        },
+        {
+          "w": "güçlendirir.",
+          "s": 8023,
+          "e": 8909
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p07.mp3",
+      "durationMs": 10501,
+      "matchRatio": 1.0,
+      "text": "Sarı beşgen nadirdir. Elina sınıfında arar, bulamayınca çizer. Yoksa üretmek, bilimin yoludur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sarı",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "beşgen",
+          "s": 442,
+          "e": 994
+        },
+        {
+          "w": "nadirdir.",
+          "s": 994,
+          "e": 1749
+        },
+        {
+          "w": "Elina",
+          "s": 2979,
+          "e": 3371
+        },
+        {
+          "w": "sınıfında",
+          "s": 3372,
+          "e": 4011
+        },
+        {
+          "w": "arar,",
+          "s": 4011,
+          "e": 4461
+        },
+        {
+          "w": "bulamayınca",
+          "s": 4607,
+          "e": 5319
+        },
+        {
+          "w": "çizer.",
+          "s": 5319,
+          "e": 5856
+        },
+        {
+          "w": "Yoksa",
+          "s": 7078,
+          "e": 7514
+        },
+        {
+          "w": "üretmek,",
+          "s": 7514,
+          "e": 8124
+        },
+        {
+          "w": "bilimin",
+          "s": 8255,
+          "e": 8720
+        },
+        {
+          "w": "yoludur.",
+          "s": 8720,
+          "e": 9243
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p08.mp3",
+      "durationMs": 10005,
+      "matchRatio": 1.0,
+      "text": "Eşleştirme: renk bir kutu, şekil başka kutu. Elina kartları ayırır. Ayırmak, düşünmektir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eşleştirme:",
+          "s": 108,
+          "e": 1023
+        },
+        {
+          "w": "renk",
+          "s": 1227,
+          "e": 1575
+        },
+        {
+          "w": "bir",
+          "s": 1576,
+          "e": 1721
+        },
+        {
+          "w": "kutu,",
+          "s": 1721,
+          "e": 2084
+        },
+        {
+          "w": "şekil",
+          "s": 2186,
+          "e": 2578
+        },
+        {
+          "w": "başka",
+          "s": 2579,
+          "e": 2927
+        },
+        {
+          "w": "kutu.",
+          "s": 2927,
+          "e": 3304
+        },
+        {
+          "w": "Elina",
+          "s": 4491,
+          "e": 4883
+        },
+        {
+          "w": "kartları",
+          "s": 4883,
+          "e": 5464
+        },
+        {
+          "w": "ayırır.",
+          "s": 5465,
+          "e": 6017
+        },
+        {
+          "w": "Ayırmak,",
+          "s": 7223,
+          "e": 7775
+        },
+        {
+          "w": "düşünmektir.",
+          "s": 7848,
+          "e": 8763
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p09.mp3",
+      "durationMs": 10449,
+      "matchRatio": 1.0,
+      "text": "Pencerede dikdörtgen cam, yuvarlak kol düğmesi. Elina ikisini tarif eder. Ev, şekil müzesidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pencerede",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "dikdörtgen",
+          "s": 718,
+          "e": 1430
+        },
+        {
+          "w": "cam,",
+          "s": 1430,
+          "e": 1793
+        },
+        {
+          "w": "yuvarlak",
+          "s": 1968,
+          "e": 2505
+        },
+        {
+          "w": "kol",
+          "s": 2520,
+          "e": 2752
+        },
+        {
+          "w": "düğmesi.",
+          "s": 2753,
+          "e": 3363
+        },
+        {
+          "w": "Elina",
+          "s": 4563,
+          "e": 4969
+        },
+        {
+          "w": "ikisini",
+          "s": 4985,
+          "e": 5566
+        },
+        {
+          "w": "tarif",
+          "s": 5566,
+          "e": 6031
+        },
+        {
+          "w": "eder.",
+          "s": 6031,
+          "e": 6452
+        },
+        {
+          "w": "Ev,",
+          "s": 7659,
+          "e": 7920
+        },
+        {
+          "w": "şekil",
+          "s": 7994,
+          "e": 8473
+        },
+        {
+          "w": "müzesidir.",
+          "s": 8473,
+          "e": 9214
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p10.mp3",
+      "durationMs": 9900,
+      "matchRatio": 1.0,
+      "text": "Üç şekli üst üste kolajlar: dikdörtgen zemin, oval pencere, beşgen çatı hayali. Tutkal az sürülür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Üç",
+          "s": 108,
+          "e": 253
+        },
+        {
+          "w": "şekli",
+          "s": 311,
+          "e": 703
+        },
+        {
+          "w": "üst",
+          "s": 704,
+          "e": 994
+        },
+        {
+          "w": "üste",
+          "s": 994,
+          "e": 1299
+        },
+        {
+          "w": "kolajlar:",
+          "s": 1300,
+          "e": 2012
+        },
+        {
+          "w": "dikdörtgen",
+          "s": 2244,
+          "e": 2985
+        },
+        {
+          "w": "zemin,",
+          "s": 2986,
+          "e": 3436
+        },
+        {
+          "w": "oval",
+          "s": 3596,
+          "e": 3944
+        },
+        {
+          "w": "pencere,",
+          "s": 3945,
+          "e": 4526
+        },
+        {
+          "w": "beşgen",
+          "s": 4672,
+          "e": 5209
+        },
+        {
+          "w": "çatı",
+          "s": 5209,
+          "e": 5499
+        },
+        {
+          "w": "hayali.",
+          "s": 5500,
+          "e": 6066
+        },
+        {
+          "w": "Tutkal",
+          "s": 7398,
+          "e": 7877
+        },
+        {
+          "w": "az",
+          "s": 7877,
+          "e": 8124
+        },
+        {
+          "w": "sürülür.",
+          "s": 8125,
+          "e": 8677
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p11.mp3",
+      "durationMs": 9326,
+      "matchRatio": 1.0,
+      "text": "Elina anlatır: \"Dikdörtgen kapı gibi.\" Arkadaş ovali anlatır. Dil, şekli taşır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Elina",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "anlatır:",
+          "s": 500,
+          "e": 1081
+        },
+        {
+          "w": "\"Dikdörtgen",
+          "s": 1285,
+          "e": 2040
+        },
+        {
+          "w": "kapı",
+          "s": 2041,
+          "e": 2317
+        },
+        {
+          "w": "gibi.\"",
+          "s": 2317,
+          "e": 2694
+        },
+        {
+          "w": "Arkadaş",
+          "s": 3895,
+          "e": 4549
+        },
+        {
+          "w": "ovali",
+          "s": 4563,
+          "e": 4940
+        },
+        {
+          "w": "anlatır.",
+          "s": 4941,
+          "e": 5566
+        },
+        {
+          "w": "Dil,",
+          "s": 6758,
+          "e": 7135
+        },
+        {
+          "w": "şekli",
+          "s": 7209,
+          "e": 7630
+        },
+        {
+          "w": "taşır.",
+          "s": 7630,
+          "e": 8109
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p12.mp3",
+      "durationMs": 12382,
+      "matchRatio": 1.0,
+      "text": "Gizli şekil avı: kitapta oval etiket. Elina bulur. \"İşte!\" diye fısıldar. Dikkat ödüllenir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gizli",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "şekil",
+          "s": 486,
+          "e": 892
+        },
+        {
+          "w": "avı:",
+          "s": 893,
+          "e": 1169
+        },
+        {
+          "w": "kitapta",
+          "s": 1358,
+          "e": 1924
+        },
+        {
+          "w": "oval",
+          "s": 1939,
+          "e": 2316
+        },
+        {
+          "w": "etiket.",
+          "s": 2317,
+          "e": 2796
+        },
+        {
+          "w": "Elina",
+          "s": 3997,
+          "e": 4433
+        },
+        {
+          "w": "bulur.",
+          "s": 4433,
+          "e": 4869
+        },
+        {
+          "w": "\"İşte!\"",
+          "s": 6090,
+          "e": 6540
+        },
+        {
+          "w": "diye",
+          "s": 7718,
+          "e": 8037
+        },
+        {
+          "w": "fısıldar.",
+          "s": 8037,
+          "e": 8749
+        },
+        {
+          "w": "Dikkat",
+          "s": 9970,
+          "e": 10420
+        },
+        {
+          "w": "ödüllenir.",
+          "s": 10436,
+          "e": 11148
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p13.mp3",
+      "durationMs": 10736,
+      "matchRatio": 1.0,
+      "text": "Şarkı: \"Dikdörtgen uzun, oval yumuşak, beşgen beş…\" Elina el çırpar. Ritim isimleri yapıştırır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Şarkı:",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "\"Dikdörtgen",
+          "s": 805,
+          "e": 1575
+        },
+        {
+          "w": "uzun,",
+          "s": 1576,
+          "e": 1997
+        },
+        {
+          "w": "oval",
+          "s": 2128,
+          "e": 2491
+        },
+        {
+          "w": "yumuşak,",
+          "s": 2491,
+          "e": 3014
+        },
+        {
+          "w": "beşgen",
+          "s": 3131,
+          "e": 3697
+        },
+        {
+          "w": "beş…\"",
+          "s": 3698,
+          "e": 4046
+        },
+        {
+          "w": "Elina",
+          "s": 5261,
+          "e": 5682
+        },
+        {
+          "w": "el",
+          "s": 5697,
+          "e": 5973
+        },
+        {
+          "w": "çırpar.",
+          "s": 5973,
+          "e": 6554
+        },
+        {
+          "w": "Ritim",
+          "s": 7790,
+          "e": 8196
+        },
+        {
+          "w": "isimleri",
+          "s": 8197,
+          "e": 8749
+        },
+        {
+          "w": "yapıştırır.",
+          "s": 8750,
+          "e": 9520
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p14.mp3",
+      "durationMs": 8986,
+      "matchRatio": 1.0,
+      "text": "Öğretmen sorar: \"Beşgenin kaç kenarı var?\" Elina: \"Beş!\" Cevap nettir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "sorar:",
+          "s": 718,
+          "e": 1183
+        },
+        {
+          "w": "\"Beşgenin",
+          "s": 1430,
+          "e": 2069
+        },
+        {
+          "w": "kaç",
+          "s": 2070,
+          "e": 2375
+        },
+        {
+          "w": "kenarı",
+          "s": 2404,
+          "e": 2810
+        },
+        {
+          "w": "var?\"",
+          "s": 2811,
+          "e": 3116
+        },
+        {
+          "w": "Elina:",
+          "s": 4375,
+          "e": 4869
+        },
+        {
+          "w": "\"Beş!\"",
+          "s": 5043,
+          "e": 5551
+        },
+        {
+          "w": "Cevap",
+          "s": 6671,
+          "e": 7121
+        },
+        {
+          "w": "nettir.",
+          "s": 7165,
+          "e": 7760
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p15.mp3",
+      "durationMs": 11154,
+      "matchRatio": 1.0,
+      "text": "Kartlar toplanır. Her şeklin yeri bellidir. Elina kutuları rafta dizer. Düzen oyunu bitirir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kartlar",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "toplanır.",
+          "s": 689,
+          "e": 1357
+        },
+        {
+          "w": "Her",
+          "s": 2572,
+          "e": 2848
+        },
+        {
+          "w": "şeklin",
+          "s": 2848,
+          "e": 3356
+        },
+        {
+          "w": "yeri",
+          "s": 3357,
+          "e": 3633
+        },
+        {
+          "w": "bellidir.",
+          "s": 3633,
+          "e": 4301
+        },
+        {
+          "w": "Elina",
+          "s": 5494,
+          "e": 5871
+        },
+        {
+          "w": "kutuları",
+          "s": 5886,
+          "e": 6365
+        },
+        {
+          "w": "rafta",
+          "s": 6366,
+          "e": 6787
+        },
+        {
+          "w": "dizer.",
+          "s": 6787,
+          "e": 7310
+        },
+        {
+          "w": "Düzen",
+          "s": 8531,
+          "e": 8937
+        },
+        {
+          "w": "oyunu",
+          "s": 8953,
+          "e": 9301
+        },
+        {
+          "w": "bitirir.",
+          "s": 9302,
+          "e": 9897
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p16.mp3",
+      "durationMs": 8307,
+      "matchRatio": 1.0,
+      "text": "Eve dönünce tabakta oval zeytin, peçetede dikdörtgen görür. \"Ev de sınıf,\" diye güler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eve",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "dönünce",
+          "s": 369,
+          "e": 834
+        },
+        {
+          "w": "tabakta",
+          "s": 834,
+          "e": 1342
+        },
+        {
+          "w": "oval",
+          "s": 1343,
+          "e": 1720
+        },
+        {
+          "w": "zeytin,",
+          "s": 1721,
+          "e": 2302
+        },
+        {
+          "w": "peçetede",
+          "s": 2375,
+          "e": 2956
+        },
+        {
+          "w": "dikdörtgen",
+          "s": 2956,
+          "e": 3639
+        },
+        {
+          "w": "görür.",
+          "s": 3654,
+          "e": 4075
+        },
+        {
+          "w": "\"Ev",
+          "s": 5276,
+          "e": 5464
+        },
+        {
+          "w": "de",
+          "s": 5537,
+          "e": 5711
+        },
+        {
+          "w": "sınıf,\"",
+          "s": 5712,
+          "e": 6162
+        },
+        {
+          "w": "diye",
+          "s": 6250,
+          "e": 6613
+        },
+        {
+          "w": "güler.",
+          "s": 6613,
+          "e": 7063
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p17.mp3",
+      "durationMs": 8020,
+      "matchRatio": 1.0,
+      "text": "Anne ile şekil fotoğrafı: kapı, yumurta, trafik levhası. Elina albüme bakar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Anne",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "ile",
+          "s": 442,
+          "e": 630
+        },
+        {
+          "w": "şekil",
+          "s": 631,
+          "e": 1008
+        },
+        {
+          "w": "fotoğrafı:",
+          "s": 1009,
+          "e": 1692
+        },
+        {
+          "w": "kapı,",
+          "s": 1895,
+          "e": 2301
+        },
+        {
+          "w": "yumurta,",
+          "s": 2433,
+          "e": 2999
+        },
+        {
+          "w": "trafik",
+          "s": 3073,
+          "e": 3479
+        },
+        {
+          "w": "levhası.",
+          "s": 3494,
+          "e": 4075
+        },
+        {
+          "w": "Elina",
+          "s": 5290,
+          "e": 5696
+        },
+        {
+          "w": "albüme",
+          "s": 5697,
+          "e": 6205
+        },
+        {
+          "w": "bakar.",
+          "s": 6206,
+          "e": 6685
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p18.mp3",
+      "durationMs": 9352,
+      "matchRatio": 1.0,
+      "text": "Şekil kitabı açılır. Sayfalar yavaş çevrilir. Elina beşgeni parmağıyla gösterir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Şekil",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "kitabı",
+          "s": 587,
+          "e": 1023
+        },
+        {
+          "w": "açılır.",
+          "s": 1023,
+          "e": 1560
+        },
+        {
+          "w": "Sayfalar",
+          "s": 2776,
+          "e": 3459
+        },
+        {
+          "w": "yavaş",
+          "s": 3459,
+          "e": 3880
+        },
+        {
+          "w": "çevrilir.",
+          "s": 3880,
+          "e": 4592
+        },
+        {
+          "w": "Elina",
+          "s": 5770,
+          "e": 6162
+        },
+        {
+          "w": "beşgeni",
+          "s": 6162,
+          "e": 6728
+        },
+        {
+          "w": "parmağıyla",
+          "s": 6744,
+          "e": 7441
+        },
+        {
+          "w": "gösterir.",
+          "s": 7441,
+          "e": 8124
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p19.mp3",
+      "durationMs": 10240,
+      "matchRatio": 1.0,
+      "text": "Yatmadan önce üç şekli havada çizer. Parmak yorgun ama mutludur. \"Yarın yine,\" diye fısıldar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yatmadan",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "önce",
+          "s": 747,
+          "e": 1139
+        },
+        {
+          "w": "üç",
+          "s": 1154,
+          "e": 1372
+        },
+        {
+          "w": "şekli",
+          "s": 1387,
+          "e": 1808
+        },
+        {
+          "w": "havada",
+          "s": 1808,
+          "e": 2185
+        },
+        {
+          "w": "çizer.",
+          "s": 2186,
+          "e": 2723
+        },
+        {
+          "w": "Parmak",
+          "s": 3953,
+          "e": 4418
+        },
+        {
+          "w": "yorgun",
+          "s": 4433,
+          "e": 4941
+        },
+        {
+          "w": "ama",
+          "s": 4985,
+          "e": 5232
+        },
+        {
+          "w": "mutludur.",
+          "s": 5232,
+          "e": 5827
+        },
+        {
+          "w": "\"Yarın",
+          "s": 7034,
+          "e": 7411
+        },
+        {
+          "w": "yine,\"",
+          "s": 7427,
+          "e": 7877
+        },
+        {
+          "w": "diye",
+          "s": 7950,
+          "e": 8298
+        },
+        {
+          "w": "fısıldar.",
+          "s": 8299,
+          "e": 8982
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p20.mp3",
+      "durationMs": 9064,
+      "matchRatio": 1.0,
+      "text": "Yıldız sivridir. Beşgene benzer ama değildir. \"Fark bilmektir,\" der Elina.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yıldız",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "sivridir.",
+          "s": 645,
+          "e": 1328
+        },
+        {
+          "w": "Beşgene",
+          "s": 2500,
+          "e": 3081
+        },
+        {
+          "w": "benzer",
+          "s": 3081,
+          "e": 3633
+        },
+        {
+          "w": "ama",
+          "s": 3648,
+          "e": 3895
+        },
+        {
+          "w": "değildir.",
+          "s": 3895,
+          "e": 4534
+        },
+        {
+          "w": "\"Fark",
+          "s": 5799,
+          "e": 6147
+        },
+        {
+          "w": "bilmektir,\"",
+          "s": 6162,
+          "e": 6917
+        },
+        {
+          "w": "der",
+          "s": 7020,
+          "e": 7354
+        },
+        {
+          "w": "Elina.",
+          "s": 7354,
+          "e": 7804
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p21.mp3",
+      "durationMs": 10318,
+      "matchRatio": 1.0,
+      "text": "Eller yıkanır. Etkinlik biter. Elina havluyu asar. Sabun kokusu yayılır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "yıkanır.",
+          "s": 587,
+          "e": 1139
+        },
+        {
+          "w": "Etkinlik",
+          "s": 2354,
+          "e": 2949
+        },
+        {
+          "w": "biter.",
+          "s": 2965,
+          "e": 3488
+        },
+        {
+          "w": "Elina",
+          "s": 4709,
+          "e": 5130
+        },
+        {
+          "w": "havluyu",
+          "s": 5130,
+          "e": 5696
+        },
+        {
+          "w": "asar.",
+          "s": 5697,
+          "e": 6234
+        },
+        {
+          "w": "Sabun",
+          "s": 7514,
+          "e": 7950
+        },
+        {
+          "w": "kokusu",
+          "s": 7965,
+          "e": 8473
+        },
+        {
+          "w": "yayılır.",
+          "s": 8473,
+          "e": 9054
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p22.mp3",
+      "durationMs": 8098,
+      "matchRatio": 1.0,
+      "text": "Elina teşekkür eder: kartlara, kapıya, öğretmene. \"Şekiller her yerde,\" der.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Elina",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "teşekkür",
+          "s": 500,
+          "e": 1081
+        },
+        {
+          "w": "eder:",
+          "s": 1081,
+          "e": 1473
+        },
+        {
+          "w": "kartlara,",
+          "s": 1677,
+          "e": 2287
+        },
+        {
+          "w": "kapıya,",
+          "s": 2375,
+          "e": 2840
+        },
+        {
+          "w": "öğretmene.",
+          "s": 2956,
+          "e": 3624
+        },
+        {
+          "w": "\"Şekiller",
+          "s": 4825,
+          "e": 5537
+        },
+        {
+          "w": "her",
+          "s": 5537,
+          "e": 5856
+        },
+        {
+          "w": "yerde,\"",
+          "s": 5857,
+          "e": 6380
+        },
+        {
+          "w": "der.",
+          "s": 6468,
+          "e": 6889
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p23.mp3",
+      "durationMs": 8490,
+      "matchRatio": 1.0,
+      "text": "Yarın için renkli çorap seçer: biri kırmızı, biri mavi. Renk, ayakta da vardır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yarın",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "için",
+          "s": 486,
+          "e": 791
+        },
+        {
+          "w": "renkli",
+          "s": 791,
+          "e": 1241
+        },
+        {
+          "w": "çorap",
+          "s": 1241,
+          "e": 1604
+        },
+        {
+          "w": "seçer:",
+          "s": 1619,
+          "e": 2127
+        },
+        {
+          "w": "biri",
+          "s": 2375,
+          "e": 2694
+        },
+        {
+          "w": "kırmızı,",
+          "s": 2709,
+          "e": 3304
+        },
+        {
+          "w": "biri",
+          "s": 3451,
+          "e": 3785
+        },
+        {
+          "w": "mavi.",
+          "s": 3785,
+          "e": 4293
+        },
+        {
+          "w": "Renk,",
+          "s": 5523,
+          "e": 5944
+        },
+        {
+          "w": "ayakta",
+          "s": 6104,
+          "e": 6554
+        },
+        {
+          "w": "da",
+          "s": 6555,
+          "e": 6714
+        },
+        {
+          "w": "vardır.",
+          "s": 6715,
+          "e": 7296
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p24.mp3",
+      "durationMs": 9665,
+      "matchRatio": 1.0,
+      "text": "Gözler kapanır. Dikdörtgen, oval, beşgen rüyaya dizilir. Elina uykuya kayar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gözler",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "kapanır.",
+          "s": 689,
+          "e": 1255
+        },
+        {
+          "w": "Dikdörtgen,",
+          "s": 2470,
+          "e": 3371
+        },
+        {
+          "w": "oval,",
+          "s": 3517,
+          "e": 3967
+        },
+        {
+          "w": "beşgen",
+          "s": 4055,
+          "e": 4607
+        },
+        {
+          "w": "rüyaya",
+          "s": 4607,
+          "e": 5086
+        },
+        {
+          "w": "dizilir.",
+          "s": 5087,
+          "e": 5697
+        },
+        {
+          "w": "Elina",
+          "s": 6904,
+          "e": 7325
+        },
+        {
+          "w": "uykuya",
+          "s": 7354,
+          "e": 7862
+        },
+        {
+          "w": "kayar.",
+          "s": 7877,
+          "e": 8356
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p25.mp3",
+      "durationMs": 9561,
+      "matchRatio": 1.0,
+      "text": "Rüzgâr pencerede uğuldar. Elina fısıldar: \"Şekiller konuşur.\" Bilgi yerleşmiştir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Rüzgâr",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "pencerede",
+          "s": 660,
+          "e": 1328
+        },
+        {
+          "w": "uğuldar.",
+          "s": 1329,
+          "e": 1895
+        },
+        {
+          "w": "Elina",
+          "s": 3168,
+          "e": 3560
+        },
+        {
+          "w": "fısıldar:",
+          "s": 3561,
+          "e": 4244
+        },
+        {
+          "w": "\"Şekiller",
+          "s": 4389,
+          "e": 5072
+        },
+        {
+          "w": "konuşur.\"",
+          "s": 5072,
+          "e": 5609
+        },
+        {
+          "w": "Bilgi",
+          "s": 6802,
+          "e": 7238
+        },
+        {
+          "w": "yerleşmiştir.",
+          "s": 7238,
+          "e": 8328
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p26.mp3",
+      "durationMs": 7079,
+      "matchRatio": 1.0,
+      "text": "Çantaya küçük şekil kartı konur. Hatırlatıcı, sessiz öğretmendir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çantaya",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "küçük",
+          "s": 645,
+          "e": 1008
+        },
+        {
+          "w": "şekil",
+          "s": 1009,
+          "e": 1415
+        },
+        {
+          "w": "kartı",
+          "s": 1416,
+          "e": 1822
+        },
+        {
+          "w": "konur.",
+          "s": 1823,
+          "e": 2259
+        },
+        {
+          "w": "Hatırlatıcı,",
+          "s": 3488,
+          "e": 4389
+        },
+        {
+          "w": "sessiz",
+          "s": 4476,
+          "e": 5013
+        },
+        {
+          "w": "öğretmendir.",
+          "s": 5014,
+          "e": 5871
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p27.mp3",
+      "durationMs": 7915,
+      "matchRatio": 1.0,
+      "text": "Gözlem kalpte yerini bulur; şekiller rüyaya dizilir. İyi geceler, Elina.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gözlem",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "kalpte",
+          "s": 660,
+          "e": 1110
+        },
+        {
+          "w": "yerini",
+          "s": 1111,
+          "e": 1474
+        },
+        {
+          "w": "bulur;",
+          "s": 1474,
+          "e": 1851
+        },
+        {
+          "w": "şekiller",
+          "s": 2041,
+          "e": 2724
+        },
+        {
+          "w": "rüyaya",
+          "s": 2724,
+          "e": 3160
+        },
+        {
+          "w": "dizilir.",
+          "s": 3160,
+          "e": 3770
+        },
+        {
+          "w": "İyi",
+          "s": 4985,
+          "e": 5319
+        },
+        {
+          "w": "geceler,",
+          "s": 5319,
+          "e": 5987
+        },
+        {
+          "w": "Elina.",
+          "s": 6206,
+          "e": 6642
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p28.mp3",
+      "durationMs": 8803,
+      "matchRatio": 1.0,
+      "text": "Ay oval gibi parlar. Kartlar dinlenir. İyi geceler, küçük gözlemci.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ay",
+          "s": 108,
+          "e": 282
+        },
+        {
+          "w": "oval",
+          "s": 340,
+          "e": 761
+        },
+        {
+          "w": "gibi",
+          "s": 762,
+          "e": 1038
+        },
+        {
+          "w": "parlar.",
+          "s": 1052,
+          "e": 1618
+        },
+        {
+          "w": "Kartlar",
+          "s": 2906,
+          "e": 3487
+        },
+        {
+          "w": "dinlenir.",
+          "s": 3488,
+          "e": 4127
+        },
+        {
+          "w": "İyi",
+          "s": 5319,
+          "e": 5609
+        },
+        {
+          "w": "geceler,",
+          "s": 5610,
+          "e": 6235
+        },
+        {
+          "w": "küçük",
+          "s": 6351,
+          "e": 6743
+        },
+        {
+          "w": "gözlemci.",
+          "s": 6758,
+          "e": 7542
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p29.mp3",
+      "durationMs": 9587,
+      "matchRatio": 1.0,
+      "text": "Sabah için ileri kutu hazırlanır. Kapak düzgün kapanır. Hazırlık, keşfi kolaylaştırır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sabah",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "için",
+          "s": 529,
+          "e": 892
+        },
+        {
+          "w": "ileri",
+          "s": 907,
+          "e": 1255
+        },
+        {
+          "w": "kutu",
+          "s": 1270,
+          "e": 1546
+        },
+        {
+          "w": "hazırlanır.",
+          "s": 1547,
+          "e": 2302
+        },
+        {
+          "w": "Kapak",
+          "s": 3517,
+          "e": 3923
+        },
+        {
+          "w": "düzgün",
+          "s": 3938,
+          "e": 4388
+        },
+        {
+          "w": "kapanır.",
+          "s": 4389,
+          "e": 4970
+        },
+        {
+          "w": "Hazırlık,",
+          "s": 6177,
+          "e": 6787
+        },
+        {
+          "w": "keşfi",
+          "s": 6904,
+          "e": 7310
+        },
+        {
+          "w": "kolaylaştırır.",
+          "s": 7311,
+          "e": 8372
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_anasinifi_renk_sekil_ileri/tr/audio/p30.mp3",
+      "durationMs": 8202,
+      "matchRatio": 1.0,
+      "text": "Şekiller büyümüştür; renkler onlara eşlik eder. İyi geceler, renk-şekil ustası.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Şekiller",
+          "s": 108,
+          "e": 791
+        },
+        {
+          "w": "büyümüştür;",
+          "s": 791,
+          "e": 1488
+        },
+        {
+          "w": "renkler",
+          "s": 1721,
+          "e": 2258
+        },
+        {
+          "w": "onlara",
+          "s": 2259,
+          "e": 2636
+        },
+        {
+          "w": "eşlik",
+          "s": 2637,
+          "e": 3043
+        },
+        {
+          "w": "eder.",
+          "s": 3044,
+          "e": 3465
+        },
+        {
+          "w": "İyi",
+          "s": 4694,
+          "e": 4984
+        },
+        {
+          "w": "geceler,",
+          "s": 4985,
+          "e": 5610
+        },
+        {
+          "w": "renk-şekil",
+          "s": 5741,
+          "e": 6409
+        },
+        {
+          "w": "ustası.",
+          "s": 6409,
+          "e": 6961
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2209 @@
+{
+  "bookId": "tr_anasinifi_kucuk_bilimci",
+  "language": "tr",
+  "title": "Küçük Bilimci",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p01.mp3",
+      "durationMs": 13636,
+      "matchRatio": 1.0,
+      "text": "Ada sabah bahçe eldivenlerini giyer. Toprak kokusu burnuna gelir. Öğretmen der: \"Bugün doğayı inceleyeceğiz.\" Ada büyüteci alır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ada",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "sabah",
+          "s": 398,
+          "e": 819
+        },
+        {
+          "w": "bahçe",
+          "s": 834,
+          "e": 1270
+        },
+        {
+          "w": "eldivenlerini",
+          "s": 1270,
+          "e": 2185
+        },
+        {
+          "w": "giyer.",
+          "s": 2186,
+          "e": 2636
+        },
+        {
+          "w": "Toprak",
+          "s": 3909,
+          "e": 4359
+        },
+        {
+          "w": "kokusu",
+          "s": 4375,
+          "e": 4840
+        },
+        {
+          "w": "burnuna",
+          "s": 4840,
+          "e": 5276
+        },
+        {
+          "w": "gelir.",
+          "s": 5276,
+          "e": 5712
+        },
+        {
+          "w": "Öğretmen",
+          "s": 6889,
+          "e": 7528
+        },
+        {
+          "w": "der:",
+          "s": 7529,
+          "e": 7819
+        },
+        {
+          "w": "\"Bugün",
+          "s": 8037,
+          "e": 8458
+        },
+        {
+          "w": "doğayı",
+          "s": 8459,
+          "e": 8851
+        },
+        {
+          "w": "inceleyeceğiz.\"",
+          "s": 8851,
+          "e": 9810
+        },
+        {
+          "w": "Ada",
+          "s": 11061,
+          "e": 11351
+        },
+        {
+          "w": "büyüteci",
+          "s": 11351,
+          "e": 11946
+        },
+        {
+          "w": "alır.",
+          "s": 11947,
+          "e": 12368
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p02.mp3",
+      "durationMs": 11755,
+      "matchRatio": 1.0,
+      "text": "Toprakta küçük bir filiz vardır. Ada diz çöker. \"Bu tohumdan çıktı,\" der. Filiz, umudun yeşilidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Toprakta",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "küçük",
+          "s": 689,
+          "e": 1081
+        },
+        {
+          "w": "bir",
+          "s": 1081,
+          "e": 1240
+        },
+        {
+          "w": "filiz",
+          "s": 1241,
+          "e": 1604
+        },
+        {
+          "w": "vardır.",
+          "s": 1605,
+          "e": 2171
+        },
+        {
+          "w": "Ada",
+          "s": 3313,
+          "e": 3603
+        },
+        {
+          "w": "diz",
+          "s": 3604,
+          "e": 3923
+        },
+        {
+          "w": "çöker.",
+          "s": 3938,
+          "e": 4461
+        },
+        {
+          "w": "\"Bu",
+          "s": 5683,
+          "e": 5857
+        },
+        {
+          "w": "tohumdan",
+          "s": 5857,
+          "e": 6467
+        },
+        {
+          "w": "çıktı,\"",
+          "s": 6468,
+          "e": 6918
+        },
+        {
+          "w": "der.",
+          "s": 7093,
+          "e": 7485
+        },
+        {
+          "w": "Filiz,",
+          "s": 8662,
+          "e": 9185
+        },
+        {
+          "w": "umudun",
+          "s": 9316,
+          "e": 9766
+        },
+        {
+          "w": "yeşilidir.",
+          "s": 9781,
+          "e": 10522
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p03.mp3",
+      "durationMs": 11494,
+      "matchRatio": 1.0,
+      "text": "Sulama kabı eğilir. Su damla damla iner. Çok su boğar, az su kurutur. Ada ölçülü döker.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sulama",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "kabı",
+          "s": 587,
+          "e": 935
+        },
+        {
+          "w": "eğilir.",
+          "s": 936,
+          "e": 1488
+        },
+        {
+          "w": "Su",
+          "s": 2688,
+          "e": 2891
+        },
+        {
+          "w": "damla",
+          "s": 2936,
+          "e": 3372
+        },
+        {
+          "w": "damla",
+          "s": 3372,
+          "e": 3808
+        },
+        {
+          "w": "iner.",
+          "s": 3808,
+          "e": 4244
+        },
+        {
+          "w": "Çok",
+          "s": 5494,
+          "e": 5741
+        },
+        {
+          "w": "su",
+          "s": 5755,
+          "e": 5973
+        },
+        {
+          "w": "boğar,",
+          "s": 5973,
+          "e": 6452
+        },
+        {
+          "w": "az",
+          "s": 6642,
+          "e": 6889
+        },
+        {
+          "w": "su",
+          "s": 6904,
+          "e": 7092
+        },
+        {
+          "w": "kurutur.",
+          "s": 7093,
+          "e": 7630
+        },
+        {
+          "w": "Ada",
+          "s": 8851,
+          "e": 9156
+        },
+        {
+          "w": "ölçülü",
+          "s": 9171,
+          "e": 9679
+        },
+        {
+          "w": "döker.",
+          "s": 9680,
+          "e": 10232
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p04.mp3",
+      "durationMs": 10815,
+      "matchRatio": 1.0,
+      "text": "Güneş yaprağa düşer. Ada gölge ve ışığı karşılaştırır. Bitki ışığı sever ama yakıcı sıcaktan korunur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Güneş",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "yaprağa",
+          "s": 573,
+          "e": 1052
+        },
+        {
+          "w": "düşer.",
+          "s": 1111,
+          "e": 1605
+        },
+        {
+          "w": "Ada",
+          "s": 2834,
+          "e": 3110
+        },
+        {
+          "w": "gölge",
+          "s": 3110,
+          "e": 3589
+        },
+        {
+          "w": "ve",
+          "s": 3590,
+          "e": 3764
+        },
+        {
+          "w": "ışığı",
+          "s": 3779,
+          "e": 4142
+        },
+        {
+          "w": "karşılaştırır.",
+          "s": 4156,
+          "e": 5260
+        },
+        {
+          "w": "Bitki",
+          "s": 6453,
+          "e": 6859
+        },
+        {
+          "w": "ışığı",
+          "s": 6875,
+          "e": 7223
+        },
+        {
+          "w": "sever",
+          "s": 7223,
+          "e": 7688
+        },
+        {
+          "w": "ama",
+          "s": 7747,
+          "e": 7965
+        },
+        {
+          "w": "yakıcı",
+          "s": 7965,
+          "e": 8357
+        },
+        {
+          "w": "sıcaktan",
+          "s": 8357,
+          "e": 9025
+        },
+        {
+          "w": "korunur.",
+          "s": 9026,
+          "e": 9534
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p05.mp3",
+      "durationMs": 12330,
+      "matchRatio": 1.0,
+      "text": "Yaprak altında bir böcek yürür. Ada ezmez, izler. \"Onun da evi var,\" der. Saygı, bilimin kapısıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yaprak",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "altında",
+          "s": 616,
+          "e": 1211
+        },
+        {
+          "w": "bir",
+          "s": 1212,
+          "e": 1386
+        },
+        {
+          "w": "böcek",
+          "s": 1387,
+          "e": 1808
+        },
+        {
+          "w": "yürür.",
+          "s": 1808,
+          "e": 2244
+        },
+        {
+          "w": "Ada",
+          "s": 3444,
+          "e": 3763
+        },
+        {
+          "w": "ezmez,",
+          "s": 3779,
+          "e": 4447
+        },
+        {
+          "w": "izler.",
+          "s": 4563,
+          "e": 5115
+        },
+        {
+          "w": "\"Onun",
+          "s": 6337,
+          "e": 6685
+        },
+        {
+          "w": "da",
+          "s": 6700,
+          "e": 6874
+        },
+        {
+          "w": "evi",
+          "s": 6918,
+          "e": 7194
+        },
+        {
+          "w": "var,\"",
+          "s": 7194,
+          "e": 7528
+        },
+        {
+          "w": "der.",
+          "s": 7630,
+          "e": 8080
+        },
+        {
+          "w": "Saygı,",
+          "s": 9302,
+          "e": 9839
+        },
+        {
+          "w": "bilimin",
+          "s": 9883,
+          "e": 10362
+        },
+        {
+          "w": "kapısıdır.",
+          "s": 10363,
+          "e": 11104
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p06.mp3",
+      "durationMs": 9822,
+      "matchRatio": 1.0,
+      "text": "Büyüteçle yaprak damarları incelenir. Damarlar yol gibidir. Ada deftere kısa çizgi çizer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Büyüteçle",
+          "s": 108,
+          "e": 834
+        },
+        {
+          "w": "yaprak",
+          "s": 834,
+          "e": 1328
+        },
+        {
+          "w": "damarları",
+          "s": 1343,
+          "e": 1924
+        },
+        {
+          "w": "incelenir.",
+          "s": 1925,
+          "e": 2651
+        },
+        {
+          "w": "Damarlar",
+          "s": 3822,
+          "e": 4476
+        },
+        {
+          "w": "yol",
+          "s": 4476,
+          "e": 4737
+        },
+        {
+          "w": "gibidir.",
+          "s": 4738,
+          "e": 5319
+        },
+        {
+          "w": "Ada",
+          "s": 6497,
+          "e": 6729
+        },
+        {
+          "w": "deftere",
+          "s": 6729,
+          "e": 7295
+        },
+        {
+          "w": "kısa",
+          "s": 7340,
+          "e": 7645
+        },
+        {
+          "w": "çizgi",
+          "s": 7645,
+          "e": 8037
+        },
+        {
+          "w": "çizer.",
+          "s": 8037,
+          "e": 8545
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p07.mp3",
+      "durationMs": 11128,
+      "matchRatio": 1.0,
+      "text": "Taşın altı nemlidir. Solucan izi görülür. Ada taşı yerine koyar. Yuvayı bozmamak kuraldır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Taşın",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "altı",
+          "s": 515,
+          "e": 878
+        },
+        {
+          "w": "nemlidir.",
+          "s": 878,
+          "e": 1503
+        },
+        {
+          "w": "Solucan",
+          "s": 2718,
+          "e": 3328
+        },
+        {
+          "w": "izi",
+          "s": 3357,
+          "e": 3604
+        },
+        {
+          "w": "görülür.",
+          "s": 3604,
+          "e": 4170
+        },
+        {
+          "w": "Ada",
+          "s": 5363,
+          "e": 5639
+        },
+        {
+          "w": "taşı",
+          "s": 5654,
+          "e": 6017
+        },
+        {
+          "w": "yerine",
+          "s": 6017,
+          "e": 6423
+        },
+        {
+          "w": "koyar.",
+          "s": 6438,
+          "e": 6903
+        },
+        {
+          "w": "Yuvayı",
+          "s": 8183,
+          "e": 8604
+        },
+        {
+          "w": "bozmamak",
+          "s": 8604,
+          "e": 9214
+        },
+        {
+          "w": "kuraldır.",
+          "s": 9229,
+          "e": 9897
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p08.mp3",
+      "durationMs": 9639,
+      "matchRatio": 1.0,
+      "text": "Rüzgâr yaprakları titretir. Ada rüzgârın yönünü bayrakla dener. Bilim, denemekle büyür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Rüzgâr",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "yaprakları",
+          "s": 660,
+          "e": 1357
+        },
+        {
+          "w": "titretir.",
+          "s": 1358,
+          "e": 2026
+        },
+        {
+          "w": "Ada",
+          "s": 3197,
+          "e": 3458
+        },
+        {
+          "w": "rüzgârın",
+          "s": 3459,
+          "e": 4040
+        },
+        {
+          "w": "yönünü",
+          "s": 4040,
+          "e": 4417
+        },
+        {
+          "w": "bayrakla",
+          "s": 4418,
+          "e": 5057
+        },
+        {
+          "w": "dener.",
+          "s": 5058,
+          "e": 5552
+        },
+        {
+          "w": "Bilim,",
+          "s": 6802,
+          "e": 7252
+        },
+        {
+          "w": "denemekle",
+          "s": 7325,
+          "e": 8008
+        },
+        {
+          "w": "büyür.",
+          "s": 8008,
+          "e": 8385
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p09.mp3",
+      "durationMs": 11938,
+      "matchRatio": 1.0,
+      "text": "Gökyüzünde bulutlar yürür. Ada bulutu pamuğa benzetir. Yağmur ihtimali konuşulur. Gözlem, tahmindir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gökyüzünde",
+          "s": 108,
+          "e": 907
+        },
+        {
+          "w": "bulutlar",
+          "s": 907,
+          "e": 1473
+        },
+        {
+          "w": "yürür.",
+          "s": 1474,
+          "e": 1880
+        },
+        {
+          "w": "Ada",
+          "s": 3095,
+          "e": 3371
+        },
+        {
+          "w": "bulutu",
+          "s": 3372,
+          "e": 3793
+        },
+        {
+          "w": "pamuğa",
+          "s": 3793,
+          "e": 4214
+        },
+        {
+          "w": "benzetir.",
+          "s": 4215,
+          "e": 4898
+        },
+        {
+          "w": "Yağmur",
+          "s": 6119,
+          "e": 6627
+        },
+        {
+          "w": "ihtimali",
+          "s": 6642,
+          "e": 7310
+        },
+        {
+          "w": "konuşulur.",
+          "s": 7311,
+          "e": 7965
+        },
+        {
+          "w": "Gözlem,",
+          "s": 9156,
+          "e": 9824
+        },
+        {
+          "w": "tahmindir.",
+          "s": 9912,
+          "e": 10696
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p10.mp3",
+      "durationMs": 9796,
+      "matchRatio": 1.0,
+      "text": "Bir damla Ada’nın eline düşer. Damla yuvarlaktır. Ada güler: \"Su da şekil değiştirir.\"",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bir",
+          "s": 108,
+          "e": 355
+        },
+        {
+          "w": "damla",
+          "s": 355,
+          "e": 805
+        },
+        {
+          "w": "Ada’nın",
+          "s": 834,
+          "e": 1284
+        },
+        {
+          "w": "eline",
+          "s": 1329,
+          "e": 1706
+        },
+        {
+          "w": "düşer.",
+          "s": 1706,
+          "e": 2200
+        },
+        {
+          "w": "Damla",
+          "s": 3444,
+          "e": 3909
+        },
+        {
+          "w": "yuvarlaktır.",
+          "s": 3924,
+          "e": 4839
+        },
+        {
+          "w": "Ada",
+          "s": 6031,
+          "e": 6292
+        },
+        {
+          "w": "güler:",
+          "s": 6293,
+          "e": 6758
+        },
+        {
+          "w": "\"Su",
+          "s": 7020,
+          "e": 7252
+        },
+        {
+          "w": "da",
+          "s": 7267,
+          "e": 7426
+        },
+        {
+          "w": "şekil",
+          "s": 7427,
+          "e": 7833
+        },
+        {
+          "w": "değiştirir.\"",
+          "s": 7834,
+          "e": 8604
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p11.mp3",
+      "durationMs": 11755,
+      "matchRatio": 1.0,
+      "text": "Ağaç gövdesine dokunulur. Kabuk pütürlüdür. Ada kulak dayar; rüzgâr uğuldar. Ağaç, canlı bir kule gibidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ağaç",
+          "s": 108,
+          "e": 311
+        },
+        {
+          "w": "gövdesine",
+          "s": 413,
+          "e": 1067
+        },
+        {
+          "w": "dokunulur.",
+          "s": 1067,
+          "e": 1692
+        },
+        {
+          "w": "Kabuk",
+          "s": 2892,
+          "e": 3255
+        },
+        {
+          "w": "pütürlüdür.",
+          "s": 3255,
+          "e": 4010
+        },
+        {
+          "w": "Ada",
+          "s": 5159,
+          "e": 5435
+        },
+        {
+          "w": "kulak",
+          "s": 5450,
+          "e": 5813
+        },
+        {
+          "w": "dayar;",
+          "s": 5828,
+          "e": 6264
+        },
+        {
+          "w": "rüzgâr",
+          "s": 6482,
+          "e": 7019
+        },
+        {
+          "w": "uğuldar.",
+          "s": 7020,
+          "e": 7499
+        },
+        {
+          "w": "Ağaç,",
+          "s": 8706,
+          "e": 8938
+        },
+        {
+          "w": "canlı",
+          "s": 9127,
+          "e": 9563
+        },
+        {
+          "w": "bir",
+          "s": 9563,
+          "e": 9679
+        },
+        {
+          "w": "kule",
+          "s": 9694,
+          "e": 9984
+        },
+        {
+          "w": "gibidir.",
+          "s": 9985,
+          "e": 10537
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p12.mp3",
+      "durationMs": 12042,
+      "matchRatio": 1.0,
+      "text": "Dalda kuş öter. Ada sesi taklit etmez, dinler. Yuva uzaktan görülür. Rahatsız etmemek bilgeliktir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dalda",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "kuş",
+          "s": 602,
+          "e": 936
+        },
+        {
+          "w": "öter.",
+          "s": 951,
+          "e": 1401
+        },
+        {
+          "w": "Ada",
+          "s": 2616,
+          "e": 2892
+        },
+        {
+          "w": "sesi",
+          "s": 2892,
+          "e": 3255
+        },
+        {
+          "w": "taklit",
+          "s": 3255,
+          "e": 3691
+        },
+        {
+          "w": "etmez,",
+          "s": 3691,
+          "e": 4243
+        },
+        {
+          "w": "dinler.",
+          "s": 4316,
+          "e": 4911
+        },
+        {
+          "w": "Yuva",
+          "s": 6148,
+          "e": 6496
+        },
+        {
+          "w": "uzaktan",
+          "s": 6526,
+          "e": 7121
+        },
+        {
+          "w": "görülür.",
+          "s": 7122,
+          "e": 7659
+        },
+        {
+          "w": "Rahatsız",
+          "s": 8851,
+          "e": 9461
+        },
+        {
+          "w": "etmemek",
+          "s": 9462,
+          "e": 9941
+        },
+        {
+          "w": "bilgeliktir.",
+          "s": 9956,
+          "e": 10813
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p13.mp3",
+      "durationMs": 9900,
+      "matchRatio": 1.0,
+      "text": "Çiçekte polen sarıdır. Ada burnunu yaklaştırır ama koparmaz. Koku, bilginin tatlı yoludur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çiçekte",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "polen",
+          "s": 645,
+          "e": 1081
+        },
+        {
+          "w": "sarıdır.",
+          "s": 1081,
+          "e": 1662
+        },
+        {
+          "w": "Ada",
+          "s": 2877,
+          "e": 3138
+        },
+        {
+          "w": "burnunu",
+          "s": 3139,
+          "e": 3604
+        },
+        {
+          "w": "yaklaştırır",
+          "s": 3604,
+          "e": 4432
+        },
+        {
+          "w": "ama",
+          "s": 4476,
+          "e": 4708
+        },
+        {
+          "w": "koparmaz.",
+          "s": 4709,
+          "e": 5508
+        },
+        {
+          "w": "Koku,",
+          "s": 6686,
+          "e": 7063
+        },
+        {
+          "w": "bilginin",
+          "s": 7122,
+          "e": 7703
+        },
+        {
+          "w": "tatlı",
+          "s": 7703,
+          "e": 8124
+        },
+        {
+          "w": "yoludur.",
+          "s": 8125,
+          "e": 8648
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p14.mp3",
+      "durationMs": 10971,
+      "matchRatio": 1.0,
+      "text": "Deftere gözlem yazılır: filiz, böcek, damla. Ada üç resmi çizer. Kayıt, bilimi kalıcı kılar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Deftere",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "gözlem",
+          "s": 616,
+          "e": 1168
+        },
+        {
+          "w": "yazılır:",
+          "s": 1169,
+          "e": 1692
+        },
+        {
+          "w": "filiz,",
+          "s": 1881,
+          "e": 2433
+        },
+        {
+          "w": "böcek,",
+          "s": 2506,
+          "e": 2971
+        },
+        {
+          "w": "damla.",
+          "s": 3116,
+          "e": 3682
+        },
+        {
+          "w": "Ada",
+          "s": 4941,
+          "e": 5275
+        },
+        {
+          "w": "üç",
+          "s": 5334,
+          "e": 5552
+        },
+        {
+          "w": "resmi",
+          "s": 5610,
+          "e": 6075
+        },
+        {
+          "w": "çizer.",
+          "s": 6090,
+          "e": 6627
+        },
+        {
+          "w": "Kayıt,",
+          "s": 7877,
+          "e": 8283
+        },
+        {
+          "w": "bilimi",
+          "s": 8401,
+          "e": 8822
+        },
+        {
+          "w": "kalıcı",
+          "s": 8822,
+          "e": 9243
+        },
+        {
+          "w": "kılar.",
+          "s": 9244,
+          "e": 9665
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p15.mp3",
+      "durationMs": 10214,
+      "matchRatio": 1.0,
+      "text": "Ada sınıfa anlatır: \"Filiz su ve ışık ister.\" Kelimeler gözlemi taşır. Arkadaşlar dinler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ada",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "sınıfa",
+          "s": 369,
+          "e": 805
+        },
+        {
+          "w": "anlatır:",
+          "s": 805,
+          "e": 1444
+        },
+        {
+          "w": "\"Filiz",
+          "s": 1648,
+          "e": 2084
+        },
+        {
+          "w": "su",
+          "s": 2084,
+          "e": 2345
+        },
+        {
+          "w": "ve",
+          "s": 2375,
+          "e": 2549
+        },
+        {
+          "w": "ışık",
+          "s": 2564,
+          "e": 2883
+        },
+        {
+          "w": "ister.\"",
+          "s": 2884,
+          "e": 3421
+        },
+        {
+          "w": "Kelimeler",
+          "s": 4622,
+          "e": 5276
+        },
+        {
+          "w": "gözlemi",
+          "s": 5276,
+          "e": 5799
+        },
+        {
+          "w": "taşır.",
+          "s": 5813,
+          "e": 6278
+        },
+        {
+          "w": "Arkadaşlar",
+          "s": 7485,
+          "e": 8357
+        },
+        {
+          "w": "dinler.",
+          "s": 8357,
+          "e": 8923
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p16.mp3",
+      "durationMs": 10423,
+      "matchRatio": 1.0,
+      "text": "İki saksı deneyi: biri güneşte, biri gölgede. Ada etiket yapıştırır. Sonuç yarın görülecektir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İki",
+          "s": 108,
+          "e": 326
+        },
+        {
+          "w": "saksı",
+          "s": 340,
+          "e": 732
+        },
+        {
+          "w": "deneyi:",
+          "s": 733,
+          "e": 1212
+        },
+        {
+          "w": "biri",
+          "s": 1445,
+          "e": 1764
+        },
+        {
+          "w": "güneşte,",
+          "s": 1765,
+          "e": 2360
+        },
+        {
+          "w": "biri",
+          "s": 2448,
+          "e": 2753
+        },
+        {
+          "w": "gölgede.",
+          "s": 2753,
+          "e": 3378
+        },
+        {
+          "w": "Ada",
+          "s": 4593,
+          "e": 4898
+        },
+        {
+          "w": "etiket",
+          "s": 4912,
+          "e": 5420
+        },
+        {
+          "w": "yapıştırır.",
+          "s": 5421,
+          "e": 6162
+        },
+        {
+          "w": "Sonuç",
+          "s": 7340,
+          "e": 7790
+        },
+        {
+          "w": "yarın",
+          "s": 7834,
+          "e": 8168
+        },
+        {
+          "w": "görülecektir.",
+          "s": 8183,
+          "e": 9185
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p17.mp3",
+      "durationMs": 11494,
+      "matchRatio": 1.0,
+      "text": "Eller sabunla yıkanır. Toprak gider. Ada havluyu asar. Temizlik, bahçeden sonra şarttır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "sabunla",
+          "s": 573,
+          "e": 1081
+        },
+        {
+          "w": "yıkanır.",
+          "s": 1081,
+          "e": 1647
+        },
+        {
+          "w": "Toprak",
+          "s": 2863,
+          "e": 3386
+        },
+        {
+          "w": "gider.",
+          "s": 3401,
+          "e": 3909
+        },
+        {
+          "w": "Ada",
+          "s": 5072,
+          "e": 5391
+        },
+        {
+          "w": "havluyu",
+          "s": 5392,
+          "e": 5944
+        },
+        {
+          "w": "asar.",
+          "s": 5944,
+          "e": 6496
+        },
+        {
+          "w": "Temizlik,",
+          "s": 7747,
+          "e": 8372
+        },
+        {
+          "w": "bahçeden",
+          "s": 8531,
+          "e": 9170
+        },
+        {
+          "w": "sonra",
+          "s": 9171,
+          "e": 9563
+        },
+        {
+          "w": "şarttır.",
+          "s": 9563,
+          "e": 10231
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p18.mp3",
+      "durationMs": 9900,
+      "matchRatio": 1.0,
+      "text": "Öğretmen sorar: \"Bitki neden su ister?\" Ada: \"Büyümek için.\" Cevap sade ve doğrudur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "sorar:",
+          "s": 704,
+          "e": 1169
+        },
+        {
+          "w": "\"Bitki",
+          "s": 1430,
+          "e": 1851
+        },
+        {
+          "w": "neden",
+          "s": 1866,
+          "e": 2272
+        },
+        {
+          "w": "su",
+          "s": 2273,
+          "e": 2447
+        },
+        {
+          "w": "ister?\"",
+          "s": 2448,
+          "e": 3000
+        },
+        {
+          "w": "Ada:",
+          "s": 4273,
+          "e": 4621
+        },
+        {
+          "w": "\"Büyümek",
+          "s": 4723,
+          "e": 5217
+        },
+        {
+          "w": "için.\"",
+          "s": 5218,
+          "e": 5654
+        },
+        {
+          "w": "Cevap",
+          "s": 6845,
+          "e": 7281
+        },
+        {
+          "w": "sade",
+          "s": 7311,
+          "e": 7819
+        },
+        {
+          "w": "ve",
+          "s": 7819,
+          "e": 7993
+        },
+        {
+          "w": "doğrudur.",
+          "s": 7994,
+          "e": 8662
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p19.mp3",
+      "durationMs": 11677,
+      "matchRatio": 1.0,
+      "text": "Eve dönünce balkon saksısını sular. Ölçülü döker. Anne aferin der. Ev, küçük laboratuvardır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eve",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "dönünce",
+          "s": 384,
+          "e": 892
+        },
+        {
+          "w": "balkon",
+          "s": 893,
+          "e": 1459
+        },
+        {
+          "w": "saksısını",
+          "s": 1459,
+          "e": 2098
+        },
+        {
+          "w": "sular.",
+          "s": 2099,
+          "e": 2549
+        },
+        {
+          "w": "Ölçülü",
+          "s": 3866,
+          "e": 4331
+        },
+        {
+          "w": "döker.",
+          "s": 4331,
+          "e": 4897
+        },
+        {
+          "w": "Anne",
+          "s": 6104,
+          "e": 6467
+        },
+        {
+          "w": "aferin",
+          "s": 6482,
+          "e": 7107
+        },
+        {
+          "w": "der.",
+          "s": 7107,
+          "e": 7455
+        },
+        {
+          "w": "Ev,",
+          "s": 8691,
+          "e": 8938
+        },
+        {
+          "w": "küçük",
+          "s": 8997,
+          "e": 9389
+        },
+        {
+          "w": "laboratuvardır.",
+          "s": 9404,
+          "e": 10508
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p20.mp3",
+      "durationMs": 8856,
+      "matchRatio": 1.0,
+      "text": "Filizin fotoğrafı çekilir. Ada tarihi not eder. Zaman, büyümeyi gösterir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Filizin",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "fotoğrafı",
+          "s": 631,
+          "e": 1226
+        },
+        {
+          "w": "çekilir.",
+          "s": 1227,
+          "e": 1837
+        },
+        {
+          "w": "Ada",
+          "s": 3023,
+          "e": 3328
+        },
+        {
+          "w": "tarihi",
+          "s": 3343,
+          "e": 3866
+        },
+        {
+          "w": "not",
+          "s": 3866,
+          "e": 4156
+        },
+        {
+          "w": "eder.",
+          "s": 4171,
+          "e": 4607
+        },
+        {
+          "w": "Zaman,",
+          "s": 5813,
+          "e": 6336
+        },
+        {
+          "w": "büyümeyi",
+          "s": 6424,
+          "e": 6932
+        },
+        {
+          "w": "gösterir.",
+          "s": 6933,
+          "e": 7616
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p21.mp3",
+      "durationMs": 8594,
+      "matchRatio": 1.0,
+      "text": "Yatmadan önce üç canlıyı sayar: filiz, böcek, kuş. Saymak, saygıyı hatırlatır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yatmadan",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "önce",
+          "s": 747,
+          "e": 1110
+        },
+        {
+          "w": "üç",
+          "s": 1125,
+          "e": 1343
+        },
+        {
+          "w": "canlıyı",
+          "s": 1401,
+          "e": 1880
+        },
+        {
+          "w": "sayar:",
+          "s": 1881,
+          "e": 2375
+        },
+        {
+          "w": "filiz,",
+          "s": 2564,
+          "e": 3087
+        },
+        {
+          "w": "böcek,",
+          "s": 3160,
+          "e": 3625
+        },
+        {
+          "w": "kuş.",
+          "s": 3785,
+          "e": 4206
+        },
+        {
+          "w": "Saymak,",
+          "s": 5436,
+          "e": 6002
+        },
+        {
+          "w": "saygıyı",
+          "s": 6075,
+          "e": 6612
+        },
+        {
+          "w": "hatırlatır.",
+          "s": 6613,
+          "e": 7368
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p22.mp3",
+      "durationMs": 9718,
+      "matchRatio": 1.0,
+      "text": "Rüyada kökler toprağın altında yürür. Ada kökleri izler. Yol karanlık ama güvenlidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Rüyada",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "kökler",
+          "s": 675,
+          "e": 1212
+        },
+        {
+          "w": "toprağın",
+          "s": 1212,
+          "e": 1735
+        },
+        {
+          "w": "altında",
+          "s": 1750,
+          "e": 2273
+        },
+        {
+          "w": "yürür.",
+          "s": 2273,
+          "e": 2694
+        },
+        {
+          "w": "Ada",
+          "s": 3895,
+          "e": 4142
+        },
+        {
+          "w": "kökleri",
+          "s": 4142,
+          "e": 4694
+        },
+        {
+          "w": "izler.",
+          "s": 4694,
+          "e": 5304
+        },
+        {
+          "w": "Yol",
+          "s": 6540,
+          "e": 6801
+        },
+        {
+          "w": "karanlık",
+          "s": 6816,
+          "e": 7382
+        },
+        {
+          "w": "ama",
+          "s": 7427,
+          "e": 7674
+        },
+        {
+          "w": "güvenlidir.",
+          "s": 7674,
+          "e": 8458
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p23.mp3",
+      "durationMs": 9796,
+      "matchRatio": 1.0,
+      "text": "Ada teşekkür eder: toprağa, suya, güneşe. \"Hepsi lazım,\" der. Minnet yeşildir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ada",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "teşekkür",
+          "s": 384,
+          "e": 965
+        },
+        {
+          "w": "eder:",
+          "s": 965,
+          "e": 1386
+        },
+        {
+          "w": "toprağa,",
+          "s": 1605,
+          "e": 2128
+        },
+        {
+          "w": "suya,",
+          "s": 2244,
+          "e": 2665
+        },
+        {
+          "w": "güneşe.",
+          "s": 2753,
+          "e": 3319
+        },
+        {
+          "w": "\"Hepsi",
+          "s": 4520,
+          "e": 4985
+        },
+        {
+          "w": "lazım,\"",
+          "s": 4985,
+          "e": 5610
+        },
+        {
+          "w": "der.",
+          "s": 5741,
+          "e": 6147
+        },
+        {
+          "w": "Minnet",
+          "s": 7354,
+          "e": 7804
+        },
+        {
+          "w": "yeşildir.",
+          "s": 7805,
+          "e": 8546
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p24.mp3",
+      "durationMs": 9221,
+      "matchRatio": 1.0,
+      "text": "Yarın için bahçe çorabı seçilir. Kalın ve temiz. Hazırlık, keşfi kolaylaştırır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yarın",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "için",
+          "s": 500,
+          "e": 805
+        },
+        {
+          "w": "bahçe",
+          "s": 805,
+          "e": 1241
+        },
+        {
+          "w": "çorabı",
+          "s": 1241,
+          "e": 1647
+        },
+        {
+          "w": "seçilir.",
+          "s": 1648,
+          "e": 2258
+        },
+        {
+          "w": "Kalın",
+          "s": 3488,
+          "e": 3880
+        },
+        {
+          "w": "ve",
+          "s": 3895,
+          "e": 4069
+        },
+        {
+          "w": "temiz.",
+          "s": 4069,
+          "e": 4606
+        },
+        {
+          "w": "Hazırlık,",
+          "s": 5813,
+          "e": 6423
+        },
+        {
+          "w": "keşfi",
+          "s": 6540,
+          "e": 6946
+        },
+        {
+          "w": "kolaylaştırır.",
+          "s": 6947,
+          "e": 8008
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p25.mp3",
+      "durationMs": 8647,
+      "matchRatio": 1.0,
+      "text": "Gözler kapanır. Bahçe rüyada uyanır. Ada gülümseyerek uykuya dalar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gözler",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "kapanır.",
+          "s": 689,
+          "e": 1255
+        },
+        {
+          "w": "Bahçe",
+          "s": 2470,
+          "e": 2920
+        },
+        {
+          "w": "rüyada",
+          "s": 2936,
+          "e": 3517
+        },
+        {
+          "w": "uyanır.",
+          "s": 3517,
+          "e": 4069
+        },
+        {
+          "w": "Ada",
+          "s": 5305,
+          "e": 5581
+        },
+        {
+          "w": "gülümseyerek",
+          "s": 5581,
+          "e": 6365
+        },
+        {
+          "w": "uykuya",
+          "s": 6395,
+          "e": 6874
+        },
+        {
+          "w": "dalar.",
+          "s": 6875,
+          "e": 7325
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p26.mp3",
+      "durationMs": 11207,
+      "matchRatio": 1.0,
+      "text": "Pencere aralanır. Yaprak hışırtısı girer. Ada fısıldar: \"Doğa konuşuyor.\" Kulak açık kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pencere",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "aralanır.",
+          "s": 645,
+          "e": 1313
+        },
+        {
+          "w": "Yaprak",
+          "s": 2529,
+          "e": 3095
+        },
+        {
+          "w": "hışırtısı",
+          "s": 3110,
+          "e": 3793
+        },
+        {
+          "w": "girer.",
+          "s": 3793,
+          "e": 4243
+        },
+        {
+          "w": "Ada",
+          "s": 5465,
+          "e": 5726
+        },
+        {
+          "w": "fısıldar:",
+          "s": 5726,
+          "e": 6394
+        },
+        {
+          "w": "\"Doğa",
+          "s": 6555,
+          "e": 6903
+        },
+        {
+          "w": "konuşuyor.\"",
+          "s": 6918,
+          "e": 7644
+        },
+        {
+          "w": "Kulak",
+          "s": 8880,
+          "e": 9185
+        },
+        {
+          "w": "açık",
+          "s": 9200,
+          "e": 9505
+        },
+        {
+          "w": "kalır.",
+          "s": 9505,
+          "e": 9941
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p27.mp3",
+      "durationMs": 8255,
+      "matchRatio": 1.0,
+      "text": "Sabah için küçük çöp torbası hazırlanır. Bahçeyi temiz bırakmak, bilimin parçasıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sabah",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "için",
+          "s": 529,
+          "e": 877
+        },
+        {
+          "w": "küçük",
+          "s": 878,
+          "e": 1284
+        },
+        {
+          "w": "çöp",
+          "s": 1314,
+          "e": 1546
+        },
+        {
+          "w": "torbası",
+          "s": 1590,
+          "e": 2069
+        },
+        {
+          "w": "hazırlanır.",
+          "s": 2070,
+          "e": 2796
+        },
+        {
+          "w": "Bahçeyi",
+          "s": 4026,
+          "e": 4563
+        },
+        {
+          "w": "temiz",
+          "s": 4563,
+          "e": 4955
+        },
+        {
+          "w": "bırakmak,",
+          "s": 4956,
+          "e": 5537
+        },
+        {
+          "w": "bilimin",
+          "s": 5668,
+          "e": 6147
+        },
+        {
+          "w": "parçasıdır.",
+          "s": 6148,
+          "e": 7020
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p28.mp3",
+      "durationMs": 9770,
+      "matchRatio": 1.0,
+      "text": "Gözlem defterinin kapağı kapanır. Ada yarın için kalemi hazırlar. Kayıt, bilimin belleğidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gözlem",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "defterinin",
+          "s": 675,
+          "e": 1270
+        },
+        {
+          "w": "kapağı",
+          "s": 1270,
+          "e": 1691
+        },
+        {
+          "w": "kapanır.",
+          "s": 1692,
+          "e": 2244
+        },
+        {
+          "w": "Ada",
+          "s": 3444,
+          "e": 3705
+        },
+        {
+          "w": "yarın",
+          "s": 3720,
+          "e": 4097
+        },
+        {
+          "w": "için",
+          "s": 4113,
+          "e": 4418
+        },
+        {
+          "w": "kalemi",
+          "s": 4418,
+          "e": 4824
+        },
+        {
+          "w": "hazırlar.",
+          "s": 4825,
+          "e": 5493
+        },
+        {
+          "w": "Kayıt,",
+          "s": 6787,
+          "e": 7193
+        },
+        {
+          "w": "bilimin",
+          "s": 7296,
+          "e": 7790
+        },
+        {
+          "w": "belleğidir.",
+          "s": 7790,
+          "e": 8531
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p29.mp3",
+      "durationMs": 7680,
+      "matchRatio": 1.0,
+      "text": "Merak kalpte yerini bulur; sorular uyumaz. İyi geceler, küçük bilgin Ada.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Merak",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "kalpte",
+          "s": 515,
+          "e": 980
+        },
+        {
+          "w": "yerini",
+          "s": 980,
+          "e": 1343
+        },
+        {
+          "w": "bulur;",
+          "s": 1343,
+          "e": 1735
+        },
+        {
+          "w": "sorular",
+          "s": 1881,
+          "e": 2418
+        },
+        {
+          "w": "uyumaz.",
+          "s": 2419,
+          "e": 3000
+        },
+        {
+          "w": "İyi",
+          "s": 4215,
+          "e": 4505
+        },
+        {
+          "w": "geceler,",
+          "s": 4505,
+          "e": 5130
+        },
+        {
+          "w": "küçük",
+          "s": 5247,
+          "e": 5639
+        },
+        {
+          "w": "bilgin",
+          "s": 5654,
+          "e": 6090
+        },
+        {
+          "w": "Ada.",
+          "s": 6090,
+          "e": 6395
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_anasinifi_kucuk_bilimci/tr/audio/p30.mp3",
+      "durationMs": 7837,
+      "matchRatio": 1.0,
+      "text": "Ay bahçeyi gümüşler; filiz uykudadır ama büyür. İyi geceler, doğa dostu.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ay",
+          "s": 108,
+          "e": 282
+        },
+        {
+          "w": "bahçeyi",
+          "s": 326,
+          "e": 791
+        },
+        {
+          "w": "gümüşler;",
+          "s": 791,
+          "e": 1445
+        },
+        {
+          "w": "filiz",
+          "s": 1648,
+          "e": 2069
+        },
+        {
+          "w": "uykudadır",
+          "s": 2070,
+          "e": 2724
+        },
+        {
+          "w": "ama",
+          "s": 2768,
+          "e": 3015
+        },
+        {
+          "w": "büyür.",
+          "s": 3015,
+          "e": 3407
+        },
+        {
+          "w": "İyi",
+          "s": 4607,
+          "e": 4897
+        },
+        {
+          "w": "geceler,",
+          "s": 4898,
+          "e": 5552
+        },
+        {
+          "w": "doğa",
+          "s": 5697,
+          "e": 6074
+        },
+        {
+          "w": "dostu.",
+          "s": 6075,
+          "e": 6583
+        }
+      ]
+    }
+  ]
+}

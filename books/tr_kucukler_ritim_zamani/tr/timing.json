@@ -1,0 +1,2109 @@
+{
+  "bookId": "tr_kucukler_ritim_zamani",
+  "language": "tr",
+  "title": "Ritim Zamanı",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p01.mp3",
+      "durationMs": 10841,
+      "matchRatio": 1.0,
+      "text": "Davul sınıfta. Tokmak yumuşak tutulur. Bugün ritim zamanıdır. Öğretmen tempo gösterir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Davul",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "sınıfta.",
+          "s": 544,
+          "e": 1169
+        },
+        {
+          "w": "Tokmak",
+          "s": 2354,
+          "e": 2819
+        },
+        {
+          "w": "yumuşak",
+          "s": 2834,
+          "e": 3342
+        },
+        {
+          "w": "tutulur.",
+          "s": 3357,
+          "e": 3880
+        },
+        {
+          "w": "Bugün",
+          "s": 5087,
+          "e": 5493
+        },
+        {
+          "w": "ritim",
+          "s": 5508,
+          "e": 5871
+        },
+        {
+          "w": "zamanıdır.",
+          "s": 5872,
+          "e": 6671
+        },
+        {
+          "w": "Öğretmen",
+          "s": 7848,
+          "e": 8487
+        },
+        {
+          "w": "tempo",
+          "s": 8488,
+          "e": 8909
+        },
+        {
+          "w": "gösterir.",
+          "s": 8909,
+          "e": 9606
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p02.mp3",
+      "durationMs": 11128,
+      "matchRatio": 1.0,
+      "text": "El çırpma: iki vuruş, dur. Sonra tekrar. Çocuk sayar. Avuçlar kızarır ama güler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "El",
+          "s": 108,
+          "e": 296
+        },
+        {
+          "w": "çırpma:",
+          "s": 355,
+          "e": 878
+        },
+        {
+          "w": "iki",
+          "s": 1111,
+          "e": 1387
+        },
+        {
+          "w": "vuruş,",
+          "s": 1401,
+          "e": 1909
+        },
+        {
+          "w": "dur.",
+          "s": 1997,
+          "e": 2345
+        },
+        {
+          "w": "Sonra",
+          "s": 3546,
+          "e": 4054
+        },
+        {
+          "w": "tekrar.",
+          "s": 4055,
+          "e": 4680
+        },
+        {
+          "w": "Çocuk",
+          "s": 5872,
+          "e": 6249
+        },
+        {
+          "w": "sayar.",
+          "s": 6250,
+          "e": 6773
+        },
+        {
+          "w": "Avuçlar",
+          "s": 8023,
+          "e": 8604
+        },
+        {
+          "w": "kızarır",
+          "s": 8619,
+          "e": 9127
+        },
+        {
+          "w": "ama",
+          "s": 9156,
+          "e": 9417
+        },
+        {
+          "w": "güler.",
+          "s": 9418,
+          "e": 9868
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p03.mp3",
+      "durationMs": 11259,
+      "matchRatio": 1.0,
+      "text": "Dinle, sonra çal. Kulak önce gelir. Öğretmen vurur, sınıf tekrarlar. Tempo yakalanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dinle,",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "sonra",
+          "s": 718,
+          "e": 1197
+        },
+        {
+          "w": "çal.",
+          "s": 1227,
+          "e": 1648
+        },
+        {
+          "w": "Kulak",
+          "s": 2863,
+          "e": 3197
+        },
+        {
+          "w": "önce",
+          "s": 3241,
+          "e": 3618
+        },
+        {
+          "w": "gelir.",
+          "s": 3619,
+          "e": 4069
+        },
+        {
+          "w": "Öğretmen",
+          "s": 5276,
+          "e": 5901
+        },
+        {
+          "w": "vurur,",
+          "s": 5901,
+          "e": 6322
+        },
+        {
+          "w": "sınıf",
+          "s": 6424,
+          "e": 6801
+        },
+        {
+          "w": "tekrarlar.",
+          "s": 6802,
+          "e": 7572
+        },
+        {
+          "w": "Tempo",
+          "s": 8822,
+          "e": 9287
+        },
+        {
+          "w": "yakalanır.",
+          "s": 9287,
+          "e": 9984
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p04.mp3",
+      "durationMs": 10292,
+      "matchRatio": 1.0,
+      "text": "Ayak tempo tutar. Beden müzik olur. Topuklar yere iner. Ritim ayakta yürür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ayak",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "tempo",
+          "s": 456,
+          "e": 921
+        },
+        {
+          "w": "tutar.",
+          "s": 922,
+          "e": 1387
+        },
+        {
+          "w": "Beden",
+          "s": 2616,
+          "e": 3052
+        },
+        {
+          "w": "müzik",
+          "s": 3052,
+          "e": 3415
+        },
+        {
+          "w": "olur.",
+          "s": 3415,
+          "e": 3778
+        },
+        {
+          "w": "Topuklar",
+          "s": 5014,
+          "e": 5653
+        },
+        {
+          "w": "yere",
+          "s": 5654,
+          "e": 5988
+        },
+        {
+          "w": "iner.",
+          "s": 5988,
+          "e": 6438
+        },
+        {
+          "w": "Ritim",
+          "s": 7659,
+          "e": 8095
+        },
+        {
+          "w": "ayakta",
+          "s": 8095,
+          "e": 8589
+        },
+        {
+          "w": "yürür.",
+          "s": 8590,
+          "e": 9040
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p05.mp3",
+      "durationMs": 11207,
+      "matchRatio": 1.0,
+      "text": "Şarkıya uyum sağlanır. Hız artmaz; düzen kalır. Çocuk mırıldanır. Sınıf birlikte kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Şarkıya",
+          "s": 108,
+          "e": 776
+        },
+        {
+          "w": "uyum",
+          "s": 820,
+          "e": 1168
+        },
+        {
+          "w": "sağlanır.",
+          "s": 1183,
+          "e": 1895
+        },
+        {
+          "w": "Hız",
+          "s": 3110,
+          "e": 3357
+        },
+        {
+          "w": "artmaz;",
+          "s": 3372,
+          "e": 3997
+        },
+        {
+          "w": "düzen",
+          "s": 4098,
+          "e": 4548
+        },
+        {
+          "w": "kalır.",
+          "s": 4549,
+          "e": 4985
+        },
+        {
+          "w": "Çocuk",
+          "s": 6191,
+          "e": 6539
+        },
+        {
+          "w": "mırıldanır.",
+          "s": 6555,
+          "e": 7325
+        },
+        {
+          "w": "Sınıf",
+          "s": 8546,
+          "e": 8952
+        },
+        {
+          "w": "birlikte",
+          "s": 8968,
+          "e": 9491
+        },
+        {
+          "w": "kalır.",
+          "s": 9505,
+          "e": 9941
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p06.mp3",
+      "durationMs": 12251,
+      "matchRatio": 1.0,
+      "text": "Eşli ritim: biri çırpar, biri davul çalar. İki ses birleşir. Göz göze bakılır. Tempo ortak tutulur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eşli",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "ritim:",
+          "s": 486,
+          "e": 936
+        },
+        {
+          "w": "biri",
+          "s": 1154,
+          "e": 1488
+        },
+        {
+          "w": "çırpar,",
+          "s": 1488,
+          "e": 2040
+        },
+        {
+          "w": "biri",
+          "s": 2157,
+          "e": 2476
+        },
+        {
+          "w": "davul",
+          "s": 2477,
+          "e": 2840
+        },
+        {
+          "w": "çalar.",
+          "s": 2840,
+          "e": 3290
+        },
+        {
+          "w": "İki",
+          "s": 4534,
+          "e": 4795
+        },
+        {
+          "w": "ses",
+          "s": 4796,
+          "e": 5144
+        },
+        {
+          "w": "birleşir.",
+          "s": 5145,
+          "e": 5813
+        },
+        {
+          "w": "Göz",
+          "s": 7005,
+          "e": 7368
+        },
+        {
+          "w": "göze",
+          "s": 7369,
+          "e": 7703
+        },
+        {
+          "w": "bakılır.",
+          "s": 7703,
+          "e": 8269
+        },
+        {
+          "w": "Tempo",
+          "s": 9491,
+          "e": 9999
+        },
+        {
+          "w": "ortak",
+          "s": 10014,
+          "e": 10479
+        },
+        {
+          "w": "tutulur.",
+          "s": 10494,
+          "e": 11002
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p07.mp3",
+      "durationMs": 12121,
+      "matchRatio": 1.0,
+      "text": "Tempo kaçınca gülünür, yeniden denenir. Yanlış öğrenmenin parçasıdır. Tokmak yavaşlar. Tempo döner.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Tempo",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "kaçınca",
+          "s": 529,
+          "e": 1052
+        },
+        {
+          "w": "gülünür,",
+          "s": 1052,
+          "e": 1575
+        },
+        {
+          "w": "yeniden",
+          "s": 1750,
+          "e": 2287
+        },
+        {
+          "w": "denenir.",
+          "s": 2288,
+          "e": 2825
+        },
+        {
+          "w": "Yanlış",
+          "s": 4069,
+          "e": 4635
+        },
+        {
+          "w": "öğrenmenin",
+          "s": 4636,
+          "e": 5304
+        },
+        {
+          "w": "parçasıdır.",
+          "s": 5305,
+          "e": 6191
+        },
+        {
+          "w": "Tokmak",
+          "s": 7398,
+          "e": 7848
+        },
+        {
+          "w": "yavaşlar.",
+          "s": 7863,
+          "e": 8575
+        },
+        {
+          "w": "Tempo",
+          "s": 9811,
+          "e": 10305
+        },
+        {
+          "w": "döner.",
+          "s": 10305,
+          "e": 10813
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p08.mp3",
+      "durationMs": 12565,
+      "matchRatio": 1.0,
+      "text": "\"Ritim nedir?\" sorusu gelir. \"Düzenli vuruş,\" cevabı nettir. Çocuk cevaplar. Sınıf onaylar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "\"Ritim",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "nedir?\"",
+          "s": 544,
+          "e": 1023
+        },
+        {
+          "w": "sorusu",
+          "s": 2238,
+          "e": 2746
+        },
+        {
+          "w": "gelir.",
+          "s": 2747,
+          "e": 3212
+        },
+        {
+          "w": "\"Düzenli",
+          "s": 4404,
+          "e": 4912
+        },
+        {
+          "w": "vuruş,\"",
+          "s": 4912,
+          "e": 5348
+        },
+        {
+          "w": "cevabı",
+          "s": 5450,
+          "e": 5987
+        },
+        {
+          "w": "nettir.",
+          "s": 5988,
+          "e": 6583
+        },
+        {
+          "w": "Çocuk",
+          "s": 7790,
+          "e": 8138
+        },
+        {
+          "w": "cevaplar.",
+          "s": 8154,
+          "e": 8866
+        },
+        {
+          "w": "Sınıf",
+          "s": 10101,
+          "e": 10566
+        },
+        {
+          "w": "onaylar.",
+          "s": 10595,
+          "e": 11249
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p09.mp3",
+      "durationMs": 9953,
+      "matchRatio": 1.0,
+      "text": "Çalgılar yerine konur. Düzen kalır. Davul örtüye sarılır. Raf hazırdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çalgılar",
+          "s": 108,
+          "e": 776
+        },
+        {
+          "w": "yerine",
+          "s": 776,
+          "e": 1153
+        },
+        {
+          "w": "konur.",
+          "s": 1169,
+          "e": 1605
+        },
+        {
+          "w": "Düzen",
+          "s": 2848,
+          "e": 3269
+        },
+        {
+          "w": "kalır.",
+          "s": 3270,
+          "e": 3706
+        },
+        {
+          "w": "Davul",
+          "s": 4927,
+          "e": 5363
+        },
+        {
+          "w": "örtüye",
+          "s": 5377,
+          "e": 5885
+        },
+        {
+          "w": "sarılır.",
+          "s": 5886,
+          "e": 6452
+        },
+        {
+          "w": "Raf",
+          "s": 7645,
+          "e": 8008
+        },
+        {
+          "w": "hazırdır.",
+          "s": 8023,
+          "e": 8720
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p10.mp3",
+      "durationMs": 12121,
+      "matchRatio": 1.0,
+      "text": "Ritim resmi: nokta nokta çizilir. Her nokta bir vuruştur. Çocuk noktaları sayar. Resim panoya gider.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ritim",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "resmi:",
+          "s": 529,
+          "e": 1095
+        },
+        {
+          "w": "nokta",
+          "s": 1401,
+          "e": 1822
+        },
+        {
+          "w": "nokta",
+          "s": 1837,
+          "e": 2185
+        },
+        {
+          "w": "çizilir.",
+          "s": 2186,
+          "e": 2796
+        },
+        {
+          "w": "Her",
+          "s": 4026,
+          "e": 4302
+        },
+        {
+          "w": "nokta",
+          "s": 4316,
+          "e": 4693
+        },
+        {
+          "w": "bir",
+          "s": 4694,
+          "e": 4882
+        },
+        {
+          "w": "vuruştur.",
+          "s": 4883,
+          "e": 5522
+        },
+        {
+          "w": "Çocuk",
+          "s": 6744,
+          "e": 7078
+        },
+        {
+          "w": "noktaları",
+          "s": 7093,
+          "e": 7718
+        },
+        {
+          "w": "sayar.",
+          "s": 7718,
+          "e": 8212
+        },
+        {
+          "w": "Resim",
+          "s": 9476,
+          "e": 9926
+        },
+        {
+          "w": "panoya",
+          "s": 9927,
+          "e": 10377
+        },
+        {
+          "w": "gider.",
+          "s": 10377,
+          "e": 10871
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p11.mp3",
+      "durationMs": 11729,
+      "matchRatio": 1.0,
+      "text": "Evde masa kenarına hafif tempo vurulur. Anne dinler. Çocuk iki vuruş yapar. Evde de ritim vardır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Evde",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "masa",
+          "s": 500,
+          "e": 848
+        },
+        {
+          "w": "kenarına",
+          "s": 849,
+          "e": 1415
+        },
+        {
+          "w": "hafif",
+          "s": 1416,
+          "e": 1779
+        },
+        {
+          "w": "tempo",
+          "s": 1794,
+          "e": 2259
+        },
+        {
+          "w": "vurulur.",
+          "s": 2259,
+          "e": 2753
+        },
+        {
+          "w": "Anne",
+          "s": 3982,
+          "e": 4301
+        },
+        {
+          "w": "dinler.",
+          "s": 4302,
+          "e": 4883
+        },
+        {
+          "w": "Çocuk",
+          "s": 6133,
+          "e": 6510
+        },
+        {
+          "w": "iki",
+          "s": 6526,
+          "e": 6802
+        },
+        {
+          "w": "vuruş",
+          "s": 6802,
+          "e": 7208
+        },
+        {
+          "w": "yapar.",
+          "s": 7209,
+          "e": 7674
+        },
+        {
+          "w": "Evde",
+          "s": 8895,
+          "e": 9287
+        },
+        {
+          "w": "de",
+          "s": 9287,
+          "e": 9475
+        },
+        {
+          "w": "ritim",
+          "s": 9476,
+          "e": 9853
+        },
+        {
+          "w": "vardır.",
+          "s": 9854,
+          "e": 10464
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p12.mp3",
+      "durationMs": 10710,
+      "matchRatio": 1.0,
+      "text": "Ninni yavaş ritimle söylenir. Ses iner. Göz kapakları ağırlaşır. Uyku yaklaşır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ninni",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "yavaş",
+          "s": 515,
+          "e": 951
+        },
+        {
+          "w": "ritimle",
+          "s": 951,
+          "e": 1445
+        },
+        {
+          "w": "söylenir.",
+          "s": 1445,
+          "e": 2157
+        },
+        {
+          "w": "Ses",
+          "s": 3357,
+          "e": 3793
+        },
+        {
+          "w": "iner.",
+          "s": 3822,
+          "e": 4316
+        },
+        {
+          "w": "Göz",
+          "s": 5537,
+          "e": 5856
+        },
+        {
+          "w": "kapakları",
+          "s": 5857,
+          "e": 6482
+        },
+        {
+          "w": "ağırlaşır.",
+          "s": 6482,
+          "e": 7281
+        },
+        {
+          "w": "Uyku",
+          "s": 8444,
+          "e": 8763
+        },
+        {
+          "w": "yaklaşır.",
+          "s": 8779,
+          "e": 9491
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p13.mp3",
+      "durationMs": 10971,
+      "matchRatio": 1.0,
+      "text": "Niyet: \"Yarın dinleyeceğim.\" Kulak önce gelir. Yıldızlar tempo tutmaz. Oda sessizdir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Niyet:",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "\"Yarın",
+          "s": 718,
+          "e": 1081
+        },
+        {
+          "w": "dinleyeceğim.\"",
+          "s": 1081,
+          "e": 1894
+        },
+        {
+          "w": "Kulak",
+          "s": 3139,
+          "e": 3473
+        },
+        {
+          "w": "önce",
+          "s": 3517,
+          "e": 3894
+        },
+        {
+          "w": "gelir.",
+          "s": 3895,
+          "e": 4345
+        },
+        {
+          "w": "Yıldızlar",
+          "s": 5552,
+          "e": 6336
+        },
+        {
+          "w": "tempo",
+          "s": 6351,
+          "e": 6830
+        },
+        {
+          "w": "tutmaz.",
+          "s": 6831,
+          "e": 7441
+        },
+        {
+          "w": "Oda",
+          "s": 8619,
+          "e": 8924
+        },
+        {
+          "w": "sessizdir.",
+          "s": 8924,
+          "e": 9767
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p14.mp3",
+      "durationMs": 10188,
+      "matchRatio": 1.0,
+      "text": "Teşekkür eder: kulağa, ele. Minnet sıcaktır. Tokmak bırakılır. Gün biter.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Teşekkür",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "eder:",
+          "s": 660,
+          "e": 1052
+        },
+        {
+          "w": "kulağa,",
+          "s": 1270,
+          "e": 1706
+        },
+        {
+          "w": "ele.",
+          "s": 1881,
+          "e": 2200
+        },
+        {
+          "w": "Minnet",
+          "s": 3343,
+          "e": 3779
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 3779,
+          "e": 4534
+        },
+        {
+          "w": "Tokmak",
+          "s": 5755,
+          "e": 6205
+        },
+        {
+          "w": "bırakılır.",
+          "s": 6220,
+          "e": 6888
+        },
+        {
+          "w": "Gün",
+          "s": 8095,
+          "e": 8371
+        },
+        {
+          "w": "biter.",
+          "s": 8386,
+          "e": 8952
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p15.mp3",
+      "durationMs": 10501,
+      "matchRatio": 1.0,
+      "text": "Eller yıkanır. Çalgı tozu gider. Sabun köpürür. Musluk kapanır, havlu asılır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "yıkanır.",
+          "s": 587,
+          "e": 1139
+        },
+        {
+          "w": "Çalgı",
+          "s": 2354,
+          "e": 2819
+        },
+        {
+          "w": "tozu",
+          "s": 2834,
+          "e": 3182
+        },
+        {
+          "w": "gider.",
+          "s": 3183,
+          "e": 3677
+        },
+        {
+          "w": "Sabun",
+          "s": 4869,
+          "e": 5290
+        },
+        {
+          "w": "köpürür.",
+          "s": 5305,
+          "e": 5915
+        },
+        {
+          "w": "Musluk",
+          "s": 7122,
+          "e": 7514
+        },
+        {
+          "w": "kapanır,",
+          "s": 7514,
+          "e": 8066
+        },
+        {
+          "w": "havlu",
+          "s": 8313,
+          "e": 8705
+        },
+        {
+          "w": "asılır.",
+          "s": 8706,
+          "e": 9272
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p16.mp3",
+      "durationMs": 10710,
+      "matchRatio": 1.0,
+      "text": "İyi geceler denir. Tempo dinlenir. Davul uyur gibi durur. Gece loş ve sakindir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İyi",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "geceler",
+          "s": 442,
+          "e": 1081
+        },
+        {
+          "w": "denir.",
+          "s": 1081,
+          "e": 1531
+        },
+        {
+          "w": "Tempo",
+          "s": 2761,
+          "e": 3240
+        },
+        {
+          "w": "dinlenir.",
+          "s": 3241,
+          "e": 3909
+        },
+        {
+          "w": "Davul",
+          "s": 5116,
+          "e": 5552
+        },
+        {
+          "w": "uyur",
+          "s": 5552,
+          "e": 5929
+        },
+        {
+          "w": "gibi",
+          "s": 5930,
+          "e": 6191
+        },
+        {
+          "w": "durur.",
+          "s": 6191,
+          "e": 6583
+        },
+        {
+          "w": "Gece",
+          "s": 7776,
+          "e": 8168
+        },
+        {
+          "w": "loş",
+          "s": 8168,
+          "e": 8574
+        },
+        {
+          "w": "ve",
+          "s": 8575,
+          "e": 8720
+        },
+        {
+          "w": "sakindir.",
+          "s": 8720,
+          "e": 9475
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p17.mp3",
+      "durationMs": 11598,
+      "matchRatio": 1.0,
+      "text": "Yavaş ve hızlı karşılaştırılır. Aynı vuruş, farklı hız. Çocuk farkı duyar. Öğretmen gülümser.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yavaş",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "ve",
+          "s": 645,
+          "e": 819
+        },
+        {
+          "w": "hızlı",
+          "s": 820,
+          "e": 1197
+        },
+        {
+          "w": "karşılaştırılır.",
+          "s": 1198,
+          "e": 2375
+        },
+        {
+          "w": "Aynı",
+          "s": 3590,
+          "e": 3938
+        },
+        {
+          "w": "vuruş,",
+          "s": 3938,
+          "e": 4432
+        },
+        {
+          "w": "farklı",
+          "s": 4491,
+          "e": 4985
+        },
+        {
+          "w": "hız.",
+          "s": 4985,
+          "e": 5377
+        },
+        {
+          "w": "Çocuk",
+          "s": 6540,
+          "e": 6903
+        },
+        {
+          "w": "farkı",
+          "s": 6904,
+          "e": 7340
+        },
+        {
+          "w": "duyar.",
+          "s": 7340,
+          "e": 7761
+        },
+        {
+          "w": "Öğretmen",
+          "s": 8997,
+          "e": 9636
+        },
+        {
+          "w": "gülümser.",
+          "s": 9636,
+          "e": 10333
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p18.mp3",
+      "durationMs": 9979,
+      "matchRatio": 1.0,
+      "text": "Bağırmak ritim değildir. Kural yumuşaktır. Ses kısık tutulur. Kulak korunur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bağırmak",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "ritim",
+          "s": 689,
+          "e": 1066
+        },
+        {
+          "w": "değildir.",
+          "s": 1067,
+          "e": 1706
+        },
+        {
+          "w": "Kural",
+          "s": 2906,
+          "e": 3327
+        },
+        {
+          "w": "yumuşaktır.",
+          "s": 3328,
+          "e": 4156
+        },
+        {
+          "w": "Ses",
+          "s": 5348,
+          "e": 5682
+        },
+        {
+          "w": "kısık",
+          "s": 5712,
+          "e": 6046
+        },
+        {
+          "w": "tutulur.",
+          "s": 6061,
+          "e": 6598
+        },
+        {
+          "w": "Kulak",
+          "s": 7790,
+          "e": 8109
+        },
+        {
+          "w": "korunur.",
+          "s": 8125,
+          "e": 8706
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p19.mp3",
+      "durationMs": 10945,
+      "matchRatio": 1.0,
+      "text": "Gülümseme tempo ile birlikte gelir. Yüzler parlar. Vuruş yumuşak kalır. Sınıf ısınır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gülümseme",
+          "s": 108,
+          "e": 791
+        },
+        {
+          "w": "tempo",
+          "s": 805,
+          "e": 1299
+        },
+        {
+          "w": "ile",
+          "s": 1300,
+          "e": 1518
+        },
+        {
+          "w": "birlikte",
+          "s": 1518,
+          "e": 1997
+        },
+        {
+          "w": "gelir.",
+          "s": 1997,
+          "e": 2447
+        },
+        {
+          "w": "Yüzler",
+          "s": 3677,
+          "e": 4214
+        },
+        {
+          "w": "parlar.",
+          "s": 4215,
+          "e": 4781
+        },
+        {
+          "w": "Vuruş",
+          "s": 6031,
+          "e": 6510
+        },
+        {
+          "w": "yumuşak",
+          "s": 6511,
+          "e": 7019
+        },
+        {
+          "w": "kalır.",
+          "s": 7034,
+          "e": 7470
+        },
+        {
+          "w": "Sınıf",
+          "s": 8677,
+          "e": 9127
+        },
+        {
+          "w": "ısınır.",
+          "s": 9156,
+          "e": 9679
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p20.mp3",
+      "durationMs": 9900,
+      "matchRatio": 1.0,
+      "text": "Uyku iner. Kalp yavaşlar. Ritim içeride devam eder. Yorgan çekilir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Uyku",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "iner.",
+          "s": 500,
+          "e": 979
+        },
+        {
+          "w": "Kalp",
+          "s": 2209,
+          "e": 2514
+        },
+        {
+          "w": "yavaşlar.",
+          "s": 2543,
+          "e": 3255
+        },
+        {
+          "w": "Ritim",
+          "s": 4491,
+          "e": 4912
+        },
+        {
+          "w": "içeride",
+          "s": 4912,
+          "e": 5420
+        },
+        {
+          "w": "devam",
+          "s": 5421,
+          "e": 5871
+        },
+        {
+          "w": "eder.",
+          "s": 5886,
+          "e": 6278
+        },
+        {
+          "w": "Yorgan",
+          "s": 7529,
+          "e": 8081
+        },
+        {
+          "w": "çekilir.",
+          "s": 8081,
+          "e": 8691
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p21.mp3",
+      "durationMs": 11494,
+      "matchRatio": 1.0,
+      "text": "Birlikte çalmak dostluktur. El ele tempo tutulur. Yanlış olursa yeniden denenir. Dostluk kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Birlikte",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "çalmak",
+          "s": 675,
+          "e": 1154
+        },
+        {
+          "w": "dostluktur.",
+          "s": 1169,
+          "e": 1924
+        },
+        {
+          "w": "El",
+          "s": 3154,
+          "e": 3328
+        },
+        {
+          "w": "ele",
+          "s": 3386,
+          "e": 3633
+        },
+        {
+          "w": "tempo",
+          "s": 3648,
+          "e": 4113
+        },
+        {
+          "w": "tutulur.",
+          "s": 4113,
+          "e": 4650
+        },
+        {
+          "w": "Yanlış",
+          "s": 5857,
+          "e": 6380
+        },
+        {
+          "w": "olursa",
+          "s": 6380,
+          "e": 6888
+        },
+        {
+          "w": "yeniden",
+          "s": 6904,
+          "e": 7485
+        },
+        {
+          "w": "denenir.",
+          "s": 7485,
+          "e": 8037
+        },
+        {
+          "w": "Dostluk",
+          "s": 9273,
+          "e": 9781
+        },
+        {
+          "w": "kalır.",
+          "s": 9796,
+          "e": 10232
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p22.mp3",
+      "durationMs": 9979,
+      "matchRatio": 1.0,
+      "text": "Ses kısık tutulur. Kulak korunur. Davul yumuşak vurulur. Oda sakin kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ses",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "kısık",
+          "s": 471,
+          "e": 805
+        },
+        {
+          "w": "tutulur.",
+          "s": 820,
+          "e": 1357
+        },
+        {
+          "w": "Kulak",
+          "s": 2558,
+          "e": 2877
+        },
+        {
+          "w": "korunur.",
+          "s": 2892,
+          "e": 3473
+        },
+        {
+          "w": "Davul",
+          "s": 4694,
+          "e": 5144
+        },
+        {
+          "w": "yumuşak",
+          "s": 5145,
+          "e": 5668
+        },
+        {
+          "w": "vurulur.",
+          "s": 5668,
+          "e": 6205
+        },
+        {
+          "w": "Oda",
+          "s": 7398,
+          "e": 7703
+        },
+        {
+          "w": "sakin",
+          "s": 7703,
+          "e": 8226
+        },
+        {
+          "w": "kalır.",
+          "s": 8241,
+          "e": 8691
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p23.mp3",
+      "durationMs": 11520,
+      "matchRatio": 1.0,
+      "text": "Herkes sırayla kısa solo yapar. Alkış yumuşaktır. Sıra beklenir. Solo biter, grup döner.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Herkes",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "sırayla",
+          "s": 660,
+          "e": 1197
+        },
+        {
+          "w": "kısa",
+          "s": 1227,
+          "e": 1546
+        },
+        {
+          "w": "solo",
+          "s": 1547,
+          "e": 1881
+        },
+        {
+          "w": "yapar.",
+          "s": 1881,
+          "e": 2331
+        },
+        {
+          "w": "Alkış",
+          "s": 3590,
+          "e": 4113
+        },
+        {
+          "w": "yumuşaktır.",
+          "s": 4113,
+          "e": 4912
+        },
+        {
+          "w": "Sıra",
+          "s": 6090,
+          "e": 6453
+        },
+        {
+          "w": "beklenir.",
+          "s": 6453,
+          "e": 7165
+        },
+        {
+          "w": "Solo",
+          "s": 8343,
+          "e": 8720
+        },
+        {
+          "w": "biter,",
+          "s": 8720,
+          "e": 9228
+        },
+        {
+          "w": "grup",
+          "s": 9389,
+          "e": 9737
+        },
+        {
+          "w": "döner.",
+          "s": 9767,
+          "e": 10232
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p24.mp3",
+      "durationMs": 10867,
+      "matchRatio": 1.0,
+      "text": "Tekrar, öğrenmenin dostudur. Aynı kalıp üç kez çalınır. Tempo yerleşir. Çocuk güler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Tekrar,",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "öğrenmenin",
+          "s": 776,
+          "e": 1473
+        },
+        {
+          "w": "dostudur.",
+          "s": 1474,
+          "e": 2142
+        },
+        {
+          "w": "Aynı",
+          "s": 3372,
+          "e": 3691
+        },
+        {
+          "w": "kalıp",
+          "s": 3691,
+          "e": 4054
+        },
+        {
+          "w": "üç",
+          "s": 4127,
+          "e": 4301
+        },
+        {
+          "w": "kez",
+          "s": 4375,
+          "e": 4607
+        },
+        {
+          "w": "çalınır.",
+          "s": 4607,
+          "e": 5159
+        },
+        {
+          "w": "Tempo",
+          "s": 6380,
+          "e": 6859
+        },
+        {
+          "w": "yerleşir.",
+          "s": 6860,
+          "e": 7572
+        },
+        {
+          "w": "Çocuk",
+          "s": 8764,
+          "e": 9127
+        },
+        {
+          "w": "güler.",
+          "s": 9127,
+          "e": 9606
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p25.mp3",
+      "durationMs": 11128,
+      "matchRatio": 1.0,
+      "text": "Ritim kitabı açılır. Notalar nokta gibidir. Çocuk sayfayı gösterir. Hikâye müzikle birleşir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ritim",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "kitabı",
+          "s": 544,
+          "e": 994
+        },
+        {
+          "w": "açılır.",
+          "s": 994,
+          "e": 1531
+        },
+        {
+          "w": "Notalar",
+          "s": 2747,
+          "e": 3299
+        },
+        {
+          "w": "nokta",
+          "s": 3299,
+          "e": 3662
+        },
+        {
+          "w": "gibidir.",
+          "s": 3662,
+          "e": 4228
+        },
+        {
+          "w": "Çocuk",
+          "s": 5421,
+          "e": 5755
+        },
+        {
+          "w": "sayfayı",
+          "s": 5755,
+          "e": 6307
+        },
+        {
+          "w": "gösterir.",
+          "s": 6308,
+          "e": 7005
+        },
+        {
+          "w": "Hikâye",
+          "s": 8183,
+          "e": 8735
+        },
+        {
+          "w": "müzikle",
+          "s": 8735,
+          "e": 9243
+        },
+        {
+          "w": "birleşir.",
+          "s": 9244,
+          "e": 9869
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p26.mp3",
+      "durationMs": 11520,
+      "matchRatio": 1.0,
+      "text": "Ayakta çorap vardır; kayma olmaz. Zemin güvenlidir. Tempo ayakta yürür. Denge bozulmaz.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ayakta",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "çorap",
+          "s": 587,
+          "e": 964
+        },
+        {
+          "w": "vardır;",
+          "s": 980,
+          "e": 1546
+        },
+        {
+          "w": "kayma",
+          "s": 1692,
+          "e": 2142
+        },
+        {
+          "w": "olmaz.",
+          "s": 2143,
+          "e": 2666
+        },
+        {
+          "w": "Zemin",
+          "s": 3851,
+          "e": 4272
+        },
+        {
+          "w": "güvenlidir.",
+          "s": 4287,
+          "e": 5115
+        },
+        {
+          "w": "Tempo",
+          "s": 6380,
+          "e": 6888
+        },
+        {
+          "w": "ayakta",
+          "s": 6889,
+          "e": 7412
+        },
+        {
+          "w": "yürür.",
+          "s": 7412,
+          "e": 7833
+        },
+        {
+          "w": "Denge",
+          "s": 9026,
+          "e": 9476
+        },
+        {
+          "w": "bozulmaz.",
+          "s": 9476,
+          "e": 10275
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p27.mp3",
+      "durationMs": 10710,
+      "matchRatio": 1.0,
+      "text": "Su molası verilir. Boğaz ferahlar. Bardak masaya konur. Ritim yeniden başlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Su",
+          "s": 108,
+          "e": 326
+        },
+        {
+          "w": "molası",
+          "s": 340,
+          "e": 805
+        },
+        {
+          "w": "verilir.",
+          "s": 805,
+          "e": 1371
+        },
+        {
+          "w": "Boğaz",
+          "s": 2587,
+          "e": 3066
+        },
+        {
+          "w": "ferahlar.",
+          "s": 3066,
+          "e": 3763
+        },
+        {
+          "w": "Bardak",
+          "s": 5029,
+          "e": 5566
+        },
+        {
+          "w": "masaya",
+          "s": 5581,
+          "e": 6060
+        },
+        {
+          "w": "konur.",
+          "s": 6075,
+          "e": 6525
+        },
+        {
+          "w": "Ritim",
+          "s": 7776,
+          "e": 8255
+        },
+        {
+          "w": "yeniden",
+          "s": 8270,
+          "e": 8807
+        },
+        {
+          "w": "başlar.",
+          "s": 8808,
+          "e": 9403
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p28.mp3",
+      "durationMs": 10815,
+      "matchRatio": 1.0,
+      "text": "Tempo yavaşlar, uyku gelir. Son vuruşlar yumuşaktır. Gözler kapanır. Oda loştur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Tempo",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "yavaşlar,",
+          "s": 544,
+          "e": 1299
+        },
+        {
+          "w": "uyku",
+          "s": 1459,
+          "e": 1764
+        },
+        {
+          "w": "gelir.",
+          "s": 1765,
+          "e": 2201
+        },
+        {
+          "w": "Son",
+          "s": 3401,
+          "e": 3706
+        },
+        {
+          "w": "vuruşlar",
+          "s": 3735,
+          "e": 4345
+        },
+        {
+          "w": "yumuşaktır.",
+          "s": 4345,
+          "e": 5158
+        },
+        {
+          "w": "Gözler",
+          "s": 6351,
+          "e": 6932
+        },
+        {
+          "w": "kapanır.",
+          "s": 6933,
+          "e": 7499
+        },
+        {
+          "w": "Oda",
+          "s": 8706,
+          "e": 8996
+        },
+        {
+          "w": "loştur.",
+          "s": 9011,
+          "e": 9577
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p29.mp3",
+      "durationMs": 10919,
+      "matchRatio": 1.0,
+      "text": "Son vuruş yumuşak bırakılır. Tokmak yavaşça iner. Sessizlik alkış olur. Gün biter.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Son",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "vuruş",
+          "s": 456,
+          "e": 892
+        },
+        {
+          "w": "yumuşak",
+          "s": 893,
+          "e": 1372
+        },
+        {
+          "w": "bırakılır.",
+          "s": 1372,
+          "e": 2040
+        },
+        {
+          "w": "Tokmak",
+          "s": 3255,
+          "e": 3705
+        },
+        {
+          "w": "yavaşça",
+          "s": 3720,
+          "e": 4345
+        },
+        {
+          "w": "iner.",
+          "s": 4345,
+          "e": 4781
+        },
+        {
+          "w": "Sessizlik",
+          "s": 6031,
+          "e": 6772
+        },
+        {
+          "w": "alkış",
+          "s": 6787,
+          "e": 7295
+        },
+        {
+          "w": "olur.",
+          "s": 7296,
+          "e": 7601
+        },
+        {
+          "w": "Gün",
+          "s": 8793,
+          "e": 9069
+        },
+        {
+          "w": "biter.",
+          "s": 9084,
+          "e": 9650
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_kucukler_ritim_zamani/tr/audio/p30.mp3",
+      "durationMs": 10606,
+      "matchRatio": 1.0,
+      "text": "Ritim kalır. İyi geceler, küçük davulcu. Tempo kalpte durur. Yorgan sıcaktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ritim",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "kalır.",
+          "s": 529,
+          "e": 994
+        },
+        {
+          "w": "İyi",
+          "s": 2223,
+          "e": 2513
+        },
+        {
+          "w": "geceler,",
+          "s": 2514,
+          "e": 3139
+        },
+        {
+          "w": "küçük",
+          "s": 3255,
+          "e": 3632
+        },
+        {
+          "w": "davulcu.",
+          "s": 3648,
+          "e": 4243
+        },
+        {
+          "w": "Tempo",
+          "s": 5450,
+          "e": 5915
+        },
+        {
+          "w": "kalpte",
+          "s": 5915,
+          "e": 6394
+        },
+        {
+          "w": "durur.",
+          "s": 6395,
+          "e": 6787
+        },
+        {
+          "w": "Yorgan",
+          "s": 7994,
+          "e": 8589
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 8590,
+          "e": 9345
+        }
+      ]
+    }
+  ]
+}

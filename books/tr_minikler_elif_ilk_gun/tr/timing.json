@@ -1,0 +1,2519 @@
+{
+  "bookId": "tr_minikler_elif_ilk_gun",
+  "language": "tr",
+  "title": "Elif'in İlk Günü",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p01.mp3",
+      "durationMs": 22674,
+      "matchRatio": 1.0,
+      "text": "Elif sabah erkenden uyanır. Perdeyi aralar; gün ışığı odasına girer. Anneciği sarı çantasını hazırlamıştır. \"Bugün anaokulunun ilk günü,\" der anne. Elif’in kalbi hafifçe hızlı atar. Hem heyecanlıdır hem biraz utangaç.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Elif",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "sabah",
+          "s": 384,
+          "e": 805
+        },
+        {
+          "w": "erkenden",
+          "s": 820,
+          "e": 1517
+        },
+        {
+          "w": "uyanır.",
+          "s": 1518,
+          "e": 2041
+        },
+        {
+          "w": "Perdeyi",
+          "s": 3284,
+          "e": 3792
+        },
+        {
+          "w": "aralar;",
+          "s": 3793,
+          "e": 4330
+        },
+        {
+          "w": "gün",
+          "s": 4520,
+          "e": 4810
+        },
+        {
+          "w": "ışığı",
+          "s": 4825,
+          "e": 5188
+        },
+        {
+          "w": "odasına",
+          "s": 5203,
+          "e": 5740
+        },
+        {
+          "w": "girer.",
+          "s": 5741,
+          "e": 6191
+        },
+        {
+          "w": "Anneciği",
+          "s": 7412,
+          "e": 7935
+        },
+        {
+          "w": "sarı",
+          "s": 7950,
+          "e": 8255
+        },
+        {
+          "w": "çantasını",
+          "s": 8255,
+          "e": 8938
+        },
+        {
+          "w": "hazırlamıştır.",
+          "s": 8938,
+          "e": 9868
+        },
+        {
+          "w": "\"Bugün",
+          "s": 11148,
+          "e": 11540
+        },
+        {
+          "w": "anaokulunun",
+          "s": 11555,
+          "e": 12354
+        },
+        {
+          "w": "ilk",
+          "s": 12398,
+          "e": 12659
+        },
+        {
+          "w": "günü,\"",
+          "s": 12659,
+          "e": 13036
+        },
+        {
+          "w": "der",
+          "s": 13183,
+          "e": 13502
+        },
+        {
+          "w": "anne.",
+          "s": 13502,
+          "e": 13908
+        },
+        {
+          "w": "Elif’in",
+          "s": 15145,
+          "e": 15595
+        },
+        {
+          "w": "kalbi",
+          "s": 15595,
+          "e": 16045
+        },
+        {
+          "w": "hafifçe",
+          "s": 16046,
+          "e": 16598
+        },
+        {
+          "w": "hızlı",
+          "s": 16598,
+          "e": 16990
+        },
+        {
+          "w": "atar.",
+          "s": 16991,
+          "e": 17441
+        },
+        {
+          "w": "Hem",
+          "s": 18677,
+          "e": 18938
+        },
+        {
+          "w": "heyecanlıdır",
+          "s": 18982,
+          "e": 19883
+        },
+        {
+          "w": "hem",
+          "s": 19898,
+          "e": 20174
+        },
+        {
+          "w": "biraz",
+          "s": 20188,
+          "e": 20624
+        },
+        {
+          "w": "utangaç.",
+          "s": 20625,
+          "e": 21250
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p02.mp3",
+      "durationMs": 14576,
+      "matchRatio": 1.0,
+      "text": "Elif dişlerini fırçalar, yüzünü yıkar. Aynada kendine bakar ve gülümser. Hazırlanmak, cesareti büyütür. Baba kapıda ayakkabılarını bağlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Elif",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "dişlerini",
+          "s": 398,
+          "e": 1008
+        },
+        {
+          "w": "fırçalar,",
+          "s": 1009,
+          "e": 1692
+        },
+        {
+          "w": "yüzünü",
+          "s": 1808,
+          "e": 2258
+        },
+        {
+          "w": "yıkar.",
+          "s": 2259,
+          "e": 2709
+        },
+        {
+          "w": "Aynada",
+          "s": 3968,
+          "e": 4433
+        },
+        {
+          "w": "kendine",
+          "s": 4433,
+          "e": 4970
+        },
+        {
+          "w": "bakar",
+          "s": 4970,
+          "e": 5435
+        },
+        {
+          "w": "ve",
+          "s": 5436,
+          "e": 5566
+        },
+        {
+          "w": "gülümser.",
+          "s": 5566,
+          "e": 6249
+        },
+        {
+          "w": "Hazırlanmak,",
+          "s": 7500,
+          "e": 8372
+        },
+        {
+          "w": "cesareti",
+          "s": 8517,
+          "e": 9272
+        },
+        {
+          "w": "büyütür.",
+          "s": 9273,
+          "e": 9781
+        },
+        {
+          "w": "Baba",
+          "s": 10988,
+          "e": 11293
+        },
+        {
+          "w": "kapıda",
+          "s": 11293,
+          "e": 11772
+        },
+        {
+          "w": "ayakkabılarını",
+          "s": 11787,
+          "e": 12702
+        },
+        {
+          "w": "bağlar.",
+          "s": 12703,
+          "e": 13240
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p03.mp3",
+      "durationMs": 13636,
+      "matchRatio": 1.0,
+      "text": "Kahvaltıda yumurta ve ekmek vardır. Elif birkaç lokma yer. Anne: \"Güçlü başlamak için karnın doysun,\" der. Elif su içer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kahvaltıda",
+          "s": 108,
+          "e": 878
+        },
+        {
+          "w": "yumurta",
+          "s": 878,
+          "e": 1459
+        },
+        {
+          "w": "ve",
+          "s": 1459,
+          "e": 1604
+        },
+        {
+          "w": "ekmek",
+          "s": 1605,
+          "e": 2011
+        },
+        {
+          "w": "vardır.",
+          "s": 2012,
+          "e": 2622
+        },
+        {
+          "w": "Elif",
+          "s": 3880,
+          "e": 4199
+        },
+        {
+          "w": "birkaç",
+          "s": 4215,
+          "e": 4665
+        },
+        {
+          "w": "lokma",
+          "s": 4694,
+          "e": 5100
+        },
+        {
+          "w": "yer.",
+          "s": 5101,
+          "e": 5420
+        },
+        {
+          "w": "Anne:",
+          "s": 6671,
+          "e": 7092
+        },
+        {
+          "w": "\"Güçlü",
+          "s": 7194,
+          "e": 7659
+        },
+        {
+          "w": "başlamak",
+          "s": 7659,
+          "e": 8182
+        },
+        {
+          "w": "için",
+          "s": 8197,
+          "e": 8516
+        },
+        {
+          "w": "karnın",
+          "s": 8517,
+          "e": 8996
+        },
+        {
+          "w": "doysun,\"",
+          "s": 8997,
+          "e": 9592
+        },
+        {
+          "w": "der.",
+          "s": 9723,
+          "e": 10129
+        },
+        {
+          "w": "Elif",
+          "s": 11351,
+          "e": 11685
+        },
+        {
+          "w": "su",
+          "s": 11686,
+          "e": 11904
+        },
+        {
+          "w": "içer.",
+          "s": 11904,
+          "e": 12369
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p04.mp3",
+      "durationMs": 13375,
+      "matchRatio": 1.0,
+      "text": "Kapıda baba gülümser: \"Cesur adım, küçük kızım.\" Elif çantasını alır. Merdivenleri iner. Sokak sessiz ve aydınlıktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kapıda",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "baba",
+          "s": 544,
+          "e": 834
+        },
+        {
+          "w": "gülümser:",
+          "s": 834,
+          "e": 1488
+        },
+        {
+          "w": "\"Cesur",
+          "s": 1721,
+          "e": 2157
+        },
+        {
+          "w": "adım,",
+          "s": 2157,
+          "e": 2476
+        },
+        {
+          "w": "küçük",
+          "s": 2637,
+          "e": 3014
+        },
+        {
+          "w": "kızım.\"",
+          "s": 3015,
+          "e": 3421
+        },
+        {
+          "w": "Elif",
+          "s": 4680,
+          "e": 4999
+        },
+        {
+          "w": "çantasını",
+          "s": 5029,
+          "e": 5741
+        },
+        {
+          "w": "alır.",
+          "s": 5741,
+          "e": 6147
+        },
+        {
+          "w": "Merdivenleri",
+          "s": 7354,
+          "e": 8269
+        },
+        {
+          "w": "iner.",
+          "s": 8270,
+          "e": 8720
+        },
+        {
+          "w": "Sokak",
+          "s": 9956,
+          "e": 10392
+        },
+        {
+          "w": "sessiz",
+          "s": 10406,
+          "e": 11031
+        },
+        {
+          "w": "ve",
+          "s": 11031,
+          "e": 11176
+        },
+        {
+          "w": "aydınlıktır.",
+          "s": 11191,
+          "e": 12121
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p05.mp3",
+      "durationMs": 14106,
+      "matchRatio": 1.0,
+      "text": "Yolda kuşlar öter. Elif okulun renkli kapısını görür. Bahçede çiçekler vardır. Kalbi bir kez daha hızlı atar; ama ayakları ilerler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yolda",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "kuşlar",
+          "s": 573,
+          "e": 1096
+        },
+        {
+          "w": "öter.",
+          "s": 1096,
+          "e": 1619
+        },
+        {
+          "w": "Elif",
+          "s": 2834,
+          "e": 3153
+        },
+        {
+          "w": "okulun",
+          "s": 3168,
+          "e": 3633
+        },
+        {
+          "w": "renkli",
+          "s": 3633,
+          "e": 4069
+        },
+        {
+          "w": "kapısını",
+          "s": 4069,
+          "e": 4592
+        },
+        {
+          "w": "görür.",
+          "s": 4593,
+          "e": 5014
+        },
+        {
+          "w": "Bahçede",
+          "s": 6191,
+          "e": 6786
+        },
+        {
+          "w": "çiçekler",
+          "s": 6787,
+          "e": 7455
+        },
+        {
+          "w": "vardır.",
+          "s": 7456,
+          "e": 7993
+        },
+        {
+          "w": "Kalbi",
+          "s": 9171,
+          "e": 9607
+        },
+        {
+          "w": "bir",
+          "s": 9636,
+          "e": 9810
+        },
+        {
+          "w": "kez",
+          "s": 9825,
+          "e": 10115
+        },
+        {
+          "w": "daha",
+          "s": 10116,
+          "e": 10435
+        },
+        {
+          "w": "hızlı",
+          "s": 10436,
+          "e": 10813
+        },
+        {
+          "w": "atar;",
+          "s": 10813,
+          "e": 11278
+        },
+        {
+          "w": "ama",
+          "s": 11511,
+          "e": 11743
+        },
+        {
+          "w": "ayakları",
+          "s": 11744,
+          "e": 12238
+        },
+        {
+          "w": "ilerler.",
+          "s": 12238,
+          "e": 12863
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p06.mp3",
+      "durationMs": 17398,
+      "matchRatio": 1.0,
+      "text": "Öğretmen Ayşe abla kapıda el sallar. \"Merhaba Elif! Hoş geldin.\" Elif yavaşça içeri girer. Sınıfta küçük masalar, yumuşak minderler ve kitap köşesi vardır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "Ayşe",
+          "s": 704,
+          "e": 1125
+        },
+        {
+          "w": "abla",
+          "s": 1154,
+          "e": 1560
+        },
+        {
+          "w": "kapıda",
+          "s": 1576,
+          "e": 2026
+        },
+        {
+          "w": "el",
+          "s": 2026,
+          "e": 2287
+        },
+        {
+          "w": "sallar.",
+          "s": 2288,
+          "e": 2869
+        },
+        {
+          "w": "\"Merhaba",
+          "s": 4156,
+          "e": 4708
+        },
+        {
+          "w": "Elif!",
+          "s": 4723,
+          "e": 5144
+        },
+        {
+          "w": "Hoş",
+          "s": 6322,
+          "e": 6670
+        },
+        {
+          "w": "geldin.\"",
+          "s": 6671,
+          "e": 7266
+        },
+        {
+          "w": "Elif",
+          "s": 8415,
+          "e": 8749
+        },
+        {
+          "w": "yavaşça",
+          "s": 8750,
+          "e": 9316
+        },
+        {
+          "w": "içeri",
+          "s": 9316,
+          "e": 9708
+        },
+        {
+          "w": "girer.",
+          "s": 9709,
+          "e": 10159
+        },
+        {
+          "w": "Sınıfta",
+          "s": 11395,
+          "e": 11874
+        },
+        {
+          "w": "küçük",
+          "s": 11875,
+          "e": 12223
+        },
+        {
+          "w": "masalar,",
+          "s": 12223,
+          "e": 12789
+        },
+        {
+          "w": "yumuşak",
+          "s": 12950,
+          "e": 13473
+        },
+        {
+          "w": "minderler",
+          "s": 13488,
+          "e": 14200
+        },
+        {
+          "w": "ve",
+          "s": 14200,
+          "e": 14330
+        },
+        {
+          "w": "kitap",
+          "s": 14360,
+          "e": 14737
+        },
+        {
+          "w": "köşesi",
+          "s": 14752,
+          "e": 15188
+        },
+        {
+          "w": "vardır.",
+          "s": 15188,
+          "e": 15725
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p07.mp3",
+      "durationMs": 12748,
+      "matchRatio": 1.0,
+      "text": "Elif askıya çantasını asar. Askılıkta isim etiketleri vardır. Kendi askısını bulur. Düzen, kalbi rahatlatır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Elif",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "askıya",
+          "s": 456,
+          "e": 950
+        },
+        {
+          "w": "çantasını",
+          "s": 965,
+          "e": 1662
+        },
+        {
+          "w": "asar.",
+          "s": 1663,
+          "e": 2157
+        },
+        {
+          "w": "Askılıkta",
+          "s": 3430,
+          "e": 4127
+        },
+        {
+          "w": "isim",
+          "s": 4127,
+          "e": 4475
+        },
+        {
+          "w": "etiketleri",
+          "s": 4476,
+          "e": 5130
+        },
+        {
+          "w": "vardır.",
+          "s": 5130,
+          "e": 5740
+        },
+        {
+          "w": "Kendi",
+          "s": 7020,
+          "e": 7426
+        },
+        {
+          "w": "askısını",
+          "s": 7441,
+          "e": 8095
+        },
+        {
+          "w": "bulur.",
+          "s": 8095,
+          "e": 8487
+        },
+        {
+          "w": "Düzen,",
+          "s": 9694,
+          "e": 10202
+        },
+        {
+          "w": "kalbi",
+          "s": 10232,
+          "e": 10668
+        },
+        {
+          "w": "rahatlatır.",
+          "s": 10668,
+          "e": 11496
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p08.mp3",
+      "durationMs": 12539,
+      "matchRatio": 1.0,
+      "text": "Yanındaki çocuk \"Benim adım Emre,\" der. Elif fısıldar: \"Ben Elif.\" İkisi de gülümser. Tanışmak, korkuyu küçültür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yanındaki",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "çocuk",
+          "s": 689,
+          "e": 1023
+        },
+        {
+          "w": "\"Benim",
+          "s": 1038,
+          "e": 1372
+        },
+        {
+          "w": "adım",
+          "s": 1372,
+          "e": 1633
+        },
+        {
+          "w": "Emre,\"",
+          "s": 1634,
+          "e": 2026
+        },
+        {
+          "w": "der.",
+          "s": 2128,
+          "e": 2534
+        },
+        {
+          "w": "Elif",
+          "s": 3779,
+          "e": 4098
+        },
+        {
+          "w": "fısıldar:",
+          "s": 4098,
+          "e": 4781
+        },
+        {
+          "w": "\"Ben",
+          "s": 4985,
+          "e": 5333
+        },
+        {
+          "w": "Elif.\"",
+          "s": 5348,
+          "e": 5696
+        },
+        {
+          "w": "İkisi",
+          "s": 6875,
+          "e": 7281
+        },
+        {
+          "w": "de",
+          "s": 7281,
+          "e": 7455
+        },
+        {
+          "w": "gülümser.",
+          "s": 7456,
+          "e": 8168
+        },
+        {
+          "w": "Tanışmak,",
+          "s": 9418,
+          "e": 10043
+        },
+        {
+          "w": "korkuyu",
+          "s": 10130,
+          "e": 10682
+        },
+        {
+          "w": "küçültür.",
+          "s": 10683,
+          "e": 11337
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p09.mp3",
+      "durationMs": 13270,
+      "matchRatio": 1.0,
+      "text": "Öğretmen çember oyunu başlatır. Herkes ismini söyler. Elif’in sırası gelince sesini yükseltir: \"Elif!\" Alkışlar duyulur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 747
+        },
+        {
+          "w": "çember",
+          "s": 747,
+          "e": 1241
+        },
+        {
+          "w": "oyunu",
+          "s": 1241,
+          "e": 1575
+        },
+        {
+          "w": "başlatır.",
+          "s": 1576,
+          "e": 2288
+        },
+        {
+          "w": "Herkes",
+          "s": 3517,
+          "e": 4083
+        },
+        {
+          "w": "ismini",
+          "s": 4113,
+          "e": 4578
+        },
+        {
+          "w": "söyler.",
+          "s": 4578,
+          "e": 5173
+        },
+        {
+          "w": "Elif’in",
+          "s": 6409,
+          "e": 6845
+        },
+        {
+          "w": "sırası",
+          "s": 6845,
+          "e": 7266
+        },
+        {
+          "w": "gelince",
+          "s": 7267,
+          "e": 7732
+        },
+        {
+          "w": "sesini",
+          "s": 7732,
+          "e": 8182
+        },
+        {
+          "w": "yükseltir:",
+          "s": 8183,
+          "e": 8938
+        },
+        {
+          "w": "\"Elif!\"",
+          "s": 9200,
+          "e": 9577
+        },
+        {
+          "w": "Alkışlar",
+          "s": 10741,
+          "e": 11496
+        },
+        {
+          "w": "duyulur.",
+          "s": 11497,
+          "e": 12020
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p10.mp3",
+      "durationMs": 12617,
+      "matchRatio": 1.0,
+      "text": "Oyuncak köşesinde küpler vardır. Elif kırmızı küp alır. Emre mavi küpü uzatır. Birlikte kısa bir kule yaparlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Oyuncak",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "köşesinde",
+          "s": 616,
+          "e": 1299
+        },
+        {
+          "w": "küpler",
+          "s": 1314,
+          "e": 1793
+        },
+        {
+          "w": "vardır.",
+          "s": 1794,
+          "e": 2360
+        },
+        {
+          "w": "Elif",
+          "s": 3633,
+          "e": 3938
+        },
+        {
+          "w": "kırmızı",
+          "s": 3953,
+          "e": 4476
+        },
+        {
+          "w": "küp",
+          "s": 4491,
+          "e": 4767
+        },
+        {
+          "w": "alır.",
+          "s": 4781,
+          "e": 5144
+        },
+        {
+          "w": "Emre",
+          "s": 6351,
+          "e": 6728
+        },
+        {
+          "w": "mavi",
+          "s": 6729,
+          "e": 7165
+        },
+        {
+          "w": "küpü",
+          "s": 7180,
+          "e": 7528
+        },
+        {
+          "w": "uzatır.",
+          "s": 7529,
+          "e": 8124
+        },
+        {
+          "w": "Birlikte",
+          "s": 9316,
+          "e": 9911
+        },
+        {
+          "w": "kısa",
+          "s": 9927,
+          "e": 10261
+        },
+        {
+          "w": "bir",
+          "s": 10261,
+          "e": 10449
+        },
+        {
+          "w": "kule",
+          "s": 10465,
+          "e": 10741
+        },
+        {
+          "w": "yaparlar.",
+          "s": 10741,
+          "e": 11351
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p11.mp3",
+      "durationMs": 12617,
+      "matchRatio": 1.0,
+      "text": "Kule sallanır ama düşmez. \"Sıra sende,\" der Emre. Elif yeni bir küp koyar. Sıra beklemek, oyunu adil kılar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kule",
+          "s": 108,
+          "e": 355
+        },
+        {
+          "w": "sallanır",
+          "s": 355,
+          "e": 980
+        },
+        {
+          "w": "ama",
+          "s": 1009,
+          "e": 1241
+        },
+        {
+          "w": "düşmez.",
+          "s": 1241,
+          "e": 1866
+        },
+        {
+          "w": "\"Sıra",
+          "s": 3081,
+          "e": 3473
+        },
+        {
+          "w": "sende,\"",
+          "s": 3473,
+          "e": 4039
+        },
+        {
+          "w": "der",
+          "s": 4127,
+          "e": 4475
+        },
+        {
+          "w": "Emre.",
+          "s": 4476,
+          "e": 4955
+        },
+        {
+          "w": "Elif",
+          "s": 6177,
+          "e": 6569
+        },
+        {
+          "w": "yeni",
+          "s": 6569,
+          "e": 6859
+        },
+        {
+          "w": "bir",
+          "s": 6860,
+          "e": 7019
+        },
+        {
+          "w": "küp",
+          "s": 7034,
+          "e": 7266
+        },
+        {
+          "w": "koyar.",
+          "s": 7296,
+          "e": 7732
+        },
+        {
+          "w": "Sıra",
+          "s": 8938,
+          "e": 9257
+        },
+        {
+          "w": "beklemek,",
+          "s": 9258,
+          "e": 9868
+        },
+        {
+          "w": "oyunu",
+          "s": 10087,
+          "e": 10435
+        },
+        {
+          "w": "adil",
+          "s": 10436,
+          "e": 10872
+        },
+        {
+          "w": "kılar.",
+          "s": 10872,
+          "e": 11322
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p12.mp3",
+      "durationMs": 10423,
+      "matchRatio": 1.0,
+      "text": "Puzzle masasında kenar parçalarını ararlar. Sabır ister. Emre bir parçayı bulur; Elif alkışlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Puzzle",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "masasında",
+          "s": 486,
+          "e": 1140
+        },
+        {
+          "w": "kenar",
+          "s": 1140,
+          "e": 1590
+        },
+        {
+          "w": "parçalarını",
+          "s": 1605,
+          "e": 2302
+        },
+        {
+          "w": "ararlar.",
+          "s": 2302,
+          "e": 2927
+        },
+        {
+          "w": "Sabır",
+          "s": 4215,
+          "e": 4665
+        },
+        {
+          "w": "ister.",
+          "s": 4665,
+          "e": 5246
+        },
+        {
+          "w": "Emre",
+          "s": 6482,
+          "e": 6816
+        },
+        {
+          "w": "bir",
+          "s": 6816,
+          "e": 6975
+        },
+        {
+          "w": "parçayı",
+          "s": 6991,
+          "e": 7499
+        },
+        {
+          "w": "bulur;",
+          "s": 7500,
+          "e": 7906
+        },
+        {
+          "w": "Elif",
+          "s": 8139,
+          "e": 8458
+        },
+        {
+          "w": "alkışlar.",
+          "s": 8459,
+          "e": 9156
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p13.mp3",
+      "durationMs": 11154,
+      "matchRatio": 1.0,
+      "text": "Ara öğünde herkes ellerini yıkar. Elif elmasını ısırır. Öğretmen: \"Ağzımız doluyken konuşmayız,\" der.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ara",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "öğünde",
+          "s": 442,
+          "e": 994
+        },
+        {
+          "w": "herkes",
+          "s": 994,
+          "e": 1575
+        },
+        {
+          "w": "ellerini",
+          "s": 1576,
+          "e": 2128
+        },
+        {
+          "w": "yıkar.",
+          "s": 2128,
+          "e": 2578
+        },
+        {
+          "w": "Elif",
+          "s": 3880,
+          "e": 4228
+        },
+        {
+          "w": "elmasını",
+          "s": 4229,
+          "e": 4839
+        },
+        {
+          "w": "ısırır.",
+          "s": 4840,
+          "e": 5392
+        },
+        {
+          "w": "Öğretmen:",
+          "s": 6569,
+          "e": 7295
+        },
+        {
+          "w": "\"Ağzımız",
+          "s": 7529,
+          "e": 8052
+        },
+        {
+          "w": "doluyken",
+          "s": 8052,
+          "e": 8633
+        },
+        {
+          "w": "konuşmayız,\"",
+          "s": 8633,
+          "e": 9403
+        },
+        {
+          "w": "der.",
+          "s": 9476,
+          "e": 9897
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p14.mp3",
+      "durationMs": 9195,
+      "matchRatio": 1.0,
+      "text": "Elif su şişesinden içer. Masayı peçeteyle siler. Küçük işler, büyük düzendir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Elif",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "su",
+          "s": 413,
+          "e": 601
+        },
+        {
+          "w": "şişesinden",
+          "s": 602,
+          "e": 1401
+        },
+        {
+          "w": "içer.",
+          "s": 1401,
+          "e": 1807
+        },
+        {
+          "w": "Masayı",
+          "s": 3037,
+          "e": 3473
+        },
+        {
+          "w": "peçeteyle",
+          "s": 3473,
+          "e": 4170
+        },
+        {
+          "w": "siler.",
+          "s": 4171,
+          "e": 4665
+        },
+        {
+          "w": "Küçük",
+          "s": 5915,
+          "e": 6292
+        },
+        {
+          "w": "işler,",
+          "s": 6293,
+          "e": 6830
+        },
+        {
+          "w": "büyük",
+          "s": 6918,
+          "e": 7281
+        },
+        {
+          "w": "düzendir.",
+          "s": 7296,
+          "e": 7979
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p15.mp3",
+      "durationMs": 10789,
+      "matchRatio": 1.0,
+      "text": "Boyama saatinde Elif sarı bir güneş çizer. Emre mavi gökyüzü ekler. İkisi resmi birlikte tamamlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Boyama",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "saatinde",
+          "s": 558,
+          "e": 1241
+        },
+        {
+          "w": "Elif",
+          "s": 1241,
+          "e": 1560
+        },
+        {
+          "w": "sarı",
+          "s": 1561,
+          "e": 1866
+        },
+        {
+          "w": "bir",
+          "s": 1866,
+          "e": 1982
+        },
+        {
+          "w": "güneş",
+          "s": 1983,
+          "e": 2375
+        },
+        {
+          "w": "çizer.",
+          "s": 2390,
+          "e": 2869
+        },
+        {
+          "w": "Emre",
+          "s": 4084,
+          "e": 4476
+        },
+        {
+          "w": "mavi",
+          "s": 4476,
+          "e": 4897
+        },
+        {
+          "w": "gökyüzü",
+          "s": 4898,
+          "e": 5464
+        },
+        {
+          "w": "ekler.",
+          "s": 5465,
+          "e": 6031
+        },
+        {
+          "w": "İkisi",
+          "s": 7281,
+          "e": 7746
+        },
+        {
+          "w": "resmi",
+          "s": 7747,
+          "e": 8226
+        },
+        {
+          "w": "birlikte",
+          "s": 8226,
+          "e": 8763
+        },
+        {
+          "w": "tamamlar.",
+          "s": 8764,
+          "e": 9476
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p16.mp3",
+      "durationMs": 11207,
+      "matchRatio": 1.0,
+      "text": "Fırçalar yıkanır. Önlükler asılır. Elif tezgâhı temiz bırakır. Sorumluluk, oyunun devamıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Fırçalar",
+          "s": 108,
+          "e": 747
+        },
+        {
+          "w": "yıkanır.",
+          "s": 747,
+          "e": 1299
+        },
+        {
+          "w": "Önlükler",
+          "s": 2529,
+          "e": 3095
+        },
+        {
+          "w": "asılır.",
+          "s": 3095,
+          "e": 3632
+        },
+        {
+          "w": "Elif",
+          "s": 4825,
+          "e": 5130
+        },
+        {
+          "w": "tezgâhı",
+          "s": 5145,
+          "e": 5697
+        },
+        {
+          "w": "temiz",
+          "s": 5697,
+          "e": 6103
+        },
+        {
+          "w": "bırakır.",
+          "s": 6104,
+          "e": 6627
+        },
+        {
+          "w": "Sorumluluk,",
+          "s": 7834,
+          "e": 8517
+        },
+        {
+          "w": "oyunun",
+          "s": 8662,
+          "e": 9054
+        },
+        {
+          "w": "devamıdır.",
+          "s": 9055,
+          "e": 9912
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p17.mp3",
+      "durationMs": 10371,
+      "matchRatio": 1.0,
+      "text": "Öğleden sonra öğretmen kısa bir masal okur. Hikâyede küçük kuş yuvasına döner. Sınıf sessizdir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğleden",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "sonra",
+          "s": 631,
+          "e": 1023
+        },
+        {
+          "w": "öğretmen",
+          "s": 1023,
+          "e": 1706
+        },
+        {
+          "w": "kısa",
+          "s": 1721,
+          "e": 2040
+        },
+        {
+          "w": "bir",
+          "s": 2041,
+          "e": 2229
+        },
+        {
+          "w": "masal",
+          "s": 2230,
+          "e": 2636
+        },
+        {
+          "w": "okur.",
+          "s": 2637,
+          "e": 3000
+        },
+        {
+          "w": "Hikâyede",
+          "s": 4258,
+          "e": 4955
+        },
+        {
+          "w": "küçük",
+          "s": 4970,
+          "e": 5347
+        },
+        {
+          "w": "kuş",
+          "s": 5363,
+          "e": 5668
+        },
+        {
+          "w": "yuvasına",
+          "s": 5668,
+          "e": 6205
+        },
+        {
+          "w": "döner.",
+          "s": 6206,
+          "e": 6656
+        },
+        {
+          "w": "Sınıf",
+          "s": 7892,
+          "e": 8328
+        },
+        {
+          "w": "sessizdir.",
+          "s": 8328,
+          "e": 9156
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p18.mp3",
+      "durationMs": 8908,
+      "matchRatio": 1.0,
+      "text": "Masal bitince öğretmen sorar: \"Kuş neden yuvaya döndü?\" Elif düşünür: \"Çünkü evi orası.\"",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Masal",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "bitince",
+          "s": 558,
+          "e": 1052
+        },
+        {
+          "w": "öğretmen",
+          "s": 1052,
+          "e": 1691
+        },
+        {
+          "w": "sorar:",
+          "s": 1692,
+          "e": 2128
+        },
+        {
+          "w": "\"Kuş",
+          "s": 2462,
+          "e": 2767
+        },
+        {
+          "w": "neden",
+          "s": 2782,
+          "e": 3159
+        },
+        {
+          "w": "yuvaya",
+          "s": 3160,
+          "e": 3552
+        },
+        {
+          "w": "döndü?\"",
+          "s": 3552,
+          "e": 4031
+        },
+        {
+          "w": "Elif",
+          "s": 5247,
+          "e": 5537
+        },
+        {
+          "w": "düşünür:",
+          "s": 5537,
+          "e": 6118
+        },
+        {
+          "w": "\"Çünkü",
+          "s": 6337,
+          "e": 6802
+        },
+        {
+          "w": "evi",
+          "s": 6802,
+          "e": 7078
+        },
+        {
+          "w": "orası.\"",
+          "s": 7078,
+          "e": 7644
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p19.mp3",
+      "durationMs": 12748,
+      "matchRatio": 1.0,
+      "text": "Bahçede koşu çizgisi vardır. Elif ve Emre yan yana koşar. İtmeden, düşürmeden. Güvenlik, hızdan önce gelir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bahçede",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "koşu",
+          "s": 704,
+          "e": 1038
+        },
+        {
+          "w": "çizgisi",
+          "s": 1038,
+          "e": 1590
+        },
+        {
+          "w": "vardır.",
+          "s": 1590,
+          "e": 2156
+        },
+        {
+          "w": "Elif",
+          "s": 3357,
+          "e": 3749
+        },
+        {
+          "w": "ve",
+          "s": 3750,
+          "e": 3924
+        },
+        {
+          "w": "Emre",
+          "s": 3924,
+          "e": 4360
+        },
+        {
+          "w": "yan",
+          "s": 4360,
+          "e": 4665
+        },
+        {
+          "w": "yana",
+          "s": 4665,
+          "e": 4941
+        },
+        {
+          "w": "koşar.",
+          "s": 4956,
+          "e": 5522
+        },
+        {
+          "w": "İtmeden,",
+          "s": 6773,
+          "e": 7427
+        },
+        {
+          "w": "düşürmeden.",
+          "s": 7470,
+          "e": 8342
+        },
+        {
+          "w": "Güvenlik,",
+          "s": 9491,
+          "e": 10116
+        },
+        {
+          "w": "hızdan",
+          "s": 10276,
+          "e": 10726
+        },
+        {
+          "w": "önce",
+          "s": 10741,
+          "e": 11046
+        },
+        {
+          "w": "gelir.",
+          "s": 11046,
+          "e": 11482
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p20.mp3",
+      "durationMs": 10057,
+      "matchRatio": 1.0,
+      "text": "Kaydıraktan sırayla inerler. Elif sırasını bekler. Beklemek zordur ama adil oyun tatlıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kaydıraktan",
+          "s": 108,
+          "e": 980
+        },
+        {
+          "w": "sırayla",
+          "s": 980,
+          "e": 1503
+        },
+        {
+          "w": "inerler.",
+          "s": 1503,
+          "e": 2157
+        },
+        {
+          "w": "Elif",
+          "s": 3386,
+          "e": 3662
+        },
+        {
+          "w": "sırasını",
+          "s": 3662,
+          "e": 4243
+        },
+        {
+          "w": "bekler.",
+          "s": 4244,
+          "e": 4796
+        },
+        {
+          "w": "Beklemek",
+          "s": 6031,
+          "e": 6597
+        },
+        {
+          "w": "zordur",
+          "s": 6598,
+          "e": 7106
+        },
+        {
+          "w": "ama",
+          "s": 7209,
+          "e": 7456
+        },
+        {
+          "w": "adil",
+          "s": 7456,
+          "e": 7877
+        },
+        {
+          "w": "oyun",
+          "s": 7877,
+          "e": 8138
+        },
+        {
+          "w": "tatlıdır.",
+          "s": 8139,
+          "e": 8822
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p21.mp3",
+      "durationMs": 10919,
+      "matchRatio": 1.0,
+      "text": "Müzik köşesinde el çırparlar. Ritim kaçınca Elif tekrar dener. Yanlış yapmak öğrenmenin parçasıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Müzik",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "köşesinde",
+          "s": 442,
+          "e": 1197
+        },
+        {
+          "w": "el",
+          "s": 1198,
+          "e": 1488
+        },
+        {
+          "w": "çırparlar.",
+          "s": 1488,
+          "e": 2258
+        },
+        {
+          "w": "Ritim",
+          "s": 3517,
+          "e": 3923
+        },
+        {
+          "w": "kaçınca",
+          "s": 3924,
+          "e": 4534
+        },
+        {
+          "w": "Elif",
+          "s": 4549,
+          "e": 4897
+        },
+        {
+          "w": "tekrar",
+          "s": 4912,
+          "e": 5449
+        },
+        {
+          "w": "dener.",
+          "s": 5450,
+          "e": 5886
+        },
+        {
+          "w": "Yanlış",
+          "s": 7107,
+          "e": 7644
+        },
+        {
+          "w": "yapmak",
+          "s": 7645,
+          "e": 8066
+        },
+        {
+          "w": "öğrenmenin",
+          "s": 8081,
+          "e": 8793
+        },
+        {
+          "w": "parçasıdır.",
+          "s": 8793,
+          "e": 9665
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p22.mp3",
+      "durationMs": 8986,
+      "matchRatio": 1.0,
+      "text": "Bloklarla ev yaparlar. Kapı, pencere, çatı… Elif \"bizim sınıf gibi\" der.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bloklarla",
+          "s": 108,
+          "e": 849
+        },
+        {
+          "w": "ev",
+          "s": 878,
+          "e": 1168
+        },
+        {
+          "w": "yaparlar.",
+          "s": 1169,
+          "e": 1866
+        },
+        {
+          "w": "Kapı,",
+          "s": 3125,
+          "e": 3517
+        },
+        {
+          "w": "pencere,",
+          "s": 3590,
+          "e": 4229
+        },
+        {
+          "w": "çatı…",
+          "s": 4331,
+          "e": 4737
+        },
+        {
+          "w": "Elif",
+          "s": 6002,
+          "e": 6336
+        },
+        {
+          "w": "\"bizim",
+          "s": 6351,
+          "e": 6728
+        },
+        {
+          "w": "sınıf",
+          "s": 6729,
+          "e": 7135
+        },
+        {
+          "w": "gibi\"",
+          "s": 7151,
+          "e": 7398
+        },
+        {
+          "w": "der.",
+          "s": 7398,
+          "e": 7746
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p23.mp3",
+      "durationMs": 9900,
+      "matchRatio": 1.0,
+      "text": "Oyun bitince oyuncaklar sepete girer. Elif iki küp taşır. Toplamak, yarını kolaylaştırır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Oyun",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "bitince",
+          "s": 413,
+          "e": 936
+        },
+        {
+          "w": "oyuncaklar",
+          "s": 951,
+          "e": 1764
+        },
+        {
+          "w": "sepete",
+          "s": 1765,
+          "e": 2244
+        },
+        {
+          "w": "girer.",
+          "s": 2244,
+          "e": 2694
+        },
+        {
+          "w": "Elif",
+          "s": 3938,
+          "e": 4301
+        },
+        {
+          "w": "iki",
+          "s": 4345,
+          "e": 4606
+        },
+        {
+          "w": "küp",
+          "s": 4622,
+          "e": 4869
+        },
+        {
+          "w": "taşır.",
+          "s": 4912,
+          "e": 5362
+        },
+        {
+          "w": "Toplamak,",
+          "s": 6555,
+          "e": 7165
+        },
+        {
+          "w": "yarını",
+          "s": 7281,
+          "e": 7615
+        },
+        {
+          "w": "kolaylaştırır.",
+          "s": 7616,
+          "e": 8677
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p24.mp3",
+      "durationMs": 10240,
+      "matchRatio": 1.0,
+      "text": "Öğretmen Elif’in resmini panoya asar. Elif gurur duyar. \"Bugün yeni bir şey öğrendim,\" diye düşünür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "Elif’in",
+          "s": 747,
+          "e": 1183
+        },
+        {
+          "w": "resmini",
+          "s": 1183,
+          "e": 1749
+        },
+        {
+          "w": "panoya",
+          "s": 1765,
+          "e": 2157
+        },
+        {
+          "w": "asar.",
+          "s": 2157,
+          "e": 2636
+        },
+        {
+          "w": "Elif",
+          "s": 3909,
+          "e": 4228
+        },
+        {
+          "w": "gurur",
+          "s": 4229,
+          "e": 4592
+        },
+        {
+          "w": "duyar.",
+          "s": 4593,
+          "e": 5029
+        },
+        {
+          "w": "\"Bugün",
+          "s": 6264,
+          "e": 6670
+        },
+        {
+          "w": "yeni",
+          "s": 6671,
+          "e": 6947
+        },
+        {
+          "w": "bir",
+          "s": 6947,
+          "e": 7063
+        },
+        {
+          "w": "şey",
+          "s": 7063,
+          "e": 7310
+        },
+        {
+          "w": "öğrendim,\"",
+          "s": 7311,
+          "e": 7979
+        },
+        {
+          "w": "diye",
+          "s": 8081,
+          "e": 8429
+        },
+        {
+          "w": "düşünür.",
+          "s": 8430,
+          "e": 9011
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p25.mp3",
+      "durationMs": 9561,
+      "matchRatio": 1.0,
+      "text": "Günün sonunda öğretmen kısa özet yapar: tanıştık, paylaştık, dinledik. Elif başını sallar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Günün",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "sonunda",
+          "s": 427,
+          "e": 892
+        },
+        {
+          "w": "öğretmen",
+          "s": 893,
+          "e": 1518
+        },
+        {
+          "w": "kısa",
+          "s": 1532,
+          "e": 1837
+        },
+        {
+          "w": "özet",
+          "s": 1837,
+          "e": 2229
+        },
+        {
+          "w": "yapar:",
+          "s": 2230,
+          "e": 2666
+        },
+        {
+          "w": "tanıştık,",
+          "s": 2869,
+          "e": 3494
+        },
+        {
+          "w": "paylaştık,",
+          "s": 3611,
+          "e": 4294
+        },
+        {
+          "w": "dinledik.",
+          "s": 4425,
+          "e": 5020
+        },
+        {
+          "w": "Elif",
+          "s": 6933,
+          "e": 7252
+        },
+        {
+          "w": "başını",
+          "s": 7252,
+          "e": 7688
+        },
+        {
+          "w": "sallar.",
+          "s": 7688,
+          "e": 8283
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p26.mp3",
+      "durationMs": 8516,
+      "matchRatio": 1.0,
+      "text": "Ayakkabılar giyilir. Çantalar alınır. Elif Emre’ye \"yarın görüşürüz\" der.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ayakkabılar",
+          "s": 108,
+          "e": 936
+        },
+        {
+          "w": "giyilir.",
+          "s": 936,
+          "e": 1488
+        },
+        {
+          "w": "Çantalar",
+          "s": 2645,
+          "e": 3284
+        },
+        {
+          "w": "alınır.",
+          "s": 3284,
+          "e": 3763
+        },
+        {
+          "w": "Elif",
+          "s": 5000,
+          "e": 5334
+        },
+        {
+          "w": "Emre’ye",
+          "s": 5348,
+          "e": 5856
+        },
+        {
+          "w": "\"yarın",
+          "s": 5857,
+          "e": 6191
+        },
+        {
+          "w": "görüşürüz\"",
+          "s": 6206,
+          "e": 6845
+        },
+        {
+          "w": "der.",
+          "s": 6845,
+          "e": 7222
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p27.mp3",
+      "durationMs": 12434,
+      "matchRatio": 1.0,
+      "text": "Anne kapıda bekler. \"Nasıldı?\" Elif gülümser: \"Öğretmenim vardı. Emre vardı. Kule yaptık!\"",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Anne",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "kapıda",
+          "s": 413,
+          "e": 834
+        },
+        {
+          "w": "bekler.",
+          "s": 834,
+          "e": 1400
+        },
+        {
+          "w": "\"Nasıldı?\"",
+          "s": 2674,
+          "e": 3357
+        },
+        {
+          "w": "Elif",
+          "s": 4534,
+          "e": 4839
+        },
+        {
+          "w": "gülümser:",
+          "s": 4840,
+          "e": 5523
+        },
+        {
+          "w": "\"Öğretmenim",
+          "s": 5770,
+          "e": 6438
+        },
+        {
+          "w": "vardı.",
+          "s": 6438,
+          "e": 6961
+        },
+        {
+          "w": "Emre",
+          "s": 8197,
+          "e": 8589
+        },
+        {
+          "w": "vardı.",
+          "s": 8590,
+          "e": 9156
+        },
+        {
+          "w": "Kule",
+          "s": 10392,
+          "e": 10682
+        },
+        {
+          "w": "yaptık!\"",
+          "s": 10683,
+          "e": 11148
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p28.mp3",
+      "durationMs": 8673,
+      "matchRatio": 1.0,
+      "text": "Eve yürürler. Elif yoldaki sarı çiçeği gösterir. Gün hâlâ parlaktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eve",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "yürürler.",
+          "s": 456,
+          "e": 1197
+        },
+        {
+          "w": "Elif",
+          "s": 2427,
+          "e": 2761
+        },
+        {
+          "w": "yoldaki",
+          "s": 2761,
+          "e": 3255
+        },
+        {
+          "w": "sarı",
+          "s": 3255,
+          "e": 3531
+        },
+        {
+          "w": "çiçeği",
+          "s": 3531,
+          "e": 3967
+        },
+        {
+          "w": "gösterir.",
+          "s": 3968,
+          "e": 4622
+        },
+        {
+          "w": "Gün",
+          "s": 5813,
+          "e": 6089
+        },
+        {
+          "w": "hâlâ",
+          "s": 6090,
+          "e": 6598
+        },
+        {
+          "w": "parlaktır.",
+          "s": 6671,
+          "e": 7470
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p29.mp3",
+      "durationMs": 11833,
+      "matchRatio": 1.0,
+      "text": "Evde çantasını askıya asar. Ellerini yıkar. Anne sıcak süt verir. İlk günün yorgunluğu tatlıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Evde",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "çantasını",
+          "s": 515,
+          "e": 1227
+        },
+        {
+          "w": "askıya",
+          "s": 1227,
+          "e": 1764
+        },
+        {
+          "w": "asar.",
+          "s": 1765,
+          "e": 2244
+        },
+        {
+          "w": "Ellerini",
+          "s": 3546,
+          "e": 4127
+        },
+        {
+          "w": "yıkar.",
+          "s": 4127,
+          "e": 4592
+        },
+        {
+          "w": "Anne",
+          "s": 5857,
+          "e": 6205
+        },
+        {
+          "w": "sıcak",
+          "s": 6206,
+          "e": 6627
+        },
+        {
+          "w": "süt",
+          "s": 6642,
+          "e": 6918
+        },
+        {
+          "w": "verir.",
+          "s": 6918,
+          "e": 7383
+        },
+        {
+          "w": "İlk",
+          "s": 8590,
+          "e": 8793
+        },
+        {
+          "w": "günün",
+          "s": 8837,
+          "e": 9214
+        },
+        {
+          "w": "yorgunluğu",
+          "s": 9215,
+          "e": 9869
+        },
+        {
+          "w": "tatlıdır.",
+          "s": 9883,
+          "e": 10595
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_minikler_elif_ilk_gun/tr/audio/p30.mp3",
+      "durationMs": 10057,
+      "matchRatio": 1.0,
+      "text": "Yorganın altında Elif fısıldar: \"Yarın yine gideceğim.\" Cesaret büyümüştür. İyi geceler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yorganın",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "altında",
+          "s": 675,
+          "e": 1198
+        },
+        {
+          "w": "Elif",
+          "s": 1198,
+          "e": 1517
+        },
+        {
+          "w": "fısıldar:",
+          "s": 1518,
+          "e": 2186
+        },
+        {
+          "w": "\"Yarın",
+          "s": 2462,
+          "e": 2825
+        },
+        {
+          "w": "yine",
+          "s": 2826,
+          "e": 3145
+        },
+        {
+          "w": "gideceğim.\"",
+          "s": 3145,
+          "e": 3799
+        },
+        {
+          "w": "Cesaret",
+          "s": 5043,
+          "e": 5726
+        },
+        {
+          "w": "büyümüştür.",
+          "s": 5741,
+          "e": 6540
+        },
+        {
+          "w": "İyi",
+          "s": 7761,
+          "e": 8095
+        },
+        {
+          "w": "geceler.",
+          "s": 8095,
+          "e": 8778
+        }
+      ]
+    }
+  ]
+}

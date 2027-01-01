@@ -1,0 +1,2579 @@
+{
+  "bookId": "tr_kucukler_leyla_sekiller",
+  "language": "tr",
+  "title": "Leyla ve Şekiller",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p01.mp3",
+      "durationMs": 14942,
+      "matchRatio": 1.0,
+      "text": "Leyla sabah kutuyu açar. İçinde üçgen, daire ve kare kartları parlar. Öğretmen gülümser: \"Bugün şekilleri tanıyacağız.\" Leyla masaya oturur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Leyla",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "sabah",
+          "s": 544,
+          "e": 980
+        },
+        {
+          "w": "kutuyu",
+          "s": 994,
+          "e": 1400
+        },
+        {
+          "w": "açar.",
+          "s": 1401,
+          "e": 1866
+        },
+        {
+          "w": "İçinde",
+          "s": 3110,
+          "e": 3560
+        },
+        {
+          "w": "üçgen,",
+          "s": 3561,
+          "e": 4186
+        },
+        {
+          "w": "daire",
+          "s": 4229,
+          "e": 4795
+        },
+        {
+          "w": "ve",
+          "s": 4796,
+          "e": 4955
+        },
+        {
+          "w": "kare",
+          "s": 4970,
+          "e": 5275
+        },
+        {
+          "w": "kartları",
+          "s": 5290,
+          "e": 5813
+        },
+        {
+          "w": "parlar.",
+          "s": 5813,
+          "e": 6365
+        },
+        {
+          "w": "Öğretmen",
+          "s": 7645,
+          "e": 8240
+        },
+        {
+          "w": "gülümser:",
+          "s": 8241,
+          "e": 8880
+        },
+        {
+          "w": "\"Bugün",
+          "s": 9127,
+          "e": 9548
+        },
+        {
+          "w": "şekilleri",
+          "s": 9549,
+          "e": 10130
+        },
+        {
+          "w": "tanıyacağız.\"",
+          "s": 10130,
+          "e": 11002
+        },
+        {
+          "w": "Leyla",
+          "s": 12296,
+          "e": 12688
+        },
+        {
+          "w": "masaya",
+          "s": 12688,
+          "e": 13167
+        },
+        {
+          "w": "oturur.",
+          "s": 13183,
+          "e": 13691
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p02.mp3",
+      "durationMs": 14263,
+      "matchRatio": 1.0,
+      "text": "Öğretmen üçgeni havaya kaldırır. \"Üç kenar, üç köşe,\" der. Leyla parmakla sayar: bir, iki, üç. Kartın sivri ucu parıldar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "üçgeni",
+          "s": 733,
+          "e": 1241
+        },
+        {
+          "w": "havaya",
+          "s": 1241,
+          "e": 1618
+        },
+        {
+          "w": "kaldırır.",
+          "s": 1634,
+          "e": 2317
+        },
+        {
+          "w": "\"Üç",
+          "s": 3531,
+          "e": 3676
+        },
+        {
+          "w": "kenar,",
+          "s": 3779,
+          "e": 4302
+        },
+        {
+          "w": "üç",
+          "s": 4520,
+          "e": 4679
+        },
+        {
+          "w": "köşe,\"",
+          "s": 4781,
+          "e": 5217
+        },
+        {
+          "w": "der.",
+          "s": 5290,
+          "e": 5696
+        },
+        {
+          "w": "Leyla",
+          "s": 6845,
+          "e": 7193
+        },
+        {
+          "w": "parmakla",
+          "s": 7209,
+          "e": 7804
+        },
+        {
+          "w": "sayar:",
+          "s": 7805,
+          "e": 8313
+        },
+        {
+          "w": "bir,",
+          "s": 8473,
+          "e": 8923
+        },
+        {
+          "w": "iki,",
+          "s": 9055,
+          "e": 9418
+        },
+        {
+          "w": "üç.",
+          "s": 9563,
+          "e": 9751
+        },
+        {
+          "w": "Kartın",
+          "s": 10988,
+          "e": 11540
+        },
+        {
+          "w": "sivri",
+          "s": 11540,
+          "e": 11976
+        },
+        {
+          "w": "ucu",
+          "s": 11991,
+          "e": 12296
+        },
+        {
+          "w": "parıldar.",
+          "s": 12296,
+          "e": 12993
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p03.mp3",
+      "durationMs": 14838,
+      "matchRatio": 1.0,
+      "text": "Leyla sınıfta üçgen arar. Sandviç üçgen, çatı üçgen, bayrak üçgen… \"İşte bir tane daha!\" diye fısıldar. Emre alkışlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Leyla",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "sınıfta",
+          "s": 544,
+          "e": 1052
+        },
+        {
+          "w": "üçgen",
+          "s": 1052,
+          "e": 1575
+        },
+        {
+          "w": "arar.",
+          "s": 1576,
+          "e": 1953
+        },
+        {
+          "w": "Sandviç",
+          "s": 3212,
+          "e": 3764
+        },
+        {
+          "w": "üçgen,",
+          "s": 3793,
+          "e": 4345
+        },
+        {
+          "w": "çatı",
+          "s": 4418,
+          "e": 4723
+        },
+        {
+          "w": "üçgen,",
+          "s": 4723,
+          "e": 5304
+        },
+        {
+          "w": "bayrak",
+          "s": 5348,
+          "e": 5813
+        },
+        {
+          "w": "üçgen…",
+          "s": 5828,
+          "e": 6394
+        },
+        {
+          "w": "\"İşte",
+          "s": 7500,
+          "e": 7892
+        },
+        {
+          "w": "bir",
+          "s": 7892,
+          "e": 8080
+        },
+        {
+          "w": "tane",
+          "s": 8095,
+          "e": 8516
+        },
+        {
+          "w": "daha!\"",
+          "s": 8517,
+          "e": 8909
+        },
+        {
+          "w": "diye",
+          "s": 10087,
+          "e": 10406
+        },
+        {
+          "w": "fısıldar.",
+          "s": 10406,
+          "e": 11118
+        },
+        {
+          "w": "Emre",
+          "s": 12340,
+          "e": 12717
+        },
+        {
+          "w": "alkışlar.",
+          "s": 12718,
+          "e": 13546
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p04.mp3",
+      "durationMs": 13845,
+      "matchRatio": 1.0,
+      "text": "Daire yuvarlaktır; kenarı yoktur, köşesi yoktur. Leyla tekerleği gösterir. \"Bu da daire gibi,\" der. Öğretmen başını sallar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Daire",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "yuvarlaktır;",
+          "s": 602,
+          "e": 1445
+        },
+        {
+          "w": "kenarı",
+          "s": 1605,
+          "e": 2026
+        },
+        {
+          "w": "yoktur,",
+          "s": 2026,
+          "e": 2520
+        },
+        {
+          "w": "köşesi",
+          "s": 2666,
+          "e": 3189
+        },
+        {
+          "w": "yoktur.",
+          "s": 3189,
+          "e": 3697
+        },
+        {
+          "w": "Leyla",
+          "s": 4912,
+          "e": 5318
+        },
+        {
+          "w": "tekerleği",
+          "s": 5348,
+          "e": 6016
+        },
+        {
+          "w": "gösterir.",
+          "s": 6017,
+          "e": 6700
+        },
+        {
+          "w": "\"Bu",
+          "s": 7892,
+          "e": 8051
+        },
+        {
+          "w": "da",
+          "s": 8052,
+          "e": 8211
+        },
+        {
+          "w": "daire",
+          "s": 8212,
+          "e": 8706
+        },
+        {
+          "w": "gibi,\"",
+          "s": 8706,
+          "e": 9083
+        },
+        {
+          "w": "der.",
+          "s": 9229,
+          "e": 9665
+        },
+        {
+          "w": "Öğretmen",
+          "s": 10843,
+          "e": 11482
+        },
+        {
+          "w": "başını",
+          "s": 11482,
+          "e": 11918
+        },
+        {
+          "w": "sallar.",
+          "s": 11918,
+          "e": 12513
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p05.mp3",
+      "durationMs": 13192,
+      "matchRatio": 1.0,
+      "text": "Camdan bakınca güneş yuvarlak durur. Leyla parmağıyla havada çember çizer. \"Güneş de daire,\" der. Işık masaya düşer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Camdan",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "bakınca",
+          "s": 675,
+          "e": 1198
+        },
+        {
+          "w": "güneş",
+          "s": 1198,
+          "e": 1634
+        },
+        {
+          "w": "yuvarlak",
+          "s": 1634,
+          "e": 2157
+        },
+        {
+          "w": "durur.",
+          "s": 2172,
+          "e": 2549
+        },
+        {
+          "w": "Leyla",
+          "s": 3793,
+          "e": 4156
+        },
+        {
+          "w": "parmağıyla",
+          "s": 4171,
+          "e": 4897
+        },
+        {
+          "w": "havada",
+          "s": 4898,
+          "e": 5348
+        },
+        {
+          "w": "çember",
+          "s": 5348,
+          "e": 5900
+        },
+        {
+          "w": "çizer.",
+          "s": 5901,
+          "e": 6395
+        },
+        {
+          "w": "\"Güneş",
+          "s": 7630,
+          "e": 8080
+        },
+        {
+          "w": "de",
+          "s": 8081,
+          "e": 8240
+        },
+        {
+          "w": "daire,\"",
+          "s": 8241,
+          "e": 8822
+        },
+        {
+          "w": "der.",
+          "s": 8924,
+          "e": 9360
+        },
+        {
+          "w": "Işık",
+          "s": 10581,
+          "e": 10915
+        },
+        {
+          "w": "masaya",
+          "s": 10930,
+          "e": 11409
+        },
+        {
+          "w": "düşer.",
+          "s": 11409,
+          "e": 11917
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p06.mp3",
+      "durationMs": 12460,
+      "matchRatio": 1.0,
+      "text": "Kare: dört kenar, dört köşe, hepsi eşit. Leyla pencere camını ölçer gibi bakar. \"Kenarlar aynı uzunlukta,\" diye not eder.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kare:",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "dört",
+          "s": 689,
+          "e": 1037
+        },
+        {
+          "w": "kenar,",
+          "s": 1052,
+          "e": 1517
+        },
+        {
+          "w": "dört",
+          "s": 1605,
+          "e": 1939
+        },
+        {
+          "w": "köşe,",
+          "s": 1954,
+          "e": 2375
+        },
+        {
+          "w": "hepsi",
+          "s": 2506,
+          "e": 2927
+        },
+        {
+          "w": "eşit.",
+          "s": 2927,
+          "e": 3275
+        },
+        {
+          "w": "Leyla",
+          "s": 4505,
+          "e": 4882
+        },
+        {
+          "w": "pencere",
+          "s": 4898,
+          "e": 5421
+        },
+        {
+          "w": "camını",
+          "s": 5421,
+          "e": 5857
+        },
+        {
+          "w": "ölçer",
+          "s": 5857,
+          "e": 6394
+        },
+        {
+          "w": "gibi",
+          "s": 6395,
+          "e": 6642
+        },
+        {
+          "w": "bakar.",
+          "s": 6642,
+          "e": 7121
+        },
+        {
+          "w": "\"Kenarlar",
+          "s": 8401,
+          "e": 9011
+        },
+        {
+          "w": "aynı",
+          "s": 9026,
+          "e": 9345
+        },
+        {
+          "w": "uzunlukta,\"",
+          "s": 9345,
+          "e": 10057
+        },
+        {
+          "w": "diye",
+          "s": 10218,
+          "e": 10552
+        },
+        {
+          "w": "not",
+          "s": 10552,
+          "e": 10799
+        },
+        {
+          "w": "eder.",
+          "s": 10799,
+          "e": 11220
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p07.mp3",
+      "durationMs": 12095,
+      "matchRatio": 1.0,
+      "text": "Küplerin yüzleri karedir. Leyla iki küpü yan yana koyar. Üçüncüyü üstüne ekler. Kısa bir kule yükselir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Küplerin",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "yüzleri",
+          "s": 660,
+          "e": 1168
+        },
+        {
+          "w": "karedir.",
+          "s": 1169,
+          "e": 1794
+        },
+        {
+          "w": "Leyla",
+          "s": 3037,
+          "e": 3473
+        },
+        {
+          "w": "iki",
+          "s": 3517,
+          "e": 3807
+        },
+        {
+          "w": "küpü",
+          "s": 3837,
+          "e": 4214
+        },
+        {
+          "w": "yan",
+          "s": 4229,
+          "e": 4519
+        },
+        {
+          "w": "yana",
+          "s": 4520,
+          "e": 4796
+        },
+        {
+          "w": "koyar.",
+          "s": 4811,
+          "e": 5290
+        },
+        {
+          "w": "Üçüncüyü",
+          "s": 6555,
+          "e": 7136
+        },
+        {
+          "w": "üstüne",
+          "s": 7136,
+          "e": 7601
+        },
+        {
+          "w": "ekler.",
+          "s": 7601,
+          "e": 8153
+        },
+        {
+          "w": "Kısa",
+          "s": 9404,
+          "e": 9723
+        },
+        {
+          "w": "bir",
+          "s": 9738,
+          "e": 9926
+        },
+        {
+          "w": "kule",
+          "s": 9941,
+          "e": 10217
+        },
+        {
+          "w": "yükselir.",
+          "s": 10218,
+          "e": 10872
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p08.mp3",
+      "durationMs": 12147,
+      "matchRatio": 1.0,
+      "text": "Eşleştirme kutusu gelir. Üçgen kart üçgen boşluğa oturur. Daire daireye uyar. Leyla güler: \"Uydu!\"",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eşleştirme",
+          "s": 108,
+          "e": 921
+        },
+        {
+          "w": "kutusu",
+          "s": 936,
+          "e": 1357
+        },
+        {
+          "w": "gelir.",
+          "s": 1358,
+          "e": 1779
+        },
+        {
+          "w": "Üçgen",
+          "s": 2994,
+          "e": 3473
+        },
+        {
+          "w": "kart",
+          "s": 3473,
+          "e": 3821
+        },
+        {
+          "w": "üçgen",
+          "s": 3837,
+          "e": 4331
+        },
+        {
+          "w": "boşluğa",
+          "s": 4331,
+          "e": 4854
+        },
+        {
+          "w": "oturur.",
+          "s": 4854,
+          "e": 5333
+        },
+        {
+          "w": "Daire",
+          "s": 6555,
+          "e": 7078
+        },
+        {
+          "w": "daireye",
+          "s": 7078,
+          "e": 7717
+        },
+        {
+          "w": "uyar.",
+          "s": 7732,
+          "e": 8153
+        },
+        {
+          "w": "Leyla",
+          "s": 9404,
+          "e": 9781
+        },
+        {
+          "w": "güler:",
+          "s": 9781,
+          "e": 10260
+        },
+        {
+          "w": "\"Uydu!\"",
+          "s": 10479,
+          "e": 10900
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p09.mp3",
+      "durationMs": 11703,
+      "matchRatio": 1.0,
+      "text": "Kartları ayırır: üçgenler bir kutu, daireler başka, kareler üçüncü. Ayırmak düzen demektir. Emre de yardım eder.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kartları",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "ayırır:",
+          "s": 631,
+          "e": 1125
+        },
+        {
+          "w": "üçgenler",
+          "s": 1445,
+          "e": 2113
+        },
+        {
+          "w": "bir",
+          "s": 2113,
+          "e": 2214
+        },
+        {
+          "w": "kutu,",
+          "s": 2230,
+          "e": 2636
+        },
+        {
+          "w": "daireler",
+          "s": 2738,
+          "e": 3392
+        },
+        {
+          "w": "başka,",
+          "s": 3393,
+          "e": 3843
+        },
+        {
+          "w": "kareler",
+          "s": 3930,
+          "e": 4395
+        },
+        {
+          "w": "üçüncü.",
+          "s": 4395,
+          "e": 4918
+        },
+        {
+          "w": "Ayırmak",
+          "s": 6119,
+          "e": 6598
+        },
+        {
+          "w": "düzen",
+          "s": 6613,
+          "e": 7034
+        },
+        {
+          "w": "demektir.",
+          "s": 7034,
+          "e": 7746
+        },
+        {
+          "w": "Emre",
+          "s": 8982,
+          "e": 9345
+        },
+        {
+          "w": "de",
+          "s": 9345,
+          "e": 9533
+        },
+        {
+          "w": "yardım",
+          "s": 9534,
+          "e": 10013
+        },
+        {
+          "w": "eder.",
+          "s": 10014,
+          "e": 10435
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p10.mp3",
+      "durationMs": 12696,
+      "matchRatio": 1.0,
+      "text": "Bahçeye çıkarlar. Yerde tebeşirle çizilmiş daireler vardır. Leyla onları sayar. Dünya şekillerle doludur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bahçeye",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "çıkarlar.",
+          "s": 689,
+          "e": 1430
+        },
+        {
+          "w": "Yerde",
+          "s": 2688,
+          "e": 3153
+        },
+        {
+          "w": "tebeşirle",
+          "s": 3154,
+          "e": 3808
+        },
+        {
+          "w": "çizilmiş",
+          "s": 3822,
+          "e": 4403
+        },
+        {
+          "w": "daireler",
+          "s": 4404,
+          "e": 5058
+        },
+        {
+          "w": "vardır.",
+          "s": 5058,
+          "e": 5639
+        },
+        {
+          "w": "Leyla",
+          "s": 6918,
+          "e": 7383
+        },
+        {
+          "w": "onları",
+          "s": 7441,
+          "e": 7891
+        },
+        {
+          "w": "sayar.",
+          "s": 7892,
+          "e": 8415
+        },
+        {
+          "w": "Dünya",
+          "s": 9680,
+          "e": 10057
+        },
+        {
+          "w": "şekillerle",
+          "s": 10072,
+          "e": 10871
+        },
+        {
+          "w": "doludur.",
+          "s": 10872,
+          "e": 11424
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p11.mp3",
+      "durationMs": 12931,
+      "matchRatio": 1.0,
+      "text": "Oyun evinin çatısı üçgendir. Kapısı dikdörtgene benzer. Leyla tarif eder: \"Çatı sivri, kapı uzun.\" Emre dinler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Oyun",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "evinin",
+          "s": 442,
+          "e": 834
+        },
+        {
+          "w": "çatısı",
+          "s": 834,
+          "e": 1284
+        },
+        {
+          "w": "üçgendir.",
+          "s": 1285,
+          "e": 2084
+        },
+        {
+          "w": "Kapısı",
+          "s": 3299,
+          "e": 3735
+        },
+        {
+          "w": "dikdörtgene",
+          "s": 3735,
+          "e": 4505
+        },
+        {
+          "w": "benzer.",
+          "s": 4505,
+          "e": 5086
+        },
+        {
+          "w": "Leyla",
+          "s": 6322,
+          "e": 6699
+        },
+        {
+          "w": "tarif",
+          "s": 6715,
+          "e": 7165
+        },
+        {
+          "w": "eder:",
+          "s": 7165,
+          "e": 7557
+        },
+        {
+          "w": "\"Çatı",
+          "s": 7761,
+          "e": 8109
+        },
+        {
+          "w": "sivri,",
+          "s": 8110,
+          "e": 8575
+        },
+        {
+          "w": "kapı",
+          "s": 8691,
+          "e": 9010
+        },
+        {
+          "w": "uzun.\"",
+          "s": 9011,
+          "e": 9432
+        },
+        {
+          "w": "Emre",
+          "s": 10639,
+          "e": 11045
+        },
+        {
+          "w": "dinler.",
+          "s": 11046,
+          "e": 11641
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p12.mp3",
+      "durationMs": 11781,
+      "matchRatio": 1.0,
+      "text": "Kâğıda üç şekil çizer: kırmızı üçgen, sarı daire, mavi kare. Kalem yavaş ilerler. Emre renkleri över.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kâğıda",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "üç",
+          "s": 616,
+          "e": 819
+        },
+        {
+          "w": "şekil",
+          "s": 834,
+          "e": 1255
+        },
+        {
+          "w": "çizer:",
+          "s": 1256,
+          "e": 1692
+        },
+        {
+          "w": "kırmızı",
+          "s": 1925,
+          "e": 2390
+        },
+        {
+          "w": "üçgen,",
+          "s": 2390,
+          "e": 2985
+        },
+        {
+          "w": "sarı",
+          "s": 3102,
+          "e": 3407
+        },
+        {
+          "w": "daire,",
+          "s": 3407,
+          "e": 3944
+        },
+        {
+          "w": "mavi",
+          "s": 4119,
+          "e": 4569
+        },
+        {
+          "w": "kare.",
+          "s": 4570,
+          "e": 4962
+        },
+        {
+          "w": "Kalem",
+          "s": 6220,
+          "e": 6670
+        },
+        {
+          "w": "yavaş",
+          "s": 6700,
+          "e": 7121
+        },
+        {
+          "w": "ilerler.",
+          "s": 7122,
+          "e": 7776
+        },
+        {
+          "w": "Emre",
+          "s": 8997,
+          "e": 9360
+        },
+        {
+          "w": "renkleri",
+          "s": 9360,
+          "e": 9970
+        },
+        {
+          "w": "över.",
+          "s": 9970,
+          "e": 10478
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p13.mp3",
+      "durationMs": 13061,
+      "matchRatio": 1.0,
+      "text": "Leyla arkadaşına anlatır: \"Üçgenin üç kenarı var.\" Kelime şekli bağlar. Emre daireyi tarif eder. İkisi gülümser.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Leyla",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "arkadaşına",
+          "s": 515,
+          "e": 1285
+        },
+        {
+          "w": "anlatır:",
+          "s": 1285,
+          "e": 1880
+        },
+        {
+          "w": "\"Üçgenin",
+          "s": 2186,
+          "e": 2709
+        },
+        {
+          "w": "üç",
+          "s": 2738,
+          "e": 2912
+        },
+        {
+          "w": "kenarı",
+          "s": 2986,
+          "e": 3378
+        },
+        {
+          "w": "var.\"",
+          "s": 3378,
+          "e": 3668
+        },
+        {
+          "w": "Kelime",
+          "s": 4941,
+          "e": 5362
+        },
+        {
+          "w": "şekli",
+          "s": 5363,
+          "e": 5769
+        },
+        {
+          "w": "bağlar.",
+          "s": 5770,
+          "e": 6322
+        },
+        {
+          "w": "Emre",
+          "s": 7572,
+          "e": 7935
+        },
+        {
+          "w": "daireyi",
+          "s": 7936,
+          "e": 8561
+        },
+        {
+          "w": "tarif",
+          "s": 8575,
+          "e": 9040
+        },
+        {
+          "w": "eder.",
+          "s": 9040,
+          "e": 9446
+        },
+        {
+          "w": "İkisi",
+          "s": 10668,
+          "e": 11118
+        },
+        {
+          "w": "gülümser.",
+          "s": 11119,
+          "e": 11802
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p14.mp3",
+      "durationMs": 10971,
+      "matchRatio": 1.0,
+      "text": "Masada gizli bir üçgen bulur: cetvelin sivri ucu. \"Dikkat edince görünüyor,\" der. Öğretmen aferin der.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Masada",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "gizli",
+          "s": 602,
+          "e": 1023
+        },
+        {
+          "w": "bir",
+          "s": 1023,
+          "e": 1153
+        },
+        {
+          "w": "üçgen",
+          "s": 1154,
+          "e": 1619
+        },
+        {
+          "w": "bulur:",
+          "s": 1619,
+          "e": 2011
+        },
+        {
+          "w": "cetvelin",
+          "s": 2230,
+          "e": 2840
+        },
+        {
+          "w": "sivri",
+          "s": 2840,
+          "e": 3217
+        },
+        {
+          "w": "ucu.",
+          "s": 3218,
+          "e": 3595
+        },
+        {
+          "w": "\"Dikkat",
+          "s": 4854,
+          "e": 5275
+        },
+        {
+          "w": "edince",
+          "s": 5276,
+          "e": 5697
+        },
+        {
+          "w": "görünüyor,\"",
+          "s": 5697,
+          "e": 6336
+        },
+        {
+          "w": "der.",
+          "s": 6482,
+          "e": 6918
+        },
+        {
+          "w": "Öğretmen",
+          "s": 8139,
+          "e": 8734
+        },
+        {
+          "w": "aferin",
+          "s": 8764,
+          "e": 9359
+        },
+        {
+          "w": "der.",
+          "s": 9360,
+          "e": 9708
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p15.mp3",
+      "durationMs": 11154,
+      "matchRatio": 1.0,
+      "text": "Kartlar toplanır. Her şeklin yeri bellidir. Leyla kutuları rafta dizer. Düzen oyunu bitirir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kartlar",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "toplanır.",
+          "s": 689,
+          "e": 1357
+        },
+        {
+          "w": "Her",
+          "s": 2572,
+          "e": 2848
+        },
+        {
+          "w": "şeklin",
+          "s": 2848,
+          "e": 3356
+        },
+        {
+          "w": "yeri",
+          "s": 3357,
+          "e": 3633
+        },
+        {
+          "w": "bellidir.",
+          "s": 3633,
+          "e": 4301
+        },
+        {
+          "w": "Leyla",
+          "s": 5494,
+          "e": 5871
+        },
+        {
+          "w": "kutuları",
+          "s": 5886,
+          "e": 6380
+        },
+        {
+          "w": "rafta",
+          "s": 6380,
+          "e": 6801
+        },
+        {
+          "w": "dizer.",
+          "s": 6802,
+          "e": 7325
+        },
+        {
+          "w": "Düzen",
+          "s": 8546,
+          "e": 8952
+        },
+        {
+          "w": "oyunu",
+          "s": 8968,
+          "e": 9316
+        },
+        {
+          "w": "bitirir.",
+          "s": 9316,
+          "e": 9911
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p16.mp3",
+      "durationMs": 13140,
+      "matchRatio": 1.0,
+      "text": "Şarkı başlar: \"Üçgen, daire, kare…\" Ritim isimleri yapıştırır. Leyla el çırparak eşlik eder. Tempo yavaştır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Şarkı",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "başlar:",
+          "s": 544,
+          "e": 1125
+        },
+        {
+          "w": "\"Üçgen,",
+          "s": 1474,
+          "e": 2040
+        },
+        {
+          "w": "daire,",
+          "s": 2099,
+          "e": 2694
+        },
+        {
+          "w": "kare…\"",
+          "s": 2840,
+          "e": 3276
+        },
+        {
+          "w": "Ritim",
+          "s": 4476,
+          "e": 4882
+        },
+        {
+          "w": "isimleri",
+          "s": 4883,
+          "e": 5435
+        },
+        {
+          "w": "yapıştırır.",
+          "s": 5436,
+          "e": 6206
+        },
+        {
+          "w": "Leyla",
+          "s": 7383,
+          "e": 7804
+        },
+        {
+          "w": "el",
+          "s": 7834,
+          "e": 8110
+        },
+        {
+          "w": "çırparak",
+          "s": 8110,
+          "e": 8662
+        },
+        {
+          "w": "eşlik",
+          "s": 8677,
+          "e": 9069
+        },
+        {
+          "w": "eder.",
+          "s": 9069,
+          "e": 9505
+        },
+        {
+          "w": "Tempo",
+          "s": 10697,
+          "e": 11191
+        },
+        {
+          "w": "yavaştır.",
+          "s": 11191,
+          "e": 11917
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p17.mp3",
+      "durationMs": 12251,
+      "matchRatio": 1.0,
+      "text": "İki çocuk kolaj yapar. Daireden çiçek, üçgenden yaprak çıkar. Tutkal dikkat ister. Ortak resim büyür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İki",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "çocuk",
+          "s": 398,
+          "e": 761
+        },
+        {
+          "w": "kolaj",
+          "s": 762,
+          "e": 1168
+        },
+        {
+          "w": "yapar.",
+          "s": 1169,
+          "e": 1605
+        },
+        {
+          "w": "Daireden",
+          "s": 2848,
+          "e": 3516
+        },
+        {
+          "w": "çiçek,",
+          "s": 3517,
+          "e": 3938
+        },
+        {
+          "w": "üçgenden",
+          "s": 4113,
+          "e": 4810
+        },
+        {
+          "w": "yaprak",
+          "s": 4811,
+          "e": 5232
+        },
+        {
+          "w": "çıkar.",
+          "s": 5247,
+          "e": 5697
+        },
+        {
+          "w": "Tutkal",
+          "s": 6933,
+          "e": 7441
+        },
+        {
+          "w": "dikkat",
+          "s": 7441,
+          "e": 7877
+        },
+        {
+          "w": "ister.",
+          "s": 7892,
+          "e": 8415
+        },
+        {
+          "w": "Ortak",
+          "s": 9607,
+          "e": 10086
+        },
+        {
+          "w": "resim",
+          "s": 10116,
+          "e": 10552
+        },
+        {
+          "w": "büyür.",
+          "s": 10552,
+          "e": 10973
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p18.mp3",
+      "durationMs": 10919,
+      "matchRatio": 1.0,
+      "text": "Kolaj panoya asılır. Leyla kendi üçgenini tanır. \"Bu benim,\" der. Gururu yumuşak kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kolaj",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "panoya",
+          "s": 515,
+          "e": 892
+        },
+        {
+          "w": "asılır.",
+          "s": 893,
+          "e": 1445
+        },
+        {
+          "w": "Leyla",
+          "s": 2659,
+          "e": 3051
+        },
+        {
+          "w": "kendi",
+          "s": 3081,
+          "e": 3502
+        },
+        {
+          "w": "üçgenini",
+          "s": 3502,
+          "e": 4156
+        },
+        {
+          "w": "tanır.",
+          "s": 4156,
+          "e": 4621
+        },
+        {
+          "w": "\"Bu",
+          "s": 5843,
+          "e": 6017
+        },
+        {
+          "w": "benim,\"",
+          "s": 6031,
+          "e": 6437
+        },
+        {
+          "w": "der.",
+          "s": 6598,
+          "e": 7034
+        },
+        {
+          "w": "Gururu",
+          "s": 8197,
+          "e": 8662
+        },
+        {
+          "w": "yumuşak",
+          "s": 8662,
+          "e": 9214
+        },
+        {
+          "w": "kalır.",
+          "s": 9229,
+          "e": 9665
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p19.mp3",
+      "durationMs": 12434,
+      "matchRatio": 1.0,
+      "text": "Öğretmen sorar: \"Hangisinin köşesi yok?\" Leyla el kaldırır: \"Daire!\" Sınıf alkışlar. Cevap nettir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "sorar:",
+          "s": 704,
+          "e": 1183
+        },
+        {
+          "w": "\"Hangisinin",
+          "s": 1488,
+          "e": 2185
+        },
+        {
+          "w": "köşesi",
+          "s": 2186,
+          "e": 2723
+        },
+        {
+          "w": "yok?\"",
+          "s": 2724,
+          "e": 3029
+        },
+        {
+          "w": "Leyla",
+          "s": 4273,
+          "e": 4665
+        },
+        {
+          "w": "el",
+          "s": 4680,
+          "e": 4927
+        },
+        {
+          "w": "kaldırır:",
+          "s": 4927,
+          "e": 5624
+        },
+        {
+          "w": "\"Daire!\"",
+          "s": 5799,
+          "e": 6467
+        },
+        {
+          "w": "Sınıf",
+          "s": 7659,
+          "e": 8109
+        },
+        {
+          "w": "alkışlar.",
+          "s": 8110,
+          "e": 8880
+        },
+        {
+          "w": "Cevap",
+          "s": 10130,
+          "e": 10580
+        },
+        {
+          "w": "nettir.",
+          "s": 10625,
+          "e": 11220
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p20.mp3",
+      "durationMs": 13035,
+      "matchRatio": 1.0,
+      "text": "Yanlış çizilmiş kareyi düzeltir. Kenarlar eşit olmalıdır. Cetvelle bakar, çizgiyi düzeltir. Düzeltmek öğrenmektir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yanlış",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "çizilmiş",
+          "s": 660,
+          "e": 1270
+        },
+        {
+          "w": "kareyi",
+          "s": 1270,
+          "e": 1633
+        },
+        {
+          "w": "düzeltir.",
+          "s": 1634,
+          "e": 2375
+        },
+        {
+          "w": "Kenarlar",
+          "s": 3604,
+          "e": 4243
+        },
+        {
+          "w": "eşit",
+          "s": 4258,
+          "e": 4592
+        },
+        {
+          "w": "olmalıdır.",
+          "s": 4607,
+          "e": 5333
+        },
+        {
+          "w": "Cetvelle",
+          "s": 6511,
+          "e": 7136
+        },
+        {
+          "w": "bakar,",
+          "s": 7136,
+          "e": 7630
+        },
+        {
+          "w": "çizgiyi",
+          "s": 7761,
+          "e": 8255
+        },
+        {
+          "w": "düzeltir.",
+          "s": 8255,
+          "e": 8996
+        },
+        {
+          "w": "Düzeltmek",
+          "s": 10188,
+          "e": 10813
+        },
+        {
+          "w": "öğrenmektir.",
+          "s": 10828,
+          "e": 11787
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p21.mp3",
+      "durationMs": 11598,
+      "matchRatio": 1.0,
+      "text": "Kapalı bir kutu küpü hatırlatır. Leyla kutuyu nazikçe çevirir. Her yüz karedir. \"Küp de şekildir,\" der.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kapalı",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "bir",
+          "s": 515,
+          "e": 674
+        },
+        {
+          "w": "kutu",
+          "s": 689,
+          "e": 950
+        },
+        {
+          "w": "küpü",
+          "s": 951,
+          "e": 1256
+        },
+        {
+          "w": "hatırlatır.",
+          "s": 1256,
+          "e": 2011
+        },
+        {
+          "w": "Leyla",
+          "s": 3197,
+          "e": 3574
+        },
+        {
+          "w": "kutuyu",
+          "s": 3590,
+          "e": 4040
+        },
+        {
+          "w": "nazikçe",
+          "s": 4040,
+          "e": 4563
+        },
+        {
+          "w": "çevirir.",
+          "s": 4563,
+          "e": 5158
+        },
+        {
+          "w": "Her",
+          "s": 6351,
+          "e": 6699
+        },
+        {
+          "w": "yüz",
+          "s": 6700,
+          "e": 6976
+        },
+        {
+          "w": "karedir.",
+          "s": 6976,
+          "e": 7586
+        },
+        {
+          "w": "\"Küp",
+          "s": 8779,
+          "e": 8953
+        },
+        {
+          "w": "de",
+          "s": 9011,
+          "e": 9141
+        },
+        {
+          "w": "şekildir,\"",
+          "s": 9142,
+          "e": 9854
+        },
+        {
+          "w": "der.",
+          "s": 9970,
+          "e": 10391
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p22.mp3",
+      "durationMs": 11807,
+      "matchRatio": 1.0,
+      "text": "Eve dönünce tabakta daire görür. Peçetede kare vardır. \"Ev de bir sınıf,\" diye gülümser. Anne dinler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eve",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "dönünce",
+          "s": 384,
+          "e": 907
+        },
+        {
+          "w": "tabakta",
+          "s": 922,
+          "e": 1445
+        },
+        {
+          "w": "daire",
+          "s": 1445,
+          "e": 1924
+        },
+        {
+          "w": "görür.",
+          "s": 1925,
+          "e": 2331
+        },
+        {
+          "w": "Peçetede",
+          "s": 3546,
+          "e": 4141
+        },
+        {
+          "w": "kare",
+          "s": 4156,
+          "e": 4475
+        },
+        {
+          "w": "vardır.",
+          "s": 4476,
+          "e": 5071
+        },
+        {
+          "w": "\"Ev",
+          "s": 6250,
+          "e": 6409
+        },
+        {
+          "w": "de",
+          "s": 6468,
+          "e": 6642
+        },
+        {
+          "w": "bir",
+          "s": 6642,
+          "e": 6845
+        },
+        {
+          "w": "sınıf,\"",
+          "s": 6845,
+          "e": 7310
+        },
+        {
+          "w": "diye",
+          "s": 7398,
+          "e": 7732
+        },
+        {
+          "w": "gülümser.",
+          "s": 7732,
+          "e": 8400
+        },
+        {
+          "w": "Anne",
+          "s": 9607,
+          "e": 9926
+        },
+        {
+          "w": "dinler.",
+          "s": 9927,
+          "e": 10508
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p23.mp3",
+      "durationMs": 12304,
+      "matchRatio": 1.0,
+      "text": "Anne ile şekil fotoğrafı çekerler. Pencere, tekerlek, çatı… Leyla albüme bakar. Gün ışığı yeterlidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Anne",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "ile",
+          "s": 456,
+          "e": 688
+        },
+        {
+          "w": "şekil",
+          "s": 689,
+          "e": 1095
+        },
+        {
+          "w": "fotoğrafı",
+          "s": 1096,
+          "e": 1677
+        },
+        {
+          "w": "çekerler.",
+          "s": 1677,
+          "e": 2418
+        },
+        {
+          "w": "Pencere,",
+          "s": 3648,
+          "e": 4229
+        },
+        {
+          "w": "tekerlek,",
+          "s": 4258,
+          "e": 4897
+        },
+        {
+          "w": "çatı…",
+          "s": 5043,
+          "e": 5464
+        },
+        {
+          "w": "Leyla",
+          "s": 6715,
+          "e": 7136
+        },
+        {
+          "w": "albüme",
+          "s": 7165,
+          "e": 7673
+        },
+        {
+          "w": "bakar.",
+          "s": 7674,
+          "e": 8182
+        },
+        {
+          "w": "Gün",
+          "s": 9462,
+          "e": 9738
+        },
+        {
+          "w": "ışığı",
+          "s": 9767,
+          "e": 10203
+        },
+        {
+          "w": "yeterlidir.",
+          "s": 10203,
+          "e": 11075
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p24.mp3",
+      "durationMs": 12434,
+      "matchRatio": 1.0,
+      "text": "Şekil kitabı açılır. Sayfalar yavaş çevrilir. Leyla resimdeki üçgeni parmağıyla gösterir. Hikâye ilerler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Şekil",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "kitabı",
+          "s": 587,
+          "e": 1023
+        },
+        {
+          "w": "açılır.",
+          "s": 1023,
+          "e": 1560
+        },
+        {
+          "w": "Sayfalar",
+          "s": 2776,
+          "e": 3459
+        },
+        {
+          "w": "yavaş",
+          "s": 3459,
+          "e": 3880
+        },
+        {
+          "w": "çevrilir.",
+          "s": 3880,
+          "e": 4592
+        },
+        {
+          "w": "Leyla",
+          "s": 5770,
+          "e": 6162
+        },
+        {
+          "w": "resimdeki",
+          "s": 6162,
+          "e": 6772
+        },
+        {
+          "w": "üçgeni",
+          "s": 6773,
+          "e": 7281
+        },
+        {
+          "w": "parmağıyla",
+          "s": 7296,
+          "e": 7979
+        },
+        {
+          "w": "gösterir.",
+          "s": 7979,
+          "e": 8662
+        },
+        {
+          "w": "Hikâye",
+          "s": 9883,
+          "e": 10478
+        },
+        {
+          "w": "ilerler.",
+          "s": 10479,
+          "e": 11162
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p25.mp3",
+      "durationMs": 12591,
+      "matchRatio": 1.0,
+      "text": "Yatmadan önce üç şekli havada çizer. Parmak yorgun ama mutludur. \"Yarın yine,\" diye fısıldar. Gözler kapanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yatmadan",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "önce",
+          "s": 747,
+          "e": 1139
+        },
+        {
+          "w": "üç",
+          "s": 1154,
+          "e": 1372
+        },
+        {
+          "w": "şekli",
+          "s": 1387,
+          "e": 1808
+        },
+        {
+          "w": "havada",
+          "s": 1808,
+          "e": 2185
+        },
+        {
+          "w": "çizer.",
+          "s": 2186,
+          "e": 2723
+        },
+        {
+          "w": "Parmak",
+          "s": 3953,
+          "e": 4418
+        },
+        {
+          "w": "yorgun",
+          "s": 4433,
+          "e": 4941
+        },
+        {
+          "w": "ama",
+          "s": 4985,
+          "e": 5232
+        },
+        {
+          "w": "mutludur.",
+          "s": 5232,
+          "e": 5827
+        },
+        {
+          "w": "\"Yarın",
+          "s": 7034,
+          "e": 7411
+        },
+        {
+          "w": "yine,\"",
+          "s": 7427,
+          "e": 7877
+        },
+        {
+          "w": "diye",
+          "s": 7950,
+          "e": 8298
+        },
+        {
+          "w": "fısıldar.",
+          "s": 8299,
+          "e": 8982
+        },
+        {
+          "w": "Gözler",
+          "s": 10188,
+          "e": 10769
+        },
+        {
+          "w": "kapanır.",
+          "s": 10770,
+          "e": 11336
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p26.mp3",
+      "durationMs": 12147,
+      "matchRatio": 1.0,
+      "text": "Yıldız biraz sivridir. Üçgene benzer ama değildir. \"Fark bilmektir,\" der Leyla. Anne başını sallar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yıldız",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "biraz",
+          "s": 645,
+          "e": 1110
+        },
+        {
+          "w": "sivridir.",
+          "s": 1111,
+          "e": 1779
+        },
+        {
+          "w": "Üçgene",
+          "s": 2965,
+          "e": 3459
+        },
+        {
+          "w": "benzer",
+          "s": 3459,
+          "e": 4011
+        },
+        {
+          "w": "ama",
+          "s": 4026,
+          "e": 4258
+        },
+        {
+          "w": "değildir.",
+          "s": 4258,
+          "e": 4897
+        },
+        {
+          "w": "\"Fark",
+          "s": 6177,
+          "e": 6525
+        },
+        {
+          "w": "bilmektir,\"",
+          "s": 6540,
+          "e": 7310
+        },
+        {
+          "w": "der",
+          "s": 7427,
+          "e": 7761
+        },
+        {
+          "w": "Leyla.",
+          "s": 7761,
+          "e": 8197
+        },
+        {
+          "w": "Anne",
+          "s": 9447,
+          "e": 9781
+        },
+        {
+          "w": "başını",
+          "s": 9781,
+          "e": 10217
+        },
+        {
+          "w": "sallar.",
+          "s": 10218,
+          "e": 10828
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p27.mp3",
+      "durationMs": 11677,
+      "matchRatio": 1.0,
+      "text": "Eller yıkanır. Etkinlik biter, temizlik kalır. Leyla havluyu asar. Sabun kokusu odaya yayılır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "yıkanır.",
+          "s": 587,
+          "e": 1139
+        },
+        {
+          "w": "Etkinlik",
+          "s": 2354,
+          "e": 2906
+        },
+        {
+          "w": "biter,",
+          "s": 2921,
+          "e": 3429
+        },
+        {
+          "w": "temizlik",
+          "s": 3502,
+          "e": 4054
+        },
+        {
+          "w": "kalır.",
+          "s": 4055,
+          "e": 4461
+        },
+        {
+          "w": "Leyla",
+          "s": 5654,
+          "e": 6119
+        },
+        {
+          "w": "havluyu",
+          "s": 6119,
+          "e": 6685
+        },
+        {
+          "w": "asar.",
+          "s": 6686,
+          "e": 7238
+        },
+        {
+          "w": "Sabun",
+          "s": 8488,
+          "e": 8909
+        },
+        {
+          "w": "kokusu",
+          "s": 8924,
+          "e": 9447
+        },
+        {
+          "w": "odaya",
+          "s": 9462,
+          "e": 9883
+        },
+        {
+          "w": "yayılır.",
+          "s": 9883,
+          "e": 10435
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p28.mp3",
+      "durationMs": 10762,
+      "matchRatio": 1.0,
+      "text": "Leyla teşekkür eder: öğretmene, kartlara, Emre’ye. \"Şekiller her yerde,\" der. Minnet yumuşaktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Leyla",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "teşekkür",
+          "s": 486,
+          "e": 1067
+        },
+        {
+          "w": "eder:",
+          "s": 1067,
+          "e": 1488
+        },
+        {
+          "w": "öğretmene,",
+          "s": 1750,
+          "e": 2418
+        },
+        {
+          "w": "kartlara,",
+          "s": 2491,
+          "e": 3101
+        },
+        {
+          "w": "Emre’ye.",
+          "s": 3204,
+          "e": 3770
+        },
+        {
+          "w": "\"Şekiller",
+          "s": 4941,
+          "e": 5653
+        },
+        {
+          "w": "her",
+          "s": 5654,
+          "e": 5973
+        },
+        {
+          "w": "yerde,\"",
+          "s": 5973,
+          "e": 6496
+        },
+        {
+          "w": "der.",
+          "s": 6584,
+          "e": 7005
+        },
+        {
+          "w": "Minnet",
+          "s": 8183,
+          "e": 8648
+        },
+        {
+          "w": "yumuşaktır.",
+          "s": 8648,
+          "e": 9505
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p29.mp3",
+      "durationMs": 12304,
+      "matchRatio": 1.0,
+      "text": "Gözler kapanır. Üçgen, daire ve kare rüyaya dizilir. Leyla gülümseyerek uykuya kayar. Oda sessizdir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gözler",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "kapanır.",
+          "s": 689,
+          "e": 1255
+        },
+        {
+          "w": "Üçgen,",
+          "s": 2470,
+          "e": 3036
+        },
+        {
+          "w": "daire",
+          "s": 3095,
+          "e": 3661
+        },
+        {
+          "w": "ve",
+          "s": 3662,
+          "e": 3821
+        },
+        {
+          "w": "kare",
+          "s": 3837,
+          "e": 4142
+        },
+        {
+          "w": "rüyaya",
+          "s": 4142,
+          "e": 4665
+        },
+        {
+          "w": "dizilir.",
+          "s": 4665,
+          "e": 5275
+        },
+        {
+          "w": "Leyla",
+          "s": 6511,
+          "e": 6888
+        },
+        {
+          "w": "gülümseyerek",
+          "s": 6889,
+          "e": 7673
+        },
+        {
+          "w": "uykuya",
+          "s": 7703,
+          "e": 8182
+        },
+        {
+          "w": "kayar.",
+          "s": 8183,
+          "e": 8648
+        },
+        {
+          "w": "Oda",
+          "s": 9941,
+          "e": 10246
+        },
+        {
+          "w": "sessizdir.",
+          "s": 10247,
+          "e": 11090
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_kucukler_leyla_sekiller/tr/audio/p30.mp3",
+      "durationMs": 12513,
+      "matchRatio": 1.0,
+      "text": "Leyla fısıldar: \"Şekiller her yerde.\" Bilgi büyümüştür. İyi geceler, küçük gözlemci. Yorgan sıcaktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Leyla",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "fısıldar:",
+          "s": 471,
+          "e": 1168
+        },
+        {
+          "w": "\"Şekiller",
+          "s": 1343,
+          "e": 2040
+        },
+        {
+          "w": "her",
+          "s": 2041,
+          "e": 2360
+        },
+        {
+          "w": "yerde.\"",
+          "s": 2361,
+          "e": 2884
+        },
+        {
+          "w": "Bilgi",
+          "s": 4084,
+          "e": 4490
+        },
+        {
+          "w": "büyümüştür.",
+          "s": 4491,
+          "e": 5290
+        },
+        {
+          "w": "İyi",
+          "s": 6468,
+          "e": 6758
+        },
+        {
+          "w": "geceler,",
+          "s": 6758,
+          "e": 7383
+        },
+        {
+          "w": "küçük",
+          "s": 7500,
+          "e": 7892
+        },
+        {
+          "w": "gözlemci.",
+          "s": 7906,
+          "e": 8690
+        },
+        {
+          "w": "Yorgan",
+          "s": 9898,
+          "e": 10493
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 10494,
+          "e": 11249
+        }
+      ]
+    }
+  ]
+}

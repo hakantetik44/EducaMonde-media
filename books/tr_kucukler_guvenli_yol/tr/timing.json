@@ -1,0 +1,2074 @@
+{
+  "bookId": "tr_kucukler_guvenli_yol",
+  "language": "tr",
+  "title": "Güvenli Yol",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p01.mp3",
+      "durationMs": 13061,
+      "matchRatio": 1.0,
+      "text": "Kaldırımda el ele. Işıklar yanar: kırmızı, sarı, yeşil. Bugün güvenli yol öğrenilecektir. Adımlar yavaştır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kaldırımda",
+          "s": 108,
+          "e": 892
+        },
+        {
+          "w": "el",
+          "s": 907,
+          "e": 1212
+        },
+        {
+          "w": "ele.",
+          "s": 1212,
+          "e": 1531
+        },
+        {
+          "w": "Işıklar",
+          "s": 2761,
+          "e": 3371
+        },
+        {
+          "w": "yanar:",
+          "s": 3372,
+          "e": 3808
+        },
+        {
+          "w": "kırmızı,",
+          "s": 3997,
+          "e": 4651
+        },
+        {
+          "w": "sarı,",
+          "s": 4767,
+          "e": 5188
+        },
+        {
+          "w": "yeşil.",
+          "s": 5377,
+          "e": 5871
+        },
+        {
+          "w": "Bugün",
+          "s": 7020,
+          "e": 7412
+        },
+        {
+          "w": "güvenli",
+          "s": 7427,
+          "e": 7950
+        },
+        {
+          "w": "yol",
+          "s": 7950,
+          "e": 8182
+        },
+        {
+          "w": "öğrenilecektir.",
+          "s": 8183,
+          "e": 9273
+        },
+        {
+          "w": "Adımlar",
+          "s": 10494,
+          "e": 11104
+        },
+        {
+          "w": "yavaştır.",
+          "s": 11104,
+          "e": 11816
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p02.mp3",
+      "durationMs": 10606,
+      "matchRatio": 1.0,
+      "text": "Kırmızı: dur. Ayaklar çizgide kalır. Çocuk ışığa bakar. Büyük elini sıkı tutar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kırmızı:",
+          "s": 108,
+          "e": 747
+        },
+        {
+          "w": "dur.",
+          "s": 936,
+          "e": 1284
+        },
+        {
+          "w": "Ayaklar",
+          "s": 2470,
+          "e": 3065
+        },
+        {
+          "w": "çizgide",
+          "s": 3066,
+          "e": 3574
+        },
+        {
+          "w": "kalır.",
+          "s": 3590,
+          "e": 4026
+        },
+        {
+          "w": "Çocuk",
+          "s": 5218,
+          "e": 5566
+        },
+        {
+          "w": "ışığa",
+          "s": 5581,
+          "e": 6002
+        },
+        {
+          "w": "bakar.",
+          "s": 6002,
+          "e": 6481
+        },
+        {
+          "w": "Büyük",
+          "s": 7747,
+          "e": 8095
+        },
+        {
+          "w": "elini",
+          "s": 8110,
+          "e": 8502
+        },
+        {
+          "w": "sıkı",
+          "s": 8502,
+          "e": 8821
+        },
+        {
+          "w": "tutar.",
+          "s": 8822,
+          "e": 9301
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p03.mp3",
+      "durationMs": 11337,
+      "matchRatio": 1.0,
+      "text": "Yeşil: bak, dinle, geç. Acele yoktur. Çocuk sağa sola bakar. Geçiş sakin yapılır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yeşil:",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "bak,",
+          "s": 776,
+          "e": 1168
+        },
+        {
+          "w": "dinle,",
+          "s": 1314,
+          "e": 1837
+        },
+        {
+          "w": "geç.",
+          "s": 1939,
+          "e": 2302
+        },
+        {
+          "w": "Acele",
+          "s": 3604,
+          "e": 4069
+        },
+        {
+          "w": "yoktur.",
+          "s": 4069,
+          "e": 4606
+        },
+        {
+          "w": "Çocuk",
+          "s": 5813,
+          "e": 6190
+        },
+        {
+          "w": "sağa",
+          "s": 6191,
+          "e": 6481
+        },
+        {
+          "w": "sola",
+          "s": 6511,
+          "e": 6845
+        },
+        {
+          "w": "bakar.",
+          "s": 6845,
+          "e": 7339
+        },
+        {
+          "w": "Geçiş",
+          "s": 8604,
+          "e": 8996
+        },
+        {
+          "w": "sakin",
+          "s": 8997,
+          "e": 9563
+        },
+        {
+          "w": "yapılır.",
+          "s": 9578,
+          "e": 10101
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p04.mp3",
+      "durationMs": 10841,
+      "matchRatio": 1.0,
+      "text": "Sağa sola bakılır. Göz kalkan gibidir. Korna yoksa adım atılır. Dikkat canlı tutulur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sağa",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "sola",
+          "s": 442,
+          "e": 776
+        },
+        {
+          "w": "bakılır.",
+          "s": 776,
+          "e": 1357
+        },
+        {
+          "w": "Göz",
+          "s": 2601,
+          "e": 2935
+        },
+        {
+          "w": "kalkan",
+          "s": 2936,
+          "e": 3459
+        },
+        {
+          "w": "gibidir.",
+          "s": 3459,
+          "e": 4011
+        },
+        {
+          "w": "Korna",
+          "s": 5203,
+          "e": 5609
+        },
+        {
+          "w": "yoksa",
+          "s": 5610,
+          "e": 6075
+        },
+        {
+          "w": "adım",
+          "s": 6104,
+          "e": 6438
+        },
+        {
+          "w": "atılır.",
+          "s": 6438,
+          "e": 6932
+        },
+        {
+          "w": "Dikkat",
+          "s": 8154,
+          "e": 8633
+        },
+        {
+          "w": "canlı",
+          "s": 8648,
+          "e": 9069
+        },
+        {
+          "w": "tutulur.",
+          "s": 9069,
+          "e": 9592
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p05.mp3",
+      "durationMs": 10371,
+      "matchRatio": 1.0,
+      "text": "Korna duyulursa beklenir. Kulak da korur. Çocuk durur. Araç geçince yürüyüş sürer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Korna",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "duyulursa",
+          "s": 500,
+          "e": 1139
+        },
+        {
+          "w": "beklenir.",
+          "s": 1140,
+          "e": 1794
+        },
+        {
+          "w": "Kulak",
+          "s": 2994,
+          "e": 3357
+        },
+        {
+          "w": "da",
+          "s": 3372,
+          "e": 3517
+        },
+        {
+          "w": "korur.",
+          "s": 3517,
+          "e": 3996
+        },
+        {
+          "w": "Çocuk",
+          "s": 5203,
+          "e": 5566
+        },
+        {
+          "w": "durur.",
+          "s": 5581,
+          "e": 5973
+        },
+        {
+          "w": "Araç",
+          "s": 7151,
+          "e": 7499
+        },
+        {
+          "w": "geçince",
+          "s": 7543,
+          "e": 8138
+        },
+        {
+          "w": "yürüyüş",
+          "s": 8139,
+          "e": 8633
+        },
+        {
+          "w": "sürer.",
+          "s": 8633,
+          "e": 9127
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p06.mp3",
+      "durationMs": 10998,
+      "matchRatio": 1.0,
+      "text": "Yaya geçidi çizgileri izlenir. Çocuk çizgide yürür. Çizgi dışı yoktur. Büyük yol gösterir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yaya",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "geçidi",
+          "s": 427,
+          "e": 906
+        },
+        {
+          "w": "çizgileri",
+          "s": 907,
+          "e": 1546
+        },
+        {
+          "w": "izlenir.",
+          "s": 1547,
+          "e": 2201
+        },
+        {
+          "w": "Çocuk",
+          "s": 3401,
+          "e": 3764
+        },
+        {
+          "w": "çizgide",
+          "s": 3779,
+          "e": 4345
+        },
+        {
+          "w": "yürür.",
+          "s": 4345,
+          "e": 4766
+        },
+        {
+          "w": "Çizgi",
+          "s": 5973,
+          "e": 6394
+        },
+        {
+          "w": "dışı",
+          "s": 6395,
+          "e": 6729
+        },
+        {
+          "w": "yoktur.",
+          "s": 6729,
+          "e": 7266
+        },
+        {
+          "w": "Büyük",
+          "s": 8430,
+          "e": 8807
+        },
+        {
+          "w": "yol",
+          "s": 8822,
+          "e": 9083
+        },
+        {
+          "w": "gösterir.",
+          "s": 9084,
+          "e": 9796
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p07.mp3",
+      "durationMs": 10998,
+      "matchRatio": 1.0,
+      "text": "Yolda koşmak yoktur. Adım emin tutulur. Topuklar yere basar. Güvenlik hızdan önce gelir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yolda",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "koşmak",
+          "s": 544,
+          "e": 1081
+        },
+        {
+          "w": "yoktur.",
+          "s": 1096,
+          "e": 1619
+        },
+        {
+          "w": "Adım",
+          "s": 2848,
+          "e": 3196
+        },
+        {
+          "w": "emin",
+          "s": 3226,
+          "e": 3516
+        },
+        {
+          "w": "tutulur.",
+          "s": 3517,
+          "e": 4040
+        },
+        {
+          "w": "Topuklar",
+          "s": 5261,
+          "e": 5900
+        },
+        {
+          "w": "yere",
+          "s": 5901,
+          "e": 6206
+        },
+        {
+          "w": "basar.",
+          "s": 6206,
+          "e": 6714
+        },
+        {
+          "w": "Güvenlik",
+          "s": 7950,
+          "e": 8502
+        },
+        {
+          "w": "hızdan",
+          "s": 8502,
+          "e": 8952
+        },
+        {
+          "w": "önce",
+          "s": 8968,
+          "e": 9287
+        },
+        {
+          "w": "gelir.",
+          "s": 9287,
+          "e": 9723
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p08.mp3",
+      "durationMs": 10815,
+      "matchRatio": 1.0,
+      "text": "Otobüs durağında sıra beklenir. İtmek yoktur. Çocuk sırasını korur. Kapı açılınca biner.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Otobüs",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "durağında",
+          "s": 573,
+          "e": 1183
+        },
+        {
+          "w": "sıra",
+          "s": 1183,
+          "e": 1488
+        },
+        {
+          "w": "beklenir.",
+          "s": 1488,
+          "e": 2156
+        },
+        {
+          "w": "İtmek",
+          "s": 3357,
+          "e": 3778
+        },
+        {
+          "w": "yoktur.",
+          "s": 3779,
+          "e": 4331
+        },
+        {
+          "w": "Çocuk",
+          "s": 5537,
+          "e": 5885
+        },
+        {
+          "w": "sırasını",
+          "s": 5886,
+          "e": 6467
+        },
+        {
+          "w": "korur.",
+          "s": 6468,
+          "e": 6918
+        },
+        {
+          "w": "Kapı",
+          "s": 8110,
+          "e": 8386
+        },
+        {
+          "w": "açılınca",
+          "s": 8401,
+          "e": 9055
+        },
+        {
+          "w": "biner.",
+          "s": 9055,
+          "e": 9505
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p09.mp3",
+      "durationMs": 10057,
+      "matchRatio": 1.0,
+      "text": "Soru: \"Kırmızı ışıkta?\" Cevap: \"Dururuz.\" Çocuk cevaplar. Büyük onaylar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Soru:",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "\"Kırmızı",
+          "s": 660,
+          "e": 1212
+        },
+        {
+          "w": "ışıkta?\"",
+          "s": 1212,
+          "e": 1764
+        },
+        {
+          "w": "Cevap:",
+          "s": 2979,
+          "e": 3473
+        },
+        {
+          "w": "\"Dururuz.\"",
+          "s": 3575,
+          "e": 4272
+        },
+        {
+          "w": "Çocuk",
+          "s": 5406,
+          "e": 5754
+        },
+        {
+          "w": "cevaplar.",
+          "s": 5770,
+          "e": 6482
+        },
+        {
+          "w": "Büyük",
+          "s": 7718,
+          "e": 8081
+        },
+        {
+          "w": "onaylar.",
+          "s": 8110,
+          "e": 8778
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p10.mp3",
+      "durationMs": 11180,
+      "matchRatio": 1.0,
+      "text": "Çanta sırttadır, eller serbest kalır. Denge bozulmaz. Fermuar kapalıdır. Yol sürer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çanta",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "sırttadır,",
+          "s": 544,
+          "e": 1241
+        },
+        {
+          "w": "eller",
+          "s": 1401,
+          "e": 1851
+        },
+        {
+          "w": "serbest",
+          "s": 1852,
+          "e": 2418
+        },
+        {
+          "w": "kalır.",
+          "s": 2419,
+          "e": 2825
+        },
+        {
+          "w": "Denge",
+          "s": 4040,
+          "e": 4490
+        },
+        {
+          "w": "bozulmaz.",
+          "s": 4491,
+          "e": 5290
+        },
+        {
+          "w": "Fermuar",
+          "s": 6482,
+          "e": 7107
+        },
+        {
+          "w": "kapalıdır.",
+          "s": 7107,
+          "e": 7819
+        },
+        {
+          "w": "Yol",
+          "s": 9011,
+          "e": 9330
+        },
+        {
+          "w": "sürer.",
+          "s": 9331,
+          "e": 9912
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p11.mp3",
+      "durationMs": 10867,
+      "matchRatio": 1.0,
+      "text": "Kaldırımın iç tarafı seçilir. Araçtan uzak durulur. Büyük dışarıda yürür. Çocuk içeridedir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kaldırımın",
+          "s": 108,
+          "e": 791
+        },
+        {
+          "w": "iç",
+          "s": 863,
+          "e": 1037
+        },
+        {
+          "w": "tarafı",
+          "s": 1081,
+          "e": 1444
+        },
+        {
+          "w": "seçilir.",
+          "s": 1445,
+          "e": 2055
+        },
+        {
+          "w": "Araçtan",
+          "s": 3241,
+          "e": 3851
+        },
+        {
+          "w": "uzak",
+          "s": 3866,
+          "e": 4229
+        },
+        {
+          "w": "durulur.",
+          "s": 4244,
+          "e": 4723
+        },
+        {
+          "w": "Büyük",
+          "s": 5930,
+          "e": 6278
+        },
+        {
+          "w": "dışarıda",
+          "s": 6293,
+          "e": 6859
+        },
+        {
+          "w": "yürür.",
+          "s": 6860,
+          "e": 7266
+        },
+        {
+          "w": "Çocuk",
+          "s": 8488,
+          "e": 8851
+        },
+        {
+          "w": "içeridedir.",
+          "s": 8851,
+          "e": 9650
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p12.mp3",
+      "durationMs": 10553,
+      "matchRatio": 1.0,
+      "text": "Ayakkabı bağları kontrol edilir. Çözük bağ düşürür. Çocuk bağını çeker. Düğüm sıkıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ayakkabı",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "bağları",
+          "s": 675,
+          "e": 1169
+        },
+        {
+          "w": "kontrol",
+          "s": 1169,
+          "e": 1764
+        },
+        {
+          "w": "edilir.",
+          "s": 1765,
+          "e": 2259
+        },
+        {
+          "w": "Çözük",
+          "s": 3444,
+          "e": 3836
+        },
+        {
+          "w": "bağ",
+          "s": 3837,
+          "e": 4084
+        },
+        {
+          "w": "düşürür.",
+          "s": 4127,
+          "e": 4679
+        },
+        {
+          "w": "Çocuk",
+          "s": 5872,
+          "e": 6206
+        },
+        {
+          "w": "bağını",
+          "s": 6206,
+          "e": 6598
+        },
+        {
+          "w": "çeker.",
+          "s": 6598,
+          "e": 7150
+        },
+        {
+          "w": "Düğüm",
+          "s": 8372,
+          "e": 8691
+        },
+        {
+          "w": "sıkıdır.",
+          "s": 8720,
+          "e": 9330
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p13.mp3",
+      "durationMs": 11964,
+      "matchRatio": 1.0,
+      "text": "Eve varınca anlatır: durdum, baktım, geçtim. Üç kelime yeter. Anne dinler. Gurur yumuşaktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eve",
+          "s": 108,
+          "e": 355
+        },
+        {
+          "w": "varınca",
+          "s": 355,
+          "e": 834
+        },
+        {
+          "w": "anlatır:",
+          "s": 834,
+          "e": 1444
+        },
+        {
+          "w": "durdum,",
+          "s": 1648,
+          "e": 2229
+        },
+        {
+          "w": "baktım,",
+          "s": 2390,
+          "e": 2942
+        },
+        {
+          "w": "geçtim.",
+          "s": 3087,
+          "e": 3610
+        },
+        {
+          "w": "Üç",
+          "s": 4869,
+          "e": 5014
+        },
+        {
+          "w": "kelime",
+          "s": 5101,
+          "e": 5566
+        },
+        {
+          "w": "yeter.",
+          "s": 5566,
+          "e": 6074
+        },
+        {
+          "w": "Anne",
+          "s": 7311,
+          "e": 7630
+        },
+        {
+          "w": "dinler.",
+          "s": 7630,
+          "e": 8211
+        },
+        {
+          "w": "Gurur",
+          "s": 9462,
+          "e": 9883
+        },
+        {
+          "w": "yumuşaktır.",
+          "s": 9883,
+          "e": 10726
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p14.mp3",
+      "durationMs": 11807,
+      "matchRatio": 1.0,
+      "text": "Işık resmi üç renkle boyanır. Kırmızı üstte, yeşil altta. Çocuk sırayı bilir. Resim panoya gider.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Işık",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "resmi",
+          "s": 486,
+          "e": 1023
+        },
+        {
+          "w": "üç",
+          "s": 1052,
+          "e": 1255
+        },
+        {
+          "w": "renkle",
+          "s": 1329,
+          "e": 1765
+        },
+        {
+          "w": "boyanır.",
+          "s": 1765,
+          "e": 2331
+        },
+        {
+          "w": "Kırmızı",
+          "s": 3561,
+          "e": 4084
+        },
+        {
+          "w": "üstte,",
+          "s": 4084,
+          "e": 4563
+        },
+        {
+          "w": "yeşil",
+          "s": 4694,
+          "e": 5100
+        },
+        {
+          "w": "altta.",
+          "s": 5101,
+          "e": 5566
+        },
+        {
+          "w": "Çocuk",
+          "s": 6773,
+          "e": 7136
+        },
+        {
+          "w": "sırayı",
+          "s": 7136,
+          "e": 7572
+        },
+        {
+          "w": "bilir.",
+          "s": 7572,
+          "e": 7993
+        },
+        {
+          "w": "Resim",
+          "s": 9156,
+          "e": 9606
+        },
+        {
+          "w": "panoya",
+          "s": 9607,
+          "e": 10057
+        },
+        {
+          "w": "gider.",
+          "s": 10058,
+          "e": 10552
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p15.mp3",
+      "durationMs": 10475,
+      "matchRatio": 1.0,
+      "text": "Trafik kitabı açılır. Resimler nettir. Dur tabelası bulunur. Parmak sayfada durur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Trafik",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "kitabı",
+          "s": 544,
+          "e": 965
+        },
+        {
+          "w": "açılır.",
+          "s": 965,
+          "e": 1502
+        },
+        {
+          "w": "Resimler",
+          "s": 2688,
+          "e": 3385
+        },
+        {
+          "w": "nettir.",
+          "s": 3386,
+          "e": 3981
+        },
+        {
+          "w": "Dur",
+          "s": 5188,
+          "e": 5464
+        },
+        {
+          "w": "tabelası",
+          "s": 5465,
+          "e": 6104
+        },
+        {
+          "w": "bulunur.",
+          "s": 6104,
+          "e": 6598
+        },
+        {
+          "w": "Parmak",
+          "s": 7805,
+          "e": 8241
+        },
+        {
+          "w": "sayfada",
+          "s": 8241,
+          "e": 8822
+        },
+        {
+          "w": "durur.",
+          "s": 8822,
+          "e": 9243
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p16.mp3",
+      "durationMs": 10658,
+      "matchRatio": 1.0,
+      "text": "Niyet: \"Yarın da duracağım.\" Söz yumuşak tutulur. Yıldızlar dinler. Uyku yaklaşır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Niyet:",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "\"Yarın",
+          "s": 689,
+          "e": 1052
+        },
+        {
+          "w": "da",
+          "s": 1052,
+          "e": 1197
+        },
+        {
+          "w": "duracağım.\"",
+          "s": 1198,
+          "e": 1852
+        },
+        {
+          "w": "Söz",
+          "s": 3125,
+          "e": 3517
+        },
+        {
+          "w": "yumuşak",
+          "s": 3531,
+          "e": 4039
+        },
+        {
+          "w": "tutulur.",
+          "s": 4055,
+          "e": 4563
+        },
+        {
+          "w": "Yıldızlar",
+          "s": 5755,
+          "e": 6554
+        },
+        {
+          "w": "dinler.",
+          "s": 6555,
+          "e": 7121
+        },
+        {
+          "w": "Uyku",
+          "s": 8372,
+          "e": 8691
+        },
+        {
+          "w": "yaklaşır.",
+          "s": 8706,
+          "e": 9418
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p17.mp3",
+      "durationMs": 10789,
+      "matchRatio": 1.0,
+      "text": "Teşekkür eder: ışığa, ele tutan büyüğe. Minnet sıcaktır. El sıkılır. Gün biter.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Teşekkür",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "eder:",
+          "s": 645,
+          "e": 1051
+        },
+        {
+          "w": "ışığa,",
+          "s": 1270,
+          "e": 1778
+        },
+        {
+          "w": "ele",
+          "s": 1939,
+          "e": 2157
+        },
+        {
+          "w": "tutan",
+          "s": 2172,
+          "e": 2549
+        },
+        {
+          "w": "büyüğe.",
+          "s": 2550,
+          "e": 3000
+        },
+        {
+          "w": "Minnet",
+          "s": 4186,
+          "e": 4622
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 4622,
+          "e": 5377
+        },
+        {
+          "w": "El",
+          "s": 6598,
+          "e": 6816
+        },
+        {
+          "w": "sıkılır.",
+          "s": 6845,
+          "e": 7470
+        },
+        {
+          "w": "Gün",
+          "s": 8677,
+          "e": 8953
+        },
+        {
+          "w": "biter.",
+          "s": 8968,
+          "e": 9534
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p18.mp3",
+      "durationMs": 10449,
+      "matchRatio": 1.0,
+      "text": "Eller yıkanır. Yolun tozu gider. Sabun köpürür. Havlu asılır, musluk kapanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "yıkanır.",
+          "s": 587,
+          "e": 1139
+        },
+        {
+          "w": "Yolun",
+          "s": 2354,
+          "e": 2760
+        },
+        {
+          "w": "tozu",
+          "s": 2776,
+          "e": 3124
+        },
+        {
+          "w": "gider.",
+          "s": 3125,
+          "e": 3633
+        },
+        {
+          "w": "Sabun",
+          "s": 4854,
+          "e": 5275
+        },
+        {
+          "w": "köpürür.",
+          "s": 5290,
+          "e": 5900
+        },
+        {
+          "w": "Havlu",
+          "s": 7107,
+          "e": 7499
+        },
+        {
+          "w": "asılır,",
+          "s": 7500,
+          "e": 8052
+        },
+        {
+          "w": "musluk",
+          "s": 8241,
+          "e": 8677
+        },
+        {
+          "w": "kapanır.",
+          "s": 8677,
+          "e": 9229
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p19.mp3",
+      "durationMs": 9718,
+      "matchRatio": 1.0,
+      "text": "Yatağa uzanır. Güvenli gün biter. Yorgan çekilir. Gözler kapanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yatağa",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "uzanır.",
+          "s": 573,
+          "e": 1139
+        },
+        {
+          "w": "Güvenli",
+          "s": 2369,
+          "e": 2950
+        },
+        {
+          "w": "gün",
+          "s": 2950,
+          "e": 3211
+        },
+        {
+          "w": "biter.",
+          "s": 3226,
+          "e": 3749
+        },
+        {
+          "w": "Yorgan",
+          "s": 4970,
+          "e": 5522
+        },
+        {
+          "w": "çekilir.",
+          "s": 5523,
+          "e": 6133
+        },
+        {
+          "w": "Gözler",
+          "s": 7311,
+          "e": 7892
+        },
+        {
+          "w": "kapanır.",
+          "s": 7892,
+          "e": 8458
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p20.mp3",
+      "durationMs": 10736,
+      "matchRatio": 1.0,
+      "text": "İyi geceler denir. Mahalle sessizleşir. Işıklar yanıp söner. Nefes yavaşlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İyi",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "geceler",
+          "s": 442,
+          "e": 1081
+        },
+        {
+          "w": "denir.",
+          "s": 1081,
+          "e": 1531
+        },
+        {
+          "w": "Mahalle",
+          "s": 2761,
+          "e": 3327
+        },
+        {
+          "w": "sessizleşir.",
+          "s": 3328,
+          "e": 4272
+        },
+        {
+          "w": "Işıklar",
+          "s": 5479,
+          "e": 6104
+        },
+        {
+          "w": "yanıp",
+          "s": 6104,
+          "e": 6409
+        },
+        {
+          "w": "söner.",
+          "s": 6424,
+          "e": 6947
+        },
+        {
+          "w": "Nefes",
+          "s": 8197,
+          "e": 8691
+        },
+        {
+          "w": "yavaşlar.",
+          "s": 8691,
+          "e": 9432
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p21.mp3",
+      "durationMs": 11964,
+      "matchRatio": 1.0,
+      "text": "Sarı: hazır ol, ama acele etme. Ayaklar yerinde kalır. Işık yeşile dönünce bakılır. Geçiş yapılır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sarı:",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "hazır",
+          "s": 704,
+          "e": 1081
+        },
+        {
+          "w": "ol,",
+          "s": 1111,
+          "e": 1445
+        },
+        {
+          "w": "ama",
+          "s": 1590,
+          "e": 1837
+        },
+        {
+          "w": "acele",
+          "s": 1837,
+          "e": 2243
+        },
+        {
+          "w": "etme.",
+          "s": 2244,
+          "e": 2694
+        },
+        {
+          "w": "Ayaklar",
+          "s": 3938,
+          "e": 4548
+        },
+        {
+          "w": "yerinde",
+          "s": 4549,
+          "e": 5014
+        },
+        {
+          "w": "kalır.",
+          "s": 5029,
+          "e": 5465
+        },
+        {
+          "w": "Işık",
+          "s": 6656,
+          "e": 6975
+        },
+        {
+          "w": "yeşile",
+          "s": 6991,
+          "e": 7470
+        },
+        {
+          "w": "dönünce",
+          "s": 7470,
+          "e": 7964
+        },
+        {
+          "w": "bakılır.",
+          "s": 7965,
+          "e": 8517
+        },
+        {
+          "w": "Geçiş",
+          "s": 9723,
+          "e": 10217
+        },
+        {
+          "w": "yapılır.",
+          "s": 10218,
+          "e": 10726
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p22.mp3",
+      "durationMs": 10423,
+      "matchRatio": 1.0,
+      "text": "Dur tabelası tanınır. Anlam nettir. Kırmızı sekizgendir. Çocuk şekli gösterir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dur",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "tabelası",
+          "s": 384,
+          "e": 994
+        },
+        {
+          "w": "tanınır.",
+          "s": 994,
+          "e": 1531
+        },
+        {
+          "w": "Anlam",
+          "s": 2761,
+          "e": 3255
+        },
+        {
+          "w": "nettir.",
+          "s": 3270,
+          "e": 3865
+        },
+        {
+          "w": "Kırmızı",
+          "s": 5058,
+          "e": 5552
+        },
+        {
+          "w": "sekizgendir.",
+          "s": 5552,
+          "e": 6540
+        },
+        {
+          "w": "Çocuk",
+          "s": 7761,
+          "e": 8124
+        },
+        {
+          "w": "şekli",
+          "s": 8125,
+          "e": 8502
+        },
+        {
+          "w": "gösterir.",
+          "s": 8502,
+          "e": 9199
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p23.mp3",
+      "durationMs": 10553,
+      "matchRatio": 1.0,
+      "text": "Küçük kardeşin eli tutulur. Sorumluluk paylaşılır. Adımlar uyumludur. Parka varılır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Küçük",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "kardeşin",
+          "s": 456,
+          "e": 1110
+        },
+        {
+          "w": "eli",
+          "s": 1125,
+          "e": 1343
+        },
+        {
+          "w": "tutulur.",
+          "s": 1343,
+          "e": 1880
+        },
+        {
+          "w": "Sorumluluk",
+          "s": 3081,
+          "e": 3735
+        },
+        {
+          "w": "paylaşılır.",
+          "s": 3750,
+          "e": 4549
+        },
+        {
+          "w": "Adımlar",
+          "s": 5755,
+          "e": 6321
+        },
+        {
+          "w": "uyumludur.",
+          "s": 6322,
+          "e": 7063
+        },
+        {
+          "w": "Parka",
+          "s": 8270,
+          "e": 8706
+        },
+        {
+          "w": "varılır.",
+          "s": 8720,
+          "e": 9301
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p24.mp3",
+      "durationMs": 11050,
+      "matchRatio": 1.0,
+      "text": "Top yola kaçmaz; oyun kaldırımda kalır. Kural nettir. Top sepete konur. Güvenlik korunur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Top",
+          "s": 108,
+          "e": 355
+        },
+        {
+          "w": "yola",
+          "s": 398,
+          "e": 674
+        },
+        {
+          "w": "kaçmaz;",
+          "s": 675,
+          "e": 1343
+        },
+        {
+          "w": "oyun",
+          "s": 1561,
+          "e": 1808
+        },
+        {
+          "w": "kaldırımda",
+          "s": 1823,
+          "e": 2462
+        },
+        {
+          "w": "kalır.",
+          "s": 2462,
+          "e": 2898
+        },
+        {
+          "w": "Kural",
+          "s": 4127,
+          "e": 4519
+        },
+        {
+          "w": "nettir.",
+          "s": 4520,
+          "e": 5145
+        },
+        {
+          "w": "Top",
+          "s": 6337,
+          "e": 6555
+        },
+        {
+          "w": "sepete",
+          "s": 6598,
+          "e": 7092
+        },
+        {
+          "w": "konur.",
+          "s": 7093,
+          "e": 7499
+        },
+        {
+          "w": "Güvenlik",
+          "s": 8691,
+          "e": 9243
+        },
+        {
+          "w": "korunur.",
+          "s": 9244,
+          "e": 9810
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p25.mp3",
+      "durationMs": 10919,
+      "matchRatio": 1.0,
+      "text": "Güvenli varış gülümsemesi yayılır. Kapı açılır. Ayakkabılar çıkarılır. Ev sıcak karşılar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Güvenli",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "varış",
+          "s": 616,
+          "e": 993
+        },
+        {
+          "w": "gülümsemesi",
+          "s": 994,
+          "e": 1735
+        },
+        {
+          "w": "yayılır.",
+          "s": 1736,
+          "e": 2288
+        },
+        {
+          "w": "Kapı",
+          "s": 3517,
+          "e": 3822
+        },
+        {
+          "w": "açılır.",
+          "s": 3822,
+          "e": 4359
+        },
+        {
+          "w": "Ayakkabılar",
+          "s": 5537,
+          "e": 6365
+        },
+        {
+          "w": "çıkarılır.",
+          "s": 6366,
+          "e": 7034
+        },
+        {
+          "w": "Ev",
+          "s": 8241,
+          "e": 8415
+        },
+        {
+          "w": "sıcak",
+          "s": 8459,
+          "e": 8895
+        },
+        {
+          "w": "karşılar.",
+          "s": 8895,
+          "e": 9607
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p26.mp3",
+      "durationMs": 9874,
+      "matchRatio": 1.0,
+      "text": "Uyku derinleşir. Kural yerleşir. Işıklar rüyada yanmaz. Oda loştur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Uyku",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "derinleşir.",
+          "s": 398,
+          "e": 1197
+        },
+        {
+          "w": "Kural",
+          "s": 2383,
+          "e": 2789
+        },
+        {
+          "w": "yerleşir.",
+          "s": 2790,
+          "e": 3531
+        },
+        {
+          "w": "Işıklar",
+          "s": 4709,
+          "e": 5334
+        },
+        {
+          "w": "rüyada",
+          "s": 5334,
+          "e": 5871
+        },
+        {
+          "w": "yanmaz.",
+          "s": 5872,
+          "e": 6555
+        },
+        {
+          "w": "Oda",
+          "s": 7776,
+          "e": 8066
+        },
+        {
+          "w": "loştur.",
+          "s": 8081,
+          "e": 8647
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p27.mp3",
+      "durationMs": 11154,
+      "matchRatio": 1.0,
+      "text": "Güven sevgi gibidir; büyütülür. El ele yürümek güçtür. Çocuk bunu bilir. Yorgan sıcaktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Güven",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "sevgi",
+          "s": 544,
+          "e": 965
+        },
+        {
+          "w": "gibidir;",
+          "s": 965,
+          "e": 1517
+        },
+        {
+          "w": "büyütülür.",
+          "s": 1677,
+          "e": 2389
+        },
+        {
+          "w": "El",
+          "s": 3575,
+          "e": 3734
+        },
+        {
+          "w": "ele",
+          "s": 3793,
+          "e": 4040
+        },
+        {
+          "w": "yürümek",
+          "s": 4040,
+          "e": 4476
+        },
+        {
+          "w": "güçtür.",
+          "s": 4476,
+          "e": 5057
+        },
+        {
+          "w": "Çocuk",
+          "s": 6235,
+          "e": 6612
+        },
+        {
+          "w": "bunu",
+          "s": 6613,
+          "e": 6932
+        },
+        {
+          "w": "bilir.",
+          "s": 6933,
+          "e": 7369
+        },
+        {
+          "w": "Yorgan",
+          "s": 8531,
+          "e": 9126
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 9127,
+          "e": 9882
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p28.mp3",
+      "durationMs": 10658,
+      "matchRatio": 1.0,
+      "text": "Yavaş adım prova edilir. Topuk, parmak ucu. Tempo güvenlidir. Koridor sessizdir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yavaş",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "adım",
+          "s": 602,
+          "e": 863
+        },
+        {
+          "w": "prova",
+          "s": 878,
+          "e": 1299
+        },
+        {
+          "w": "edilir.",
+          "s": 1300,
+          "e": 1808
+        },
+        {
+          "w": "Topuk,",
+          "s": 2994,
+          "e": 3415
+        },
+        {
+          "w": "parmak",
+          "s": 3517,
+          "e": 3996
+        },
+        {
+          "w": "ucu.",
+          "s": 4011,
+          "e": 4374
+        },
+        {
+          "w": "Tempo",
+          "s": 5537,
+          "e": 6002
+        },
+        {
+          "w": "güvenlidir.",
+          "s": 6002,
+          "e": 6801
+        },
+        {
+          "w": "Koridor",
+          "s": 8023,
+          "e": 8618
+        },
+        {
+          "w": "sessizdir.",
+          "s": 8619,
+          "e": 9418
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p29.mp3",
+      "durationMs": 10919,
+      "matchRatio": 1.0,
+      "text": "Kulaklık yoktur yolda; kulak açıktır. Korna duyulabilir. Dikkat canlıdır. Yol güvendedir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kulaklık",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "yoktur",
+          "s": 587,
+          "e": 1037
+        },
+        {
+          "w": "yolda;",
+          "s": 1038,
+          "e": 1474
+        },
+        {
+          "w": "kulak",
+          "s": 1634,
+          "e": 1953
+        },
+        {
+          "w": "açıktır.",
+          "s": 1954,
+          "e": 2549
+        },
+        {
+          "w": "Korna",
+          "s": 3735,
+          "e": 4141
+        },
+        {
+          "w": "duyulabilir.",
+          "s": 4142,
+          "e": 4955
+        },
+        {
+          "w": "Dikkat",
+          "s": 6133,
+          "e": 6598
+        },
+        {
+          "w": "canlıdır.",
+          "s": 6613,
+          "e": 7325
+        },
+        {
+          "w": "Yol",
+          "s": 8531,
+          "e": 8850
+        },
+        {
+          "w": "güvendedir.",
+          "s": 8866,
+          "e": 9665
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_kucukler_guvenli_yol/tr/audio/p30.mp3",
+      "durationMs": 11964,
+      "matchRatio": 1.0,
+      "text": "Kural büyümüştür. İyi geceler, küçük yolcu. Kırmızıda durmak yerleşmiştir. Yorgan omuzlara iner.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kural",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "büyümüştür.",
+          "s": 500,
+          "e": 1255
+        },
+        {
+          "w": "İyi",
+          "s": 2456,
+          "e": 2746
+        },
+        {
+          "w": "geceler,",
+          "s": 2747,
+          "e": 3372
+        },
+        {
+          "w": "küçük",
+          "s": 3473,
+          "e": 3879
+        },
+        {
+          "w": "yolcu.",
+          "s": 3895,
+          "e": 4389
+        },
+        {
+          "w": "Kırmızıda",
+          "s": 5610,
+          "e": 6249
+        },
+        {
+          "w": "durmak",
+          "s": 6250,
+          "e": 6700
+        },
+        {
+          "w": "yerleşmiştir.",
+          "s": 6715,
+          "e": 7790
+        },
+        {
+          "w": "Yorgan",
+          "s": 9011,
+          "e": 9548
+        },
+        {
+          "w": "omuzlara",
+          "s": 9578,
+          "e": 10173
+        },
+        {
+          "w": "iner.",
+          "s": 10174,
+          "e": 10639
+        }
+      ]
+    }
+  ]
+}

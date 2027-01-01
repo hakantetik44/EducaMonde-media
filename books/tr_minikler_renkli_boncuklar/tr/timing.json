@@ -1,0 +1,2699 @@
+{
+  "bookId": "tr_minikler_renkli_boncuklar",
+  "language": "tr",
+  "title": "Renkli Boncuklar",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p01.mp3",
+      "durationMs": 22282,
+      "matchRatio": 1.0,
+      "text": "Sabah masanın üstünde küçük bir kutu bekler. Kutunun kapağı tık diye açılır. İçinde parlak boncuklar: kırmızı, sarı, mavi, yeşil. Çocuk gözlerini büyütür. \"Hepsi farklı,\" der. Öğretmen gülümser: \"Renkleri tanıyalım.\"",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sabah",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "masanın",
+          "s": 544,
+          "e": 1052
+        },
+        {
+          "w": "üstünde",
+          "s": 1081,
+          "e": 1618
+        },
+        {
+          "w": "küçük",
+          "s": 1634,
+          "e": 1982
+        },
+        {
+          "w": "bir",
+          "s": 1983,
+          "e": 2099
+        },
+        {
+          "w": "kutu",
+          "s": 2099,
+          "e": 2360
+        },
+        {
+          "w": "bekler.",
+          "s": 2361,
+          "e": 2898
+        },
+        {
+          "w": "Kutunun",
+          "s": 4127,
+          "e": 4519
+        },
+        {
+          "w": "kapağı",
+          "s": 4534,
+          "e": 5028
+        },
+        {
+          "w": "tık",
+          "s": 5043,
+          "e": 5275
+        },
+        {
+          "w": "diye",
+          "s": 5290,
+          "e": 5566
+        },
+        {
+          "w": "açılır.",
+          "s": 5566,
+          "e": 6103
+        },
+        {
+          "w": "İçinde",
+          "s": 7296,
+          "e": 7761
+        },
+        {
+          "w": "parlak",
+          "s": 7790,
+          "e": 8211
+        },
+        {
+          "w": "boncuklar:",
+          "s": 8226,
+          "e": 8967
+        },
+        {
+          "w": "kırmızı,",
+          "s": 9171,
+          "e": 9752
+        },
+        {
+          "w": "sarı,",
+          "s": 9883,
+          "e": 10304
+        },
+        {
+          "w": "mavi,",
+          "s": 10479,
+          "e": 11031
+        },
+        {
+          "w": "yeşil.",
+          "s": 11206,
+          "e": 11700
+        },
+        {
+          "w": "Çocuk",
+          "s": 12892,
+          "e": 13240
+        },
+        {
+          "w": "gözlerini",
+          "s": 13255,
+          "e": 13880
+        },
+        {
+          "w": "büyütür.",
+          "s": 13880,
+          "e": 14432
+        },
+        {
+          "w": "\"Hepsi",
+          "s": 15639,
+          "e": 16104
+        },
+        {
+          "w": "farklı,\"",
+          "s": 16104,
+          "e": 16656
+        },
+        {
+          "w": "der.",
+          "s": 16773,
+          "e": 17179
+        },
+        {
+          "w": "Öğretmen",
+          "s": 18357,
+          "e": 18952
+        },
+        {
+          "w": "gülümser:",
+          "s": 18953,
+          "e": 19607
+        },
+        {
+          "w": "\"Renkleri",
+          "s": 19854,
+          "e": 20391
+        },
+        {
+          "w": "tanıyalım.\"",
+          "s": 20392,
+          "e": 20987
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p02.mp3",
+      "durationMs": 13636,
+      "matchRatio": 1.0,
+      "text": "Çocuk boncukları avucuna döker. Işık vurunca her biri parlar. Önce bakmak, sonra seçmek vardır. Dikkat, oyunun kapısıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çocuk",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "boncukları",
+          "s": 456,
+          "e": 1182
+        },
+        {
+          "w": "avucuna",
+          "s": 1183,
+          "e": 1735
+        },
+        {
+          "w": "döker.",
+          "s": 1736,
+          "e": 2230
+        },
+        {
+          "w": "Işık",
+          "s": 3459,
+          "e": 3822
+        },
+        {
+          "w": "vurunca",
+          "s": 3837,
+          "e": 4418
+        },
+        {
+          "w": "her",
+          "s": 4418,
+          "e": 4752
+        },
+        {
+          "w": "biri",
+          "s": 4752,
+          "e": 4984
+        },
+        {
+          "w": "parlar.",
+          "s": 5000,
+          "e": 5581
+        },
+        {
+          "w": "Önce",
+          "s": 6831,
+          "e": 7179
+        },
+        {
+          "w": "bakmak,",
+          "s": 7180,
+          "e": 7717
+        },
+        {
+          "w": "sonra",
+          "s": 7848,
+          "e": 8284
+        },
+        {
+          "w": "seçmek",
+          "s": 8284,
+          "e": 8763
+        },
+        {
+          "w": "vardır.",
+          "s": 8764,
+          "e": 9359
+        },
+        {
+          "w": "Dikkat,",
+          "s": 10566,
+          "e": 11118
+        },
+        {
+          "w": "oyunun",
+          "s": 11264,
+          "e": 11656
+        },
+        {
+          "w": "kapısıdır.",
+          "s": 11671,
+          "e": 12441
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p03.mp3",
+      "durationMs": 10606,
+      "matchRatio": 1.0,
+      "text": "Masayı birlikte silerler. Düşen bir boncuk yerde kalmasın diye etrafa bakarlar. Düzen, kaybı önler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Masayı",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "birlikte",
+          "s": 573,
+          "e": 1081
+        },
+        {
+          "w": "silerler.",
+          "s": 1081,
+          "e": 1836
+        },
+        {
+          "w": "Düşen",
+          "s": 3052,
+          "e": 3488
+        },
+        {
+          "w": "bir",
+          "s": 3488,
+          "e": 3647
+        },
+        {
+          "w": "boncuk",
+          "s": 3648,
+          "e": 4084
+        },
+        {
+          "w": "yerde",
+          "s": 4098,
+          "e": 4504
+        },
+        {
+          "w": "kalmasın",
+          "s": 4520,
+          "e": 5130
+        },
+        {
+          "w": "diye",
+          "s": 5130,
+          "e": 5406
+        },
+        {
+          "w": "etrafa",
+          "s": 5406,
+          "e": 5812
+        },
+        {
+          "w": "bakarlar.",
+          "s": 5813,
+          "e": 6496
+        },
+        {
+          "w": "Düzen,",
+          "s": 7790,
+          "e": 8313
+        },
+        {
+          "w": "kaybı",
+          "s": 8357,
+          "e": 8807
+        },
+        {
+          "w": "önler.",
+          "s": 8808,
+          "e": 9331
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p04.mp3",
+      "durationMs": 11964,
+      "matchRatio": 1.0,
+      "text": "Öğretmen yumuşak bir ip uzatır. İpin ucunda düğüm vardır. \"Bu başlangıç,\" der. Çocuk ipi nazikçe tutar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "yumuşak",
+          "s": 718,
+          "e": 1241
+        },
+        {
+          "w": "bir",
+          "s": 1256,
+          "e": 1430
+        },
+        {
+          "w": "ip",
+          "s": 1430,
+          "e": 1560
+        },
+        {
+          "w": "uzatır.",
+          "s": 1576,
+          "e": 2128
+        },
+        {
+          "w": "İpin",
+          "s": 3343,
+          "e": 3691
+        },
+        {
+          "w": "ucunda",
+          "s": 3706,
+          "e": 4214
+        },
+        {
+          "w": "düğüm",
+          "s": 4215,
+          "e": 4549
+        },
+        {
+          "w": "vardır.",
+          "s": 4549,
+          "e": 5130
+        },
+        {
+          "w": "\"Bu",
+          "s": 6322,
+          "e": 6496
+        },
+        {
+          "w": "başlangıç,\"",
+          "s": 6497,
+          "e": 7296
+        },
+        {
+          "w": "der.",
+          "s": 7441,
+          "e": 7862
+        },
+        {
+          "w": "Çocuk",
+          "s": 9026,
+          "e": 9389
+        },
+        {
+          "w": "ipi",
+          "s": 9404,
+          "e": 9651
+        },
+        {
+          "w": "nazikçe",
+          "s": 9651,
+          "e": 10217
+        },
+        {
+          "w": "tutar.",
+          "s": 10218,
+          "e": 10668
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p05.mp3",
+      "durationMs": 15073,
+      "matchRatio": 1.0,
+      "text": "Önce kırmızı boncuk seçilir. Kırmızı, elma gibi; kırmızı, kalp gibi. Çocuk kırmızıyı ipin başına dizer. \"Bu kırmızı,\" diye yüksek sesle söyler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Önce",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "kırmızı",
+          "s": 486,
+          "e": 1023
+        },
+        {
+          "w": "boncuk",
+          "s": 1023,
+          "e": 1473
+        },
+        {
+          "w": "seçilir.",
+          "s": 1474,
+          "e": 2084
+        },
+        {
+          "w": "Kırmızı,",
+          "s": 3299,
+          "e": 3924
+        },
+        {
+          "w": "elma",
+          "s": 3997,
+          "e": 4316
+        },
+        {
+          "w": "gibi;",
+          "s": 4316,
+          "e": 4679
+        },
+        {
+          "w": "kırmızı,",
+          "s": 4883,
+          "e": 5508
+        },
+        {
+          "w": "kalp",
+          "s": 5654,
+          "e": 6002
+        },
+        {
+          "w": "gibi.",
+          "s": 6017,
+          "e": 6380
+        },
+        {
+          "w": "Çocuk",
+          "s": 7558,
+          "e": 7906
+        },
+        {
+          "w": "kırmızıyı",
+          "s": 7921,
+          "e": 8560
+        },
+        {
+          "w": "ipin",
+          "s": 8561,
+          "e": 8866
+        },
+        {
+          "w": "başına",
+          "s": 8866,
+          "e": 9302
+        },
+        {
+          "w": "dizer.",
+          "s": 9302,
+          "e": 9825
+        },
+        {
+          "w": "\"Bu",
+          "s": 11046,
+          "e": 11220
+        },
+        {
+          "w": "kırmızı,\"",
+          "s": 11220,
+          "e": 11845
+        },
+        {
+          "w": "diye",
+          "s": 11962,
+          "e": 12339
+        },
+        {
+          "w": "yüksek",
+          "s": 12340,
+          "e": 12746
+        },
+        {
+          "w": "sesle",
+          "s": 12747,
+          "e": 13212
+        },
+        {
+          "w": "söyler.",
+          "s": 13212,
+          "e": 13793
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p06.mp3",
+      "durationMs": 15700,
+      "matchRatio": 1.0,
+      "text": "Sonra sarı gelir. Sarı, güneş gibi parlar. Çocuk sarıyı kırmızının yanına koyar. İki renk yan yana durur. Sıra, bir hikâye gibi ilerler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sonra",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "sarı",
+          "s": 587,
+          "e": 921
+        },
+        {
+          "w": "gelir.",
+          "s": 922,
+          "e": 1387
+        },
+        {
+          "w": "Sarı,",
+          "s": 2601,
+          "e": 3007
+        },
+        {
+          "w": "güneş",
+          "s": 3081,
+          "e": 3560
+        },
+        {
+          "w": "gibi",
+          "s": 3561,
+          "e": 3793
+        },
+        {
+          "w": "parlar.",
+          "s": 3793,
+          "e": 4374
+        },
+        {
+          "w": "Çocuk",
+          "s": 5639,
+          "e": 5987
+        },
+        {
+          "w": "sarıyı",
+          "s": 5988,
+          "e": 6409
+        },
+        {
+          "w": "kırmızının",
+          "s": 6424,
+          "e": 7092
+        },
+        {
+          "w": "yanına",
+          "s": 7093,
+          "e": 7499
+        },
+        {
+          "w": "koyar.",
+          "s": 7514,
+          "e": 7993
+        },
+        {
+          "w": "İki",
+          "s": 9273,
+          "e": 9563
+        },
+        {
+          "w": "renk",
+          "s": 9578,
+          "e": 9926
+        },
+        {
+          "w": "yan",
+          "s": 9941,
+          "e": 10231
+        },
+        {
+          "w": "yana",
+          "s": 10232,
+          "e": 10537
+        },
+        {
+          "w": "durur.",
+          "s": 10537,
+          "e": 10943
+        },
+        {
+          "w": "Sıra,",
+          "s": 12165,
+          "e": 12571
+        },
+        {
+          "w": "bir",
+          "s": 12659,
+          "e": 12978
+        },
+        {
+          "w": "hikâye",
+          "s": 12979,
+          "e": 13531
+        },
+        {
+          "w": "gibi",
+          "s": 13531,
+          "e": 13792
+        },
+        {
+          "w": "ilerler.",
+          "s": 13793,
+          "e": 14447
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p07.mp3",
+      "durationMs": 16013,
+      "matchRatio": 1.0,
+      "text": "Mavi boncuk suyu düşündürür. Çocuk maviyi ekler. Şimdi dizi üç renktir. \"Kırmızı, sarı, mavi,\" diye sayar. Saymak, düzen demektir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mavi",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "boncuk",
+          "s": 558,
+          "e": 1023
+        },
+        {
+          "w": "suyu",
+          "s": 1023,
+          "e": 1299
+        },
+        {
+          "w": "düşündürür.",
+          "s": 1300,
+          "e": 2055
+        },
+        {
+          "w": "Çocuk",
+          "s": 3255,
+          "e": 3603
+        },
+        {
+          "w": "maviyi",
+          "s": 3604,
+          "e": 4112
+        },
+        {
+          "w": "ekler.",
+          "s": 4113,
+          "e": 4636
+        },
+        {
+          "w": "Şimdi",
+          "s": 5886,
+          "e": 6336
+        },
+        {
+          "w": "dizi",
+          "s": 6337,
+          "e": 6714
+        },
+        {
+          "w": "üç",
+          "s": 6729,
+          "e": 6947
+        },
+        {
+          "w": "renktir.",
+          "s": 7005,
+          "e": 7688
+        },
+        {
+          "w": "\"Kırmızı,",
+          "s": 8924,
+          "e": 9519
+        },
+        {
+          "w": "sarı,",
+          "s": 9563,
+          "e": 10013
+        },
+        {
+          "w": "mavi,\"",
+          "s": 10174,
+          "e": 10769
+        },
+        {
+          "w": "diye",
+          "s": 10901,
+          "e": 11264
+        },
+        {
+          "w": "sayar.",
+          "s": 11264,
+          "e": 11758
+        },
+        {
+          "w": "Saymak,",
+          "s": 13008,
+          "e": 13574
+        },
+        {
+          "w": "düzen",
+          "s": 13648,
+          "e": 14113
+        },
+        {
+          "w": "demektir.",
+          "s": 14113,
+          "e": 14767
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p08.mp3",
+      "durationMs": 13035,
+      "matchRatio": 1.0,
+      "text": "Yeşil boncuk yaprağı hatırlatır. Dizi uzar. Bir boncuk yere düşer. Çocuk eğilir, alır, temizler, yeniden dizer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yeşil",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "boncuk",
+          "s": 558,
+          "e": 1008
+        },
+        {
+          "w": "yaprağı",
+          "s": 1023,
+          "e": 1560
+        },
+        {
+          "w": "hatırlatır.",
+          "s": 1561,
+          "e": 2302
+        },
+        {
+          "w": "Dizi",
+          "s": 3488,
+          "e": 3880
+        },
+        {
+          "w": "uzar.",
+          "s": 3895,
+          "e": 4432
+        },
+        {
+          "w": "Bir",
+          "s": 5683,
+          "e": 5930
+        },
+        {
+          "w": "boncuk",
+          "s": 5930,
+          "e": 6409
+        },
+        {
+          "w": "yere",
+          "s": 6424,
+          "e": 6714
+        },
+        {
+          "w": "düşer.",
+          "s": 6715,
+          "e": 7238
+        },
+        {
+          "w": "Çocuk",
+          "s": 8459,
+          "e": 8807
+        },
+        {
+          "w": "eğilir,",
+          "s": 8808,
+          "e": 9302
+        },
+        {
+          "w": "alır,",
+          "s": 9505,
+          "e": 9853
+        },
+        {
+          "w": "temizler,",
+          "s": 9927,
+          "e": 10668
+        },
+        {
+          "w": "yeniden",
+          "s": 10799,
+          "e": 11307
+        },
+        {
+          "w": "dizer.",
+          "s": 11308,
+          "e": 11802
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p09.mp3",
+      "durationMs": 11207,
+      "matchRatio": 1.0,
+      "text": "Çocuk dizideki boncukları sayar: bir, iki, üç, dört. Sesini yavaş tutar. Sayarken acele etmez.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çocuk",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "dizideki",
+          "s": 442,
+          "e": 1008
+        },
+        {
+          "w": "boncukları",
+          "s": 1009,
+          "e": 1663
+        },
+        {
+          "w": "sayar:",
+          "s": 1663,
+          "e": 2128
+        },
+        {
+          "w": "bir,",
+          "s": 2302,
+          "e": 2708
+        },
+        {
+          "w": "iki,",
+          "s": 2898,
+          "e": 3232
+        },
+        {
+          "w": "üç,",
+          "s": 3436,
+          "e": 3624
+        },
+        {
+          "w": "dört.",
+          "s": 3785,
+          "e": 4206
+        },
+        {
+          "w": "Sesini",
+          "s": 5479,
+          "e": 6031
+        },
+        {
+          "w": "yavaş",
+          "s": 6031,
+          "e": 6437
+        },
+        {
+          "w": "tutar.",
+          "s": 6438,
+          "e": 6888
+        },
+        {
+          "w": "Sayarken",
+          "s": 8154,
+          "e": 8851
+        },
+        {
+          "w": "acele",
+          "s": 8880,
+          "e": 9330
+        },
+        {
+          "w": "etmez.",
+          "s": 9331,
+          "e": 9926
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p10.mp3",
+      "durationMs": 13923,
+      "matchRatio": 1.0,
+      "text": "Öğretmen bir örüntü gösterir: kırmızı-sarı-kırmızı-sarı. Çocuk tekrarı fark eder. \"Aynı düzen geliyor,\" der. Örüntü, beyni eğlendirir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "bir",
+          "s": 718,
+          "e": 877
+        },
+        {
+          "w": "örüntü",
+          "s": 878,
+          "e": 1284
+        },
+        {
+          "w": "gösterir:",
+          "s": 1285,
+          "e": 1939
+        },
+        {
+          "w": "kırmızı-sarı-kırmızı-sarı.",
+          "s": 2172,
+          "e": 3640
+        },
+        {
+          "w": "Çocuk",
+          "s": 4898,
+          "e": 5261
+        },
+        {
+          "w": "tekrarı",
+          "s": 5276,
+          "e": 5770
+        },
+        {
+          "w": "fark",
+          "s": 5770,
+          "e": 6118
+        },
+        {
+          "w": "eder.",
+          "s": 6119,
+          "e": 6569
+        },
+        {
+          "w": "\"Aynı",
+          "s": 7761,
+          "e": 8109
+        },
+        {
+          "w": "düzen",
+          "s": 8110,
+          "e": 8560
+        },
+        {
+          "w": "geliyor,\"",
+          "s": 8561,
+          "e": 9098
+        },
+        {
+          "w": "der.",
+          "s": 9244,
+          "e": 9665
+        },
+        {
+          "w": "Örüntü,",
+          "s": 10857,
+          "e": 11394
+        },
+        {
+          "w": "beyni",
+          "s": 11468,
+          "e": 11889
+        },
+        {
+          "w": "eğlendirir.",
+          "s": 11889,
+          "e": 12688
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p11.mp3",
+      "durationMs": 14211,
+      "matchRatio": 1.0,
+      "text": "Çocuk örüntüyü kendi dener. Bir kez yanlış koyar; sarı yerine mavi gelir. Durur, bakar, düzeltir. Yanlış, öğrenmenin dostudur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çocuk",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "örüntüyü",
+          "s": 442,
+          "e": 1052
+        },
+        {
+          "w": "kendi",
+          "s": 1052,
+          "e": 1429
+        },
+        {
+          "w": "dener.",
+          "s": 1430,
+          "e": 1924
+        },
+        {
+          "w": "Bir",
+          "s": 3197,
+          "e": 3444
+        },
+        {
+          "w": "kez",
+          "s": 3444,
+          "e": 3807
+        },
+        {
+          "w": "yanlış",
+          "s": 3808,
+          "e": 4316
+        },
+        {
+          "w": "koyar;",
+          "s": 4316,
+          "e": 4781
+        },
+        {
+          "w": "sarı",
+          "s": 5000,
+          "e": 5348
+        },
+        {
+          "w": "yerine",
+          "s": 5348,
+          "e": 5740
+        },
+        {
+          "w": "mavi",
+          "s": 5741,
+          "e": 6118
+        },
+        {
+          "w": "gelir.",
+          "s": 6119,
+          "e": 6569
+        },
+        {
+          "w": "Durur,",
+          "s": 7761,
+          "e": 8167
+        },
+        {
+          "w": "bakar,",
+          "s": 8284,
+          "e": 8865
+        },
+        {
+          "w": "düzeltir.",
+          "s": 8924,
+          "e": 9708
+        },
+        {
+          "w": "Yanlış,",
+          "s": 10886,
+          "e": 11511
+        },
+        {
+          "w": "öğrenmenin",
+          "s": 11569,
+          "e": 12266
+        },
+        {
+          "w": "dostudur.",
+          "s": 12267,
+          "e": 12950
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p12.mp3",
+      "durationMs": 13009,
+      "matchRatio": 1.0,
+      "text": "Mor bir boncuk kutuda parlar. Çocuk onu ayrı koyar. \"Bugün ana dizi kırmızı sarı,\" der öğretmen. Seçmek de bir karardır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mor",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "bir",
+          "s": 398,
+          "e": 572
+        },
+        {
+          "w": "boncuk",
+          "s": 573,
+          "e": 1023
+        },
+        {
+          "w": "kutuda",
+          "s": 1023,
+          "e": 1429
+        },
+        {
+          "w": "parlar.",
+          "s": 1430,
+          "e": 1982
+        },
+        {
+          "w": "Çocuk",
+          "s": 3212,
+          "e": 3560
+        },
+        {
+          "w": "onu",
+          "s": 3590,
+          "e": 3895
+        },
+        {
+          "w": "ayrı",
+          "s": 3895,
+          "e": 4258
+        },
+        {
+          "w": "koyar.",
+          "s": 4258,
+          "e": 4723
+        },
+        {
+          "w": "\"Bugün",
+          "s": 5973,
+          "e": 6379
+        },
+        {
+          "w": "ana",
+          "s": 6424,
+          "e": 6685
+        },
+        {
+          "w": "dizi",
+          "s": 6686,
+          "e": 7005
+        },
+        {
+          "w": "kırmızı",
+          "s": 7020,
+          "e": 7499
+        },
+        {
+          "w": "sarı,\"",
+          "s": 7500,
+          "e": 7848
+        },
+        {
+          "w": "der",
+          "s": 7994,
+          "e": 8299
+        },
+        {
+          "w": "öğretmen.",
+          "s": 8299,
+          "e": 8982
+        },
+        {
+          "w": "Seçmek",
+          "s": 10159,
+          "e": 10711
+        },
+        {
+          "w": "de",
+          "s": 10712,
+          "e": 10886
+        },
+        {
+          "w": "bir",
+          "s": 10886,
+          "e": 11031
+        },
+        {
+          "w": "karardır.",
+          "s": 11031,
+          "e": 11757
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p13.mp3",
+      "durationMs": 10945,
+      "matchRatio": 1.0,
+      "text": "Turuncu boncuk güne batımını hatırlatır. Çocuk ona bakar ama ana diziye dokunmaz. Sıra, seçilen düzendedir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Turuncu",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "boncuk",
+          "s": 558,
+          "e": 1037
+        },
+        {
+          "w": "güne",
+          "s": 1038,
+          "e": 1299
+        },
+        {
+          "w": "batımını",
+          "s": 1300,
+          "e": 1794
+        },
+        {
+          "w": "hatırlatır.",
+          "s": 1794,
+          "e": 2549
+        },
+        {
+          "w": "Çocuk",
+          "s": 3793,
+          "e": 4127
+        },
+        {
+          "w": "ona",
+          "s": 4142,
+          "e": 4403
+        },
+        {
+          "w": "bakar",
+          "s": 4404,
+          "e": 4825
+        },
+        {
+          "w": "ama",
+          "s": 4883,
+          "e": 5144
+        },
+        {
+          "w": "ana",
+          "s": 5145,
+          "e": 5406
+        },
+        {
+          "w": "diziye",
+          "s": 5406,
+          "e": 5856
+        },
+        {
+          "w": "dokunmaz.",
+          "s": 5857,
+          "e": 6583
+        },
+        {
+          "w": "Sıra,",
+          "s": 7805,
+          "e": 8211
+        },
+        {
+          "w": "seçilen",
+          "s": 8270,
+          "e": 8851
+        },
+        {
+          "w": "düzendedir.",
+          "s": 8851,
+          "e": 9664
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p14.mp3",
+      "durationMs": 9613,
+      "matchRatio": 1.0,
+      "text": "Dizi uzadıkça ip hafifçe sarkar. Çocuk iki eliyle dengeler. Sabır, ipi düz tutar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dizi",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "uzadıkça",
+          "s": 456,
+          "e": 1110
+        },
+        {
+          "w": "ip",
+          "s": 1111,
+          "e": 1314
+        },
+        {
+          "w": "hafifçe",
+          "s": 1343,
+          "e": 1822
+        },
+        {
+          "w": "sarkar.",
+          "s": 1823,
+          "e": 2448
+        },
+        {
+          "w": "Çocuk",
+          "s": 3691,
+          "e": 4054
+        },
+        {
+          "w": "iki",
+          "s": 4069,
+          "e": 4388
+        },
+        {
+          "w": "eliyle",
+          "s": 4389,
+          "e": 4810
+        },
+        {
+          "w": "dengeler.",
+          "s": 4811,
+          "e": 5494
+        },
+        {
+          "w": "Sabır,",
+          "s": 6729,
+          "e": 7223
+        },
+        {
+          "w": "ipi",
+          "s": 7354,
+          "e": 7601
+        },
+        {
+          "w": "düz",
+          "s": 7616,
+          "e": 7877
+        },
+        {
+          "w": "tutar.",
+          "s": 7877,
+          "e": 8327
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p15.mp3",
+      "durationMs": 10109,
+      "matchRatio": 1.0,
+      "text": "Öğretmen fısıldar: \"Sıradaki renk nedir?\" Çocuk düşünür: \"Sarı!\" Doğru cevap, yüzü ısıtır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "fısıldar:",
+          "s": 718,
+          "e": 1401
+        },
+        {
+          "w": "\"Sıradaki",
+          "s": 1561,
+          "e": 2171
+        },
+        {
+          "w": "renk",
+          "s": 2172,
+          "e": 2448
+        },
+        {
+          "w": "nedir?\"",
+          "s": 2462,
+          "e": 2927
+        },
+        {
+          "w": "Çocuk",
+          "s": 4200,
+          "e": 4534
+        },
+        {
+          "w": "düşünür:",
+          "s": 4549,
+          "e": 5130
+        },
+        {
+          "w": "\"Sarı!\"",
+          "s": 5319,
+          "e": 5769
+        },
+        {
+          "w": "Doğru",
+          "s": 6976,
+          "e": 7353
+        },
+        {
+          "w": "cevap,",
+          "s": 7354,
+          "e": 7833
+        },
+        {
+          "w": "yüzü",
+          "s": 7950,
+          "e": 8313
+        },
+        {
+          "w": "ısıtır.",
+          "s": 8313,
+          "e": 8879
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p16.mp3",
+      "durationMs": 10815,
+      "matchRatio": 1.0,
+      "text": "Arkadaşının dizisi karışır. Çocuk yardım eder: \"Önce kırmızı, sonra sarı.\" Yardım, oyunu büyütür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Arkadaşının",
+          "s": 108,
+          "e": 907
+        },
+        {
+          "w": "dizisi",
+          "s": 922,
+          "e": 1387
+        },
+        {
+          "w": "karışır.",
+          "s": 1387,
+          "e": 1982
+        },
+        {
+          "w": "Çocuk",
+          "s": 3197,
+          "e": 3531
+        },
+        {
+          "w": "yardım",
+          "s": 3546,
+          "e": 3996
+        },
+        {
+          "w": "eder:",
+          "s": 3997,
+          "e": 4403
+        },
+        {
+          "w": "\"Önce",
+          "s": 4738,
+          "e": 5101
+        },
+        {
+          "w": "kırmızı,",
+          "s": 5101,
+          "e": 5696
+        },
+        {
+          "w": "sonra",
+          "s": 5828,
+          "e": 6264
+        },
+        {
+          "w": "sarı.\"",
+          "s": 6264,
+          "e": 6656
+        },
+        {
+          "w": "Yardım,",
+          "s": 7892,
+          "e": 8473
+        },
+        {
+          "w": "oyunu",
+          "s": 8662,
+          "e": 9025
+        },
+        {
+          "w": "büyütür.",
+          "s": 9026,
+          "e": 9578
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p17.mp3",
+      "durationMs": 13244,
+      "matchRatio": 1.0,
+      "text": "Çocuk diziyi yakından inceler. Renkler doğru sırada mıdır? Bir sarı eksiktir; hemen ekler. Kontrol, işin parçasıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çocuk",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "diziyi",
+          "s": 442,
+          "e": 921
+        },
+        {
+          "w": "yakından",
+          "s": 922,
+          "e": 1459
+        },
+        {
+          "w": "inceler.",
+          "s": 1474,
+          "e": 2099
+        },
+        {
+          "w": "Renkler",
+          "s": 3343,
+          "e": 3953
+        },
+        {
+          "w": "doğru",
+          "s": 3953,
+          "e": 4316
+        },
+        {
+          "w": "sırada",
+          "s": 4316,
+          "e": 4781
+        },
+        {
+          "w": "mıdır?",
+          "s": 4781,
+          "e": 5202
+        },
+        {
+          "w": "Bir",
+          "s": 6438,
+          "e": 6699
+        },
+        {
+          "w": "sarı",
+          "s": 6700,
+          "e": 7005
+        },
+        {
+          "w": "eksiktir;",
+          "s": 7005,
+          "e": 7746
+        },
+        {
+          "w": "hemen",
+          "s": 7950,
+          "e": 8371
+        },
+        {
+          "w": "ekler.",
+          "s": 8372,
+          "e": 8866
+        },
+        {
+          "w": "Kontrol,",
+          "s": 10072,
+          "e": 10769
+        },
+        {
+          "w": "işin",
+          "s": 10813,
+          "e": 11176
+        },
+        {
+          "w": "parçasıdır.",
+          "s": 11177,
+          "e": 12034
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p18.mp3",
+      "durationMs": 12173,
+      "matchRatio": 1.0,
+      "text": "Dizi neredeyse tamamdır. Son kırmızı yerini bulur. Çocuk derin bir nefes alır. Bitirmek, sabrın meyvesidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dizi",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "neredeyse",
+          "s": 471,
+          "e": 1183
+        },
+        {
+          "w": "tamamdır.",
+          "s": 1183,
+          "e": 1880
+        },
+        {
+          "w": "Son",
+          "s": 3183,
+          "e": 3502
+        },
+        {
+          "w": "kırmızı",
+          "s": 3517,
+          "e": 4069
+        },
+        {
+          "w": "yerini",
+          "s": 4069,
+          "e": 4475
+        },
+        {
+          "w": "bulur.",
+          "s": 4476,
+          "e": 4882
+        },
+        {
+          "w": "Çocuk",
+          "s": 6119,
+          "e": 6453
+        },
+        {
+          "w": "derin",
+          "s": 6468,
+          "e": 6816
+        },
+        {
+          "w": "bir",
+          "s": 6816,
+          "e": 6975
+        },
+        {
+          "w": "nefes",
+          "s": 6976,
+          "e": 7397
+        },
+        {
+          "w": "alır.",
+          "s": 7398,
+          "e": 7746
+        },
+        {
+          "w": "Bitirmek,",
+          "s": 8953,
+          "e": 9563
+        },
+        {
+          "w": "sabrın",
+          "s": 9665,
+          "e": 10173
+        },
+        {
+          "w": "meyvesidir.",
+          "s": 10174,
+          "e": 10958
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p19.mp3",
+      "durationMs": 12356,
+      "matchRatio": 1.0,
+      "text": "Öğretmenle ipin ucuna ikinci düğüm atılır. Kolye gibi parlar. Sınıf alkışlar. Emek görünür olunca gurur büyür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmenle",
+          "s": 108,
+          "e": 820
+        },
+        {
+          "w": "ipin",
+          "s": 820,
+          "e": 1139
+        },
+        {
+          "w": "ucuna",
+          "s": 1154,
+          "e": 1531
+        },
+        {
+          "w": "ikinci",
+          "s": 1532,
+          "e": 2011
+        },
+        {
+          "w": "düğüm",
+          "s": 2012,
+          "e": 2288
+        },
+        {
+          "w": "atılır.",
+          "s": 2288,
+          "e": 2782
+        },
+        {
+          "w": "Kolye",
+          "s": 4011,
+          "e": 4461
+        },
+        {
+          "w": "gibi",
+          "s": 4462,
+          "e": 4738
+        },
+        {
+          "w": "parlar.",
+          "s": 4752,
+          "e": 5333
+        },
+        {
+          "w": "Sınıf",
+          "s": 6598,
+          "e": 7048
+        },
+        {
+          "w": "alkışlar.",
+          "s": 7049,
+          "e": 7819
+        },
+        {
+          "w": "Emek",
+          "s": 9069,
+          "e": 9388
+        },
+        {
+          "w": "görünür",
+          "s": 9389,
+          "e": 9868
+        },
+        {
+          "w": "olunca",
+          "s": 9883,
+          "e": 10333
+        },
+        {
+          "w": "gurur",
+          "s": 10334,
+          "e": 10711
+        },
+        {
+          "w": "büyür.",
+          "s": 10712,
+          "e": 11104
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p20.mp3",
+      "durationMs": 10266,
+      "matchRatio": 1.0,
+      "text": "Dizi panoya asılır. Işık vurunca renkler dans eder. Çocuk uzaktan bakar; kendi emeğini tanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dizi",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "panoya",
+          "s": 486,
+          "e": 907
+        },
+        {
+          "w": "asılır.",
+          "s": 907,
+          "e": 1444
+        },
+        {
+          "w": "Işık",
+          "s": 2674,
+          "e": 3022
+        },
+        {
+          "w": "vurunca",
+          "s": 3037,
+          "e": 3574
+        },
+        {
+          "w": "renkler",
+          "s": 3575,
+          "e": 4185
+        },
+        {
+          "w": "dans",
+          "s": 4186,
+          "e": 4549
+        },
+        {
+          "w": "eder.",
+          "s": 4549,
+          "e": 4955
+        },
+        {
+          "w": "Çocuk",
+          "s": 6162,
+          "e": 6452
+        },
+        {
+          "w": "uzaktan",
+          "s": 6468,
+          "e": 7049
+        },
+        {
+          "w": "bakar;",
+          "s": 7049,
+          "e": 7514
+        },
+        {
+          "w": "kendi",
+          "s": 7747,
+          "e": 8139
+        },
+        {
+          "w": "emeğini",
+          "s": 8139,
+          "e": 8560
+        },
+        {
+          "w": "tanır.",
+          "s": 8561,
+          "e": 9026
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p21.mp3",
+      "durationMs": 14864,
+      "matchRatio": 1.0,
+      "text": "Çocuk renkleri sırayla anlatır: kırmızı elma, sarı güneş, mavi su, yeşil yaprak. Kelimeler, renkleri kalıcı kılar. Yarın yeniden denenecektir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çocuk",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "renkleri",
+          "s": 413,
+          "e": 936
+        },
+        {
+          "w": "sırayla",
+          "s": 936,
+          "e": 1430
+        },
+        {
+          "w": "anlatır:",
+          "s": 1430,
+          "e": 2011
+        },
+        {
+          "w": "kırmızı",
+          "s": 2244,
+          "e": 2723
+        },
+        {
+          "w": "elma,",
+          "s": 2724,
+          "e": 3145
+        },
+        {
+          "w": "sarı",
+          "s": 3276,
+          "e": 3595
+        },
+        {
+          "w": "güneş,",
+          "s": 3596,
+          "e": 4046
+        },
+        {
+          "w": "mavi",
+          "s": 4206,
+          "e": 4642
+        },
+        {
+          "w": "su,",
+          "s": 4643,
+          "e": 4933
+        },
+        {
+          "w": "yeşil",
+          "s": 5108,
+          "e": 5529
+        },
+        {
+          "w": "yaprak.",
+          "s": 5529,
+          "e": 6023
+        },
+        {
+          "w": "Kelimeler,",
+          "s": 8139,
+          "e": 8836
+        },
+        {
+          "w": "renkleri",
+          "s": 8953,
+          "e": 9519
+        },
+        {
+          "w": "kalıcı",
+          "s": 9520,
+          "e": 9926
+        },
+        {
+          "w": "kılar.",
+          "s": 9927,
+          "e": 10363
+        },
+        {
+          "w": "Yarın",
+          "s": 11627,
+          "e": 12048
+        },
+        {
+          "w": "yeniden",
+          "s": 12063,
+          "e": 12615
+        },
+        {
+          "w": "denenecektir.",
+          "s": 12616,
+          "e": 13589
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p22.mp3",
+      "durationMs": 9300,
+      "matchRatio": 1.0,
+      "text": "Kullanılmayan boncuklar kutuya döner. Kapak kapanır. Düzen, yarının oyununu saklar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kullanılmayan",
+          "s": 108,
+          "e": 936
+        },
+        {
+          "w": "boncuklar",
+          "s": 936,
+          "e": 1604
+        },
+        {
+          "w": "kutuya",
+          "s": 1619,
+          "e": 2011
+        },
+        {
+          "w": "döner.",
+          "s": 2012,
+          "e": 2462
+        },
+        {
+          "w": "Kapak",
+          "s": 3735,
+          "e": 4112
+        },
+        {
+          "w": "kapanır.",
+          "s": 4113,
+          "e": 4694
+        },
+        {
+          "w": "Düzen,",
+          "s": 5901,
+          "e": 6395
+        },
+        {
+          "w": "yarının",
+          "s": 6468,
+          "e": 6918
+        },
+        {
+          "w": "oyununu",
+          "s": 6947,
+          "e": 7412
+        },
+        {
+          "w": "saklar.",
+          "s": 7412,
+          "e": 7993
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p23.mp3",
+      "durationMs": 9874,
+      "matchRatio": 1.0,
+      "text": "Masa silinir, ipler toplanır. Çocuk yerdeki tek boncuğu bulur. Dikkat, bitişte de vardır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Masa",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "silinir,",
+          "s": 471,
+          "e": 1066
+        },
+        {
+          "w": "ipler",
+          "s": 1212,
+          "e": 1633
+        },
+        {
+          "w": "toplanır.",
+          "s": 1634,
+          "e": 2288
+        },
+        {
+          "w": "Çocuk",
+          "s": 3473,
+          "e": 3821
+        },
+        {
+          "w": "yerdeki",
+          "s": 3837,
+          "e": 4389
+        },
+        {
+          "w": "tek",
+          "s": 4404,
+          "e": 4680
+        },
+        {
+          "w": "boncuğu",
+          "s": 4694,
+          "e": 5188
+        },
+        {
+          "w": "bulur.",
+          "s": 5188,
+          "e": 5594
+        },
+        {
+          "w": "Dikkat,",
+          "s": 6816,
+          "e": 7339
+        },
+        {
+          "w": "bitişte",
+          "s": 7412,
+          "e": 7949
+        },
+        {
+          "w": "de",
+          "s": 7950,
+          "e": 8095
+        },
+        {
+          "w": "vardır.",
+          "s": 8095,
+          "e": 8676
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p24.mp3",
+      "durationMs": 11781,
+      "matchRatio": 1.0,
+      "text": "Eve dönüşte çantada küçük bir kart vardır: \"Bugün örüntü yaptım.\" Çocuk kartı sıkı tutar. Işık yumuşak, gölge dosttur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eve",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "dönüşte",
+          "s": 369,
+          "e": 877
+        },
+        {
+          "w": "çantada",
+          "s": 878,
+          "e": 1415
+        },
+        {
+          "w": "küçük",
+          "s": 1416,
+          "e": 1779
+        },
+        {
+          "w": "bir",
+          "s": 1779,
+          "e": 1909
+        },
+        {
+          "w": "kart",
+          "s": 1910,
+          "e": 2229
+        },
+        {
+          "w": "vardır:",
+          "s": 2230,
+          "e": 2738
+        },
+        {
+          "w": "\"Bugün",
+          "s": 2956,
+          "e": 3348
+        },
+        {
+          "w": "örüntü",
+          "s": 3363,
+          "e": 3755
+        },
+        {
+          "w": "yaptım.\"",
+          "s": 3756,
+          "e": 4279
+        },
+        {
+          "w": "Çocuk",
+          "s": 5581,
+          "e": 5944
+        },
+        {
+          "w": "kartı",
+          "s": 5959,
+          "e": 6409
+        },
+        {
+          "w": "sıkı",
+          "s": 6409,
+          "e": 6728
+        },
+        {
+          "w": "tutar.",
+          "s": 6729,
+          "e": 7194
+        },
+        {
+          "w": "Işık",
+          "s": 8444,
+          "e": 8778
+        },
+        {
+          "w": "yumuşak,",
+          "s": 8793,
+          "e": 9388
+        },
+        {
+          "w": "gölge",
+          "s": 9520,
+          "e": 9970
+        },
+        {
+          "w": "dosttur.",
+          "s": 9970,
+          "e": 10551
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p25.mp3",
+      "durationMs": 10998,
+      "matchRatio": 1.0,
+      "text": "Evde anne kartı okur. Çocuk masada parmakla örüntüyü gösterir: kırmızı-sarı-kırmızı-sarı. Anne alkışlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Evde",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "anne",
+          "s": 529,
+          "e": 892
+        },
+        {
+          "w": "kartı",
+          "s": 893,
+          "e": 1358
+        },
+        {
+          "w": "okur.",
+          "s": 1358,
+          "e": 1779
+        },
+        {
+          "w": "Çocuk",
+          "s": 3008,
+          "e": 3327
+        },
+        {
+          "w": "masada",
+          "s": 3328,
+          "e": 3793
+        },
+        {
+          "w": "parmakla",
+          "s": 3793,
+          "e": 4388
+        },
+        {
+          "w": "örüntüyü",
+          "s": 4389,
+          "e": 4926
+        },
+        {
+          "w": "gösterir:",
+          "s": 4927,
+          "e": 5552
+        },
+        {
+          "w": "kırmızı-sarı-kırmızı-sarı.",
+          "s": 5828,
+          "e": 7310
+        },
+        {
+          "w": "Anne",
+          "s": 8590,
+          "e": 8938
+        },
+        {
+          "w": "alkışlar.",
+          "s": 8938,
+          "e": 9693
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p26.mp3",
+      "durationMs": 11624,
+      "matchRatio": 1.0,
+      "text": "Çocuk kâğıda dört daire boyar: kırmızı, sarı, kırmızı, sarı. Boyamak, hatırlamaktır. İzin, dostluğu korur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çocuk",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "kâğıda",
+          "s": 427,
+          "e": 848
+        },
+        {
+          "w": "dört",
+          "s": 849,
+          "e": 1154
+        },
+        {
+          "w": "daire",
+          "s": 1154,
+          "e": 1590
+        },
+        {
+          "w": "boyar:",
+          "s": 1590,
+          "e": 2040
+        },
+        {
+          "w": "kırmızı,",
+          "s": 2273,
+          "e": 2868
+        },
+        {
+          "w": "sarı,",
+          "s": 3000,
+          "e": 3377
+        },
+        {
+          "w": "kırmızı,",
+          "s": 3538,
+          "e": 4119
+        },
+        {
+          "w": "sarı.",
+          "s": 4250,
+          "e": 4656
+        },
+        {
+          "w": "Boyamak,",
+          "s": 5930,
+          "e": 6496
+        },
+        {
+          "w": "hatırlamaktır.",
+          "s": 6584,
+          "e": 7543
+        },
+        {
+          "w": "İzin,",
+          "s": 8720,
+          "e": 9228
+        },
+        {
+          "w": "dostluğu",
+          "s": 9331,
+          "e": 9897
+        },
+        {
+          "w": "korur.",
+          "s": 9912,
+          "e": 10362
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p27.mp3",
+      "durationMs": 11860,
+      "matchRatio": 1.0,
+      "text": "Anne çocuğun tişörtündeki çizgileri gösterir: mavi-beyaz-mavi-beyaz. \"Bu da örüntü,\" der. Dünya renklerle konuşur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Anne",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "çocuğun",
+          "s": 413,
+          "e": 849
+        },
+        {
+          "w": "tişörtündeki",
+          "s": 849,
+          "e": 1662
+        },
+        {
+          "w": "çizgileri",
+          "s": 1663,
+          "e": 2229
+        },
+        {
+          "w": "gösterir:",
+          "s": 2230,
+          "e": 2869
+        },
+        {
+          "w": "mavi-beyaz-mavi-beyaz.",
+          "s": 3233,
+          "e": 4817
+        },
+        {
+          "w": "\"Bu",
+          "s": 6264,
+          "e": 6423
+        },
+        {
+          "w": "da",
+          "s": 6424,
+          "e": 6583
+        },
+        {
+          "w": "örüntü,\"",
+          "s": 6598,
+          "e": 7193
+        },
+        {
+          "w": "der.",
+          "s": 7267,
+          "e": 7688
+        },
+        {
+          "w": "Dünya",
+          "s": 8895,
+          "e": 9316
+        },
+        {
+          "w": "renklerle",
+          "s": 9331,
+          "e": 10028
+        },
+        {
+          "w": "konuşur.",
+          "s": 10043,
+          "e": 10595
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p28.mp3",
+      "durationMs": 11207,
+      "matchRatio": 1.0,
+      "text": "Pencereden dışarı bakarlar. Çiçekler kırmızı, yapraklar yeşil. Renkler sadece kutuda değil; bahçededir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pencereden",
+          "s": 108,
+          "e": 849
+        },
+        {
+          "w": "dışarı",
+          "s": 849,
+          "e": 1255
+        },
+        {
+          "w": "bakarlar.",
+          "s": 1256,
+          "e": 1939
+        },
+        {
+          "w": "Çiçekler",
+          "s": 3212,
+          "e": 3851
+        },
+        {
+          "w": "kırmızı,",
+          "s": 3866,
+          "e": 4491
+        },
+        {
+          "w": "yapraklar",
+          "s": 4607,
+          "e": 5362
+        },
+        {
+          "w": "yeşil.",
+          "s": 5363,
+          "e": 5842
+        },
+        {
+          "w": "Renkler",
+          "s": 7005,
+          "e": 7586
+        },
+        {
+          "w": "sadece",
+          "s": 7587,
+          "e": 8139
+        },
+        {
+          "w": "kutuda",
+          "s": 8154,
+          "e": 8560
+        },
+        {
+          "w": "değil;",
+          "s": 8561,
+          "e": 8997
+        },
+        {
+          "w": "bahçededir.",
+          "s": 9098,
+          "e": 9941
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p29.mp3",
+      "durationMs": 13244,
+      "matchRatio": 1.0,
+      "text": "Yatmadan önce çocuk yumuşak sesle tekrarlar: kırmızı, sarı, kırmızı, sarı. Ritüel, uykuyu yumuşatır. Küçük iş, büyük düzendir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yatmadan",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "önce",
+          "s": 733,
+          "e": 1038
+        },
+        {
+          "w": "çocuk",
+          "s": 1038,
+          "e": 1386
+        },
+        {
+          "w": "yumuşak",
+          "s": 1401,
+          "e": 1866
+        },
+        {
+          "w": "sesle",
+          "s": 1866,
+          "e": 2287
+        },
+        {
+          "w": "tekrarlar:",
+          "s": 2288,
+          "e": 3043
+        },
+        {
+          "w": "kırmızı,",
+          "s": 3276,
+          "e": 3886
+        },
+        {
+          "w": "sarı,",
+          "s": 4032,
+          "e": 4424
+        },
+        {
+          "w": "kırmızı,",
+          "s": 4584,
+          "e": 5165
+        },
+        {
+          "w": "sarı.",
+          "s": 5282,
+          "e": 5688
+        },
+        {
+          "w": "Ritüel,",
+          "s": 6991,
+          "e": 7645
+        },
+        {
+          "w": "uykuyu",
+          "s": 7732,
+          "e": 8211
+        },
+        {
+          "w": "yumuşatır.",
+          "s": 8212,
+          "e": 8953
+        },
+        {
+          "w": "Küçük",
+          "s": 10145,
+          "e": 10537
+        },
+        {
+          "w": "iş,",
+          "s": 10566,
+          "e": 10871
+        },
+        {
+          "w": "büyük",
+          "s": 10930,
+          "e": 11307
+        },
+        {
+          "w": "düzendir.",
+          "s": 11322,
+          "e": 12019
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_minikler_renkli_boncuklar/tr/audio/p30.mp3",
+      "durationMs": 10318,
+      "matchRatio": 1.0,
+      "text": "Akşam çocuk fısıldar: \"Renkler bir düzen oldu.\" Yarın yeni bir dizi denenecektir. İyi geceler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Akşam",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "çocuk",
+          "s": 573,
+          "e": 892
+        },
+        {
+          "w": "fısıldar:",
+          "s": 893,
+          "e": 1561
+        },
+        {
+          "w": "\"Renkler",
+          "s": 1765,
+          "e": 2375
+        },
+        {
+          "w": "bir",
+          "s": 2375,
+          "e": 2476
+        },
+        {
+          "w": "düzen",
+          "s": 2477,
+          "e": 2854
+        },
+        {
+          "w": "oldu.\"",
+          "s": 2869,
+          "e": 3305
+        },
+        {
+          "w": "Yarın",
+          "s": 4622,
+          "e": 5028
+        },
+        {
+          "w": "yeni",
+          "s": 5043,
+          "e": 5333
+        },
+        {
+          "w": "bir",
+          "s": 5334,
+          "e": 5522
+        },
+        {
+          "w": "dizi",
+          "s": 5523,
+          "e": 5799
+        },
+        {
+          "w": "denenecektir.",
+          "s": 5799,
+          "e": 6801
+        },
+        {
+          "w": "İyi",
+          "s": 8023,
+          "e": 8357
+        },
+        {
+          "w": "geceler.",
+          "s": 8357,
+          "e": 9040
+        }
+      ]
+    }
+  ]
+}

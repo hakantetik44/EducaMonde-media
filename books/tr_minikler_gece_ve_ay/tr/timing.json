@@ -1,0 +1,2119 @@
+{
+  "bookId": "tr_minikler_gece_ve_ay",
+  "language": "tr",
+  "title": "Gece ve Ay",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p01.mp3",
+      "durationMs": 11259,
+      "matchRatio": 1.0,
+      "text": "Güneş batar. Ev ışıkları yanar. Çocuk pencereden dışarı bakar. Gökyüzü yavaşça kararır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Güneş",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "batar.",
+          "s": 573,
+          "e": 1081
+        },
+        {
+          "w": "Ev",
+          "s": 2354,
+          "e": 2528
+        },
+        {
+          "w": "ışıkları",
+          "s": 2572,
+          "e": 3167
+        },
+        {
+          "w": "yanar.",
+          "s": 3168,
+          "e": 3647
+        },
+        {
+          "w": "Çocuk",
+          "s": 4898,
+          "e": 5261
+        },
+        {
+          "w": "pencereden",
+          "s": 5261,
+          "e": 6031
+        },
+        {
+          "w": "dışarı",
+          "s": 6031,
+          "e": 6437
+        },
+        {
+          "w": "bakar.",
+          "s": 6438,
+          "e": 6917
+        },
+        {
+          "w": "Gökyüzü",
+          "s": 8183,
+          "e": 8851
+        },
+        {
+          "w": "yavaşça",
+          "s": 8851,
+          "e": 9432
+        },
+        {
+          "w": "kararır.",
+          "s": 9433,
+          "e": 10028
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p02.mp3",
+      "durationMs": 8647,
+      "matchRatio": 1.0,
+      "text": "Perde yarı açık bırakılır. Son ışık içeri süzülür. Geçiş, yumuşak olur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Perde",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "yarı",
+          "s": 544,
+          "e": 863
+        },
+        {
+          "w": "açık",
+          "s": 863,
+          "e": 1211
+        },
+        {
+          "w": "bırakılır.",
+          "s": 1212,
+          "e": 1880
+        },
+        {
+          "w": "Son",
+          "s": 3095,
+          "e": 3414
+        },
+        {
+          "w": "ışık",
+          "s": 3444,
+          "e": 3749
+        },
+        {
+          "w": "içeri",
+          "s": 3764,
+          "e": 4127
+        },
+        {
+          "w": "süzülür.",
+          "s": 4127,
+          "e": 4693
+        },
+        {
+          "w": "Geçiş,",
+          "s": 5886,
+          "e": 6423
+        },
+        {
+          "w": "yumuşak",
+          "s": 6497,
+          "e": 7034
+        },
+        {
+          "w": "olur.",
+          "s": 7049,
+          "e": 7412
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p03.mp3",
+      "durationMs": 12565,
+      "matchRatio": 1.0,
+      "text": "Gökyüzünde ince bir ay belirir. Ay gülümser gibi durur. Çocuk: \"Merhaba ay,\" der. Selam, korkuyu küçültür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gökyüzünde",
+          "s": 108,
+          "e": 936
+        },
+        {
+          "w": "ince",
+          "s": 936,
+          "e": 1342
+        },
+        {
+          "w": "bir",
+          "s": 1343,
+          "e": 1546
+        },
+        {
+          "w": "ay",
+          "s": 1547,
+          "e": 1750
+        },
+        {
+          "w": "belirir.",
+          "s": 1750,
+          "e": 2316
+        },
+        {
+          "w": "Ay",
+          "s": 3488,
+          "e": 3691
+        },
+        {
+          "w": "gülümser",
+          "s": 3706,
+          "e": 4331
+        },
+        {
+          "w": "gibi",
+          "s": 4331,
+          "e": 4592
+        },
+        {
+          "w": "durur.",
+          "s": 4593,
+          "e": 4985
+        },
+        {
+          "w": "Çocuk:",
+          "s": 6206,
+          "e": 6656
+        },
+        {
+          "w": "\"Merhaba",
+          "s": 6889,
+          "e": 7514
+        },
+        {
+          "w": "ay,\"",
+          "s": 7529,
+          "e": 7834
+        },
+        {
+          "w": "der.",
+          "s": 7877,
+          "e": 8298
+        },
+        {
+          "w": "Selam,",
+          "s": 9462,
+          "e": 9999
+        },
+        {
+          "w": "korkuyu",
+          "s": 10101,
+          "e": 10653
+        },
+        {
+          "w": "küçültür.",
+          "s": 10654,
+          "e": 11337
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p04.mp3",
+      "durationMs": 9195,
+      "matchRatio": 1.0,
+      "text": "Yıldızlar birer birer açılır. Çocuk üç yıldız sayar. Saymak, sakinleştirir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yıldızlar",
+          "s": 108,
+          "e": 878
+        },
+        {
+          "w": "birer",
+          "s": 878,
+          "e": 1284
+        },
+        {
+          "w": "birer",
+          "s": 1285,
+          "e": 1604
+        },
+        {
+          "w": "açılır.",
+          "s": 1605,
+          "e": 2099
+        },
+        {
+          "w": "Çocuk",
+          "s": 3313,
+          "e": 3705
+        },
+        {
+          "w": "üç",
+          "s": 3735,
+          "e": 3953
+        },
+        {
+          "w": "yıldız",
+          "s": 3997,
+          "e": 4418
+        },
+        {
+          "w": "sayar.",
+          "s": 4418,
+          "e": 4897
+        },
+        {
+          "w": "Saymak,",
+          "s": 6133,
+          "e": 6743
+        },
+        {
+          "w": "sakinleştirir.",
+          "s": 6831,
+          "e": 7979
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p05.mp3",
+      "durationMs": 8150,
+      "matchRatio": 1.0,
+      "text": "Dişler fırçalanır. Ayna gülümser. Temizlik, uykunun kapısıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dişler",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "fırçalanır.",
+          "s": 689,
+          "e": 1444
+        },
+        {
+          "w": "Ayna",
+          "s": 2659,
+          "e": 2978
+        },
+        {
+          "w": "gülümser.",
+          "s": 2979,
+          "e": 3705
+        },
+        {
+          "w": "Temizlik,",
+          "s": 4956,
+          "e": 5581
+        },
+        {
+          "w": "uykunun",
+          "s": 5712,
+          "e": 6177
+        },
+        {
+          "w": "kapısıdır.",
+          "s": 6191,
+          "e": 6932
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p06.mp3",
+      "durationMs": 9848,
+      "matchRatio": 1.0,
+      "text": "Pijama giyilir. Yorgan açılır. Uyku ritüeli bir köprüdür: gündüzden geceye yumuşak geçiş.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pijama",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "giyilir.",
+          "s": 587,
+          "e": 1153
+        },
+        {
+          "w": "Yorgan",
+          "s": 2325,
+          "e": 2848
+        },
+        {
+          "w": "açılır.",
+          "s": 2863,
+          "e": 3357
+        },
+        {
+          "w": "Uyku",
+          "s": 4563,
+          "e": 4868
+        },
+        {
+          "w": "ritüeli",
+          "s": 4883,
+          "e": 5362
+        },
+        {
+          "w": "bir",
+          "s": 5363,
+          "e": 5493
+        },
+        {
+          "w": "köprüdür:",
+          "s": 5494,
+          "e": 6162
+        },
+        {
+          "w": "gündüzden",
+          "s": 6395,
+          "e": 7136
+        },
+        {
+          "w": "geceye",
+          "s": 7136,
+          "e": 7572
+        },
+        {
+          "w": "yumuşak",
+          "s": 7572,
+          "e": 8051
+        },
+        {
+          "w": "geçiş.",
+          "s": 8052,
+          "e": 8589
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p07.mp3",
+      "durationMs": 10109,
+      "matchRatio": 1.0,
+      "text": "Oyuncak ayı yastığın yanına konur. Dostluk, karanlıkta da vardır. Düzen, yarını kolaylaştırır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Oyuncak",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "ayı",
+          "s": 602,
+          "e": 878
+        },
+        {
+          "w": "yastığın",
+          "s": 878,
+          "e": 1459
+        },
+        {
+          "w": "yanına",
+          "s": 1474,
+          "e": 1866
+        },
+        {
+          "w": "konur.",
+          "s": 1881,
+          "e": 2331
+        },
+        {
+          "w": "Dostluk,",
+          "s": 3575,
+          "e": 4141
+        },
+        {
+          "w": "karanlıkta",
+          "s": 4244,
+          "e": 4941
+        },
+        {
+          "w": "da",
+          "s": 4941,
+          "e": 5100
+        },
+        {
+          "w": "vardır.",
+          "s": 5101,
+          "e": 5667
+        },
+        {
+          "w": "Düzen,",
+          "s": 6860,
+          "e": 7368
+        },
+        {
+          "w": "yarını",
+          "s": 7441,
+          "e": 7804
+        },
+        {
+          "w": "kolaylaştırır.",
+          "s": 7805,
+          "e": 8880
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p08.mp3",
+      "durationMs": 11624,
+      "matchRatio": 1.0,
+      "text": "Anne kısa bir masal okur. Ses yumuşaktır. Göz kapakları ağırlaşır. Hikâye, uykuya el verir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Anne",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "kısa",
+          "s": 456,
+          "e": 804
+        },
+        {
+          "w": "bir",
+          "s": 805,
+          "e": 1023
+        },
+        {
+          "w": "masal",
+          "s": 1023,
+          "e": 1459
+        },
+        {
+          "w": "okur.",
+          "s": 1459,
+          "e": 1822
+        },
+        {
+          "w": "Ses",
+          "s": 3066,
+          "e": 3472
+        },
+        {
+          "w": "yumuşaktır.",
+          "s": 3488,
+          "e": 4345
+        },
+        {
+          "w": "Göz",
+          "s": 5537,
+          "e": 5856
+        },
+        {
+          "w": "kapakları",
+          "s": 5857,
+          "e": 6482
+        },
+        {
+          "w": "ağırlaşır.",
+          "s": 6482,
+          "e": 7281
+        },
+        {
+          "w": "Hikâye,",
+          "s": 8444,
+          "e": 9098
+        },
+        {
+          "w": "uykuya",
+          "s": 9200,
+          "e": 9679
+        },
+        {
+          "w": "el",
+          "s": 9680,
+          "e": 9956
+        },
+        {
+          "w": "verir.",
+          "s": 9956,
+          "e": 10392
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p09.mp3",
+      "durationMs": 9169,
+      "matchRatio": 1.0,
+      "text": "Oda loş bırakılır. Gece lambası küçük bir yıldız gibidir. Karanlık artık dosttur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Oda",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "loş",
+          "s": 427,
+          "e": 790
+        },
+        {
+          "w": "bırakılır.",
+          "s": 805,
+          "e": 1430
+        },
+        {
+          "w": "Gece",
+          "s": 2645,
+          "e": 2979
+        },
+        {
+          "w": "lambası",
+          "s": 2979,
+          "e": 3589
+        },
+        {
+          "w": "küçük",
+          "s": 3604,
+          "e": 3981
+        },
+        {
+          "w": "bir",
+          "s": 3982,
+          "e": 4185
+        },
+        {
+          "w": "yıldız",
+          "s": 4186,
+          "e": 4636
+        },
+        {
+          "w": "gibidir.",
+          "s": 4636,
+          "e": 5188
+        },
+        {
+          "w": "Karanlık",
+          "s": 6366,
+          "e": 6874
+        },
+        {
+          "w": "artık",
+          "s": 6904,
+          "e": 7340
+        },
+        {
+          "w": "dosttur.",
+          "s": 7354,
+          "e": 7949
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p10.mp3",
+      "durationMs": 12382,
+      "matchRatio": 1.0,
+      "text": "Uzaktan bir baykuş sesi. Çocuk ürkmez. Anne: \"O da uyanık bir bekçi,\" der. Sesler açıklanınca korku erir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Uzaktan",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "bir",
+          "s": 718,
+          "e": 877
+        },
+        {
+          "w": "baykuş",
+          "s": 878,
+          "e": 1343
+        },
+        {
+          "w": "sesi.",
+          "s": 1343,
+          "e": 1808
+        },
+        {
+          "w": "Çocuk",
+          "s": 3037,
+          "e": 3414
+        },
+        {
+          "w": "ürkmez.",
+          "s": 3430,
+          "e": 4055
+        },
+        {
+          "w": "Anne:",
+          "s": 5290,
+          "e": 5696
+        },
+        {
+          "w": "\"O",
+          "s": 5915,
+          "e": 6002
+        },
+        {
+          "w": "da",
+          "s": 6017,
+          "e": 6176
+        },
+        {
+          "w": "uyanık",
+          "s": 6250,
+          "e": 6656
+        },
+        {
+          "w": "bir",
+          "s": 6656,
+          "e": 6801
+        },
+        {
+          "w": "bekçi,\"",
+          "s": 6802,
+          "e": 7281
+        },
+        {
+          "w": "der.",
+          "s": 7340,
+          "e": 7746
+        },
+        {
+          "w": "Sesler",
+          "s": 8909,
+          "e": 9461
+        },
+        {
+          "w": "açıklanınca",
+          "s": 9462,
+          "e": 10217
+        },
+        {
+          "w": "korku",
+          "s": 10232,
+          "e": 10697
+        },
+        {
+          "w": "erir.",
+          "s": 10697,
+          "e": 11118
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p11.mp3",
+      "durationMs": 10188,
+      "matchRatio": 1.0,
+      "text": "Derin bir nefes: burundan al, ağızdan ver. Nefes, bedeni yumuşatır. Dinlemek de bir hediyedir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Derin",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "bir",
+          "s": 456,
+          "e": 586
+        },
+        {
+          "w": "nefes:",
+          "s": 587,
+          "e": 1110
+        },
+        {
+          "w": "burundan",
+          "s": 1300,
+          "e": 1910
+        },
+        {
+          "w": "al,",
+          "s": 1925,
+          "e": 2215
+        },
+        {
+          "w": "ağızdan",
+          "s": 2317,
+          "e": 2912
+        },
+        {
+          "w": "ver.",
+          "s": 2913,
+          "e": 3218
+        },
+        {
+          "w": "Nefes,",
+          "s": 4433,
+          "e": 4941
+        },
+        {
+          "w": "bedeni",
+          "s": 4985,
+          "e": 5450
+        },
+        {
+          "w": "yumuşatır.",
+          "s": 5450,
+          "e": 6176
+        },
+        {
+          "w": "Dinlemek",
+          "s": 7398,
+          "e": 7964
+        },
+        {
+          "w": "de",
+          "s": 7965,
+          "e": 8124
+        },
+        {
+          "w": "bir",
+          "s": 8125,
+          "e": 8284
+        },
+        {
+          "w": "hediyedir.",
+          "s": 8284,
+          "e": 8981
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p12.mp3",
+      "durationMs": 11259,
+      "matchRatio": 1.0,
+      "text": "Evdeki küçük sesler: buzdolabı, uzaktan araba. Tanıdık sesler, güven verir. Paylaşmak, gönlü ısıtır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Evdeki",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "küçük",
+          "s": 573,
+          "e": 921
+        },
+        {
+          "w": "sesler:",
+          "s": 922,
+          "e": 1503
+        },
+        {
+          "w": "buzdolabı,",
+          "s": 1721,
+          "e": 2462
+        },
+        {
+          "w": "uzaktan",
+          "s": 2680,
+          "e": 3232
+        },
+        {
+          "w": "araba.",
+          "s": 3233,
+          "e": 3639
+        },
+        {
+          "w": "Tanıdık",
+          "s": 4869,
+          "e": 5319
+        },
+        {
+          "w": "sesler,",
+          "s": 5334,
+          "e": 5973
+        },
+        {
+          "w": "güven",
+          "s": 6075,
+          "e": 6569
+        },
+        {
+          "w": "verir.",
+          "s": 6569,
+          "e": 6990
+        },
+        {
+          "w": "Paylaşmak,",
+          "s": 8183,
+          "e": 8938
+        },
+        {
+          "w": "gönlü",
+          "s": 9040,
+          "e": 9446
+        },
+        {
+          "w": "ısıtır.",
+          "s": 9447,
+          "e": 9999
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p13.mp3",
+      "durationMs": 9509,
+      "matchRatio": 1.0,
+      "text": "Anne ona sarılır. Sarılmak, sözden sıcak olabilir. Cesaret, küçük adımda büyür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Anne",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "ona",
+          "s": 529,
+          "e": 819
+        },
+        {
+          "w": "sarılır.",
+          "s": 820,
+          "e": 1401
+        },
+        {
+          "w": "Sarılmak,",
+          "s": 2630,
+          "e": 3284
+        },
+        {
+          "w": "sözden",
+          "s": 3430,
+          "e": 4011
+        },
+        {
+          "w": "sıcak",
+          "s": 4011,
+          "e": 4374
+        },
+        {
+          "w": "olabilir.",
+          "s": 4375,
+          "e": 5014
+        },
+        {
+          "w": "Cesaret,",
+          "s": 6206,
+          "e": 6947
+        },
+        {
+          "w": "küçük",
+          "s": 7078,
+          "e": 7455
+        },
+        {
+          "w": "adımda",
+          "s": 7456,
+          "e": 7892
+        },
+        {
+          "w": "büyür.",
+          "s": 7892,
+          "e": 8284
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p14.mp3",
+      "durationMs": 11050,
+      "matchRatio": 1.0,
+      "text": "Bir yudum su. Boğaz rahatlar. Sonra yastık. Küçük bir yudum, büyük bir sakinlik getirir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bir",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "yudum",
+          "s": 384,
+          "e": 790
+        },
+        {
+          "w": "su.",
+          "s": 805,
+          "e": 1124
+        },
+        {
+          "w": "Boğaz",
+          "s": 2383,
+          "e": 2862
+        },
+        {
+          "w": "rahatlar.",
+          "s": 2863,
+          "e": 3531
+        },
+        {
+          "w": "Sonra",
+          "s": 4781,
+          "e": 5260
+        },
+        {
+          "w": "yastık.",
+          "s": 5261,
+          "e": 5827
+        },
+        {
+          "w": "Küçük",
+          "s": 7151,
+          "e": 7499
+        },
+        {
+          "w": "bir",
+          "s": 7500,
+          "e": 7659
+        },
+        {
+          "w": "yudum,",
+          "s": 7659,
+          "e": 8065
+        },
+        {
+          "w": "büyük",
+          "s": 8212,
+          "e": 8575
+        },
+        {
+          "w": "bir",
+          "s": 8575,
+          "e": 8705
+        },
+        {
+          "w": "sakinlik",
+          "s": 8706,
+          "e": 9287
+        },
+        {
+          "w": "getirir.",
+          "s": 9287,
+          "e": 9853
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p15.mp3",
+      "durationMs": 10893,
+      "matchRatio": 1.0,
+      "text": "Tavandaki yıldız çıkartmaları hafif parlar. Çocuk birini seçer: \"Bu benim yıldızım.\" Huzur, nefesle gelir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Tavandaki",
+          "s": 108,
+          "e": 776
+        },
+        {
+          "w": "yıldız",
+          "s": 776,
+          "e": 1212
+        },
+        {
+          "w": "çıkartmaları",
+          "s": 1212,
+          "e": 2025
+        },
+        {
+          "w": "hafif",
+          "s": 2026,
+          "e": 2389
+        },
+        {
+          "w": "parlar.",
+          "s": 2404,
+          "e": 2941
+        },
+        {
+          "w": "Çocuk",
+          "s": 4186,
+          "e": 4520
+        },
+        {
+          "w": "birini",
+          "s": 4520,
+          "e": 4897
+        },
+        {
+          "w": "seçer:",
+          "s": 4898,
+          "e": 5406
+        },
+        {
+          "w": "\"Bu",
+          "s": 5639,
+          "e": 5842
+        },
+        {
+          "w": "benim",
+          "s": 5843,
+          "e": 6191
+        },
+        {
+          "w": "yıldızım.\"",
+          "s": 6191,
+          "e": 6772
+        },
+        {
+          "w": "Huzur,",
+          "s": 8023,
+          "e": 8502
+        },
+        {
+          "w": "nefesle",
+          "s": 8619,
+          "e": 9214
+        },
+        {
+          "w": "gelir.",
+          "s": 9215,
+          "e": 9651
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p16.mp3",
+      "durationMs": 9770,
+      "matchRatio": 1.0,
+      "text": "Çocuk korkusunu fısıldar: \"Biraz karanlık.\" Anne dinler. Adlandırmak, korkuyu küçültür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çocuk",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "korkusunu",
+          "s": 442,
+          "e": 1067
+        },
+        {
+          "w": "fısıldar:",
+          "s": 1067,
+          "e": 1721
+        },
+        {
+          "w": "\"Biraz",
+          "s": 1823,
+          "e": 2317
+        },
+        {
+          "w": "karanlık.\"",
+          "s": 2317,
+          "e": 2883
+        },
+        {
+          "w": "Anne",
+          "s": 4244,
+          "e": 4563
+        },
+        {
+          "w": "dinler.",
+          "s": 4563,
+          "e": 5144
+        },
+        {
+          "w": "Adlandırmak,",
+          "s": 6395,
+          "e": 7267
+        },
+        {
+          "w": "korkuyu",
+          "s": 7340,
+          "e": 7877
+        },
+        {
+          "w": "küçültür.",
+          "s": 7877,
+          "e": 8545
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p17.mp3",
+      "durationMs": 9796,
+      "matchRatio": 1.0,
+      "text": "Anne: \"Ben buradayım. Ay da orada.\" Güvence, iki ışıktır: biri odada, biri gökte.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Anne:",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "\"Ben",
+          "s": 704,
+          "e": 1052
+        },
+        {
+          "w": "buradayım.",
+          "s": 1052,
+          "e": 1677
+        },
+        {
+          "w": "Ay",
+          "s": 2936,
+          "e": 3154
+        },
+        {
+          "w": "da",
+          "s": 3183,
+          "e": 3342
+        },
+        {
+          "w": "orada.\"",
+          "s": 3386,
+          "e": 3909
+        },
+        {
+          "w": "Güvence,",
+          "s": 5159,
+          "e": 5784
+        },
+        {
+          "w": "iki",
+          "s": 5828,
+          "e": 6075
+        },
+        {
+          "w": "ışıktır:",
+          "s": 6090,
+          "e": 6656
+        },
+        {
+          "w": "biri",
+          "s": 6875,
+          "e": 7238
+        },
+        {
+          "w": "odada,",
+          "s": 7252,
+          "e": 7688
+        },
+        {
+          "w": "biri",
+          "s": 7790,
+          "e": 8095
+        },
+        {
+          "w": "gökte.",
+          "s": 8095,
+          "e": 8574
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p18.mp3",
+      "durationMs": 7941,
+      "matchRatio": 1.0,
+      "text": "Kısa bir ninni mırıldanır. Tempo yavaştır. Müzik, köprü olur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kısa",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "bir",
+          "s": 427,
+          "e": 659
+        },
+        {
+          "w": "ninni",
+          "s": 660,
+          "e": 1008
+        },
+        {
+          "w": "mırıldanır.",
+          "s": 1009,
+          "e": 1779
+        },
+        {
+          "w": "Tempo",
+          "s": 3008,
+          "e": 3502
+        },
+        {
+          "w": "yavaştır.",
+          "s": 3502,
+          "e": 4228
+        },
+        {
+          "w": "Müzik,",
+          "s": 5421,
+          "e": 5871
+        },
+        {
+          "w": "köprü",
+          "s": 5973,
+          "e": 6379
+        },
+        {
+          "w": "olur.",
+          "s": 6380,
+          "e": 6714
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p19.mp3",
+      "durationMs": 9613,
+      "matchRatio": 1.0,
+      "text": "Ayaklar yorganın içinde sıcaktır. Konfor, uykuyu çağırır. Sözler yumuşak tutulur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ayaklar",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "yorganın",
+          "s": 718,
+          "e": 1299
+        },
+        {
+          "w": "içinde",
+          "s": 1300,
+          "e": 1721
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 1721,
+          "e": 2462
+        },
+        {
+          "w": "Konfor,",
+          "s": 3706,
+          "e": 4331
+        },
+        {
+          "w": "uykuyu",
+          "s": 4447,
+          "e": 4883
+        },
+        {
+          "w": "çağırır.",
+          "s": 4883,
+          "e": 5508
+        },
+        {
+          "w": "Sözler",
+          "s": 6715,
+          "e": 7340
+        },
+        {
+          "w": "yumuşak",
+          "s": 7340,
+          "e": 7834
+        },
+        {
+          "w": "tutulur.",
+          "s": 7848,
+          "e": 8371
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p20.mp3",
+      "durationMs": 9822,
+      "matchRatio": 1.0,
+      "text": "Yarın oyun vardır diye düşünür. Umut, geceyi yumuşatır. Beden sakinleşir, kalp açılır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yarın",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "oyun",
+          "s": 544,
+          "e": 878
+        },
+        {
+          "w": "vardır",
+          "s": 878,
+          "e": 1415
+        },
+        {
+          "w": "diye",
+          "s": 1416,
+          "e": 1692
+        },
+        {
+          "w": "düşünür.",
+          "s": 1692,
+          "e": 2287
+        },
+        {
+          "w": "Umut,",
+          "s": 3517,
+          "e": 3880
+        },
+        {
+          "w": "geceyi",
+          "s": 3968,
+          "e": 4462
+        },
+        {
+          "w": "yumuşatır.",
+          "s": 4462,
+          "e": 5174
+        },
+        {
+          "w": "Beden",
+          "s": 6366,
+          "e": 6787
+        },
+        {
+          "w": "sakinleşir,",
+          "s": 6787,
+          "e": 7600
+        },
+        {
+          "w": "kalp",
+          "s": 7732,
+          "e": 8080
+        },
+        {
+          "w": "açılır.",
+          "s": 8095,
+          "e": 8589
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p21.mp3",
+      "durationMs": 10266,
+      "matchRatio": 1.0,
+      "text": "Ay pencereden bakar. Çocuk el sallar. Selam, tekrar edilir; gece artık yalnız değildir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ay",
+          "s": 108,
+          "e": 296
+        },
+        {
+          "w": "pencereden",
+          "s": 326,
+          "e": 1081
+        },
+        {
+          "w": "bakar.",
+          "s": 1081,
+          "e": 1560
+        },
+        {
+          "w": "Çocuk",
+          "s": 2834,
+          "e": 3197
+        },
+        {
+          "w": "el",
+          "s": 3212,
+          "e": 3488
+        },
+        {
+          "w": "sallar.",
+          "s": 3488,
+          "e": 4098
+        },
+        {
+          "w": "Selam,",
+          "s": 5319,
+          "e": 5827
+        },
+        {
+          "w": "tekrar",
+          "s": 5901,
+          "e": 6409
+        },
+        {
+          "w": "edilir;",
+          "s": 6409,
+          "e": 6830
+        },
+        {
+          "w": "gece",
+          "s": 7049,
+          "e": 7426
+        },
+        {
+          "w": "artık",
+          "s": 7427,
+          "e": 7848
+        },
+        {
+          "w": "yalnız",
+          "s": 7863,
+          "e": 8299
+        },
+        {
+          "w": "değildir.",
+          "s": 8299,
+          "e": 8938
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p22.mp3",
+      "durationMs": 11755,
+      "matchRatio": 1.0,
+      "text": "Günün üç güzel şeyini sayar: oyun, yemek, masal. Şükran, uykuya yastık olur. Bu duygu adı konunca küçülür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Günün",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "üç",
+          "s": 486,
+          "e": 674
+        },
+        {
+          "w": "güzel",
+          "s": 762,
+          "e": 1139
+        },
+        {
+          "w": "şeyini",
+          "s": 1140,
+          "e": 1503
+        },
+        {
+          "w": "sayar:",
+          "s": 1503,
+          "e": 1997
+        },
+        {
+          "w": "oyun,",
+          "s": 2302,
+          "e": 2708
+        },
+        {
+          "w": "yemek,",
+          "s": 2869,
+          "e": 3290
+        },
+        {
+          "w": "masal.",
+          "s": 3451,
+          "e": 4032
+        },
+        {
+          "w": "Şükran,",
+          "s": 5247,
+          "e": 5915
+        },
+        {
+          "w": "uykuya",
+          "s": 6031,
+          "e": 6496
+        },
+        {
+          "w": "yastık",
+          "s": 6497,
+          "e": 6947
+        },
+        {
+          "w": "olur.",
+          "s": 6947,
+          "e": 7310
+        },
+        {
+          "w": "Bu",
+          "s": 8502,
+          "e": 8705
+        },
+        {
+          "w": "duygu",
+          "s": 8706,
+          "e": 9112
+        },
+        {
+          "w": "adı",
+          "s": 9113,
+          "e": 9389
+        },
+        {
+          "w": "konunca",
+          "s": 9389,
+          "e": 9883
+        },
+        {
+          "w": "küçülür.",
+          "s": 9883,
+          "e": 10493
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p23.mp3",
+      "durationMs": 10998,
+      "matchRatio": 1.0,
+      "text": "Kitap kapatılır. Yerine konur. Düzen, sabahı kolaylaştırır. Her şeyin bir yuvası vardır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kitap",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "kapatılır.",
+          "s": 529,
+          "e": 1212
+        },
+        {
+          "w": "Yerine",
+          "s": 2412,
+          "e": 2848
+        },
+        {
+          "w": "konur.",
+          "s": 2863,
+          "e": 3342
+        },
+        {
+          "w": "Düzen,",
+          "s": 4549,
+          "e": 5028
+        },
+        {
+          "w": "sabahı",
+          "s": 5072,
+          "e": 5551
+        },
+        {
+          "w": "kolaylaştırır.",
+          "s": 5552,
+          "e": 6598
+        },
+        {
+          "w": "Her",
+          "s": 7790,
+          "e": 8109
+        },
+        {
+          "w": "şeyin",
+          "s": 8110,
+          "e": 8502
+        },
+        {
+          "w": "bir",
+          "s": 8502,
+          "e": 8734
+        },
+        {
+          "w": "yuvası",
+          "s": 8735,
+          "e": 9200
+        },
+        {
+          "w": "vardır.",
+          "s": 9200,
+          "e": 9795
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p24.mp3",
+      "durationMs": 9691,
+      "matchRatio": 1.0,
+      "text": "Gözler kapanır. Nefes yavaşlar. Gece dosttur; karanlık artık korkutmaz, sarar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gözler",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "kapanır.",
+          "s": 689,
+          "e": 1255
+        },
+        {
+          "w": "Nefes",
+          "s": 2470,
+          "e": 2964
+        },
+        {
+          "w": "yavaşlar.",
+          "s": 2965,
+          "e": 3706
+        },
+        {
+          "w": "Gece",
+          "s": 4970,
+          "e": 5304
+        },
+        {
+          "w": "dosttur;",
+          "s": 5305,
+          "e": 5915
+        },
+        {
+          "w": "karanlık",
+          "s": 6075,
+          "e": 6656
+        },
+        {
+          "w": "artık",
+          "s": 6671,
+          "e": 7063
+        },
+        {
+          "w": "korkutmaz,",
+          "s": 7078,
+          "e": 7862
+        },
+        {
+          "w": "sarar.",
+          "s": 7921,
+          "e": 8429
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p25.mp3",
+      "durationMs": 8986,
+      "matchRatio": 1.0,
+      "text": "Rüyaya doğru ince bir yol. Ay yol gösterir gibi. Ritim, birlikte tutulur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Rüyaya",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "doğru",
+          "s": 733,
+          "e": 1139
+        },
+        {
+          "w": "ince",
+          "s": 1140,
+          "e": 1532
+        },
+        {
+          "w": "bir",
+          "s": 1532,
+          "e": 1720
+        },
+        {
+          "w": "yol.",
+          "s": 1721,
+          "e": 2084
+        },
+        {
+          "w": "Ay",
+          "s": 3313,
+          "e": 3545
+        },
+        {
+          "w": "yol",
+          "s": 3575,
+          "e": 3822
+        },
+        {
+          "w": "gösterir",
+          "s": 3822,
+          "e": 4432
+        },
+        {
+          "w": "gibi.",
+          "s": 4433,
+          "e": 4825
+        },
+        {
+          "w": "Ritim,",
+          "s": 6017,
+          "e": 6554
+        },
+        {
+          "w": "birlikte",
+          "s": 6627,
+          "e": 7208
+        },
+        {
+          "w": "tutulur.",
+          "s": 7209,
+          "e": 7732
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p26.mp3",
+      "durationMs": 8490,
+      "matchRatio": 1.0,
+      "text": "Uzaktan bir kedi miyavlar. Ses tanıdıktır. Mahalle uyanık ama sakin.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Uzaktan",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "bir",
+          "s": 704,
+          "e": 863
+        },
+        {
+          "w": "kedi",
+          "s": 863,
+          "e": 1153
+        },
+        {
+          "w": "miyavlar.",
+          "s": 1154,
+          "e": 1779
+        },
+        {
+          "w": "Ses",
+          "s": 3008,
+          "e": 3342
+        },
+        {
+          "w": "tanıdıktır.",
+          "s": 3357,
+          "e": 4156
+        },
+        {
+          "w": "Mahalle",
+          "s": 5348,
+          "e": 5871
+        },
+        {
+          "w": "uyanık",
+          "s": 5901,
+          "e": 6351
+        },
+        {
+          "w": "ama",
+          "s": 6438,
+          "e": 6685
+        },
+        {
+          "w": "sakin.",
+          "s": 6686,
+          "e": 7340
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p27.mp3",
+      "durationMs": 9822,
+      "matchRatio": 1.0,
+      "text": "Kapı aralığı kontrol edilir. Güvenlik, görünmeyen bir örtüdür. Temizlik, sağlığın kapısıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kapı",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "aralığı",
+          "s": 398,
+          "e": 834
+        },
+        {
+          "w": "kontrol",
+          "s": 849,
+          "e": 1474
+        },
+        {
+          "w": "edilir.",
+          "s": 1474,
+          "e": 1939
+        },
+        {
+          "w": "Güvenlik,",
+          "s": 3139,
+          "e": 3764
+        },
+        {
+          "w": "görünmeyen",
+          "s": 3851,
+          "e": 4577
+        },
+        {
+          "w": "bir",
+          "s": 4578,
+          "e": 4723
+        },
+        {
+          "w": "örtüdür.",
+          "s": 4723,
+          "e": 5362
+        },
+        {
+          "w": "Temizlik,",
+          "s": 6526,
+          "e": 7151
+        },
+        {
+          "w": "sağlığın",
+          "s": 7296,
+          "e": 7848
+        },
+        {
+          "w": "kapısıdır.",
+          "s": 7848,
+          "e": 8603
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p28.mp3",
+      "durationMs": 10710,
+      "matchRatio": 1.0,
+      "text": "Teşekkür eder: anneye, aya, gece lambasına. Hatıra, sonra anlatılır. Küçük iş, büyük düzendir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Teşekkür",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "eder:",
+          "s": 645,
+          "e": 1037
+        },
+        {
+          "w": "anneye,",
+          "s": 1256,
+          "e": 1764
+        },
+        {
+          "w": "aya,",
+          "s": 1837,
+          "e": 2127
+        },
+        {
+          "w": "gece",
+          "s": 2259,
+          "e": 2593
+        },
+        {
+          "w": "lambasına.",
+          "s": 2593,
+          "e": 3319
+        },
+        {
+          "w": "Hatıra,",
+          "s": 4563,
+          "e": 5144
+        },
+        {
+          "w": "sonra",
+          "s": 5203,
+          "e": 5639
+        },
+        {
+          "w": "anlatılır.",
+          "s": 5639,
+          "e": 6423
+        },
+        {
+          "w": "Küçük",
+          "s": 7630,
+          "e": 8022
+        },
+        {
+          "w": "iş,",
+          "s": 8052,
+          "e": 8357
+        },
+        {
+          "w": "büyük",
+          "s": 8415,
+          "e": 8792
+        },
+        {
+          "w": "düzendir.",
+          "s": 8808,
+          "e": 9505
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p29.mp3",
+      "durationMs": 8359,
+      "matchRatio": 1.0,
+      "text": "Çocuk uykuya dalar. Ay pencereden bakar. Yarın yine oyun vardır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çocuk",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "uykuya",
+          "s": 486,
+          "e": 965
+        },
+        {
+          "w": "dalar.",
+          "s": 965,
+          "e": 1415
+        },
+        {
+          "w": "Ay",
+          "s": 2674,
+          "e": 2862
+        },
+        {
+          "w": "pencereden",
+          "s": 2892,
+          "e": 3647
+        },
+        {
+          "w": "bakar.",
+          "s": 3648,
+          "e": 4127
+        },
+        {
+          "w": "Yarın",
+          "s": 5392,
+          "e": 5784
+        },
+        {
+          "w": "yine",
+          "s": 5799,
+          "e": 6162
+        },
+        {
+          "w": "oyun",
+          "s": 6177,
+          "e": 6511
+        },
+        {
+          "w": "vardır.",
+          "s": 6511,
+          "e": 7121
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_minikler_gece_ve_ay/tr/audio/p30.mp3",
+      "durationMs": 10057,
+      "matchRatio": 1.0,
+      "text": "İyi geceler. Huzur büyümüştür. Karanlık artık yumuşaktır; ay pencerenin kenarında bekler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İyi",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "geceler.",
+          "s": 442,
+          "e": 1125
+        },
+        {
+          "w": "Huzur",
+          "s": 2354,
+          "e": 2760
+        },
+        {
+          "w": "büyümüştür.",
+          "s": 2761,
+          "e": 3545
+        },
+        {
+          "w": "Karanlık",
+          "s": 4738,
+          "e": 5246
+        },
+        {
+          "w": "artık",
+          "s": 5261,
+          "e": 5667
+        },
+        {
+          "w": "yumuşaktır;",
+          "s": 5683,
+          "e": 6496
+        },
+        {
+          "w": "ay",
+          "s": 6729,
+          "e": 6932
+        },
+        {
+          "w": "pencerenin",
+          "s": 6947,
+          "e": 7601
+        },
+        {
+          "w": "kenarında",
+          "s": 7601,
+          "e": 8182
+        },
+        {
+          "w": "bekler.",
+          "s": 8183,
+          "e": 8735
+        }
+      ]
+    }
+  ]
+}

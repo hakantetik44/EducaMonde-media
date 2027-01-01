@@ -1,0 +1,2109 @@
+{
+  "bookId": "tr_anasinifi_saglikli_gun",
+  "language": "tr",
+  "title": "Sağlıklı Gün",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p01.mp3",
+      "durationMs": 12983,
+      "matchRatio": 1.0,
+      "text": "Zeynep sabah perdesini açar. Gün ışığı odaya girer. Anne der: \"Bugün sağlıklı bir gün kuracağız.\" Zeynep gerinir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Zeynep",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "sabah",
+          "s": 602,
+          "e": 1023
+        },
+        {
+          "w": "perdesini",
+          "s": 1038,
+          "e": 1706
+        },
+        {
+          "w": "açar.",
+          "s": 1706,
+          "e": 2171
+        },
+        {
+          "w": "Gün",
+          "s": 3430,
+          "e": 3706
+        },
+        {
+          "w": "ışığı",
+          "s": 3750,
+          "e": 4186
+        },
+        {
+          "w": "odaya",
+          "s": 4229,
+          "e": 4650
+        },
+        {
+          "w": "girer.",
+          "s": 4651,
+          "e": 5145
+        },
+        {
+          "w": "Anne",
+          "s": 6395,
+          "e": 6729
+        },
+        {
+          "w": "der:",
+          "s": 6729,
+          "e": 7048
+        },
+        {
+          "w": "\"Bugün",
+          "s": 7267,
+          "e": 7673
+        },
+        {
+          "w": "sağlıklı",
+          "s": 7674,
+          "e": 8240
+        },
+        {
+          "w": "bir",
+          "s": 8241,
+          "e": 8357
+        },
+        {
+          "w": "gün",
+          "s": 8357,
+          "e": 8545
+        },
+        {
+          "w": "kuracağız.\"",
+          "s": 8546,
+          "e": 9418
+        },
+        {
+          "w": "Zeynep",
+          "s": 10639,
+          "e": 11133
+        },
+        {
+          "w": "gerinir.",
+          "s": 11148,
+          "e": 11714
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p02.mp3",
+      "durationMs": 12330,
+      "matchRatio": 1.0,
+      "text": "Dişler iki dakika fırçalanır. Zeynep üst ve alt dişleri tarar. Ayna gülümser. Temizlik, ağız kapısıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dişler",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "iki",
+          "s": 660,
+          "e": 878
+        },
+        {
+          "w": "dakika",
+          "s": 893,
+          "e": 1387
+        },
+        {
+          "w": "fırçalanır.",
+          "s": 1387,
+          "e": 2171
+        },
+        {
+          "w": "Zeynep",
+          "s": 3372,
+          "e": 3866
+        },
+        {
+          "w": "üst",
+          "s": 3953,
+          "e": 4258
+        },
+        {
+          "w": "ve",
+          "s": 4287,
+          "e": 4446
+        },
+        {
+          "w": "alt",
+          "s": 4462,
+          "e": 4723
+        },
+        {
+          "w": "dişleri",
+          "s": 4738,
+          "e": 5246
+        },
+        {
+          "w": "tarar.",
+          "s": 5247,
+          "e": 5712
+        },
+        {
+          "w": "Ayna",
+          "s": 6947,
+          "e": 7266
+        },
+        {
+          "w": "gülümser.",
+          "s": 7267,
+          "e": 7993
+        },
+        {
+          "w": "Temizlik,",
+          "s": 9244,
+          "e": 9883
+        },
+        {
+          "w": "ağız",
+          "s": 10087,
+          "e": 10421
+        },
+        {
+          "w": "kapısıdır.",
+          "s": 10421,
+          "e": 11133
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p03.mp3",
+      "durationMs": 10919,
+      "matchRatio": 1.0,
+      "text": "Eller sabunla yıkanır: avuç, parmak arası, bilek. Zeynep sayarak yıkar. Mikrop, sabundan kaçar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eller",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "sabunla",
+          "s": 529,
+          "e": 1008
+        },
+        {
+          "w": "yıkanır:",
+          "s": 1009,
+          "e": 1546
+        },
+        {
+          "w": "avuç,",
+          "s": 1808,
+          "e": 2200
+        },
+        {
+          "w": "parmak",
+          "s": 2361,
+          "e": 2811
+        },
+        {
+          "w": "arası,",
+          "s": 2811,
+          "e": 3247
+        },
+        {
+          "w": "bilek.",
+          "s": 3363,
+          "e": 3799
+        },
+        {
+          "w": "Zeynep",
+          "s": 5029,
+          "e": 5537
+        },
+        {
+          "w": "sayarak",
+          "s": 5552,
+          "e": 6089
+        },
+        {
+          "w": "yıkar.",
+          "s": 6104,
+          "e": 6569
+        },
+        {
+          "w": "Mikrop,",
+          "s": 7834,
+          "e": 8371
+        },
+        {
+          "w": "sabundan",
+          "s": 8473,
+          "e": 9127
+        },
+        {
+          "w": "kaçar.",
+          "s": 9127,
+          "e": 9621
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p04.mp3",
+      "durationMs": 10971,
+      "matchRatio": 1.0,
+      "text": "Kahvaltıda yumurta, peynir ve domates vardır. Zeynep tatlı yerine meyve seçer. Denge, tabağın dilidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kahvaltıda",
+          "s": 108,
+          "e": 834
+        },
+        {
+          "w": "yumurta,",
+          "s": 834,
+          "e": 1415
+        },
+        {
+          "w": "peynir",
+          "s": 1532,
+          "e": 2055
+        },
+        {
+          "w": "ve",
+          "s": 2055,
+          "e": 2200
+        },
+        {
+          "w": "domates",
+          "s": 2201,
+          "e": 2796
+        },
+        {
+          "w": "vardır.",
+          "s": 2797,
+          "e": 3378
+        },
+        {
+          "w": "Zeynep",
+          "s": 4665,
+          "e": 5144
+        },
+        {
+          "w": "tatlı",
+          "s": 5203,
+          "e": 5580
+        },
+        {
+          "w": "yerine",
+          "s": 5581,
+          "e": 6002
+        },
+        {
+          "w": "meyve",
+          "s": 6002,
+          "e": 6379
+        },
+        {
+          "w": "seçer.",
+          "s": 6380,
+          "e": 6932
+        },
+        {
+          "w": "Denge,",
+          "s": 8139,
+          "e": 8662
+        },
+        {
+          "w": "tabağın",
+          "s": 8706,
+          "e": 9185
+        },
+        {
+          "w": "dilidir.",
+          "s": 9186,
+          "e": 9738
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p05.mp3",
+      "durationMs": 8751,
+      "matchRatio": 1.0,
+      "text": "Su şişesi doldurulur. Zeynep ilk yudumu alır. Su, günün sessiz yakıtıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Su",
+          "s": 108,
+          "e": 296
+        },
+        {
+          "w": "şişesi",
+          "s": 311,
+          "e": 819
+        },
+        {
+          "w": "doldurulur.",
+          "s": 820,
+          "e": 1561
+        },
+        {
+          "w": "Zeynep",
+          "s": 2761,
+          "e": 3269
+        },
+        {
+          "w": "ilk",
+          "s": 3328,
+          "e": 3575
+        },
+        {
+          "w": "yudumu",
+          "s": 3590,
+          "e": 3996
+        },
+        {
+          "w": "alır.",
+          "s": 3997,
+          "e": 4374
+        },
+        {
+          "w": "Su,",
+          "s": 5581,
+          "e": 5886
+        },
+        {
+          "w": "günün",
+          "s": 5930,
+          "e": 6322
+        },
+        {
+          "w": "sessiz",
+          "s": 6322,
+          "e": 6859
+        },
+        {
+          "w": "yakıtıdır.",
+          "s": 6860,
+          "e": 7528
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p06.mp3",
+      "durationMs": 9535,
+      "matchRatio": 1.0,
+      "text": "Okula yürüyüş kısa ama neşelidir. Zeynep adımlarını sayar. Hareket, kalbi güldürür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Okula",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "yürüyüş",
+          "s": 486,
+          "e": 994
+        },
+        {
+          "w": "kısa",
+          "s": 1009,
+          "e": 1372
+        },
+        {
+          "w": "ama",
+          "s": 1474,
+          "e": 1735
+        },
+        {
+          "w": "neşelidir.",
+          "s": 1736,
+          "e": 2491
+        },
+        {
+          "w": "Zeynep",
+          "s": 3677,
+          "e": 4142
+        },
+        {
+          "w": "adımlarını",
+          "s": 4156,
+          "e": 4766
+        },
+        {
+          "w": "sayar.",
+          "s": 4767,
+          "e": 5261
+        },
+        {
+          "w": "Hareket,",
+          "s": 6526,
+          "e": 7107
+        },
+        {
+          "w": "kalbi",
+          "s": 7252,
+          "e": 7717
+        },
+        {
+          "w": "güldürür.",
+          "s": 7718,
+          "e": 8313
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p07.mp3",
+      "durationMs": 11259,
+      "matchRatio": 1.0,
+      "text": "Ara öğünde elma seçilir. Cips kutusu rafta kalır. Zeynep elmayı ısırır. Seçim, güçtür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ara",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "öğünde",
+          "s": 442,
+          "e": 979
+        },
+        {
+          "w": "elma",
+          "s": 980,
+          "e": 1357
+        },
+        {
+          "w": "seçilir.",
+          "s": 1358,
+          "e": 1953
+        },
+        {
+          "w": "Cips",
+          "s": 3197,
+          "e": 3574
+        },
+        {
+          "w": "kutusu",
+          "s": 3575,
+          "e": 4025
+        },
+        {
+          "w": "rafta",
+          "s": 4026,
+          "e": 4432
+        },
+        {
+          "w": "kalır.",
+          "s": 4433,
+          "e": 4869
+        },
+        {
+          "w": "Zeynep",
+          "s": 6075,
+          "e": 6540
+        },
+        {
+          "w": "elmayı",
+          "s": 6569,
+          "e": 7034
+        },
+        {
+          "w": "ısırır.",
+          "s": 7034,
+          "e": 7600
+        },
+        {
+          "w": "Seçim,",
+          "s": 8793,
+          "e": 9359
+        },
+        {
+          "w": "güçtür.",
+          "s": 9462,
+          "e": 10072
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p08.mp3",
+      "durationMs": 10214,
+      "matchRatio": 1.0,
+      "text": "Öğle yemeğinde salata yeşili parlaktır. Zeynep birkaç yaprak yer. Renk, tabakta çeşitliliktir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğle",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "yemeğinde",
+          "s": 398,
+          "e": 979
+        },
+        {
+          "w": "salata",
+          "s": 980,
+          "e": 1445
+        },
+        {
+          "w": "yeşili",
+          "s": 1445,
+          "e": 1881
+        },
+        {
+          "w": "parlaktır.",
+          "s": 1895,
+          "e": 2679
+        },
+        {
+          "w": "Zeynep",
+          "s": 3924,
+          "e": 4403
+        },
+        {
+          "w": "birkaç",
+          "s": 4433,
+          "e": 4898
+        },
+        {
+          "w": "yaprak",
+          "s": 4912,
+          "e": 5406
+        },
+        {
+          "w": "yer.",
+          "s": 5421,
+          "e": 5740
+        },
+        {
+          "w": "Renk,",
+          "s": 6976,
+          "e": 7368
+        },
+        {
+          "w": "tabakta",
+          "s": 7441,
+          "e": 7978
+        },
+        {
+          "w": "çeşitliliktir.",
+          "s": 7979,
+          "e": 8981
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p09.mp3",
+      "durationMs": 10266,
+      "matchRatio": 1.0,
+      "text": "Öğleden sonra kısa dinlenme olur. Zeynep gözlerini kapatır. Dinlenmek, tembellik değil yakıttır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğleden",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "sonra",
+          "s": 631,
+          "e": 1052
+        },
+        {
+          "w": "kısa",
+          "s": 1096,
+          "e": 1430
+        },
+        {
+          "w": "dinlenme",
+          "s": 1430,
+          "e": 2040
+        },
+        {
+          "w": "olur.",
+          "s": 2041,
+          "e": 2418
+        },
+        {
+          "w": "Zeynep",
+          "s": 3677,
+          "e": 4156
+        },
+        {
+          "w": "gözlerini",
+          "s": 4186,
+          "e": 4781
+        },
+        {
+          "w": "kapatır.",
+          "s": 4781,
+          "e": 5391
+        },
+        {
+          "w": "Dinlenmek,",
+          "s": 6613,
+          "e": 7296
+        },
+        {
+          "w": "tembellik",
+          "s": 7412,
+          "e": 8080
+        },
+        {
+          "w": "değil",
+          "s": 8095,
+          "e": 8414
+        },
+        {
+          "w": "yakıttır.",
+          "s": 8415,
+          "e": 9010
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p10.mp3",
+      "durationMs": 10710,
+      "matchRatio": 1.0,
+      "text": "Bahçede esneme yapılır: kollar yukarı, yana. Zeynep dengede durur. Esneklik, sakatlığı azaltır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bahçede",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "esneme",
+          "s": 704,
+          "e": 1227
+        },
+        {
+          "w": "yapılır:",
+          "s": 1227,
+          "e": 1721
+        },
+        {
+          "w": "kollar",
+          "s": 1954,
+          "e": 2448
+        },
+        {
+          "w": "yukarı,",
+          "s": 2448,
+          "e": 2913
+        },
+        {
+          "w": "yana.",
+          "s": 3131,
+          "e": 3523
+        },
+        {
+          "w": "Zeynep",
+          "s": 4767,
+          "e": 5232
+        },
+        {
+          "w": "dengede",
+          "s": 5261,
+          "e": 5784
+        },
+        {
+          "w": "durur.",
+          "s": 5784,
+          "e": 6176
+        },
+        {
+          "w": "Esneklik,",
+          "s": 7398,
+          "e": 8081
+        },
+        {
+          "w": "sakatlığı",
+          "s": 8197,
+          "e": 8822
+        },
+        {
+          "w": "azaltır.",
+          "s": 8822,
+          "e": 9505
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p11.mp3",
+      "durationMs": 9744,
+      "matchRatio": 1.0,
+      "text": "Burnunu karıştırmadan mendil kullanır. Mendil çöpe gider. Hijyen, arkadaşlığı da korur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Burnunu",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "karıştırmadan",
+          "s": 587,
+          "e": 1517
+        },
+        {
+          "w": "mendil",
+          "s": 1518,
+          "e": 1939
+        },
+        {
+          "w": "kullanır.",
+          "s": 1954,
+          "e": 2593
+        },
+        {
+          "w": "Mendil",
+          "s": 3822,
+          "e": 4301
+        },
+        {
+          "w": "çöpe",
+          "s": 4302,
+          "e": 4636
+        },
+        {
+          "w": "gider.",
+          "s": 4636,
+          "e": 5130
+        },
+        {
+          "w": "Hijyen,",
+          "s": 6351,
+          "e": 6961
+        },
+        {
+          "w": "arkadaşlığı",
+          "s": 7063,
+          "e": 7891
+        },
+        {
+          "w": "da",
+          "s": 7892,
+          "e": 8051
+        },
+        {
+          "w": "korur.",
+          "s": 8052,
+          "e": 8488
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p12.mp3",
+      "durationMs": 9561,
+      "matchRatio": 1.0,
+      "text": "Güneş kremi buruna sürülür. Zeynep az ama yeterli sürer. Koruma, dışarıda şarttır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Güneş",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "kremi",
+          "s": 558,
+          "e": 950
+        },
+        {
+          "w": "buruna",
+          "s": 951,
+          "e": 1328
+        },
+        {
+          "w": "sürülür.",
+          "s": 1329,
+          "e": 1910
+        },
+        {
+          "w": "Zeynep",
+          "s": 3110,
+          "e": 3604
+        },
+        {
+          "w": "az",
+          "s": 3662,
+          "e": 3923
+        },
+        {
+          "w": "ama",
+          "s": 3938,
+          "e": 4185
+        },
+        {
+          "w": "yeterli",
+          "s": 4186,
+          "e": 4723
+        },
+        {
+          "w": "sürer.",
+          "s": 4723,
+          "e": 5231
+        },
+        {
+          "w": "Koruma,",
+          "s": 6453,
+          "e": 6961
+        },
+        {
+          "w": "dışarıda",
+          "s": 7034,
+          "e": 7644
+        },
+        {
+          "w": "şarttır.",
+          "s": 7645,
+          "e": 8328
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p13.mp3",
+      "durationMs": 11912,
+      "matchRatio": 1.0,
+      "text": "Masa silinir. Kırıntılar peçeteye toplanır. Zeynep peçeteyi çöpe atar. Temiz yer, sağlıklı yerdir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Masa",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "silinir.",
+          "s": 529,
+          "e": 1154
+        },
+        {
+          "w": "Kırıntılar",
+          "s": 2354,
+          "e": 3037
+        },
+        {
+          "w": "peçeteye",
+          "s": 3037,
+          "e": 3618
+        },
+        {
+          "w": "toplanır.",
+          "s": 3619,
+          "e": 4273
+        },
+        {
+          "w": "Zeynep",
+          "s": 5465,
+          "e": 5944
+        },
+        {
+          "w": "peçeteyi",
+          "s": 5959,
+          "e": 6511
+        },
+        {
+          "w": "çöpe",
+          "s": 6511,
+          "e": 6859
+        },
+        {
+          "w": "atar.",
+          "s": 6860,
+          "e": 7354
+        },
+        {
+          "w": "Temiz",
+          "s": 8590,
+          "e": 9040
+        },
+        {
+          "w": "yer,",
+          "s": 9040,
+          "e": 9374
+        },
+        {
+          "w": "sağlıklı",
+          "s": 9433,
+          "e": 10072
+        },
+        {
+          "w": "yerdir.",
+          "s": 10072,
+          "e": 10653
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p14.mp3",
+      "durationMs": 10188,
+      "matchRatio": 1.0,
+      "text": "Öğretmen sorar: \"Dişleri ne zaman fırçalarız?\" Zeynep: \"Sabah ve akşam.\" Ritim nettir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "sorar:",
+          "s": 718,
+          "e": 1183
+        },
+        {
+          "w": "\"Dişleri",
+          "s": 1401,
+          "e": 1967
+        },
+        {
+          "w": "ne",
+          "s": 1968,
+          "e": 2156
+        },
+        {
+          "w": "zaman",
+          "s": 2157,
+          "e": 2549
+        },
+        {
+          "w": "fırçalarız?\"",
+          "s": 2550,
+          "e": 3349
+        },
+        {
+          "w": "Zeynep:",
+          "s": 4578,
+          "e": 5144
+        },
+        {
+          "w": "\"Sabah",
+          "s": 5334,
+          "e": 5871
+        },
+        {
+          "w": "ve",
+          "s": 5886,
+          "e": 6060
+        },
+        {
+          "w": "akşam.\"",
+          "s": 6075,
+          "e": 6641
+        },
+        {
+          "w": "Ritim",
+          "s": 7877,
+          "e": 8327
+        },
+        {
+          "w": "nettir.",
+          "s": 8328,
+          "e": 8967
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p15.mp3",
+      "durationMs": 11546,
+      "matchRatio": 1.0,
+      "text": "Sağlıklı gün resmi çizilir: su, elma, uyku, oyun. Zeynep dört köşeye yerleştirir. Resim panoya gider.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sağlıklı",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "gün",
+          "s": 704,
+          "e": 951
+        },
+        {
+          "w": "resmi",
+          "s": 951,
+          "e": 1401
+        },
+        {
+          "w": "çizilir:",
+          "s": 1416,
+          "e": 1982
+        },
+        {
+          "w": "su,",
+          "s": 2230,
+          "e": 2593
+        },
+        {
+          "w": "elma,",
+          "s": 2724,
+          "e": 3189
+        },
+        {
+          "w": "uyku,",
+          "s": 3349,
+          "e": 3755
+        },
+        {
+          "w": "oyun.",
+          "s": 3901,
+          "e": 4249
+        },
+        {
+          "w": "Zeynep",
+          "s": 5479,
+          "e": 5987
+        },
+        {
+          "w": "dört",
+          "s": 6002,
+          "e": 6307
+        },
+        {
+          "w": "köşeye",
+          "s": 6322,
+          "e": 6816
+        },
+        {
+          "w": "yerleştirir.",
+          "s": 6816,
+          "e": 7731
+        },
+        {
+          "w": "Resim",
+          "s": 8909,
+          "e": 9359
+        },
+        {
+          "w": "panoya",
+          "s": 9360,
+          "e": 9810
+        },
+        {
+          "w": "gider.",
+          "s": 9811,
+          "e": 10305
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p16.mp3",
+      "durationMs": 10606,
+      "matchRatio": 1.0,
+      "text": "Zeynep arkadaşına anlatır: \"Su içmek enerji verir.\" Söz, alışkanlığı yayar. Arkadaş dinler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Zeynep",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "arkadaşına",
+          "s": 587,
+          "e": 1284
+        },
+        {
+          "w": "anlatır:",
+          "s": 1285,
+          "e": 1910
+        },
+        {
+          "w": "\"Su",
+          "s": 2186,
+          "e": 2418
+        },
+        {
+          "w": "içmek",
+          "s": 2433,
+          "e": 2883
+        },
+        {
+          "w": "enerji",
+          "s": 2898,
+          "e": 3392
+        },
+        {
+          "w": "verir.\"",
+          "s": 3393,
+          "e": 3829
+        },
+        {
+          "w": "Söz,",
+          "s": 5043,
+          "e": 5522
+        },
+        {
+          "w": "alışkanlığı",
+          "s": 5625,
+          "e": 6453
+        },
+        {
+          "w": "yayar.",
+          "s": 6453,
+          "e": 6889
+        },
+        {
+          "w": "Arkadaş",
+          "s": 8125,
+          "e": 8750
+        },
+        {
+          "w": "dinler.",
+          "s": 8750,
+          "e": 9316
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p17.mp3",
+      "durationMs": 9744,
+      "matchRatio": 1.0,
+      "text": "Eve dönünce ayakkabılar dışarıda bırakılır. Zeynep terlik giyer. Eşik, mikrop sınırıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eve",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "dönünce",
+          "s": 384,
+          "e": 907
+        },
+        {
+          "w": "ayakkabılar",
+          "s": 907,
+          "e": 1764
+        },
+        {
+          "w": "dışarıda",
+          "s": 1765,
+          "e": 2288
+        },
+        {
+          "w": "bırakılır.",
+          "s": 2288,
+          "e": 2913
+        },
+        {
+          "w": "Zeynep",
+          "s": 4186,
+          "e": 4665
+        },
+        {
+          "w": "terlik",
+          "s": 4709,
+          "e": 5130
+        },
+        {
+          "w": "giyer.",
+          "s": 5145,
+          "e": 5595
+        },
+        {
+          "w": "Eşik,",
+          "s": 6816,
+          "e": 7222
+        },
+        {
+          "w": "mikrop",
+          "s": 7340,
+          "e": 7819
+        },
+        {
+          "w": "sınırıdır.",
+          "s": 7834,
+          "e": 8546
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p18.mp3",
+      "durationMs": 9091,
+      "matchRatio": 1.0,
+      "text": "Akşam duşu ılık olur. Zeynep saçını nazik tarar. Temizlik, uykuya davettir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Akşam",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "duşu",
+          "s": 587,
+          "e": 906
+        },
+        {
+          "w": "ılık",
+          "s": 907,
+          "e": 1212
+        },
+        {
+          "w": "olur.",
+          "s": 1212,
+          "e": 1560
+        },
+        {
+          "w": "Zeynep",
+          "s": 2776,
+          "e": 3241
+        },
+        {
+          "w": "saçını",
+          "s": 3255,
+          "e": 3734
+        },
+        {
+          "w": "nazik",
+          "s": 3735,
+          "e": 4229
+        },
+        {
+          "w": "tarar.",
+          "s": 4244,
+          "e": 4694
+        },
+        {
+          "w": "Temizlik,",
+          "s": 5930,
+          "e": 6525
+        },
+        {
+          "w": "uykuya",
+          "s": 6686,
+          "e": 7092
+        },
+        {
+          "w": "davettir.",
+          "s": 7093,
+          "e": 7863
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p19.mp3",
+      "durationMs": 10083,
+      "matchRatio": 1.0,
+      "text": "Ekran kapanır. Kitap açılır. Zeynep kısa bir sayfa okur. Gözler dinlenir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ekran",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "kapanır.",
+          "s": 558,
+          "e": 1124
+        },
+        {
+          "w": "Kitap",
+          "s": 2354,
+          "e": 2731
+        },
+        {
+          "w": "açılır.",
+          "s": 2747,
+          "e": 3255
+        },
+        {
+          "w": "Zeynep",
+          "s": 4447,
+          "e": 4912
+        },
+        {
+          "w": "kısa",
+          "s": 4941,
+          "e": 5275
+        },
+        {
+          "w": "bir",
+          "s": 5276,
+          "e": 5479
+        },
+        {
+          "w": "sayfa",
+          "s": 5479,
+          "e": 5944
+        },
+        {
+          "w": "okur.",
+          "s": 5944,
+          "e": 6365
+        },
+        {
+          "w": "Gözler",
+          "s": 7601,
+          "e": 8211
+        },
+        {
+          "w": "dinlenir.",
+          "s": 8212,
+          "e": 8837
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p20.mp3",
+      "durationMs": 9561,
+      "matchRatio": 1.0,
+      "text": "Yatak saati gelir. Zeynep aynı saatte yatar. Düzenli uyku, büyüyen bedenin hakkı.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yatak",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "saati",
+          "s": 558,
+          "e": 1023
+        },
+        {
+          "w": "gelir.",
+          "s": 1023,
+          "e": 1488
+        },
+        {
+          "w": "Zeynep",
+          "s": 2688,
+          "e": 3167
+        },
+        {
+          "w": "aynı",
+          "s": 3226,
+          "e": 3574
+        },
+        {
+          "w": "saatte",
+          "s": 3575,
+          "e": 4083
+        },
+        {
+          "w": "yatar.",
+          "s": 4084,
+          "e": 4534
+        },
+        {
+          "w": "Düzenli",
+          "s": 5784,
+          "e": 6292
+        },
+        {
+          "w": "uyku,",
+          "s": 6308,
+          "e": 6729
+        },
+        {
+          "w": "büyüyen",
+          "s": 6816,
+          "e": 7353
+        },
+        {
+          "w": "bedenin",
+          "s": 7354,
+          "e": 7790
+        },
+        {
+          "w": "hakkı.",
+          "s": 7790,
+          "e": 8284
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p21.mp3",
+      "durationMs": 9352,
+      "matchRatio": 1.0,
+      "text": "Akşam dişleri yeniden fırçalanır. Zeynep iki dakikayı tamamlar. Ritim bozulmaz.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Akşam",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "dişleri",
+          "s": 558,
+          "e": 1095
+        },
+        {
+          "w": "yeniden",
+          "s": 1096,
+          "e": 1619
+        },
+        {
+          "w": "fırçalanır.",
+          "s": 1619,
+          "e": 2374
+        },
+        {
+          "w": "Zeynep",
+          "s": 3590,
+          "e": 4069
+        },
+        {
+          "w": "iki",
+          "s": 4113,
+          "e": 4331
+        },
+        {
+          "w": "dakikayı",
+          "s": 4331,
+          "e": 4956
+        },
+        {
+          "w": "tamamlar.",
+          "s": 4956,
+          "e": 5653
+        },
+        {
+          "w": "Ritim",
+          "s": 6904,
+          "e": 7340
+        },
+        {
+          "w": "bozulmaz.",
+          "s": 7340,
+          "e": 8153
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p22.mp3",
+      "durationMs": 9665,
+      "matchRatio": 1.0,
+      "text": "Rüyada su bardağı parlar. Zeynep içer, güler. Rüya bile alışkanlığı hatırlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Rüyada",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "su",
+          "s": 689,
+          "e": 921
+        },
+        {
+          "w": "bardağı",
+          "s": 922,
+          "e": 1474
+        },
+        {
+          "w": "parlar.",
+          "s": 1474,
+          "e": 2069
+        },
+        {
+          "w": "Zeynep",
+          "s": 3357,
+          "e": 3822
+        },
+        {
+          "w": "içer,",
+          "s": 3851,
+          "e": 4272
+        },
+        {
+          "w": "güler.",
+          "s": 4375,
+          "e": 4898
+        },
+        {
+          "w": "Rüya",
+          "s": 6119,
+          "e": 6555
+        },
+        {
+          "w": "bile",
+          "s": 6627,
+          "e": 6888
+        },
+        {
+          "w": "alışkanlığı",
+          "s": 6889,
+          "e": 7688
+        },
+        {
+          "w": "hatırlar.",
+          "s": 7688,
+          "e": 8356
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p23.mp3",
+      "durationMs": 10423,
+      "matchRatio": 1.0,
+      "text": "Zeynep teşekkür eder: suya, elmaya, uykuya. \"Bedenime iyi bakıyorum,\" der. Minnet sıcaktır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Zeynep",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "teşekkür",
+          "s": 587,
+          "e": 1139
+        },
+        {
+          "w": "eder:",
+          "s": 1140,
+          "e": 1532
+        },
+        {
+          "w": "suya,",
+          "s": 1736,
+          "e": 2215
+        },
+        {
+          "w": "elmaya,",
+          "s": 2331,
+          "e": 2854
+        },
+        {
+          "w": "uykuya.",
+          "s": 2971,
+          "e": 3465
+        },
+        {
+          "w": "\"Bedenime",
+          "s": 4680,
+          "e": 5261
+        },
+        {
+          "w": "iyi",
+          "s": 5261,
+          "e": 5493
+        },
+        {
+          "w": "bakıyorum,\"",
+          "s": 5494,
+          "e": 6177
+        },
+        {
+          "w": "der.",
+          "s": 6366,
+          "e": 6772
+        },
+        {
+          "w": "Minnet",
+          "s": 7979,
+          "e": 8415
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 8415,
+          "e": 9170
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p24.mp3",
+      "durationMs": 7889,
+      "matchRatio": 1.0,
+      "text": "Yarın için temiz çorap hazırlanır. Temiz giysi, sağlığın sessiz parçasıdır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yarın",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "için",
+          "s": 486,
+          "e": 820
+        },
+        {
+          "w": "temiz",
+          "s": 820,
+          "e": 1226
+        },
+        {
+          "w": "çorap",
+          "s": 1227,
+          "e": 1590
+        },
+        {
+          "w": "hazırlanır.",
+          "s": 1605,
+          "e": 2346
+        },
+        {
+          "w": "Temiz",
+          "s": 3575,
+          "e": 3967
+        },
+        {
+          "w": "giysi,",
+          "s": 3968,
+          "e": 4491
+        },
+        {
+          "w": "sağlığın",
+          "s": 4651,
+          "e": 5290
+        },
+        {
+          "w": "sessiz",
+          "s": 5290,
+          "e": 5813
+        },
+        {
+          "w": "parçasıdır.",
+          "s": 5813,
+          "e": 6641
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p25.mp3",
+      "durationMs": 8647,
+      "matchRatio": 1.0,
+      "text": "Gözler kapanır. Gün sağlıklı kapanır. Zeynep gülümseyerek uykuya dalar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gözler",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "kapanır.",
+          "s": 689,
+          "e": 1255
+        },
+        {
+          "w": "Gün",
+          "s": 2470,
+          "e": 2746
+        },
+        {
+          "w": "sağlıklı",
+          "s": 2747,
+          "e": 3342
+        },
+        {
+          "w": "kapanır.",
+          "s": 3343,
+          "e": 3924
+        },
+        {
+          "w": "Zeynep",
+          "s": 5145,
+          "e": 5610
+        },
+        {
+          "w": "gülümseyerek",
+          "s": 5625,
+          "e": 6395
+        },
+        {
+          "w": "uykuya",
+          "s": 6409,
+          "e": 6888
+        },
+        {
+          "w": "dalar.",
+          "s": 6889,
+          "e": 7339
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p26.mp3",
+      "durationMs": 9509,
+      "matchRatio": 1.0,
+      "text": "Pencere kısa aralanır. Temiz hava girer. Zeynep fısıldar: \"Nefes al.\" Oda ferahlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Pencere",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "kısa",
+          "s": 675,
+          "e": 994
+        },
+        {
+          "w": "aralanır.",
+          "s": 994,
+          "e": 1648
+        },
+        {
+          "w": "Temiz",
+          "s": 2863,
+          "e": 3269
+        },
+        {
+          "w": "hava",
+          "s": 3270,
+          "e": 3589
+        },
+        {
+          "w": "girer.",
+          "s": 3590,
+          "e": 4055
+        },
+        {
+          "w": "Zeynep",
+          "s": 5290,
+          "e": 5755
+        },
+        {
+          "w": "fısıldar:",
+          "s": 5755,
+          "e": 6452
+        },
+        {
+          "w": "\"Nefes",
+          "s": 6627,
+          "e": 7121
+        },
+        {
+          "w": "al.\"",
+          "s": 7122,
+          "e": 7310
+        },
+        {
+          "w": "Oda",
+          "s": 7325,
+          "e": 7543
+        },
+        {
+          "w": "ferahlar.",
+          "s": 7543,
+          "e": 8211
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p27.mp3",
+      "durationMs": 7706,
+      "matchRatio": 1.0,
+      "text": "Çantaya yedek mendil ve dolu su şişesi konur. Hazırlık, sağlığı okula taşır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çantaya",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "yedek",
+          "s": 645,
+          "e": 1008
+        },
+        {
+          "w": "mendil",
+          "s": 1023,
+          "e": 1546
+        },
+        {
+          "w": "ve",
+          "s": 1547,
+          "e": 1706
+        },
+        {
+          "w": "dolu",
+          "s": 1706,
+          "e": 1996
+        },
+        {
+          "w": "su",
+          "s": 1997,
+          "e": 2156
+        },
+        {
+          "w": "şişesi",
+          "s": 2157,
+          "e": 2607
+        },
+        {
+          "w": "konur.",
+          "s": 2608,
+          "e": 3044
+        },
+        {
+          "w": "Hazırlık,",
+          "s": 4273,
+          "e": 4883
+        },
+        {
+          "w": "sağlığı",
+          "s": 5014,
+          "e": 5566
+        },
+        {
+          "w": "okula",
+          "s": 5581,
+          "e": 6002
+        },
+        {
+          "w": "taşır.",
+          "s": 6017,
+          "e": 6482
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p28.mp3",
+      "durationMs": 10449,
+      "matchRatio": 1.0,
+      "text": "Kısa bir esneme yapılır: kollar yukarı, omuzlar iner. Zeynep nefesini sayar. Beden yumuşar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kısa",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "bir",
+          "s": 413,
+          "e": 616
+        },
+        {
+          "w": "esneme",
+          "s": 616,
+          "e": 1081
+        },
+        {
+          "w": "yapılır:",
+          "s": 1081,
+          "e": 1589
+        },
+        {
+          "w": "kollar",
+          "s": 1808,
+          "e": 2316
+        },
+        {
+          "w": "yukarı,",
+          "s": 2317,
+          "e": 2767
+        },
+        {
+          "w": "omuzlar",
+          "s": 3000,
+          "e": 3537
+        },
+        {
+          "w": "iner.",
+          "s": 3538,
+          "e": 3930
+        },
+        {
+          "w": "Zeynep",
+          "s": 5159,
+          "e": 5638
+        },
+        {
+          "w": "nefesini",
+          "s": 5683,
+          "e": 6278
+        },
+        {
+          "w": "sayar.",
+          "s": 6279,
+          "e": 6787
+        },
+        {
+          "w": "Beden",
+          "s": 8052,
+          "e": 8502
+        },
+        {
+          "w": "yumuşar.",
+          "s": 8502,
+          "e": 9141
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p29.mp3",
+      "durationMs": 8438,
+      "matchRatio": 1.0,
+      "text": "Alışkanlık kalpte yerini bulur; yarın yine tekrarlanır. İyi geceler, sağlıklı Zeynep.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Alışkanlık",
+          "s": 108,
+          "e": 776
+        },
+        {
+          "w": "kalpte",
+          "s": 776,
+          "e": 1241
+        },
+        {
+          "w": "yerini",
+          "s": 1241,
+          "e": 1604
+        },
+        {
+          "w": "bulur;",
+          "s": 1605,
+          "e": 2011
+        },
+        {
+          "w": "yarın",
+          "s": 2273,
+          "e": 2636
+        },
+        {
+          "w": "yine",
+          "s": 2637,
+          "e": 2942
+        },
+        {
+          "w": "tekrarlanır.",
+          "s": 2942,
+          "e": 3843
+        },
+        {
+          "w": "İyi",
+          "s": 5072,
+          "e": 5362
+        },
+        {
+          "w": "geceler,",
+          "s": 5363,
+          "e": 6002
+        },
+        {
+          "w": "sağlıklı",
+          "s": 6104,
+          "e": 6699
+        },
+        {
+          "w": "Zeynep.",
+          "s": 6700,
+          "e": 7194
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "audio": "tr_anasinifi_saglikli_gun/tr/audio/p30.mp3",
+      "durationMs": 7419,
+      "matchRatio": 1.0,
+      "text": "Ay odayı yumuşatır; diş fırçası dinlenir. İyi geceler, küçük bakıcı.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ay",
+          "s": 108,
+          "e": 282
+        },
+        {
+          "w": "odayı",
+          "s": 311,
+          "e": 688
+        },
+        {
+          "w": "yumuşatır;",
+          "s": 689,
+          "e": 1372
+        },
+        {
+          "w": "diş",
+          "s": 1561,
+          "e": 1924
+        },
+        {
+          "w": "fırçası",
+          "s": 1925,
+          "e": 2404
+        },
+        {
+          "w": "dinlenir.",
+          "s": 2404,
+          "e": 3029
+        },
+        {
+          "w": "İyi",
+          "s": 4200,
+          "e": 4490
+        },
+        {
+          "w": "geceler,",
+          "s": 4491,
+          "e": 5116
+        },
+        {
+          "w": "küçük",
+          "s": 5232,
+          "e": 5624
+        },
+        {
+          "w": "bakıcı.",
+          "s": 5625,
+          "e": 6148
+        }
+      ]
+    }
+  ]
+}
