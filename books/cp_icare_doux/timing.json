@@ -1,0 +1,1171 @@
+{
+  "bookId": "cp_icare_doux",
+  "language": "fr",
+  "voice": "VoxCPM2 actress_D cfg=2.0",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "cp_icare_doux/audio/p01.mp3",
+      "durationMs": 8777,
+      "matchRatio": 1.0,
+      "missing": [
+        "icare",
+        "vit",
+        "icare"
+      ],
+      "extra": [
+        "icar",
+        "vite",
+        "icar"
+      ],
+      "transcript": "Icar vite avec son père, Dédale, un inventeur brillant, ils sont retenus dans une tour haute. Icar regarde les oiseaux, moi aussi je voudrais voler.",
+      "words": [
+        {
+          "w": "Icare",
+          "s": 0,
+          "e": 200
+        },
+        {
+          "w": "vit",
+          "s": 200,
+          "e": 400
+        },
+        {
+          "w": "avec",
+          "s": 400,
+          "e": 780
+        },
+        {
+          "w": "son",
+          "s": 780,
+          "e": 960
+        },
+        {
+          "w": "père",
+          "s": 960,
+          "e": 1160
+        },
+        {
+          "w": "Dédale,",
+          "s": 1280,
+          "e": 1780
+        },
+        {
+          "w": "un",
+          "s": 1860,
+          "e": 2320
+        },
+        {
+          "w": "inventeur",
+          "s": 2320,
+          "e": 2800
+        },
+        {
+          "w": "brillant.",
+          "s": 2800,
+          "e": 3220
+        },
+        {
+          "w": "Ils",
+          "s": 3260,
+          "e": 3800
+        },
+        {
+          "w": "sont",
+          "s": 3800,
+          "e": 3980
+        },
+        {
+          "w": "retenus",
+          "s": 3980,
+          "e": 4340
+        },
+        {
+          "w": "dans",
+          "s": 4340,
+          "e": 4460
+        },
+        {
+          "w": "une",
+          "s": 4460,
+          "e": 4600
+        },
+        {
+          "w": "tour",
+          "s": 4600,
+          "e": 4760
+        },
+        {
+          "w": "haute.",
+          "s": 4760,
+          "e": 5220
+        },
+        {
+          "w": "Icare",
+          "s": 5500,
+          "e": 5940
+        },
+        {
+          "w": "regarde",
+          "s": 5940,
+          "e": 6140
+        },
+        {
+          "w": "les",
+          "s": 6140,
+          "e": 6400
+        },
+        {
+          "w": "oiseaux",
+          "s": 6400,
+          "e": 6800
+        },
+        {
+          "w": ":",
+          "s": 6800,
+          "e": 6810
+        },
+        {
+          "w": "«",
+          "s": 6810,
+          "e": 6820
+        },
+        {
+          "w": "Moi",
+          "s": 6820,
+          "e": 7240
+        },
+        {
+          "w": "aussi,",
+          "s": 7240,
+          "e": 7460
+        },
+        {
+          "w": "je",
+          "s": 7460,
+          "e": 7820
+        },
+        {
+          "w": "voudrais",
+          "s": 7820,
+          "e": 8160
+        },
+        {
+          "w": "voler.",
+          "s": 8160,
+          "e": 8460
+        },
+        {
+          "w": "»",
+          "s": 8460,
+          "e": 8777
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "cp_icare_doux/audio/p02.mp3",
+      "durationMs": 11598,
+      "matchRatio": 1.0,
+      "missing": [
+        "dedale",
+        "fabrique",
+        "deux",
+        "approche"
+      ],
+      "extra": [
+        "dalles",
+        "fabriques",
+        "tiens",
+        "approches"
+      ],
+      "transcript": "Des dalles, fabriques, de paires d'ailes, avec des plumes et de la cire. Tu pourras voler, mais reste près de moi, dit-il. Tiens, t'approches pas trop du soleil.",
+      "words": [
+        {
+          "w": "Dédale",
+          "s": 100,
+          "e": 420
+        },
+        {
+          "w": "fabrique",
+          "s": 480,
+          "e": 1100
+        },
+        {
+          "w": "deux",
+          "s": 1220,
+          "e": 1460
+        },
+        {
+          "w": "paires",
+          "s": 1460,
+          "e": 1740
+        },
+        {
+          "w": "d'ailes",
+          "s": 1740,
+          "e": 2140
+        },
+        {
+          "w": "avec",
+          "s": 2140,
+          "e": 2720
+        },
+        {
+          "w": "des",
+          "s": 2720,
+          "e": 2960
+        },
+        {
+          "w": "plumes",
+          "s": 2960,
+          "e": 3400
+        },
+        {
+          "w": "et",
+          "s": 3400,
+          "e": 3720
+        },
+        {
+          "w": "de",
+          "s": 3720,
+          "e": 3820
+        },
+        {
+          "w": "la",
+          "s": 3820,
+          "e": 3960
+        },
+        {
+          "w": "cire.",
+          "s": 3960,
+          "e": 4380
+        },
+        {
+          "w": "«",
+          "s": 4380,
+          "e": 4440
+        },
+        {
+          "w": "Tu",
+          "s": 4440,
+          "e": 4840
+        },
+        {
+          "w": "pourras",
+          "s": 4840,
+          "e": 5160
+        },
+        {
+          "w": "voler,",
+          "s": 5160,
+          "e": 5560
+        },
+        {
+          "w": "mais",
+          "s": 5560,
+          "e": 5740
+        },
+        {
+          "w": "reste",
+          "s": 5740,
+          "e": 6060
+        },
+        {
+          "w": "près",
+          "s": 6060,
+          "e": 6340
+        },
+        {
+          "w": "de",
+          "s": 6340,
+          "e": 6520
+        },
+        {
+          "w": "moi",
+          "s": 6520,
+          "e": 6720
+        },
+        {
+          "w": "»,",
+          "s": 6720,
+          "e": 6880
+        },
+        {
+          "w": "dit-il.",
+          "s": 6880,
+          "e": 7740
+        },
+        {
+          "w": "«",
+          "s": 7740,
+          "e": 7920
+        },
+        {
+          "w": "Ne",
+          "s": 7920,
+          "e": 8480
+        },
+        {
+          "w": "t'approche",
+          "s": 8480,
+          "e": 10160
+        },
+        {
+          "w": "pas",
+          "s": 10160,
+          "e": 10260
+        },
+        {
+          "w": "trop",
+          "s": 10260,
+          "e": 10440
+        },
+        {
+          "w": "du",
+          "s": 10440,
+          "e": 10600
+        },
+        {
+          "w": "soleil.",
+          "s": 10600,
+          "e": 11180
+        },
+        {
+          "w": "»",
+          "s": 11180,
+          "e": 11598
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "cp_icare_doux/audio/p03.mp3",
+      "durationMs": 8620,
+      "matchRatio": 1.0,
+      "missing": [
+        "envolent",
+        "heureux"
+      ],
+      "extra": [
+        "envolotent",
+        "1959",
+        "coarse",
+        "backside"
+      ],
+      "transcript": "Icare et son père s'envolotent au-dessus de la mer. Le vent est doux, I Icare est. 1959 coarse backside. Il oublie presque la tour derrière eux.",
+      "words": [
+        {
+          "w": "Icare",
+          "s": 0,
+          "e": 340
+        },
+        {
+          "w": "et",
+          "s": 340,
+          "e": 660
+        },
+        {
+          "w": "son",
+          "s": 660,
+          "e": 860
+        },
+        {
+          "w": "père",
+          "s": 860,
+          "e": 1140
+        },
+        {
+          "w": "s'envolent",
+          "s": 1140,
+          "e": 2300
+        },
+        {
+          "w": "au-dessus",
+          "s": 2300,
+          "e": 2680
+        },
+        {
+          "w": "de",
+          "s": 2680,
+          "e": 2840
+        },
+        {
+          "w": "la",
+          "s": 2840,
+          "e": 2920
+        },
+        {
+          "w": "mer.",
+          "s": 2920,
+          "e": 3160
+        },
+        {
+          "w": "Le",
+          "s": 3640,
+          "e": 3920
+        },
+        {
+          "w": "vent",
+          "s": 3920,
+          "e": 4180
+        },
+        {
+          "w": "est",
+          "s": 4180,
+          "e": 4380
+        },
+        {
+          "w": "doux.",
+          "s": 4380,
+          "e": 4740
+        },
+        {
+          "w": "Icare",
+          "s": 5140,
+          "e": 5520
+        },
+        {
+          "w": "est",
+          "s": 5520,
+          "e": 5820
+        },
+        {
+          "w": "heureux.",
+          "s": 6240,
+          "e": 6280
+        },
+        {
+          "w": "Il",
+          "s": 6240,
+          "e": 6720
+        },
+        {
+          "w": "oublie",
+          "s": 6720,
+          "e": 7140
+        },
+        {
+          "w": "presque",
+          "s": 7140,
+          "e": 7340
+        },
+        {
+          "w": "la",
+          "s": 7340,
+          "e": 7620
+        },
+        {
+          "w": "tour",
+          "s": 7620,
+          "e": 7820
+        },
+        {
+          "w": "derrière",
+          "s": 7820,
+          "e": 8120
+        },
+        {
+          "w": "eux.",
+          "s": 8120,
+          "e": 8440
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "cp_icare_doux/audio/p04.mp3",
+      "durationMs": 8307,
+      "matchRatio": 1.0,
+      "missing": [
+        "icare",
+        "icare"
+      ],
+      "extra": [
+        "icar",
+        "icar"
+      ],
+      "transcript": "Le soleil monte, Icar veut monter plus haut. « Attends ! » crie Dédale. Icar n'écoute pas tout de suite, la chaleur devient forte.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 80
+        },
+        {
+          "w": "soleil",
+          "s": 80,
+          "e": 380
+        },
+        {
+          "w": "monte.",
+          "s": 380,
+          "e": 560
+        },
+        {
+          "w": "Icare",
+          "s": 780,
+          "e": 1420
+        },
+        {
+          "w": "veut",
+          "s": 1420,
+          "e": 1600
+        },
+        {
+          "w": "monter",
+          "s": 1600,
+          "e": 1940
+        },
+        {
+          "w": "plus",
+          "s": 1940,
+          "e": 2140
+        },
+        {
+          "w": "haut.",
+          "s": 2140,
+          "e": 2340
+        },
+        {
+          "w": "«",
+          "s": 2340,
+          "e": 2900
+        },
+        {
+          "w": "Attends",
+          "s": 2900,
+          "e": 3300
+        },
+        {
+          "w": "!",
+          "s": 3300,
+          "e": 3350
+        },
+        {
+          "w": "»",
+          "s": 3350,
+          "e": 3400
+        },
+        {
+          "w": "crie",
+          "s": 3400,
+          "e": 3620
+        },
+        {
+          "w": "Dédale.",
+          "s": 3620,
+          "e": 4000
+        },
+        {
+          "w": "Icare",
+          "s": 4240,
+          "e": 4680
+        },
+        {
+          "w": "n'écoute",
+          "s": 4680,
+          "e": 5380
+        },
+        {
+          "w": "pas",
+          "s": 5380,
+          "e": 5520
+        },
+        {
+          "w": "tout",
+          "s": 5520,
+          "e": 5660
+        },
+        {
+          "w": "de",
+          "s": 5660,
+          "e": 5760
+        },
+        {
+          "w": "suite.",
+          "s": 5760,
+          "e": 5980
+        },
+        {
+          "w": "La",
+          "s": 6100,
+          "e": 6620
+        },
+        {
+          "w": "chaleur",
+          "s": 6620,
+          "e": 7140
+        },
+        {
+          "w": "devient",
+          "s": 7140,
+          "e": 7320
+        },
+        {
+          "w": "forte.",
+          "s": 7320,
+          "e": 7740
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "cp_icare_doux/audio/p05.mp3",
+      "durationMs": 9091,
+      "matchRatio": 1.0,
+      "missing": [
+        "icare",
+        "dedale"
+      ],
+      "extra": [
+        "icar",
+        "didal"
+      ],
+      "transcript": "La cire fond un peu. Icar sent ses ailes devenir lourdes. Didal le rattrape. Écoute, mon fils, ils descendent vers l'eau fraîche.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "cire",
+          "s": 100,
+          "e": 460
+        },
+        {
+          "w": "fond",
+          "s": 460,
+          "e": 660
+        },
+        {
+          "w": "un",
+          "s": 660,
+          "e": 820
+        },
+        {
+          "w": "peu.",
+          "s": 820,
+          "e": 1060
+        },
+        {
+          "w": "Icare",
+          "s": 1980,
+          "e": 2460
+        },
+        {
+          "w": "sent",
+          "s": 2460,
+          "e": 2740
+        },
+        {
+          "w": "ses",
+          "s": 2740,
+          "e": 2960
+        },
+        {
+          "w": "ailes",
+          "s": 2960,
+          "e": 3300
+        },
+        {
+          "w": "devenir",
+          "s": 3300,
+          "e": 3500
+        },
+        {
+          "w": "lourdes.",
+          "s": 3500,
+          "e": 4120
+        },
+        {
+          "w": "Dédale",
+          "s": 4440,
+          "e": 4920
+        },
+        {
+          "w": "le",
+          "s": 4920,
+          "e": 5180
+        },
+        {
+          "w": "rattrape",
+          "s": 5180,
+          "e": 5700
+        },
+        {
+          "w": ":",
+          "s": 5700,
+          "e": 5800
+        },
+        {
+          "w": "«",
+          "s": 5800,
+          "e": 5900
+        },
+        {
+          "w": "Écoute,",
+          "s": 5900,
+          "e": 6380
+        },
+        {
+          "w": "mon",
+          "s": 6420,
+          "e": 6640
+        },
+        {
+          "w": "fils.",
+          "s": 6640,
+          "e": 6900
+        },
+        {
+          "w": "»",
+          "s": 6900,
+          "e": 7160
+        },
+        {
+          "w": "Ils",
+          "s": 7160,
+          "e": 7520
+        },
+        {
+          "w": "descendent",
+          "s": 7520,
+          "e": 8060
+        },
+        {
+          "w": "vers",
+          "s": 8060,
+          "e": 8180
+        },
+        {
+          "w": "l'eau",
+          "s": 8180,
+          "e": 8380
+        },
+        {
+          "w": "fraîche.",
+          "s": 8380,
+          "e": 8820
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "cp_icare_doux/audio/p06.mp3",
+      "durationMs": 9587,
+      "matchRatio": 0.875,
+      "missing": [
+        "posent",
+        "une",
+        "icare",
+        "pleure",
+        "dedale",
+        "serre",
+        "moi",
+        "aussi",
+        "respecter",
+        "les",
+        "limites",
+        "icare"
+      ],
+      "extra": [
+        "assigned",
+        "peeling",
+        "iroundsaudible",
+        "ple",
+        "blocked",
+        "deda",
+        "sert",
+        "respecte",
+        "icar"
+      ],
+      "transcript": "Ils se.* assigned sur peeling plage, IroundsAUDIBLE ple blocked, j'ai eu peur, Deda le le sert. Il faut respecte. Icar comprend enfin.",
+      "words": [
+        {
+          "w": "Ils",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "se",
+          "s": 140,
+          "e": 400
+        },
+        {
+          "w": "posent",
+          "s": 400,
+          "e": 760
+        },
+        {
+          "w": "sur",
+          "s": 760,
+          "e": 980
+        },
+        {
+          "w": "une",
+          "s": 980,
+          "e": 1260
+        },
+        {
+          "w": "plage.",
+          "s": 1260,
+          "e": 1680
+        },
+        {
+          "w": "Icare",
+          "s": 1720,
+          "e": 2360
+        },
+        {
+          "w": "pleure",
+          "s": 2360,
+          "e": 2480
+        },
+        {
+          "w": ":",
+          "s": 2480,
+          "e": 2650
+        },
+        {
+          "w": "«",
+          "s": 2650,
+          "e": 2820
+        },
+        {
+          "w": "J'ai",
+          "s": 2820,
+          "e": 3280
+        },
+        {
+          "w": "eu",
+          "s": 3280,
+          "e": 3380
+        },
+        {
+          "w": "peur.",
+          "s": 3380,
+          "e": 3660
+        },
+        {
+          "w": "»",
+          "s": 3660,
+          "e": 3880
+        },
+        {
+          "w": "Dédale",
+          "s": 3880,
+          "e": 4520
+        },
+        {
+          "w": "le",
+          "s": 4520,
+          "e": 4640
+        },
+        {
+          "w": "serre",
+          "s": 4640,
+          "e": 4640
+        },
+        {
+          "w": ":",
+          "s": 4641,
+          "e": 4641
+        },
+        {
+          "w": "«",
+          "s": 4642,
+          "e": 4642
+        },
+        {
+          "w": "Moi",
+          "s": 4640,
+          "e": 4720
+        },
+        {
+          "w": "aussi.",
+          "s": 4720,
+          "e": 4960
+        },
+        {
+          "w": "Il",
+          "s": 6000,
+          "e": 6500
+        },
+        {
+          "w": "faut",
+          "s": 6500,
+          "e": 6700
+        },
+        {
+          "w": "respecter",
+          "s": 6700,
+          "e": 7820
+        },
+        {
+          "w": "les",
+          "s": 7820,
+          "e": 7886
+        },
+        {
+          "w": "limites.",
+          "s": 7886,
+          "e": 7952
+        },
+        {
+          "w": "»",
+          "s": 7952,
+          "e": 8018
+        },
+        {
+          "w": "Icare",
+          "s": 8020,
+          "e": 8520
+        },
+        {
+          "w": "comprend",
+          "s": 8520,
+          "e": 8780
+        },
+        {
+          "w": "enfin.",
+          "s": 8780,
+          "e": 9220
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "cp_icare_doux/audio/p07.mp3",
+      "durationMs": 11598,
+      "matchRatio": 0.88,
+      "missing": [
+        "icare",
+        "volera",
+        "encore",
+        "son",
+        "pere"
+      ],
+      "extra": [
+        "icar",
+        "voulait",
+        "rancrer"
+      ],
+      "transcript": "Plus tard, Icar voulait rancrer, mais prudemment. Il écoutera, regardera le soleil de loin. Le ciel reste un rêve, pas une course.",
+      "words": [
+        {
+          "w": "Plus",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "tard,",
+          "s": 140,
+          "e": 600
+        },
+        {
+          "w": "Icare",
+          "s": 800,
+          "e": 1700
+        },
+        {
+          "w": "volera",
+          "s": 1700,
+          "e": 2180
+        },
+        {
+          "w": "encore,",
+          "s": 2180,
+          "e": 2580
+        },
+        {
+          "w": "mais",
+          "s": 2580,
+          "e": 3440
+        },
+        {
+          "w": "prudemment.",
+          "s": 3440,
+          "e": 4160
+        },
+        {
+          "w": "Il",
+          "s": 4260,
+          "e": 4660
+        },
+        {
+          "w": "écoutera",
+          "s": 4660,
+          "e": 5080
+        },
+        {
+          "w": "son",
+          "s": 5080,
+          "e": 5086
+        },
+        {
+          "w": "père",
+          "s": 5086,
+          "e": 5092
+        },
+        {
+          "w": "et",
+          "s": 5092,
+          "e": 5098
+        },
+        {
+          "w": "regardera",
+          "s": 5100,
+          "e": 6880
+        },
+        {
+          "w": "le",
+          "s": 6880,
+          "e": 7040
+        },
+        {
+          "w": "soleil",
+          "s": 7040,
+          "e": 7400
+        },
+        {
+          "w": "de",
+          "s": 7400,
+          "e": 7460
+        },
+        {
+          "w": "loin.",
+          "s": 7460,
+          "e": 7680
+        },
+        {
+          "w": "Le",
+          "s": 7820,
+          "e": 8240
+        },
+        {
+          "w": "ciel",
+          "s": 8240,
+          "e": 8600
+        },
+        {
+          "w": "reste",
+          "s": 8600,
+          "e": 8880
+        },
+        {
+          "w": "un",
+          "s": 8880,
+          "e": 9100
+        },
+        {
+          "w": "rêve,",
+          "s": 9100,
+          "e": 9520
+        },
+        {
+          "w": "pas",
+          "s": 9520,
+          "e": 10700
+        },
+        {
+          "w": "une",
+          "s": 10700,
+          "e": 10880
+        },
+        {
+          "w": "course.",
+          "s": 10880,
+          "e": 11220
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "cp_icare_doux/audio/p08.mp3",
+      "durationMs": 4049,
+      "matchRatio": 1.0,
+      "missing": [
+        "ecouter",
+        "les",
+        "conseils",
+        "est",
+        "aussi",
+        "grandir",
+        "mot",
+        "magique"
+      ],
+      "extra": [
+        "approaching",
+        "cheerful",
+        "placing",
+        "negotiating",
+        "clarified",
+        "reinforce",
+        "crunchy",
+        "stubborn",
+        "moisturizingosstalk",
+        "sticks",
+        "dared",
+        "running",
+        "clear",
+        "gentlevoiceover",
+        "mustn",
+        "sufficiently",
+        "peuvent",
+        "piss",
+        "heading",
+        "pressing",
+        "combined",
+        "enjoy",
+        "transmitted",
+        "squish"
+      ],
+      "transcript": "approaching cheerful placing negotiating ?] clarified reinforce�อะไร crunchy stubborn..] moisturizingOSSTALK sticks [# dared\">..) running clear gentleVOICEOVER mustn)! [? sufficiently peuvent piss heading pressing combined [( enjoyนน transmitted squish",
+      "words": [
+        {
+          "w": "Écouter",
+          "s": 640,
+          "e": 680
+        },
+        {
+          "w": "les",
+          "s": 640,
+          "e": 1240
+        },
+        {
+          "w": "conseils,",
+          "s": 1240,
+          "e": 1280
+        },
+        {
+          "w": "c'est",
+          "s": 1240,
+          "e": 1280
+        },
+        {
+          "w": "aussi",
+          "s": 1240,
+          "e": 1280
+        },
+        {
+          "w": "grandir.",
+          "s": 1240,
+          "e": 1280
+        },
+        {
+          "w": "Mot",
+          "s": 1260,
+          "e": 1300
+        },
+        {
+          "w": "magique…",
+          "s": 1280,
+          "e": 3180
+        }
+      ]
+    }
+  ]
+}

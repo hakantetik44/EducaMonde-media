@@ -1,0 +1,1743 @@
+{
+  "bookId": "cp_tous_ensemble",
+  "language": "fr",
+  "voice": "VoxCPM2 actress_D cfg=2.0",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "cp_tous_ensemble/audio/p01.mp3",
+      "durationMs": 22361,
+      "matchRatio": 1.0,
+      "missing": [
+        "sourient",
+        "soleils",
+        "arcs",
+        "curs"
+      ],
+      "extra": [
+        "souriaient",
+        "soleil",
+        "arc",
+        "cur"
+      ],
+      "transcript": "Voici la classe de CP, un matin ensoleillé. Autour des tables, Maya, Samir, Léna, Tom et leurs camarades souriaient. Sur le mur, des dessins, soleil, arc-en-ciel, cœur. Un globe et des livres attendent sur l'étagère. Chacun a un visage différent et tous sont contents d'être ensemble.",
+      "words": [
+        {
+          "w": "Voici",
+          "s": 0,
+          "e": 340
+        },
+        {
+          "w": "la",
+          "s": 340,
+          "e": 520
+        },
+        {
+          "w": "classe",
+          "s": 520,
+          "e": 840
+        },
+        {
+          "w": "de",
+          "s": 840,
+          "e": 1080
+        },
+        {
+          "w": "CP,",
+          "s": 1080,
+          "e": 1300
+        },
+        {
+          "w": "un",
+          "s": 1560,
+          "e": 2000
+        },
+        {
+          "w": "matin",
+          "s": 2000,
+          "e": 2360
+        },
+        {
+          "w": "ensoleillé.",
+          "s": 2360,
+          "e": 3160
+        },
+        {
+          "w": "Autour",
+          "s": 3540,
+          "e": 4180
+        },
+        {
+          "w": "des",
+          "s": 4180,
+          "e": 4420
+        },
+        {
+          "w": "tables,",
+          "s": 4420,
+          "e": 4820
+        },
+        {
+          "w": "Maya,",
+          "s": 5120,
+          "e": 5860
+        },
+        {
+          "w": "Samir,",
+          "s": 6260,
+          "e": 7140
+        },
+        {
+          "w": "Léna,",
+          "s": 7300,
+          "e": 7980
+        },
+        {
+          "w": "Tom",
+          "s": 8220,
+          "e": 8820
+        },
+        {
+          "w": "et",
+          "s": 8820,
+          "e": 9260
+        },
+        {
+          "w": "leurs",
+          "s": 9260,
+          "e": 9700
+        },
+        {
+          "w": "camarades",
+          "s": 9700,
+          "e": 10440
+        },
+        {
+          "w": "sourient.",
+          "s": 10440,
+          "e": 10960
+        },
+        {
+          "w": "Sur",
+          "s": 10960,
+          "e": 11500
+        },
+        {
+          "w": "le",
+          "s": 11500,
+          "e": 11660
+        },
+        {
+          "w": "mur,",
+          "s": 11660,
+          "e": 12040
+        },
+        {
+          "w": "des",
+          "s": 12060,
+          "e": 12180
+        },
+        {
+          "w": "dessins",
+          "s": 12180,
+          "e": 12560
+        },
+        {
+          "w": ":",
+          "s": 12560,
+          "e": 12580
+        },
+        {
+          "w": "soleils,",
+          "s": 12580,
+          "e": 13080
+        },
+        {
+          "w": "arcs-en-ciel,",
+          "s": 13080,
+          "e": 13780
+        },
+        {
+          "w": "cœurs.",
+          "s": 13800,
+          "e": 14040
+        },
+        {
+          "w": "Un",
+          "s": 14360,
+          "e": 14760
+        },
+        {
+          "w": "globe",
+          "s": 14760,
+          "e": 15120
+        },
+        {
+          "w": "et",
+          "s": 15120,
+          "e": 15400
+        },
+        {
+          "w": "des",
+          "s": 15400,
+          "e": 15500
+        },
+        {
+          "w": "livres",
+          "s": 15500,
+          "e": 15820
+        },
+        {
+          "w": "attendent",
+          "s": 15820,
+          "e": 16380
+        },
+        {
+          "w": "sur",
+          "s": 16380,
+          "e": 16480
+        },
+        {
+          "w": "l’étagère.",
+          "s": 16480,
+          "e": 17040
+        },
+        {
+          "w": "Chacun",
+          "s": 17560,
+          "e": 18200
+        },
+        {
+          "w": "a",
+          "s": 18200,
+          "e": 18340
+        },
+        {
+          "w": "un",
+          "s": 18340,
+          "e": 18480
+        },
+        {
+          "w": "visage",
+          "s": 18480,
+          "e": 18980
+        },
+        {
+          "w": "différent…",
+          "s": 18980,
+          "e": 19400
+        },
+        {
+          "w": "et",
+          "s": 19400,
+          "e": 19900
+        },
+        {
+          "w": "tous",
+          "s": 19900,
+          "e": 20200
+        },
+        {
+          "w": "sont",
+          "s": 20200,
+          "e": 20460
+        },
+        {
+          "w": "contents",
+          "s": 20460,
+          "e": 20820
+        },
+        {
+          "w": "d’être",
+          "s": 20820,
+          "e": 21300
+        },
+        {
+          "w": "ensemble.",
+          "s": 21300,
+          "e": 21760
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "cp_tous_ensemble/audio/p02.mp3",
+      "durationMs": 16091,
+      "matchRatio": 1.0,
+      "missing": [
+        "tom",
+        "voyagent"
+      ],
+      "extra": [
+        "storm",
+        "voyageant"
+      ],
+      "transcript": "Samir parle français et arabe à la maison. Léna parle français et portugais. Storm apprend des mots anglais avec son papa. Aujourd'hui, ils partagent un mot chacun. Les langues voyageant dans la classe. On écoute avec curiosité, sans se moquer.",
+      "words": [
+        {
+          "w": "Samir",
+          "s": 0,
+          "e": 520
+        },
+        {
+          "w": "parle",
+          "s": 520,
+          "e": 740
+        },
+        {
+          "w": "français",
+          "s": 740,
+          "e": 1280
+        },
+        {
+          "w": "et",
+          "s": 1280,
+          "e": 1620
+        },
+        {
+          "w": "arabe",
+          "s": 1620,
+          "e": 2160
+        },
+        {
+          "w": "à",
+          "s": 2160,
+          "e": 2220
+        },
+        {
+          "w": "la",
+          "s": 2220,
+          "e": 2280
+        },
+        {
+          "w": "maison.",
+          "s": 2280,
+          "e": 2620
+        },
+        {
+          "w": "Léna",
+          "s": 2800,
+          "e": 3380
+        },
+        {
+          "w": "parle",
+          "s": 3380,
+          "e": 3720
+        },
+        {
+          "w": "français",
+          "s": 3720,
+          "e": 4240
+        },
+        {
+          "w": "et",
+          "s": 4240,
+          "e": 4560
+        },
+        {
+          "w": "portugais.",
+          "s": 4560,
+          "e": 5080
+        },
+        {
+          "w": "Tom",
+          "s": 5200,
+          "e": 5700
+        },
+        {
+          "w": "apprend",
+          "s": 5700,
+          "e": 6320
+        },
+        {
+          "w": "des",
+          "s": 6320,
+          "e": 6460
+        },
+        {
+          "w": "mots",
+          "s": 6460,
+          "e": 6640
+        },
+        {
+          "w": "anglais",
+          "s": 6640,
+          "e": 7180
+        },
+        {
+          "w": "avec",
+          "s": 7180,
+          "e": 7560
+        },
+        {
+          "w": "son",
+          "s": 7560,
+          "e": 7760
+        },
+        {
+          "w": "papa.",
+          "s": 7760,
+          "e": 8000
+        },
+        {
+          "w": "Aujourd’hui,",
+          "s": 8560,
+          "e": 9320
+        },
+        {
+          "w": "ils",
+          "s": 9320,
+          "e": 9640
+        },
+        {
+          "w": "partagent",
+          "s": 9640,
+          "e": 10260
+        },
+        {
+          "w": "un",
+          "s": 10260,
+          "e": 10380
+        },
+        {
+          "w": "mot",
+          "s": 10380,
+          "e": 10580
+        },
+        {
+          "w": "chacun.",
+          "s": 10580,
+          "e": 10840
+        },
+        {
+          "w": "Les",
+          "s": 11100,
+          "e": 11460
+        },
+        {
+          "w": "langues",
+          "s": 11460,
+          "e": 11800
+        },
+        {
+          "w": "voyagent",
+          "s": 11800,
+          "e": 12220
+        },
+        {
+          "w": "dans",
+          "s": 12220,
+          "e": 12340
+        },
+        {
+          "w": "la",
+          "s": 12340,
+          "e": 12420
+        },
+        {
+          "w": "classe.",
+          "s": 12420,
+          "e": 12780
+        },
+        {
+          "w": "On",
+          "s": 13020,
+          "e": 13460
+        },
+        {
+          "w": "écoute",
+          "s": 13460,
+          "e": 13840
+        },
+        {
+          "w": "avec",
+          "s": 13840,
+          "e": 13980
+        },
+        {
+          "w": "curiosité,",
+          "s": 13980,
+          "e": 14740
+        },
+        {
+          "w": "sans",
+          "s": 14740,
+          "e": 15200
+        },
+        {
+          "w": "se",
+          "s": 15200,
+          "e": 15380
+        },
+        {
+          "w": "moquer.",
+          "s": 15380,
+          "e": 15720
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "cp_tous_ensemble/audio/p03.mp3",
+      "durationMs": 14968,
+      "matchRatio": 1.0,
+      "missing": [
+        "hibou",
+        "dit",
+        "differents"
+      ],
+      "extra": [
+        "boudi",
+        "different"
+      ],
+      "transcript": "Certains cheveux sont bouclés, d'autres lisses, certaines peaux sont plus claires, d'autres plus foncées. Les yeux, les sourires, les voix, tout le monde est unique. Et Boudi, différent dehors, égaux en dignité. La classe hoche la tête.",
+      "words": [
+        {
+          "w": "Certains",
+          "s": 0,
+          "e": 400
+        },
+        {
+          "w": "cheveux",
+          "s": 400,
+          "e": 700
+        },
+        {
+          "w": "sont",
+          "s": 700,
+          "e": 820
+        },
+        {
+          "w": "bouclés,",
+          "s": 820,
+          "e": 1320
+        },
+        {
+          "w": "d’autres",
+          "s": 1340,
+          "e": 1900
+        },
+        {
+          "w": "lisses.",
+          "s": 1900,
+          "e": 2420
+        },
+        {
+          "w": "Certaines",
+          "s": 2940,
+          "e": 3220
+        },
+        {
+          "w": "peaux",
+          "s": 3220,
+          "e": 3540
+        },
+        {
+          "w": "sont",
+          "s": 3540,
+          "e": 3640
+        },
+        {
+          "w": "plus",
+          "s": 3640,
+          "e": 3840
+        },
+        {
+          "w": "claires,",
+          "s": 3840,
+          "e": 4260
+        },
+        {
+          "w": "d’autres",
+          "s": 4300,
+          "e": 4680
+        },
+        {
+          "w": "plus",
+          "s": 4680,
+          "e": 4940
+        },
+        {
+          "w": "foncées.",
+          "s": 4940,
+          "e": 5460
+        },
+        {
+          "w": "Les",
+          "s": 5520,
+          "e": 5960
+        },
+        {
+          "w": "yeux,",
+          "s": 5960,
+          "e": 6280
+        },
+        {
+          "w": "les",
+          "s": 6400,
+          "e": 6680
+        },
+        {
+          "w": "sourires,",
+          "s": 6680,
+          "e": 7280
+        },
+        {
+          "w": "les",
+          "s": 7320,
+          "e": 7620
+        },
+        {
+          "w": "voix",
+          "s": 7620,
+          "e": 7900
+        },
+        {
+          "w": ":",
+          "s": 7900,
+          "e": 8000
+        },
+        {
+          "w": "tout",
+          "s": 8000,
+          "e": 8280
+        },
+        {
+          "w": "le",
+          "s": 8280,
+          "e": 8460
+        },
+        {
+          "w": "monde",
+          "s": 8460,
+          "e": 8620
+        },
+        {
+          "w": "est",
+          "s": 8620,
+          "e": 8720
+        },
+        {
+          "w": "unique.",
+          "s": 8720,
+          "e": 9040
+        },
+        {
+          "w": "Hibou",
+          "s": 9320,
+          "e": 9680
+        },
+        {
+          "w": "dit",
+          "s": 9680,
+          "e": 10200
+        },
+        {
+          "w": ":",
+          "s": 10200,
+          "e": 10270
+        },
+        {
+          "w": "«",
+          "s": 10270,
+          "e": 10340
+        },
+        {
+          "w": "Différents",
+          "s": 10340,
+          "e": 11100
+        },
+        {
+          "w": "dehors,",
+          "s": 11100,
+          "e": 11860
+        },
+        {
+          "w": "égaux",
+          "s": 11860,
+          "e": 12300
+        },
+        {
+          "w": "en",
+          "s": 12300,
+          "e": 12440
+        },
+        {
+          "w": "dignité.",
+          "s": 12440,
+          "e": 12860
+        },
+        {
+          "w": "»",
+          "s": 12860,
+          "e": 13020
+        },
+        {
+          "w": "La",
+          "s": 13020,
+          "e": 13540
+        },
+        {
+          "w": "classe",
+          "s": 13540,
+          "e": 13840
+        },
+        {
+          "w": "hoche",
+          "s": 13840,
+          "e": 14200
+        },
+        {
+          "w": "la",
+          "s": 14200,
+          "e": 14240
+        },
+        {
+          "w": "tête.",
+          "s": 14240,
+          "e": 14500
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "cp_tous_ensemble/audio/p04.mp3",
+      "durationMs": 16405,
+      "matchRatio": 0.973,
+      "missing": [
+        "jeux",
+        "montre",
+        "son",
+        "normal"
+      ],
+      "extra": [
+        "jeu",
+        "mon",
+        "influenced"
+      ],
+      "transcript": "Maya aime ? Maya aime le foot, Tom aime dessiner, Lena aime lire, Samir aime la musique. Au coin jeu, chacun mon activité préférée. On découvre les goûts des autres. Aimer des choses différentes, c'est influenced. Et c'est riche.",
+      "words": [
+        {
+          "w": "Maya",
+          "s": 520,
+          "e": 760
+        },
+        {
+          "w": "aime",
+          "s": 760,
+          "e": 800
+        },
+        {
+          "w": "le",
+          "s": 760,
+          "e": 800
+        },
+        {
+          "w": "foot.",
+          "s": 760,
+          "e": 880
+        },
+        {
+          "w": "Tom",
+          "s": 1120,
+          "e": 1620
+        },
+        {
+          "w": "aime",
+          "s": 1620,
+          "e": 1820
+        },
+        {
+          "w": "dessiner.",
+          "s": 1820,
+          "e": 2460
+        },
+        {
+          "w": "Léna",
+          "s": 2880,
+          "e": 3140
+        },
+        {
+          "w": "aime",
+          "s": 3140,
+          "e": 3440
+        },
+        {
+          "w": "lire.",
+          "s": 3440,
+          "e": 3740
+        },
+        {
+          "w": "Samir",
+          "s": 4100,
+          "e": 4640
+        },
+        {
+          "w": "aime",
+          "s": 4640,
+          "e": 4780
+        },
+        {
+          "w": "la",
+          "s": 4780,
+          "e": 4900
+        },
+        {
+          "w": "musique.",
+          "s": 4900,
+          "e": 5260
+        },
+        {
+          "w": "Au",
+          "s": 5260,
+          "e": 5880
+        },
+        {
+          "w": "coin",
+          "s": 5880,
+          "e": 6180
+        },
+        {
+          "w": "jeux,",
+          "s": 6180,
+          "e": 6440
+        },
+        {
+          "w": "chacun",
+          "s": 6520,
+          "e": 7220
+        },
+        {
+          "w": "montre",
+          "s": 7220,
+          "e": 7660
+        },
+        {
+          "w": "son",
+          "s": 7660,
+          "e": 7660
+        },
+        {
+          "w": "activité",
+          "s": 7660,
+          "e": 8840
+        },
+        {
+          "w": "préférée.",
+          "s": 8840,
+          "e": 9580
+        },
+        {
+          "w": "On",
+          "s": 9580,
+          "e": 10140
+        },
+        {
+          "w": "découvre",
+          "s": 10140,
+          "e": 10800
+        },
+        {
+          "w": "les",
+          "s": 10800,
+          "e": 10900
+        },
+        {
+          "w": "goûts",
+          "s": 10900,
+          "e": 11200
+        },
+        {
+          "w": "des",
+          "s": 11200,
+          "e": 11260
+        },
+        {
+          "w": "autres.",
+          "s": 11260,
+          "e": 11580
+        },
+        {
+          "w": "Aimer",
+          "s": 12080,
+          "e": 12380
+        },
+        {
+          "w": "des",
+          "s": 12380,
+          "e": 12680
+        },
+        {
+          "w": "choses",
+          "s": 12680,
+          "e": 12940
+        },
+        {
+          "w": "différentes,",
+          "s": 12940,
+          "e": 13480
+        },
+        {
+          "w": "c’est",
+          "s": 13620,
+          "e": 14000
+        },
+        {
+          "w": "normal…",
+          "s": 14000,
+          "e": 14040
+        },
+        {
+          "w": "et",
+          "s": 14860,
+          "e": 15460
+        },
+        {
+          "w": "c’est",
+          "s": 15460,
+          "e": 15800
+        },
+        {
+          "w": "riche.",
+          "s": 15800,
+          "e": 16240
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "cp_tous_ensemble/audio/p05.mp3",
+      "durationMs": 14472,
+      "matchRatio": 1.0,
+      "missing": [
+        "hibou",
+        "parler",
+        "juste",
+        "repare"
+      ],
+      "extra": [
+        "ibu",
+        "par",
+        "justes",
+        "repart"
+      ],
+      "transcript": "Un jour, une moquerie fuse. Ibu lève la main. Stop. Ici, on respecte. On est égaux, on est une équipe. Les visages redeviennent calmes. On rappelle la règle ensemble. Se moquer blesse par les justes répart.",
+      "words": [
+        {
+          "w": "Un",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "jour,",
+          "s": 120,
+          "e": 440
+        },
+        {
+          "w": "une",
+          "s": 460,
+          "e": 720
+        },
+        {
+          "w": "moquerie",
+          "s": 720,
+          "e": 1240
+        },
+        {
+          "w": "fuse.",
+          "s": 1240,
+          "e": 1440
+        },
+        {
+          "w": "Hibou",
+          "s": 1980,
+          "e": 2560
+        },
+        {
+          "w": "lève",
+          "s": 2560,
+          "e": 2820
+        },
+        {
+          "w": "la",
+          "s": 2820,
+          "e": 2920
+        },
+        {
+          "w": "main",
+          "s": 2920,
+          "e": 3080
+        },
+        {
+          "w": ":",
+          "s": 3080,
+          "e": 3150
+        },
+        {
+          "w": "«",
+          "s": 3150,
+          "e": 3220
+        },
+        {
+          "w": "Stop.",
+          "s": 3220,
+          "e": 3760
+        },
+        {
+          "w": "Ici,",
+          "s": 4000,
+          "e": 4500
+        },
+        {
+          "w": "on",
+          "s": 4720,
+          "e": 4880
+        },
+        {
+          "w": "respecte.",
+          "s": 4880,
+          "e": 5520
+        },
+        {
+          "w": "On",
+          "s": 5750,
+          "e": 6040
+        },
+        {
+          "w": "est",
+          "s": 6040,
+          "e": 6180
+        },
+        {
+          "w": "égaux.",
+          "s": 6180,
+          "e": 6640
+        },
+        {
+          "w": "On",
+          "s": 6720,
+          "e": 6960
+        },
+        {
+          "w": "est",
+          "s": 6960,
+          "e": 7100
+        },
+        {
+          "w": "une",
+          "s": 7100,
+          "e": 7220
+        },
+        {
+          "w": "équipe.",
+          "s": 7220,
+          "e": 7720
+        },
+        {
+          "w": "»",
+          "s": 7720,
+          "e": 7740
+        },
+        {
+          "w": "Les",
+          "s": 7740,
+          "e": 8160
+        },
+        {
+          "w": "visages",
+          "s": 8160,
+          "e": 8720
+        },
+        {
+          "w": "redeviennent",
+          "s": 8720,
+          "e": 9180
+        },
+        {
+          "w": "calmes.",
+          "s": 9180,
+          "e": 9640
+        },
+        {
+          "w": "On",
+          "s": 9760,
+          "e": 10160
+        },
+        {
+          "w": "rappelle",
+          "s": 10160,
+          "e": 10440
+        },
+        {
+          "w": "la",
+          "s": 10440,
+          "e": 10740
+        },
+        {
+          "w": "règle",
+          "s": 10740,
+          "e": 11000
+        },
+        {
+          "w": "ensemble.",
+          "s": 11000,
+          "e": 11260
+        },
+        {
+          "w": "Se",
+          "s": 11620,
+          "e": 11980
+        },
+        {
+          "w": "moquer",
+          "s": 11980,
+          "e": 12320
+        },
+        {
+          "w": "blesse",
+          "s": 12320,
+          "e": 12760
+        },
+        {
+          "w": ";",
+          "s": 12760,
+          "e": 12760
+        },
+        {
+          "w": "parler",
+          "s": 12760,
+          "e": 13160
+        },
+        {
+          "w": "juste",
+          "s": 13340,
+          "e": 13780
+        },
+        {
+          "w": "répare.",
+          "s": 13780,
+          "e": 14100
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "cp_tous_ensemble/audio/p06.mp3",
+      "durationMs": 16509,
+      "matchRatio": 1.0,
+      "missing": [
+        "tabliers",
+        "blancs",
+        "pots"
+      ],
+      "extra": [
+        "tablieres",
+        "blanches",
+        "potes"
+      ],
+      "transcript": "La classe peint une grande fresque, un arc-en-ciel, un soleil, des cœurs. Tablières blanches, potes de peinture au sol, pinceaux partout. Chaque enfant ajoute sa couleur. Le mur devient une œuvre commune. Ensemble, on a créé quelque chose de plus beau.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "classe",
+          "s": 120,
+          "e": 380
+        },
+        {
+          "w": "peint",
+          "s": 380,
+          "e": 760
+        },
+        {
+          "w": "une",
+          "s": 760,
+          "e": 840
+        },
+        {
+          "w": "grande",
+          "s": 840,
+          "e": 1080
+        },
+        {
+          "w": "fresque",
+          "s": 1080,
+          "e": 1620
+        },
+        {
+          "w": ":",
+          "s": 1620,
+          "e": 1640
+        },
+        {
+          "w": "un",
+          "s": 1640,
+          "e": 1940
+        },
+        {
+          "w": "arc-en-ciel,",
+          "s": 1940,
+          "e": 2700
+        },
+        {
+          "w": "un",
+          "s": 2720,
+          "e": 2960
+        },
+        {
+          "w": "soleil,",
+          "s": 2960,
+          "e": 3500
+        },
+        {
+          "w": "des",
+          "s": 3520,
+          "e": 3800
+        },
+        {
+          "w": "cœurs.",
+          "s": 3800,
+          "e": 4220
+        },
+        {
+          "w": "Tabliers",
+          "s": 4900,
+          "e": 5400
+        },
+        {
+          "w": "blancs,",
+          "s": 5400,
+          "e": 5900
+        },
+        {
+          "w": "pots",
+          "s": 6080,
+          "e": 6500
+        },
+        {
+          "w": "de",
+          "s": 6500,
+          "e": 6580
+        },
+        {
+          "w": "peinture",
+          "s": 6580,
+          "e": 7220
+        },
+        {
+          "w": "au",
+          "s": 7220,
+          "e": 7360
+        },
+        {
+          "w": "sol,",
+          "s": 7360,
+          "e": 7680
+        },
+        {
+          "w": "pinceaux",
+          "s": 7940,
+          "e": 8500
+        },
+        {
+          "w": "partout",
+          "s": 8500,
+          "e": 8740
+        },
+        {
+          "w": "!",
+          "s": 8740,
+          "e": 9320
+        },
+        {
+          "w": "Chaque",
+          "s": 9320,
+          "e": 9820
+        },
+        {
+          "w": "enfant",
+          "s": 9820,
+          "e": 10040
+        },
+        {
+          "w": "ajoute",
+          "s": 10040,
+          "e": 10480
+        },
+        {
+          "w": "sa",
+          "s": 10480,
+          "e": 10580
+        },
+        {
+          "w": "couleur.",
+          "s": 10580,
+          "e": 10860
+        },
+        {
+          "w": "Le",
+          "s": 11000,
+          "e": 11480
+        },
+        {
+          "w": "mur",
+          "s": 11480,
+          "e": 11680
+        },
+        {
+          "w": "devient",
+          "s": 11680,
+          "e": 11900
+        },
+        {
+          "w": "une",
+          "s": 11900,
+          "e": 12140
+        },
+        {
+          "w": "œuvre",
+          "s": 12140,
+          "e": 12380
+        },
+        {
+          "w": "commune.",
+          "s": 12380,
+          "e": 12920
+        },
+        {
+          "w": "Ensemble,",
+          "s": 13680,
+          "e": 14180
+        },
+        {
+          "w": "on",
+          "s": 14180,
+          "e": 14680
+        },
+        {
+          "w": "a",
+          "s": 14680,
+          "e": 14840
+        },
+        {
+          "w": "créé",
+          "s": 14840,
+          "e": 15160
+        },
+        {
+          "w": "quelque",
+          "s": 15160,
+          "e": 15340
+        },
+        {
+          "w": "chose",
+          "s": 15340,
+          "e": 15640
+        },
+        {
+          "w": "de",
+          "s": 15640,
+          "e": 15740
+        },
+        {
+          "w": "plus",
+          "s": 15740,
+          "e": 15860
+        },
+        {
+          "w": "beau.",
+          "s": 15860,
+          "e": 16140
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "cp_tous_ensemble/audio/p07.mp3",
+      "durationMs": 15438,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "À la cantine, on goûte des plats du monde. Riz, légumes, pain. Merci se dit en plusieurs langues. On rit en essayant les sons nouveaux. Partager un repas, c'est aussi partager la culture des familles.",
+      "words": [
+        {
+          "w": "À",
+          "s": 0,
+          "e": 80
+        },
+        {
+          "w": "la",
+          "s": 80,
+          "e": 140
+        },
+        {
+          "w": "cantine,",
+          "s": 140,
+          "e": 1060
+        },
+        {
+          "w": "on",
+          "s": 1080,
+          "e": 1820
+        },
+        {
+          "w": "goûte",
+          "s": 1820,
+          "e": 2440
+        },
+        {
+          "w": "des",
+          "s": 2440,
+          "e": 2780
+        },
+        {
+          "w": "plats",
+          "s": 2780,
+          "e": 3040
+        },
+        {
+          "w": "du",
+          "s": 3040,
+          "e": 3240
+        },
+        {
+          "w": "monde.",
+          "s": 3240,
+          "e": 3620
+        },
+        {
+          "w": "Riz,",
+          "s": 5200,
+          "e": 5760
+        },
+        {
+          "w": "légumes,",
+          "s": 5760,
+          "e": 6320
+        },
+        {
+          "w": "pain…",
+          "s": 6380,
+          "e": 6780
+        },
+        {
+          "w": "«",
+          "s": 6780,
+          "e": 7120
+        },
+        {
+          "w": "Merci",
+          "s": 7120,
+          "e": 7640
+        },
+        {
+          "w": "»",
+          "s": 7640,
+          "e": 7640
+        },
+        {
+          "w": "se",
+          "s": 7640,
+          "e": 7820
+        },
+        {
+          "w": "dit",
+          "s": 7820,
+          "e": 8000
+        },
+        {
+          "w": "en",
+          "s": 8000,
+          "e": 8200
+        },
+        {
+          "w": "plusieurs",
+          "s": 8200,
+          "e": 8380
+        },
+        {
+          "w": "langues.",
+          "s": 8380,
+          "e": 8860
+        },
+        {
+          "w": "On",
+          "s": 8900,
+          "e": 9280
+        },
+        {
+          "w": "rit",
+          "s": 9280,
+          "e": 9500
+        },
+        {
+          "w": "en",
+          "s": 9500,
+          "e": 9620
+        },
+        {
+          "w": "essayant",
+          "s": 9620,
+          "e": 10020
+        },
+        {
+          "w": "les",
+          "s": 10020,
+          "e": 10080
+        },
+        {
+          "w": "sons",
+          "s": 10080,
+          "e": 10280
+        },
+        {
+          "w": "nouveaux.",
+          "s": 10280,
+          "e": 10560
+        },
+        {
+          "w": "Partager",
+          "s": 11080,
+          "e": 11640
+        },
+        {
+          "w": "un",
+          "s": 11640,
+          "e": 11840
+        },
+        {
+          "w": "repas,",
+          "s": 11840,
+          "e": 12380
+        },
+        {
+          "w": "c’est",
+          "s": 12380,
+          "e": 13040
+        },
+        {
+          "w": "aussi",
+          "s": 13040,
+          "e": 13200
+        },
+        {
+          "w": "partager",
+          "s": 13200,
+          "e": 13620
+        },
+        {
+          "w": "la",
+          "s": 13620,
+          "e": 14000
+        },
+        {
+          "w": "culture",
+          "s": 14000,
+          "e": 14320
+        },
+        {
+          "w": "des",
+          "s": 14320,
+          "e": 14600
+        },
+        {
+          "w": "familles.",
+          "s": 14600,
+          "e": 15060
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "cp_tous_ensemble/audio/p08.mp3",
+      "durationMs": 15595,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [
+        "clampee"
+      ],
+      "transcript": "Différents et ensemble, c'est ça, vivre en République à hauteur d'enfant. Respect, égalité, solidarité. La classe clampée se regroupe pour une photo. Bravo CP ! Demain, on continuera à prendre soin les uns des autres.",
+      "words": [
+        {
+          "w": "Différents,",
+          "s": 0,
+          "e": 600
+        },
+        {
+          "w": "et",
+          "s": 600,
+          "e": 720
+        },
+        {
+          "w": "ensemble.",
+          "s": 720,
+          "e": 1120
+        },
+        {
+          "w": "C’est",
+          "s": 1420,
+          "e": 2020
+        },
+        {
+          "w": "ça,",
+          "s": 2020,
+          "e": 2120
+        },
+        {
+          "w": "vivre",
+          "s": 2220,
+          "e": 2800
+        },
+        {
+          "w": "en",
+          "s": 2800,
+          "e": 3040
+        },
+        {
+          "w": "République",
+          "s": 3040,
+          "e": 3300
+        },
+        {
+          "w": "à",
+          "s": 3300,
+          "e": 3640
+        },
+        {
+          "w": "hauteur",
+          "s": 3640,
+          "e": 3940
+        },
+        {
+          "w": "d’enfant",
+          "s": 3940,
+          "e": 4380
+        },
+        {
+          "w": ":",
+          "s": 4380,
+          "e": 4480
+        },
+        {
+          "w": "respect,",
+          "s": 4480,
+          "e": 5080
+        },
+        {
+          "w": "égalité,",
+          "s": 5340,
+          "e": 6200
+        },
+        {
+          "w": "solidarité.",
+          "s": 6320,
+          "e": 7300
+        },
+        {
+          "w": "La",
+          "s": 7460,
+          "e": 7840
+        },
+        {
+          "w": "classe",
+          "s": 7840,
+          "e": 8160
+        },
+        {
+          "w": "se",
+          "s": 8360,
+          "e": 8400
+        },
+        {
+          "w": "regroupe",
+          "s": 8360,
+          "e": 8740
+        },
+        {
+          "w": "pour",
+          "s": 8740,
+          "e": 8880
+        },
+        {
+          "w": "une",
+          "s": 8880,
+          "e": 9020
+        },
+        {
+          "w": "photo.",
+          "s": 9020,
+          "e": 9340
+        },
+        {
+          "w": "Bravo,",
+          "s": 9660,
+          "e": 10260
+        },
+        {
+          "w": "CP",
+          "s": 10260,
+          "e": 10620
+        },
+        {
+          "w": "!",
+          "s": 10620,
+          "e": 11480
+        },
+        {
+          "w": "Demain,",
+          "s": 11480,
+          "e": 11900
+        },
+        {
+          "w": "on",
+          "s": 11900,
+          "e": 12300
+        },
+        {
+          "w": "continuera",
+          "s": 12300,
+          "e": 13140
+        },
+        {
+          "w": "à",
+          "s": 13140,
+          "e": 13300
+        },
+        {
+          "w": "prendre",
+          "s": 13300,
+          "e": 13620
+        },
+        {
+          "w": "soin",
+          "s": 13620,
+          "e": 14260
+        },
+        {
+          "w": "les",
+          "s": 14260,
+          "e": 14620
+        },
+        {
+          "w": "uns",
+          "s": 14620,
+          "e": 14800
+        },
+        {
+          "w": "des",
+          "s": 14800,
+          "e": 14980
+        },
+        {
+          "w": "autres.",
+          "s": 14980,
+          "e": 15260
+        }
+      ]
+    }
+  ]
+}

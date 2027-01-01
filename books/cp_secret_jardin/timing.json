@@ -1,0 +1,976 @@
+{
+  "bookId": "cp_secret_jardin",
+  "language": "fr",
+  "voice": "VoxCPM2 actress_D cfg=2.0",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "cp_secret_jardin/audio/p01.mp3",
+      "durationMs": 11755,
+      "matchRatio": 0.8846,
+      "missing": [
+        "emma",
+        "lui",
+        "glisse",
+        "emma",
+        "ouvre"
+      ],
+      "extra": [
+        "seasoned",
+        "reminded",
+        "sunk",
+        "amour"
+      ],
+      "transcript": "aime la seasoned la bibliothèque de l'école un jour le bibliothécaire reminded il y a sunk j'ai un jardin secret derrière le mur amour grand les yeux",
+      "words": [
+        {
+          "w": "Emma",
+          "s": 0,
+          "e": 0
+        },
+        {
+          "w": "aime",
+          "s": 0,
+          "e": 840
+        },
+        {
+          "w": "la",
+          "s": 1700,
+          "e": 1740
+        },
+        {
+          "w": "bibliothèque",
+          "s": 1700,
+          "e": 2480
+        },
+        {
+          "w": "de",
+          "s": 2480,
+          "e": 2760
+        },
+        {
+          "w": "l'école.",
+          "s": 2760,
+          "e": 3100
+        },
+        {
+          "w": "Un",
+          "s": 3100,
+          "e": 4100
+        },
+        {
+          "w": "jour,",
+          "s": 4100,
+          "e": 4400
+        },
+        {
+          "w": "le",
+          "s": 4400,
+          "e": 4520
+        },
+        {
+          "w": "bibliothécaire",
+          "s": 4520,
+          "e": 5620
+        },
+        {
+          "w": "lui",
+          "s": 5620,
+          "e": 5620
+        },
+        {
+          "w": "glisse",
+          "s": 5620,
+          "e": 5820
+        },
+        {
+          "w": ":",
+          "s": 5820,
+          "e": 5820
+        },
+        {
+          "w": "«",
+          "s": 5821,
+          "e": 5821
+        },
+        {
+          "w": "Il",
+          "s": 5820,
+          "e": 6460
+        },
+        {
+          "w": "y",
+          "s": 6460,
+          "e": 6960
+        },
+        {
+          "w": "a",
+          "s": 6960,
+          "e": 7000
+        },
+        {
+          "w": "un",
+          "s": 7120,
+          "e": 7160
+        },
+        {
+          "w": "jardin",
+          "s": 7120,
+          "e": 7520
+        },
+        {
+          "w": "secret",
+          "s": 7520,
+          "e": 7780
+        },
+        {
+          "w": "derrière",
+          "s": 7780,
+          "e": 8140
+        },
+        {
+          "w": "le",
+          "s": 8140,
+          "e": 8420
+        },
+        {
+          "w": "mur.",
+          "s": 8420,
+          "e": 8640
+        },
+        {
+          "w": "»",
+          "s": 8640,
+          "e": 8640
+        },
+        {
+          "w": "Emma",
+          "s": 8641,
+          "e": 8641
+        },
+        {
+          "w": "ouvre",
+          "s": 8640,
+          "e": 9980
+        },
+        {
+          "w": "grand",
+          "s": 9980,
+          "e": 10440
+        },
+        {
+          "w": "les",
+          "s": 10440,
+          "e": 11020
+        },
+        {
+          "w": "yeux.",
+          "s": 11020,
+          "e": 11420
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "cp_secret_jardin/audio/p02.mp3",
+      "durationMs": 8438,
+      "matchRatio": 1.0,
+      "missing": [
+        "criii"
+      ],
+      "extra": [
+        "crie"
+      ],
+      "transcript": "Après les cours, Emma cherche, derrière le lierre, une petite porte en bois. Elle pousse doucement, crie.",
+      "words": [
+        {
+          "w": "Après",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "les",
+          "s": 160,
+          "e": 300
+        },
+        {
+          "w": "cours,",
+          "s": 300,
+          "e": 580
+        },
+        {
+          "w": "Emma",
+          "s": 740,
+          "e": 1120
+        },
+        {
+          "w": "cherche.",
+          "s": 1120,
+          "e": 1660
+        },
+        {
+          "w": "Derrière",
+          "s": 1840,
+          "e": 2260
+        },
+        {
+          "w": "le",
+          "s": 2260,
+          "e": 2500
+        },
+        {
+          "w": "lierre,",
+          "s": 2500,
+          "e": 2940
+        },
+        {
+          "w": "une",
+          "s": 2960,
+          "e": 3280
+        },
+        {
+          "w": "petite",
+          "s": 3280,
+          "e": 3580
+        },
+        {
+          "w": "porte",
+          "s": 3580,
+          "e": 3820
+        },
+        {
+          "w": "en",
+          "s": 3820,
+          "e": 4000
+        },
+        {
+          "w": "bois.",
+          "s": 4000,
+          "e": 4200
+        },
+        {
+          "w": "Elle",
+          "s": 4320,
+          "e": 4800
+        },
+        {
+          "w": "pousse",
+          "s": 4800,
+          "e": 5200
+        },
+        {
+          "w": "doucement",
+          "s": 5200,
+          "e": 5700
+        },
+        {
+          "w": ":",
+          "s": 5700,
+          "e": 5820
+        },
+        {
+          "w": "criii…",
+          "s": 5820,
+          "e": 6600
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "cp_secret_jardin/audio/p03.mp3",
+      "durationMs": 9587,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Un jardin immense, des tournesols plus hauts qu'elle, un papillon. Orange se pose sur son nez. Emma éclate de rire.",
+      "words": [
+        {
+          "w": "Un",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "jardin",
+          "s": 120,
+          "e": 600
+        },
+        {
+          "w": "immense",
+          "s": 600,
+          "e": 860
+        },
+        {
+          "w": "!",
+          "s": 860,
+          "e": 1200
+        },
+        {
+          "w": "Des",
+          "s": 1200,
+          "e": 1840
+        },
+        {
+          "w": "tournesols",
+          "s": 1840,
+          "e": 2440
+        },
+        {
+          "w": "plus",
+          "s": 2440,
+          "e": 2660
+        },
+        {
+          "w": "hauts",
+          "s": 2660,
+          "e": 3080
+        },
+        {
+          "w": "qu'elle.",
+          "s": 3080,
+          "e": 3280
+        },
+        {
+          "w": "Un",
+          "s": 3420,
+          "e": 3820
+        },
+        {
+          "w": "papillon",
+          "s": 3820,
+          "e": 4500
+        },
+        {
+          "w": "orange",
+          "s": 5100,
+          "e": 5640
+        },
+        {
+          "w": "se",
+          "s": 5640,
+          "e": 5980
+        },
+        {
+          "w": "pose",
+          "s": 5980,
+          "e": 6260
+        },
+        {
+          "w": "sur",
+          "s": 6260,
+          "e": 6440
+        },
+        {
+          "w": "son",
+          "s": 6440,
+          "e": 6660
+        },
+        {
+          "w": "nez.",
+          "s": 6660,
+          "e": 6920
+        },
+        {
+          "w": "Emma",
+          "s": 7840,
+          "e": 8380
+        },
+        {
+          "w": "éclate",
+          "s": 8380,
+          "e": 8920
+        },
+        {
+          "w": "de",
+          "s": 8920,
+          "e": 9000
+        },
+        {
+          "w": "rire.",
+          "s": 9000,
+          "e": 9360
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "cp_secret_jardin/audio/p04.mp3",
+      "durationMs": 10971,
+      "matchRatio": 0.9524,
+      "missing": [
+        "sur",
+        "attend"
+      ],
+      "extra": [
+        "temps"
+      ],
+      "transcript": "Un banc, un carnet à temps. Première page, lis avec tes yeux et avec ton cœur. Emma reconnaît l'écriture du bibliothécaire.",
+      "words": [
+        {
+          "w": "Sur",
+          "s": 0,
+          "e": 0
+        },
+        {
+          "w": "un",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "banc,",
+          "s": 140,
+          "e": 320
+        },
+        {
+          "w": "un",
+          "s": 540,
+          "e": 1040
+        },
+        {
+          "w": "carnet",
+          "s": 1040,
+          "e": 1420
+        },
+        {
+          "w": "attend.",
+          "s": 1420,
+          "e": 1500
+        },
+        {
+          "w": "Première",
+          "s": 2220,
+          "e": 2820
+        },
+        {
+          "w": "page",
+          "s": 2820,
+          "e": 3140
+        },
+        {
+          "w": ":",
+          "s": 3140,
+          "e": 3260
+        },
+        {
+          "w": "«",
+          "s": 3260,
+          "e": 3380
+        },
+        {
+          "w": "Lis",
+          "s": 3380,
+          "e": 4140
+        },
+        {
+          "w": "avec",
+          "s": 4140,
+          "e": 4680
+        },
+        {
+          "w": "tes",
+          "s": 4680,
+          "e": 4980
+        },
+        {
+          "w": "yeux",
+          "s": 4980,
+          "e": 5280
+        },
+        {
+          "w": "et",
+          "s": 5280,
+          "e": 5700
+        },
+        {
+          "w": "avec",
+          "s": 5700,
+          "e": 5940
+        },
+        {
+          "w": "ton",
+          "s": 5940,
+          "e": 6120
+        },
+        {
+          "w": "cœur.",
+          "s": 6120,
+          "e": 6380
+        },
+        {
+          "w": "»",
+          "s": 6380,
+          "e": 6600
+        },
+        {
+          "w": "Emma",
+          "s": 6600,
+          "e": 7080
+        },
+        {
+          "w": "reconnaît",
+          "s": 7080,
+          "e": 8340
+        },
+        {
+          "w": "l'écriture",
+          "s": 8340,
+          "e": 9460
+        },
+        {
+          "w": "du",
+          "s": 9460,
+          "e": 9580
+        },
+        {
+          "w": "bibliothécaire.",
+          "s": 9580,
+          "e": 10620
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "cp_secret_jardin/audio/p05.mp3",
+      "durationMs": 10057,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Emma lit, à voix basse, une fable. Une abeille s'approche, comme pour écouter. « Les mots nourrissent aussi », dit une voix derrière elle.",
+      "words": [
+        {
+          "w": "Emma",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "lit",
+          "s": 120,
+          "e": 340
+        },
+        {
+          "w": "à",
+          "s": 580,
+          "e": 840
+        },
+        {
+          "w": "voix",
+          "s": 840,
+          "e": 1060
+        },
+        {
+          "w": "basse",
+          "s": 1060,
+          "e": 1600
+        },
+        {
+          "w": "une",
+          "s": 1600,
+          "e": 2020
+        },
+        {
+          "w": "fable.",
+          "s": 2020,
+          "e": 2460
+        },
+        {
+          "w": "Une",
+          "s": 2860,
+          "e": 3180
+        },
+        {
+          "w": "abeille",
+          "s": 3180,
+          "e": 3500
+        },
+        {
+          "w": "s'approche,",
+          "s": 3500,
+          "e": 4120
+        },
+        {
+          "w": "comme",
+          "s": 4120,
+          "e": 4440
+        },
+        {
+          "w": "pour",
+          "s": 4440,
+          "e": 4600
+        },
+        {
+          "w": "écouter.",
+          "s": 4600,
+          "e": 5000
+        },
+        {
+          "w": "«",
+          "s": 5000,
+          "e": 5520
+        },
+        {
+          "w": "Les",
+          "s": 5520,
+          "e": 5660
+        },
+        {
+          "w": "mots",
+          "s": 5660,
+          "e": 6000
+        },
+        {
+          "w": "nourrissent",
+          "s": 6000,
+          "e": 7140
+        },
+        {
+          "w": "aussi",
+          "s": 7140,
+          "e": 7460
+        },
+        {
+          "w": "»,",
+          "s": 7460,
+          "e": 7780
+        },
+        {
+          "w": "dit",
+          "s": 7780,
+          "e": 8660
+        },
+        {
+          "w": "une",
+          "s": 8660,
+          "e": 8860
+        },
+        {
+          "w": "voix",
+          "s": 8860,
+          "e": 9060
+        },
+        {
+          "w": "derrière",
+          "s": 9060,
+          "e": 9300
+        },
+        {
+          "w": "elle.",
+          "s": 9300,
+          "e": 9680
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "cp_secret_jardin/audio/p06.mp3",
+      "durationMs": 9848,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le bibliothécaire arrive avec deux tasses de jus. « Ce jardin est pour ceux qui aiment lire », explique-t-il. Emma promet de revenir chaque semaine.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "bibliothécaire",
+          "s": 100,
+          "e": 1120
+        },
+        {
+          "w": "arrive",
+          "s": 1120,
+          "e": 1520
+        },
+        {
+          "w": "avec",
+          "s": 1520,
+          "e": 1840
+        },
+        {
+          "w": "deux",
+          "s": 1840,
+          "e": 2120
+        },
+        {
+          "w": "tasses",
+          "s": 2120,
+          "e": 2480
+        },
+        {
+          "w": "de",
+          "s": 2480,
+          "e": 2560
+        },
+        {
+          "w": "jus.",
+          "s": 2560,
+          "e": 2800
+        },
+        {
+          "w": "«",
+          "s": 2800,
+          "e": 3260
+        },
+        {
+          "w": "Ce",
+          "s": 3260,
+          "e": 3380
+        },
+        {
+          "w": "jardin",
+          "s": 3380,
+          "e": 3920
+        },
+        {
+          "w": "est",
+          "s": 3920,
+          "e": 4060
+        },
+        {
+          "w": "pour",
+          "s": 4060,
+          "e": 4220
+        },
+        {
+          "w": "ceux",
+          "s": 4220,
+          "e": 4380
+        },
+        {
+          "w": "qui",
+          "s": 4380,
+          "e": 4560
+        },
+        {
+          "w": "aiment",
+          "s": 4560,
+          "e": 4700
+        },
+        {
+          "w": "lire",
+          "s": 4700,
+          "e": 4900
+        },
+        {
+          "w": "»,",
+          "s": 4900,
+          "e": 5160
+        },
+        {
+          "w": "explique-t-il.",
+          "s": 5160,
+          "e": 6320
+        },
+        {
+          "w": "Emma",
+          "s": 6380,
+          "e": 6840
+        },
+        {
+          "w": "promet",
+          "s": 6840,
+          "e": 7220
+        },
+        {
+          "w": "de",
+          "s": 7220,
+          "e": 7460
+        },
+        {
+          "w": "revenir",
+          "s": 7460,
+          "e": 7780
+        },
+        {
+          "w": "chaque",
+          "s": 7780,
+          "e": 8100
+        },
+        {
+          "w": "semaine.",
+          "s": 8100,
+          "e": 8460
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "cp_secret_jardin/audio/p07.mp3",
+      "durationMs": 6870,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Emma a écrit son prénom dans le carnet, elle ajoute. Merci pour le secret. Elle se sent grande, responsable, heureuse.",
+      "words": [
+        {
+          "w": "Emma",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "écrit",
+          "s": 260,
+          "e": 420
+        },
+        {
+          "w": "son",
+          "s": 420,
+          "e": 620
+        },
+        {
+          "w": "prénom",
+          "s": 620,
+          "e": 1000
+        },
+        {
+          "w": "dans",
+          "s": 1000,
+          "e": 1180
+        },
+        {
+          "w": "le",
+          "s": 1180,
+          "e": 1260
+        },
+        {
+          "w": "carnet.",
+          "s": 1260,
+          "e": 1700
+        },
+        {
+          "w": "Elle",
+          "s": 1740,
+          "e": 1880
+        },
+        {
+          "w": "ajoute",
+          "s": 1880,
+          "e": 2280
+        },
+        {
+          "w": ":",
+          "s": 2280,
+          "e": 2320
+        },
+        {
+          "w": "«",
+          "s": 2320,
+          "e": 2360
+        },
+        {
+          "w": "Merci",
+          "s": 2360,
+          "e": 2720
+        },
+        {
+          "w": "pour",
+          "s": 2720,
+          "e": 2900
+        },
+        {
+          "w": "le",
+          "s": 2900,
+          "e": 3020
+        },
+        {
+          "w": "secret.",
+          "s": 3020,
+          "e": 3300
+        },
+        {
+          "w": "»",
+          "s": 3300,
+          "e": 3660
+        },
+        {
+          "w": "Elle",
+          "s": 3660,
+          "e": 4020
+        },
+        {
+          "w": "se",
+          "s": 4020,
+          "e": 4140
+        },
+        {
+          "w": "sent",
+          "s": 4140,
+          "e": 4380
+        },
+        {
+          "w": "grande,",
+          "s": 4380,
+          "e": 4640
+        },
+        {
+          "w": "responsable,",
+          "s": 4820,
+          "e": 5860
+        },
+        {
+          "w": "heureuse.",
+          "s": 5880,
+          "e": 6600
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "cp_secret_jardin/audio/p08.mp3",
+      "durationMs": 3866,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Un livre peut ouvrir une porte invisible. Mot magique ?",
+      "words": [
+        {
+          "w": "Un",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "livre",
+          "s": 100,
+          "e": 320
+        },
+        {
+          "w": "peut",
+          "s": 320,
+          "e": 520
+        },
+        {
+          "w": "ouvrir",
+          "s": 520,
+          "e": 1120
+        },
+        {
+          "w": "une",
+          "s": 1120,
+          "e": 1320
+        },
+        {
+          "w": "porte",
+          "s": 1320,
+          "e": 1540
+        },
+        {
+          "w": "invisible.",
+          "s": 1540,
+          "e": 2060
+        },
+        {
+          "w": "Mot",
+          "s": 2700,
+          "e": 3140
+        },
+        {
+          "w": "magique…",
+          "s": 3140,
+          "e": 3580
+        }
+      ]
+    }
+  ]
+}

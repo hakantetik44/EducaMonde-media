@@ -1,0 +1,2444 @@
+{
+  "bookId": "cp_syllabes_pont",
+  "language": "fr",
+  "voice": "VoxCPM2 actress_D cfg=2.0",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "cp_syllabes_pont/audio/p01.mp3",
+      "durationMs": 15856,
+      "matchRatio": 0.9487,
+      "missing": [
+        "suit",
+        "classe",
+        "pont",
+        "attend",
+        "pour",
+        "traverser",
+        "salive"
+      ],
+      "extra": [
+        "sue",
+        "queue",
+        "pan",
+        "traverse",
+        "salle"
+      ],
+      "transcript": "Tom sue la queue jusqu'au petit ruisseau derrière l'école. Un pan en bois, avec des planches écrites en grosses lettres. Traversé, on lit planche par planche, explique la maîtresse. Tom avale sa salle, il veut y arriver.",
+      "words": [
+        {
+          "w": "Tom",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "suit",
+          "s": 160,
+          "e": 340
+        },
+        {
+          "w": "la",
+          "s": 340,
+          "e": 500
+        },
+        {
+          "w": "classe",
+          "s": 500,
+          "e": 620
+        },
+        {
+          "w": "jusqu’au",
+          "s": 620,
+          "e": 1560
+        },
+        {
+          "w": "petit",
+          "s": 1560,
+          "e": 1760
+        },
+        {
+          "w": "ruisseau",
+          "s": 1760,
+          "e": 2280
+        },
+        {
+          "w": "derrière",
+          "s": 2280,
+          "e": 2480
+        },
+        {
+          "w": "l’école.",
+          "s": 2480,
+          "e": 2860
+        },
+        {
+          "w": "Un",
+          "s": 3200,
+          "e": 3640
+        },
+        {
+          "w": "pont",
+          "s": 3640,
+          "e": 3960
+        },
+        {
+          "w": "en",
+          "s": 3960,
+          "e": 4240
+        },
+        {
+          "w": "bois",
+          "s": 4240,
+          "e": 4420
+        },
+        {
+          "w": "l’attend,",
+          "s": 4420,
+          "e": 4500
+        },
+        {
+          "w": "avec",
+          "s": 4500,
+          "e": 5280
+        },
+        {
+          "w": "des",
+          "s": 5280,
+          "e": 5640
+        },
+        {
+          "w": "planches",
+          "s": 5640,
+          "e": 6060
+        },
+        {
+          "w": "écrites",
+          "s": 6060,
+          "e": 6440
+        },
+        {
+          "w": "en",
+          "s": 6440,
+          "e": 6680
+        },
+        {
+          "w": "grosses",
+          "s": 6680,
+          "e": 7160
+        },
+        {
+          "w": "lettres.",
+          "s": 7160,
+          "e": 7580
+        },
+        {
+          "w": "«",
+          "s": 7580,
+          "e": 8000
+        },
+        {
+          "w": "Pour",
+          "s": 8000,
+          "e": 8420
+        },
+        {
+          "w": "traverser,",
+          "s": 8420,
+          "e": 8980
+        },
+        {
+          "w": "on",
+          "s": 8980,
+          "e": 9540
+        },
+        {
+          "w": "lit",
+          "s": 9540,
+          "e": 9940
+        },
+        {
+          "w": "planche",
+          "s": 9940,
+          "e": 10380
+        },
+        {
+          "w": "par",
+          "s": 10380,
+          "e": 10500
+        },
+        {
+          "w": "planche",
+          "s": 10500,
+          "e": 11060
+        },
+        {
+          "w": "»,",
+          "s": 11060,
+          "e": 11080
+        },
+        {
+          "w": "explique",
+          "s": 11080,
+          "e": 11860
+        },
+        {
+          "w": "la",
+          "s": 11860,
+          "e": 11960
+        },
+        {
+          "w": "maîtresse.",
+          "s": 11960,
+          "e": 12460
+        },
+        {
+          "w": "Tom",
+          "s": 12680,
+          "e": 13220
+        },
+        {
+          "w": "avale",
+          "s": 13220,
+          "e": 13700
+        },
+        {
+          "w": "sa",
+          "s": 13700,
+          "e": 13840
+        },
+        {
+          "w": "salive",
+          "s": 13840,
+          "e": 14060
+        },
+        {
+          "w": ":",
+          "s": 14060,
+          "e": 14100
+        },
+        {
+          "w": "il",
+          "s": 14100,
+          "e": 14740
+        },
+        {
+          "w": "veut",
+          "s": 14740,
+          "e": 15100
+        },
+        {
+          "w": "y",
+          "s": 15100,
+          "e": 15220
+        },
+        {
+          "w": "arriver.",
+          "s": 15220,
+          "e": 15500
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "cp_syllabes_pont/audio/p02.mp3",
+      "durationMs": 17032,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Première planche, ma, Tom pose son doigt dessous. Deuxième, mi, il avance sans courir. Ma, mi, les syllabes sonnent comme des pas. De l'autre côté, un canard en plastique flotte, en le sauvera en lisant, promet la maîtresse.",
+      "words": [
+        {
+          "w": "Première",
+          "s": 0,
+          "e": 340
+        },
+        {
+          "w": "planche",
+          "s": 340,
+          "e": 800
+        },
+        {
+          "w": ":",
+          "s": 800,
+          "e": 820
+        },
+        {
+          "w": "«",
+          "s": 820,
+          "e": 840
+        },
+        {
+          "w": "ma",
+          "s": 840,
+          "e": 1140
+        },
+        {
+          "w": "».",
+          "s": 1140,
+          "e": 1300
+        },
+        {
+          "w": "Tom",
+          "s": 1300,
+          "e": 2080
+        },
+        {
+          "w": "pose",
+          "s": 2080,
+          "e": 2360
+        },
+        {
+          "w": "son",
+          "s": 2360,
+          "e": 2540
+        },
+        {
+          "w": "doigt",
+          "s": 2540,
+          "e": 2800
+        },
+        {
+          "w": "dessous.",
+          "s": 2800,
+          "e": 3240
+        },
+        {
+          "w": "Deuxième",
+          "s": 3660,
+          "e": 4240
+        },
+        {
+          "w": ":",
+          "s": 4240,
+          "e": 4260
+        },
+        {
+          "w": "«",
+          "s": 4260,
+          "e": 4280
+        },
+        {
+          "w": "mi",
+          "s": 4280,
+          "e": 4760
+        },
+        {
+          "w": "».",
+          "s": 4760,
+          "e": 4940
+        },
+        {
+          "w": "Il",
+          "s": 4940,
+          "e": 5820
+        },
+        {
+          "w": "avance",
+          "s": 5820,
+          "e": 6280
+        },
+        {
+          "w": "sans",
+          "s": 6280,
+          "e": 6560
+        },
+        {
+          "w": "courir.",
+          "s": 6560,
+          "e": 7120
+        },
+        {
+          "w": "«",
+          "s": 7120,
+          "e": 7450
+        },
+        {
+          "w": "Ma…",
+          "s": 7450,
+          "e": 7740
+        },
+        {
+          "w": "mi…",
+          "s": 7880,
+          "e": 8300
+        },
+        {
+          "w": "»",
+          "s": 8300,
+          "e": 8500
+        },
+        {
+          "w": "Les",
+          "s": 8500,
+          "e": 9020
+        },
+        {
+          "w": "syllabes",
+          "s": 9020,
+          "e": 9620
+        },
+        {
+          "w": "sonnent",
+          "s": 9620,
+          "e": 9980
+        },
+        {
+          "w": "comme",
+          "s": 9980,
+          "e": 10140
+        },
+        {
+          "w": "des",
+          "s": 10140,
+          "e": 10320
+        },
+        {
+          "w": "pas.",
+          "s": 10320,
+          "e": 10520
+        },
+        {
+          "w": "De",
+          "s": 10580,
+          "e": 11080
+        },
+        {
+          "w": "l’autre",
+          "s": 11080,
+          "e": 11320
+        },
+        {
+          "w": "côté,",
+          "s": 11320,
+          "e": 11680
+        },
+        {
+          "w": "un",
+          "s": 11840,
+          "e": 12160
+        },
+        {
+          "w": "canard",
+          "s": 12160,
+          "e": 12560
+        },
+        {
+          "w": "en",
+          "s": 12560,
+          "e": 12640
+        },
+        {
+          "w": "plastique",
+          "s": 12640,
+          "e": 13040
+        },
+        {
+          "w": "flotte.",
+          "s": 13040,
+          "e": 13420
+        },
+        {
+          "w": "«",
+          "s": 13420,
+          "e": 13500
+        },
+        {
+          "w": "On",
+          "s": 13500,
+          "e": 13980
+        },
+        {
+          "w": "le",
+          "s": 13980,
+          "e": 14140
+        },
+        {
+          "w": "sauvera",
+          "s": 14140,
+          "e": 14600
+        },
+        {
+          "w": "en",
+          "s": 14600,
+          "e": 14740
+        },
+        {
+          "w": "lisant",
+          "s": 14740,
+          "e": 15280
+        },
+        {
+          "w": "»,",
+          "s": 15280,
+          "e": 15320
+        },
+        {
+          "w": "promet",
+          "s": 15320,
+          "e": 15940
+        },
+        {
+          "w": "la",
+          "s": 15940,
+          "e": 16160
+        },
+        {
+          "w": "maîtresse.",
+          "s": 16160,
+          "e": 16600
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "cp_syllabes_pont/audio/p03.mp3",
+      "durationMs": 15543,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [
+        "pas",
+        "azie",
+        "peau",
+        "pue"
+      ],
+      "transcript": "Les planches changent, pas ażie, peau, pue. Tom remarque le début qui bouge et la fin qui reste. C'est comme une recette, dit-il. La maîtresse répond, oui, tu combines des sons. Tom se sent plus grand, comme un vrai lecteur.",
+      "words": [
+        {
+          "w": "Les",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "planches",
+          "s": 120,
+          "e": 560
+        },
+        {
+          "w": "changent",
+          "s": 560,
+          "e": 1180
+        },
+        {
+          "w": ":",
+          "s": 1180,
+          "e": 1180
+        },
+        {
+          "w": "pa,",
+          "s": 1180,
+          "e": 1580
+        },
+        {
+          "w": "pi,",
+          "s": 1580,
+          "e": 2100
+        },
+        {
+          "w": "po,",
+          "s": 2280,
+          "e": 2720
+        },
+        {
+          "w": "pu.",
+          "s": 2780,
+          "e": 3120
+        },
+        {
+          "w": "Tom",
+          "s": 3380,
+          "e": 3900
+        },
+        {
+          "w": "remarque",
+          "s": 3900,
+          "e": 4500
+        },
+        {
+          "w": "le",
+          "s": 4500,
+          "e": 4600
+        },
+        {
+          "w": "début",
+          "s": 4600,
+          "e": 4880
+        },
+        {
+          "w": "qui",
+          "s": 4880,
+          "e": 5100
+        },
+        {
+          "w": "bouge",
+          "s": 5100,
+          "e": 5560
+        },
+        {
+          "w": "et",
+          "s": 5560,
+          "e": 5700
+        },
+        {
+          "w": "la",
+          "s": 5700,
+          "e": 5860
+        },
+        {
+          "w": "fin",
+          "s": 5860,
+          "e": 6100
+        },
+        {
+          "w": "qui",
+          "s": 6100,
+          "e": 6280
+        },
+        {
+          "w": "reste.",
+          "s": 6280,
+          "e": 6580
+        },
+        {
+          "w": "«",
+          "s": 6580,
+          "e": 6780
+        },
+        {
+          "w": "C’est",
+          "s": 6780,
+          "e": 7420
+        },
+        {
+          "w": "comme",
+          "s": 7420,
+          "e": 7600
+        },
+        {
+          "w": "une",
+          "s": 7600,
+          "e": 7780
+        },
+        {
+          "w": "recette",
+          "s": 7780,
+          "e": 8320
+        },
+        {
+          "w": "»,",
+          "s": 8320,
+          "e": 8340
+        },
+        {
+          "w": "dit-il.",
+          "s": 8340,
+          "e": 8860
+        },
+        {
+          "w": "La",
+          "s": 8980,
+          "e": 9380
+        },
+        {
+          "w": "maîtresse",
+          "s": 9380,
+          "e": 9860
+        },
+        {
+          "w": "répond",
+          "s": 9860,
+          "e": 10140
+        },
+        {
+          "w": ":",
+          "s": 10140,
+          "e": 10230
+        },
+        {
+          "w": "«",
+          "s": 10230,
+          "e": 10320
+        },
+        {
+          "w": "Oui,",
+          "s": 10320,
+          "e": 10660
+        },
+        {
+          "w": "tu",
+          "s": 10740,
+          "e": 11140
+        },
+        {
+          "w": "combines",
+          "s": 11140,
+          "e": 11440
+        },
+        {
+          "w": "des",
+          "s": 11440,
+          "e": 11660
+        },
+        {
+          "w": "sons.",
+          "s": 11660,
+          "e": 11900
+        },
+        {
+          "w": "»",
+          "s": 11900,
+          "e": 12200
+        },
+        {
+          "w": "Tom",
+          "s": 12200,
+          "e": 12640
+        },
+        {
+          "w": "se",
+          "s": 12640,
+          "e": 12900
+        },
+        {
+          "w": "sent",
+          "s": 12900,
+          "e": 13220
+        },
+        {
+          "w": "plus",
+          "s": 13220,
+          "e": 13420
+        },
+        {
+          "w": "grand,",
+          "s": 13420,
+          "e": 13760
+        },
+        {
+          "w": "comme",
+          "s": 13860,
+          "e": 14460
+        },
+        {
+          "w": "un",
+          "s": 14460,
+          "e": 14620
+        },
+        {
+          "w": "vrai",
+          "s": 14620,
+          "e": 14780
+        },
+        {
+          "w": "lecteur.",
+          "s": 14780,
+          "e": 15300
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "cp_syllabes_pont/audio/p04.mp3",
+      "durationMs": 16718,
+      "matchRatio": 1.0,
+      "missing": [
+        "llon",
+        "relie",
+        "ressemble",
+        "une",
+        "chasse",
+        "tresor"
+      ],
+      "extra": [
+        "relit",
+        "hung",
+        "enjoy",
+        "the",
+        "moment",
+        "the",
+        "moment",
+        "the",
+        "moment",
+        "the",
+        "moment",
+        "the",
+        "moment",
+        "the",
+        "moment",
+        "the",
+        "moment",
+        "the",
+        "moment",
+        "the",
+        "moment",
+        "the",
+        "moment",
+        "the",
+        "moment",
+        "the",
+        "moment",
+        "sano",
+        "the",
+        "moment"
+      ],
+      "transcript": "Au milieu, un mot entier apparaît sur trois planches. Papillon. Tom découpe et relit. Papillon. Un papillon jaune passe juste au-dessus du ruisseau. Il a compris, crie Léa. Tom rit. La lecture hung>< a enjoy the moment, the moment, the moment, the moment, the moment, the moment, the moment, the moment, the moment, the moment, the moment, the moment sano, the moment",
+      "words": [
+        {
+          "w": "Au",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "milieu,",
+          "s": 100,
+          "e": 380
+        },
+        {
+          "w": "un",
+          "s": 560,
+          "e": 940
+        },
+        {
+          "w": "mot",
+          "s": 940,
+          "e": 1140
+        },
+        {
+          "w": "entier",
+          "s": 1140,
+          "e": 1600
+        },
+        {
+          "w": "apparaît",
+          "s": 1600,
+          "e": 2120
+        },
+        {
+          "w": "sur",
+          "s": 2120,
+          "e": 2240
+        },
+        {
+          "w": "trois",
+          "s": 2240,
+          "e": 2540
+        },
+        {
+          "w": "planches",
+          "s": 2540,
+          "e": 3020
+        },
+        {
+          "w": ":",
+          "s": 3020,
+          "e": 3060
+        },
+        {
+          "w": "pa-pi-llon.",
+          "s": 3060,
+          "e": 3640
+        },
+        {
+          "w": "Tom",
+          "s": 4290,
+          "e": 4600
+        },
+        {
+          "w": "découpe",
+          "s": 4600,
+          "e": 5320
+        },
+        {
+          "w": "et",
+          "s": 5320,
+          "e": 5540
+        },
+        {
+          "w": "relie",
+          "s": 5540,
+          "e": 5920
+        },
+        {
+          "w": ":",
+          "s": 5920,
+          "e": 6050
+        },
+        {
+          "w": "«",
+          "s": 6050,
+          "e": 6180
+        },
+        {
+          "w": "papillon",
+          "s": 6180,
+          "e": 6800
+        },
+        {
+          "w": "».",
+          "s": 6800,
+          "e": 6900
+        },
+        {
+          "w": "Un",
+          "s": 6900,
+          "e": 7340
+        },
+        {
+          "w": "papillon",
+          "s": 7340,
+          "e": 7920
+        },
+        {
+          "w": "jaune",
+          "s": 7920,
+          "e": 8260
+        },
+        {
+          "w": "passe",
+          "s": 8260,
+          "e": 8560
+        },
+        {
+          "w": "juste",
+          "s": 8560,
+          "e": 8820
+        },
+        {
+          "w": "au-dessus",
+          "s": 8820,
+          "e": 9280
+        },
+        {
+          "w": "du",
+          "s": 9280,
+          "e": 9420
+        },
+        {
+          "w": "ruisseau.",
+          "s": 9420,
+          "e": 9780
+        },
+        {
+          "w": "«",
+          "s": 9780,
+          "e": 9880
+        },
+        {
+          "w": "Il",
+          "s": 9880,
+          "e": 10320
+        },
+        {
+          "w": "a",
+          "s": 10320,
+          "e": 10440
+        },
+        {
+          "w": "compris",
+          "s": 10440,
+          "e": 10720
+        },
+        {
+          "w": "!",
+          "s": 10720,
+          "e": 10830
+        },
+        {
+          "w": "»",
+          "s": 10830,
+          "e": 10940
+        },
+        {
+          "w": "crie",
+          "s": 10940,
+          "e": 11380
+        },
+        {
+          "w": "Léa.",
+          "s": 11380,
+          "e": 11580
+        },
+        {
+          "w": "Tom",
+          "s": 11720,
+          "e": 12220
+        },
+        {
+          "w": "rit",
+          "s": 12220,
+          "e": 12460
+        },
+        {
+          "w": ":",
+          "s": 12460,
+          "e": 12930
+        },
+        {
+          "w": "la",
+          "s": 12930,
+          "e": 13240
+        },
+        {
+          "w": "lecture",
+          "s": 13240,
+          "e": 13600
+        },
+        {
+          "w": "ressemble",
+          "s": 13600,
+          "e": 14200
+        },
+        {
+          "w": "à",
+          "s": 14200,
+          "e": 14820
+        },
+        {
+          "w": "une",
+          "s": 16660,
+          "e": 16700
+        },
+        {
+          "w": "chasse",
+          "s": 16660,
+          "e": 16700
+        },
+        {
+          "w": "au",
+          "s": 16660,
+          "e": 16700
+        },
+        {
+          "w": "trésor.",
+          "s": 16660,
+          "e": 16700
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "cp_syllabes_pont/audio/p05.mp3",
+      "durationMs": 15282,
+      "matchRatio": 0.9211,
+      "missing": [
+        "nouvelle",
+        "enigme",
+        "cha",
+        "peau",
+        "sent",
+        "oreilles"
+      ],
+      "extra": [
+        "twisted",
+        "sentent",
+        "oreuetooth"
+      ],
+      "transcript": "« Tom tape dans ses mains, deux fois, deux syllabes. » Il lit et imagine un chapeau rouge. La maîtresse ajoute « Quand tu tapes, tu entends mieux. » twisted, sentent que ses oreuetooth et ses mains travaillent ensemble.",
+      "words": [
+        {
+          "w": "Nouvelle",
+          "s": 0,
+          "e": 215
+        },
+        {
+          "w": "énigme",
+          "s": 215,
+          "e": 430
+        },
+        {
+          "w": ":",
+          "s": 430,
+          "e": 645
+        },
+        {
+          "w": "cha-peau.",
+          "s": 645,
+          "e": 860
+        },
+        {
+          "w": "Tom",
+          "s": 860,
+          "e": 900
+        },
+        {
+          "w": "tape",
+          "s": 860,
+          "e": 7240
+        },
+        {
+          "w": "dans",
+          "s": 7240,
+          "e": 7280
+        },
+        {
+          "w": "ses",
+          "s": 7240,
+          "e": 7280
+        },
+        {
+          "w": "mains",
+          "s": 7240,
+          "e": 7280
+        },
+        {
+          "w": ":",
+          "s": 7280,
+          "e": 7280
+        },
+        {
+          "w": "deux",
+          "s": 7240,
+          "e": 7280
+        },
+        {
+          "w": "fois,",
+          "s": 7240,
+          "e": 7280
+        },
+        {
+          "w": "deux",
+          "s": 7240,
+          "e": 7280
+        },
+        {
+          "w": "syllabes.",
+          "s": 7240,
+          "e": 7280
+        },
+        {
+          "w": "Il",
+          "s": 7240,
+          "e": 7280
+        },
+        {
+          "w": "lit",
+          "s": 7240,
+          "e": 7340
+        },
+        {
+          "w": "et",
+          "s": 7340,
+          "e": 7440
+        },
+        {
+          "w": "imagine",
+          "s": 7440,
+          "e": 7780
+        },
+        {
+          "w": "un",
+          "s": 7780,
+          "e": 7820
+        },
+        {
+          "w": "chapeau",
+          "s": 7780,
+          "e": 7820
+        },
+        {
+          "w": "rouge.",
+          "s": 7780,
+          "e": 7820
+        },
+        {
+          "w": "La",
+          "s": 7780,
+          "e": 7820
+        },
+        {
+          "w": "maîtresse",
+          "s": 7780,
+          "e": 11500
+        },
+        {
+          "w": "ajoute",
+          "s": 11500,
+          "e": 11540
+        },
+        {
+          "w": ":",
+          "s": 11540,
+          "e": 11540
+        },
+        {
+          "w": "«",
+          "s": 11541,
+          "e": 11541
+        },
+        {
+          "w": "Quand",
+          "s": 11500,
+          "e": 12220
+        },
+        {
+          "w": "tu",
+          "s": 12220,
+          "e": 12260
+        },
+        {
+          "w": "tapes,",
+          "s": 12220,
+          "e": 12260
+        },
+        {
+          "w": "tu",
+          "s": 12220,
+          "e": 12260
+        },
+        {
+          "w": "entends",
+          "s": 12220,
+          "e": 12440
+        },
+        {
+          "w": "mieux.",
+          "s": 12440,
+          "e": 12480
+        },
+        {
+          "w": "»",
+          "s": 12480,
+          "e": 12480
+        },
+        {
+          "w": "Tom",
+          "s": 12440,
+          "e": 12560
+        },
+        {
+          "w": "sent",
+          "s": 12560,
+          "e": 13000
+        },
+        {
+          "w": "que",
+          "s": 13000,
+          "e": 13040
+        },
+        {
+          "w": "ses",
+          "s": 13000,
+          "e": 13160
+        },
+        {
+          "w": "oreilles",
+          "s": 13160,
+          "e": 13560
+        },
+        {
+          "w": "et",
+          "s": 13560,
+          "e": 13980
+        },
+        {
+          "w": "ses",
+          "s": 13980,
+          "e": 14020
+        },
+        {
+          "w": "mains",
+          "s": 13980,
+          "e": 14140
+        },
+        {
+          "w": "travaillent",
+          "s": 14140,
+          "e": 14700
+        },
+        {
+          "w": "ensemble.",
+          "s": 14700,
+          "e": 14740
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "cp_syllabes_pont/audio/p06.mp3",
+      "durationMs": 15752,
+      "matchRatio": 1.0,
+      "missing": [
+        "ble",
+        "ble"
+      ],
+      "extra": [
+        "tableau",
+        "boule",
+        "veau"
+      ],
+      "transcript": "Une planche grinçante porte tableau. Tom bute sur le son collé, puis recommence. « Ta boule au veau ! » Le canard flotte toujours. « Tu as le droit de ralentir. Encourage la maîtresse. » Tom respire, relit, et le mot devient clair.",
+      "words": [
+        {
+          "w": "Une",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "planche",
+          "s": 100,
+          "e": 440
+        },
+        {
+          "w": "grinçante",
+          "s": 440,
+          "e": 940
+        },
+        {
+          "w": "porte",
+          "s": 940,
+          "e": 1400
+        },
+        {
+          "w": "«",
+          "s": 1400,
+          "e": 1400
+        },
+        {
+          "w": "ta-ble",
+          "s": 1400,
+          "e": 2000
+        },
+        {
+          "w": "».",
+          "s": 2000,
+          "e": 2240
+        },
+        {
+          "w": "Tom",
+          "s": 2240,
+          "e": 2800
+        },
+        {
+          "w": "bute",
+          "s": 2800,
+          "e": 3240
+        },
+        {
+          "w": "sur",
+          "s": 3240,
+          "e": 3420
+        },
+        {
+          "w": "le",
+          "s": 3420,
+          "e": 3580
+        },
+        {
+          "w": "son",
+          "s": 3580,
+          "e": 3780
+        },
+        {
+          "w": "collé,",
+          "s": 3780,
+          "e": 4200
+        },
+        {
+          "w": "puis",
+          "s": 4200,
+          "e": 4600
+        },
+        {
+          "w": "recommence",
+          "s": 4600,
+          "e": 5240
+        },
+        {
+          "w": ":",
+          "s": 5240,
+          "e": 5520
+        },
+        {
+          "w": "«",
+          "s": 5520,
+          "e": 5800
+        },
+        {
+          "w": "ta…",
+          "s": 5800,
+          "e": 5860
+        },
+        {
+          "w": "ble",
+          "s": 6600,
+          "e": 6820
+        },
+        {
+          "w": "».",
+          "s": 6820,
+          "e": 7380
+        },
+        {
+          "w": "Le",
+          "s": 7380,
+          "e": 7560
+        },
+        {
+          "w": "canard",
+          "s": 7560,
+          "e": 8040
+        },
+        {
+          "w": "flotte",
+          "s": 8040,
+          "e": 8400
+        },
+        {
+          "w": "toujours.",
+          "s": 8400,
+          "e": 8700
+        },
+        {
+          "w": "«",
+          "s": 8700,
+          "e": 9320
+        },
+        {
+          "w": "Tu",
+          "s": 9320,
+          "e": 9580
+        },
+        {
+          "w": "as",
+          "s": 9580,
+          "e": 9720
+        },
+        {
+          "w": "le",
+          "s": 9720,
+          "e": 9780
+        },
+        {
+          "w": "droit",
+          "s": 9780,
+          "e": 10020
+        },
+        {
+          "w": "de",
+          "s": 10020,
+          "e": 10100
+        },
+        {
+          "w": "ralentir",
+          "s": 10100,
+          "e": 10760
+        },
+        {
+          "w": "»,",
+          "s": 10760,
+          "e": 10980
+        },
+        {
+          "w": "encourage",
+          "s": 10980,
+          "e": 11540
+        },
+        {
+          "w": "la",
+          "s": 11540,
+          "e": 11680
+        },
+        {
+          "w": "maîtresse.",
+          "s": 11680,
+          "e": 12120
+        },
+        {
+          "w": "Tom",
+          "s": 12620,
+          "e": 12860
+        },
+        {
+          "w": "respire,",
+          "s": 12860,
+          "e": 13440
+        },
+        {
+          "w": "relit,",
+          "s": 13440,
+          "e": 13940
+        },
+        {
+          "w": "et",
+          "s": 14020,
+          "e": 14380
+        },
+        {
+          "w": "le",
+          "s": 14380,
+          "e": 14460
+        },
+        {
+          "w": "mot",
+          "s": 14460,
+          "e": 14680
+        },
+        {
+          "w": "devient",
+          "s": 14680,
+          "e": 14900
+        },
+        {
+          "w": "clair.",
+          "s": 14900,
+          "e": 15180
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "cp_syllabes_pont/audio/p07.mp3",
+      "durationMs": 15700,
+      "matchRatio": 0.8974,
+      "missing": [
+        "decoupe",
+        "cinq",
+        "pas",
+        "lea",
+        "suit",
+        "syllabes"
+      ],
+      "extra": [
+        "caramelade",
+        "dec",
+        "cheerful",
+        "frightening",
+        "syllabies"
+      ],
+      "transcript": "Pour sauver le canard, il faut lire un mot long inventé, caramélade Tom le déc , Lé cheerful Quand ils arrivent au bout, la maîtresse récupère le canard avec une épuisette frightening Les syllabies nous ont guidés",
+      "words": [
+        {
+          "w": "Pour",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "sauver",
+          "s": 140,
+          "e": 500
+        },
+        {
+          "w": "le",
+          "s": 500,
+          "e": 600
+        },
+        {
+          "w": "canard,",
+          "s": 600,
+          "e": 1140
+        },
+        {
+          "w": "il",
+          "s": 1160,
+          "e": 1500
+        },
+        {
+          "w": "faut",
+          "s": 1500,
+          "e": 1680
+        },
+        {
+          "w": "lire",
+          "s": 1680,
+          "e": 1880
+        },
+        {
+          "w": "un",
+          "s": 1880,
+          "e": 2060
+        },
+        {
+          "w": "mot",
+          "s": 2060,
+          "e": 2240
+        },
+        {
+          "w": "long",
+          "s": 2240,
+          "e": 2740
+        },
+        {
+          "w": "inventé",
+          "s": 2740,
+          "e": 3380
+        },
+        {
+          "w": ":",
+          "s": 3380,
+          "e": 3440
+        },
+        {
+          "w": "ca-ra-mé-la-de.",
+          "s": 3440,
+          "e": 4540
+        },
+        {
+          "w": "Tom",
+          "s": 4540,
+          "e": 5240
+        },
+        {
+          "w": "le",
+          "s": 5240,
+          "e": 5460
+        },
+        {
+          "w": "découpe",
+          "s": 5460,
+          "e": 5640
+        },
+        {
+          "w": "en",
+          "s": 5640,
+          "e": 5675
+        },
+        {
+          "w": "cinq",
+          "s": 5675,
+          "e": 5710
+        },
+        {
+          "w": "pas.",
+          "s": 5710,
+          "e": 5745
+        },
+        {
+          "w": "Léa",
+          "s": 5745,
+          "e": 5780
+        },
+        {
+          "w": "le",
+          "s": 5780,
+          "e": 7280
+        },
+        {
+          "w": "suit.",
+          "s": 7280,
+          "e": 7380
+        },
+        {
+          "w": "Quand",
+          "s": 7380,
+          "e": 8440
+        },
+        {
+          "w": "ils",
+          "s": 8440,
+          "e": 8960
+        },
+        {
+          "w": "arrivent",
+          "s": 8960,
+          "e": 9340
+        },
+        {
+          "w": "au",
+          "s": 9340,
+          "e": 9440
+        },
+        {
+          "w": "bout,",
+          "s": 9440,
+          "e": 9600
+        },
+        {
+          "w": "la",
+          "s": 9680,
+          "e": 10080
+        },
+        {
+          "w": "maîtresse",
+          "s": 10080,
+          "e": 10580
+        },
+        {
+          "w": "récupère",
+          "s": 10580,
+          "e": 11100
+        },
+        {
+          "w": "le",
+          "s": 11100,
+          "e": 11160
+        },
+        {
+          "w": "canard",
+          "s": 11160,
+          "e": 11600
+        },
+        {
+          "w": "avec",
+          "s": 11600,
+          "e": 11760
+        },
+        {
+          "w": "une",
+          "s": 11760,
+          "e": 12000
+        },
+        {
+          "w": "épuisette.",
+          "s": 12000,
+          "e": 12580
+        },
+        {
+          "w": "«",
+          "s": 12580,
+          "e": 12840
+        },
+        {
+          "w": "Les",
+          "s": 12840,
+          "e": 13320
+        },
+        {
+          "w": "syllabes",
+          "s": 13320,
+          "e": 13960
+        },
+        {
+          "w": "nous",
+          "s": 13960,
+          "e": 14540
+        },
+        {
+          "w": "ont",
+          "s": 14540,
+          "e": 14780
+        },
+        {
+          "w": "guidés",
+          "s": 14780,
+          "e": 15320
+        },
+        {
+          "w": "!",
+          "s": 15320,
+          "e": 15510
+        },
+        {
+          "w": "»",
+          "s": 15510,
+          "e": 15700
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "cp_syllabes_pont/audio/p08.mp3",
+      "durationMs": 14811,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Sur le chemin du retour, Tom montre sa méthode, doigt sous chaque syllabe, puis relecture du mot entier. La maîtresse lui pose une question. Combien de syllabes dans Chapeau ? Tom sourit, il entend déjà le rythme dans sa tête.",
+      "words": [
+        {
+          "w": "Sur",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "le",
+          "s": 160,
+          "e": 300
+        },
+        {
+          "w": "chemin",
+          "s": 300,
+          "e": 600
+        },
+        {
+          "w": "du",
+          "s": 600,
+          "e": 800
+        },
+        {
+          "w": "retour,",
+          "s": 800,
+          "e": 1060
+        },
+        {
+          "w": "Tom",
+          "s": 1320,
+          "e": 1780
+        },
+        {
+          "w": "montre",
+          "s": 1780,
+          "e": 2100
+        },
+        {
+          "w": "sa",
+          "s": 2100,
+          "e": 2360
+        },
+        {
+          "w": "méthode",
+          "s": 2360,
+          "e": 2860
+        },
+        {
+          "w": ":",
+          "s": 2860,
+          "e": 2900
+        },
+        {
+          "w": "doigt",
+          "s": 2900,
+          "e": 3460
+        },
+        {
+          "w": "sous",
+          "s": 3460,
+          "e": 3560
+        },
+        {
+          "w": "chaque",
+          "s": 3560,
+          "e": 3800
+        },
+        {
+          "w": "syllabe,",
+          "s": 3800,
+          "e": 4360
+        },
+        {
+          "w": "puis",
+          "s": 4380,
+          "e": 4740
+        },
+        {
+          "w": "relecture",
+          "s": 4740,
+          "e": 5300
+        },
+        {
+          "w": "du",
+          "s": 5300,
+          "e": 5440
+        },
+        {
+          "w": "mot",
+          "s": 5440,
+          "e": 5620
+        },
+        {
+          "w": "entier.",
+          "s": 5620,
+          "e": 6060
+        },
+        {
+          "w": "La",
+          "s": 6140,
+          "e": 6600
+        },
+        {
+          "w": "maîtresse",
+          "s": 6600,
+          "e": 7280
+        },
+        {
+          "w": "lui",
+          "s": 7280,
+          "e": 7540
+        },
+        {
+          "w": "pose",
+          "s": 7540,
+          "e": 7780
+        },
+        {
+          "w": "une",
+          "s": 7780,
+          "e": 7920
+        },
+        {
+          "w": "question",
+          "s": 7920,
+          "e": 8300
+        },
+        {
+          "w": ":",
+          "s": 8300,
+          "e": 8630
+        },
+        {
+          "w": "«",
+          "s": 8630,
+          "e": 8960
+        },
+        {
+          "w": "Combien",
+          "s": 8960,
+          "e": 9480
+        },
+        {
+          "w": "de",
+          "s": 9480,
+          "e": 9580
+        },
+        {
+          "w": "syllabes",
+          "s": 9580,
+          "e": 10040
+        },
+        {
+          "w": "dans",
+          "s": 10040,
+          "e": 10120
+        },
+        {
+          "w": "chapeau",
+          "s": 10120,
+          "e": 10520
+        },
+        {
+          "w": "?",
+          "s": 10520,
+          "e": 10900
+        },
+        {
+          "w": "»",
+          "s": 10900,
+          "e": 11280
+        },
+        {
+          "w": "Tom",
+          "s": 11280,
+          "e": 11800
+        },
+        {
+          "w": "sourit",
+          "s": 11800,
+          "e": 12320
+        },
+        {
+          "w": ":",
+          "s": 12320,
+          "e": 12340
+        },
+        {
+          "w": "il",
+          "s": 12340,
+          "e": 12780
+        },
+        {
+          "w": "entend",
+          "s": 12780,
+          "e": 13060
+        },
+        {
+          "w": "déjà",
+          "s": 13060,
+          "e": 13340
+        },
+        {
+          "w": "le",
+          "s": 13340,
+          "e": 13500
+        },
+        {
+          "w": "rythme",
+          "s": 13500,
+          "e": 13880
+        },
+        {
+          "w": "dans",
+          "s": 13880,
+          "e": 14020
+        },
+        {
+          "w": "sa",
+          "s": 14020,
+          "e": 14180
+        },
+        {
+          "w": "tête.",
+          "s": 14180,
+          "e": 14380
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "cp_syllabes_pont/audio/p09.mp3",
+      "durationMs": 16980,
+      "matchRatio": 1.0,
+      "missing": [
+        "luri",
+        "ralo"
+      ],
+      "extra": [
+        "eau",
+        "eau"
+      ],
+      "transcript": "En classe, Tom écrit sur l'ardoise « l'eau, l'hu, ra, ri ». Il fabrique des mots rigolos « l'hu, ri, ra, l'eau ». « Même si ça n'existe pas, ça entraîne la bouche », dit-il. La maîtresse approuve. Tu joues avec la lecture, et c'est précieux.",
+      "words": [
+        {
+          "w": "En",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "classe,",
+          "s": 100,
+          "e": 480
+        },
+        {
+          "w": "Tom",
+          "s": 620,
+          "e": 1060
+        },
+        {
+          "w": "écrit",
+          "s": 1060,
+          "e": 1360
+        },
+        {
+          "w": "sur",
+          "s": 1360,
+          "e": 1660
+        },
+        {
+          "w": "l’ardoise",
+          "s": 1660,
+          "e": 2280
+        },
+        {
+          "w": ":",
+          "s": 2280,
+          "e": 2380
+        },
+        {
+          "w": "lo,",
+          "s": 2380,
+          "e": 2840
+        },
+        {
+          "w": "lu,",
+          "s": 3020,
+          "e": 3360
+        },
+        {
+          "w": "ra,",
+          "s": 3540,
+          "e": 3880
+        },
+        {
+          "w": "ri.",
+          "s": 3980,
+          "e": 4380
+        },
+        {
+          "w": "Il",
+          "s": 4540,
+          "e": 4960
+        },
+        {
+          "w": "fabrique",
+          "s": 4960,
+          "e": 5580
+        },
+        {
+          "w": "des",
+          "s": 5580,
+          "e": 5860
+        },
+        {
+          "w": "mots",
+          "s": 5860,
+          "e": 6060
+        },
+        {
+          "w": "rigolos",
+          "s": 6060,
+          "e": 6600
+        },
+        {
+          "w": ":",
+          "s": 6600,
+          "e": 7300
+        },
+        {
+          "w": "luri,",
+          "s": 7300,
+          "e": 7420
+        },
+        {
+          "w": "ralo…",
+          "s": 7800,
+          "e": 7840
+        },
+        {
+          "w": "«",
+          "s": 7840,
+          "e": 8480
+        },
+        {
+          "w": "Même",
+          "s": 8480,
+          "e": 8580
+        },
+        {
+          "w": "si",
+          "s": 8580,
+          "e": 8760
+        },
+        {
+          "w": "ça",
+          "s": 8760,
+          "e": 8920
+        },
+        {
+          "w": "n’existe",
+          "s": 8920,
+          "e": 9340
+        },
+        {
+          "w": "pas,",
+          "s": 9340,
+          "e": 9620
+        },
+        {
+          "w": "ça",
+          "s": 9760,
+          "e": 10040
+        },
+        {
+          "w": "entraîne",
+          "s": 10040,
+          "e": 10480
+        },
+        {
+          "w": "la",
+          "s": 10480,
+          "e": 10560
+        },
+        {
+          "w": "bouche",
+          "s": 10560,
+          "e": 10960
+        },
+        {
+          "w": "»,",
+          "s": 10960,
+          "e": 11020
+        },
+        {
+          "w": "dit-il.",
+          "s": 11020,
+          "e": 11620
+        },
+        {
+          "w": "La",
+          "s": 11840,
+          "e": 12260
+        },
+        {
+          "w": "maîtresse",
+          "s": 12260,
+          "e": 12940
+        },
+        {
+          "w": "approuve",
+          "s": 12940,
+          "e": 13700
+        },
+        {
+          "w": ":",
+          "s": 13700,
+          "e": 13770
+        },
+        {
+          "w": "«",
+          "s": 13770,
+          "e": 13840
+        },
+        {
+          "w": "Tu",
+          "s": 13840,
+          "e": 14260
+        },
+        {
+          "w": "joues",
+          "s": 14260,
+          "e": 14600
+        },
+        {
+          "w": "avec",
+          "s": 14600,
+          "e": 14780
+        },
+        {
+          "w": "la",
+          "s": 14780,
+          "e": 14940
+        },
+        {
+          "w": "lecture,",
+          "s": 14940,
+          "e": 15280
+        },
+        {
+          "w": "et",
+          "s": 15560,
+          "e": 16080
+        },
+        {
+          "w": "c’est",
+          "s": 16080,
+          "e": 16300
+        },
+        {
+          "w": "précieux.",
+          "s": 16300,
+          "e": 16780
+        },
+        {
+          "w": "»",
+          "s": 16780,
+          "e": 16980
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "cp_syllabes_pont/audio/p10.mp3",
+      "durationMs": 13845,
+      "matchRatio": 0.973,
+      "missing": [
+        "llon",
+        "mots",
+        "longs"
+      ],
+      "extra": [
+        "papillon",
+        "mollons"
+      ],
+      "transcript": "« Le soir, » Tom raconte à son frère, « j'ai traversé le pont des syllabes. » Il lit papillon sans hésiter. Son frère applaudit. Tom comprend. Les mollons ne font plus peur parce qu'ils se découpent en petits morceaux.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "soir,",
+          "s": 100,
+          "e": 420
+        },
+        {
+          "w": "Tom",
+          "s": 700,
+          "e": 960
+        },
+        {
+          "w": "raconte",
+          "s": 960,
+          "e": 1460
+        },
+        {
+          "w": "à",
+          "s": 1460,
+          "e": 1560
+        },
+        {
+          "w": "son",
+          "s": 1560,
+          "e": 1680
+        },
+        {
+          "w": "frère",
+          "s": 1680,
+          "e": 2160
+        },
+        {
+          "w": ":",
+          "s": 2160,
+          "e": 2260
+        },
+        {
+          "w": "«",
+          "s": 2260,
+          "e": 2360
+        },
+        {
+          "w": "J’ai",
+          "s": 2360,
+          "e": 3140
+        },
+        {
+          "w": "traversé",
+          "s": 3140,
+          "e": 3720
+        },
+        {
+          "w": "le",
+          "s": 3720,
+          "e": 3800
+        },
+        {
+          "w": "pont",
+          "s": 3800,
+          "e": 4040
+        },
+        {
+          "w": "des",
+          "s": 4040,
+          "e": 4180
+        },
+        {
+          "w": "syllabes",
+          "s": 4180,
+          "e": 4820
+        },
+        {
+          "w": "!",
+          "s": 4820,
+          "e": 4990
+        },
+        {
+          "w": "»",
+          "s": 4990,
+          "e": 5160
+        },
+        {
+          "w": "Il",
+          "s": 5160,
+          "e": 5280
+        },
+        {
+          "w": "lit",
+          "s": 5280,
+          "e": 5560
+        },
+        {
+          "w": "«",
+          "s": 5560,
+          "e": 5560
+        },
+        {
+          "w": "pa-pi-llon",
+          "s": 5560,
+          "e": 6120
+        },
+        {
+          "w": "»",
+          "s": 6120,
+          "e": 6120
+        },
+        {
+          "w": "sans",
+          "s": 6120,
+          "e": 6420
+        },
+        {
+          "w": "hésiter.",
+          "s": 6420,
+          "e": 7080
+        },
+        {
+          "w": "Son",
+          "s": 7300,
+          "e": 7780
+        },
+        {
+          "w": "frère",
+          "s": 7780,
+          "e": 8240
+        },
+        {
+          "w": "applaudit.",
+          "s": 8240,
+          "e": 8840
+        },
+        {
+          "w": "Tom",
+          "s": 8960,
+          "e": 9440
+        },
+        {
+          "w": "comprend",
+          "s": 9440,
+          "e": 9800
+        },
+        {
+          "w": ":",
+          "s": 9800,
+          "e": 10040
+        },
+        {
+          "w": "les",
+          "s": 10040,
+          "e": 10520
+        },
+        {
+          "w": "mots",
+          "s": 10520,
+          "e": 10520
+        },
+        {
+          "w": "longs",
+          "s": 10520,
+          "e": 10860
+        },
+        {
+          "w": "ne",
+          "s": 10860,
+          "e": 10980
+        },
+        {
+          "w": "font",
+          "s": 10980,
+          "e": 11160
+        },
+        {
+          "w": "plus",
+          "s": 11160,
+          "e": 11360
+        },
+        {
+          "w": "peur,",
+          "s": 11360,
+          "e": 11660
+        },
+        {
+          "w": "parce",
+          "s": 11660,
+          "e": 12180
+        },
+        {
+          "w": "qu’ils",
+          "s": 12180,
+          "e": 12360
+        },
+        {
+          "w": "se",
+          "s": 12360,
+          "e": 12480
+        },
+        {
+          "w": "découpent",
+          "s": 12480,
+          "e": 12940
+        },
+        {
+          "w": "en",
+          "s": 12940,
+          "e": 12980
+        },
+        {
+          "w": "petits",
+          "s": 12960,
+          "e": 13180
+        },
+        {
+          "w": "morceaux.",
+          "s": 13180,
+          "e": 13600
+        }
+      ]
+    }
+  ]
+}

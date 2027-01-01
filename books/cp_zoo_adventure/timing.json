@@ -1,0 +1,2436 @@
+{
+  "bookId": "cp_zoo_adventure",
+  "language": "fr",
+  "voice": "VoxCPM2 actress_D cfg=2.0",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "cp_zoo_adventure/audio/p01.mp3",
+      "durationMs": 18834,
+      "matchRatio": 1.0,
+      "missing": [],
+      "extra": [
+        "sans"
+      ],
+      "transcript": "Aujourd'hui c'est le grand jour, direction le zoo. Un petit garçon en t-shirt jaune ouvre grand les bras devant la grille verte. Sans sac à dos et prêt. Au loin, derrière la barrière, deux girafes dressent leur long cou près d'une petite cascade. Le soleil brille. Son cœur bat très vite.",
+      "words": [
+        {
+          "w": "Aujourd’hui,",
+          "s": 0,
+          "e": 460
+        },
+        {
+          "w": "c’est",
+          "s": 460,
+          "e": 660
+        },
+        {
+          "w": "le",
+          "s": 660,
+          "e": 700
+        },
+        {
+          "w": "grand",
+          "s": 700,
+          "e": 980
+        },
+        {
+          "w": "jour",
+          "s": 980,
+          "e": 1260
+        },
+        {
+          "w": ":",
+          "s": 1260,
+          "e": 1440
+        },
+        {
+          "w": "direction",
+          "s": 1440,
+          "e": 1800
+        },
+        {
+          "w": "le",
+          "s": 1800,
+          "e": 2260
+        },
+        {
+          "w": "zoo",
+          "s": 2260,
+          "e": 2540
+        },
+        {
+          "w": "!",
+          "s": 2540,
+          "e": 2720
+        },
+        {
+          "w": "Un",
+          "s": 2720,
+          "e": 3220
+        },
+        {
+          "w": "petit",
+          "s": 3220,
+          "e": 3480
+        },
+        {
+          "w": "garçon",
+          "s": 3480,
+          "e": 4060
+        },
+        {
+          "w": "en",
+          "s": 4060,
+          "e": 4300
+        },
+        {
+          "w": "t-shirt",
+          "s": 4300,
+          "e": 4820
+        },
+        {
+          "w": "jaune",
+          "s": 4820,
+          "e": 5340
+        },
+        {
+          "w": "ouvre",
+          "s": 5340,
+          "e": 5940
+        },
+        {
+          "w": "grand",
+          "s": 5940,
+          "e": 6160
+        },
+        {
+          "w": "les",
+          "s": 6160,
+          "e": 6380
+        },
+        {
+          "w": "bras",
+          "s": 6380,
+          "e": 6660
+        },
+        {
+          "w": "devant",
+          "s": 6660,
+          "e": 7100
+        },
+        {
+          "w": "la",
+          "s": 7100,
+          "e": 7340
+        },
+        {
+          "w": "grille",
+          "s": 7340,
+          "e": 7560
+        },
+        {
+          "w": "verte.",
+          "s": 7560,
+          "e": 7920
+        },
+        {
+          "w": "Son",
+          "s": 8340,
+          "e": 8860
+        },
+        {
+          "w": "sac",
+          "s": 8860,
+          "e": 9300
+        },
+        {
+          "w": "à",
+          "s": 9300,
+          "e": 9480
+        },
+        {
+          "w": "dos",
+          "s": 9480,
+          "e": 9700
+        },
+        {
+          "w": "est",
+          "s": 9700,
+          "e": 9860
+        },
+        {
+          "w": "prêt.",
+          "s": 9860,
+          "e": 10020
+        },
+        {
+          "w": "Au",
+          "s": 10300,
+          "e": 10740
+        },
+        {
+          "w": "loin,",
+          "s": 10740,
+          "e": 11020
+        },
+        {
+          "w": "derrière",
+          "s": 11060,
+          "e": 11260
+        },
+        {
+          "w": "la",
+          "s": 11260,
+          "e": 11520
+        },
+        {
+          "w": "barrière,",
+          "s": 11520,
+          "e": 11980
+        },
+        {
+          "w": "deux",
+          "s": 12080,
+          "e": 12220
+        },
+        {
+          "w": "girafes",
+          "s": 12220,
+          "e": 12720
+        },
+        {
+          "w": "dressent",
+          "s": 12720,
+          "e": 13120
+        },
+        {
+          "w": "leur",
+          "s": 13120,
+          "e": 13220
+        },
+        {
+          "w": "long",
+          "s": 13220,
+          "e": 13440
+        },
+        {
+          "w": "cou",
+          "s": 13440,
+          "e": 13640
+        },
+        {
+          "w": "près",
+          "s": 13640,
+          "e": 13920
+        },
+        {
+          "w": "d’une",
+          "s": 13920,
+          "e": 14100
+        },
+        {
+          "w": "petite",
+          "s": 14100,
+          "e": 14360
+        },
+        {
+          "w": "cascade.",
+          "s": 14360,
+          "e": 14760
+        },
+        {
+          "w": "Le",
+          "s": 15040,
+          "e": 15480
+        },
+        {
+          "w": "soleil",
+          "s": 15480,
+          "e": 15880
+        },
+        {
+          "w": "brille.",
+          "s": 15880,
+          "e": 16300
+        },
+        {
+          "w": "Son",
+          "s": 16800,
+          "e": 17320
+        },
+        {
+          "w": "cœur",
+          "s": 17320,
+          "e": 17580
+        },
+        {
+          "w": "bat",
+          "s": 17580,
+          "e": 17840
+        },
+        {
+          "w": "très",
+          "s": 17840,
+          "e": 18080
+        },
+        {
+          "w": "vite.",
+          "s": 18080,
+          "e": 18420
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "cp_zoo_adventure/audio/p02.mp3",
+      "durationMs": 17607,
+      "matchRatio": 0.9778,
+      "missing": [
+        "grosse",
+        "sieste",
+        "chut"
+      ],
+      "extra": [
+        "grossiece",
+        "chotte"
+      ],
+      "transcript": "plus loin, un lion fait une grossièce sous un arbre. Sa crinière dorée brille au soleil, il a l'air calme et fatigué. Chotte ! On parle tout bas, murmure le petit garçon, on approche jamais un animal qui dort. On me regarde, on admire, on respecte.",
+      "words": [
+        {
+          "w": "Plus",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "loin,",
+          "s": 180,
+          "e": 480
+        },
+        {
+          "w": "un",
+          "s": 1000,
+          "e": 1100
+        },
+        {
+          "w": "lion",
+          "s": 1100,
+          "e": 1300
+        },
+        {
+          "w": "fait",
+          "s": 1300,
+          "e": 1500
+        },
+        {
+          "w": "une",
+          "s": 1500,
+          "e": 1600
+        },
+        {
+          "w": "grosse",
+          "s": 1600,
+          "e": 1600
+        },
+        {
+          "w": "sieste",
+          "s": 1600,
+          "e": 2140
+        },
+        {
+          "w": "sous",
+          "s": 2140,
+          "e": 2280
+        },
+        {
+          "w": "un",
+          "s": 2280,
+          "e": 2480
+        },
+        {
+          "w": "arbre.",
+          "s": 2480,
+          "e": 2840
+        },
+        {
+          "w": "Sa",
+          "s": 3240,
+          "e": 3400
+        },
+        {
+          "w": "crinière",
+          "s": 3400,
+          "e": 4120
+        },
+        {
+          "w": "dorée",
+          "s": 4120,
+          "e": 4620
+        },
+        {
+          "w": "brille",
+          "s": 4620,
+          "e": 4980
+        },
+        {
+          "w": "au",
+          "s": 4980,
+          "e": 5080
+        },
+        {
+          "w": "soleil.",
+          "s": 5080,
+          "e": 5620
+        },
+        {
+          "w": "Il",
+          "s": 5960,
+          "e": 6020
+        },
+        {
+          "w": "a",
+          "s": 6020,
+          "e": 6140
+        },
+        {
+          "w": "l’air",
+          "s": 6140,
+          "e": 6300
+        },
+        {
+          "w": "calme",
+          "s": 6300,
+          "e": 6840
+        },
+        {
+          "w": "et",
+          "s": 6840,
+          "e": 7200
+        },
+        {
+          "w": "fatigué.",
+          "s": 7200,
+          "e": 7860
+        },
+        {
+          "w": "«",
+          "s": 7860,
+          "e": 8240
+        },
+        {
+          "w": "Chut…",
+          "s": 8240,
+          "e": 8660
+        },
+        {
+          "w": "on",
+          "s": 9140,
+          "e": 9300
+        },
+        {
+          "w": "parle",
+          "s": 9300,
+          "e": 9620
+        },
+        {
+          "w": "tout",
+          "s": 9620,
+          "e": 9880
+        },
+        {
+          "w": "bas",
+          "s": 9880,
+          "e": 10100
+        },
+        {
+          "w": "»,",
+          "s": 10100,
+          "e": 10480
+        },
+        {
+          "w": "murmure",
+          "s": 10480,
+          "e": 10900
+        },
+        {
+          "w": "le",
+          "s": 10900,
+          "e": 11040
+        },
+        {
+          "w": "petit",
+          "s": 11040,
+          "e": 11260
+        },
+        {
+          "w": "garçon.",
+          "s": 11260,
+          "e": 11700
+        },
+        {
+          "w": "On",
+          "s": 12120,
+          "e": 12220
+        },
+        {
+          "w": "n’approche",
+          "s": 12220,
+          "e": 12660
+        },
+        {
+          "w": "jamais",
+          "s": 12660,
+          "e": 12820
+        },
+        {
+          "w": "un",
+          "s": 12820,
+          "e": 13080
+        },
+        {
+          "w": "animal",
+          "s": 13080,
+          "e": 13420
+        },
+        {
+          "w": "qui",
+          "s": 13420,
+          "e": 13660
+        },
+        {
+          "w": "dort.",
+          "s": 13660,
+          "e": 13900
+        },
+        {
+          "w": "On",
+          "s": 14360,
+          "e": 14520
+        },
+        {
+          "w": "regarde,",
+          "s": 14700,
+          "e": 15140
+        },
+        {
+          "w": "on",
+          "s": 15460,
+          "e": 15560
+        },
+        {
+          "w": "admire,",
+          "s": 15560,
+          "e": 16020
+        },
+        {
+          "w": "on",
+          "s": 16580,
+          "e": 16660
+        },
+        {
+          "w": "respecte.",
+          "s": 16660,
+          "e": 17380
+        }
+      ],
+      "verifiedWith": "faster-whisper small (large-v3 hallucinated)"
+    },
+    {
+      "page": 3,
+      "audio": "cp_zoo_adventure/audio/p03.mp3",
+      "durationMs": 15543,
+      "matchRatio": 0.975,
+      "missing": [
+        "fillette",
+        "emerveillee",
+        "eau",
+        "petille",
+        "soleil",
+        "regarde",
+        "est"
+      ],
+      "extra": [
+        "kicked",
+        "blue",
+        "pool",
+        "happy",
+        "curves",
+        "his",
+        "trunk",
+        "and",
+        "peels",
+        "his",
+        "back",
+        "like",
+        "shower",
+        "filette",
+        "emerveille",
+        "the",
+        "fillet",
+        "rock",
+        "shows",
+        "the",
+        "finger",
+        "amazed",
+        "pretended",
+        "water",
+        "the",
+        "sun",
+        "the",
+        "cry",
+        "with",
+        "his",
+        "snug"
+      ],
+      "transcript": "Dans un bassin bleu, un éléphant s'éclabousse joyeusement. kicked in a blue pool, a happy elephant. Il courbe sa trompe et asperge son dos comme une douche. He curves his trunk and peels his back like a shower. Une filette sur un rocher montre du doigt émerveillé l' The fillet on a on a a rock, shows the finger, amazed, l' pretended water in the sun. the cry Malin avec sa trompe. Malin with his snug.",
+      "words": [
+        {
+          "w": "Dans",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "un",
+          "s": 100,
+          "e": 280
+        },
+        {
+          "w": "bassin",
+          "s": 280,
+          "e": 680
+        },
+        {
+          "w": "bleu,",
+          "s": 680,
+          "e": 1020
+        },
+        {
+          "w": "un",
+          "s": 1020,
+          "e": 1480
+        },
+        {
+          "w": "éléphant",
+          "s": 1480,
+          "e": 2000
+        },
+        {
+          "w": "s’éclabousse",
+          "s": 2000,
+          "e": 2740
+        },
+        {
+          "w": "joyeusement.",
+          "s": 2740,
+          "e": 3460
+        },
+        {
+          "w": "Il",
+          "s": 3900,
+          "e": 3960
+        },
+        {
+          "w": "courbe",
+          "s": 3960,
+          "e": 4460
+        },
+        {
+          "w": "sa",
+          "s": 4460,
+          "e": 4640
+        },
+        {
+          "w": "trompe",
+          "s": 4640,
+          "e": 5160
+        },
+        {
+          "w": "et",
+          "s": 5160,
+          "e": 5380
+        },
+        {
+          "w": "asperge",
+          "s": 5380,
+          "e": 6040
+        },
+        {
+          "w": "son",
+          "s": 6040,
+          "e": 6200
+        },
+        {
+          "w": "dos",
+          "s": 6200,
+          "e": 6440
+        },
+        {
+          "w": "comme",
+          "s": 6440,
+          "e": 6680
+        },
+        {
+          "w": "une",
+          "s": 6680,
+          "e": 6820
+        },
+        {
+          "w": "douche.",
+          "s": 6820,
+          "e": 7240
+        },
+        {
+          "w": "Une",
+          "s": 7380,
+          "e": 7820
+        },
+        {
+          "w": "fillette",
+          "s": 7820,
+          "e": 8220
+        },
+        {
+          "w": "sur",
+          "s": 8220,
+          "e": 8380
+        },
+        {
+          "w": "un",
+          "s": 8380,
+          "e": 8540
+        },
+        {
+          "w": "rocher",
+          "s": 8540,
+          "e": 8880
+        },
+        {
+          "w": "montre",
+          "s": 8880,
+          "e": 9440
+        },
+        {
+          "w": "du",
+          "s": 9440,
+          "e": 9680
+        },
+        {
+          "w": "doigt,",
+          "s": 9680,
+          "e": 9960
+        },
+        {
+          "w": "émerveillée.",
+          "s": 9960,
+          "e": 10880
+        },
+        {
+          "w": "L’eau",
+          "s": 10880,
+          "e": 10940
+        },
+        {
+          "w": "pétillé",
+          "s": 10900,
+          "e": 10940
+        },
+        {
+          "w": "au",
+          "s": 10900,
+          "e": 10940
+        },
+        {
+          "w": "soleil.",
+          "s": 10940,
+          "e": 10940
+        },
+        {
+          "w": "«",
+          "s": 10941,
+          "e": 10941
+        },
+        {
+          "w": "Regarde",
+          "s": 10900,
+          "e": 10940
+        },
+        {
+          "w": "comme",
+          "s": 10900,
+          "e": 10940
+        },
+        {
+          "w": "il",
+          "s": 10900,
+          "e": 11200
+        },
+        {
+          "w": "est",
+          "s": 13120,
+          "e": 13160
+        },
+        {
+          "w": "malin",
+          "s": 13740,
+          "e": 14220
+        },
+        {
+          "w": "avec",
+          "s": 14220,
+          "e": 14420
+        },
+        {
+          "w": "sa",
+          "s": 14420,
+          "e": 14660
+        },
+        {
+          "w": "trompe",
+          "s": 14660,
+          "e": 15060
+        },
+        {
+          "w": "!",
+          "s": 15060,
+          "e": 15301
+        },
+        {
+          "w": "»",
+          "s": 15301,
+          "e": 15542
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "cp_zoo_adventure/audio/p04.mp3",
+      "durationMs": 14158,
+      "matchRatio": 0.9231,
+      "missing": [
+        "soudain",
+        "grosse",
+        "oie",
+        "blanche",
+        "installe",
+        "banc",
+        "chipote",
+        "frite",
+        "rire",
+        "quelle",
+        "malicieuse"
+      ],
+      "extra": [
+        "sous",
+        "gros",
+        "soie",
+        "blanc",
+        "never",
+        "opening",
+        "neatly",
+        "quel",
+        "mal",
+        "brunonoise",
+        "acces",
+        "beautifully",
+        "forget",
+        "gently",
+        "melted",
+        "finished",
+        "marcheg",
+        "colourededsiebior",
+        "delicate",
+        "risky",
+        "slightly",
+        "nicely",
+        "finishing",
+        "uhhh",
+        "disconnect",
+        "compensate",
+        "melt",
+        "assembling",
+        "relieved",
+        "ruining",
+        "stay",
+        "blocked",
+        "countless",
+        "chewyosstalk",
+        "climbs",
+        "facingmuzik",
+        "praising",
+        "adopting",
+        "pulling",
+        "toasted",
+        "add",
+        "randomlyade"
+      ],
+      "transcript": "À la buvette Zoo Café, un monsieur tient un cornet de frites. Sous un gros soie blanc sur le never opening frites, le monsieur ouvre de grands yeux. Une famille éclate de r neatly. Quel voleuse mal BRUNONOISE acces beautifully ?] forget gently melted finished)]� Marcheg\"; colourededsiębior (->- delicate risky slightly nicely</\"] finishing uhhh disconnect compensate melt assembling </ relieved ruining stay blocked countless chewy.</]:OSSTALK climbs facingMüzik praising adopting pulling toasted add randomlyADE我很",
+      "words": [
+        {
+          "w": "À",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "la",
+          "s": 100,
+          "e": 240
+        },
+        {
+          "w": "buvette",
+          "s": 240,
+          "e": 600
+        },
+        {
+          "w": "«",
+          "s": 600,
+          "e": 600
+        },
+        {
+          "w": "Zoo",
+          "s": 600,
+          "e": 800
+        },
+        {
+          "w": "Café",
+          "s": 800,
+          "e": 1320
+        },
+        {
+          "w": "»,",
+          "s": 1320,
+          "e": 1340
+        },
+        {
+          "w": "un",
+          "s": 1340,
+          "e": 2000
+        },
+        {
+          "w": "monsieur",
+          "s": 2000,
+          "e": 2340
+        },
+        {
+          "w": "tient",
+          "s": 2340,
+          "e": 2740
+        },
+        {
+          "w": "un",
+          "s": 2740,
+          "e": 2780
+        },
+        {
+          "w": "cornet",
+          "s": 2760,
+          "e": 3080
+        },
+        {
+          "w": "de",
+          "s": 3080,
+          "e": 3200
+        },
+        {
+          "w": "frites.",
+          "s": 3200,
+          "e": 3640
+        },
+        {
+          "w": "Soudain,",
+          "s": 3720,
+          "e": 4200
+        },
+        {
+          "w": "une",
+          "s": 4200,
+          "e": 4320
+        },
+        {
+          "w": "grosse",
+          "s": 4320,
+          "e": 4600
+        },
+        {
+          "w": "oie",
+          "s": 4600,
+          "e": 4920
+        },
+        {
+          "w": "blanche",
+          "s": 4920,
+          "e": 5200
+        },
+        {
+          "w": "s’installe",
+          "s": 5200,
+          "e": 5200
+        },
+        {
+          "w": "sur",
+          "s": 5200,
+          "e": 5500
+        },
+        {
+          "w": "le",
+          "s": 5500,
+          "e": 6000
+        },
+        {
+          "w": "banc",
+          "s": 6000,
+          "e": 6000
+        },
+        {
+          "w": "et…",
+          "s": 6001,
+          "e": 6001
+        },
+        {
+          "w": "chipote",
+          "s": 6000,
+          "e": 6100
+        },
+        {
+          "w": "une",
+          "s": 6100,
+          "e": 6940
+        },
+        {
+          "w": "frite",
+          "s": 6940,
+          "e": 7880
+        },
+        {
+          "w": "!",
+          "s": 7880,
+          "e": 7920
+        },
+        {
+          "w": "Le",
+          "s": 7920,
+          "e": 8460
+        },
+        {
+          "w": "monsieur",
+          "s": 8460,
+          "e": 8860
+        },
+        {
+          "w": "ouvre",
+          "s": 8860,
+          "e": 9400
+        },
+        {
+          "w": "de",
+          "s": 9400,
+          "e": 9520
+        },
+        {
+          "w": "grands",
+          "s": 9520,
+          "e": 9740
+        },
+        {
+          "w": "yeux.",
+          "s": 9740,
+          "e": 10040
+        },
+        {
+          "w": "Une",
+          "s": 10140,
+          "e": 10660
+        },
+        {
+          "w": "famille",
+          "s": 10660,
+          "e": 11000
+        },
+        {
+          "w": "éclate",
+          "s": 11000,
+          "e": 11460
+        },
+        {
+          "w": "de",
+          "s": 11460,
+          "e": 11540
+        },
+        {
+          "w": "rire.",
+          "s": 11540,
+          "e": 11640
+        },
+        {
+          "w": "Quelle",
+          "s": 12610,
+          "e": 12920
+        },
+        {
+          "w": "voleuse",
+          "s": 12920,
+          "e": 13280
+        },
+        {
+          "w": "malicieuse",
+          "s": 13280,
+          "e": 13420
+        },
+        {
+          "w": "!",
+          "s": 13420,
+          "e": 14158
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "cp_zoo_adventure/audio/p05.mp3",
+      "durationMs": 17136,
+      "matchRatio": 1.0,
+      "missing": [
+        "grande",
+        "aire",
+        "aimerait",
+        "reste"
+      ],
+      "extra": [
+        "grand",
+        "air",
+        "aimeraient",
+        "restent"
+      ],
+      "transcript": "Dans leur grand air de jeu, les singes s'amusent sans s'arrêter. Ils sautent de branche en branche, se poursuivent, se balancent. Le petit garçon compte. Un, deux, trois singes. Ils aimeraient grimper comme eux. Mais ils restent bien derrière la barrière.",
+      "words": [
+        {
+          "w": "Dans",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "leur",
+          "s": 180,
+          "e": 360
+        },
+        {
+          "w": "grande",
+          "s": 360,
+          "e": 680
+        },
+        {
+          "w": "aire",
+          "s": 680,
+          "e": 860
+        },
+        {
+          "w": "de",
+          "s": 860,
+          "e": 1020
+        },
+        {
+          "w": "jeu,",
+          "s": 1020,
+          "e": 1260
+        },
+        {
+          "w": "les",
+          "s": 1740,
+          "e": 1840
+        },
+        {
+          "w": "singes",
+          "s": 1840,
+          "e": 2220
+        },
+        {
+          "w": "s’amusent",
+          "s": 2220,
+          "e": 2880
+        },
+        {
+          "w": "sans",
+          "s": 2880,
+          "e": 3100
+        },
+        {
+          "w": "s’arrêter.",
+          "s": 3100,
+          "e": 3600
+        },
+        {
+          "w": "Ils",
+          "s": 4100,
+          "e": 4180
+        },
+        {
+          "w": "sautent",
+          "s": 4180,
+          "e": 4620
+        },
+        {
+          "w": "de",
+          "s": 4620,
+          "e": 4720
+        },
+        {
+          "w": "branche",
+          "s": 4720,
+          "e": 5120
+        },
+        {
+          "w": "en",
+          "s": 5120,
+          "e": 5220
+        },
+        {
+          "w": "branche,",
+          "s": 5220,
+          "e": 5700
+        },
+        {
+          "w": "se",
+          "s": 5980,
+          "e": 6100
+        },
+        {
+          "w": "poursuivent,",
+          "s": 6100,
+          "e": 6700
+        },
+        {
+          "w": "se",
+          "s": 6980,
+          "e": 7080
+        },
+        {
+          "w": "balancent.",
+          "s": 7080,
+          "e": 7580
+        },
+        {
+          "w": "Le",
+          "s": 8060,
+          "e": 8180
+        },
+        {
+          "w": "petit",
+          "s": 8180,
+          "e": 8460
+        },
+        {
+          "w": "garçon",
+          "s": 8460,
+          "e": 8880
+        },
+        {
+          "w": "compte",
+          "s": 8880,
+          "e": 9360
+        },
+        {
+          "w": ":",
+          "s": 9360,
+          "e": 10200
+        },
+        {
+          "w": "un,",
+          "s": 10200,
+          "e": 10400
+        },
+        {
+          "w": "deux,",
+          "s": 10600,
+          "e": 10980
+        },
+        {
+          "w": "trois",
+          "s": 11320,
+          "e": 11660
+        },
+        {
+          "w": "singes",
+          "s": 11660,
+          "e": 12160
+        },
+        {
+          "w": "!",
+          "s": 12160,
+          "e": 12600
+        },
+        {
+          "w": "Il",
+          "s": 12600,
+          "e": 12840
+        },
+        {
+          "w": "aimerait",
+          "s": 12840,
+          "e": 13200
+        },
+        {
+          "w": "grimper",
+          "s": 13200,
+          "e": 13620
+        },
+        {
+          "w": "comme",
+          "s": 13620,
+          "e": 13880
+        },
+        {
+          "w": "eux…",
+          "s": 13880,
+          "e": 14040
+        },
+        {
+          "w": "mais",
+          "s": 14360,
+          "e": 14740
+        },
+        {
+          "w": "il",
+          "s": 14740,
+          "e": 15320
+        },
+        {
+          "w": "reste",
+          "s": 15320,
+          "e": 15780
+        },
+        {
+          "w": "bien",
+          "s": 15780,
+          "e": 15960
+        },
+        {
+          "w": "derrière",
+          "s": 15960,
+          "e": 16200
+        },
+        {
+          "w": "la",
+          "s": 16200,
+          "e": 16460
+        },
+        {
+          "w": "barrière.",
+          "s": 16460,
+          "e": 16880
+        }
+      ],
+      "verifiedWith": "faster-whisper small (large-v3 hallucinated)"
+    },
+    {
+      "page": 6,
+      "audio": "cp_zoo_adventure/audio/p06.mp3",
+      "durationMs": 13845,
+      "matchRatio": 1.0,
+      "missing": [
+        "flamants",
+        "patte",
+        "leurs",
+        "plumes",
+        "brillent",
+        "zoo"
+      ],
+      "extra": [
+        "flamands",
+        "pate",
+        "leur",
+        "plume",
+        "brillant",
+        "aux",
+        "zoos"
+      ],
+      "transcript": "près de l'eau, des flamands roses se tiennent sur une seule pâte. Leur plume rose vif brillant, c'est presque magique. Comment font-ils pour ne pas tomber ? Se demande-t-il, aux zoos, chaque animal a sa façon spéciale de se reposer.",
+      "words": [
+        {
+          "w": "Près",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "de",
+          "s": 180,
+          "e": 340
+        },
+        {
+          "w": "l’eau,",
+          "s": 340,
+          "e": 580
+        },
+        {
+          "w": "des",
+          "s": 1100,
+          "e": 1220
+        },
+        {
+          "w": "flamants",
+          "s": 1220,
+          "e": 1640
+        },
+        {
+          "w": "roses",
+          "s": 1640,
+          "e": 1940
+        },
+        {
+          "w": "se",
+          "s": 1940,
+          "e": 2420
+        },
+        {
+          "w": "tiennent",
+          "s": 2420,
+          "e": 2800
+        },
+        {
+          "w": "sur",
+          "s": 2800,
+          "e": 2920
+        },
+        {
+          "w": "une",
+          "s": 2920,
+          "e": 3100
+        },
+        {
+          "w": "seule",
+          "s": 3100,
+          "e": 3300
+        },
+        {
+          "w": "patte.",
+          "s": 3300,
+          "e": 3700
+        },
+        {
+          "w": "Leurs",
+          "s": 4060,
+          "e": 4380
+        },
+        {
+          "w": "plumes",
+          "s": 4380,
+          "e": 4700
+        },
+        {
+          "w": "rose",
+          "s": 4700,
+          "e": 4980
+        },
+        {
+          "w": "vif",
+          "s": 4980,
+          "e": 5360
+        },
+        {
+          "w": "brillent.",
+          "s": 5360,
+          "e": 5800
+        },
+        {
+          "w": "C’est",
+          "s": 6020,
+          "e": 6140
+        },
+        {
+          "w": "presque",
+          "s": 6140,
+          "e": 6420
+        },
+        {
+          "w": "magique.",
+          "s": 6420,
+          "e": 7060
+        },
+        {
+          "w": "«",
+          "s": 7060,
+          "e": 7220
+        },
+        {
+          "w": "Comment",
+          "s": 7220,
+          "e": 7400
+        },
+        {
+          "w": "font-ils",
+          "s": 7400,
+          "e": 7900
+        },
+        {
+          "w": "pour",
+          "s": 7900,
+          "e": 8080
+        },
+        {
+          "w": "ne",
+          "s": 8080,
+          "e": 8200
+        },
+        {
+          "w": "pas",
+          "s": 8200,
+          "e": 8360
+        },
+        {
+          "w": "tomber",
+          "s": 8360,
+          "e": 8740
+        },
+        {
+          "w": "?",
+          "s": 8740,
+          "e": 8940
+        },
+        {
+          "w": "»",
+          "s": 8940,
+          "e": 9140
+        },
+        {
+          "w": "se",
+          "s": 9140,
+          "e": 9260
+        },
+        {
+          "w": "demande-t-il.",
+          "s": 9260,
+          "e": 10080
+        },
+        {
+          "w": "Au",
+          "s": 10500,
+          "e": 10600
+        },
+        {
+          "w": "zoo,",
+          "s": 10600,
+          "e": 11120
+        },
+        {
+          "w": "chaque",
+          "s": 11160,
+          "e": 11400
+        },
+        {
+          "w": "animal",
+          "s": 11400,
+          "e": 11780
+        },
+        {
+          "w": "a",
+          "s": 11780,
+          "e": 11940
+        },
+        {
+          "w": "sa",
+          "s": 11940,
+          "e": 12060
+        },
+        {
+          "w": "façon",
+          "s": 12060,
+          "e": 12380
+        },
+        {
+          "w": "spéciale",
+          "s": 12380,
+          "e": 12900
+        },
+        {
+          "w": "de",
+          "s": 12900,
+          "e": 12960
+        },
+        {
+          "w": "se",
+          "s": 12960,
+          "e": 13080
+        },
+        {
+          "w": "reposer.",
+          "s": 13080,
+          "e": 13500
+        }
+      ],
+      "verifiedWith": "faster-whisper small (large-v3 hallucinated)"
+    },
+    {
+      "page": 7,
+      "audio": "cp_zoo_adventure/audio/p07.mp3",
+      "durationMs": 15125,
+      "matchRatio": 0.8649,
+      "missing": [
+        "voici",
+        "petits",
+        "pandas",
+        "croquent",
+        "petites",
+        "leur",
+        "fourrure",
+        "rousse",
+        "ressemble",
+        "parle",
+        "tout",
+        "doucement",
+        "les",
+        "effrayer"
+      ],
+      "extra": [
+        "panda",
+        "toothperent",
+        "revivedes",
+        "receiving",
+        "russes",
+        "ressemblant",
+        "part",
+        "simply",
+        "condensed",
+        "shave",
+        "surprisingly"
+      ],
+      "transcript": "Petit panda roux, ils toothpèrent du bambou avec leurs revivedes pattes, receiving russes ressemblant à une peluche vivante. Le petit garçon part pour ne pas simply condensed shave. Observer surprisingly, c'est déjà prendre soin.",
+      "words": [
+        {
+          "w": "Voici",
+          "s": 0,
+          "e": 0
+        },
+        {
+          "w": "de",
+          "s": 1,
+          "e": 1
+        },
+        {
+          "w": "petits",
+          "s": 0,
+          "e": 1000
+        },
+        {
+          "w": "pandas",
+          "s": 1000,
+          "e": 1180
+        },
+        {
+          "w": "roux.",
+          "s": 1180,
+          "e": 1680
+        },
+        {
+          "w": "Ils",
+          "s": 1680,
+          "e": 2200
+        },
+        {
+          "w": "croquent",
+          "s": 2200,
+          "e": 2660
+        },
+        {
+          "w": "du",
+          "s": 2660,
+          "e": 3100
+        },
+        {
+          "w": "bambou",
+          "s": 3100,
+          "e": 3680
+        },
+        {
+          "w": "avec",
+          "s": 3680,
+          "e": 4120
+        },
+        {
+          "w": "leurs",
+          "s": 4120,
+          "e": 4380
+        },
+        {
+          "w": "petites",
+          "s": 4380,
+          "e": 4780
+        },
+        {
+          "w": "pattes.",
+          "s": 4780,
+          "e": 5180
+        },
+        {
+          "w": "Leur",
+          "s": 5180,
+          "e": 5220
+        },
+        {
+          "w": "fourrure",
+          "s": 5220,
+          "e": 5900
+        },
+        {
+          "w": "rousse",
+          "s": 5900,
+          "e": 6540
+        },
+        {
+          "w": "ressemble",
+          "s": 6540,
+          "e": 7340
+        },
+        {
+          "w": "à",
+          "s": 7340,
+          "e": 7480
+        },
+        {
+          "w": "une",
+          "s": 7480,
+          "e": 7660
+        },
+        {
+          "w": "peluche",
+          "s": 7660,
+          "e": 8100
+        },
+        {
+          "w": "vivante.",
+          "s": 8100,
+          "e": 8560
+        },
+        {
+          "w": "Le",
+          "s": 8680,
+          "e": 9080
+        },
+        {
+          "w": "petit",
+          "s": 9080,
+          "e": 9420
+        },
+        {
+          "w": "garçon",
+          "s": 9420,
+          "e": 9900
+        },
+        {
+          "w": "parle",
+          "s": 9900,
+          "e": 9900
+        },
+        {
+          "w": "tout",
+          "s": 9901,
+          "e": 9901
+        },
+        {
+          "w": "doucement",
+          "s": 9900,
+          "e": 10100
+        },
+        {
+          "w": "pour",
+          "s": 10100,
+          "e": 10940
+        },
+        {
+          "w": "ne",
+          "s": 10940,
+          "e": 11360
+        },
+        {
+          "w": "pas",
+          "s": 11360,
+          "e": 11560
+        },
+        {
+          "w": "les",
+          "s": 11740,
+          "e": 12180
+        },
+        {
+          "w": "effrayer.",
+          "s": 12180,
+          "e": 12260
+        },
+        {
+          "w": "Observer,",
+          "s": 12600,
+          "e": 13400
+        },
+        {
+          "w": "c’est",
+          "s": 13600,
+          "e": 14000
+        },
+        {
+          "w": "déjà",
+          "s": 14000,
+          "e": 14200
+        },
+        {
+          "w": "prendre",
+          "s": 14200,
+          "e": 14440
+        },
+        {
+          "w": "soin.",
+          "s": 14440,
+          "e": 14880
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "cp_zoo_adventure/audio/p08.mp3",
+      "durationMs": 13453,
+      "matchRatio": 1.0,
+      "missing": [
+        "marche"
+      ],
+      "extra": [
+        "marches"
+      ],
+      "transcript": "« C'est l'heure du goûter ! » Sous le soleil, une grosse glace à la fraise fond un peu trop vite. Quelle douceur après tant de marches ! On s'assoit un moment. Les animaux, eux, continuent leur journée de l'autre côté des enclos.",
+      "words": [
+        {
+          "w": "C’est",
+          "s": 0,
+          "e": 240
+        },
+        {
+          "w": "l’heure",
+          "s": 240,
+          "e": 500
+        },
+        {
+          "w": "du",
+          "s": 500,
+          "e": 760
+        },
+        {
+          "w": "goûter.",
+          "s": 760,
+          "e": 1240
+        },
+        {
+          "w": "Sous",
+          "s": 1780,
+          "e": 2180
+        },
+        {
+          "w": "le",
+          "s": 2180,
+          "e": 2240
+        },
+        {
+          "w": "soleil,",
+          "s": 2240,
+          "e": 2760
+        },
+        {
+          "w": "une",
+          "s": 2760,
+          "e": 3360
+        },
+        {
+          "w": "grosse",
+          "s": 3360,
+          "e": 3620
+        },
+        {
+          "w": "glace",
+          "s": 3620,
+          "e": 4040
+        },
+        {
+          "w": "à",
+          "s": 4040,
+          "e": 4100
+        },
+        {
+          "w": "la",
+          "s": 4100,
+          "e": 4140
+        },
+        {
+          "w": "fraise",
+          "s": 4140,
+          "e": 4660
+        },
+        {
+          "w": "fond",
+          "s": 4660,
+          "e": 5100
+        },
+        {
+          "w": "un",
+          "s": 5100,
+          "e": 5280
+        },
+        {
+          "w": "peu",
+          "s": 5280,
+          "e": 5420
+        },
+        {
+          "w": "trop",
+          "s": 5420,
+          "e": 5580
+        },
+        {
+          "w": "vite.",
+          "s": 5580,
+          "e": 5880
+        },
+        {
+          "w": "Quelle",
+          "s": 6240,
+          "e": 6680
+        },
+        {
+          "w": "douceur",
+          "s": 6680,
+          "e": 7280
+        },
+        {
+          "w": "après",
+          "s": 7280,
+          "e": 7500
+        },
+        {
+          "w": "tant",
+          "s": 7500,
+          "e": 7720
+        },
+        {
+          "w": "de",
+          "s": 7720,
+          "e": 7840
+        },
+        {
+          "w": "marche",
+          "s": 7840,
+          "e": 8300
+        },
+        {
+          "w": "!",
+          "s": 8300,
+          "e": 8800
+        },
+        {
+          "w": "On",
+          "s": 8800,
+          "e": 9020
+        },
+        {
+          "w": "s’assoit",
+          "s": 9020,
+          "e": 9400
+        },
+        {
+          "w": "un",
+          "s": 9400,
+          "e": 9460
+        },
+        {
+          "w": "moment.",
+          "s": 9460,
+          "e": 9680
+        },
+        {
+          "w": "Les",
+          "s": 9860,
+          "e": 10300
+        },
+        {
+          "w": "animaux,",
+          "s": 10300,
+          "e": 10780
+        },
+        {
+          "w": "eux,",
+          "s": 10780,
+          "e": 11000
+        },
+        {
+          "w": "continuent",
+          "s": 11080,
+          "e": 11620
+        },
+        {
+          "w": "leur",
+          "s": 11620,
+          "e": 11680
+        },
+        {
+          "w": "journée",
+          "s": 11680,
+          "e": 11980
+        },
+        {
+          "w": "de",
+          "s": 11980,
+          "e": 12120
+        },
+        {
+          "w": "l’autre",
+          "s": 12120,
+          "e": 12340
+        },
+        {
+          "w": "côté",
+          "s": 12340,
+          "e": 12600
+        },
+        {
+          "w": "des",
+          "s": 12600,
+          "e": 12800
+        },
+        {
+          "w": "enclos.",
+          "s": 12800,
+          "e": 13160
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "cp_zoo_adventure/audio/p09.mp3",
+      "durationMs": 17842,
+      "matchRatio": 0.8857,
+      "missing": [
+        "voliere",
+        "multicolores",
+        "envolent",
+        "vert",
+        "bleu",
+        "certains",
+        "crient",
+        "autres",
+        "fete",
+        "couleurs"
+      ],
+      "extra": [
+        "waste",
+        "disappe",
+        "multic",
+        "smooth",
+        "implemented",
+        "certes",
+        "brillant",
+        "clich",
+        "guts",
+        "theless",
+        "posicion",
+        "pupils"
+      ],
+      "transcript": "dans la grande waste, des perroquets disappe multic smooth, rouge implemented, jaune, leurs plumes brillent, certes brillant clich, fort, posent près d'un perchoir guts, on lève la tête pour tout voir. ;)theless, posición. Quelle, quelle f pupils !",
+      "words": [
+        {
+          "w": "Dans",
+          "s": 0,
+          "e": 80
+        },
+        {
+          "w": "la",
+          "s": 80,
+          "e": 200
+        },
+        {
+          "w": "grande",
+          "s": 200,
+          "e": 560
+        },
+        {
+          "w": "volière,",
+          "s": 560,
+          "e": 820
+        },
+        {
+          "w": "des",
+          "s": 1160,
+          "e": 1800
+        },
+        {
+          "w": "perroquets",
+          "s": 1800,
+          "e": 2320
+        },
+        {
+          "w": "multicolores",
+          "s": 2560,
+          "e": 2740
+        },
+        {
+          "w": "s’envolent.",
+          "s": 2740,
+          "e": 3000
+        },
+        {
+          "w": "Rouge,",
+          "s": 3720,
+          "e": 4300
+        },
+        {
+          "w": "vert,",
+          "s": 4300,
+          "e": 4300
+        },
+        {
+          "w": "bleu,",
+          "s": 4300,
+          "e": 4480
+        },
+        {
+          "w": "jaune",
+          "s": 6040,
+          "e": 6620
+        },
+        {
+          "w": ":",
+          "s": 6620,
+          "e": 6620
+        },
+        {
+          "w": "leurs",
+          "s": 6620,
+          "e": 7040
+        },
+        {
+          "w": "plumes",
+          "s": 7040,
+          "e": 7520
+        },
+        {
+          "w": "brillent.",
+          "s": 7520,
+          "e": 8140
+        },
+        {
+          "w": "Certains",
+          "s": 9500,
+          "e": 9820
+        },
+        {
+          "w": "crient",
+          "s": 9820,
+          "e": 10100
+        },
+        {
+          "w": "fort.",
+          "s": 10100,
+          "e": 10140
+        },
+        {
+          "w": "D’autres",
+          "s": 10140,
+          "e": 10710
+        },
+        {
+          "w": "se",
+          "s": 10710,
+          "e": 11280
+        },
+        {
+          "w": "posent",
+          "s": 11280,
+          "e": 11860
+        },
+        {
+          "w": "près",
+          "s": 11860,
+          "e": 12100
+        },
+        {
+          "w": "d’un",
+          "s": 12100,
+          "e": 12280
+        },
+        {
+          "w": "perchoir.",
+          "s": 12280,
+          "e": 12900
+        },
+        {
+          "w": "On",
+          "s": 13000,
+          "e": 13440
+        },
+        {
+          "w": "lève",
+          "s": 13440,
+          "e": 13760
+        },
+        {
+          "w": "la",
+          "s": 13760,
+          "e": 13840
+        },
+        {
+          "w": "tête",
+          "s": 13840,
+          "e": 14060
+        },
+        {
+          "w": "pour",
+          "s": 14060,
+          "e": 14280
+        },
+        {
+          "w": "tout",
+          "s": 14280,
+          "e": 14400
+        },
+        {
+          "w": "voir.",
+          "s": 14400,
+          "e": 14700
+        },
+        {
+          "w": "Quelle",
+          "s": 16220,
+          "e": 16320
+        },
+        {
+          "w": "fête",
+          "s": 16320,
+          "e": 16360
+        },
+        {
+          "w": "de",
+          "s": 16360,
+          "e": 16360
+        },
+        {
+          "w": "couleurs",
+          "s": 16320,
+          "e": 16460
+        },
+        {
+          "w": "!",
+          "s": 16460,
+          "e": 17842
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "cp_zoo_adventure/audio/p10.mp3",
+      "durationMs": 18808,
+      "matchRatio": 1.0,
+      "missing": [
+        "girafes",
+        "flamants"
+      ],
+      "extra": [
+        "giraffe",
+        "flamand"
+      ],
+      "transcript": "Le soleil baisse, il est temps de rentrer. Dans les bras, une petite peluche souvenir. Dans la tête, plein d'images. Giraffe, éléphant, oie voleuse, flamand. Quelle journée au zoo ! Demain, on pourra raconter chaque animal, un par un.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 80
+        },
+        {
+          "w": "soleil",
+          "s": 80,
+          "e": 480
+        },
+        {
+          "w": "baisse.",
+          "s": 480,
+          "e": 860
+        },
+        {
+          "w": "Il",
+          "s": 960,
+          "e": 1600
+        },
+        {
+          "w": "est",
+          "s": 1600,
+          "e": 1700
+        },
+        {
+          "w": "temps",
+          "s": 1700,
+          "e": 1860
+        },
+        {
+          "w": "de",
+          "s": 1860,
+          "e": 1980
+        },
+        {
+          "w": "rentrer.",
+          "s": 1980,
+          "e": 2360
+        },
+        {
+          "w": "Dans",
+          "s": 3220,
+          "e": 3740
+        },
+        {
+          "w": "les",
+          "s": 3740,
+          "e": 3840
+        },
+        {
+          "w": "bras,",
+          "s": 3840,
+          "e": 4100
+        },
+        {
+          "w": "une",
+          "s": 4240,
+          "e": 4700
+        },
+        {
+          "w": "petite",
+          "s": 4700,
+          "e": 4960
+        },
+        {
+          "w": "peluche",
+          "s": 4960,
+          "e": 5420
+        },
+        {
+          "w": "souvenir.",
+          "s": 5420,
+          "e": 5680
+        },
+        {
+          "w": "Dans",
+          "s": 6020,
+          "e": 6440
+        },
+        {
+          "w": "la",
+          "s": 6440,
+          "e": 6540
+        },
+        {
+          "w": "tête,",
+          "s": 6540,
+          "e": 7040
+        },
+        {
+          "w": "plein",
+          "s": 7080,
+          "e": 7640
+        },
+        {
+          "w": "d’images",
+          "s": 7640,
+          "e": 8320
+        },
+        {
+          "w": ":",
+          "s": 8320,
+          "e": 10020
+        },
+        {
+          "w": "girafes,",
+          "s": 10020,
+          "e": 10540
+        },
+        {
+          "w": "éléphant,",
+          "s": 10540,
+          "e": 11060
+        },
+        {
+          "w": "oie",
+          "s": 11240,
+          "e": 12000
+        },
+        {
+          "w": "voleuse,",
+          "s": 12000,
+          "e": 12540
+        },
+        {
+          "w": "flamants…",
+          "s": 12640,
+          "e": 13440
+        },
+        {
+          "w": "Quelle",
+          "s": 13880,
+          "e": 14400
+        },
+        {
+          "w": "journée",
+          "s": 14400,
+          "e": 14780
+        },
+        {
+          "w": "au",
+          "s": 14780,
+          "e": 14960
+        },
+        {
+          "w": "zoo",
+          "s": 14960,
+          "e": 15160
+        },
+        {
+          "w": "!",
+          "s": 15160,
+          "e": 15340
+        },
+        {
+          "w": "Demain,",
+          "s": 15340,
+          "e": 16040
+        },
+        {
+          "w": "on",
+          "s": 16040,
+          "e": 16160
+        },
+        {
+          "w": "pourra",
+          "s": 16160,
+          "e": 16400
+        },
+        {
+          "w": "raconter",
+          "s": 16400,
+          "e": 16880
+        },
+        {
+          "w": "chaque",
+          "s": 16880,
+          "e": 17060
+        },
+        {
+          "w": "animal,",
+          "s": 17060,
+          "e": 17480
+        },
+        {
+          "w": "un",
+          "s": 17660,
+          "e": 18040
+        },
+        {
+          "w": "par",
+          "s": 18040,
+          "e": 18300
+        },
+        {
+          "w": "un.",
+          "s": 18300,
+          "e": 18520
+        }
+      ]
+    }
+  ]
+}

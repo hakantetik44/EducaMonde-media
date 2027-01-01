@@ -1,0 +1,2533 @@
+{
+  "bookId": "cp_sons_magiques",
+  "language": "fr",
+  "voice": "VoxCPM2 actress_D cfg=2.0",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "cp_sons_magiques/audio/p01.mp3",
+      "durationMs": 16640,
+      "matchRatio": 0.9487,
+      "missing": [],
+      "extra": [
+        "est",
+        "paix",
+        "euh",
+        "euh"
+      ],
+      "transcript": "où c'est paix, Lila trouve une petite boîte à musique sur le bureau. « Aujourd'hui, on écoute », dit la maîtresse. La boîte s'ouvre et quatre notes brillent. « Euh, euh, on dirait des amis », chuchote Lila. Tom se penche, impressionné.",
+      "words": [
+        {
+          "w": "Au",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "CP,",
+          "s": 120,
+          "e": 260
+        },
+        {
+          "w": "Lila",
+          "s": 740,
+          "e": 1860
+        },
+        {
+          "w": "trouve",
+          "s": 1860,
+          "e": 2180
+        },
+        {
+          "w": "une",
+          "s": 2180,
+          "e": 2420
+        },
+        {
+          "w": "petite",
+          "s": 2420,
+          "e": 2700
+        },
+        {
+          "w": "boîte",
+          "s": 2700,
+          "e": 3200
+        },
+        {
+          "w": "à",
+          "s": 3200,
+          "e": 3280
+        },
+        {
+          "w": "musique",
+          "s": 3280,
+          "e": 3540
+        },
+        {
+          "w": "sur",
+          "s": 3540,
+          "e": 3840
+        },
+        {
+          "w": "le",
+          "s": 3840,
+          "e": 3980
+        },
+        {
+          "w": "bureau.",
+          "s": 3980,
+          "e": 4260
+        },
+        {
+          "w": "«",
+          "s": 4260,
+          "e": 4720
+        },
+        {
+          "w": "Aujourd’hui,",
+          "s": 4720,
+          "e": 5280
+        },
+        {
+          "w": "on",
+          "s": 5280,
+          "e": 5700
+        },
+        {
+          "w": "écoute",
+          "s": 5700,
+          "e": 6260
+        },
+        {
+          "w": "»,",
+          "s": 6260,
+          "e": 6340
+        },
+        {
+          "w": "dit",
+          "s": 6340,
+          "e": 6580
+        },
+        {
+          "w": "la",
+          "s": 6580,
+          "e": 6680
+        },
+        {
+          "w": "maîtresse.",
+          "s": 6680,
+          "e": 7240
+        },
+        {
+          "w": "La",
+          "s": 7680,
+          "e": 7960
+        },
+        {
+          "w": "boîte",
+          "s": 7960,
+          "e": 8380
+        },
+        {
+          "w": "s’ouvre",
+          "s": 8380,
+          "e": 8840
+        },
+        {
+          "w": "et",
+          "s": 8840,
+          "e": 8980
+        },
+        {
+          "w": "quatre",
+          "s": 8980,
+          "e": 9500
+        },
+        {
+          "w": "notes",
+          "s": 9500,
+          "e": 9800
+        },
+        {
+          "w": "brillent",
+          "s": 9800,
+          "e": 10520
+        },
+        {
+          "w": ":",
+          "s": 10520,
+          "e": 10666
+        },
+        {
+          "w": "[a],",
+          "s": 10666,
+          "e": 10812
+        },
+        {
+          "w": "[i],",
+          "s": 10812,
+          "e": 10958
+        },
+        {
+          "w": "[o],",
+          "s": 10960,
+          "e": 11020
+        },
+        {
+          "w": "[u].",
+          "s": 11180,
+          "e": 11760
+        },
+        {
+          "w": "«",
+          "s": 11760,
+          "e": 11940
+        },
+        {
+          "w": "On",
+          "s": 11940,
+          "e": 12600
+        },
+        {
+          "w": "dirait",
+          "s": 12600,
+          "e": 12960
+        },
+        {
+          "w": "des",
+          "s": 12960,
+          "e": 13060
+        },
+        {
+          "w": "amis",
+          "s": 13060,
+          "e": 13360
+        },
+        {
+          "w": "!",
+          "s": 13360,
+          "e": 13470
+        },
+        {
+          "w": "»",
+          "s": 13470,
+          "e": 13580
+        },
+        {
+          "w": "chuchote",
+          "s": 13580,
+          "e": 13980
+        },
+        {
+          "w": "Lila.",
+          "s": 13980,
+          "e": 14300
+        },
+        {
+          "w": "Tom",
+          "s": 14420,
+          "e": 14800
+        },
+        {
+          "w": "se",
+          "s": 14800,
+          "e": 14940
+        },
+        {
+          "w": "penche,",
+          "s": 14940,
+          "e": 15460
+        },
+        {
+          "w": "impressionné.",
+          "s": 15500,
+          "e": 16280
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "cp_sons_magiques/audio/p02.mp3",
+      "durationMs": 19722,
+      "matchRatio": 0.9,
+      "missing": [
+        "note",
+        "saute",
+        "avion",
+        "papier",
+        "aaaa",
+        "fait",
+        "elle",
+        "bouche",
+        "grande",
+        "ouverte",
+        "lila",
+        "suit",
+        "regard",
+        "avion",
+        "arbre",
+        "araignee",
+        "entends",
+        "debut",
+        "maitresse",
+        "sourit",
+        "lila",
+        "trouve",
+        "son",
+        "premier",
+        "son",
+        "elle",
+        "repete",
+        "encore",
+        "pour",
+        "ancrer"
+      ],
+      "extra": [
+        "windy",
+        "wind",
+        "instantly",
+        "like",
+        "posing",
+        "like",
+        "like",
+        "pulling",
+        "like",
+        "likearrator",
+        "accessed",
+        "like",
+        "peeled",
+        "seem",
+        "separately",
+        "like",
+        "like",
+        "realised",
+        "like",
+        "remaining",
+        "angled",
+        "like",
+        "melt",
+        "like",
+        "like",
+        "like",
+        "like",
+        "pokingpeak",
+        "like",
+        "like",
+        "like",
+        "specially",
+        "evolvedberg",
+        "fried",
+        "refreshing",
+        "like",
+        "inhabitants",
+        "reinforcing",
+        "like",
+        "pressing"
+      ],
+      "transcript": "Comme windy wind instantly, like posing, like a:) like a, pulling like,�, likeARRATOR, accessed, like peeled seem separately, like, like realised, like, remaining angled, like VC, melt like, like, like, like pokingPEAK, like,, like, like specially evolvedBERG!) fried, refreshing, like inhabitants reinforcing].., like, pressing",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 0
+        },
+        {
+          "w": "note",
+          "s": 1,
+          "e": 1
+        },
+        {
+          "w": "[a]",
+          "s": 2,
+          "e": 2
+        },
+        {
+          "w": "saute",
+          "s": 3,
+          "e": 3
+        },
+        {
+          "w": "comme",
+          "s": 0,
+          "e": 700
+        },
+        {
+          "w": "un",
+          "s": 1260,
+          "e": 1660
+        },
+        {
+          "w": "avion",
+          "s": 1660,
+          "e": 1920
+        },
+        {
+          "w": "en",
+          "s": 2760,
+          "e": 3260
+        },
+        {
+          "w": "papier.",
+          "s": 3260,
+          "e": 3300
+        },
+        {
+          "w": "«",
+          "s": 3300,
+          "e": 3300
+        },
+        {
+          "w": "Aaaa",
+          "s": 3260,
+          "e": 3300
+        },
+        {
+          "w": "!",
+          "s": 3300,
+          "e": 3300
+        },
+        {
+          "w": "»",
+          "s": 3301,
+          "e": 3301
+        },
+        {
+          "w": "fait-elle,",
+          "s": 3260,
+          "e": 3300
+        },
+        {
+          "w": "bouche",
+          "s": 3260,
+          "e": 3300
+        },
+        {
+          "w": "grande",
+          "s": 3260,
+          "e": 3300
+        },
+        {
+          "w": "ouverte.",
+          "s": 3260,
+          "e": 5580
+        },
+        {
+          "w": "Lila",
+          "s": 5580,
+          "e": 5620
+        },
+        {
+          "w": "la",
+          "s": 5580,
+          "e": 5740
+        },
+        {
+          "w": "suit",
+          "s": 5740,
+          "e": 5780
+        },
+        {
+          "w": "du",
+          "s": 5760,
+          "e": 5800
+        },
+        {
+          "w": "regard.",
+          "s": 5760,
+          "e": 18200
+        },
+        {
+          "w": "«",
+          "s": 18200,
+          "e": 18200
+        },
+        {
+          "w": "Avion,",
+          "s": 18200,
+          "e": 18240
+        },
+        {
+          "w": "arbre,",
+          "s": 18200,
+          "e": 18240
+        },
+        {
+          "w": "araignée…",
+          "s": 18200,
+          "e": 18240
+        },
+        {
+          "w": "j’entends",
+          "s": 18200,
+          "e": 18240
+        },
+        {
+          "w": "[a]",
+          "s": 18200,
+          "e": 18240
+        },
+        {
+          "w": "au",
+          "s": 18200,
+          "e": 18240
+        },
+        {
+          "w": "début",
+          "s": 18200,
+          "e": 18240
+        },
+        {
+          "w": "!",
+          "s": 18240,
+          "e": 18240
+        },
+        {
+          "w": "»",
+          "s": 18241,
+          "e": 18241
+        },
+        {
+          "w": "La",
+          "s": 18200,
+          "e": 18240
+        },
+        {
+          "w": "maîtresse",
+          "s": 18200,
+          "e": 18240
+        },
+        {
+          "w": "sourit",
+          "s": 18200,
+          "e": 18240
+        },
+        {
+          "w": ":",
+          "s": 18240,
+          "e": 18240
+        },
+        {
+          "w": "Lila",
+          "s": 18200,
+          "e": 18240
+        },
+        {
+          "w": "a",
+          "s": 18200,
+          "e": 18240
+        },
+        {
+          "w": "trouvé",
+          "s": 18200,
+          "e": 18240
+        },
+        {
+          "w": "son",
+          "s": 18200,
+          "e": 18240
+        },
+        {
+          "w": "premier",
+          "s": 18200,
+          "e": 18240
+        },
+        {
+          "w": "son.",
+          "s": 18200,
+          "e": 18240
+        },
+        {
+          "w": "Elle",
+          "s": 18200,
+          "e": 18240
+        },
+        {
+          "w": "répète",
+          "s": 18240,
+          "e": 18380
+        },
+        {
+          "w": "encore,",
+          "s": 18380,
+          "e": 18420
+        },
+        {
+          "w": "pour",
+          "s": 18380,
+          "e": 18440
+        },
+        {
+          "w": "l’ancrer.",
+          "s": 19660,
+          "e": 19700
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "cp_sons_magiques/audio/p03.mp3",
+      "durationMs": 16536,
+      "matchRatio": 0.9231,
+      "missing": [
+        "puis",
+        "iiiii",
+        "cligne",
+        "reconnu"
+      ],
+      "extra": [
+        "pua",
+        "hiiii",
+        "glingue",
+        "reconnue"
+      ],
+      "transcript": "Pua apparaît, fine comme un fil, et fait briller un igloo dessiné à la craie. « Hiiii ! Les lèvres de Lila s'étirent en sourire ! » « On dirait un petit rayon de lumière, » dit-elle. « Glingue l'œil ! Content d'être reconnue ! »",
+      "words": [
+        {
+          "w": "Puis",
+          "s": 0,
+          "e": 0
+        },
+        {
+          "w": "[i]",
+          "s": 0,
+          "e": 200
+        },
+        {
+          "w": "apparaît,",
+          "s": 200,
+          "e": 880
+        },
+        {
+          "w": "fine",
+          "s": 880,
+          "e": 1360
+        },
+        {
+          "w": "comme",
+          "s": 1360,
+          "e": 1780
+        },
+        {
+          "w": "un",
+          "s": 1780,
+          "e": 2000
+        },
+        {
+          "w": "fil,",
+          "s": 2000,
+          "e": 2260
+        },
+        {
+          "w": "et",
+          "s": 2480,
+          "e": 3140
+        },
+        {
+          "w": "fait",
+          "s": 3140,
+          "e": 3380
+        },
+        {
+          "w": "briller",
+          "s": 3380,
+          "e": 3940
+        },
+        {
+          "w": "un",
+          "s": 3940,
+          "e": 4120
+        },
+        {
+          "w": "igloo",
+          "s": 4120,
+          "e": 4600
+        },
+        {
+          "w": "dessiné",
+          "s": 4600,
+          "e": 5280
+        },
+        {
+          "w": "à",
+          "s": 5280,
+          "e": 5360
+        },
+        {
+          "w": "la",
+          "s": 5360,
+          "e": 5440
+        },
+        {
+          "w": "craie.",
+          "s": 5440,
+          "e": 5960
+        },
+        {
+          "w": "«",
+          "s": 5960,
+          "e": 6340
+        },
+        {
+          "w": "Iiiii",
+          "s": 6340,
+          "e": 7160
+        },
+        {
+          "w": "!",
+          "s": 7160,
+          "e": 7180
+        },
+        {
+          "w": "»",
+          "s": 7180,
+          "e": 7200
+        },
+        {
+          "w": "Les",
+          "s": 7200,
+          "e": 8040
+        },
+        {
+          "w": "lèvres",
+          "s": 8040,
+          "e": 8500
+        },
+        {
+          "w": "de",
+          "s": 8500,
+          "e": 8540
+        },
+        {
+          "w": "Lila",
+          "s": 8540,
+          "e": 8960
+        },
+        {
+          "w": "s’étirent",
+          "s": 8960,
+          "e": 9700
+        },
+        {
+          "w": "en",
+          "s": 9700,
+          "e": 9780
+        },
+        {
+          "w": "sourire.",
+          "s": 9780,
+          "e": 10240
+        },
+        {
+          "w": "«",
+          "s": 10240,
+          "e": 10740
+        },
+        {
+          "w": "On",
+          "s": 10740,
+          "e": 10800
+        },
+        {
+          "w": "dirait",
+          "s": 10800,
+          "e": 11240
+        },
+        {
+          "w": "un",
+          "s": 11240,
+          "e": 11380
+        },
+        {
+          "w": "petit",
+          "s": 11380,
+          "e": 11580
+        },
+        {
+          "w": "rayon",
+          "s": 11580,
+          "e": 12000
+        },
+        {
+          "w": "de",
+          "s": 12000,
+          "e": 12060
+        },
+        {
+          "w": "lumière",
+          "s": 12060,
+          "e": 12340
+        },
+        {
+          "w": "»,",
+          "s": 12340,
+          "e": 12600
+        },
+        {
+          "w": "dit-elle.",
+          "s": 12600,
+          "e": 12960
+        },
+        {
+          "w": "[i]",
+          "s": 13440,
+          "e": 13720
+        },
+        {
+          "w": "cligne",
+          "s": 13720,
+          "e": 13720
+        },
+        {
+          "w": "de",
+          "s": 13721,
+          "e": 13721
+        },
+        {
+          "w": "l’œil,",
+          "s": 13720,
+          "e": 14240
+        },
+        {
+          "w": "content",
+          "s": 14300,
+          "e": 15100
+        },
+        {
+          "w": "d’être",
+          "s": 15100,
+          "e": 15420
+        },
+        {
+          "w": "reconnu.",
+          "s": 15420,
+          "e": 16000
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "cp_sons_magiques/audio/p04.mp3",
+      "durationMs": 16248,
+      "matchRatio": 0.9512,
+      "missing": [
+        "ooo",
+        "arrondit"
+      ],
+      "extra": [
+        "arrondir"
+      ],
+      "transcript": "La note roule jusque dans une orange posée sur la table, où la bouche devient ronde, comme un petit cercle. « Orange, ours, vélo », murmure Lila. Elle comprend pour en arrondir les lèvres et on écoute le début du mot.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "note",
+          "s": 120,
+          "e": 340
+        },
+        {
+          "w": "[o]",
+          "s": 340,
+          "e": 340
+        },
+        {
+          "w": "roule",
+          "s": 340,
+          "e": 940
+        },
+        {
+          "w": "jusque",
+          "s": 940,
+          "e": 1580
+        },
+        {
+          "w": "dans",
+          "s": 1580,
+          "e": 1760
+        },
+        {
+          "w": "une",
+          "s": 1760,
+          "e": 1920
+        },
+        {
+          "w": "orange",
+          "s": 1920,
+          "e": 2220
+        },
+        {
+          "w": "posée",
+          "s": 2220,
+          "e": 2700
+        },
+        {
+          "w": "sur",
+          "s": 2700,
+          "e": 2840
+        },
+        {
+          "w": "la",
+          "s": 2840,
+          "e": 2980
+        },
+        {
+          "w": "table.",
+          "s": 2980,
+          "e": 3380
+        },
+        {
+          "w": "«",
+          "s": 3380,
+          "e": 3460
+        },
+        {
+          "w": "Ooo…",
+          "s": 3460,
+          "e": 4000
+        },
+        {
+          "w": "»",
+          "s": 4000,
+          "e": 4000
+        },
+        {
+          "w": "La",
+          "s": 4000,
+          "e": 4520
+        },
+        {
+          "w": "bouche",
+          "s": 4520,
+          "e": 5440
+        },
+        {
+          "w": "devient",
+          "s": 5440,
+          "e": 5640
+        },
+        {
+          "w": "ronde,",
+          "s": 5640,
+          "e": 6180
+        },
+        {
+          "w": "comme",
+          "s": 6200,
+          "e": 6800
+        },
+        {
+          "w": "un",
+          "s": 6800,
+          "e": 6940
+        },
+        {
+          "w": "petit",
+          "s": 6940,
+          "e": 7200
+        },
+        {
+          "w": "cercle.",
+          "s": 7200,
+          "e": 7760
+        },
+        {
+          "w": "«",
+          "s": 7760,
+          "e": 8680
+        },
+        {
+          "w": "Orange,",
+          "s": 8680,
+          "e": 9200
+        },
+        {
+          "w": "ours,",
+          "s": 9320,
+          "e": 9980
+        },
+        {
+          "w": "vélo",
+          "s": 10180,
+          "e": 10620
+        },
+        {
+          "w": "»,",
+          "s": 10620,
+          "e": 10760
+        },
+        {
+          "w": "murmure",
+          "s": 10760,
+          "e": 11500
+        },
+        {
+          "w": "Lila.",
+          "s": 11500,
+          "e": 11740
+        },
+        {
+          "w": "Elle",
+          "s": 11880,
+          "e": 12260
+        },
+        {
+          "w": "comprend",
+          "s": 12260,
+          "e": 12620
+        },
+        {
+          "w": ":",
+          "s": 12620,
+          "e": 12620
+        },
+        {
+          "w": "pour",
+          "s": 12620,
+          "e": 13140
+        },
+        {
+          "w": "[o],",
+          "s": 13140,
+          "e": 13460
+        },
+        {
+          "w": "on",
+          "s": 13460,
+          "e": 13920
+        },
+        {
+          "w": "arrondit",
+          "s": 13920,
+          "e": 13920
+        },
+        {
+          "w": "les",
+          "s": 13920,
+          "e": 14060
+        },
+        {
+          "w": "lèvres",
+          "s": 14060,
+          "e": 14440
+        },
+        {
+          "w": "et",
+          "s": 14440,
+          "e": 14680
+        },
+        {
+          "w": "on",
+          "s": 14680,
+          "e": 14900
+        },
+        {
+          "w": "écoute",
+          "s": 14900,
+          "e": 15280
+        },
+        {
+          "w": "le",
+          "s": 15280,
+          "e": 15380
+        },
+        {
+          "w": "début",
+          "s": 15380,
+          "e": 15660
+        },
+        {
+          "w": "du",
+          "s": 15660,
+          "e": 15840
+        },
+        {
+          "w": "mot.",
+          "s": 15840,
+          "e": 15980
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "cp_sons_magiques/audio/p05.mp3",
+      "durationMs": 16980,
+      "matchRatio": 0.878,
+      "missing": [
+        "note",
+        "cache",
+        "uuu",
+        "souffle",
+        "recommence"
+      ],
+      "extra": [
+        "soufflait",
+        "revient"
+      ],
+      "transcript": "« Reste ! » « Ah ! » « Dans un dessin de lune ! » « Oh ! » soufflait la maîtresse. « Lila essaie, mais sa bouche fait ou... » « Regarde, avance les lèvres comme un bisou léger », explique la maîtresse. Lila revient et entend enfin la différence.",
+      "words": [
+        {
+          "w": "Reste",
+          "s": 0,
+          "e": 480
+        },
+        {
+          "w": "[u].",
+          "s": 480,
+          "e": 585
+        },
+        {
+          "w": "La",
+          "s": 585,
+          "e": 690
+        },
+        {
+          "w": "note",
+          "s": 690,
+          "e": 795
+        },
+        {
+          "w": "se",
+          "s": 795,
+          "e": 900
+        },
+        {
+          "w": "cache",
+          "s": 900,
+          "e": 940
+        },
+        {
+          "w": "dans",
+          "s": 1700,
+          "e": 1920
+        },
+        {
+          "w": "un",
+          "s": 1920,
+          "e": 2120
+        },
+        {
+          "w": "dessin",
+          "s": 2120,
+          "e": 2440
+        },
+        {
+          "w": "de",
+          "s": 2440,
+          "e": 2480
+        },
+        {
+          "w": "lune.",
+          "s": 2480,
+          "e": 2780
+        },
+        {
+          "w": "«",
+          "s": 2780,
+          "e": 3300
+        },
+        {
+          "w": "Uuu",
+          "s": 3300,
+          "e": 3340
+        },
+        {
+          "w": "»,",
+          "s": 3340,
+          "e": 4060
+        },
+        {
+          "w": "souffle",
+          "s": 4060,
+          "e": 4880
+        },
+        {
+          "w": "la",
+          "s": 4880,
+          "e": 4980
+        },
+        {
+          "w": "maîtresse.",
+          "s": 4980,
+          "e": 5540
+        },
+        {
+          "w": "Lila",
+          "s": 6260,
+          "e": 6620
+        },
+        {
+          "w": "essaie,",
+          "s": 6620,
+          "e": 7040
+        },
+        {
+          "w": "mais",
+          "s": 7040,
+          "e": 7240
+        },
+        {
+          "w": "sa",
+          "s": 7240,
+          "e": 7460
+        },
+        {
+          "w": "bouche",
+          "s": 7460,
+          "e": 7860
+        },
+        {
+          "w": "fait",
+          "s": 7860,
+          "e": 8040
+        },
+        {
+          "w": "«",
+          "s": 8040,
+          "e": 8040
+        },
+        {
+          "w": "ou",
+          "s": 8040,
+          "e": 8600
+        },
+        {
+          "w": "».",
+          "s": 8600,
+          "e": 8960
+        },
+        {
+          "w": "«",
+          "s": 8960,
+          "e": 9320
+        },
+        {
+          "w": "Regarde",
+          "s": 9320,
+          "e": 9840
+        },
+        {
+          "w": ":",
+          "s": 9840,
+          "e": 9870
+        },
+        {
+          "w": "[u]",
+          "s": 9870,
+          "e": 9900
+        },
+        {
+          "w": "avance",
+          "s": 9900,
+          "e": 10580
+        },
+        {
+          "w": "les",
+          "s": 10580,
+          "e": 10700
+        },
+        {
+          "w": "lèvres",
+          "s": 10700,
+          "e": 11000
+        },
+        {
+          "w": "comme",
+          "s": 11000,
+          "e": 11180
+        },
+        {
+          "w": "un",
+          "s": 11180,
+          "e": 11360
+        },
+        {
+          "w": "bisou",
+          "s": 11360,
+          "e": 11620
+        },
+        {
+          "w": "léger",
+          "s": 11620,
+          "e": 11880
+        },
+        {
+          "w": "»,",
+          "s": 11880,
+          "e": 12000
+        },
+        {
+          "w": "explique",
+          "s": 12000,
+          "e": 12540
+        },
+        {
+          "w": "la",
+          "s": 12540,
+          "e": 12640
+        },
+        {
+          "w": "maîtresse.",
+          "s": 12640,
+          "e": 13140
+        },
+        {
+          "w": "Lila",
+          "s": 13380,
+          "e": 13940
+        },
+        {
+          "w": "recommence",
+          "s": 13940,
+          "e": 14300
+        },
+        {
+          "w": "et",
+          "s": 14300,
+          "e": 14600
+        },
+        {
+          "w": "entend",
+          "s": 14600,
+          "e": 15100
+        },
+        {
+          "w": "enfin",
+          "s": 15100,
+          "e": 15460
+        },
+        {
+          "w": "la",
+          "s": 15460,
+          "e": 16020
+        },
+        {
+          "w": "différence.",
+          "s": 16020,
+          "e": 16380
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "cp_sons_magiques/audio/p06.mp3",
+      "durationMs": 14002,
+      "matchRatio": 0.8108,
+      "missing": [
+        "court",
+        "sons"
+      ],
+      "extra": [
+        "course",
+        "ressins"
+      ],
+      "transcript": "Les quatre notes s'amusent, course, brille, roule, chuchote. La maîtresse dit un son sans montrer la lettre. Lila choisit vite la bonne carte. C'est... Puis... Ressins deviennent faciles à attraper.",
+      "words": [
+        {
+          "w": "Les",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "quatre",
+          "s": 100,
+          "e": 280
+        },
+        {
+          "w": "notes",
+          "s": 280,
+          "e": 580
+        },
+        {
+          "w": "s’amusent",
+          "s": 580,
+          "e": 1220
+        },
+        {
+          "w": ":",
+          "s": 1220,
+          "e": 1383
+        },
+        {
+          "w": "[a]",
+          "s": 1383,
+          "e": 1546
+        },
+        {
+          "w": "court,",
+          "s": 1546,
+          "e": 1709
+        },
+        {
+          "w": "[i]",
+          "s": 1710,
+          "e": 2000
+        },
+        {
+          "w": "brille,",
+          "s": 2220,
+          "e": 2780
+        },
+        {
+          "w": "[o]",
+          "s": 2780,
+          "e": 2940
+        },
+        {
+          "w": "roule,",
+          "s": 2940,
+          "e": 3560
+        },
+        {
+          "w": "[u]",
+          "s": 3560,
+          "e": 3560
+        },
+        {
+          "w": "chuchote.",
+          "s": 3560,
+          "e": 3980
+        },
+        {
+          "w": "La",
+          "s": 4120,
+          "e": 4660
+        },
+        {
+          "w": "maîtresse",
+          "s": 4660,
+          "e": 5240
+        },
+        {
+          "w": "dit",
+          "s": 5240,
+          "e": 5380
+        },
+        {
+          "w": "un",
+          "s": 5380,
+          "e": 5560
+        },
+        {
+          "w": "son",
+          "s": 5560,
+          "e": 5820
+        },
+        {
+          "w": "sans",
+          "s": 5820,
+          "e": 6060
+        },
+        {
+          "w": "montrer",
+          "s": 6060,
+          "e": 6380
+        },
+        {
+          "w": "la",
+          "s": 6380,
+          "e": 6560
+        },
+        {
+          "w": "lettre.",
+          "s": 6560,
+          "e": 6940
+        },
+        {
+          "w": "Lila",
+          "s": 7140,
+          "e": 7720
+        },
+        {
+          "w": "choisit",
+          "s": 7720,
+          "e": 8180
+        },
+        {
+          "w": "vite",
+          "s": 8180,
+          "e": 8360
+        },
+        {
+          "w": "la",
+          "s": 8360,
+          "e": 8540
+        },
+        {
+          "w": "bonne",
+          "s": 8540,
+          "e": 8700
+        },
+        {
+          "w": "carte.",
+          "s": 8700,
+          "e": 9020
+        },
+        {
+          "w": "«",
+          "s": 9020,
+          "e": 9280
+        },
+        {
+          "w": "C’est",
+          "s": 9280,
+          "e": 10000
+        },
+        {
+          "w": "[i]",
+          "s": 10000,
+          "e": 10240
+        },
+        {
+          "w": "!",
+          "s": 10240,
+          "e": 10480
+        },
+        {
+          "w": "»",
+          "s": 10480,
+          "e": 10720
+        },
+        {
+          "w": "Puis",
+          "s": 10720,
+          "e": 11120
+        },
+        {
+          "w": "«",
+          "s": 11120,
+          "e": 11244
+        },
+        {
+          "w": "[o]",
+          "s": 11244,
+          "e": 11368
+        },
+        {
+          "w": "!",
+          "s": 11368,
+          "e": 11492
+        },
+        {
+          "w": "»",
+          "s": 11492,
+          "e": 11616
+        },
+        {
+          "w": "Les",
+          "s": 11616,
+          "e": 11740
+        },
+        {
+          "w": "sons",
+          "s": 11740,
+          "e": 12320
+        },
+        {
+          "w": "deviennent",
+          "s": 12320,
+          "e": 12720
+        },
+        {
+          "w": "faciles",
+          "s": 12720,
+          "e": 13160
+        },
+        {
+          "w": "à",
+          "s": 13160,
+          "e": 13240
+        },
+        {
+          "w": "attraper.",
+          "s": 13240,
+          "e": 13660
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "cp_sons_magiques/audio/p07.mp3",
+      "durationMs": 14263,
+      "matchRatio": 0.9189,
+      "missing": [
+        "les",
+        "sons",
+        "voyagent"
+      ],
+      "extra": [
+        "laissons",
+        "voyager"
+      ],
+      "transcript": "Dans la cour, Lila cherche des mots. Arbre, entend, igloo. Non, il n'y en a pas ici, rit-elle. Elle trouve vélo pour... Et lune dans sa tête. Laissons voyager avec moi, pense-t-elle en marchant.",
+      "words": [
+        {
+          "w": "Dans",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "la",
+          "s": 100,
+          "e": 200
+        },
+        {
+          "w": "cour,",
+          "s": 200,
+          "e": 440
+        },
+        {
+          "w": "Lila",
+          "s": 640,
+          "e": 1260
+        },
+        {
+          "w": "cherche",
+          "s": 1260,
+          "e": 1640
+        },
+        {
+          "w": "des",
+          "s": 1640,
+          "e": 1860
+        },
+        {
+          "w": "mots.",
+          "s": 1860,
+          "e": 2060
+        },
+        {
+          "w": "«",
+          "s": 2060,
+          "e": 2720
+        },
+        {
+          "w": "Arbre",
+          "s": 2720,
+          "e": 3180
+        },
+        {
+          "w": "!",
+          "s": 3180,
+          "e": 3180
+        },
+        {
+          "w": "»",
+          "s": 3181,
+          "e": 3181
+        },
+        {
+          "w": "entend",
+          "s": 3180,
+          "e": 3640
+        },
+        {
+          "w": "[a].",
+          "s": 3640,
+          "e": 3770
+        },
+        {
+          "w": "«",
+          "s": 3770,
+          "e": 3900
+        },
+        {
+          "w": "Igloo…",
+          "s": 3900,
+          "e": 4460
+        },
+        {
+          "w": "non,",
+          "s": 4800,
+          "e": 5260
+        },
+        {
+          "w": "il",
+          "s": 5260,
+          "e": 5460
+        },
+        {
+          "w": "n’y",
+          "s": 5460,
+          "e": 5680
+        },
+        {
+          "w": "en",
+          "s": 5680,
+          "e": 5720
+        },
+        {
+          "w": "a",
+          "s": 5700,
+          "e": 5820
+        },
+        {
+          "w": "pas",
+          "s": 5820,
+          "e": 5980
+        },
+        {
+          "w": "ici",
+          "s": 5980,
+          "e": 6300
+        },
+        {
+          "w": "!",
+          "s": 6300,
+          "e": 6350
+        },
+        {
+          "w": "»",
+          "s": 6350,
+          "e": 6400
+        },
+        {
+          "w": "rit-elle.",
+          "s": 6400,
+          "e": 6900
+        },
+        {
+          "w": "Elle",
+          "s": 7200,
+          "e": 7660
+        },
+        {
+          "w": "trouve",
+          "s": 7660,
+          "e": 8020
+        },
+        {
+          "w": "«",
+          "s": 8020,
+          "e": 8020
+        },
+        {
+          "w": "vélo",
+          "s": 8020,
+          "e": 8560
+        },
+        {
+          "w": "»",
+          "s": 8560,
+          "e": 8560
+        },
+        {
+          "w": "pour",
+          "s": 8560,
+          "e": 9280
+        },
+        {
+          "w": "[o]",
+          "s": 9280,
+          "e": 9280
+        },
+        {
+          "w": "et",
+          "s": 9280,
+          "e": 9680
+        },
+        {
+          "w": "«",
+          "s": 9680,
+          "e": 9680
+        },
+        {
+          "w": "lune",
+          "s": 9680,
+          "e": 10040
+        },
+        {
+          "w": "»",
+          "s": 10040,
+          "e": 10040
+        },
+        {
+          "w": "dans",
+          "s": 10040,
+          "e": 10240
+        },
+        {
+          "w": "sa",
+          "s": 10240,
+          "e": 10420
+        },
+        {
+          "w": "tête.",
+          "s": 10420,
+          "e": 10700
+        },
+        {
+          "w": "«",
+          "s": 10700,
+          "e": 10890
+        },
+        {
+          "w": "Les",
+          "s": 10890,
+          "e": 11080
+        },
+        {
+          "w": "sons",
+          "s": 11080,
+          "e": 11540
+        },
+        {
+          "w": "voyagent",
+          "s": 11540,
+          "e": 12080
+        },
+        {
+          "w": "avec",
+          "s": 12080,
+          "e": 12320
+        },
+        {
+          "w": "moi",
+          "s": 12320,
+          "e": 12580
+        },
+        {
+          "w": "»,",
+          "s": 12580,
+          "e": 12720
+        },
+        {
+          "w": "pense-t-elle",
+          "s": 12720,
+          "e": 13420
+        },
+        {
+          "w": "en",
+          "s": 13420,
+          "e": 13520
+        },
+        {
+          "w": "marchant.",
+          "s": 13520,
+          "e": 13960
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "cp_sons_magiques/audio/p08.mp3",
+      "durationMs": 18103,
+      "matchRatio": 0.9189,
+      "missing": [
+        "eil",
+        "place",
+        "les",
+        "sons",
+        "manquants",
+        "relit"
+      ],
+      "extra": [
+        "stenueille",
+        "plait",
+        "laisson",
+        "manquant",
+        "relie"
+      ],
+      "transcript": "De retour en classe, un message secret attend. La ne sténueille, elle. Lila plaît ce laisson manquant. Lune, soleil, elle relie doucement et comprend l'invitation pour la fête. La maîtresse demande. Quel mot commence par ?",
+      "words": [
+        {
+          "w": "De",
+          "s": 0,
+          "e": 80
+        },
+        {
+          "w": "retour",
+          "s": 80,
+          "e": 360
+        },
+        {
+          "w": "en",
+          "s": 360,
+          "e": 580
+        },
+        {
+          "w": "classe,",
+          "s": 580,
+          "e": 860
+        },
+        {
+          "w": "un",
+          "s": 1080,
+          "e": 1600
+        },
+        {
+          "w": "message",
+          "s": 1600,
+          "e": 1980
+        },
+        {
+          "w": "secret",
+          "s": 1980,
+          "e": 2420
+        },
+        {
+          "w": "attend",
+          "s": 2420,
+          "e": 2740
+        },
+        {
+          "w": ":",
+          "s": 2740,
+          "e": 3135
+        },
+        {
+          "w": "«",
+          "s": 3135,
+          "e": 3530
+        },
+        {
+          "w": "…la",
+          "s": 3530,
+          "e": 3860
+        },
+        {
+          "w": "…ne",
+          "s": 3860,
+          "e": 5100
+        },
+        {
+          "w": "…st",
+          "s": 5100,
+          "e": 5100
+        },
+        {
+          "w": "…n",
+          "s": 5100,
+          "e": 5980
+        },
+        {
+          "w": "…eil",
+          "s": 6020,
+          "e": 6340
+        },
+        {
+          "w": "».",
+          "s": 6340,
+          "e": 6620
+        },
+        {
+          "w": "Lila",
+          "s": 6620,
+          "e": 7280
+        },
+        {
+          "w": "place",
+          "s": 7640,
+          "e": 7680
+        },
+        {
+          "w": "les",
+          "s": 7680,
+          "e": 7680
+        },
+        {
+          "w": "sons",
+          "s": 7640,
+          "e": 7920
+        },
+        {
+          "w": "manquants",
+          "s": 7920,
+          "e": 8380
+        },
+        {
+          "w": ":",
+          "s": 8380,
+          "e": 8680
+        },
+        {
+          "w": "lune,",
+          "s": 8680,
+          "e": 9340
+        },
+        {
+          "w": "soleil…",
+          "s": 9360,
+          "e": 9940
+        },
+        {
+          "w": "Elle",
+          "s": 9940,
+          "e": 10340
+        },
+        {
+          "w": "relit",
+          "s": 10340,
+          "e": 10660
+        },
+        {
+          "w": "doucement",
+          "s": 10660,
+          "e": 11140
+        },
+        {
+          "w": "et",
+          "s": 11140,
+          "e": 11780
+        },
+        {
+          "w": "comprend",
+          "s": 11780,
+          "e": 12080
+        },
+        {
+          "w": "l’invitation",
+          "s": 12080,
+          "e": 12600
+        },
+        {
+          "w": "pour",
+          "s": 12600,
+          "e": 12940
+        },
+        {
+          "w": "la",
+          "s": 12940,
+          "e": 13080
+        },
+        {
+          "w": "fête.",
+          "s": 13080,
+          "e": 13420
+        },
+        {
+          "w": "La",
+          "s": 13460,
+          "e": 13960
+        },
+        {
+          "w": "maîtresse",
+          "s": 13960,
+          "e": 14440
+        },
+        {
+          "w": "demande",
+          "s": 14440,
+          "e": 14980
+        },
+        {
+          "w": ":",
+          "s": 14980,
+          "e": 15150
+        },
+        {
+          "w": "«",
+          "s": 15150,
+          "e": 15320
+        },
+        {
+          "w": "Quel",
+          "s": 15320,
+          "e": 15820
+        },
+        {
+          "w": "mot",
+          "s": 15820,
+          "e": 16060
+        },
+        {
+          "w": "commence",
+          "s": 16060,
+          "e": 16460
+        },
+        {
+          "w": "par",
+          "s": 16460,
+          "e": 16760
+        },
+        {
+          "w": "[o]",
+          "s": 16760,
+          "e": 17207
+        },
+        {
+          "w": "?",
+          "s": 17207,
+          "e": 17654
+        },
+        {
+          "w": "»",
+          "s": 17654,
+          "e": 18101
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "cp_sons_magiques/audio/p09.mp3",
+      "durationMs": 19435,
+      "matchRatio": 0.9429,
+      "missing": [
+        "uuu",
+        "ouuuu"
+      ],
+      "extra": [],
+      "transcript": "aide Tom, qui confond encore et U. Elle dessine lune et loup. « Écoute, U dans lune, OU dans loup », explique-t-elle. Tom répète, puis réussit. « Merci, Lila. » Les quatre sons semblent applaudir en silence.",
+      "words": [
+        {
+          "w": "Lila",
+          "s": 0,
+          "e": 0
+        },
+        {
+          "w": "aide",
+          "s": 0,
+          "e": 680
+        },
+        {
+          "w": "Tom",
+          "s": 680,
+          "e": 1080
+        },
+        {
+          "w": "qui",
+          "s": 1280,
+          "e": 1720
+        },
+        {
+          "w": "confond",
+          "s": 1720,
+          "e": 2280
+        },
+        {
+          "w": "encore",
+          "s": 2280,
+          "e": 2540
+        },
+        {
+          "w": "[u]",
+          "s": 2540,
+          "e": 2540
+        },
+        {
+          "w": "et",
+          "s": 2540,
+          "e": 3120
+        },
+        {
+          "w": "[ou].",
+          "s": 3120,
+          "e": 3440
+        },
+        {
+          "w": "Elle",
+          "s": 3740,
+          "e": 4420
+        },
+        {
+          "w": "dessine",
+          "s": 4420,
+          "e": 5080
+        },
+        {
+          "w": "lune",
+          "s": 5080,
+          "e": 5600
+        },
+        {
+          "w": "et",
+          "s": 5600,
+          "e": 5880
+        },
+        {
+          "w": "loup.",
+          "s": 5880,
+          "e": 6160
+        },
+        {
+          "w": "«",
+          "s": 6160,
+          "e": 6640
+        },
+        {
+          "w": "Écoute",
+          "s": 6640,
+          "e": 7240
+        },
+        {
+          "w": ":",
+          "s": 7240,
+          "e": 7240
+        },
+        {
+          "w": "uuu",
+          "s": 7240,
+          "e": 8020
+        },
+        {
+          "w": "dans",
+          "s": 8020,
+          "e": 8500
+        },
+        {
+          "w": "lune,",
+          "s": 8500,
+          "e": 8940
+        },
+        {
+          "w": "ouuuu",
+          "s": 8960,
+          "e": 9800
+        },
+        {
+          "w": "dans",
+          "s": 9800,
+          "e": 10260
+        },
+        {
+          "w": "loup",
+          "s": 10260,
+          "e": 10600
+        },
+        {
+          "w": "»,",
+          "s": 10600,
+          "e": 10680
+        },
+        {
+          "w": "explique-t-elle.",
+          "s": 10680,
+          "e": 11480
+        },
+        {
+          "w": "Tom",
+          "s": 11720,
+          "e": 12400
+        },
+        {
+          "w": "répète,",
+          "s": 12400,
+          "e": 13040
+        },
+        {
+          "w": "puis",
+          "s": 13040,
+          "e": 13380
+        },
+        {
+          "w": "réussit.",
+          "s": 13380,
+          "e": 14000
+        },
+        {
+          "w": "«",
+          "s": 14000,
+          "e": 14360
+        },
+        {
+          "w": "Merci,",
+          "s": 14360,
+          "e": 15140
+        },
+        {
+          "w": "Lila",
+          "s": 15240,
+          "e": 15580
+        },
+        {
+          "w": "!",
+          "s": 15580,
+          "e": 15800
+        },
+        {
+          "w": "»",
+          "s": 15800,
+          "e": 16020
+        },
+        {
+          "w": "Les",
+          "s": 16020,
+          "e": 16160
+        },
+        {
+          "w": "quatre",
+          "s": 16160,
+          "e": 16440
+        },
+        {
+          "w": "sons",
+          "s": 16440,
+          "e": 16820
+        },
+        {
+          "w": "semblent",
+          "s": 16820,
+          "e": 17740
+        },
+        {
+          "w": "applaudir",
+          "s": 17740,
+          "e": 18400
+        },
+        {
+          "w": "en",
+          "s": 18400,
+          "e": 18560
+        },
+        {
+          "w": "silence.",
+          "s": 18560,
+          "e": 18880
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "cp_sons_magiques/audio/p10.mp3",
+      "durationMs": 15595,
+      "matchRatio": 1.0,
+      "missing": [
+        "collent"
+      ],
+      "extra": [
+        "collant",
+        "collant"
+      ],
+      "transcript": "Avant de ranger, la maîtresse propose une dernière magie. A, I, O, U se collant U se collant à M et font Ma, Mi, Mo, Mu. Lila lit de fière. Les sons sont comme des clés, dit-elle. Et dans sa tête, la boîte à musique continue de chanter.",
+      "words": [
+        {
+          "w": "Avant",
+          "s": 0,
+          "e": 200
+        },
+        {
+          "w": "de",
+          "s": 200,
+          "e": 360
+        },
+        {
+          "w": "ranger,",
+          "s": 360,
+          "e": 720
+        },
+        {
+          "w": "la",
+          "s": 880,
+          "e": 1280
+        },
+        {
+          "w": "maîtresse",
+          "s": 1280,
+          "e": 1660
+        },
+        {
+          "w": "propose",
+          "s": 1660,
+          "e": 1960
+        },
+        {
+          "w": "une",
+          "s": 1960,
+          "e": 2200
+        },
+        {
+          "w": "dernière",
+          "s": 2200,
+          "e": 2500
+        },
+        {
+          "w": "magie",
+          "s": 2500,
+          "e": 3000
+        },
+        {
+          "w": ":",
+          "s": 3000,
+          "e": 3120
+        },
+        {
+          "w": "a,",
+          "s": 3120,
+          "e": 3600
+        },
+        {
+          "w": "i,",
+          "s": 3760,
+          "e": 4240
+        },
+        {
+          "w": "o,",
+          "s": 4400,
+          "e": 4840
+        },
+        {
+          "w": "u",
+          "s": 5860,
+          "e": 5940
+        },
+        {
+          "w": "se",
+          "s": 5940,
+          "e": 5980
+        },
+        {
+          "w": "collent",
+          "s": 5940,
+          "e": 5980
+        },
+        {
+          "w": "à",
+          "s": 5940,
+          "e": 6020
+        },
+        {
+          "w": "m",
+          "s": 6020,
+          "e": 6320
+        },
+        {
+          "w": "et",
+          "s": 6320,
+          "e": 6640
+        },
+        {
+          "w": "font",
+          "s": 6640,
+          "e": 6860
+        },
+        {
+          "w": "ma,",
+          "s": 6860,
+          "e": 7060
+        },
+        {
+          "w": "mi,",
+          "s": 7160,
+          "e": 7620
+        },
+        {
+          "w": "mo,",
+          "s": 7780,
+          "e": 8180
+        },
+        {
+          "w": "mu.",
+          "s": 8320,
+          "e": 8780
+        },
+        {
+          "w": "Lila",
+          "s": 9160,
+          "e": 9640
+        },
+        {
+          "w": "lit,",
+          "s": 9640,
+          "e": 9880
+        },
+        {
+          "w": "fière.",
+          "s": 10020,
+          "e": 10300
+        },
+        {
+          "w": "«",
+          "s": 10300,
+          "e": 10440
+        },
+        {
+          "w": "Les",
+          "s": 10440,
+          "e": 10800
+        },
+        {
+          "w": "sons",
+          "s": 10800,
+          "e": 11040
+        },
+        {
+          "w": "sont",
+          "s": 11040,
+          "e": 11200
+        },
+        {
+          "w": "comme",
+          "s": 11200,
+          "e": 11400
+        },
+        {
+          "w": "des",
+          "s": 11400,
+          "e": 11540
+        },
+        {
+          "w": "clés",
+          "s": 11540,
+          "e": 11820
+        },
+        {
+          "w": "»,",
+          "s": 11820,
+          "e": 11860
+        },
+        {
+          "w": "dit-elle.",
+          "s": 11860,
+          "e": 12240
+        },
+        {
+          "w": "Et",
+          "s": 12320,
+          "e": 12700
+        },
+        {
+          "w": "dans",
+          "s": 12700,
+          "e": 12840
+        },
+        {
+          "w": "sa",
+          "s": 12840,
+          "e": 13020
+        },
+        {
+          "w": "tête,",
+          "s": 13020,
+          "e": 13300
+        },
+        {
+          "w": "la",
+          "s": 13420,
+          "e": 13640
+        },
+        {
+          "w": "boîte",
+          "s": 13640,
+          "e": 13980
+        },
+        {
+          "w": "à",
+          "s": 13980,
+          "e": 14020
+        },
+        {
+          "w": "musique",
+          "s": 14000,
+          "e": 14280
+        },
+        {
+          "w": "continue",
+          "s": 14280,
+          "e": 14700
+        },
+        {
+          "w": "de",
+          "s": 14700,
+          "e": 14940
+        },
+        {
+          "w": "chanter.",
+          "s": 14940,
+          "e": 15240
+        }
+      ]
+    }
+  ]
+}
