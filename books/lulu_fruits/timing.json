@@ -1,0 +1,1344 @@
+{
+  "bookId": "ps_lulu_fruits",
+  "language": "fr",
+  "title": "Lulu et le Panier Magique",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "lulu_fruits/audio/p01.mp3",
+      "durationMs": 11651,
+      "matchRatio": 0.966,
+      "precision": 0.933,
+      "missing": [
+        "lulu"
+      ],
+      "extra": [
+        "aujourd",
+        "loulou"
+      ],
+      "transcript": "Aujourd'hui, c'est le jour du marché. Loulou prend son panier et part avec papa. Le marché sent bon. Pain, fromage, fruits. Elle veut trouver de beaux fruits colorés.",
+      "words": [
+        {
+          "w": "Aujourd’hui,",
+          "s": 200,
+          "e": 540
+        },
+        {
+          "w": "c’est",
+          "s": 720,
+          "e": 800
+        },
+        {
+          "w": "le",
+          "s": 800,
+          "e": 900
+        },
+        {
+          "w": "jour",
+          "s": 900,
+          "e": 1080
+        },
+        {
+          "w": "du",
+          "s": 1080,
+          "e": 1240
+        },
+        {
+          "w": "marché.",
+          "s": 1240,
+          "e": 1600
+        },
+        {
+          "w": "Lulu",
+          "s": 1600,
+          "e": 2580
+        },
+        {
+          "w": "prend",
+          "s": 2580,
+          "e": 2880
+        },
+        {
+          "w": "son",
+          "s": 2880,
+          "e": 3100
+        },
+        {
+          "w": "panier",
+          "s": 3100,
+          "e": 3520
+        },
+        {
+          "w": "et",
+          "s": 3520,
+          "e": 3840
+        },
+        {
+          "w": "part",
+          "s": 3840,
+          "e": 4180
+        },
+        {
+          "w": "avec",
+          "s": 4180,
+          "e": 4480
+        },
+        {
+          "w": "papa.",
+          "s": 4480,
+          "e": 4840
+        },
+        {
+          "w": "Le",
+          "s": 5200,
+          "e": 5500
+        },
+        {
+          "w": "marché",
+          "s": 5500,
+          "e": 5800
+        },
+        {
+          "w": "sent",
+          "s": 5800,
+          "e": 6040
+        },
+        {
+          "w": "bon",
+          "s": 6040,
+          "e": 6280
+        },
+        {
+          "w": ":",
+          "s": 6280,
+          "e": 6900
+        },
+        {
+          "w": "pain,",
+          "s": 6900,
+          "e": 7120
+        },
+        {
+          "w": "fromage,",
+          "s": 7600,
+          "e": 8120
+        },
+        {
+          "w": "fruits…",
+          "s": 8580,
+          "e": 8760
+        },
+        {
+          "w": "Elle",
+          "s": 9580,
+          "e": 10140
+        },
+        {
+          "w": "veut",
+          "s": 10140,
+          "e": 10280
+        },
+        {
+          "w": "trouver",
+          "s": 10280,
+          "e": 10580
+        },
+        {
+          "w": "de",
+          "s": 10580,
+          "e": 10720
+        },
+        {
+          "w": "beaux",
+          "s": 10720,
+          "e": 10960
+        },
+        {
+          "w": "fruits",
+          "s": 10960,
+          "e": 11140
+        },
+        {
+          "w": "colorés.",
+          "s": 11140,
+          "e": 11560
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "lulu_fruits/audio/p02.mp3",
+      "durationMs": 10318,
+      "matchRatio": 0.969,
+      "precision": 0.969,
+      "missing": [
+        "lulu"
+      ],
+      "extra": [
+        "loulou"
+      ],
+      "transcript": "Loulou s'arrête devant les pommes. Celle-ci est toute rouge et brillante. Elle la prend dans sa main, rond et lisse, une pour le goûter. Elle la pose dans le panier.",
+      "words": [
+        {
+          "w": "Lulu",
+          "s": 0,
+          "e": 360
+        },
+        {
+          "w": "s’arrête",
+          "s": 360,
+          "e": 700
+        },
+        {
+          "w": "devant",
+          "s": 700,
+          "e": 880
+        },
+        {
+          "w": "les",
+          "s": 880,
+          "e": 1020
+        },
+        {
+          "w": "pommes.",
+          "s": 1020,
+          "e": 1320
+        },
+        {
+          "w": "Celle-ci",
+          "s": 1860,
+          "e": 2520
+        },
+        {
+          "w": "est",
+          "s": 2520,
+          "e": 2660
+        },
+        {
+          "w": "toute",
+          "s": 2660,
+          "e": 2820
+        },
+        {
+          "w": "rouge",
+          "s": 2820,
+          "e": 3040
+        },
+        {
+          "w": "et",
+          "s": 3040,
+          "e": 3200
+        },
+        {
+          "w": "brillante.",
+          "s": 3200,
+          "e": 3660
+        },
+        {
+          "w": "Elle",
+          "s": 3900,
+          "e": 4300
+        },
+        {
+          "w": "la",
+          "s": 4300,
+          "e": 4520
+        },
+        {
+          "w": "prend",
+          "s": 4520,
+          "e": 4760
+        },
+        {
+          "w": "dans",
+          "s": 4760,
+          "e": 4920
+        },
+        {
+          "w": "sa",
+          "s": 4920,
+          "e": 5120
+        },
+        {
+          "w": "main",
+          "s": 5120,
+          "e": 5320
+        },
+        {
+          "w": ":",
+          "s": 5320,
+          "e": 5700
+        },
+        {
+          "w": "ronde",
+          "s": 5700,
+          "e": 5860
+        },
+        {
+          "w": "et",
+          "s": 5860,
+          "e": 6040
+        },
+        {
+          "w": "lisse.",
+          "s": 6040,
+          "e": 6360
+        },
+        {
+          "w": "«",
+          "s": 6360,
+          "e": 6680
+        },
+        {
+          "w": "Une",
+          "s": 6680,
+          "e": 6940
+        },
+        {
+          "w": "pour",
+          "s": 6940,
+          "e": 7180
+        },
+        {
+          "w": "le",
+          "s": 7180,
+          "e": 7340
+        },
+        {
+          "w": "goûter",
+          "s": 7340,
+          "e": 7780
+        },
+        {
+          "w": "!",
+          "s": 7780,
+          "e": 7900
+        },
+        {
+          "w": "»",
+          "s": 7900,
+          "e": 8020
+        },
+        {
+          "w": "Elle",
+          "s": 8020,
+          "e": 8360
+        },
+        {
+          "w": "la",
+          "s": 8360,
+          "e": 8620
+        },
+        {
+          "w": "pose",
+          "s": 8620,
+          "e": 8980
+        },
+        {
+          "w": "dans",
+          "s": 8980,
+          "e": 9200
+        },
+        {
+          "w": "le",
+          "s": 9200,
+          "e": 9380
+        },
+        {
+          "w": "panier.",
+          "s": 9380,
+          "e": 9840
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "lulu_fruits/audio/p03.mp3",
+      "durationMs": 11807,
+      "matchRatio": 0.935,
+      "precision": 0.967,
+      "missing": [
+        "lulu",
+        "elle"
+      ],
+      "extra": [
+        "loulou"
+      ],
+      "transcript": "Juste à côté, il y a des bananes jaunes comme le soleil. Loulou en choisit une. On dirait un sourire. Ritel, papa sourit aussi. Le panier commence à se remplir.",
+      "words": [
+        {
+          "w": "Juste",
+          "s": 0,
+          "e": 340
+        },
+        {
+          "w": "à",
+          "s": 340,
+          "e": 460
+        },
+        {
+          "w": "côté,",
+          "s": 460,
+          "e": 720
+        },
+        {
+          "w": "il",
+          "s": 1080,
+          "e": 1140
+        },
+        {
+          "w": "y",
+          "s": 1120,
+          "e": 1200
+        },
+        {
+          "w": "a",
+          "s": 1200,
+          "e": 1260
+        },
+        {
+          "w": "des",
+          "s": 1260,
+          "e": 1380
+        },
+        {
+          "w": "bananes",
+          "s": 1380,
+          "e": 1780
+        },
+        {
+          "w": "jaunes",
+          "s": 1780,
+          "e": 2080
+        },
+        {
+          "w": "comme",
+          "s": 2080,
+          "e": 2340
+        },
+        {
+          "w": "le",
+          "s": 2340,
+          "e": 2500
+        },
+        {
+          "w": "soleil.",
+          "s": 2500,
+          "e": 2900
+        },
+        {
+          "w": "Lulu",
+          "s": 2900,
+          "e": 4020
+        },
+        {
+          "w": "en",
+          "s": 4020,
+          "e": 4180
+        },
+        {
+          "w": "choisit",
+          "s": 4180,
+          "e": 4540
+        },
+        {
+          "w": "une.",
+          "s": 4540,
+          "e": 4760
+        },
+        {
+          "w": "«",
+          "s": 4760,
+          "e": 5140
+        },
+        {
+          "w": "On",
+          "s": 5140,
+          "e": 5340
+        },
+        {
+          "w": "dirait",
+          "s": 5340,
+          "e": 5600
+        },
+        {
+          "w": "un",
+          "s": 5600,
+          "e": 5740
+        },
+        {
+          "w": "sourire",
+          "s": 5740,
+          "e": 6200
+        },
+        {
+          "w": "!",
+          "s": 6200,
+          "e": 6530
+        },
+        {
+          "w": "»",
+          "s": 6530,
+          "e": 6860
+        },
+        {
+          "w": "rit-elle.",
+          "s": 6860,
+          "e": 7260
+        },
+        {
+          "w": "Papa",
+          "s": 7880,
+          "e": 8180
+        },
+        {
+          "w": "sourit",
+          "s": 8180,
+          "e": 8560
+        },
+        {
+          "w": "aussi.",
+          "s": 8560,
+          "e": 8880
+        },
+        {
+          "w": "Le",
+          "s": 9540,
+          "e": 10140
+        },
+        {
+          "w": "panier",
+          "s": 10140,
+          "e": 10460
+        },
+        {
+          "w": "commence",
+          "s": 10460,
+          "e": 10760
+        },
+        {
+          "w": "à",
+          "s": 10760,
+          "e": 10900
+        },
+        {
+          "w": "se",
+          "s": 10900,
+          "e": 11060
+        },
+        {
+          "w": "remplir.",
+          "s": 11060,
+          "e": 11580
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "lulu_fruits/audio/p04.mp3",
+      "durationMs": 9430,
+      "matchRatio": 0.964,
+      "precision": 0.964,
+      "missing": [
+        "lulu"
+      ],
+      "extra": [
+        "loulou"
+      ],
+      "transcript": "Maintenant, Loulou voit des oranges, elles sentent très bon, elle en met trois dans son panier. Trois oranges bien rondes comme de petites balles, bravo pour le comptage.",
+      "words": [
+        {
+          "w": "Maintenant,",
+          "s": 0,
+          "e": 380
+        },
+        {
+          "w": "Lulu",
+          "s": 380,
+          "e": 720
+        },
+        {
+          "w": "voit",
+          "s": 720,
+          "e": 880
+        },
+        {
+          "w": "des",
+          "s": 880,
+          "e": 1040
+        },
+        {
+          "w": "oranges.",
+          "s": 1040,
+          "e": 1420
+        },
+        {
+          "w": "Elles",
+          "s": 1640,
+          "e": 1840
+        },
+        {
+          "w": "sentent",
+          "s": 1840,
+          "e": 2240
+        },
+        {
+          "w": "très",
+          "s": 2240,
+          "e": 2420
+        },
+        {
+          "w": "bon.",
+          "s": 2420,
+          "e": 2640
+        },
+        {
+          "w": "Elle",
+          "s": 2880,
+          "e": 3020
+        },
+        {
+          "w": "en",
+          "s": 3020,
+          "e": 3160
+        },
+        {
+          "w": "met",
+          "s": 3160,
+          "e": 3320
+        },
+        {
+          "w": "trois",
+          "s": 3320,
+          "e": 3620
+        },
+        {
+          "w": "dans",
+          "s": 3620,
+          "e": 3800
+        },
+        {
+          "w": "son",
+          "s": 3800,
+          "e": 3980
+        },
+        {
+          "w": "panier.",
+          "s": 3980,
+          "e": 4340
+        },
+        {
+          "w": "Trois",
+          "s": 4740,
+          "e": 5180
+        },
+        {
+          "w": "oranges",
+          "s": 5180,
+          "e": 5780
+        },
+        {
+          "w": "bien",
+          "s": 5780,
+          "e": 6100
+        },
+        {
+          "w": "rondes,",
+          "s": 6100,
+          "e": 6520
+        },
+        {
+          "w": "comme",
+          "s": 6520,
+          "e": 6720
+        },
+        {
+          "w": "de",
+          "s": 6720,
+          "e": 6860
+        },
+        {
+          "w": "petites",
+          "s": 6860,
+          "e": 7140
+        },
+        {
+          "w": "balles.",
+          "s": 7140,
+          "e": 7600
+        },
+        {
+          "w": "Bravo",
+          "s": 7940,
+          "e": 8320
+        },
+        {
+          "w": "pour",
+          "s": 8320,
+          "e": 8500
+        },
+        {
+          "w": "le",
+          "s": 8500,
+          "e": 8640
+        },
+        {
+          "w": "comptage",
+          "s": 8640,
+          "e": 9220
+        },
+        {
+          "w": "!",
+          "s": 9220,
+          "e": 9430
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "lulu_fruits/audio/p05.mp3",
+      "durationMs": 10057,
+      "matchRatio": 0.923,
+      "precision": 0.923,
+      "missing": [
+        "violets",
+        "lulu"
+      ],
+      "extra": [
+        "violettes",
+        "loulou"
+      ],
+      "transcript": "Plus loin, des raisins violettes ressemblent à de petites perles. Loulou adore les raisins. Elle choisit une grappe et la pose délicatement. Attention, ils sont fragiles !",
+      "words": [
+        {
+          "w": "Plus",
+          "s": 0,
+          "e": 240
+        },
+        {
+          "w": "loin,",
+          "s": 240,
+          "e": 680
+        },
+        {
+          "w": "des",
+          "s": 920,
+          "e": 1000
+        },
+        {
+          "w": "raisins",
+          "s": 1000,
+          "e": 1440
+        },
+        {
+          "w": "violets",
+          "s": 1440,
+          "e": 1940
+        },
+        {
+          "w": "ressemblent",
+          "s": 1940,
+          "e": 2500
+        },
+        {
+          "w": "à",
+          "s": 2500,
+          "e": 2580
+        },
+        {
+          "w": "de",
+          "s": 2580,
+          "e": 2680
+        },
+        {
+          "w": "petites",
+          "s": 2680,
+          "e": 2980
+        },
+        {
+          "w": "perles.",
+          "s": 2980,
+          "e": 3340
+        },
+        {
+          "w": "Lulu",
+          "s": 3340,
+          "e": 4160
+        },
+        {
+          "w": "adore",
+          "s": 4160,
+          "e": 4640
+        },
+        {
+          "w": "les",
+          "s": 4640,
+          "e": 5040
+        },
+        {
+          "w": "raisins.",
+          "s": 5040,
+          "e": 5400
+        },
+        {
+          "w": "Elle",
+          "s": 5600,
+          "e": 5980
+        },
+        {
+          "w": "choisit",
+          "s": 5980,
+          "e": 6380
+        },
+        {
+          "w": "une",
+          "s": 6380,
+          "e": 6500
+        },
+        {
+          "w": "grappe",
+          "s": 6500,
+          "e": 6880
+        },
+        {
+          "w": "et",
+          "s": 6880,
+          "e": 7100
+        },
+        {
+          "w": "la",
+          "s": 7100,
+          "e": 7220
+        },
+        {
+          "w": "pose",
+          "s": 7220,
+          "e": 7480
+        },
+        {
+          "w": "délicatement.",
+          "s": 7480,
+          "e": 8160
+        },
+        {
+          "w": "Attention,",
+          "s": 8360,
+          "e": 8880
+        },
+        {
+          "w": "ils",
+          "s": 9100,
+          "e": 9160
+        },
+        {
+          "w": "sont",
+          "s": 9160,
+          "e": 9300
+        },
+        {
+          "w": "fragiles",
+          "s": 9300,
+          "e": 9780
+        },
+        {
+          "w": "!",
+          "s": 9780,
+          "e": 10057
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "lulu_fruits/audio/p06.mp3",
+      "durationMs": 10710,
+      "matchRatio": 0.967,
+      "precision": 0.967,
+      "missing": [
+        "lulu"
+      ],
+      "extra": [
+        "loulou"
+      ],
+      "transcript": "Derrière les feuilles, Loulou trouve des poires vertes. Elles ont une forme rigolote. « La peau est un peu rugueuse. Elle en touche une, puis la range avec les autres fruits. »",
+      "words": [
+        {
+          "w": "Derrière",
+          "s": 0,
+          "e": 400
+        },
+        {
+          "w": "les",
+          "s": 400,
+          "e": 600
+        },
+        {
+          "w": "feuilles,",
+          "s": 600,
+          "e": 960
+        },
+        {
+          "w": "Lulu",
+          "s": 960,
+          "e": 1740
+        },
+        {
+          "w": "trouve",
+          "s": 1740,
+          "e": 2000
+        },
+        {
+          "w": "des",
+          "s": 2000,
+          "e": 2140
+        },
+        {
+          "w": "poires",
+          "s": 2140,
+          "e": 2360
+        },
+        {
+          "w": "vertes.",
+          "s": 2360,
+          "e": 2800
+        },
+        {
+          "w": "Elles",
+          "s": 3020,
+          "e": 3460
+        },
+        {
+          "w": "ont",
+          "s": 3460,
+          "e": 3580
+        },
+        {
+          "w": "une",
+          "s": 3580,
+          "e": 3760
+        },
+        {
+          "w": "forme",
+          "s": 3760,
+          "e": 4060
+        },
+        {
+          "w": "rigolote.",
+          "s": 4060,
+          "e": 4660
+        },
+        {
+          "w": "La",
+          "s": 5140,
+          "e": 5340
+        },
+        {
+          "w": "peau",
+          "s": 5340,
+          "e": 6640
+        },
+        {
+          "w": "est",
+          "s": 6640,
+          "e": 6780
+        },
+        {
+          "w": "un",
+          "s": 6780,
+          "e": 6920
+        },
+        {
+          "w": "peu",
+          "s": 6920,
+          "e": 7040
+        },
+        {
+          "w": "rugueuse.",
+          "s": 7040,
+          "e": 7580
+        },
+        {
+          "w": "Elle",
+          "s": 7720,
+          "e": 8020
+        },
+        {
+          "w": "en",
+          "s": 8020,
+          "e": 8200
+        },
+        {
+          "w": "touche",
+          "s": 8200,
+          "e": 8420
+        },
+        {
+          "w": "une,",
+          "s": 8420,
+          "e": 8640
+        },
+        {
+          "w": "puis",
+          "s": 8800,
+          "e": 9100
+        },
+        {
+          "w": "la",
+          "s": 9100,
+          "e": 9280
+        },
+        {
+          "w": "range",
+          "s": 9280,
+          "e": 9500
+        },
+        {
+          "w": "avec",
+          "s": 9500,
+          "e": 9740
+        },
+        {
+          "w": "les",
+          "s": 9740,
+          "e": 9940
+        },
+        {
+          "w": "autres",
+          "s": 9940,
+          "e": 10160
+        },
+        {
+          "w": "fruits.",
+          "s": 10160,
+          "e": 10480
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "lulu_fruits/audio/p07.mp3",
+      "durationMs": 11807,
+      "matchRatio": 0.968,
+      "precision": 0.938,
+      "missing": [
+        "lulu"
+      ],
+      "extra": [
+        "loulou",
+        "le"
+      ],
+      "transcript": "Le panier de loulou est lourd. Pommes, bananes, orangés, raisins, poires. Quel arc-en-ciel de fruits ! Elle aide le papa à porter. Le marché, c'est aussi un peu de sport.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "panier",
+          "s": 120,
+          "e": 440
+        },
+        {
+          "w": "de",
+          "s": 440,
+          "e": 580
+        },
+        {
+          "w": "Lulu",
+          "s": 580,
+          "e": 860
+        },
+        {
+          "w": "est",
+          "s": 860,
+          "e": 1100
+        },
+        {
+          "w": "lourd.",
+          "s": 1100,
+          "e": 1420
+        },
+        {
+          "w": "Pommes,",
+          "s": 1700,
+          "e": 2200
+        },
+        {
+          "w": "bananes,",
+          "s": 2580,
+          "e": 2980
+        },
+        {
+          "w": "oranges,",
+          "s": 3400,
+          "e": 3800
+        },
+        {
+          "w": "raisins,",
+          "s": 4160,
+          "e": 4500
+        },
+        {
+          "w": "poires…",
+          "s": 4780,
+          "e": 5120
+        },
+        {
+          "w": "Quel",
+          "s": 5520,
+          "e": 5680
+        },
+        {
+          "w": "arc-en-ciel",
+          "s": 5680,
+          "e": 6240
+        },
+        {
+          "w": "de",
+          "s": 6240,
+          "e": 6360
+        },
+        {
+          "w": "fruits",
+          "s": 6360,
+          "e": 6620
+        },
+        {
+          "w": "!",
+          "s": 6620,
+          "e": 6900
+        },
+        {
+          "w": "Elle",
+          "s": 6900,
+          "e": 7300
+        },
+        {
+          "w": "aide",
+          "s": 7300,
+          "e": 7480
+        },
+        {
+          "w": "papa",
+          "s": 7600,
+          "e": 7760
+        },
+        {
+          "w": "à",
+          "s": 7760,
+          "e": 7920
+        },
+        {
+          "w": "porter.",
+          "s": 7920,
+          "e": 8220
+        },
+        {
+          "w": "Le",
+          "s": 9640,
+          "e": 10140
+        },
+        {
+          "w": "marché,",
+          "s": 10140,
+          "e": 10420
+        },
+        {
+          "w": "c’est",
+          "s": 10460,
+          "e": 10600
+        },
+        {
+          "w": "aussi",
+          "s": 10600,
+          "e": 10780
+        },
+        {
+          "w": "un",
+          "s": 10780,
+          "e": 10940
+        },
+        {
+          "w": "peu",
+          "s": 10940,
+          "e": 11040
+        },
+        {
+          "w": "de",
+          "s": 11040,
+          "e": 11180
+        },
+        {
+          "w": "sport.",
+          "s": 11180,
+          "e": 11500
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "lulu_fruits/audio/p08.mp3",
+      "durationMs": 8464,
+      "matchRatio": 0.933,
+      "precision": 0.933,
+      "missing": [
+        "lulu",
+        "lulu"
+      ],
+      "extra": [
+        "loulou",
+        "loulou"
+      ],
+      "transcript": "À la maison, papa et Loulou préparent une salade de fruits. Loulou goûte un morceau de pomme. C'est délicieux, elle est fière d'avoir choisi chaque fruit au marché.",
+      "words": [
+        {
+          "w": "À",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "la",
+          "s": 100,
+          "e": 240
+        },
+        {
+          "w": "maison,",
+          "s": 240,
+          "e": 540
+        },
+        {
+          "w": "papa",
+          "s": 880,
+          "e": 1080
+        },
+        {
+          "w": "et",
+          "s": 1080,
+          "e": 1280
+        },
+        {
+          "w": "Lulu",
+          "s": 1280,
+          "e": 1520
+        },
+        {
+          "w": "préparent",
+          "s": 1520,
+          "e": 1900
+        },
+        {
+          "w": "une",
+          "s": 1900,
+          "e": 2040
+        },
+        {
+          "w": "salade",
+          "s": 2040,
+          "e": 2340
+        },
+        {
+          "w": "de",
+          "s": 2340,
+          "e": 2480
+        },
+        {
+          "w": "fruits.",
+          "s": 2480,
+          "e": 2660
+        },
+        {
+          "w": "Lulu",
+          "s": 2660,
+          "e": 3620
+        },
+        {
+          "w": "goûte",
+          "s": 3620,
+          "e": 3900
+        },
+        {
+          "w": "un",
+          "s": 3900,
+          "e": 4020
+        },
+        {
+          "w": "morceau",
+          "s": 4020,
+          "e": 4360
+        },
+        {
+          "w": "de",
+          "s": 4360,
+          "e": 4460
+        },
+        {
+          "w": "pomme.",
+          "s": 4460,
+          "e": 4760
+        },
+        {
+          "w": "C’est",
+          "s": 5040,
+          "e": 5380
+        },
+        {
+          "w": "délicieux",
+          "s": 5380,
+          "e": 5800
+        },
+        {
+          "w": "!",
+          "s": 5800,
+          "e": 6200
+        },
+        {
+          "w": "Elle",
+          "s": 6200,
+          "e": 6380
+        },
+        {
+          "w": "est",
+          "s": 6380,
+          "e": 6520
+        },
+        {
+          "w": "fière",
+          "s": 6520,
+          "e": 6680
+        },
+        {
+          "w": "d’avoir",
+          "s": 6680,
+          "e": 6940
+        },
+        {
+          "w": "choisi",
+          "s": 6940,
+          "e": 7280
+        },
+        {
+          "w": "chaque",
+          "s": 7280,
+          "e": 7520
+        },
+        {
+          "w": "fruit",
+          "s": 7520,
+          "e": 7700
+        },
+        {
+          "w": "au",
+          "s": 7700,
+          "e": 7820
+        },
+        {
+          "w": "marché.",
+          "s": 7820,
+          "e": 8100
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1272 @@
+{
+  "bookId": "ps_leon_ecole",
+  "language": "fr",
+  "title": "Léon le Lionceau à l'école",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "leon_ecole/audio/p01.mp3",
+      "durationMs": 12304,
+      "matchRatio": 0.967,
+      "precision": 0.935,
+      "missing": [
+        "maman"
+      ],
+      "extra": [
+        "aujourd",
+        "amon"
+      ],
+      "transcript": "Aujourd'hui, Léon, le petit lion, se lève tôt, il met son sac sur le dos. Amon sourit. N'aie pas peur, Léon, l'école est gentille, Léon respire et part.",
+      "words": [
+        {
+          "w": "Aujourd’hui,",
+          "s": 280,
+          "e": 700
+        },
+        {
+          "w": "Léon",
+          "s": 1300,
+          "e": 1560
+        },
+        {
+          "w": "le",
+          "s": 1660,
+          "e": 1780
+        },
+        {
+          "w": "petit",
+          "s": 1780,
+          "e": 2040
+        },
+        {
+          "w": "lion",
+          "s": 2040,
+          "e": 2340
+        },
+        {
+          "w": "se",
+          "s": 2460,
+          "e": 2600
+        },
+        {
+          "w": "lève",
+          "s": 2600,
+          "e": 2840
+        },
+        {
+          "w": "tôt.",
+          "s": 2840,
+          "e": 3080
+        },
+        {
+          "w": "Il",
+          "s": 3300,
+          "e": 3860
+        },
+        {
+          "w": "met",
+          "s": 3860,
+          "e": 4020
+        },
+        {
+          "w": "son",
+          "s": 4020,
+          "e": 4240
+        },
+        {
+          "w": "sac",
+          "s": 4240,
+          "e": 4500
+        },
+        {
+          "w": "sur",
+          "s": 4500,
+          "e": 4720
+        },
+        {
+          "w": "le",
+          "s": 4720,
+          "e": 4860
+        },
+        {
+          "w": "dos.",
+          "s": 4860,
+          "e": 5040
+        },
+        {
+          "w": "Maman",
+          "s": 5040,
+          "e": 5860
+        },
+        {
+          "w": "sourit",
+          "s": 5860,
+          "e": 6380
+        },
+        {
+          "w": ":",
+          "s": 6380,
+          "e": 6740
+        },
+        {
+          "w": "«",
+          "s": 6740,
+          "e": 7100
+        },
+        {
+          "w": "N’aie",
+          "s": 7100,
+          "e": 7340
+        },
+        {
+          "w": "pas",
+          "s": 7340,
+          "e": 7500
+        },
+        {
+          "w": "peur,",
+          "s": 7500,
+          "e": 7840
+        },
+        {
+          "w": "Léon.",
+          "s": 8020,
+          "e": 8340
+        },
+        {
+          "w": "L’école",
+          "s": 8680,
+          "e": 9280
+        },
+        {
+          "w": "est",
+          "s": 9280,
+          "e": 9420
+        },
+        {
+          "w": "gentille.",
+          "s": 9420,
+          "e": 9880
+        },
+        {
+          "w": "»",
+          "s": 9880,
+          "e": 10560
+        },
+        {
+          "w": "Léon",
+          "s": 10560,
+          "e": 10840
+        },
+        {
+          "w": "respire",
+          "s": 10840,
+          "e": 11400
+        },
+        {
+          "w": "et",
+          "s": 11400,
+          "e": 11760
+        },
+        {
+          "w": "part.",
+          "s": 11760,
+          "e": 12040
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "leon_ecole/audio/p02.mp3",
+      "durationMs": 10005,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Léon entre tout doucement. La maîtresse Hibou l'accueille avec douceur. Il voit des dessins sur les murs et des petits bancs bleus. Léon se sent un peu mieux.",
+      "words": [
+        {
+          "w": "Léon",
+          "s": 0,
+          "e": 360
+        },
+        {
+          "w": "entre",
+          "s": 360,
+          "e": 600
+        },
+        {
+          "w": "tout",
+          "s": 600,
+          "e": 820
+        },
+        {
+          "w": "doucement.",
+          "s": 820,
+          "e": 1240
+        },
+        {
+          "w": "La",
+          "s": 1460,
+          "e": 1980
+        },
+        {
+          "w": "maîtresse",
+          "s": 1980,
+          "e": 2440
+        },
+        {
+          "w": "Hibou",
+          "s": 2440,
+          "e": 2820
+        },
+        {
+          "w": "l’accueille",
+          "s": 2820,
+          "e": 3580
+        },
+        {
+          "w": "avec",
+          "s": 3580,
+          "e": 3800
+        },
+        {
+          "w": "douceur.",
+          "s": 3800,
+          "e": 4360
+        },
+        {
+          "w": "Il",
+          "s": 4520,
+          "e": 4900
+        },
+        {
+          "w": "voit",
+          "s": 4900,
+          "e": 5140
+        },
+        {
+          "w": "des",
+          "s": 5140,
+          "e": 5320
+        },
+        {
+          "w": "dessins",
+          "s": 5320,
+          "e": 5720
+        },
+        {
+          "w": "sur",
+          "s": 5720,
+          "e": 5940
+        },
+        {
+          "w": "les",
+          "s": 5940,
+          "e": 6100
+        },
+        {
+          "w": "murs",
+          "s": 6100,
+          "e": 6460
+        },
+        {
+          "w": "et",
+          "s": 6460,
+          "e": 6780
+        },
+        {
+          "w": "des",
+          "s": 6780,
+          "e": 6940
+        },
+        {
+          "w": "petits",
+          "s": 6940,
+          "e": 7260
+        },
+        {
+          "w": "bancs",
+          "s": 7260,
+          "e": 7600
+        },
+        {
+          "w": "bleus.",
+          "s": 7600,
+          "e": 7780
+        },
+        {
+          "w": "Léon",
+          "s": 8020,
+          "e": 8520
+        },
+        {
+          "w": "se",
+          "s": 8520,
+          "e": 8660
+        },
+        {
+          "w": "sent",
+          "s": 8660,
+          "e": 8860
+        },
+        {
+          "w": "un",
+          "s": 8860,
+          "e": 9240
+        },
+        {
+          "w": "peu",
+          "s": 9240,
+          "e": 9440
+        },
+        {
+          "w": "mieux.",
+          "s": 9440,
+          "e": 9700
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "leon_ecole/audio/p03.mp3",
+      "durationMs": 9430,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Léon rencontre Zoé la girafe et Barnabé l'ourson. Ils jouent avec de gros cubes. Léon construit une tour. Regardez ma tour. Ses nouveaux amis applaudissent.",
+      "words": [
+        {
+          "w": "Léon",
+          "s": 0,
+          "e": 300
+        },
+        {
+          "w": "rencontre",
+          "s": 300,
+          "e": 800
+        },
+        {
+          "w": "Zoé",
+          "s": 800,
+          "e": 1120
+        },
+        {
+          "w": "la",
+          "s": 1120,
+          "e": 1260
+        },
+        {
+          "w": "girafe",
+          "s": 1260,
+          "e": 1620
+        },
+        {
+          "w": "et",
+          "s": 1620,
+          "e": 1700
+        },
+        {
+          "w": "Barnabé",
+          "s": 1700,
+          "e": 2120
+        },
+        {
+          "w": "l’ourson.",
+          "s": 2120,
+          "e": 2500
+        },
+        {
+          "w": "Ils",
+          "s": 2700,
+          "e": 3160
+        },
+        {
+          "w": "jouent",
+          "s": 3160,
+          "e": 3420
+        },
+        {
+          "w": "avec",
+          "s": 3420,
+          "e": 3560
+        },
+        {
+          "w": "de",
+          "s": 3560,
+          "e": 3700
+        },
+        {
+          "w": "gros",
+          "s": 3700,
+          "e": 3920
+        },
+        {
+          "w": "cubes.",
+          "s": 3920,
+          "e": 4260
+        },
+        {
+          "w": "Léon",
+          "s": 4720,
+          "e": 5060
+        },
+        {
+          "w": "construit",
+          "s": 5060,
+          "e": 5560
+        },
+        {
+          "w": "une",
+          "s": 5560,
+          "e": 5700
+        },
+        {
+          "w": "tour.",
+          "s": 5700,
+          "e": 5920
+        },
+        {
+          "w": "«",
+          "s": 5920,
+          "e": 6340
+        },
+        {
+          "w": "Regardez",
+          "s": 6340,
+          "e": 6900
+        },
+        {
+          "w": "ma",
+          "s": 6900,
+          "e": 7040
+        },
+        {
+          "w": "tour",
+          "s": 7040,
+          "e": 7320
+        },
+        {
+          "w": "!",
+          "s": 7320,
+          "e": 7430
+        },
+        {
+          "w": "»",
+          "s": 7430,
+          "e": 7540
+        },
+        {
+          "w": "Ses",
+          "s": 7540,
+          "e": 7860
+        },
+        {
+          "w": "nouveaux",
+          "s": 7860,
+          "e": 8120
+        },
+        {
+          "w": "amis",
+          "s": 8120,
+          "e": 8480
+        },
+        {
+          "w": "applaudissent.",
+          "s": 8480,
+          "e": 9140
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "leon_ecole/audio/p04.mp3",
+      "durationMs": 10162,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "C'est l'heure de peindre. Léon choisit le jaune. Il peint un grand soleil. Il y a un peu de peinture sur ses pattes. Ce n'est pas grave, on se lave après.",
+      "words": [
+        {
+          "w": "C’est",
+          "s": 0,
+          "e": 260
+        },
+        {
+          "w": "l’heure",
+          "s": 260,
+          "e": 480
+        },
+        {
+          "w": "de",
+          "s": 480,
+          "e": 660
+        },
+        {
+          "w": "peindre.",
+          "s": 660,
+          "e": 1120
+        },
+        {
+          "w": "Léon",
+          "s": 1540,
+          "e": 2020
+        },
+        {
+          "w": "choisit",
+          "s": 2020,
+          "e": 2440
+        },
+        {
+          "w": "le",
+          "s": 2440,
+          "e": 2600
+        },
+        {
+          "w": "jaune.",
+          "s": 2600,
+          "e": 2980
+        },
+        {
+          "w": "Il",
+          "s": 3160,
+          "e": 3600
+        },
+        {
+          "w": "peint",
+          "s": 3600,
+          "e": 3860
+        },
+        {
+          "w": "un",
+          "s": 3860,
+          "e": 4020
+        },
+        {
+          "w": "grand",
+          "s": 4020,
+          "e": 4300
+        },
+        {
+          "w": "soleil.",
+          "s": 4300,
+          "e": 4900
+        },
+        {
+          "w": "Il",
+          "s": 5080,
+          "e": 5480
+        },
+        {
+          "w": "y",
+          "s": 5480,
+          "e": 5540
+        },
+        {
+          "w": "a",
+          "s": 5500,
+          "e": 5560
+        },
+        {
+          "w": "un",
+          "s": 5560,
+          "e": 5640
+        },
+        {
+          "w": "peu",
+          "s": 5640,
+          "e": 5740
+        },
+        {
+          "w": "de",
+          "s": 5740,
+          "e": 5840
+        },
+        {
+          "w": "peinture",
+          "s": 5840,
+          "e": 6220
+        },
+        {
+          "w": "sur",
+          "s": 6220,
+          "e": 6420
+        },
+        {
+          "w": "ses",
+          "s": 6420,
+          "e": 6660
+        },
+        {
+          "w": "pattes.",
+          "s": 6660,
+          "e": 7000
+        },
+        {
+          "w": "Ce",
+          "s": 7240,
+          "e": 7660
+        },
+        {
+          "w": "n’est",
+          "s": 7660,
+          "e": 7860
+        },
+        {
+          "w": "pas",
+          "s": 7860,
+          "e": 8140
+        },
+        {
+          "w": "grave",
+          "s": 8140,
+          "e": 8640
+        },
+        {
+          "w": ":",
+          "s": 8640,
+          "e": 8840
+        },
+        {
+          "w": "on",
+          "s": 8840,
+          "e": 9040
+        },
+        {
+          "w": "se",
+          "s": 9040,
+          "e": 9300
+        },
+        {
+          "w": "lave",
+          "s": 9300,
+          "e": 9600
+        },
+        {
+          "w": "après",
+          "s": 9600,
+          "e": 9860
+        },
+        {
+          "w": "!",
+          "s": 9860,
+          "e": 10162
+        }
+      ],
+      "timingSource": "retake-turbo-word-timestamps"
+    },
+    {
+      "page": 5,
+      "audio": "leon_ecole/audio/p05.mp3",
+      "durationMs": 10371,
+      "matchRatio": 0.897,
+      "precision": 0.929,
+      "missing": [
+        "rient",
+        "c",
+        "est"
+      ],
+      "extra": [
+        "rit",
+        "sait"
+      ],
+      "transcript": "À la récréation, Léon court. Il monte sur le toboggan avec Barnabé. Il glisse très vite et rit fort. L'école sait aussi jouer dehors avec des amis.",
+      "words": [
+        {
+          "w": "À",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "la",
+          "s": 120,
+          "e": 280
+        },
+        {
+          "w": "récréation,",
+          "s": 280,
+          "e": 1000
+        },
+        {
+          "w": "Léon",
+          "s": 1640,
+          "e": 2040
+        },
+        {
+          "w": "court.",
+          "s": 2040,
+          "e": 2460
+        },
+        {
+          "w": "Il",
+          "s": 2700,
+          "e": 3120
+        },
+        {
+          "w": "monte",
+          "s": 3120,
+          "e": 3440
+        },
+        {
+          "w": "sur",
+          "s": 3440,
+          "e": 3660
+        },
+        {
+          "w": "le",
+          "s": 3660,
+          "e": 3820
+        },
+        {
+          "w": "toboggan",
+          "s": 3820,
+          "e": 4300
+        },
+        {
+          "w": "avec",
+          "s": 4300,
+          "e": 4660
+        },
+        {
+          "w": "Barnabé.",
+          "s": 4660,
+          "e": 5220
+        },
+        {
+          "w": "Ils",
+          "s": 5400,
+          "e": 5680
+        },
+        {
+          "w": "glissent",
+          "s": 5680,
+          "e": 5940
+        },
+        {
+          "w": "très",
+          "s": 5940,
+          "e": 6180
+        },
+        {
+          "w": "vite",
+          "s": 6180,
+          "e": 6440
+        },
+        {
+          "w": "et",
+          "s": 6440,
+          "e": 6820
+        },
+        {
+          "w": "rient",
+          "s": 6820,
+          "e": 6920
+        },
+        {
+          "w": "fort.",
+          "s": 6920,
+          "e": 7280
+        },
+        {
+          "w": "L’école,",
+          "s": 7700,
+          "e": 8340
+        },
+        {
+          "w": "c’est",
+          "s": 8340,
+          "e": 8740
+        },
+        {
+          "w": "aussi",
+          "s": 8740,
+          "e": 8960
+        },
+        {
+          "w": "jouer",
+          "s": 8960,
+          "e": 9160
+        },
+        {
+          "w": "dehors",
+          "s": 9160,
+          "e": 9520
+        },
+        {
+          "w": "avec",
+          "s": 9520,
+          "e": 9720
+        },
+        {
+          "w": "des",
+          "s": 9720,
+          "e": 9880
+        },
+        {
+          "w": "amis.",
+          "s": 9880,
+          "e": 10120
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "leon_ecole/audio/p06.mp3",
+      "durationMs": 10867,
+      "matchRatio": 0.931,
+      "precision": 0.964,
+      "missing": [
+        "est",
+        "hibou"
+      ],
+      "extra": [
+        "ibu"
+      ],
+      "transcript": "Après le jeu, c'ව l'heure du conte, la maîtresse Ibu raconte une histoire. Léon écoute bien. Où les enfants ont de grands yeux. Le silence est magique.",
+      "words": [
+        {
+          "w": "Après",
+          "s": 0,
+          "e": 260
+        },
+        {
+          "w": "le",
+          "s": 260,
+          "e": 440
+        },
+        {
+          "w": "jeu,",
+          "s": 440,
+          "e": 600
+        },
+        {
+          "w": "c’est",
+          "s": 760,
+          "e": 820
+        },
+        {
+          "w": "l’heure",
+          "s": 960,
+          "e": 1040
+        },
+        {
+          "w": "du",
+          "s": 1040,
+          "e": 1180
+        },
+        {
+          "w": "conte.",
+          "s": 1180,
+          "e": 1500
+        },
+        {
+          "w": "La",
+          "s": 1720,
+          "e": 2120
+        },
+        {
+          "w": "maîtresse",
+          "s": 2120,
+          "e": 2660
+        },
+        {
+          "w": "Hibou",
+          "s": 2660,
+          "e": 3000
+        },
+        {
+          "w": "raconte",
+          "s": 3000,
+          "e": 3500
+        },
+        {
+          "w": "une",
+          "s": 3500,
+          "e": 3680
+        },
+        {
+          "w": "histoire.",
+          "s": 3680,
+          "e": 4060
+        },
+        {
+          "w": "Léon",
+          "s": 4500,
+          "e": 4820
+        },
+        {
+          "w": "écoute",
+          "s": 4820,
+          "e": 5200
+        },
+        {
+          "w": "bien.",
+          "s": 5200,
+          "e": 5400
+        },
+        {
+          "w": "Tous",
+          "s": 5800,
+          "e": 6120
+        },
+        {
+          "w": "les",
+          "s": 6120,
+          "e": 6320
+        },
+        {
+          "w": "enfants",
+          "s": 6320,
+          "e": 6820
+        },
+        {
+          "w": "ont",
+          "s": 6820,
+          "e": 7320
+        },
+        {
+          "w": "de",
+          "s": 7320,
+          "e": 7480
+        },
+        {
+          "w": "grands",
+          "s": 7480,
+          "e": 7820
+        },
+        {
+          "w": "yeux.",
+          "s": 7820,
+          "e": 8160
+        },
+        {
+          "w": "Le",
+          "s": 8520,
+          "e": 9080
+        },
+        {
+          "w": "silence",
+          "s": 9080,
+          "e": 9660
+        },
+        {
+          "w": "est",
+          "s": 9660,
+          "e": 9940
+        },
+        {
+          "w": "magique.",
+          "s": 9940,
+          "e": 10500
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "leon_ecole/audio/p07.mp3",
+      "durationMs": 8934,
+      "matchRatio": 0.962,
+      "precision": 0.962,
+      "missing": [
+        "decouvertes"
+      ],
+      "extra": [
+        "decous"
+      ],
+      "transcript": "La journée est finie. Maman attend Léon devant l'école. « Alors, Léon ? C'était génial, maman ! » répond-il. Il a fait des amis et des décous.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "journée",
+          "s": 160,
+          "e": 500
+        },
+        {
+          "w": "est",
+          "s": 500,
+          "e": 740
+        },
+        {
+          "w": "finie.",
+          "s": 740,
+          "e": 1040
+        },
+        {
+          "w": "Maman",
+          "s": 1360,
+          "e": 1760
+        },
+        {
+          "w": "attend",
+          "s": 1760,
+          "e": 2020
+        },
+        {
+          "w": "Léon",
+          "s": 2020,
+          "e": 2340
+        },
+        {
+          "w": "devant",
+          "s": 2340,
+          "e": 2520
+        },
+        {
+          "w": "l’école.",
+          "s": 2520,
+          "e": 2960
+        },
+        {
+          "w": "«",
+          "s": 2960,
+          "e": 3520
+        },
+        {
+          "w": "Alors,",
+          "s": 3520,
+          "e": 3700
+        },
+        {
+          "w": "Léon",
+          "s": 3820,
+          "e": 4220
+        },
+        {
+          "w": "?",
+          "s": 4220,
+          "e": 4280
+        },
+        {
+          "w": "»",
+          "s": 4280,
+          "e": 4340
+        },
+        {
+          "w": "«",
+          "s": 4340,
+          "e": 4400
+        },
+        {
+          "w": "C’était",
+          "s": 4400,
+          "e": 4960
+        },
+        {
+          "w": "génial,",
+          "s": 4960,
+          "e": 5380
+        },
+        {
+          "w": "maman",
+          "s": 5500,
+          "e": 5700
+        },
+        {
+          "w": "!",
+          "s": 5700,
+          "e": 5790
+        },
+        {
+          "w": "»",
+          "s": 5790,
+          "e": 5880
+        },
+        {
+          "w": "répond-il.",
+          "s": 5880,
+          "e": 6460
+        },
+        {
+          "w": "Il",
+          "s": 6780,
+          "e": 7080
+        },
+        {
+          "w": "a",
+          "s": 7080,
+          "e": 7180
+        },
+        {
+          "w": "fait",
+          "s": 7180,
+          "e": 7320
+        },
+        {
+          "w": "des",
+          "s": 7320,
+          "e": 7500
+        },
+        {
+          "w": "amis",
+          "s": 7500,
+          "e": 7820
+        },
+        {
+          "w": "et",
+          "s": 7820,
+          "e": 7980
+        },
+        {
+          "w": "des",
+          "s": 7980,
+          "e": 8100
+        },
+        {
+          "w": "découvertes.",
+          "s": 8100,
+          "e": 8934
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "leon_ecole/audio/p08.mp3",
+      "durationMs": 10057,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Léon rentre à la maison. Il est tout content. L'école, c'est des amis, des jeux et des histoires. Bonne nuit, petit lionceau. Demain, on recommence.",
+      "words": [
+        {
+          "w": "Léon",
+          "s": 0,
+          "e": 320
+        },
+        {
+          "w": "rentre",
+          "s": 320,
+          "e": 600
+        },
+        {
+          "w": "à",
+          "s": 600,
+          "e": 660
+        },
+        {
+          "w": "la",
+          "s": 640,
+          "e": 760
+        },
+        {
+          "w": "maison.",
+          "s": 760,
+          "e": 1040
+        },
+        {
+          "w": "Il",
+          "s": 1380,
+          "e": 1820
+        },
+        {
+          "w": "est",
+          "s": 1820,
+          "e": 1940
+        },
+        {
+          "w": "tout",
+          "s": 1940,
+          "e": 2080
+        },
+        {
+          "w": "content.",
+          "s": 2080,
+          "e": 2420
+        },
+        {
+          "w": "L’école,",
+          "s": 2800,
+          "e": 3440
+        },
+        {
+          "w": "c’est",
+          "s": 3600,
+          "e": 3740
+        },
+        {
+          "w": "des",
+          "s": 3740,
+          "e": 3900
+        },
+        {
+          "w": "amis,",
+          "s": 3900,
+          "e": 4300
+        },
+        {
+          "w": "des",
+          "s": 4540,
+          "e": 4660
+        },
+        {
+          "w": "jeux",
+          "s": 4660,
+          "e": 5000
+        },
+        {
+          "w": "et",
+          "s": 5000,
+          "e": 5240
+        },
+        {
+          "w": "des",
+          "s": 5240,
+          "e": 5460
+        },
+        {
+          "w": "histoires.",
+          "s": 5460,
+          "e": 6040
+        },
+        {
+          "w": "Bonne",
+          "s": 6220,
+          "e": 6500
+        },
+        {
+          "w": "nuit,",
+          "s": 6500,
+          "e": 6680
+        },
+        {
+          "w": "petit",
+          "s": 6800,
+          "e": 7080
+        },
+        {
+          "w": "lionceau.",
+          "s": 7080,
+          "e": 7740
+        },
+        {
+          "w": "Demain,",
+          "s": 8100,
+          "e": 8540
+        },
+        {
+          "w": "on",
+          "s": 8580,
+          "e": 8720
+        },
+        {
+          "w": "recommence",
+          "s": 8720,
+          "e": 9740
+        },
+        {
+          "w": "!",
+          "s": 9740,
+          "e": 10057
+        }
+      ]
+    }
+  ]
+}

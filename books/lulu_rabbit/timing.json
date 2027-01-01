@@ -1,0 +1,1290 @@
+{
+  "bookId": "ps_lulu_rabbit",
+  "language": "fr",
+  "title": "Lulu et le Petit Lapin",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "lulu_rabbit/audio/p01.mp3",
+      "durationMs": 10318,
+      "matchRatio": 0.969,
+      "precision": 0.969,
+      "missing": [
+        "lulu"
+      ],
+      "extra": [
+        "loulou"
+      ],
+      "transcript": "C'est une belle après-midi au parc. Loulou court sur l'herbe. Tout à coup, quelque chose de blanc bouge près d'un buisson. C'est un petit lapin tout doux.",
+      "words": [
+        {
+          "w": "C’est",
+          "s": 0,
+          "e": 300
+        },
+        {
+          "w": "une",
+          "s": 300,
+          "e": 480
+        },
+        {
+          "w": "belle",
+          "s": 480,
+          "e": 740
+        },
+        {
+          "w": "après-midi",
+          "s": 740,
+          "e": 1240
+        },
+        {
+          "w": "au",
+          "s": 1240,
+          "e": 1400
+        },
+        {
+          "w": "parc.",
+          "s": 1400,
+          "e": 1700
+        },
+        {
+          "w": "Lulu",
+          "s": 1700,
+          "e": 2720
+        },
+        {
+          "w": "court",
+          "s": 2720,
+          "e": 3080
+        },
+        {
+          "w": "sur",
+          "s": 3080,
+          "e": 3300
+        },
+        {
+          "w": "l’herbe.",
+          "s": 3300,
+          "e": 3700
+        },
+        {
+          "w": "Tout",
+          "s": 3940,
+          "e": 4340
+        },
+        {
+          "w": "à",
+          "s": 4340,
+          "e": 4560
+        },
+        {
+          "w": "coup,",
+          "s": 4560,
+          "e": 4780
+        },
+        {
+          "w": "quelque",
+          "s": 5420,
+          "e": 5580
+        },
+        {
+          "w": "chose",
+          "s": 5580,
+          "e": 5900
+        },
+        {
+          "w": "de",
+          "s": 5900,
+          "e": 6080
+        },
+        {
+          "w": "blanc",
+          "s": 6080,
+          "e": 6400
+        },
+        {
+          "w": "bouge",
+          "s": 6400,
+          "e": 6860
+        },
+        {
+          "w": "près",
+          "s": 6860,
+          "e": 7120
+        },
+        {
+          "w": "d’un",
+          "s": 7120,
+          "e": 7320
+        },
+        {
+          "w": "buisson.",
+          "s": 7320,
+          "e": 7740
+        },
+        {
+          "w": "C’est",
+          "s": 8000,
+          "e": 8480
+        },
+        {
+          "w": "un",
+          "s": 8480,
+          "e": 8700
+        },
+        {
+          "w": "petit",
+          "s": 8700,
+          "e": 8940
+        },
+        {
+          "w": "lapin",
+          "s": 8940,
+          "e": 9360
+        },
+        {
+          "w": "tout",
+          "s": 9360,
+          "e": 9680
+        },
+        {
+          "w": "doux",
+          "s": 9680,
+          "e": 10080
+        },
+        {
+          "w": "!",
+          "s": 10080,
+          "e": 10318
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "lulu_rabbit/audio/p02.mp3",
+      "durationMs": 9430,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le petit lapin a de grandes oreilles roses. Son nez noir bouge très vite. Lulu s'assoit par terre. Elle reste très douce et très calme pour ne pas l'effrayer.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "petit",
+          "s": 160,
+          "e": 460
+        },
+        {
+          "w": "lapin",
+          "s": 460,
+          "e": 880
+        },
+        {
+          "w": "a",
+          "s": 880,
+          "e": 1060
+        },
+        {
+          "w": "de",
+          "s": 1060,
+          "e": 1200
+        },
+        {
+          "w": "grandes",
+          "s": 1200,
+          "e": 1540
+        },
+        {
+          "w": "oreilles",
+          "s": 1540,
+          "e": 2000
+        },
+        {
+          "w": "roses.",
+          "s": 2000,
+          "e": 2340
+        },
+        {
+          "w": "Son",
+          "s": 2560,
+          "e": 3020
+        },
+        {
+          "w": "nez",
+          "s": 3020,
+          "e": 3220
+        },
+        {
+          "w": "noir",
+          "s": 3220,
+          "e": 3460
+        },
+        {
+          "w": "bouge",
+          "s": 3460,
+          "e": 3760
+        },
+        {
+          "w": "très",
+          "s": 3760,
+          "e": 3920
+        },
+        {
+          "w": "vite.",
+          "s": 3920,
+          "e": 4240
+        },
+        {
+          "w": "Lulu",
+          "s": 4720,
+          "e": 4920
+        },
+        {
+          "w": "s’assoit",
+          "s": 4920,
+          "e": 5320
+        },
+        {
+          "w": "par",
+          "s": 5320,
+          "e": 5480
+        },
+        {
+          "w": "terre.",
+          "s": 5480,
+          "e": 5760
+        },
+        {
+          "w": "Elle",
+          "s": 6060,
+          "e": 6380
+        },
+        {
+          "w": "reste",
+          "s": 6380,
+          "e": 6640
+        },
+        {
+          "w": "très",
+          "s": 6640,
+          "e": 6900
+        },
+        {
+          "w": "douce",
+          "s": 6900,
+          "e": 7240
+        },
+        {
+          "w": "et",
+          "s": 7240,
+          "e": 7760
+        },
+        {
+          "w": "très",
+          "s": 7760,
+          "e": 7940
+        },
+        {
+          "w": "calme",
+          "s": 7940,
+          "e": 8280
+        },
+        {
+          "w": "pour",
+          "s": 8280,
+          "e": 8480
+        },
+        {
+          "w": "ne",
+          "s": 8480,
+          "e": 8580
+        },
+        {
+          "w": "pas",
+          "s": 8580,
+          "e": 8720
+        },
+        {
+          "w": "l’effrayer.",
+          "s": 8720,
+          "e": 9240
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "lulu_rabbit/audio/p03.mp3",
+      "durationMs": 9587,
+      "matchRatio": 0.967,
+      "precision": 0.967,
+      "missing": [
+        "lulu"
+      ],
+      "extra": [
+        "loulou"
+      ],
+      "transcript": "Loulou a une carotte dans son sac, elle la tend avec la main ouverte. « Tiens, c'est pour toi », murmure-t-elle. Le lapin s'approche un tout petit peu.",
+      "words": [
+        {
+          "w": "Lulu",
+          "s": 0,
+          "e": 560
+        },
+        {
+          "w": "a",
+          "s": 560,
+          "e": 760
+        },
+        {
+          "w": "une",
+          "s": 760,
+          "e": 1040
+        },
+        {
+          "w": "carotte",
+          "s": 1040,
+          "e": 1540
+        },
+        {
+          "w": "dans",
+          "s": 1540,
+          "e": 1680
+        },
+        {
+          "w": "son",
+          "s": 1680,
+          "e": 1880
+        },
+        {
+          "w": "sac.",
+          "s": 1880,
+          "e": 2240
+        },
+        {
+          "w": "Elle",
+          "s": 2460,
+          "e": 3020
+        },
+        {
+          "w": "la",
+          "s": 3020,
+          "e": 3260
+        },
+        {
+          "w": "tend",
+          "s": 3260,
+          "e": 3420
+        },
+        {
+          "w": "avec",
+          "s": 3420,
+          "e": 3740
+        },
+        {
+          "w": "la",
+          "s": 3740,
+          "e": 3900
+        },
+        {
+          "w": "main",
+          "s": 3900,
+          "e": 4040
+        },
+        {
+          "w": "ouverte.",
+          "s": 4040,
+          "e": 4540
+        },
+        {
+          "w": "«",
+          "s": 4540,
+          "e": 5100
+        },
+        {
+          "w": "Tiens,",
+          "s": 5100,
+          "e": 5380
+        },
+        {
+          "w": "c’est",
+          "s": 5620,
+          "e": 6000
+        },
+        {
+          "w": "pour",
+          "s": 6000,
+          "e": 6160
+        },
+        {
+          "w": "toi",
+          "s": 6160,
+          "e": 6420
+        },
+        {
+          "w": "»,",
+          "s": 6420,
+          "e": 6600
+        },
+        {
+          "w": "murmure-t-elle.",
+          "s": 6600,
+          "e": 7320
+        },
+        {
+          "w": "Le",
+          "s": 7660,
+          "e": 7920
+        },
+        {
+          "w": "lapin",
+          "s": 7920,
+          "e": 8240
+        },
+        {
+          "w": "s’approche",
+          "s": 8240,
+          "e": 8700
+        },
+        {
+          "w": "un",
+          "s": 8700,
+          "e": 8820
+        },
+        {
+          "w": "tout",
+          "s": 8820,
+          "e": 8940
+        },
+        {
+          "w": "petit",
+          "s": 8940,
+          "e": 9200
+        },
+        {
+          "w": "peu.",
+          "s": 9200,
+          "e": 9380
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "lulu_rabbit/audio/p04.mp3",
+      "durationMs": 12931,
+      "matchRatio": 0.917,
+      "precision": 0.88,
+      "missing": [
+        "bougent",
+        "lulu"
+      ],
+      "extra": [
+        "est",
+        "bougeant",
+        "loulou"
+      ],
+      "transcript": "Miam ! Le lapin grignot la carotte. Cric ? Crac ? Ses moustaches est bougeant. Loulou sourit sans bouger. Elle attend que l'animal se sente en sécurité.",
+      "words": [
+        {
+          "w": "Miam",
+          "s": 0,
+          "e": 440
+        },
+        {
+          "w": "!",
+          "s": 440,
+          "e": 980
+        },
+        {
+          "w": "Le",
+          "s": 980,
+          "e": 1820
+        },
+        {
+          "w": "lapin",
+          "s": 1820,
+          "e": 2220
+        },
+        {
+          "w": "grignote",
+          "s": 2220,
+          "e": 2600
+        },
+        {
+          "w": "la",
+          "s": 2600,
+          "e": 2740
+        },
+        {
+          "w": "carotte.",
+          "s": 2740,
+          "e": 3200
+        },
+        {
+          "w": "«",
+          "s": 3200,
+          "e": 3880
+        },
+        {
+          "w": "Cric,",
+          "s": 3880,
+          "e": 4640
+        },
+        {
+          "w": "crac",
+          "s": 5180,
+          "e": 5740
+        },
+        {
+          "w": "!",
+          "s": 5740,
+          "e": 6000
+        },
+        {
+          "w": "»",
+          "s": 6000,
+          "e": 6260
+        },
+        {
+          "w": "Ses",
+          "s": 6260,
+          "e": 6900
+        },
+        {
+          "w": "moustaches",
+          "s": 6900,
+          "e": 7360
+        },
+        {
+          "w": "bougent.",
+          "s": 7360,
+          "e": 8060
+        },
+        {
+          "w": "Lulu",
+          "s": 8060,
+          "e": 8760
+        },
+        {
+          "w": "sourit",
+          "s": 8760,
+          "e": 9140
+        },
+        {
+          "w": "sans",
+          "s": 9140,
+          "e": 9260
+        },
+        {
+          "w": "bouger.",
+          "s": 9260,
+          "e": 9640
+        },
+        {
+          "w": "Elle",
+          "s": 9900,
+          "e": 10200
+        },
+        {
+          "w": "attend",
+          "s": 10200,
+          "e": 10480
+        },
+        {
+          "w": "que",
+          "s": 10480,
+          "e": 10780
+        },
+        {
+          "w": "l’animal",
+          "s": 10780,
+          "e": 11480
+        },
+        {
+          "w": "se",
+          "s": 11480,
+          "e": 11740
+        },
+        {
+          "w": "sente",
+          "s": 11740,
+          "e": 11980
+        },
+        {
+          "w": "en",
+          "s": 11980,
+          "e": 12140
+        },
+        {
+          "w": "sécurité.",
+          "s": 12140,
+          "e": 12460
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "lulu_rabbit/audio/p05.mp3",
+      "durationMs": 9587,
+      "matchRatio": 0.897,
+      "precision": 0.963,
+      "missing": [
+        "lulu",
+        "doux",
+        "comme"
+      ],
+      "extra": [
+        "loulou"
+      ],
+      "transcript": "Maintenant, le lapin est rassuré. Loulou le caresse tout doucement sur le dos. C'est un doudou. Le lapin ferme à moitié les yeux. Quelle belle rencontre !",
+      "words": [
+        {
+          "w": "Maintenant,",
+          "s": 0,
+          "e": 320
+        },
+        {
+          "w": "le",
+          "s": 460,
+          "e": 520
+        },
+        {
+          "w": "lapin",
+          "s": 520,
+          "e": 820
+        },
+        {
+          "w": "est",
+          "s": 820,
+          "e": 960
+        },
+        {
+          "w": "rassuré.",
+          "s": 960,
+          "e": 1440
+        },
+        {
+          "w": "Lulu",
+          "s": 1440,
+          "e": 2480
+        },
+        {
+          "w": "le",
+          "s": 2480,
+          "e": 2620
+        },
+        {
+          "w": "caresse",
+          "s": 2620,
+          "e": 2940
+        },
+        {
+          "w": "tout",
+          "s": 2940,
+          "e": 3020
+        },
+        {
+          "w": "doucement",
+          "s": 3020,
+          "e": 3360
+        },
+        {
+          "w": "sur",
+          "s": 3360,
+          "e": 3540
+        },
+        {
+          "w": "le",
+          "s": 3540,
+          "e": 3680
+        },
+        {
+          "w": "dos.",
+          "s": 3680,
+          "e": 3840
+        },
+        {
+          "w": "C’est",
+          "s": 4300,
+          "e": 4560
+        },
+        {
+          "w": "doux",
+          "s": 4560,
+          "e": 4620
+        },
+        {
+          "w": "comme",
+          "s": 4620,
+          "e": 4680
+        },
+        {
+          "w": "un",
+          "s": 4620,
+          "e": 4760
+        },
+        {
+          "w": "doudou.",
+          "s": 4760,
+          "e": 5540
+        },
+        {
+          "w": "Le",
+          "s": 5740,
+          "e": 6180
+        },
+        {
+          "w": "lapin",
+          "s": 6180,
+          "e": 6600
+        },
+        {
+          "w": "ferme",
+          "s": 6600,
+          "e": 7140
+        },
+        {
+          "w": "à",
+          "s": 7140,
+          "e": 7260
+        },
+        {
+          "w": "moitié",
+          "s": 7260,
+          "e": 7620
+        },
+        {
+          "w": "les",
+          "s": 7620,
+          "e": 7780
+        },
+        {
+          "w": "yeux.",
+          "s": 7780,
+          "e": 8020
+        },
+        {
+          "w": "Quelle",
+          "s": 8300,
+          "e": 8540
+        },
+        {
+          "w": "belle",
+          "s": 8540,
+          "e": 8820
+        },
+        {
+          "w": "rencontre",
+          "s": 8820,
+          "e": 9420
+        },
+        {
+          "w": "!",
+          "s": 9420,
+          "e": 9587
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "lulu_rabbit/audio/p06.mp3",
+      "durationMs": 10971,
+      "matchRatio": 0.967,
+      "precision": 0.967,
+      "missing": [
+        "lulu"
+      ],
+      "extra": [
+        "loulou"
+      ],
+      "transcript": "Soudain, un oiseau chante très fort, le petit lapin sursaute. Il fait un grand bond et court vers son terrier sous le chêne. Loulou le regarde partir sans le suivre.",
+      "words": [
+        {
+          "w": "Soudain,",
+          "s": 0,
+          "e": 400
+        },
+        {
+          "w": "un",
+          "s": 500,
+          "e": 640
+        },
+        {
+          "w": "oiseau",
+          "s": 640,
+          "e": 1120
+        },
+        {
+          "w": "chante",
+          "s": 1120,
+          "e": 1380
+        },
+        {
+          "w": "très",
+          "s": 1380,
+          "e": 1540
+        },
+        {
+          "w": "fort.",
+          "s": 1540,
+          "e": 1940
+        },
+        {
+          "w": "Le",
+          "s": 2140,
+          "e": 2540
+        },
+        {
+          "w": "petit",
+          "s": 2540,
+          "e": 2840
+        },
+        {
+          "w": "lapin",
+          "s": 2840,
+          "e": 3220
+        },
+        {
+          "w": "sursaute.",
+          "s": 3220,
+          "e": 3900
+        },
+        {
+          "w": "Il",
+          "s": 4080,
+          "e": 4560
+        },
+        {
+          "w": "fait",
+          "s": 4560,
+          "e": 4820
+        },
+        {
+          "w": "un",
+          "s": 4820,
+          "e": 5100
+        },
+        {
+          "w": "grand",
+          "s": 5100,
+          "e": 5420
+        },
+        {
+          "w": "bond",
+          "s": 5420,
+          "e": 5640
+        },
+        {
+          "w": "et",
+          "s": 5640,
+          "e": 5980
+        },
+        {
+          "w": "court",
+          "s": 5980,
+          "e": 6260
+        },
+        {
+          "w": "vers",
+          "s": 6260,
+          "e": 6780
+        },
+        {
+          "w": "son",
+          "s": 6780,
+          "e": 7000
+        },
+        {
+          "w": "terrier",
+          "s": 7000,
+          "e": 7280
+        },
+        {
+          "w": "sous",
+          "s": 7280,
+          "e": 7480
+        },
+        {
+          "w": "le",
+          "s": 7480,
+          "e": 7620
+        },
+        {
+          "w": "chêne.",
+          "s": 7620,
+          "e": 7980
+        },
+        {
+          "w": "Lulu",
+          "s": 7980,
+          "e": 8760
+        },
+        {
+          "w": "le",
+          "s": 8760,
+          "e": 8940
+        },
+        {
+          "w": "regarde",
+          "s": 8940,
+          "e": 9300
+        },
+        {
+          "w": "partir",
+          "s": 9300,
+          "e": 9860
+        },
+        {
+          "w": "sans",
+          "s": 9860,
+          "e": 10180
+        },
+        {
+          "w": "le",
+          "s": 10180,
+          "e": 10340
+        },
+        {
+          "w": "suivre.",
+          "s": 10340,
+          "e": 10720
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "lulu_rabbit/audio/p07.mp3",
+      "durationMs": 9900,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Lulu s'approche du terrier. Le petit lapin blanc est bien au chaud. Elle souffle un petit baiser. Au revoir, petit lapin ! À demain ! Les animaux ont besoin de calme !",
+      "words": [
+        {
+          "w": "Lulu",
+          "s": 0,
+          "e": 260
+        },
+        {
+          "w": "s’approche",
+          "s": 260,
+          "e": 880
+        },
+        {
+          "w": "du",
+          "s": 880,
+          "e": 1020
+        },
+        {
+          "w": "terrier.",
+          "s": 1020,
+          "e": 1400
+        },
+        {
+          "w": "Le",
+          "s": 1660,
+          "e": 1940
+        },
+        {
+          "w": "petit",
+          "s": 1940,
+          "e": 2180
+        },
+        {
+          "w": "lapin",
+          "s": 2180,
+          "e": 2500
+        },
+        {
+          "w": "blanc",
+          "s": 2500,
+          "e": 2680
+        },
+        {
+          "w": "est",
+          "s": 2680,
+          "e": 2820
+        },
+        {
+          "w": "bien",
+          "s": 2820,
+          "e": 2960
+        },
+        {
+          "w": "au",
+          "s": 2960,
+          "e": 3140
+        },
+        {
+          "w": "chaud.",
+          "s": 3140,
+          "e": 3320
+        },
+        {
+          "w": "Elle",
+          "s": 3580,
+          "e": 3900
+        },
+        {
+          "w": "souffle",
+          "s": 3900,
+          "e": 4220
+        },
+        {
+          "w": "un",
+          "s": 4220,
+          "e": 4320
+        },
+        {
+          "w": "petit",
+          "s": 4320,
+          "e": 4540
+        },
+        {
+          "w": "baiser.",
+          "s": 4540,
+          "e": 4880
+        },
+        {
+          "w": "«",
+          "s": 4880,
+          "e": 5320
+        },
+        {
+          "w": "Au",
+          "s": 5320,
+          "e": 5480
+        },
+        {
+          "w": "revoir,",
+          "s": 5480,
+          "e": 6000
+        },
+        {
+          "w": "petit",
+          "s": 6160,
+          "e": 6420
+        },
+        {
+          "w": "lapin",
+          "s": 6420,
+          "e": 6820
+        },
+        {
+          "w": "!",
+          "s": 6820,
+          "e": 7120
+        },
+        {
+          "w": "À",
+          "s": 7120,
+          "e": 7480
+        },
+        {
+          "w": "demain",
+          "s": 7480,
+          "e": 7760
+        },
+        {
+          "w": "!",
+          "s": 7760,
+          "e": 7910
+        },
+        {
+          "w": "»",
+          "s": 7910,
+          "e": 8060
+        },
+        {
+          "w": "Les",
+          "s": 8060,
+          "e": 8360
+        },
+        {
+          "w": "animaux",
+          "s": 8360,
+          "e": 8720
+        },
+        {
+          "w": "ont",
+          "s": 8720,
+          "e": 8820
+        },
+        {
+          "w": "besoin",
+          "s": 8820,
+          "e": 9080
+        },
+        {
+          "w": "de",
+          "s": 9080,
+          "e": 9200
+        },
+        {
+          "w": "calme.",
+          "s": 9200,
+          "e": 9620
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "lulu_rabbit/audio/p08.mp3",
+      "durationMs": 9038,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "En rentrant, Lulu raconte tout à papa. Elle est heureuse. Elle a appris à être douce avec les animaux. Nos amis de la nature sont précieux et fragiles.",
+      "words": [
+        {
+          "w": "En",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "rentrant,",
+          "s": 140,
+          "e": 600
+        },
+        {
+          "w": "Lulu",
+          "s": 960,
+          "e": 1160
+        },
+        {
+          "w": "raconte",
+          "s": 1160,
+          "e": 1620
+        },
+        {
+          "w": "tout",
+          "s": 1620,
+          "e": 1780
+        },
+        {
+          "w": "à",
+          "s": 1780,
+          "e": 1900
+        },
+        {
+          "w": "papa.",
+          "s": 1900,
+          "e": 2200
+        },
+        {
+          "w": "Elle",
+          "s": 2440,
+          "e": 2780
+        },
+        {
+          "w": "est",
+          "s": 2780,
+          "e": 2880
+        },
+        {
+          "w": "heureuse.",
+          "s": 2880,
+          "e": 3400
+        },
+        {
+          "w": "Elle",
+          "s": 3580,
+          "e": 3960
+        },
+        {
+          "w": "a",
+          "s": 3960,
+          "e": 4120
+        },
+        {
+          "w": "appris",
+          "s": 4120,
+          "e": 4500
+        },
+        {
+          "w": "à",
+          "s": 4500,
+          "e": 4660
+        },
+        {
+          "w": "être",
+          "s": 4660,
+          "e": 4880
+        },
+        {
+          "w": "douce",
+          "s": 4880,
+          "e": 5320
+        },
+        {
+          "w": "avec",
+          "s": 5320,
+          "e": 5540
+        },
+        {
+          "w": "les",
+          "s": 5540,
+          "e": 5720
+        },
+        {
+          "w": "animaux.",
+          "s": 5720,
+          "e": 6080
+        },
+        {
+          "w": "Nos",
+          "s": 6280,
+          "e": 6600
+        },
+        {
+          "w": "amis",
+          "s": 6600,
+          "e": 6840
+        },
+        {
+          "w": "de",
+          "s": 6840,
+          "e": 6980
+        },
+        {
+          "w": "la",
+          "s": 6980,
+          "e": 7120
+        },
+        {
+          "w": "nature",
+          "s": 7120,
+          "e": 7400
+        },
+        {
+          "w": "sont",
+          "s": 7400,
+          "e": 7700
+        },
+        {
+          "w": "précieux",
+          "s": 7700,
+          "e": 8160
+        },
+        {
+          "w": "et",
+          "s": 8160,
+          "e": 8260
+        },
+        {
+          "w": "fragiles.",
+          "s": 8260,
+          "e": 8720
+        }
+      ]
+    }
+  ]
+}
