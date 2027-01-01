@@ -1,0 +1,2774 @@
+{
+  "bookId": "ms_nino_arc",
+  "language": "en",
+  "title": "Nino and the Rainbow",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "nino_arc/en/audio/p01.mp3",
+      "durationMs": 11833,
+      "matchRatio": 1.0,
+      "text": "The rain has just stopped. Nino is wet and shining. The sun peeks between two clouds. Everyone looks up: something magical is about to happen.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "rain",
+          "s": 318,
+          "e": 652
+        },
+        {
+          "w": "has",
+          "s": 666,
+          "e": 898
+        },
+        {
+          "w": "just",
+          "s": 913,
+          "e": 1189
+        },
+        {
+          "w": "stopped.",
+          "s": 1204,
+          "e": 1770
+        },
+        {
+          "w": "Nino",
+          "s": 2201,
+          "e": 2826
+        },
+        {
+          "w": "is",
+          "s": 2840,
+          "e": 3072
+        },
+        {
+          "w": "wet",
+          "s": 3087,
+          "e": 3479
+        },
+        {
+          "w": "and",
+          "s": 3611,
+          "e": 3785
+        },
+        {
+          "w": "shining.",
+          "s": 3800,
+          "e": 4410
+        },
+        {
+          "w": "The",
+          "s": 4831,
+          "e": 5034
+        },
+        {
+          "w": "sun",
+          "s": 5050,
+          "e": 5355
+        },
+        {
+          "w": "peeks",
+          "s": 5369,
+          "e": 5732
+        },
+        {
+          "w": "between",
+          "s": 5747,
+          "e": 6197
+        },
+        {
+          "w": "two",
+          "s": 6212,
+          "e": 6502
+        },
+        {
+          "w": "clouds.",
+          "s": 6518,
+          "e": 7215
+        },
+        {
+          "w": "Everyone",
+          "s": 7637,
+          "e": 8203
+        },
+        {
+          "w": "looks",
+          "s": 8218,
+          "e": 8479
+        },
+        {
+          "w": "up:",
+          "s": 8494,
+          "e": 8755
+        },
+        {
+          "w": "something",
+          "s": 9061,
+          "e": 9497
+        },
+        {
+          "w": "magical",
+          "s": 9512,
+          "e": 10166
+        },
+        {
+          "w": "is",
+          "s": 10180,
+          "e": 10339
+        },
+        {
+          "w": "about",
+          "s": 10355,
+          "e": 10631
+        },
+        {
+          "w": "to",
+          "s": 10645,
+          "e": 10732
+        },
+        {
+          "w": "happen.",
+          "s": 10747,
+          "e": 11342
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "nino_arc/en/audio/p02.mp3",
+      "durationMs": 11128,
+      "matchRatio": 1.0,
+      "text": "The sun sends its rays through Nino’s drops. Each drop becomes a little mirror. The light breaks into coloured pieces. Nino shivers with joy.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 288
+        },
+        {
+          "w": "sun",
+          "s": 303,
+          "e": 739
+        },
+        {
+          "w": "sends",
+          "s": 768,
+          "e": 1102
+        },
+        {
+          "w": "its",
+          "s": 1117,
+          "e": 1291
+        },
+        {
+          "w": "rays",
+          "s": 1306,
+          "e": 1712
+        },
+        {
+          "w": "through",
+          "s": 1727,
+          "e": 1959
+        },
+        {
+          "w": "Nino’s",
+          "s": 1975,
+          "e": 2396
+        },
+        {
+          "w": "drops.",
+          "s": 2411,
+          "e": 2992
+        },
+        {
+          "w": "Each",
+          "s": 3422,
+          "e": 3814
+        },
+        {
+          "w": "drop",
+          "s": 3829,
+          "e": 4192
+        },
+        {
+          "w": "becomes",
+          "s": 4206,
+          "e": 4656
+        },
+        {
+          "w": "a",
+          "s": 4672,
+          "e": 4744
+        },
+        {
+          "w": "little",
+          "s": 4759,
+          "e": 5151
+        },
+        {
+          "w": "mirror.",
+          "s": 5166,
+          "e": 5660
+        },
+        {
+          "w": "The",
+          "s": 6081,
+          "e": 6284
+        },
+        {
+          "w": "light",
+          "s": 6300,
+          "e": 6605
+        },
+        {
+          "w": "breaks",
+          "s": 6634,
+          "e": 7026
+        },
+        {
+          "w": "into",
+          "s": 7041,
+          "e": 7259
+        },
+        {
+          "w": "coloured",
+          "s": 7273,
+          "e": 7694
+        },
+        {
+          "w": "pieces.",
+          "s": 7709,
+          "e": 8435
+        },
+        {
+          "w": "Nino",
+          "s": 8858,
+          "e": 9366
+        },
+        {
+          "w": "shivers",
+          "s": 9381,
+          "e": 9933
+        },
+        {
+          "w": "with",
+          "s": 9948,
+          "e": 10151
+        },
+        {
+          "w": "joy.",
+          "s": 10166,
+          "e": 10645
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "nino_arc/en/audio/p03.mp3",
+      "durationMs": 12225,
+      "matchRatio": 1.0,
+      "text": "First comes red, warm like a ripe strawberry. Then orange, soft like a clementine. Nino lines them up one by one, like beads on an invisible thread.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "First",
+          "s": 100,
+          "e": 594
+        },
+        {
+          "w": "comes",
+          "s": 608,
+          "e": 971
+        },
+        {
+          "w": "red,",
+          "s": 986,
+          "e": 1363
+        },
+        {
+          "w": "warm",
+          "s": 1873,
+          "e": 2236
+        },
+        {
+          "w": "like",
+          "s": 2251,
+          "e": 2469
+        },
+        {
+          "w": "a",
+          "s": 2498,
+          "e": 2570
+        },
+        {
+          "w": "ripe",
+          "s": 2585,
+          "e": 2904
+        },
+        {
+          "w": "strawberry.",
+          "s": 2919,
+          "e": 3820
+        },
+        {
+          "w": "Then",
+          "s": 4250,
+          "e": 4627
+        },
+        {
+          "w": "orange,",
+          "s": 4643,
+          "e": 5166
+        },
+        {
+          "w": "soft",
+          "s": 5297,
+          "e": 5820
+        },
+        {
+          "w": "like",
+          "s": 5834,
+          "e": 5993
+        },
+        {
+          "w": "a",
+          "s": 6009,
+          "e": 6081
+        },
+        {
+          "w": "clementine.",
+          "s": 6096,
+          "e": 6953
+        },
+        {
+          "w": "Nino",
+          "s": 7375,
+          "e": 7883
+        },
+        {
+          "w": "lines",
+          "s": 7898,
+          "e": 8246
+        },
+        {
+          "w": "them",
+          "s": 8262,
+          "e": 8421
+        },
+        {
+          "w": "up",
+          "s": 8436,
+          "e": 8595
+        },
+        {
+          "w": "one",
+          "s": 8611,
+          "e": 8785
+        },
+        {
+          "w": "by",
+          "s": 8800,
+          "e": 8974
+        },
+        {
+          "w": "one,",
+          "s": 8988,
+          "e": 9394
+        },
+        {
+          "w": "like",
+          "s": 9468,
+          "e": 9787
+        },
+        {
+          "w": "beads",
+          "s": 9817,
+          "e": 10311
+        },
+        {
+          "w": "on",
+          "s": 10326,
+          "e": 10529
+        },
+        {
+          "w": "an",
+          "s": 10544,
+          "e": 10660
+        },
+        {
+          "w": "invisible",
+          "s": 10675,
+          "e": 11300
+        },
+        {
+          "w": "thread.",
+          "s": 11314,
+          "e": 11764
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "nino_arc/en/audio/p04.mp3",
+      "durationMs": 9744,
+      "matchRatio": 1.0,
+      "text": "Then yellow, bright as a sunflower, and green, fresh as grass after rain. Children point and shout: “A rainbow!”",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Then",
+          "s": 100,
+          "e": 405
+        },
+        {
+          "w": "yellow,",
+          "s": 419,
+          "e": 956
+        },
+        {
+          "w": "bright",
+          "s": 1350,
+          "e": 1713
+        },
+        {
+          "w": "as",
+          "s": 1727,
+          "e": 1843
+        },
+        {
+          "w": "a",
+          "s": 1858,
+          "e": 1945
+        },
+        {
+          "w": "sunflower,",
+          "s": 1960,
+          "e": 2933
+        },
+        {
+          "w": "and",
+          "s": 2977,
+          "e": 3122
+        },
+        {
+          "w": "green,",
+          "s": 3137,
+          "e": 3660
+        },
+        {
+          "w": "fresh",
+          "s": 4111,
+          "e": 4605
+        },
+        {
+          "w": "as",
+          "s": 4678,
+          "e": 4925
+        },
+        {
+          "w": "grass",
+          "s": 4940,
+          "e": 5405
+        },
+        {
+          "w": "after",
+          "s": 5419,
+          "e": 5855
+        },
+        {
+          "w": "rain.",
+          "s": 5870,
+          "e": 6320
+        },
+        {
+          "w": "Children",
+          "s": 6750,
+          "e": 7287
+        },
+        {
+          "w": "point",
+          "s": 7302,
+          "e": 7650
+        },
+        {
+          "w": "and",
+          "s": 7666,
+          "e": 7796
+        },
+        {
+          "w": "shout:",
+          "s": 7811,
+          "e": 8290
+        },
+        {
+          "w": "“A",
+          "s": 8538,
+          "e": 8598
+        },
+        {
+          "w": "rainbow!”",
+          "s": 8611,
+          "e": 9265
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "nino_arc/en/audio/p05.mp3",
+      "durationMs": 9900,
+      "matchRatio": 1.0,
+      "text": "Blue arrives, deep as a calm sea. Then indigo, almost night. At last violet, soft as a lilac flower in spring.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Blue",
+          "s": 100,
+          "e": 434
+        },
+        {
+          "w": "arrives,",
+          "s": 448,
+          "e": 1131
+        },
+        {
+          "w": "deep",
+          "s": 1451,
+          "e": 1712
+        },
+        {
+          "w": "as",
+          "s": 1727,
+          "e": 1886
+        },
+        {
+          "w": "a",
+          "s": 1902,
+          "e": 1974
+        },
+        {
+          "w": "calm",
+          "s": 1989,
+          "e": 2352
+        },
+        {
+          "w": "sea.",
+          "s": 2367,
+          "e": 2788
+        },
+        {
+          "w": "Then",
+          "s": 3218,
+          "e": 3494
+        },
+        {
+          "w": "indigo,",
+          "s": 3523,
+          "e": 4118
+        },
+        {
+          "w": "almost",
+          "s": 4148,
+          "e": 4627
+        },
+        {
+          "w": "night.",
+          "s": 4643,
+          "e": 5020
+        },
+        {
+          "w": "At",
+          "s": 5442,
+          "e": 5718
+        },
+        {
+          "w": "last",
+          "s": 5733,
+          "e": 6096
+        },
+        {
+          "w": "violet,",
+          "s": 6111,
+          "e": 6619
+        },
+        {
+          "w": "soft",
+          "s": 6925,
+          "e": 7404
+        },
+        {
+          "w": "as",
+          "s": 7433,
+          "e": 7592
+        },
+        {
+          "w": "a",
+          "s": 7608,
+          "e": 7680
+        },
+        {
+          "w": "lilac",
+          "s": 7695,
+          "e": 8189
+        },
+        {
+          "w": "flower",
+          "s": 8204,
+          "e": 8654
+        },
+        {
+          "w": "in",
+          "s": 8669,
+          "e": 8828
+        },
+        {
+          "w": "spring.",
+          "s": 8843,
+          "e": 9424
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "nino_arc/en/audio/p06.mp3",
+      "durationMs": 12199,
+      "matchRatio": 1.0,
+      "text": "Lila counts the colours on her fingers: one, two, three… up to seven! Her brother Tom draws the arc in the wet earth with a stick. Nino watches them.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Lila",
+          "s": 100,
+          "e": 608
+        },
+        {
+          "w": "counts",
+          "s": 623,
+          "e": 971
+        },
+        {
+          "w": "the",
+          "s": 986,
+          "e": 1102
+        },
+        {
+          "w": "colours",
+          "s": 1117,
+          "e": 1625
+        },
+        {
+          "w": "on",
+          "s": 1640,
+          "e": 1770
+        },
+        {
+          "w": "her",
+          "s": 1786,
+          "e": 1931
+        },
+        {
+          "w": "fingers:",
+          "s": 1945,
+          "e": 2570
+        },
+        {
+          "w": "one,",
+          "s": 2977,
+          "e": 3383
+        },
+        {
+          "w": "two,",
+          "s": 3428,
+          "e": 3907
+        },
+        {
+          "w": "three…",
+          "s": 4242,
+          "e": 4736
+        },
+        {
+          "w": "up",
+          "s": 4896,
+          "e": 5084
+        },
+        {
+          "w": "to",
+          "s": 5100,
+          "e": 5187
+        },
+        {
+          "w": "seven!",
+          "s": 5201,
+          "e": 5811
+        },
+        {
+          "w": "Her",
+          "s": 6241,
+          "e": 6546
+        },
+        {
+          "w": "brother",
+          "s": 6561,
+          "e": 6924
+        },
+        {
+          "w": "Tom",
+          "s": 6939,
+          "e": 7389
+        },
+        {
+          "w": "draws",
+          "s": 7419,
+          "e": 7811
+        },
+        {
+          "w": "the",
+          "s": 7826,
+          "e": 7971
+        },
+        {
+          "w": "arc",
+          "s": 7986,
+          "e": 8247
+        },
+        {
+          "w": "in",
+          "s": 8262,
+          "e": 8363
+        },
+        {
+          "w": "the",
+          "s": 8378,
+          "e": 8494
+        },
+        {
+          "w": "wet",
+          "s": 8509,
+          "e": 8756
+        },
+        {
+          "w": "earth",
+          "s": 8785,
+          "e": 9061
+        },
+        {
+          "w": "with",
+          "s": 9076,
+          "e": 9235
+        },
+        {
+          "w": "a",
+          "s": 9250,
+          "e": 9310
+        },
+        {
+          "w": "stick.",
+          "s": 9323,
+          "e": 9904
+        },
+        {
+          "w": "Nino",
+          "s": 10326,
+          "e": 10849
+        },
+        {
+          "w": "watches",
+          "s": 10863,
+          "e": 11342
+        },
+        {
+          "w": "them.",
+          "s": 11358,
+          "e": 11735
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "nino_arc/en/audio/p07.mp3",
+      "durationMs": 10789,
+      "matchRatio": 1.0,
+      "text": "The rainbow makes a bridge from the garden to the hill. Nobody can walk on it, but everyone can look. Nino is proud: it is his finest gift.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "rainbow",
+          "s": 332,
+          "e": 782
+        },
+        {
+          "w": "makes",
+          "s": 797,
+          "e": 1087
+        },
+        {
+          "w": "a",
+          "s": 1102,
+          "e": 1189
+        },
+        {
+          "w": "bridge",
+          "s": 1204,
+          "e": 1640
+        },
+        {
+          "w": "from",
+          "s": 1655,
+          "e": 1829
+        },
+        {
+          "w": "the",
+          "s": 1844,
+          "e": 1931
+        },
+        {
+          "w": "garden",
+          "s": 1945,
+          "e": 2351
+        },
+        {
+          "w": "to",
+          "s": 2367,
+          "e": 2454
+        },
+        {
+          "w": "the",
+          "s": 2469,
+          "e": 2570
+        },
+        {
+          "w": "hill.",
+          "s": 2585,
+          "e": 2991
+        },
+        {
+          "w": "Nobody",
+          "s": 3422,
+          "e": 3974
+        },
+        {
+          "w": "can",
+          "s": 3988,
+          "e": 4162
+        },
+        {
+          "w": "walk",
+          "s": 4177,
+          "e": 4453
+        },
+        {
+          "w": "on",
+          "s": 4468,
+          "e": 4613
+        },
+        {
+          "w": "it,",
+          "s": 4628,
+          "e": 4860
+        },
+        {
+          "w": "but",
+          "s": 4977,
+          "e": 5311
+        },
+        {
+          "w": "everyone",
+          "s": 5515,
+          "e": 5980
+        },
+        {
+          "w": "can",
+          "s": 5994,
+          "e": 6182
+        },
+        {
+          "w": "look.",
+          "s": 6198,
+          "e": 6619
+        },
+        {
+          "w": "Nino",
+          "s": 7041,
+          "e": 7651
+        },
+        {
+          "w": "is",
+          "s": 7666,
+          "e": 7825
+        },
+        {
+          "w": "proud:",
+          "s": 7840,
+          "e": 8377
+        },
+        {
+          "w": "it",
+          "s": 8654,
+          "e": 8741
+        },
+        {
+          "w": "is",
+          "s": 8756,
+          "e": 8886
+        },
+        {
+          "w": "his",
+          "s": 8901,
+          "e": 9133
+        },
+        {
+          "w": "finest",
+          "s": 9148,
+          "e": 9743
+        },
+        {
+          "w": "gift.",
+          "s": 9759,
+          "e": 10311
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "nino_arc/en/audio/p08.mp3",
+      "durationMs": 12748,
+      "matchRatio": 1.0,
+      "text": "Grandad takes out his camera. Click! Mum too. Lila blows a kiss toward the sky. Nino poses for the photo, even if nobody really sees him.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Grandad",
+          "s": 100,
+          "e": 855
+        },
+        {
+          "w": "takes",
+          "s": 870,
+          "e": 1218
+        },
+        {
+          "w": "out",
+          "s": 1233,
+          "e": 1363
+        },
+        {
+          "w": "his",
+          "s": 1379,
+          "e": 1553
+        },
+        {
+          "w": "camera.",
+          "s": 1568,
+          "e": 2149
+        },
+        {
+          "w": "Click!",
+          "s": 2579,
+          "e": 3174
+        },
+        {
+          "w": "Mum",
+          "s": 3596,
+          "e": 3886
+        },
+        {
+          "w": "too.",
+          "s": 3901,
+          "e": 4351
+        },
+        {
+          "w": "Lila",
+          "s": 4773,
+          "e": 5252
+        },
+        {
+          "w": "blows",
+          "s": 5268,
+          "e": 5558
+        },
+        {
+          "w": "a",
+          "s": 5573,
+          "e": 5660
+        },
+        {
+          "w": "kiss",
+          "s": 5675,
+          "e": 6169
+        },
+        {
+          "w": "toward",
+          "s": 6183,
+          "e": 6488
+        },
+        {
+          "w": "the",
+          "s": 6503,
+          "e": 6590
+        },
+        {
+          "w": "sky.",
+          "s": 6605,
+          "e": 7157
+        },
+        {
+          "w": "Nino",
+          "s": 7579,
+          "e": 8087
+        },
+        {
+          "w": "poses",
+          "s": 8102,
+          "e": 8654
+        },
+        {
+          "w": "for",
+          "s": 8669,
+          "e": 8799
+        },
+        {
+          "w": "the",
+          "s": 8814,
+          "e": 8930
+        },
+        {
+          "w": "photo,",
+          "s": 8945,
+          "e": 9482
+        },
+        {
+          "w": "even",
+          "s": 9991,
+          "e": 10252
+        },
+        {
+          "w": "if",
+          "s": 10268,
+          "e": 10398
+        },
+        {
+          "w": "nobody",
+          "s": 10413,
+          "e": 11052
+        },
+        {
+          "w": "really",
+          "s": 11125,
+          "e": 11546
+        },
+        {
+          "w": "sees",
+          "s": 11561,
+          "e": 11895
+        },
+        {
+          "w": "him.",
+          "s": 11910,
+          "e": 12258
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "nino_arc/en/audio/p09.mp3",
+      "durationMs": 9561,
+      "matchRatio": 1.0,
+      "text": "The family dog barks happily. He runs in the wet grass, then stops to look at the colours. Even animals love rainbows.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "family",
+          "s": 318,
+          "e": 739
+        },
+        {
+          "w": "dog",
+          "s": 754,
+          "e": 1117
+        },
+        {
+          "w": "barks",
+          "s": 1131,
+          "e": 1465
+        },
+        {
+          "w": "happily.",
+          "s": 1480,
+          "e": 2119
+        },
+        {
+          "w": "He",
+          "s": 2550,
+          "e": 2811
+        },
+        {
+          "w": "runs",
+          "s": 2826,
+          "e": 3145
+        },
+        {
+          "w": "in",
+          "s": 3160,
+          "e": 3232
+        },
+        {
+          "w": "the",
+          "s": 3247,
+          "e": 3348
+        },
+        {
+          "w": "wet",
+          "s": 3363,
+          "e": 3566
+        },
+        {
+          "w": "grass,",
+          "s": 3581,
+          "e": 4118
+        },
+        {
+          "w": "then",
+          "s": 4410,
+          "e": 4642
+        },
+        {
+          "w": "stops",
+          "s": 4657,
+          "e": 5180
+        },
+        {
+          "w": "to",
+          "s": 5195,
+          "e": 5325
+        },
+        {
+          "w": "look",
+          "s": 5340,
+          "e": 5572
+        },
+        {
+          "w": "at",
+          "s": 5587,
+          "e": 5674
+        },
+        {
+          "w": "the",
+          "s": 5689,
+          "e": 5790
+        },
+        {
+          "w": "colours.",
+          "s": 5805,
+          "e": 6488
+        },
+        {
+          "w": "Even",
+          "s": 6910,
+          "e": 7316
+        },
+        {
+          "w": "animals",
+          "s": 7331,
+          "e": 7912
+        },
+        {
+          "w": "love",
+          "s": 7927,
+          "e": 8319
+        },
+        {
+          "w": "rainbows.",
+          "s": 8334,
+          "e": 9104
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "nino_arc/en/audio/p10.mp3",
+      "durationMs": 10083,
+      "matchRatio": 1.0,
+      "text": "At school the teacher brings out the paints. Red, orange, yellow… “Let’s paint what we saw,” she says. The brushes dance on the paper.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "At",
+          "s": 100,
+          "e": 347
+        },
+        {
+          "w": "school",
+          "s": 361,
+          "e": 724
+        },
+        {
+          "w": "the",
+          "s": 739,
+          "e": 855
+        },
+        {
+          "w": "teacher",
+          "s": 870,
+          "e": 1407
+        },
+        {
+          "w": "brings",
+          "s": 1422,
+          "e": 1727
+        },
+        {
+          "w": "out",
+          "s": 1742,
+          "e": 1872
+        },
+        {
+          "w": "the",
+          "s": 1887,
+          "e": 1988
+        },
+        {
+          "w": "paints.",
+          "s": 2004,
+          "e": 2585
+        },
+        {
+          "w": "Red,",
+          "s": 3015,
+          "e": 3509
+        },
+        {
+          "w": "orange,",
+          "s": 3640,
+          "e": 4192
+        },
+        {
+          "w": "yellow…",
+          "s": 4221,
+          "e": 4802
+        },
+        {
+          "w": "“Let’s",
+          "s": 5238,
+          "e": 5572
+        },
+        {
+          "w": "paint",
+          "s": 5587,
+          "e": 5877
+        },
+        {
+          "w": "what",
+          "s": 5893,
+          "e": 6009
+        },
+        {
+          "w": "we",
+          "s": 6023,
+          "e": 6139
+        },
+        {
+          "w": "saw,”",
+          "s": 6154,
+          "e": 6401
+        },
+        {
+          "w": "she",
+          "s": 6430,
+          "e": 6618
+        },
+        {
+          "w": "says.",
+          "s": 6634,
+          "e": 7142
+        },
+        {
+          "w": "The",
+          "s": 7564,
+          "e": 7782
+        },
+        {
+          "w": "brushes",
+          "s": 7797,
+          "e": 8349
+        },
+        {
+          "w": "dance",
+          "s": 8363,
+          "e": 8784
+        },
+        {
+          "w": "on",
+          "s": 8800,
+          "e": 8916
+        },
+        {
+          "w": "the",
+          "s": 8930,
+          "e": 9017
+        },
+        {
+          "w": "paper.",
+          "s": 9032,
+          "e": 9627
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "nino_arc/en/audio/p11.mp3",
+      "durationMs": 11076,
+      "matchRatio": 1.0,
+      "text": "Sometimes a second, paler arc appears above the first. Nino makes it with the finest drops. “It is for those who look up twice,” Nuée whispers.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sometimes",
+          "s": 100,
+          "e": 768
+        },
+        {
+          "w": "a",
+          "s": 783,
+          "e": 855
+        },
+        {
+          "w": "second,",
+          "s": 870,
+          "e": 1436
+        },
+        {
+          "w": "paler",
+          "s": 1786,
+          "e": 2309
+        },
+        {
+          "w": "arc",
+          "s": 2323,
+          "e": 2584
+        },
+        {
+          "w": "appears",
+          "s": 2629,
+          "e": 3166
+        },
+        {
+          "w": "above",
+          "s": 3181,
+          "e": 3486
+        },
+        {
+          "w": "the",
+          "s": 3501,
+          "e": 3617
+        },
+        {
+          "w": "first.",
+          "s": 3631,
+          "e": 4256
+        },
+        {
+          "w": "Nino",
+          "s": 4686,
+          "e": 5180
+        },
+        {
+          "w": "makes",
+          "s": 5195,
+          "e": 5500
+        },
+        {
+          "w": "it",
+          "s": 5515,
+          "e": 5616
+        },
+        {
+          "w": "with",
+          "s": 5631,
+          "e": 5761
+        },
+        {
+          "w": "the",
+          "s": 5776,
+          "e": 5892
+        },
+        {
+          "w": "finest",
+          "s": 5907,
+          "e": 6444
+        },
+        {
+          "w": "drops.",
+          "s": 6459,
+          "e": 7040
+        },
+        {
+          "w": "“It",
+          "s": 7462,
+          "e": 7650
+        },
+        {
+          "w": "is",
+          "s": 7666,
+          "e": 7811
+        },
+        {
+          "w": "for",
+          "s": 7826,
+          "e": 7985
+        },
+        {
+          "w": "those",
+          "s": 8000,
+          "e": 8276
+        },
+        {
+          "w": "who",
+          "s": 8291,
+          "e": 8421
+        },
+        {
+          "w": "look",
+          "s": 8436,
+          "e": 8624
+        },
+        {
+          "w": "up",
+          "s": 8640,
+          "e": 8770
+        },
+        {
+          "w": "twice,”",
+          "s": 8785,
+          "e": 9395
+        },
+        {
+          "w": "Nuée",
+          "s": 9483,
+          "e": 9773
+        },
+        {
+          "w": "whispers.",
+          "s": 9788,
+          "e": 10601
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "nino_arc/en/audio/p12.mp3",
+      "durationMs": 12878,
+      "matchRatio": 1.0,
+      "text": "Far, far away, other children see the arc too. In the next village, by the sea, in the mountains. Nino understands: a rainbow is a message for the whole earth.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Far,",
+          "s": 100,
+          "e": 768
+        },
+        {
+          "w": "far",
+          "s": 826,
+          "e": 1116
+        },
+        {
+          "w": "away,",
+          "s": 1131,
+          "e": 1596
+        },
+        {
+          "w": "other",
+          "s": 1713,
+          "e": 2061
+        },
+        {
+          "w": "children",
+          "s": 2076,
+          "e": 2642
+        },
+        {
+          "w": "see",
+          "s": 2658,
+          "e": 2905
+        },
+        {
+          "w": "the",
+          "s": 2919,
+          "e": 3035
+        },
+        {
+          "w": "arc",
+          "s": 3050,
+          "e": 3326
+        },
+        {
+          "w": "too.",
+          "s": 3341,
+          "e": 3777
+        },
+        {
+          "w": "In",
+          "s": 4206,
+          "e": 4424
+        },
+        {
+          "w": "the",
+          "s": 4439,
+          "e": 4511
+        },
+        {
+          "w": "next",
+          "s": 4526,
+          "e": 4889
+        },
+        {
+          "w": "village,",
+          "s": 4904,
+          "e": 5470
+        },
+        {
+          "w": "by",
+          "s": 5602,
+          "e": 5820
+        },
+        {
+          "w": "the",
+          "s": 5834,
+          "e": 5964
+        },
+        {
+          "w": "sea,",
+          "s": 5980,
+          "e": 6546
+        },
+        {
+          "w": "in",
+          "s": 6605,
+          "e": 6779
+        },
+        {
+          "w": "the",
+          "s": 6794,
+          "e": 6866
+        },
+        {
+          "w": "mountains.",
+          "s": 6881,
+          "e": 7593
+        },
+        {
+          "w": "Nino",
+          "s": 8015,
+          "e": 8523
+        },
+        {
+          "w": "understands:",
+          "s": 8538,
+          "e": 9395
+        },
+        {
+          "w": "a",
+          "s": 9628,
+          "e": 9715
+        },
+        {
+          "w": "rainbow",
+          "s": 9759,
+          "e": 10325
+        },
+        {
+          "w": "is",
+          "s": 10340,
+          "e": 10499
+        },
+        {
+          "w": "a",
+          "s": 10515,
+          "e": 10602
+        },
+        {
+          "w": "message",
+          "s": 10616,
+          "e": 11211
+        },
+        {
+          "w": "for",
+          "s": 11227,
+          "e": 11372
+        },
+        {
+          "w": "the",
+          "s": 11387,
+          "e": 11488
+        },
+        {
+          "w": "whole",
+          "s": 11503,
+          "e": 11837
+        },
+        {
+          "w": "earth.",
+          "s": 11852,
+          "e": 12418
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "nino_arc/en/audio/p13.mp3",
+      "durationMs": 12643,
+      "matchRatio": 1.0,
+      "text": "Little by little the sun moves. The colours fade gently, like a drawing that flies away. Lila says: “Come back tomorrow!” Nino promises to do his best.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Little",
+          "s": 100,
+          "e": 477
+        },
+        {
+          "w": "by",
+          "s": 492,
+          "e": 651
+        },
+        {
+          "w": "little",
+          "s": 666,
+          "e": 971
+        },
+        {
+          "w": "the",
+          "s": 986,
+          "e": 1102
+        },
+        {
+          "w": "sun",
+          "s": 1117,
+          "e": 1378
+        },
+        {
+          "w": "moves.",
+          "s": 1393,
+          "e": 2003
+        },
+        {
+          "w": "The",
+          "s": 2433,
+          "e": 2607
+        },
+        {
+          "w": "colours",
+          "s": 2622,
+          "e": 3232
+        },
+        {
+          "w": "fade",
+          "s": 3247,
+          "e": 3697
+        },
+        {
+          "w": "gently,",
+          "s": 3712,
+          "e": 4206
+        },
+        {
+          "w": "like",
+          "s": 4454,
+          "e": 4642
+        },
+        {
+          "w": "a",
+          "s": 4657,
+          "e": 4773
+        },
+        {
+          "w": "drawing",
+          "s": 4788,
+          "e": 5238
+        },
+        {
+          "w": "that",
+          "s": 5253,
+          "e": 5441
+        },
+        {
+          "w": "flies",
+          "s": 5456,
+          "e": 5921
+        },
+        {
+          "w": "away.",
+          "s": 5936,
+          "e": 6459
+        },
+        {
+          "w": "Lila",
+          "s": 6881,
+          "e": 7389
+        },
+        {
+          "w": "says:",
+          "s": 7404,
+          "e": 7927
+        },
+        {
+          "w": "“Come",
+          "s": 8204,
+          "e": 8494
+        },
+        {
+          "w": "back",
+          "s": 8509,
+          "e": 8756
+        },
+        {
+          "w": "tomorrow!”",
+          "s": 8770,
+          "e": 9424
+        },
+        {
+          "w": "Nino",
+          "s": 9846,
+          "e": 10311
+        },
+        {
+          "w": "promises",
+          "s": 10326,
+          "e": 10994
+        },
+        {
+          "w": "to",
+          "s": 11009,
+          "e": 11139
+        },
+        {
+          "w": "do",
+          "s": 11154,
+          "e": 11342
+        },
+        {
+          "w": "his",
+          "s": 11358,
+          "e": 11546
+        },
+        {
+          "w": "best.",
+          "s": 11561,
+          "e": 12156
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "nino_arc/en/audio/p14.mp3",
+      "durationMs": 13035,
+      "matchRatio": 1.0,
+      "text": "Tom finds a puddle that mirrors the sky. He still sees a bit of red and blue. “The gift stays a little,” he says. Nino smiles: the magic continues on the ground.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Tom",
+          "s": 100,
+          "e": 536
+        },
+        {
+          "w": "finds",
+          "s": 550,
+          "e": 826
+        },
+        {
+          "w": "a",
+          "s": 841,
+          "e": 913
+        },
+        {
+          "w": "puddle",
+          "s": 928,
+          "e": 1334
+        },
+        {
+          "w": "that",
+          "s": 1350,
+          "e": 1597
+        },
+        {
+          "w": "mirrors",
+          "s": 1626,
+          "e": 2091
+        },
+        {
+          "w": "the",
+          "s": 2105,
+          "e": 2221
+        },
+        {
+          "w": "sky.",
+          "s": 2236,
+          "e": 2773
+        },
+        {
+          "w": "He",
+          "s": 3204,
+          "e": 3451
+        },
+        {
+          "w": "still",
+          "s": 3465,
+          "e": 3755
+        },
+        {
+          "w": "sees",
+          "s": 3770,
+          "e": 3958
+        },
+        {
+          "w": "a",
+          "s": 3974,
+          "e": 4061
+        },
+        {
+          "w": "bit",
+          "s": 4076,
+          "e": 4337
+        },
+        {
+          "w": "of",
+          "s": 4352,
+          "e": 4468
+        },
+        {
+          "w": "red",
+          "s": 4483,
+          "e": 4831
+        },
+        {
+          "w": "and",
+          "s": 4846,
+          "e": 5020
+        },
+        {
+          "w": "blue.",
+          "s": 5035,
+          "e": 5500
+        },
+        {
+          "w": "“The",
+          "s": 5922,
+          "e": 6125
+        },
+        {
+          "w": "gift",
+          "s": 6140,
+          "e": 6459
+        },
+        {
+          "w": "stays",
+          "s": 6474,
+          "e": 6793
+        },
+        {
+          "w": "a",
+          "s": 6808,
+          "e": 6868
+        },
+        {
+          "w": "little,”",
+          "s": 6881,
+          "e": 7244
+        },
+        {
+          "w": "he",
+          "s": 7273,
+          "e": 7447
+        },
+        {
+          "w": "says.",
+          "s": 7462,
+          "e": 7985
+        },
+        {
+          "w": "Nino",
+          "s": 8407,
+          "e": 8915
+        },
+        {
+          "w": "smiles:",
+          "s": 8930,
+          "e": 9700
+        },
+        {
+          "w": "the",
+          "s": 10122,
+          "e": 10238
+        },
+        {
+          "w": "magic",
+          "s": 10253,
+          "e": 10834
+        },
+        {
+          "w": "continues",
+          "s": 10849,
+          "e": 11648
+        },
+        {
+          "w": "on",
+          "s": 11663,
+          "e": 11808
+        },
+        {
+          "w": "the",
+          "s": 11823,
+          "e": 11910
+        },
+        {
+          "w": "ground.",
+          "s": 11925,
+          "e": 12579
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "nino_arc/en/audio/p15.mp3",
+      "durationMs": 11076,
+      "matchRatio": 1.0,
+      "text": "The teacher reads a story: after rain, light and water make wonders. Nino listens from the window. He recognises himself in the book.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "teacher",
+          "s": 318,
+          "e": 783
+        },
+        {
+          "w": "reads",
+          "s": 797,
+          "e": 1000
+        },
+        {
+          "w": "a",
+          "s": 1015,
+          "e": 1087
+        },
+        {
+          "w": "story:",
+          "s": 1102,
+          "e": 1712
+        },
+        {
+          "w": "after",
+          "s": 1975,
+          "e": 2381
+        },
+        {
+          "w": "rain,",
+          "s": 2396,
+          "e": 2788
+        },
+        {
+          "w": "light",
+          "s": 3239,
+          "e": 3631
+        },
+        {
+          "w": "and",
+          "s": 3791,
+          "e": 4023
+        },
+        {
+          "w": "water",
+          "s": 4038,
+          "e": 4386
+        },
+        {
+          "w": "make",
+          "s": 4402,
+          "e": 4649
+        },
+        {
+          "w": "wonders.",
+          "s": 4663,
+          "e": 5360
+        },
+        {
+          "w": "Nino",
+          "s": 5791,
+          "e": 6285
+        },
+        {
+          "w": "listens",
+          "s": 6300,
+          "e": 6837
+        },
+        {
+          "w": "from",
+          "s": 6852,
+          "e": 7070
+        },
+        {
+          "w": "the",
+          "s": 7084,
+          "e": 7185
+        },
+        {
+          "w": "window.",
+          "s": 7201,
+          "e": 7782
+        },
+        {
+          "w": "He",
+          "s": 8204,
+          "e": 8465
+        },
+        {
+          "w": "recognises",
+          "s": 8480,
+          "e": 9279
+        },
+        {
+          "w": "himself",
+          "s": 9294,
+          "e": 9875
+        },
+        {
+          "w": "in",
+          "s": 9890,
+          "e": 9991
+        },
+        {
+          "w": "the",
+          "s": 10006,
+          "e": 10107
+        },
+        {
+          "w": "book.",
+          "s": 10122,
+          "e": 10616
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "nino_arc/en/audio/p16.mp3",
+      "durationMs": 11207,
+      "matchRatio": 1.0,
+      "text": "In the garden the flowers lift their heads, still wet. Now they are thirsty for sun. Nino knows it will rain again someday. And a new arc will be born.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "the",
+          "s": 332,
+          "e": 433
+        },
+        {
+          "w": "garden",
+          "s": 448,
+          "e": 884
+        },
+        {
+          "w": "the",
+          "s": 899,
+          "e": 1015
+        },
+        {
+          "w": "flowers",
+          "s": 1030,
+          "e": 1713
+        },
+        {
+          "w": "lift",
+          "s": 1727,
+          "e": 2003
+        },
+        {
+          "w": "their",
+          "s": 2018,
+          "e": 2192
+        },
+        {
+          "w": "heads,",
+          "s": 2207,
+          "e": 2686
+        },
+        {
+          "w": "still",
+          "s": 2803,
+          "e": 3180
+        },
+        {
+          "w": "wet.",
+          "s": 3195,
+          "e": 3616
+        },
+        {
+          "w": "Now",
+          "s": 4047,
+          "e": 4395
+        },
+        {
+          "w": "they",
+          "s": 4410,
+          "e": 4526
+        },
+        {
+          "w": "are",
+          "s": 4541,
+          "e": 4686
+        },
+        {
+          "w": "thirsty",
+          "s": 4701,
+          "e": 5137
+        },
+        {
+          "w": "for",
+          "s": 5151,
+          "e": 5296
+        },
+        {
+          "w": "sun.",
+          "s": 5311,
+          "e": 5790
+        },
+        {
+          "w": "Nino",
+          "s": 6212,
+          "e": 6677
+        },
+        {
+          "w": "knows",
+          "s": 6692,
+          "e": 6997
+        },
+        {
+          "w": "it",
+          "s": 7012,
+          "e": 7113
+        },
+        {
+          "w": "will",
+          "s": 7128,
+          "e": 7316
+        },
+        {
+          "w": "rain",
+          "s": 7331,
+          "e": 7563
+        },
+        {
+          "w": "again",
+          "s": 7579,
+          "e": 7884
+        },
+        {
+          "w": "someday.",
+          "s": 7898,
+          "e": 8479
+        },
+        {
+          "w": "And",
+          "s": 8901,
+          "e": 9191
+        },
+        {
+          "w": "a",
+          "s": 9221,
+          "e": 9281
+        },
+        {
+          "w": "new",
+          "s": 9279,
+          "e": 9598
+        },
+        {
+          "w": "arc",
+          "s": 9613,
+          "e": 9903
+        },
+        {
+          "w": "will",
+          "s": 9919,
+          "e": 10049
+        },
+        {
+          "w": "be",
+          "s": 10064,
+          "e": 10194
+        },
+        {
+          "w": "born.",
+          "s": 10209,
+          "e": 10717
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "nino_arc/en/audio/p17.mp3",
+      "durationMs": 12173,
+      "matchRatio": 1.0,
+      "text": "Nuée wraps around Nino. “You worked well. Rain, wind, light: you know the sky now.” Nino blushes, white and pink like evening clouds.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Nuée",
+          "s": 100,
+          "e": 550
+        },
+        {
+          "w": "wraps",
+          "s": 565,
+          "e": 957
+        },
+        {
+          "w": "around",
+          "s": 972,
+          "e": 1335
+        },
+        {
+          "w": "Nino.",
+          "s": 1350,
+          "e": 1916
+        },
+        {
+          "w": "“You",
+          "s": 2346,
+          "e": 2636
+        },
+        {
+          "w": "worked",
+          "s": 2651,
+          "e": 2970
+        },
+        {
+          "w": "well.",
+          "s": 2986,
+          "e": 3378
+        },
+        {
+          "w": "Rain,",
+          "s": 3800,
+          "e": 4323
+        },
+        {
+          "w": "wind,",
+          "s": 4366,
+          "e": 4860
+        },
+        {
+          "w": "light:",
+          "s": 5093,
+          "e": 5529
+        },
+        {
+          "w": "you",
+          "s": 5965,
+          "e": 6095
+        },
+        {
+          "w": "know",
+          "s": 6111,
+          "e": 6299
+        },
+        {
+          "w": "the",
+          "s": 6314,
+          "e": 6415
+        },
+        {
+          "w": "sky",
+          "s": 6430,
+          "e": 6764
+        },
+        {
+          "w": "now.”",
+          "s": 6779,
+          "e": 7273
+        },
+        {
+          "w": "Nino",
+          "s": 7695,
+          "e": 8189
+        },
+        {
+          "w": "blushes,",
+          "s": 8204,
+          "e": 8974
+        },
+        {
+          "w": "white",
+          "s": 9090,
+          "e": 9526
+        },
+        {
+          "w": "and",
+          "s": 9715,
+          "e": 9889
+        },
+        {
+          "w": "pink",
+          "s": 9904,
+          "e": 10238
+        },
+        {
+          "w": "like",
+          "s": 10253,
+          "e": 10514
+        },
+        {
+          "w": "evening",
+          "s": 10616,
+          "e": 11008
+        },
+        {
+          "w": "clouds.",
+          "s": 11023,
+          "e": 11706
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "nino_arc/en/audio/p18.mp3",
+      "durationMs": 12826,
+      "matchRatio": 1.0,
+      "text": "Lila whispers a soft thank-you: “Thank you for the colours.” Tom adds: “And for yesterday’s rain.” Nino hears it all. He knows his work made the children happy.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Lila",
+          "s": 100,
+          "e": 608
+        },
+        {
+          "w": "whispers",
+          "s": 623,
+          "e": 1175
+        },
+        {
+          "w": "a",
+          "s": 1190,
+          "e": 1262
+        },
+        {
+          "w": "soft",
+          "s": 1277,
+          "e": 1756
+        },
+        {
+          "w": "thank-you:",
+          "s": 1771,
+          "e": 2352
+        },
+        {
+          "w": "“Thank",
+          "s": 2832,
+          "e": 3151
+        },
+        {
+          "w": "you",
+          "s": 3166,
+          "e": 3384
+        },
+        {
+          "w": "for",
+          "s": 3399,
+          "e": 3544
+        },
+        {
+          "w": "the",
+          "s": 3559,
+          "e": 3675
+        },
+        {
+          "w": "colours.”",
+          "s": 3690,
+          "e": 4416
+        },
+        {
+          "w": "Tom",
+          "s": 4846,
+          "e": 5194
+        },
+        {
+          "w": "adds:",
+          "s": 5209,
+          "e": 5674
+        },
+        {
+          "w": "“And",
+          "s": 5893,
+          "e": 6169
+        },
+        {
+          "w": "for",
+          "s": 6183,
+          "e": 6328
+        },
+        {
+          "w": "yesterday’s",
+          "s": 6343,
+          "e": 6997
+        },
+        {
+          "w": "rain.”",
+          "s": 7012,
+          "e": 7462
+        },
+        {
+          "w": "Nino",
+          "s": 7884,
+          "e": 8407
+        },
+        {
+          "w": "hears",
+          "s": 8422,
+          "e": 8770
+        },
+        {
+          "w": "it",
+          "s": 8785,
+          "e": 8886
+        },
+        {
+          "w": "all.",
+          "s": 8901,
+          "e": 9366
+        },
+        {
+          "w": "He",
+          "s": 9788,
+          "e": 10035
+        },
+        {
+          "w": "knows",
+          "s": 10050,
+          "e": 10311
+        },
+        {
+          "w": "his",
+          "s": 10326,
+          "e": 10500
+        },
+        {
+          "w": "work",
+          "s": 10515,
+          "e": 10863
+        },
+        {
+          "w": "made",
+          "s": 10878,
+          "e": 11168
+        },
+        {
+          "w": "the",
+          "s": 11183,
+          "e": 11284
+        },
+        {
+          "w": "children",
+          "s": 11300,
+          "e": 11779
+        },
+        {
+          "w": "happy.",
+          "s": 11794,
+          "e": 12360
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "nino_arc/en/audio/p19.mp3",
+      "durationMs": 12042,
+      "matchRatio": 1.0,
+      "text": "In the evening a thin band of colour stays on the horizon. Stars arrive one by one. Nino lies down, tired but happy. Tomorrow is another sky day.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "the",
+          "s": 332,
+          "e": 433
+        },
+        {
+          "w": "evening",
+          "s": 448,
+          "e": 869
+        },
+        {
+          "w": "a",
+          "s": 884,
+          "e": 956
+        },
+        {
+          "w": "thin",
+          "s": 972,
+          "e": 1349
+        },
+        {
+          "w": "band",
+          "s": 1364,
+          "e": 1669
+        },
+        {
+          "w": "of",
+          "s": 1684,
+          "e": 1785
+        },
+        {
+          "w": "colour",
+          "s": 1800,
+          "e": 2206
+        },
+        {
+          "w": "stays",
+          "s": 2222,
+          "e": 2643
+        },
+        {
+          "w": "on",
+          "s": 2658,
+          "e": 2759
+        },
+        {
+          "w": "the",
+          "s": 2774,
+          "e": 2846
+        },
+        {
+          "w": "horizon.",
+          "s": 2861,
+          "e": 3674
+        },
+        {
+          "w": "Stars",
+          "s": 4105,
+          "e": 4671
+        },
+        {
+          "w": "arrive",
+          "s": 4686,
+          "e": 5092
+        },
+        {
+          "w": "one",
+          "s": 5108,
+          "e": 5355
+        },
+        {
+          "w": "by",
+          "s": 5369,
+          "e": 5528
+        },
+        {
+          "w": "one.",
+          "s": 5544,
+          "e": 5994
+        },
+        {
+          "w": "Nino",
+          "s": 6416,
+          "e": 6910
+        },
+        {
+          "w": "lies",
+          "s": 6925,
+          "e": 7259
+        },
+        {
+          "w": "down,",
+          "s": 7273,
+          "e": 7650
+        },
+        {
+          "w": "tired",
+          "s": 7724,
+          "e": 8290
+        },
+        {
+          "w": "but",
+          "s": 8320,
+          "e": 8479
+        },
+        {
+          "w": "happy.",
+          "s": 8494,
+          "e": 9060
+        },
+        {
+          "w": "Tomorrow",
+          "s": 9483,
+          "e": 10267
+        },
+        {
+          "w": "is",
+          "s": 10282,
+          "e": 10427
+        },
+        {
+          "w": "another",
+          "s": 10442,
+          "e": 10834
+        },
+        {
+          "w": "sky",
+          "s": 10849,
+          "e": 11125
+        },
+        {
+          "w": "day.",
+          "s": 11140,
+          "e": 11561
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "nino_arc/en/audio/p20.mp3",
+      "durationMs": 13113,
+      "matchRatio": 1.0,
+      "text": "Nino closes his eyes. He dreams of seven colours dancing around him. Red, orange, yellow, green, blue, indigo, violet… Magic word…",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Nino",
+          "s": 100,
+          "e": 681
+        },
+        {
+          "w": "closes",
+          "s": 695,
+          "e": 1174
+        },
+        {
+          "w": "his",
+          "s": 1190,
+          "e": 1378
+        },
+        {
+          "w": "eyes.",
+          "s": 1393,
+          "e": 1974
+        },
+        {
+          "w": "He",
+          "s": 2404,
+          "e": 2651
+        },
+        {
+          "w": "dreams",
+          "s": 2666,
+          "e": 3174
+        },
+        {
+          "w": "of",
+          "s": 3189,
+          "e": 3334
+        },
+        {
+          "w": "seven",
+          "s": 3349,
+          "e": 3828
+        },
+        {
+          "w": "colours",
+          "s": 3843,
+          "e": 4424
+        },
+        {
+          "w": "dancing",
+          "s": 4454,
+          "e": 4991
+        },
+        {
+          "w": "around",
+          "s": 5006,
+          "e": 5398
+        },
+        {
+          "w": "him.",
+          "s": 5413,
+          "e": 5790
+        },
+        {
+          "w": "Red,",
+          "s": 6212,
+          "e": 6706
+        },
+        {
+          "w": "orange,",
+          "s": 6968,
+          "e": 7491
+        },
+        {
+          "w": "yellow,",
+          "s": 7550,
+          "e": 8160
+        },
+        {
+          "w": "green,",
+          "s": 8393,
+          "e": 8945
+        },
+        {
+          "w": "blue,",
+          "s": 9250,
+          "e": 9642
+        },
+        {
+          "w": "indigo,",
+          "s": 9802,
+          "e": 10427
+        },
+        {
+          "w": "violet…",
+          "s": 10529,
+          "e": 11095
+        },
+        {
+          "w": "Magic",
+          "s": 11532,
+          "e": 12142
+        },
+        {
+          "w": "word…",
+          "s": 12157,
+          "e": 12636
+        }
+      ]
+    }
+  ]
+}

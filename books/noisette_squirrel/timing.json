@@ -1,0 +1,1693 @@
+{
+  "bookId": "ms_noisette_squirrel",
+  "language": "fr",
+  "title": "Noisette et le Trésor",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "noisette_squirrel/audio/p01.mp3",
+      "durationMs": 9587,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "C'est l'automne dans la grande forêt. Les feuilles brillent comme de l'or. Noisette, le petit écureuil prépare sa réserve pour l'hiver. Il aime les noisettes croquantes.",
+      "words": [
+        {
+          "w": "C’est",
+          "s": 0,
+          "e": 260
+        },
+        {
+          "w": "l’automne",
+          "s": 260,
+          "e": 980
+        },
+        {
+          "w": "dans",
+          "s": 980,
+          "e": 1120
+        },
+        {
+          "w": "la",
+          "s": 1120,
+          "e": 1260
+        },
+        {
+          "w": "grande",
+          "s": 1260,
+          "e": 1560
+        },
+        {
+          "w": "forêt.",
+          "s": 1560,
+          "e": 1960
+        },
+        {
+          "w": "Les",
+          "s": 2120,
+          "e": 2300
+        },
+        {
+          "w": "feuilles",
+          "s": 2300,
+          "e": 2700
+        },
+        {
+          "w": "brillent",
+          "s": 2700,
+          "e": 3120
+        },
+        {
+          "w": "comme",
+          "s": 3120,
+          "e": 3340
+        },
+        {
+          "w": "de",
+          "s": 3340,
+          "e": 3520
+        },
+        {
+          "w": "l’or.",
+          "s": 3520,
+          "e": 3820
+        },
+        {
+          "w": "Noisette,",
+          "s": 4360,
+          "e": 4800
+        },
+        {
+          "w": "le",
+          "s": 5100,
+          "e": 5320
+        },
+        {
+          "w": "petit",
+          "s": 5320,
+          "e": 5560
+        },
+        {
+          "w": "écureuil,",
+          "s": 5560,
+          "e": 6120
+        },
+        {
+          "w": "prépare",
+          "s": 6120,
+          "e": 6520
+        },
+        {
+          "w": "sa",
+          "s": 6520,
+          "e": 6680
+        },
+        {
+          "w": "réserve",
+          "s": 6680,
+          "e": 7060
+        },
+        {
+          "w": "pour",
+          "s": 7060,
+          "e": 7280
+        },
+        {
+          "w": "l’hiver.",
+          "s": 7280,
+          "e": 7660
+        },
+        {
+          "w": "Il",
+          "s": 7880,
+          "e": 8220
+        },
+        {
+          "w": "aime",
+          "s": 8220,
+          "e": 8380
+        },
+        {
+          "w": "les",
+          "s": 8380,
+          "e": 8500
+        },
+        {
+          "w": "noisettes",
+          "s": 8500,
+          "e": 8820
+        },
+        {
+          "w": "croquantes.",
+          "s": 8820,
+          "e": 9300
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "noisette_squirrel/audio/p02.mp3",
+      "durationMs": 9091,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Mais ce matin, catastrophe ! Noisettes se gratte la tête ! Où sont mes noisettes ? La cachette est vide. Il faut partir à la recherche du trésor perdu.",
+      "words": [
+        {
+          "w": "Mais",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "ce",
+          "s": 140,
+          "e": 340
+        },
+        {
+          "w": "matin,",
+          "s": 340,
+          "e": 660
+        },
+        {
+          "w": "catastrophe",
+          "s": 820,
+          "e": 1240
+        },
+        {
+          "w": "!",
+          "s": 1240,
+          "e": 1880
+        },
+        {
+          "w": "Noisette",
+          "s": 1880,
+          "e": 2520
+        },
+        {
+          "w": "se",
+          "s": 2520,
+          "e": 2740
+        },
+        {
+          "w": "gratte",
+          "s": 2740,
+          "e": 2980
+        },
+        {
+          "w": "la",
+          "s": 2980,
+          "e": 3100
+        },
+        {
+          "w": "tête.",
+          "s": 3100,
+          "e": 3360
+        },
+        {
+          "w": "«",
+          "s": 3360,
+          "e": 3520
+        },
+        {
+          "w": "Où",
+          "s": 3520,
+          "e": 3800
+        },
+        {
+          "w": "sont",
+          "s": 3800,
+          "e": 3920
+        },
+        {
+          "w": "mes",
+          "s": 3920,
+          "e": 4060
+        },
+        {
+          "w": "noisettes",
+          "s": 4060,
+          "e": 4540
+        },
+        {
+          "w": "?",
+          "s": 4540,
+          "e": 4630
+        },
+        {
+          "w": "»",
+          "s": 4630,
+          "e": 4720
+        },
+        {
+          "w": "La",
+          "s": 4720,
+          "e": 5240
+        },
+        {
+          "w": "cachette",
+          "s": 5240,
+          "e": 5620
+        },
+        {
+          "w": "est",
+          "s": 5620,
+          "e": 5780
+        },
+        {
+          "w": "vide.",
+          "s": 5780,
+          "e": 5980
+        },
+        {
+          "w": "Il",
+          "s": 6300,
+          "e": 6600
+        },
+        {
+          "w": "faut",
+          "s": 6600,
+          "e": 6720
+        },
+        {
+          "w": "partir",
+          "s": 6720,
+          "e": 7160
+        },
+        {
+          "w": "à",
+          "s": 7160,
+          "e": 7320
+        },
+        {
+          "w": "la",
+          "s": 7320,
+          "e": 7420
+        },
+        {
+          "w": "recherche",
+          "s": 7420,
+          "e": 7780
+        },
+        {
+          "w": "du",
+          "s": 7780,
+          "e": 7980
+        },
+        {
+          "w": "trésor",
+          "s": 7980,
+          "e": 8400
+        },
+        {
+          "w": "perdu.",
+          "s": 8400,
+          "e": 8740
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "noisette_squirrel/audio/p03.mp3",
+      "durationMs": 10371,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Noisette rencontre M. Lapin et ses grandes oreilles. « As-tu vu mes noisettes ? » demande-t-il. Mais le lapin n'a vu que de grosses carottes oranges. Il secoue la tête gentiment.",
+      "words": [
+        {
+          "w": "Noisette",
+          "s": 0,
+          "e": 620
+        },
+        {
+          "w": "rencontre",
+          "s": 620,
+          "e": 1120
+        },
+        {
+          "w": "Monsieur",
+          "s": 1120,
+          "e": 1360
+        },
+        {
+          "w": "Lapin",
+          "s": 1480,
+          "e": 1820
+        },
+        {
+          "w": "et",
+          "s": 1820,
+          "e": 2080
+        },
+        {
+          "w": "ses",
+          "s": 2080,
+          "e": 2240
+        },
+        {
+          "w": "grandes",
+          "s": 2240,
+          "e": 2480
+        },
+        {
+          "w": "oreilles.",
+          "s": 2480,
+          "e": 2960
+        },
+        {
+          "w": "«",
+          "s": 2960,
+          "e": 3280
+        },
+        {
+          "w": "As-tu",
+          "s": 3280,
+          "e": 3580
+        },
+        {
+          "w": "vu",
+          "s": 3580,
+          "e": 3720
+        },
+        {
+          "w": "mes",
+          "s": 3720,
+          "e": 3880
+        },
+        {
+          "w": "noisettes",
+          "s": 3880,
+          "e": 4360
+        },
+        {
+          "w": "?",
+          "s": 4360,
+          "e": 4520
+        },
+        {
+          "w": "»",
+          "s": 4520,
+          "e": 4680
+        },
+        {
+          "w": "demande-t-il.",
+          "s": 4680,
+          "e": 5280
+        },
+        {
+          "w": "Mais",
+          "s": 5520,
+          "e": 5840
+        },
+        {
+          "w": "le",
+          "s": 5840,
+          "e": 5960
+        },
+        {
+          "w": "lapin",
+          "s": 5960,
+          "e": 6280
+        },
+        {
+          "w": "n'a",
+          "s": 6280,
+          "e": 6500
+        },
+        {
+          "w": "vu",
+          "s": 6500,
+          "e": 6580
+        },
+        {
+          "w": "que",
+          "s": 6580,
+          "e": 6740
+        },
+        {
+          "w": "de",
+          "s": 6740,
+          "e": 6900
+        },
+        {
+          "w": "grosses",
+          "s": 6900,
+          "e": 7420
+        },
+        {
+          "w": "carottes",
+          "s": 7420,
+          "e": 7760
+        },
+        {
+          "w": "orange.",
+          "s": 7760,
+          "e": 8080
+        },
+        {
+          "w": "Il",
+          "s": 8320,
+          "e": 8660
+        },
+        {
+          "w": "secoue",
+          "s": 8660,
+          "e": 9040
+        },
+        {
+          "w": "la",
+          "s": 9040,
+          "e": 9160
+        },
+        {
+          "w": "tête",
+          "s": 9160,
+          "e": 9420
+        },
+        {
+          "w": "gentiment.",
+          "s": 9420,
+          "e": 10200
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "noisette_squirrel/audio/p04.mp3",
+      "durationMs": 8777,
+      "matchRatio": 0.964,
+      "precision": 1.0,
+      "missing": [
+        "hibou"
+      ],
+      "extra": [],
+      "transcript": "Son ami Léibou se réveille doucement. « Regarde vers le petit ruisseau. Noisette, dit-il d'une voix calme. J'ai vu quelque chose briller sous les feuilles. »",
+      "words": [
+        {
+          "w": "Son",
+          "s": 0,
+          "e": 200
+        },
+        {
+          "w": "ami",
+          "s": 200,
+          "e": 380
+        },
+        {
+          "w": "le",
+          "s": 380,
+          "e": 800
+        },
+        {
+          "w": "Hibou",
+          "s": 800,
+          "e": 860
+        },
+        {
+          "w": "se",
+          "s": 800,
+          "e": 1000
+        },
+        {
+          "w": "réveille",
+          "s": 1000,
+          "e": 1220
+        },
+        {
+          "w": "doucement.",
+          "s": 1220,
+          "e": 1620
+        },
+        {
+          "w": "«",
+          "s": 1620,
+          "e": 2480
+        },
+        {
+          "w": "Regarde",
+          "s": 2480,
+          "e": 2700
+        },
+        {
+          "w": "vers",
+          "s": 2700,
+          "e": 2840
+        },
+        {
+          "w": "le",
+          "s": 2840,
+          "e": 2960
+        },
+        {
+          "w": "petit",
+          "s": 2960,
+          "e": 3180
+        },
+        {
+          "w": "ruisseau,",
+          "s": 3180,
+          "e": 3600
+        },
+        {
+          "w": "Noisette",
+          "s": 4440,
+          "e": 4860
+        },
+        {
+          "w": "»,",
+          "s": 4860,
+          "e": 5020
+        },
+        {
+          "w": "dit-il",
+          "s": 5020,
+          "e": 5380
+        },
+        {
+          "w": "d’une",
+          "s": 5380,
+          "e": 5560
+        },
+        {
+          "w": "voix",
+          "s": 5560,
+          "e": 5720
+        },
+        {
+          "w": "calme.",
+          "s": 5720,
+          "e": 6080
+        },
+        {
+          "w": "«",
+          "s": 6080,
+          "e": 6300
+        },
+        {
+          "w": "J’ai",
+          "s": 6300,
+          "e": 6780
+        },
+        {
+          "w": "vu",
+          "s": 6780,
+          "e": 6940
+        },
+        {
+          "w": "quelque",
+          "s": 6940,
+          "e": 7220
+        },
+        {
+          "w": "chose",
+          "s": 7220,
+          "e": 7560
+        },
+        {
+          "w": "briller",
+          "s": 7560,
+          "e": 7960
+        },
+        {
+          "w": "sous",
+          "s": 7960,
+          "e": 8100
+        },
+        {
+          "w": "les",
+          "s": 8100,
+          "e": 8260
+        },
+        {
+          "w": "feuilles.",
+          "s": 8260,
+          "e": 8580
+        },
+        {
+          "w": "»",
+          "s": 8580,
+          "e": 8777
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "noisette_squirrel/audio/p05.mp3",
+      "durationMs": 9247,
+      "matchRatio": 1.0,
+      "precision": 0.967,
+      "missing": [],
+      "extra": [
+        "une"
+      ],
+      "transcript": "Une noisette courte jusqu'au ruisseau. Sous une grande feuille de fougère, il aperçoit trois noisettes dorées. Ses yeux brillent de joie. Il a retrouvé le début de son trésor.",
+      "words": [
+        {
+          "w": "Noisette",
+          "s": 160,
+          "e": 460
+        },
+        {
+          "w": "court",
+          "s": 460,
+          "e": 820
+        },
+        {
+          "w": "jusqu'au",
+          "s": 820,
+          "e": 1200
+        },
+        {
+          "w": "ruisseau.",
+          "s": 1200,
+          "e": 1540
+        },
+        {
+          "w": "Sous",
+          "s": 1920,
+          "e": 2360
+        },
+        {
+          "w": "une",
+          "s": 2360,
+          "e": 2500
+        },
+        {
+          "w": "grande",
+          "s": 2500,
+          "e": 2720
+        },
+        {
+          "w": "feuille",
+          "s": 2720,
+          "e": 2920
+        },
+        {
+          "w": "de",
+          "s": 2920,
+          "e": 3020
+        },
+        {
+          "w": "fougère,",
+          "s": 3020,
+          "e": 3440
+        },
+        {
+          "w": "il",
+          "s": 3640,
+          "e": 3700
+        },
+        {
+          "w": "aperçoit",
+          "s": 3680,
+          "e": 4120
+        },
+        {
+          "w": "trois",
+          "s": 4120,
+          "e": 4300
+        },
+        {
+          "w": "noisettes",
+          "s": 4300,
+          "e": 4640
+        },
+        {
+          "w": "dorées.",
+          "s": 4640,
+          "e": 4940
+        },
+        {
+          "w": "Ses",
+          "s": 5420,
+          "e": 5620
+        },
+        {
+          "w": "yeux",
+          "s": 5620,
+          "e": 5840
+        },
+        {
+          "w": "brillent",
+          "s": 5840,
+          "e": 6200
+        },
+        {
+          "w": "de",
+          "s": 6200,
+          "e": 6320
+        },
+        {
+          "w": "joie",
+          "s": 6320,
+          "e": 6600
+        },
+        {
+          "w": "!",
+          "s": 6600,
+          "e": 6840
+        },
+        {
+          "w": "Il",
+          "s": 6840,
+          "e": 7280
+        },
+        {
+          "w": "a",
+          "s": 7280,
+          "e": 7380
+        },
+        {
+          "w": "retrouvé",
+          "s": 7380,
+          "e": 7880
+        },
+        {
+          "w": "le",
+          "s": 7880,
+          "e": 8060
+        },
+        {
+          "w": "début",
+          "s": 8060,
+          "e": 8320
+        },
+        {
+          "w": "de",
+          "s": 8320,
+          "e": 8460
+        },
+        {
+          "w": "son",
+          "s": 8460,
+          "e": 8640
+        },
+        {
+          "w": "trésor.",
+          "s": 8640,
+          "e": 9100
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "noisette_squirrel/audio/p06.mp3",
+      "durationMs": 12069,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Il reste encore du chemin. Noisette voit de petites traces dans la boue. Elles vont vers le buisson de Ronce. C'est sûrement un petit voleur. Il suit les traces très discrètement.",
+      "words": [
+        {
+          "w": "Il",
+          "s": 0,
+          "e": 200
+        },
+        {
+          "w": "reste",
+          "s": 200,
+          "e": 520
+        },
+        {
+          "w": "encore",
+          "s": 520,
+          "e": 760
+        },
+        {
+          "w": "du",
+          "s": 760,
+          "e": 940
+        },
+        {
+          "w": "chemin.",
+          "s": 940,
+          "e": 1240
+        },
+        {
+          "w": "Noisette",
+          "s": 2100,
+          "e": 2660
+        },
+        {
+          "w": "voit",
+          "s": 2660,
+          "e": 2820
+        },
+        {
+          "w": "de",
+          "s": 2820,
+          "e": 2960
+        },
+        {
+          "w": "petites",
+          "s": 2960,
+          "e": 3260
+        },
+        {
+          "w": "traces",
+          "s": 3260,
+          "e": 3620
+        },
+        {
+          "w": "dans",
+          "s": 3620,
+          "e": 3760
+        },
+        {
+          "w": "la",
+          "s": 3760,
+          "e": 3920
+        },
+        {
+          "w": "boue.",
+          "s": 3920,
+          "e": 4200
+        },
+        {
+          "w": "Elles",
+          "s": 4340,
+          "e": 4820
+        },
+        {
+          "w": "vont",
+          "s": 4820,
+          "e": 4960
+        },
+        {
+          "w": "vers",
+          "s": 4960,
+          "e": 5180
+        },
+        {
+          "w": "le",
+          "s": 5180,
+          "e": 5340
+        },
+        {
+          "w": "buisson",
+          "s": 5340,
+          "e": 5840
+        },
+        {
+          "w": "de",
+          "s": 5840,
+          "e": 6080
+        },
+        {
+          "w": "ronces.",
+          "s": 6080,
+          "e": 6620
+        },
+        {
+          "w": "«",
+          "s": 6620,
+          "e": 7120
+        },
+        {
+          "w": "C'est",
+          "s": 7120,
+          "e": 7760
+        },
+        {
+          "w": "sûrement",
+          "s": 7760,
+          "e": 8220
+        },
+        {
+          "w": "un",
+          "s": 8220,
+          "e": 8420
+        },
+        {
+          "w": "petit",
+          "s": 8420,
+          "e": 8680
+        },
+        {
+          "w": "voleur",
+          "s": 8680,
+          "e": 9260
+        },
+        {
+          "w": "!",
+          "s": 9260,
+          "e": 9360
+        },
+        {
+          "w": "»",
+          "s": 9360,
+          "e": 9460
+        },
+        {
+          "w": "Il",
+          "s": 9460,
+          "e": 9780
+        },
+        {
+          "w": "suit",
+          "s": 9780,
+          "e": 10060
+        },
+        {
+          "w": "les",
+          "s": 10060,
+          "e": 10240
+        },
+        {
+          "w": "traces",
+          "s": 10240,
+          "e": 10740
+        },
+        {
+          "w": "très",
+          "s": 10740,
+          "e": 11200
+        },
+        {
+          "w": "discrètement.",
+          "s": 11200,
+          "e": 11780
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "noisette_squirrel/audio/p07.mp3",
+      "durationMs": 11807,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Derrière le buisson, il trouve son ami le mulot, le petit mulot à l'air gêné. « Pardon Noisette, j'avais si faim pour ma famille ! » dit-il tout bas. Noisette sourit avec gentillesse.",
+      "words": [
+        {
+          "w": "Derrière",
+          "s": 0,
+          "e": 500
+        },
+        {
+          "w": "le",
+          "s": 500,
+          "e": 680
+        },
+        {
+          "w": "buisson,",
+          "s": 680,
+          "e": 1200
+        },
+        {
+          "w": "il",
+          "s": 1520,
+          "e": 1600
+        },
+        {
+          "w": "trouve",
+          "s": 1600,
+          "e": 2000
+        },
+        {
+          "w": "son",
+          "s": 2000,
+          "e": 2540
+        },
+        {
+          "w": "ami",
+          "s": 2540,
+          "e": 2880
+        },
+        {
+          "w": "le",
+          "s": 2880,
+          "e": 3460
+        },
+        {
+          "w": "Mulot.",
+          "s": 3460,
+          "e": 3980
+        },
+        {
+          "w": "Le",
+          "s": 4120,
+          "e": 4260
+        },
+        {
+          "w": "petit",
+          "s": 4260,
+          "e": 4520
+        },
+        {
+          "w": "mulot",
+          "s": 4520,
+          "e": 4860
+        },
+        {
+          "w": "a",
+          "s": 4860,
+          "e": 5000
+        },
+        {
+          "w": "l'air",
+          "s": 5000,
+          "e": 5180
+        },
+        {
+          "w": "gêné.",
+          "s": 5180,
+          "e": 5560
+        },
+        {
+          "w": "«",
+          "s": 5560,
+          "e": 6020
+        },
+        {
+          "w": "Pardon",
+          "s": 6020,
+          "e": 6300
+        },
+        {
+          "w": "Noisette,",
+          "s": 6300,
+          "e": 6860
+        },
+        {
+          "w": "j'avais",
+          "s": 7000,
+          "e": 7260
+        },
+        {
+          "w": "si",
+          "s": 7260,
+          "e": 7480
+        },
+        {
+          "w": "faim",
+          "s": 7480,
+          "e": 7720
+        },
+        {
+          "w": "pour",
+          "s": 7720,
+          "e": 7900
+        },
+        {
+          "w": "ma",
+          "s": 7900,
+          "e": 8060
+        },
+        {
+          "w": "famille…",
+          "s": 8060,
+          "e": 8460
+        },
+        {
+          "w": "»",
+          "s": 8460,
+          "e": 8920
+        },
+        {
+          "w": "dit-il",
+          "s": 8920,
+          "e": 9240
+        },
+        {
+          "w": "tout",
+          "s": 9240,
+          "e": 9360
+        },
+        {
+          "w": "bas.",
+          "s": 9360,
+          "e": 9540
+        },
+        {
+          "w": "Noisette",
+          "s": 9980,
+          "e": 10440
+        },
+        {
+          "w": "sourit",
+          "s": 10440,
+          "e": 10760
+        },
+        {
+          "w": "avec",
+          "s": 10760,
+          "e": 10960
+        },
+        {
+          "w": "gentillesse.",
+          "s": 10960,
+          "e": 11560
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "noisette_squirrel/audio/p08.mp3",
+      "durationMs": 11651,
+      "matchRatio": 0.935,
+      "precision": 0.967,
+      "missing": [
+        "n",
+        "pas"
+      ],
+      "extra": [
+        "un"
+      ],
+      "transcript": "« C'est un abagrave. Petit mulot ? » répond Noisette. « Nous allons partager mon trésor. » Les deux amis ramassent tout ensemble. Partager, c'est encore mieux que de tout garder tout seul.",
+      "words": [
+        {
+          "w": "«",
+          "s": 0,
+          "e": 0
+        },
+        {
+          "w": "Ce",
+          "s": 0,
+          "e": 60
+        },
+        {
+          "w": "n'est",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "pas",
+          "s": 140,
+          "e": 200
+        },
+        {
+          "w": "grave,",
+          "s": 160,
+          "e": 780
+        },
+        {
+          "w": "petit",
+          "s": 1080,
+          "e": 1600
+        },
+        {
+          "w": "Mulot,",
+          "s": 1600,
+          "e": 1900
+        },
+        {
+          "w": "»",
+          "s": 1900,
+          "e": 2360
+        },
+        {
+          "w": "répond",
+          "s": 2360,
+          "e": 2660
+        },
+        {
+          "w": "Noisette.",
+          "s": 2660,
+          "e": 3120
+        },
+        {
+          "w": "«",
+          "s": 3120,
+          "e": 3740
+        },
+        {
+          "w": "Nous",
+          "s": 3740,
+          "e": 3840
+        },
+        {
+          "w": "allons",
+          "s": 3840,
+          "e": 4060
+        },
+        {
+          "w": "partager",
+          "s": 4060,
+          "e": 4420
+        },
+        {
+          "w": "mon",
+          "s": 4420,
+          "e": 4620
+        },
+        {
+          "w": "trésor",
+          "s": 4620,
+          "e": 5040
+        },
+        {
+          "w": "!",
+          "s": 5040,
+          "e": 5320
+        },
+        {
+          "w": "»",
+          "s": 5320,
+          "e": 5600
+        },
+        {
+          "w": "Les",
+          "s": 5600,
+          "e": 5720
+        },
+        {
+          "w": "deux",
+          "s": 5720,
+          "e": 5900
+        },
+        {
+          "w": "amis",
+          "s": 5900,
+          "e": 6280
+        },
+        {
+          "w": "ramassent",
+          "s": 6280,
+          "e": 6980
+        },
+        {
+          "w": "tout",
+          "s": 6980,
+          "e": 7100
+        },
+        {
+          "w": "ensemble.",
+          "s": 7100,
+          "e": 7580
+        },
+        {
+          "w": "Partager,",
+          "s": 8280,
+          "e": 8800
+        },
+        {
+          "w": "c'est",
+          "s": 9100,
+          "e": 9560
+        },
+        {
+          "w": "encore",
+          "s": 9560,
+          "e": 9860
+        },
+        {
+          "w": "mieux",
+          "s": 9860,
+          "e": 10140
+        },
+        {
+          "w": "que",
+          "s": 10140,
+          "e": 10340
+        },
+        {
+          "w": "de",
+          "s": 10340,
+          "e": 10480
+        },
+        {
+          "w": "tout",
+          "s": 10480,
+          "e": 10680
+        },
+        {
+          "w": "garder",
+          "s": 10680,
+          "e": 11000
+        },
+        {
+          "w": "tout",
+          "s": 11000,
+          "e": 11200
+        },
+        {
+          "w": "seul.",
+          "s": 11200,
+          "e": 11440
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "noisette_squirrel/audio/p09.mp3",
+      "durationMs": 10789,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Maintenant, la réserve de noisettes est à nouveau pleine. Avec le mulot et le lapin, ils organisent un grand goûter. Tout le monde rit sous le grand chêne. Quelle belle fête d'automne !",
+      "words": [
+        {
+          "w": "Maintenant,",
+          "s": 0,
+          "e": 500
+        },
+        {
+          "w": "la",
+          "s": 700,
+          "e": 780
+        },
+        {
+          "w": "réserve",
+          "s": 780,
+          "e": 1280
+        },
+        {
+          "w": "de",
+          "s": 1280,
+          "e": 1440
+        },
+        {
+          "w": "Noisette",
+          "s": 1440,
+          "e": 1940
+        },
+        {
+          "w": "est",
+          "s": 1940,
+          "e": 2380
+        },
+        {
+          "w": "à",
+          "s": 2380,
+          "e": 2520
+        },
+        {
+          "w": "nouveau",
+          "s": 2520,
+          "e": 2800
+        },
+        {
+          "w": "pleine.",
+          "s": 2800,
+          "e": 3280
+        },
+        {
+          "w": "Avec",
+          "s": 3600,
+          "e": 4040
+        },
+        {
+          "w": "le",
+          "s": 4040,
+          "e": 4220
+        },
+        {
+          "w": "Mulot",
+          "s": 4220,
+          "e": 4440
+        },
+        {
+          "w": "et",
+          "s": 4440,
+          "e": 4540
+        },
+        {
+          "w": "le",
+          "s": 4540,
+          "e": 4620
+        },
+        {
+          "w": "Lapin,",
+          "s": 4620,
+          "e": 4900
+        },
+        {
+          "w": "ils",
+          "s": 5000,
+          "e": 5120
+        },
+        {
+          "w": "organisent",
+          "s": 5120,
+          "e": 5540
+        },
+        {
+          "w": "un",
+          "s": 5540,
+          "e": 5660
+        },
+        {
+          "w": "grand",
+          "s": 5660,
+          "e": 5980
+        },
+        {
+          "w": "goûter.",
+          "s": 5980,
+          "e": 6400
+        },
+        {
+          "w": "Tout",
+          "s": 6680,
+          "e": 7040
+        },
+        {
+          "w": "le",
+          "s": 7040,
+          "e": 7200
+        },
+        {
+          "w": "monde",
+          "s": 7200,
+          "e": 7440
+        },
+        {
+          "w": "rit",
+          "s": 7440,
+          "e": 7640
+        },
+        {
+          "w": "sous",
+          "s": 7640,
+          "e": 7820
+        },
+        {
+          "w": "le",
+          "s": 7820,
+          "e": 7940
+        },
+        {
+          "w": "grand",
+          "s": 7940,
+          "e": 8160
+        },
+        {
+          "w": "chêne.",
+          "s": 8160,
+          "e": 8580
+        },
+        {
+          "w": "Quelle",
+          "s": 9300,
+          "e": 9500
+        },
+        {
+          "w": "belle",
+          "s": 9500,
+          "e": 9700
+        },
+        {
+          "w": "fête",
+          "s": 9700,
+          "e": 9980
+        },
+        {
+          "w": "d'automne",
+          "s": 9980,
+          "e": 10540
+        },
+        {
+          "w": "!",
+          "s": 10540,
+          "e": 10789
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "noisette_squirrel/audio/p10.mp3",
+      "durationMs": 11807,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le soleil se couche doucement. Noisette est le plus heureux des écureuils. Il a retrouvé ses noisettes. Et surtout, il a gagné de nouveaux amis. C'est le vrai trésor de la forêt.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "soleil",
+          "s": 120,
+          "e": 520
+        },
+        {
+          "w": "se",
+          "s": 520,
+          "e": 720
+        },
+        {
+          "w": "couche",
+          "s": 720,
+          "e": 1300
+        },
+        {
+          "w": "doucement.",
+          "s": 1300,
+          "e": 2060
+        },
+        {
+          "w": "Noisette",
+          "s": 2740,
+          "e": 3340
+        },
+        {
+          "w": "est",
+          "s": 3340,
+          "e": 3780
+        },
+        {
+          "w": "le",
+          "s": 3780,
+          "e": 3880
+        },
+        {
+          "w": "plus",
+          "s": 3880,
+          "e": 4140
+        },
+        {
+          "w": "heureux",
+          "s": 4140,
+          "e": 4480
+        },
+        {
+          "w": "des",
+          "s": 4480,
+          "e": 4600
+        },
+        {
+          "w": "écureuils.",
+          "s": 4600,
+          "e": 5180
+        },
+        {
+          "w": "Il",
+          "s": 5340,
+          "e": 5660
+        },
+        {
+          "w": "a",
+          "s": 5660,
+          "e": 5760
+        },
+        {
+          "w": "retrouvé",
+          "s": 5760,
+          "e": 6200
+        },
+        {
+          "w": "ses",
+          "s": 6200,
+          "e": 6340
+        },
+        {
+          "w": "noisettes.",
+          "s": 6340,
+          "e": 6780
+        },
+        {
+          "w": "Et",
+          "s": 7000,
+          "e": 7440
+        },
+        {
+          "w": "surtout,",
+          "s": 7440,
+          "e": 7880
+        },
+        {
+          "w": "il",
+          "s": 8060,
+          "e": 8400
+        },
+        {
+          "w": "a",
+          "s": 8400,
+          "e": 8500
+        },
+        {
+          "w": "gagné",
+          "s": 8500,
+          "e": 8820
+        },
+        {
+          "w": "de",
+          "s": 8820,
+          "e": 8940
+        },
+        {
+          "w": "nouveaux",
+          "s": 8940,
+          "e": 9180
+        },
+        {
+          "w": "amis.",
+          "s": 9180,
+          "e": 9520
+        },
+        {
+          "w": "C'est",
+          "s": 9820,
+          "e": 10300
+        },
+        {
+          "w": "le",
+          "s": 10300,
+          "e": 10400
+        },
+        {
+          "w": "vrai",
+          "s": 10400,
+          "e": 10600
+        },
+        {
+          "w": "trésor",
+          "s": 10600,
+          "e": 11020
+        },
+        {
+          "w": "de",
+          "s": 11020,
+          "e": 11120
+        },
+        {
+          "w": "la",
+          "s": 11120,
+          "e": 11260
+        },
+        {
+          "w": "forêt",
+          "s": 11260,
+          "e": 11580
+        },
+        {
+          "w": "!",
+          "s": 11580,
+          "e": 11807
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1034 @@
+{
+  "bookId": "ms_milo_robot",
+  "language": "tr",
+  "title": "Milo ve Robot",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "milo_robot/tr/audio/p01.mp3",
+      "durationMs": 15700,
+      "matchRatio": 1.0,
+      "text": "Milo garajda uğraşmayı sever. Çok kutusu ve şişe kapağı var. \"Bir robot yapacağım!\" diye sevinçle söyler. Büyük bir mucit gibi aletlerini alır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Milo",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "garajda",
+          "s": 427,
+          "e": 1008
+        },
+        {
+          "w": "uğraşmayı",
+          "s": 1023,
+          "e": 1735
+        },
+        {
+          "w": "sever.",
+          "s": 1736,
+          "e": 2230
+        },
+        {
+          "w": "Çok",
+          "s": 3473,
+          "e": 3705
+        },
+        {
+          "w": "kutusu",
+          "s": 3706,
+          "e": 4258
+        },
+        {
+          "w": "ve",
+          "s": 4273,
+          "e": 4447
+        },
+        {
+          "w": "şişe",
+          "s": 4447,
+          "e": 4781
+        },
+        {
+          "w": "kapağı",
+          "s": 4781,
+          "e": 5217
+        },
+        {
+          "w": "var.",
+          "s": 5218,
+          "e": 5508
+        },
+        {
+          "w": "\"Bir",
+          "s": 6758,
+          "e": 6990
+        },
+        {
+          "w": "robot",
+          "s": 6991,
+          "e": 7383
+        },
+        {
+          "w": "yapacağım!\"",
+          "s": 7383,
+          "e": 8080
+        },
+        {
+          "w": "diye",
+          "s": 9316,
+          "e": 9650
+        },
+        {
+          "w": "sevinçle",
+          "s": 9651,
+          "e": 10276
+        },
+        {
+          "w": "söyler.",
+          "s": 10276,
+          "e": 10886
+        },
+        {
+          "w": "Büyük",
+          "s": 12136,
+          "e": 12470
+        },
+        {
+          "w": "bir",
+          "s": 12470,
+          "e": 12673
+        },
+        {
+          "w": "mucit",
+          "s": 12674,
+          "e": 13051
+        },
+        {
+          "w": "gibi",
+          "s": 13066,
+          "e": 13313
+        },
+        {
+          "w": "aletlerini",
+          "s": 13313,
+          "e": 14097
+        },
+        {
+          "w": "alır.",
+          "s": 14098,
+          "e": 14475
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "milo_robot/tr/audio/p02.mp3",
+      "durationMs": 13140,
+      "matchRatio": 1.0,
+      "text": "Karnı için büyük kutu, kollar için teneke kullanır. Robotunun adı Beep-Bop. Komik antenleri var. Gözleri kırmızı düğmelerden.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Karnı",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "için",
+          "s": 500,
+          "e": 805
+        },
+        {
+          "w": "büyük",
+          "s": 805,
+          "e": 1124
+        },
+        {
+          "w": "kutu,",
+          "s": 1140,
+          "e": 1546
+        },
+        {
+          "w": "kollar",
+          "s": 1692,
+          "e": 2098
+        },
+        {
+          "w": "için",
+          "s": 2099,
+          "e": 2404
+        },
+        {
+          "w": "teneke",
+          "s": 2404,
+          "e": 2810
+        },
+        {
+          "w": "kullanır.",
+          "s": 2826,
+          "e": 3421
+        },
+        {
+          "w": "Robotunun",
+          "s": 4636,
+          "e": 5319
+        },
+        {
+          "w": "adı",
+          "s": 5348,
+          "e": 5580
+        },
+        {
+          "w": "Beep-Bop.",
+          "s": 5581,
+          "e": 6104
+        },
+        {
+          "w": "Komik",
+          "s": 7311,
+          "e": 7674
+        },
+        {
+          "w": "antenleri",
+          "s": 7688,
+          "e": 8385
+        },
+        {
+          "w": "var.",
+          "s": 8386,
+          "e": 8676
+        },
+        {
+          "w": "Gözleri",
+          "s": 9941,
+          "e": 10493
+        },
+        {
+          "w": "kırmızı",
+          "s": 10508,
+          "e": 11016
+        },
+        {
+          "w": "düğmelerden.",
+          "s": 11017,
+          "e": 11947
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "milo_robot/tr/audio/p03.mp3",
+      "durationMs": 14785,
+      "matchRatio": 1.0,
+      "text": "Milo sihirli bir düğmeye basar. \"Yürü Beep-Bop!\" Milo robotunun canlandığını hayal eder. Metalik bir sesle yürür. Gerçekten komik!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Milo",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "sihirli",
+          "s": 471,
+          "e": 1037
+        },
+        {
+          "w": "bir",
+          "s": 1038,
+          "e": 1197
+        },
+        {
+          "w": "düğmeye",
+          "s": 1198,
+          "e": 1677
+        },
+        {
+          "w": "basar.",
+          "s": 1677,
+          "e": 2185
+        },
+        {
+          "w": "\"Yürü",
+          "s": 3444,
+          "e": 3792
+        },
+        {
+          "w": "Beep-Bop!\"",
+          "s": 3793,
+          "e": 4388
+        },
+        {
+          "w": "Milo",
+          "s": 5552,
+          "e": 5871
+        },
+        {
+          "w": "robotunun",
+          "s": 5886,
+          "e": 6511
+        },
+        {
+          "w": "canlandığını",
+          "s": 6526,
+          "e": 7398
+        },
+        {
+          "w": "hayal",
+          "s": 7398,
+          "e": 7804
+        },
+        {
+          "w": "eder.",
+          "s": 7805,
+          "e": 8211
+        },
+        {
+          "w": "Metalik",
+          "s": 9462,
+          "e": 9941
+        },
+        {
+          "w": "bir",
+          "s": 9956,
+          "e": 10144
+        },
+        {
+          "w": "sesle",
+          "s": 10145,
+          "e": 10653
+        },
+        {
+          "w": "yürür.",
+          "s": 10654,
+          "e": 11046
+        },
+        {
+          "w": "Gerçekten",
+          "s": 12238,
+          "e": 12993
+        },
+        {
+          "w": "komik!",
+          "s": 12994,
+          "e": 13400
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "milo_robot/tr/audio/p04.mp3",
+      "durationMs": 15047,
+      "matchRatio": 1.0,
+      "text": "Robot mutfağa gelir. Aman! Beep-Bop biraz sakar. Masaya çarpar. Bir kaşığı devirir. Milo onu durdurmaya koşar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Robot",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "mutfağa",
+          "s": 587,
+          "e": 1023
+        },
+        {
+          "w": "gelir.",
+          "s": 1038,
+          "e": 1474
+        },
+        {
+          "w": "Aman!",
+          "s": 2659,
+          "e": 3095
+        },
+        {
+          "w": "Beep-Bop",
+          "s": 4258,
+          "e": 4810
+        },
+        {
+          "w": "biraz",
+          "s": 4825,
+          "e": 5275
+        },
+        {
+          "w": "sakar.",
+          "s": 5276,
+          "e": 5770
+        },
+        {
+          "w": "Masaya",
+          "s": 7005,
+          "e": 7499
+        },
+        {
+          "w": "çarpar.",
+          "s": 7514,
+          "e": 8139
+        },
+        {
+          "w": "Bir",
+          "s": 9389,
+          "e": 9636
+        },
+        {
+          "w": "kaşığı",
+          "s": 9636,
+          "e": 10101
+        },
+        {
+          "w": "devirir.",
+          "s": 10101,
+          "e": 10696
+        },
+        {
+          "w": "Milo",
+          "s": 11889,
+          "e": 12252
+        },
+        {
+          "w": "onu",
+          "s": 12296,
+          "e": 12557
+        },
+        {
+          "w": "durdurmaya",
+          "s": 12558,
+          "e": 13197
+        },
+        {
+          "w": "koşar.",
+          "s": 13212,
+          "e": 13749
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "milo_robot/tr/audio/p05.mp3",
+      "durationMs": 15360,
+      "matchRatio": 1.0,
+      "text": "Robot çamaşır sepetiyle oynar. Çorapları havaya fırlatır! Milo çok güler. \"Ne yaramaz bir robot!\" Anne dağınıklığı görmeden onu yakalamalı.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Robot",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "çamaşır",
+          "s": 558,
+          "e": 1037
+        },
+        {
+          "w": "sepetiyle",
+          "s": 1038,
+          "e": 1706
+        },
+        {
+          "w": "oynar.",
+          "s": 1706,
+          "e": 2214
+        },
+        {
+          "w": "Çorapları",
+          "s": 3488,
+          "e": 4127
+        },
+        {
+          "w": "havaya",
+          "s": 4127,
+          "e": 4563
+        },
+        {
+          "w": "fırlatır!",
+          "s": 4563,
+          "e": 5173
+        },
+        {
+          "w": "Milo",
+          "s": 6351,
+          "e": 6728
+        },
+        {
+          "w": "çok",
+          "s": 6744,
+          "e": 7020
+        },
+        {
+          "w": "güler.",
+          "s": 7020,
+          "e": 7514
+        },
+        {
+          "w": "\"Ne",
+          "s": 8735,
+          "e": 8938
+        },
+        {
+          "w": "yaramaz",
+          "s": 8938,
+          "e": 9519
+        },
+        {
+          "w": "bir",
+          "s": 9520,
+          "e": 9665
+        },
+        {
+          "w": "robot!\"",
+          "s": 9665,
+          "e": 10130
+        },
+        {
+          "w": "Anne",
+          "s": 11395,
+          "e": 11714
+        },
+        {
+          "w": "dağınıklığı",
+          "s": 11715,
+          "e": 12369
+        },
+        {
+          "w": "görmeden",
+          "s": 12369,
+          "e": 12994
+        },
+        {
+          "w": "onu",
+          "s": 13023,
+          "e": 13255
+        },
+        {
+          "w": "yakalamalı.",
+          "s": 13255,
+          "e": 13967
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "milo_robot/tr/audio/p06.mp3",
+      "durationMs": 13949,
+      "matchRatio": 1.0,
+      "text": "Milo arkadaşını sakinleştirmek için bir fikir bulur. Hayali bir yağ şişesi uzatır. \"Al — atıştırmalığın bu!\" Beep-Bop sonunda cırt diye durur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Milo",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "arkadaşını",
+          "s": 456,
+          "e": 1197
+        },
+        {
+          "w": "sakinleştirmek",
+          "s": 1198,
+          "e": 2200
+        },
+        {
+          "w": "için",
+          "s": 2201,
+          "e": 2535
+        },
+        {
+          "w": "bir",
+          "s": 2535,
+          "e": 2723
+        },
+        {
+          "w": "fikir",
+          "s": 2724,
+          "e": 3058
+        },
+        {
+          "w": "bulur.",
+          "s": 3058,
+          "e": 3450
+        },
+        {
+          "w": "Hayali",
+          "s": 4694,
+          "e": 5217
+        },
+        {
+          "w": "bir",
+          "s": 5218,
+          "e": 5406
+        },
+        {
+          "w": "yağ",
+          "s": 5406,
+          "e": 5624
+        },
+        {
+          "w": "şişesi",
+          "s": 5683,
+          "e": 6177
+        },
+        {
+          "w": "uzatır.",
+          "s": 6177,
+          "e": 6772
+        },
+        {
+          "w": "\"Al",
+          "s": 7965,
+          "e": 8212
+        },
+        {
+          "w": "—",
+          "s": 8212,
+          "e": 8299
+        },
+        {
+          "w": "atıştırmalığın",
+          "s": 8299,
+          "e": 9258
+        },
+        {
+          "w": "bu!\"",
+          "s": 9258,
+          "e": 9476
+        },
+        {
+          "w": "Beep-Bop",
+          "s": 10654,
+          "e": 11162
+        },
+        {
+          "w": "sonunda",
+          "s": 11177,
+          "e": 11685
+        },
+        {
+          "w": "cırt",
+          "s": 11686,
+          "e": 12005
+        },
+        {
+          "w": "diye",
+          "s": 12005,
+          "e": 12281
+        },
+        {
+          "w": "durur.",
+          "s": 12281,
+          "e": 12673
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "milo_robot/tr/audio/p07.mp3",
+      "durationMs": 13061,
+      "matchRatio": 1.0,
+      "text": "Artık Beep-Bop iyidir. Milo'ya her şeyi toplamaya yardım eder! Teneke kollarıyla çok hızlıdır. Mutfak bir anda yine temizdir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Artık",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "Beep-Bop",
+          "s": 573,
+          "e": 1110
+        },
+        {
+          "w": "iyidir.",
+          "s": 1125,
+          "e": 1633
+        },
+        {
+          "w": "Milo'ya",
+          "s": 2805,
+          "e": 3241
+        },
+        {
+          "w": "her",
+          "s": 3241,
+          "e": 3531
+        },
+        {
+          "w": "şeyi",
+          "s": 3531,
+          "e": 3836
+        },
+        {
+          "w": "toplamaya",
+          "s": 3851,
+          "e": 4461
+        },
+        {
+          "w": "yardım",
+          "s": 4462,
+          "e": 4912
+        },
+        {
+          "w": "eder!",
+          "s": 4912,
+          "e": 5318
+        },
+        {
+          "w": "Teneke",
+          "s": 6555,
+          "e": 6961
+        },
+        {
+          "w": "kollarıyla",
+          "s": 6976,
+          "e": 7630
+        },
+        {
+          "w": "çok",
+          "s": 7645,
+          "e": 7892
+        },
+        {
+          "w": "hızlıdır.",
+          "s": 7892,
+          "e": 8546
+        },
+        {
+          "w": "Mutfak",
+          "s": 9752,
+          "e": 10231
+        },
+        {
+          "w": "bir",
+          "s": 10247,
+          "e": 10465
+        },
+        {
+          "w": "anda",
+          "s": 10465,
+          "e": 10813
+        },
+        {
+          "w": "yine",
+          "s": 10813,
+          "e": 11147
+        },
+        {
+          "w": "temizdir.",
+          "s": 11148,
+          "e": 11845
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "milo_robot/tr/audio/p08.mp3",
+      "durationMs": 16144,
+      "matchRatio": 1.0,
+      "text": "Baba eve gelir. Milo'nun robotunu görür. \"Vay, harika! Şarkı söyleyebilir mi?\" diye sorar baba. Beep-Bop kollarını coşkuyla sallar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Baba",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "eve",
+          "s": 500,
+          "e": 805
+        },
+        {
+          "w": "gelir.",
+          "s": 805,
+          "e": 1270
+        },
+        {
+          "w": "Milo'nun",
+          "s": 2485,
+          "e": 2993
+        },
+        {
+          "w": "robotunu",
+          "s": 3008,
+          "e": 3574
+        },
+        {
+          "w": "görür.",
+          "s": 3575,
+          "e": 3967
+        },
+        {
+          "w": "\"Vay,",
+          "s": 5174,
+          "e": 5566
+        },
+        {
+          "w": "harika!",
+          "s": 5625,
+          "e": 6308
+        },
+        {
+          "w": "Şarkı",
+          "s": 7485,
+          "e": 7935
+        },
+        {
+          "w": "söyleyebilir",
+          "s": 7950,
+          "e": 8720
+        },
+        {
+          "w": "mi?\"",
+          "s": 8720,
+          "e": 8967
+        },
+        {
+          "w": "diye",
+          "s": 10174,
+          "e": 10522
+        },
+        {
+          "w": "sorar",
+          "s": 10523,
+          "e": 10973
+        },
+        {
+          "w": "baba.",
+          "s": 10973,
+          "e": 11350
+        },
+        {
+          "w": "Beep-Bop",
+          "s": 12558,
+          "e": 13081
+        },
+        {
+          "w": "kollarını",
+          "s": 13110,
+          "e": 13633
+        },
+        {
+          "w": "coşkuyla",
+          "s": 13633,
+          "e": 14258
+        },
+        {
+          "w": "sallar.",
+          "s": 14258,
+          "e": 14853
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "milo_robot/tr/audio/p09.mp3",
+      "durationMs": 13976,
+      "matchRatio": 1.0,
+      "text": "Milo tenekelerde müzik yapar: \"Ting, tang!\" Beep-Bop sağa sola dans eder. Garajda parti var! Köpek bile konsere katılmak ister.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Milo",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "tenekelerde",
+          "s": 442,
+          "e": 1241
+        },
+        {
+          "w": "müzik",
+          "s": 1241,
+          "e": 1575
+        },
+        {
+          "w": "yapar:",
+          "s": 1576,
+          "e": 2026
+        },
+        {
+          "w": "\"Ting,",
+          "s": 2230,
+          "e": 2680
+        },
+        {
+          "w": "tang!\"",
+          "s": 2811,
+          "e": 3290
+        },
+        {
+          "w": "Beep-Bop",
+          "s": 4491,
+          "e": 5043
+        },
+        {
+          "w": "sağa",
+          "s": 5072,
+          "e": 5362
+        },
+        {
+          "w": "sola",
+          "s": 5406,
+          "e": 5740
+        },
+        {
+          "w": "dans",
+          "s": 5741,
+          "e": 6118
+        },
+        {
+          "w": "eder.",
+          "s": 6119,
+          "e": 6525
+        },
+        {
+          "w": "Garajda",
+          "s": 7732,
+          "e": 8313
+        },
+        {
+          "w": "parti",
+          "s": 8313,
+          "e": 8778
+        },
+        {
+          "w": "var!",
+          "s": 8779,
+          "e": 9084
+        },
+        {
+          "w": "Köpek",
+          "s": 10348,
+          "e": 10725
+        },
+        {
+          "w": "bile",
+          "s": 10741,
+          "e": 11031
+        },
+        {
+          "w": "konsere",
+          "s": 11061,
+          "e": 11598
+        },
+        {
+          "w": "katılmak",
+          "s": 11598,
+          "e": 12135
+        },
+        {
+          "w": "ister.",
+          "s": 12151,
+          "e": 12703
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "milo_robot/tr/audio/p10.mp3",
+      "durationMs": 13192,
+      "matchRatio": 1.0,
+      "text": "Yatma zamanı. Milo Beep-Bop'u rafına koyar. Ay ışığında minik robot gülümsüyor gibi. Yarın daha harika icatlar yapacaklar!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yatma",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "zamanı.",
+          "s": 544,
+          "e": 1096
+        },
+        {
+          "w": "Milo",
+          "s": 2340,
+          "e": 2703
+        },
+        {
+          "w": "Beep-Bop'u",
+          "s": 2703,
+          "e": 3328
+        },
+        {
+          "w": "rafına",
+          "s": 3328,
+          "e": 3734
+        },
+        {
+          "w": "koyar.",
+          "s": 3735,
+          "e": 4214
+        },
+        {
+          "w": "Ay",
+          "s": 5465,
+          "e": 5610
+        },
+        {
+          "w": "ışığında",
+          "s": 5625,
+          "e": 6177
+        },
+        {
+          "w": "minik",
+          "s": 6177,
+          "e": 6554
+        },
+        {
+          "w": "robot",
+          "s": 6555,
+          "e": 6961
+        },
+        {
+          "w": "gülümsüyor",
+          "s": 6962,
+          "e": 7674
+        },
+        {
+          "w": "gibi.",
+          "s": 7674,
+          "e": 8051
+        },
+        {
+          "w": "Yarın",
+          "s": 9258,
+          "e": 9635
+        },
+        {
+          "w": "daha",
+          "s": 9636,
+          "e": 9970
+        },
+        {
+          "w": "harika",
+          "s": 9970,
+          "e": 10478
+        },
+        {
+          "w": "icatlar",
+          "s": 10479,
+          "e": 11089
+        },
+        {
+          "w": "yapacaklar!",
+          "s": 11090,
+          "e": 11874
+        }
+      ]
+    }
+  ]
+}

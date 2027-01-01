@@ -1,0 +1,581 @@
+{
+  "bookId": "ms_sacha_graine",
+  "language": "tr",
+  "title": "Sacha Bir Tohum Ekiyor",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "sacha_graine/tr/audio/p01.mp3",
+      "durationMs": 10162,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Büyükanne",
+          "s": 108,
+          "e": 805
+        },
+        {
+          "w": "Sacha'ya",
+          "s": 805,
+          "e": 1371
+        },
+        {
+          "w": "kahverengi",
+          "s": 1387,
+          "e": 2142
+        },
+        {
+          "w": "bir",
+          "s": 2143,
+          "e": 2259
+        },
+        {
+          "w": "tohum",
+          "s": 2259,
+          "e": 2622
+        },
+        {
+          "w": "verir.",
+          "s": 2622,
+          "e": 3058
+        },
+        {
+          "w": "Pençesinde",
+          "s": 4287,
+          "e": 5115
+        },
+        {
+          "w": "miniciktir.",
+          "s": 5116,
+          "e": 5929
+        },
+        {
+          "w": "\"Bahçeye",
+          "s": 7136,
+          "e": 7702
+        },
+        {
+          "w": "ekeceğiz,\"",
+          "s": 7703,
+          "e": 8429
+        },
+        {
+          "w": "der.",
+          "s": 8502,
+          "e": 8938
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "sacha_graine/tr/audio/p02.mp3",
+      "durationMs": 8908,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sacha",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "parmağıyla",
+          "s": 573,
+          "e": 1328
+        },
+        {
+          "w": "küçük",
+          "s": 1358,
+          "e": 1721
+        },
+        {
+          "w": "bir",
+          "s": 1721,
+          "e": 1837
+        },
+        {
+          "w": "çukur",
+          "s": 1837,
+          "e": 2185
+        },
+        {
+          "w": "kazar.",
+          "s": 2186,
+          "e": 2680
+        },
+        {
+          "w": "Çok",
+          "s": 3909,
+          "e": 4127
+        },
+        {
+          "w": "derin",
+          "s": 4142,
+          "e": 4490
+        },
+        {
+          "w": "değil.",
+          "s": 4491,
+          "e": 4927
+        },
+        {
+          "w": "Toprak",
+          "s": 6090,
+          "e": 6598
+        },
+        {
+          "w": "yağmur",
+          "s": 6613,
+          "e": 7049
+        },
+        {
+          "w": "kokuyor.",
+          "s": 7063,
+          "e": 7644
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "sacha_graine/tr/audio/p03.mp3",
+      "durationMs": 13140,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Tohumu",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "yerleştirir.",
+          "s": 558,
+          "e": 1517
+        },
+        {
+          "w": "Toprağı",
+          "s": 2703,
+          "e": 3284
+        },
+        {
+          "w": "geri",
+          "s": 3284,
+          "e": 3589
+        },
+        {
+          "w": "örter.",
+          "s": 3590,
+          "e": 4185
+        },
+        {
+          "w": "Sonra",
+          "s": 5392,
+          "e": 5828
+        },
+        {
+          "w": "sarı",
+          "s": 5828,
+          "e": 6147
+        },
+        {
+          "w": "sulama",
+          "s": 6148,
+          "e": 6569
+        },
+        {
+          "w": "kabından",
+          "s": 6569,
+          "e": 7179
+        },
+        {
+          "w": "biraz",
+          "s": 7180,
+          "e": 7601
+        },
+        {
+          "w": "su",
+          "s": 7601,
+          "e": 7789
+        },
+        {
+          "w": "verir.",
+          "s": 7790,
+          "e": 8226
+        },
+        {
+          "w": "Fazla",
+          "s": 9476,
+          "e": 9941
+        },
+        {
+          "w": "değil:",
+          "s": 9941,
+          "e": 10362
+        },
+        {
+          "w": "tohum",
+          "s": 10523,
+          "e": 10915
+        },
+        {
+          "w": "balık",
+          "s": 10930,
+          "e": 11249
+        },
+        {
+          "w": "değildir.",
+          "s": 11264,
+          "e": 11889
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "sacha_graine/tr/audio/p04.mp3",
+      "durationMs": 12669,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ertesi",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "gün",
+          "s": 704,
+          "e": 951
+        },
+        {
+          "w": "hiçbir",
+          "s": 951,
+          "e": 1401
+        },
+        {
+          "w": "şey",
+          "s": 1401,
+          "e": 1691
+        },
+        {
+          "w": "yok.",
+          "s": 1692,
+          "e": 1997
+        },
+        {
+          "w": "Sacha",
+          "s": 3255,
+          "e": 3807
+        },
+        {
+          "w": "üzülür.",
+          "s": 3822,
+          "e": 4359
+        },
+        {
+          "w": "Büyükanne",
+          "s": 5537,
+          "e": 6205
+        },
+        {
+          "w": "der",
+          "s": 6206,
+          "e": 6496
+        },
+        {
+          "w": "ki:",
+          "s": 6511,
+          "e": 6743
+        },
+        {
+          "w": "\"Bitkiler",
+          "s": 7005,
+          "e": 7600
+        },
+        {
+          "w": "acele",
+          "s": 7601,
+          "e": 8007
+        },
+        {
+          "w": "etmez.",
+          "s": 8008,
+          "e": 8589
+        },
+        {
+          "w": "Sen",
+          "s": 9869,
+          "e": 10203
+        },
+        {
+          "w": "de",
+          "s": 10218,
+          "e": 10392
+        },
+        {
+          "w": "yavaş",
+          "s": 10392,
+          "e": 10871
+        },
+        {
+          "w": "büyüdün.\"",
+          "s": 10872,
+          "e": 11409
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "sacha_graine/tr/audio/p05.mp3",
+      "durationMs": 7523,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Her",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "sabah",
+          "s": 398,
+          "e": 819
+        },
+        {
+          "w": "Sacha",
+          "s": 820,
+          "e": 1357
+        },
+        {
+          "w": "üç",
+          "s": 1401,
+          "e": 1589
+        },
+        {
+          "w": "damla",
+          "s": 1677,
+          "e": 2069
+        },
+        {
+          "w": "verir.",
+          "s": 2070,
+          "e": 2520
+        },
+        {
+          "w": "Daha",
+          "s": 3720,
+          "e": 4010
+        },
+        {
+          "w": "çabuk",
+          "s": 4011,
+          "e": 4359
+        },
+        {
+          "w": "olsun",
+          "s": 4360,
+          "e": 4796
+        },
+        {
+          "w": "diye",
+          "s": 4796,
+          "e": 5072
+        },
+        {
+          "w": "toprağı",
+          "s": 5072,
+          "e": 5566
+        },
+        {
+          "w": "çekmez.",
+          "s": 5566,
+          "e": 6234
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "sacha_graine/tr/audio/p06.mp3",
+      "durationMs": 11154,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bir",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "sabah",
+          "s": 369,
+          "e": 819
+        },
+        {
+          "w": "yeşil",
+          "s": 834,
+          "e": 1284
+        },
+        {
+          "w": "bir",
+          "s": 1285,
+          "e": 1415
+        },
+        {
+          "w": "uç",
+          "s": 1416,
+          "e": 1590
+        },
+        {
+          "w": "görünür.",
+          "s": 1663,
+          "e": 2200
+        },
+        {
+          "w": "Sacha",
+          "s": 3415,
+          "e": 3938
+        },
+        {
+          "w": "diz",
+          "s": 3938,
+          "e": 4257
+        },
+        {
+          "w": "çöker.",
+          "s": 4273,
+          "e": 4781
+        },
+        {
+          "w": "\"Merhaba,",
+          "s": 6017,
+          "e": 6656
+        },
+        {
+          "w": "minik",
+          "s": 6758,
+          "e": 7135
+        },
+        {
+          "w": "bitki.\"",
+          "s": 7151,
+          "e": 7630
+        },
+        {
+          "w": "Kalbi",
+          "s": 8837,
+          "e": 9287
+        },
+        {
+          "w": "zıplar.",
+          "s": 9287,
+          "e": 9868
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "sacha_graine/tr/audio/p07.mp3",
+      "durationMs": 10162,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Günler",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "geçer.",
+          "s": 645,
+          "e": 1182
+        },
+        {
+          "w": "Sarı",
+          "s": 2412,
+          "e": 2746
+        },
+        {
+          "w": "bir",
+          "s": 2747,
+          "e": 2950
+        },
+        {
+          "w": "çiçek",
+          "s": 2950,
+          "e": 3327
+        },
+        {
+          "w": "açar.",
+          "s": 3328,
+          "e": 3764
+        },
+        {
+          "w": "Sacha",
+          "s": 5000,
+          "e": 5537
+        },
+        {
+          "w": "koparmaz.",
+          "s": 5552,
+          "e": 6365
+        },
+        {
+          "w": "Arılar",
+          "s": 7572,
+          "e": 8008
+        },
+        {
+          "w": "için",
+          "s": 8008,
+          "e": 8342
+        },
+        {
+          "w": "bırakır.",
+          "s": 8343,
+          "e": 8909
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "sacha_graine/tr/audio/p08.mp3",
+      "durationMs": 6034,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Beklemek",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "de",
+          "s": 733,
+          "e": 907
+        },
+        {
+          "w": "özen",
+          "s": 922,
+          "e": 1343
+        },
+        {
+          "w": "göstermektir.",
+          "s": 1343,
+          "e": 2389
+        },
+        {
+          "w": "Sihirli",
+          "s": 3604,
+          "e": 4170
+        },
+        {
+          "w": "kelime…",
+          "s": 4171,
+          "e": 4723
+        }
+      ]
+    }
+  ]
+}

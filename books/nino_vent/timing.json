@@ -1,0 +1,3160 @@
+{
+  "bookId": "ms_nino_vent",
+  "language": "fr",
+  "title": "Nino et le vent",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "nino_vent/audio/p01.mp3",
+      "durationMs": 10371,
+      "matchRatio": 0.923,
+      "precision": 1.0,
+      "missing": [
+        "ffff",
+        "ffff"
+      ],
+      "extra": [],
+      "transcript": "Nino se réveille un matin de printemps. Quelque chose le chatouille. C'est Zephyr le vent du matin. Viens voyager avec moi, souffle Zephyr.",
+      "words": [
+        {
+          "w": "Nino",
+          "s": 0,
+          "e": 300
+        },
+        {
+          "w": "se",
+          "s": 300,
+          "e": 560
+        },
+        {
+          "w": "réveille",
+          "s": 560,
+          "e": 840
+        },
+        {
+          "w": "un",
+          "s": 840,
+          "e": 940
+        },
+        {
+          "w": "matin",
+          "s": 940,
+          "e": 1160
+        },
+        {
+          "w": "de",
+          "s": 1160,
+          "e": 1280
+        },
+        {
+          "w": "printemps.",
+          "s": 1280,
+          "e": 1780
+        },
+        {
+          "w": "Quelque",
+          "s": 1980,
+          "e": 2540
+        },
+        {
+          "w": "chose",
+          "s": 2540,
+          "e": 2780
+        },
+        {
+          "w": "le",
+          "s": 2780,
+          "e": 2920
+        },
+        {
+          "w": "chatouille",
+          "s": 2920,
+          "e": 3440
+        },
+        {
+          "w": ":",
+          "s": 3440,
+          "e": 3633
+        },
+        {
+          "w": "ffff…",
+          "s": 3633,
+          "e": 3826
+        },
+        {
+          "w": "ffff…",
+          "s": 3826,
+          "e": 4020
+        },
+        {
+          "w": "C'est",
+          "s": 4020,
+          "e": 6420
+        },
+        {
+          "w": "Zephyr,",
+          "s": 6420,
+          "e": 6860
+        },
+        {
+          "w": "le",
+          "s": 6860,
+          "e": 6980
+        },
+        {
+          "w": "vent",
+          "s": 6980,
+          "e": 7120
+        },
+        {
+          "w": "du",
+          "s": 7120,
+          "e": 7280
+        },
+        {
+          "w": "matin.",
+          "s": 7280,
+          "e": 7560
+        },
+        {
+          "w": "«",
+          "s": 7560,
+          "e": 7900
+        },
+        {
+          "w": "Viens",
+          "s": 7900,
+          "e": 8340
+        },
+        {
+          "w": "voyager",
+          "s": 8340,
+          "e": 8660
+        },
+        {
+          "w": "avec",
+          "s": 8660,
+          "e": 8860
+        },
+        {
+          "w": "moi",
+          "s": 8860,
+          "e": 9160
+        },
+        {
+          "w": "!",
+          "s": 9160,
+          "e": 9260
+        },
+        {
+          "w": "»",
+          "s": 9260,
+          "e": 9360
+        },
+        {
+          "w": "souffle",
+          "s": 9360,
+          "e": 9660
+        },
+        {
+          "w": "Zephyr.",
+          "s": 9660,
+          "e": 10120
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "nino_vent/audio/p02.mp3",
+      "durationMs": 10214,
+      "matchRatio": 0.963,
+      "precision": 0.963,
+      "missing": [
+        "zephyr"
+      ],
+      "extra": [
+        "zephure"
+      ],
+      "transcript": "Zéphure pousse Nino au-dessus des arbres. Les feuilles frissonnent et applaudissent. Nino change de forme, il devient long, puis rond, comme de la pâte à modeler.",
+      "words": [
+        {
+          "w": "Zephyr",
+          "s": 0,
+          "e": 680
+        },
+        {
+          "w": "pousse",
+          "s": 680,
+          "e": 1200
+        },
+        {
+          "w": "Nino",
+          "s": 1200,
+          "e": 1700
+        },
+        {
+          "w": "au-dessus",
+          "s": 1700,
+          "e": 2220
+        },
+        {
+          "w": "des",
+          "s": 2220,
+          "e": 2400
+        },
+        {
+          "w": "arbres.",
+          "s": 2400,
+          "e": 2960
+        },
+        {
+          "w": "Les",
+          "s": 3240,
+          "e": 3720
+        },
+        {
+          "w": "feuilles",
+          "s": 3720,
+          "e": 4080
+        },
+        {
+          "w": "frissonnent",
+          "s": 4080,
+          "e": 4700
+        },
+        {
+          "w": "et",
+          "s": 4700,
+          "e": 4900
+        },
+        {
+          "w": "applaudissent.",
+          "s": 4900,
+          "e": 5580
+        },
+        {
+          "w": "Nino",
+          "s": 5980,
+          "e": 6380
+        },
+        {
+          "w": "change",
+          "s": 6380,
+          "e": 6560
+        },
+        {
+          "w": "de",
+          "s": 6560,
+          "e": 6780
+        },
+        {
+          "w": "forme",
+          "s": 6780,
+          "e": 7080
+        },
+        {
+          "w": ":",
+          "s": 7080,
+          "e": 7260
+        },
+        {
+          "w": "il",
+          "s": 7260,
+          "e": 7460
+        },
+        {
+          "w": "devient",
+          "s": 7460,
+          "e": 7780
+        },
+        {
+          "w": "long,",
+          "s": 7780,
+          "e": 8020
+        },
+        {
+          "w": "puis",
+          "s": 8260,
+          "e": 8420
+        },
+        {
+          "w": "rond,",
+          "s": 8420,
+          "e": 8600
+        },
+        {
+          "w": "comme",
+          "s": 8760,
+          "e": 9060
+        },
+        {
+          "w": "de",
+          "s": 9060,
+          "e": 9180
+        },
+        {
+          "w": "la",
+          "s": 9180,
+          "e": 9300
+        },
+        {
+          "w": "pâte",
+          "s": 9300,
+          "e": 9500
+        },
+        {
+          "w": "à",
+          "s": 9500,
+          "e": 9600
+        },
+        {
+          "w": "modeler.",
+          "s": 9600,
+          "e": 9960
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "nino_vent/audio/p03.mp3",
+      "durationMs": 9430,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Dans le parc, un garçon lance un cerf-volant bleu, Zephyr l'attrape et le tire vers le haut. Nino l'accompagne. Le fil tire fort, mais l'enfant rit de bon cœur.",
+      "words": [
+        {
+          "w": "Dans",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "le",
+          "s": 120,
+          "e": 280
+        },
+        {
+          "w": "parc,",
+          "s": 280,
+          "e": 560
+        },
+        {
+          "w": "un",
+          "s": 800,
+          "e": 1020
+        },
+        {
+          "w": "garçon",
+          "s": 1020,
+          "e": 1380
+        },
+        {
+          "w": "lance",
+          "s": 1380,
+          "e": 1620
+        },
+        {
+          "w": "un",
+          "s": 1620,
+          "e": 1840
+        },
+        {
+          "w": "cerf-volant",
+          "s": 1840,
+          "e": 2280
+        },
+        {
+          "w": "bleu.",
+          "s": 2280,
+          "e": 2600
+        },
+        {
+          "w": "Zephyr",
+          "s": 3040,
+          "e": 3440
+        },
+        {
+          "w": "l'attrape",
+          "s": 3440,
+          "e": 3920
+        },
+        {
+          "w": "et",
+          "s": 3920,
+          "e": 4140
+        },
+        {
+          "w": "le",
+          "s": 4140,
+          "e": 4260
+        },
+        {
+          "w": "tire",
+          "s": 4260,
+          "e": 4480
+        },
+        {
+          "w": "vers",
+          "s": 4480,
+          "e": 4680
+        },
+        {
+          "w": "le",
+          "s": 4680,
+          "e": 4820
+        },
+        {
+          "w": "haut.",
+          "s": 4820,
+          "e": 4980
+        },
+        {
+          "w": "Nino",
+          "s": 5400,
+          "e": 5720
+        },
+        {
+          "w": "l'accompagne.",
+          "s": 5720,
+          "e": 6340
+        },
+        {
+          "w": "Le",
+          "s": 6640,
+          "e": 7080
+        },
+        {
+          "w": "fil",
+          "s": 7080,
+          "e": 7280
+        },
+        {
+          "w": "tire",
+          "s": 7280,
+          "e": 7540
+        },
+        {
+          "w": "fort,",
+          "s": 7540,
+          "e": 7880
+        },
+        {
+          "w": "mais",
+          "s": 8000,
+          "e": 8180
+        },
+        {
+          "w": "l'enfant",
+          "s": 8180,
+          "e": 8580
+        },
+        {
+          "w": "rit",
+          "s": 8580,
+          "e": 8680
+        },
+        {
+          "w": "de",
+          "s": 8680,
+          "e": 8820
+        },
+        {
+          "w": "bon",
+          "s": 8820,
+          "e": 8980
+        },
+        {
+          "w": "cœur.",
+          "s": 8980,
+          "e": 9200
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "nino_vent/audio/p04.mp3",
+      "durationMs": 10057,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Au-dessus d'un champ, le vent fait onduler les blés comme une mer dorée. « Des graines s'envolent avec Nino. Je voyage aussi, » dit une graine gère.",
+      "words": [
+        {
+          "w": "Au-dessus",
+          "s": 0,
+          "e": 500
+        },
+        {
+          "w": "d'un",
+          "s": 500,
+          "e": 860
+        },
+        {
+          "w": "champ,",
+          "s": 860,
+          "e": 1120
+        },
+        {
+          "w": "le",
+          "s": 1440,
+          "e": 1600
+        },
+        {
+          "w": "vent",
+          "s": 1600,
+          "e": 1800
+        },
+        {
+          "w": "fait",
+          "s": 1800,
+          "e": 2060
+        },
+        {
+          "w": "onduler",
+          "s": 2060,
+          "e": 2620
+        },
+        {
+          "w": "les",
+          "s": 2620,
+          "e": 2820
+        },
+        {
+          "w": "blés",
+          "s": 2820,
+          "e": 3100
+        },
+        {
+          "w": "comme",
+          "s": 3100,
+          "e": 3520
+        },
+        {
+          "w": "une",
+          "s": 3520,
+          "e": 3680
+        },
+        {
+          "w": "mer",
+          "s": 3680,
+          "e": 3900
+        },
+        {
+          "w": "dorée.",
+          "s": 3900,
+          "e": 4260
+        },
+        {
+          "w": "Des",
+          "s": 4800,
+          "e": 4920
+        },
+        {
+          "w": "graines",
+          "s": 4920,
+          "e": 5320
+        },
+        {
+          "w": "s'envolent",
+          "s": 5320,
+          "e": 6020
+        },
+        {
+          "w": "avec",
+          "s": 6020,
+          "e": 6300
+        },
+        {
+          "w": "Nino.",
+          "s": 6300,
+          "e": 6880
+        },
+        {
+          "w": "«",
+          "s": 6880,
+          "e": 7080
+        },
+        {
+          "w": "Je",
+          "s": 7080,
+          "e": 7420
+        },
+        {
+          "w": "voyage",
+          "s": 7420,
+          "e": 7780
+        },
+        {
+          "w": "aussi",
+          "s": 7780,
+          "e": 8160
+        },
+        {
+          "w": "!",
+          "s": 8160,
+          "e": 8310
+        },
+        {
+          "w": "»",
+          "s": 8310,
+          "e": 8460
+        },
+        {
+          "w": "dit",
+          "s": 8460,
+          "e": 8620
+        },
+        {
+          "w": "une",
+          "s": 8620,
+          "e": 8860
+        },
+        {
+          "w": "graine",
+          "s": 8860,
+          "e": 9280
+        },
+        {
+          "w": "légère.",
+          "s": 9280,
+          "e": 9840
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "nino_vent/audio/p05.mp3",
+      "durationMs": 11990,
+      "matchRatio": 0.926,
+      "precision": 0.926,
+      "missing": [
+        "un",
+        "aiglon"
+      ],
+      "extra": [
+        "au",
+        "neglon"
+      ],
+      "transcript": "Au néglon ouvre ses ailes. Zephyr le porte sans effort. Nino flotte à côté, impressionné. Tu es forte, vent, dit l'oiseau. Zephyr soufflezusagen. Une mélodie joyeuse.",
+      "words": [
+        {
+          "w": "Un",
+          "s": 0,
+          "e": 270
+        },
+        {
+          "w": "aiglon",
+          "s": 270,
+          "e": 540
+        },
+        {
+          "w": "ouvre",
+          "s": 540,
+          "e": 940
+        },
+        {
+          "w": "ses",
+          "s": 940,
+          "e": 1220
+        },
+        {
+          "w": "ailes.",
+          "s": 1220,
+          "e": 1540
+        },
+        {
+          "w": "Zephyr",
+          "s": 2160,
+          "e": 2620
+        },
+        {
+          "w": "le",
+          "s": 2620,
+          "e": 2840
+        },
+        {
+          "w": "porte",
+          "s": 2840,
+          "e": 3120
+        },
+        {
+          "w": "sans",
+          "s": 3120,
+          "e": 3460
+        },
+        {
+          "w": "effort.",
+          "s": 3460,
+          "e": 3960
+        },
+        {
+          "w": "Nino",
+          "s": 4480,
+          "e": 4940
+        },
+        {
+          "w": "flotte",
+          "s": 4940,
+          "e": 5340
+        },
+        {
+          "w": "à",
+          "s": 5340,
+          "e": 5480
+        },
+        {
+          "w": "côté,",
+          "s": 5480,
+          "e": 5800
+        },
+        {
+          "w": "impressionné.",
+          "s": 6040,
+          "e": 7020
+        },
+        {
+          "w": "«",
+          "s": 7020,
+          "e": 7320
+        },
+        {
+          "w": "Tu",
+          "s": 7320,
+          "e": 7640
+        },
+        {
+          "w": "es",
+          "s": 7640,
+          "e": 7880
+        },
+        {
+          "w": "fort,",
+          "s": 7880,
+          "e": 8180
+        },
+        {
+          "w": "vent",
+          "s": 8320,
+          "e": 8440
+        },
+        {
+          "w": "»,",
+          "s": 8440,
+          "e": 8560
+        },
+        {
+          "w": "dit",
+          "s": 8560,
+          "e": 8660
+        },
+        {
+          "w": "l'oiseau.",
+          "s": 8660,
+          "e": 9100
+        },
+        {
+          "w": "Zephyr",
+          "s": 9460,
+          "e": 10100
+        },
+        {
+          "w": "souffle",
+          "s": 10100,
+          "e": 10760
+        },
+        {
+          "w": "une",
+          "s": 10820,
+          "e": 10880
+        },
+        {
+          "w": "mélodie",
+          "s": 10820,
+          "e": 11240
+        },
+        {
+          "w": "joyeuse.",
+          "s": 11240,
+          "e": 11800
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "nino_vent/audio/p06.mp3",
+      "durationMs": 8464,
+      "matchRatio": 0.964,
+      "precision": 1.0,
+      "missing": [
+        "tournent"
+      ],
+      "extra": [],
+      "transcript": "Il passe au-dessus d'un moulin. Les grandes ailes tournentomething. Le moulin broie du grain pour faire de la farine. Nino sent l'odeur du pain.",
+      "words": [
+        {
+          "w": "Ils",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "passent",
+          "s": 140,
+          "e": 460
+        },
+        {
+          "w": "au-dessus",
+          "s": 460,
+          "e": 880
+        },
+        {
+          "w": "d'un",
+          "s": 880,
+          "e": 1060
+        },
+        {
+          "w": "moulin.",
+          "s": 1060,
+          "e": 1360
+        },
+        {
+          "w": "Les",
+          "s": 1560,
+          "e": 1900
+        },
+        {
+          "w": "grandes",
+          "s": 1900,
+          "e": 2220
+        },
+        {
+          "w": "ailes",
+          "s": 2220,
+          "e": 2420
+        },
+        {
+          "w": "tournent,",
+          "s": 2420,
+          "e": 2480
+        },
+        {
+          "w": "tournent.",
+          "s": 2420,
+          "e": 3160
+        },
+        {
+          "w": "Le",
+          "s": 4000,
+          "e": 4140
+        },
+        {
+          "w": "moulin",
+          "s": 4140,
+          "e": 4560
+        },
+        {
+          "w": "broie",
+          "s": 4560,
+          "e": 4960
+        },
+        {
+          "w": "du",
+          "s": 4960,
+          "e": 5080
+        },
+        {
+          "w": "grain",
+          "s": 5080,
+          "e": 5340
+        },
+        {
+          "w": "pour",
+          "s": 5340,
+          "e": 5620
+        },
+        {
+          "w": "faire",
+          "s": 5620,
+          "e": 5820
+        },
+        {
+          "w": "de",
+          "s": 5820,
+          "e": 5920
+        },
+        {
+          "w": "la",
+          "s": 5920,
+          "e": 6060
+        },
+        {
+          "w": "farine.",
+          "s": 6060,
+          "e": 6500
+        },
+        {
+          "w": "Nino",
+          "s": 7140,
+          "e": 7420
+        },
+        {
+          "w": "sent",
+          "s": 7420,
+          "e": 7580
+        },
+        {
+          "w": "l'odeur",
+          "s": 7580,
+          "e": 7940
+        },
+        {
+          "w": "du",
+          "s": 7940,
+          "e": 8080
+        },
+        {
+          "w": "pain.",
+          "s": 8080,
+          "e": 8260
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "nino_vent/audio/p07.mp3",
+      "durationMs": 9038,
+      "matchRatio": 1.0,
+      "precision": 0.962,
+      "missing": [],
+      "extra": [
+        "sent"
+      ],
+      "transcript": "Plus loin, la mer sent-il ? Une voile blanche gonfle comme une poitrine qui respire. Le bateau avance, sans rame. Nino et Zephyr saluent les marins.",
+      "words": [
+        {
+          "w": "Plus",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "loin,",
+          "s": 180,
+          "e": 400
+        },
+        {
+          "w": "la",
+          "s": 540,
+          "e": 620
+        },
+        {
+          "w": "mer",
+          "s": 620,
+          "e": 840
+        },
+        {
+          "w": "scintille.",
+          "s": 1100,
+          "e": 1380
+        },
+        {
+          "w": "Une",
+          "s": 1620,
+          "e": 1980
+        },
+        {
+          "w": "voile",
+          "s": 1980,
+          "e": 2220
+        },
+        {
+          "w": "blanche",
+          "s": 2220,
+          "e": 2580
+        },
+        {
+          "w": "gonfle",
+          "s": 2580,
+          "e": 3000
+        },
+        {
+          "w": "comme",
+          "s": 3000,
+          "e": 3200
+        },
+        {
+          "w": "une",
+          "s": 3200,
+          "e": 3320
+        },
+        {
+          "w": "poitrine",
+          "s": 3320,
+          "e": 3720
+        },
+        {
+          "w": "qui",
+          "s": 3720,
+          "e": 3840
+        },
+        {
+          "w": "respire.",
+          "s": 3840,
+          "e": 4340
+        },
+        {
+          "w": "Le",
+          "s": 4560,
+          "e": 4880
+        },
+        {
+          "w": "bateau",
+          "s": 4880,
+          "e": 5240
+        },
+        {
+          "w": "avance",
+          "s": 5240,
+          "e": 5740
+        },
+        {
+          "w": "sans",
+          "s": 5860,
+          "e": 6040
+        },
+        {
+          "w": "rame.",
+          "s": 6040,
+          "e": 6380
+        },
+        {
+          "w": "Nino",
+          "s": 6980,
+          "e": 7240
+        },
+        {
+          "w": "et",
+          "s": 7240,
+          "e": 7380
+        },
+        {
+          "w": "Zephyr",
+          "s": 7380,
+          "e": 7880
+        },
+        {
+          "w": "saluent",
+          "s": 7880,
+          "e": 8280
+        },
+        {
+          "w": "les",
+          "s": 8280,
+          "e": 8460
+        },
+        {
+          "w": "marins.",
+          "s": 8460,
+          "e": 8740
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "nino_vent/audio/p08.mp3",
+      "durationMs": 8620,
+      "matchRatio": 0.893,
+      "precision": 0.893,
+      "missing": [
+        "vent",
+        "tintent",
+        "clang"
+      ],
+      "extra": [
+        "un",
+        "temps",
+        "cling"
+      ],
+      "transcript": "Sur une terrasse des carillons avant un temps, cling-cling, le vent les fait chanter. Nino écoute, c'est une musique fine, faite de verre et d'air.",
+      "words": [
+        {
+          "w": "Sur",
+          "s": 0,
+          "e": 240
+        },
+        {
+          "w": "une",
+          "s": 240,
+          "e": 460
+        },
+        {
+          "w": "terrasse,",
+          "s": 460,
+          "e": 860
+        },
+        {
+          "w": "des",
+          "s": 860,
+          "e": 960
+        },
+        {
+          "w": "carillons",
+          "s": 960,
+          "e": 1420
+        },
+        {
+          "w": "à",
+          "s": 1420,
+          "e": 1640
+        },
+        {
+          "w": "vent",
+          "s": 1640,
+          "e": 1973
+        },
+        {
+          "w": "tintent",
+          "s": 1973,
+          "e": 2306
+        },
+        {
+          "w": ":",
+          "s": 2306,
+          "e": 2640
+        },
+        {
+          "w": "cling-clang",
+          "s": 2640,
+          "e": 2780
+        },
+        {
+          "w": "!",
+          "s": 2780,
+          "e": 3460
+        },
+        {
+          "w": "Le",
+          "s": 3460,
+          "e": 3820
+        },
+        {
+          "w": "vent",
+          "s": 3820,
+          "e": 4000
+        },
+        {
+          "w": "les",
+          "s": 4000,
+          "e": 4160
+        },
+        {
+          "w": "fait",
+          "s": 4160,
+          "e": 4320
+        },
+        {
+          "w": "chanter.",
+          "s": 4320,
+          "e": 4700
+        },
+        {
+          "w": "Nino",
+          "s": 5160,
+          "e": 5560
+        },
+        {
+          "w": "écoute.",
+          "s": 5560,
+          "e": 6000
+        },
+        {
+          "w": "C'est",
+          "s": 6200,
+          "e": 6440
+        },
+        {
+          "w": "une",
+          "s": 6440,
+          "e": 6600
+        },
+        {
+          "w": "musique",
+          "s": 6600,
+          "e": 6880
+        },
+        {
+          "w": "fine,",
+          "s": 6880,
+          "e": 7220
+        },
+        {
+          "w": "faite",
+          "s": 7500,
+          "e": 7660
+        },
+        {
+          "w": "de",
+          "s": 7660,
+          "e": 7820
+        },
+        {
+          "w": "verre",
+          "s": 7820,
+          "e": 8060
+        },
+        {
+          "w": "et",
+          "s": 8060,
+          "e": 8160
+        },
+        {
+          "w": "d'air.",
+          "s": 8160,
+          "e": 8420
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "nino_vent/audio/p09.mp3",
+      "durationMs": 8777,
+      "matchRatio": 0.962,
+      "precision": 0.962,
+      "missing": [
+        "souffle"
+      ],
+      "extra": [
+        "soufflait"
+      ],
+      "transcript": "Zephyr soufflait un peu plus fort. Des feuilles mortes tourbillonnent. Nino a un peu peur, mais Zephyr dit « Accroche-toi, je ne t'emmènerai pas loin ».",
+      "words": [
+        {
+          "w": "Zephyr",
+          "s": 0,
+          "e": 500
+        },
+        {
+          "w": "souffle",
+          "s": 500,
+          "e": 940
+        },
+        {
+          "w": "un",
+          "s": 940,
+          "e": 1200
+        },
+        {
+          "w": "peu",
+          "s": 1200,
+          "e": 1320
+        },
+        {
+          "w": "plus",
+          "s": 1320,
+          "e": 1520
+        },
+        {
+          "w": "fort.",
+          "s": 1520,
+          "e": 1880
+        },
+        {
+          "w": "Des",
+          "s": 2140,
+          "e": 2600
+        },
+        {
+          "w": "feuilles",
+          "s": 2600,
+          "e": 2940
+        },
+        {
+          "w": "mortes",
+          "s": 2940,
+          "e": 3340
+        },
+        {
+          "w": "tourbillonnent.",
+          "s": 3340,
+          "e": 3920
+        },
+        {
+          "w": "Nino",
+          "s": 4380,
+          "e": 4680
+        },
+        {
+          "w": "a",
+          "s": 4680,
+          "e": 4820
+        },
+        {
+          "w": "un",
+          "s": 4820,
+          "e": 4920
+        },
+        {
+          "w": "peu",
+          "s": 4920,
+          "e": 5080
+        },
+        {
+          "w": "peur,",
+          "s": 5080,
+          "e": 5400
+        },
+        {
+          "w": "mais",
+          "s": 5580,
+          "e": 5840
+        },
+        {
+          "w": "Zephyr",
+          "s": 5840,
+          "e": 6220
+        },
+        {
+          "w": "dit",
+          "s": 6220,
+          "e": 6400
+        },
+        {
+          "w": ":",
+          "s": 6400,
+          "e": 6510
+        },
+        {
+          "w": "«",
+          "s": 6510,
+          "e": 6620
+        },
+        {
+          "w": "Accroche-toi,",
+          "s": 6620,
+          "e": 7420
+        },
+        {
+          "w": "je",
+          "s": 7560,
+          "e": 7700
+        },
+        {
+          "w": "ne",
+          "s": 7700,
+          "e": 7780
+        },
+        {
+          "w": "t'emmènerai",
+          "s": 7780,
+          "e": 8200
+        },
+        {
+          "w": "pas",
+          "s": 8200,
+          "e": 8340
+        },
+        {
+          "w": "loin.",
+          "s": 8340,
+          "e": 8560
+        },
+        {
+          "w": "»",
+          "s": 8560,
+          "e": 8777
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "nino_vent/audio/p10.mp3",
+      "durationMs": 11442,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Sur la route, une dame serre son manteau, un chapeau s'envole. Un enfant court pour le rattraper. Ni Norit, le vent joue parfois des tours, mais sans méchanceté.",
+      "words": [
+        {
+          "w": "Sur",
+          "s": 0,
+          "e": 220
+        },
+        {
+          "w": "la",
+          "s": 220,
+          "e": 420
+        },
+        {
+          "w": "route,",
+          "s": 420,
+          "e": 760
+        },
+        {
+          "w": "une",
+          "s": 960,
+          "e": 1100
+        },
+        {
+          "w": "dame",
+          "s": 1100,
+          "e": 1360
+        },
+        {
+          "w": "serre",
+          "s": 1360,
+          "e": 1660
+        },
+        {
+          "w": "son",
+          "s": 1660,
+          "e": 1860
+        },
+        {
+          "w": "manteau.",
+          "s": 1860,
+          "e": 2280
+        },
+        {
+          "w": "Un",
+          "s": 2500,
+          "e": 2860
+        },
+        {
+          "w": "chapeau",
+          "s": 2860,
+          "e": 3220
+        },
+        {
+          "w": "s'envole",
+          "s": 3220,
+          "e": 3800
+        },
+        {
+          "w": "!",
+          "s": 3800,
+          "e": 4100
+        },
+        {
+          "w": "Un",
+          "s": 4100,
+          "e": 4480
+        },
+        {
+          "w": "enfant",
+          "s": 4480,
+          "e": 4920
+        },
+        {
+          "w": "court",
+          "s": 4920,
+          "e": 5500
+        },
+        {
+          "w": "pour",
+          "s": 5500,
+          "e": 6080
+        },
+        {
+          "w": "le",
+          "s": 6080,
+          "e": 6260
+        },
+        {
+          "w": "rattraper.",
+          "s": 6260,
+          "e": 6900
+        },
+        {
+          "w": "Nino",
+          "s": 7220,
+          "e": 7420
+        },
+        {
+          "w": "rit",
+          "s": 7420,
+          "e": 7940
+        },
+        {
+          "w": ":",
+          "s": 7940,
+          "e": 8220
+        },
+        {
+          "w": "le",
+          "s": 8220,
+          "e": 8460
+        },
+        {
+          "w": "vent",
+          "s": 8460,
+          "e": 8680
+        },
+        {
+          "w": "joue",
+          "s": 8680,
+          "e": 8920
+        },
+        {
+          "w": "parfois",
+          "s": 8920,
+          "e": 9400
+        },
+        {
+          "w": "des",
+          "s": 9400,
+          "e": 9640
+        },
+        {
+          "w": "tours,",
+          "s": 9640,
+          "e": 9960
+        },
+        {
+          "w": "mais",
+          "s": 10160,
+          "e": 10360
+        },
+        {
+          "w": "sans",
+          "s": 10360,
+          "e": 10580
+        },
+        {
+          "w": "méchanceté.",
+          "s": 10580,
+          "e": 11200
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "nino_vent/audio/p11.mp3",
+      "durationMs": 9247,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Zephyr se calme. Il devient une brise douce sur le visage des promeneurs. « Le vent peut être fort ou tendre », murmure Nino. Il comprend les deux visages.",
+      "words": [
+        {
+          "w": "Zephyr",
+          "s": 0,
+          "e": 420
+        },
+        {
+          "w": "se",
+          "s": 420,
+          "e": 600
+        },
+        {
+          "w": "calme.",
+          "s": 600,
+          "e": 940
+        },
+        {
+          "w": "Il",
+          "s": 1160,
+          "e": 1680
+        },
+        {
+          "w": "devient",
+          "s": 1680,
+          "e": 2080
+        },
+        {
+          "w": "une",
+          "s": 2080,
+          "e": 2380
+        },
+        {
+          "w": "brise",
+          "s": 2380,
+          "e": 2840
+        },
+        {
+          "w": "douce",
+          "s": 2840,
+          "e": 3220
+        },
+        {
+          "w": "sur",
+          "s": 3220,
+          "e": 3620
+        },
+        {
+          "w": "le",
+          "s": 3620,
+          "e": 3760
+        },
+        {
+          "w": "visage",
+          "s": 3760,
+          "e": 4180
+        },
+        {
+          "w": "des",
+          "s": 4180,
+          "e": 4320
+        },
+        {
+          "w": "promeneurs.",
+          "s": 4320,
+          "e": 4880
+        },
+        {
+          "w": "«",
+          "s": 4880,
+          "e": 5240
+        },
+        {
+          "w": "Le",
+          "s": 5240,
+          "e": 5360
+        },
+        {
+          "w": "vent",
+          "s": 5360,
+          "e": 5520
+        },
+        {
+          "w": "peut",
+          "s": 5520,
+          "e": 5700
+        },
+        {
+          "w": "être",
+          "s": 5700,
+          "e": 5900
+        },
+        {
+          "w": "fort",
+          "s": 5900,
+          "e": 6200
+        },
+        {
+          "w": "ou",
+          "s": 6200,
+          "e": 6360
+        },
+        {
+          "w": "tendre",
+          "s": 6360,
+          "e": 6680
+        },
+        {
+          "w": "»,",
+          "s": 6680,
+          "e": 6880
+        },
+        {
+          "w": "murmure",
+          "s": 6880,
+          "e": 7260
+        },
+        {
+          "w": "Nino.",
+          "s": 7260,
+          "e": 7560
+        },
+        {
+          "w": "Il",
+          "s": 7780,
+          "e": 8060
+        },
+        {
+          "w": "comprend",
+          "s": 8060,
+          "e": 8400
+        },
+        {
+          "w": "les",
+          "s": 8400,
+          "e": 8580
+        },
+        {
+          "w": "deux",
+          "s": 8580,
+          "e": 8660
+        },
+        {
+          "w": "visages.",
+          "s": 8660,
+          "e": 9100
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "nino_vent/audio/p12.mp3",
+      "durationMs": 9587,
+      "matchRatio": 0.923,
+      "precision": 0.923,
+      "missing": [
+        "zephyr",
+        "vent"
+      ],
+      "extra": [
+        "elle",
+        "yvan"
+      ],
+      "transcript": "Une plume tombe lentement. Elle a fait danser en spirale. Nino, la suit des yeux. Elle atterrit dans une main ouverte. Merci Yvan, dit la fillette.",
+      "words": [
+        {
+          "w": "Une",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "plume",
+          "s": 160,
+          "e": 580
+        },
+        {
+          "w": "tombe",
+          "s": 580,
+          "e": 1080
+        },
+        {
+          "w": "lentement.",
+          "s": 1080,
+          "e": 1420
+        },
+        {
+          "w": "Zephyr",
+          "s": 1420,
+          "e": 2120
+        },
+        {
+          "w": "la",
+          "s": 2120,
+          "e": 2600
+        },
+        {
+          "w": "fait",
+          "s": 2600,
+          "e": 2780
+        },
+        {
+          "w": "danser",
+          "s": 2780,
+          "e": 3220
+        },
+        {
+          "w": "en",
+          "s": 3220,
+          "e": 3360
+        },
+        {
+          "w": "spirale.",
+          "s": 3360,
+          "e": 3840
+        },
+        {
+          "w": "Nino",
+          "s": 4040,
+          "e": 4500
+        },
+        {
+          "w": "la",
+          "s": 4640,
+          "e": 4880
+        },
+        {
+          "w": "suit",
+          "s": 4880,
+          "e": 5080
+        },
+        {
+          "w": "des",
+          "s": 5080,
+          "e": 5260
+        },
+        {
+          "w": "yeux.",
+          "s": 5260,
+          "e": 5480
+        },
+        {
+          "w": "Elle",
+          "s": 5680,
+          "e": 6000
+        },
+        {
+          "w": "atterrit",
+          "s": 6000,
+          "e": 6360
+        },
+        {
+          "w": "dans",
+          "s": 6360,
+          "e": 6500
+        },
+        {
+          "w": "une",
+          "s": 6500,
+          "e": 6680
+        },
+        {
+          "w": "main",
+          "s": 6680,
+          "e": 6820
+        },
+        {
+          "w": "ouverte.",
+          "s": 6820,
+          "e": 7320
+        },
+        {
+          "w": "«",
+          "s": 7320,
+          "e": 7760
+        },
+        {
+          "w": "Merci,",
+          "s": 7760,
+          "e": 8240
+        },
+        {
+          "w": "vent",
+          "s": 8240,
+          "e": 8480
+        },
+        {
+          "w": "»,",
+          "s": 8480,
+          "e": 8720
+        },
+        {
+          "w": "dit",
+          "s": 8720,
+          "e": 8880
+        },
+        {
+          "w": "la",
+          "s": 8880,
+          "e": 9020
+        },
+        {
+          "w": "fillette.",
+          "s": 9020,
+          "e": 9380
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "nino_vent/audio/p13.mp3",
+      "durationMs": 10057,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Au-dessus de l'école, des gobelets en plastique volent, puis retombent dans la poubelle. La maîtresse dit, le vent nous rappelle de bien ranger. Nino approuve.",
+      "words": [
+        {
+          "w": "Au-dessus",
+          "s": 0,
+          "e": 440
+        },
+        {
+          "w": "de",
+          "s": 440,
+          "e": 600
+        },
+        {
+          "w": "l'école,",
+          "s": 600,
+          "e": 1120
+        },
+        {
+          "w": "des",
+          "s": 1400,
+          "e": 1940
+        },
+        {
+          "w": "gobelets",
+          "s": 1940,
+          "e": 2360
+        },
+        {
+          "w": "en",
+          "s": 2360,
+          "e": 2500
+        },
+        {
+          "w": "plastique",
+          "s": 2500,
+          "e": 3020
+        },
+        {
+          "w": "volent…",
+          "s": 3020,
+          "e": 3520
+        },
+        {
+          "w": "puis",
+          "s": 3660,
+          "e": 4180
+        },
+        {
+          "w": "retombent",
+          "s": 4180,
+          "e": 4700
+        },
+        {
+          "w": "dans",
+          "s": 4700,
+          "e": 4760
+        },
+        {
+          "w": "la",
+          "s": 4760,
+          "e": 4900
+        },
+        {
+          "w": "poubelle.",
+          "s": 4900,
+          "e": 5360
+        },
+        {
+          "w": "La",
+          "s": 5640,
+          "e": 5980
+        },
+        {
+          "w": "maîtresse",
+          "s": 5980,
+          "e": 6360
+        },
+        {
+          "w": "dit",
+          "s": 6360,
+          "e": 6560
+        },
+        {
+          "w": ":",
+          "s": 6560,
+          "e": 6670
+        },
+        {
+          "w": "«",
+          "s": 6670,
+          "e": 6780
+        },
+        {
+          "w": "Le",
+          "s": 6780,
+          "e": 7000
+        },
+        {
+          "w": "vent",
+          "s": 7000,
+          "e": 7180
+        },
+        {
+          "w": "nous",
+          "s": 7180,
+          "e": 7360
+        },
+        {
+          "w": "rappelle",
+          "s": 7360,
+          "e": 7700
+        },
+        {
+          "w": "de",
+          "s": 7700,
+          "e": 7860
+        },
+        {
+          "w": "bien",
+          "s": 7860,
+          "e": 8080
+        },
+        {
+          "w": "ranger.",
+          "s": 8080,
+          "e": 8440
+        },
+        {
+          "w": "»",
+          "s": 8440,
+          "e": 9020
+        },
+        {
+          "w": "Nino",
+          "s": 9020,
+          "e": 9360
+        },
+        {
+          "w": "approuve.",
+          "s": 9360,
+          "e": 9860
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "nino_vent/audio/p14.mp3",
+      "durationMs": 11024,
+      "matchRatio": 0.966,
+      "precision": 0.966,
+      "missing": [
+        "zephyr"
+      ],
+      "extra": [
+        "zephir"
+      ],
+      "transcript": "Nino et Zéphir montent très haut. Là-haut, le vent est froid et silencieux. On voit les montagnes, les rivières, toute la terre comme une carte. Nino est émerveillé.",
+      "words": [
+        {
+          "w": "Nino",
+          "s": 0,
+          "e": 280
+        },
+        {
+          "w": "et",
+          "s": 280,
+          "e": 400
+        },
+        {
+          "w": "Zephyr",
+          "s": 400,
+          "e": 840
+        },
+        {
+          "w": "montent",
+          "s": 840,
+          "e": 1320
+        },
+        {
+          "w": "très",
+          "s": 1320,
+          "e": 1720
+        },
+        {
+          "w": "haut.",
+          "s": 1720,
+          "e": 2000
+        },
+        {
+          "w": "Là-haut,",
+          "s": 2380,
+          "e": 2940
+        },
+        {
+          "w": "le",
+          "s": 3320,
+          "e": 3500
+        },
+        {
+          "w": "vent",
+          "s": 3500,
+          "e": 3700
+        },
+        {
+          "w": "est",
+          "s": 3700,
+          "e": 3880
+        },
+        {
+          "w": "froid",
+          "s": 3880,
+          "e": 4180
+        },
+        {
+          "w": "et",
+          "s": 4180,
+          "e": 4400
+        },
+        {
+          "w": "silencieux.",
+          "s": 4400,
+          "e": 4960
+        },
+        {
+          "w": "On",
+          "s": 5160,
+          "e": 5520
+        },
+        {
+          "w": "voit",
+          "s": 5520,
+          "e": 5740
+        },
+        {
+          "w": "les",
+          "s": 5740,
+          "e": 5920
+        },
+        {
+          "w": "montagnes,",
+          "s": 5920,
+          "e": 6500
+        },
+        {
+          "w": "les",
+          "s": 6720,
+          "e": 6900
+        },
+        {
+          "w": "rivières,",
+          "s": 6900,
+          "e": 7460
+        },
+        {
+          "w": "toute",
+          "s": 7820,
+          "e": 7940
+        },
+        {
+          "w": "la",
+          "s": 7940,
+          "e": 8140
+        },
+        {
+          "w": "terre",
+          "s": 8140,
+          "e": 8400
+        },
+        {
+          "w": "comme",
+          "s": 8400,
+          "e": 8620
+        },
+        {
+          "w": "une",
+          "s": 8620,
+          "e": 8780
+        },
+        {
+          "w": "carte.",
+          "s": 8780,
+          "e": 9160
+        },
+        {
+          "w": "Nino",
+          "s": 9640,
+          "e": 10060
+        },
+        {
+          "w": "est",
+          "s": 10060,
+          "e": 10240
+        },
+        {
+          "w": "émerveillé.",
+          "s": 10240,
+          "e": 10880
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "nino_vent/audio/p15.mp3",
+      "durationMs": 9691,
+      "matchRatio": 0.935,
+      "precision": 0.935,
+      "missing": [
+        "zephyr",
+        "incline"
+      ],
+      "extra": [
+        "zephur",
+        "inclane"
+      ],
+      "transcript": "Nué les attend plus loin. « Tu as bien voyagé, petit Nino. » Zéphur s'inclane et repart vers la mer. Nino le regarde s'éloigner comme un ami qui dit au revoir.",
+      "words": [
+        {
+          "w": "Nuée",
+          "s": 0,
+          "e": 260
+        },
+        {
+          "w": "les",
+          "s": 260,
+          "e": 440
+        },
+        {
+          "w": "attend",
+          "s": 440,
+          "e": 600
+        },
+        {
+          "w": "plus",
+          "s": 600,
+          "e": 800
+        },
+        {
+          "w": "loin.",
+          "s": 800,
+          "e": 1020
+        },
+        {
+          "w": "«",
+          "s": 1020,
+          "e": 1440
+        },
+        {
+          "w": "Tu",
+          "s": 1440,
+          "e": 1500
+        },
+        {
+          "w": "as",
+          "s": 1500,
+          "e": 1620
+        },
+        {
+          "w": "bien",
+          "s": 1620,
+          "e": 1800
+        },
+        {
+          "w": "voyagé,",
+          "s": 1800,
+          "e": 2280
+        },
+        {
+          "w": "petit",
+          "s": 2360,
+          "e": 2560
+        },
+        {
+          "w": "Nino.",
+          "s": 2560,
+          "e": 2900
+        },
+        {
+          "w": "»",
+          "s": 2900,
+          "e": 3390
+        },
+        {
+          "w": "Zephyr",
+          "s": 3390,
+          "e": 3880
+        },
+        {
+          "w": "s'incline",
+          "s": 3880,
+          "e": 4100
+        },
+        {
+          "w": "et",
+          "s": 4520,
+          "e": 4880
+        },
+        {
+          "w": "repart",
+          "s": 4880,
+          "e": 5300
+        },
+        {
+          "w": "vers",
+          "s": 5300,
+          "e": 5440
+        },
+        {
+          "w": "la",
+          "s": 5440,
+          "e": 5620
+        },
+        {
+          "w": "mer.",
+          "s": 5620,
+          "e": 5940
+        },
+        {
+          "w": "Nino",
+          "s": 6440,
+          "e": 6820
+        },
+        {
+          "w": "le",
+          "s": 6820,
+          "e": 6980
+        },
+        {
+          "w": "regarde",
+          "s": 6980,
+          "e": 7320
+        },
+        {
+          "w": "s'éloigner",
+          "s": 7320,
+          "e": 7900
+        },
+        {
+          "w": "comme",
+          "s": 7900,
+          "e": 8120
+        },
+        {
+          "w": "un",
+          "s": 8120,
+          "e": 8300
+        },
+        {
+          "w": "ami",
+          "s": 8300,
+          "e": 8540
+        },
+        {
+          "w": "qui",
+          "s": 8540,
+          "e": 8720
+        },
+        {
+          "w": "dit",
+          "s": 8720,
+          "e": 8920
+        },
+        {
+          "w": "au",
+          "s": 8920,
+          "e": 9100
+        },
+        {
+          "w": "revoir.",
+          "s": 9100,
+          "e": 9460
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "nino_vent/audio/p16.mp3",
+      "durationMs": 10867,
+      "matchRatio": 0.909,
+      "precision": 0.968,
+      "missing": [
+        "nino",
+        "tout",
+        "bas"
+      ],
+      "extra": [
+        "touba"
+      ],
+      "transcript": "Le soir, un enfant dessine des lignes courbes dans son cahier. Le vent, c'est invisible. « Ninolita par-dessus ! Mais on le sent ! » ajoute-t-il Touba, fier d'avoir voyagé.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 240
+        },
+        {
+          "w": "soir,",
+          "s": 240,
+          "e": 640
+        },
+        {
+          "w": "un",
+          "s": 1100,
+          "e": 1440
+        },
+        {
+          "w": "enfant",
+          "s": 1440,
+          "e": 1760
+        },
+        {
+          "w": "dessine",
+          "s": 1760,
+          "e": 2180
+        },
+        {
+          "w": "des",
+          "s": 2180,
+          "e": 2300
+        },
+        {
+          "w": "lignes",
+          "s": 2300,
+          "e": 2620
+        },
+        {
+          "w": "courbes",
+          "s": 2620,
+          "e": 2920
+        },
+        {
+          "w": "dans",
+          "s": 2920,
+          "e": 3060
+        },
+        {
+          "w": "son",
+          "s": 3060,
+          "e": 3220
+        },
+        {
+          "w": "cahier",
+          "s": 3220,
+          "e": 3600
+        },
+        {
+          "w": ":",
+          "s": 3600,
+          "e": 3740
+        },
+        {
+          "w": "«",
+          "s": 3740,
+          "e": 3880
+        },
+        {
+          "w": "Le",
+          "s": 3880,
+          "e": 4340
+        },
+        {
+          "w": "vent,",
+          "s": 4340,
+          "e": 4560
+        },
+        {
+          "w": "c'est",
+          "s": 4700,
+          "e": 5120
+        },
+        {
+          "w": "invisible.",
+          "s": 5120,
+          "e": 5700
+        },
+        {
+          "w": "»",
+          "s": 5700,
+          "e": 5950
+        },
+        {
+          "w": "Nino",
+          "s": 5950,
+          "e": 6200
+        },
+        {
+          "w": "lit",
+          "s": 6200,
+          "e": 6740
+        },
+        {
+          "w": "par-dessus.",
+          "s": 6740,
+          "e": 7320
+        },
+        {
+          "w": "«",
+          "s": 7320,
+          "e": 7680
+        },
+        {
+          "w": "Mais",
+          "s": 7680,
+          "e": 8020
+        },
+        {
+          "w": "on",
+          "s": 8020,
+          "e": 8180
+        },
+        {
+          "w": "le",
+          "s": 8180,
+          "e": 8380
+        },
+        {
+          "w": "sent",
+          "s": 8380,
+          "e": 8620
+        },
+        {
+          "w": "»,",
+          "s": 8620,
+          "e": 8720
+        },
+        {
+          "w": "ajoute-t-il",
+          "s": 8720,
+          "e": 9140
+        },
+        {
+          "w": "tout",
+          "s": 9140,
+          "e": 9400
+        },
+        {
+          "w": "bas,",
+          "s": 9400,
+          "e": 9660
+        },
+        {
+          "w": "fier",
+          "s": 9660,
+          "e": 9800
+        },
+        {
+          "w": "d'avoir",
+          "s": 9800,
+          "e": 10120
+        },
+        {
+          "w": "voyagé.",
+          "s": 10120,
+          "e": 10600
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "nino_vent/audio/p17.mp3",
+      "durationMs": 11337,
+      "matchRatio": 0.933,
+      "precision": 0.933,
+      "missing": [
+        "sur",
+        "shhhh"
+      ],
+      "extra": [
+        "zio",
+        "chou"
+      ],
+      "transcript": "Zio le chemin, une fillette ferme les yeux et écoute. Le vent fait chou. Elle imite le bruit avec ses lèvres. Nino et Zéphyr sourient, ils ont leur propre chanson.",
+      "words": [
+        {
+          "w": "Sur",
+          "s": 0,
+          "e": 260
+        },
+        {
+          "w": "le",
+          "s": 260,
+          "e": 420
+        },
+        {
+          "w": "chemin,",
+          "s": 420,
+          "e": 740
+        },
+        {
+          "w": "une",
+          "s": 1060,
+          "e": 1240
+        },
+        {
+          "w": "fillette",
+          "s": 1240,
+          "e": 1600
+        },
+        {
+          "w": "ferme",
+          "s": 1600,
+          "e": 1960
+        },
+        {
+          "w": "les",
+          "s": 1960,
+          "e": 2060
+        },
+        {
+          "w": "yeux",
+          "s": 2060,
+          "e": 2260
+        },
+        {
+          "w": "et",
+          "s": 2260,
+          "e": 2480
+        },
+        {
+          "w": "écoute.",
+          "s": 2480,
+          "e": 2860
+        },
+        {
+          "w": "«",
+          "s": 2860,
+          "e": 3080
+        },
+        {
+          "w": "Le",
+          "s": 3080,
+          "e": 3380
+        },
+        {
+          "w": "vent",
+          "s": 3380,
+          "e": 3540
+        },
+        {
+          "w": "fait",
+          "s": 3540,
+          "e": 3800
+        },
+        {
+          "w": "shhhh…",
+          "s": 3800,
+          "e": 4190
+        },
+        {
+          "w": "»",
+          "s": 4190,
+          "e": 4580
+        },
+        {
+          "w": "Elle",
+          "s": 4580,
+          "e": 4920
+        },
+        {
+          "w": "imite",
+          "s": 4920,
+          "e": 5320
+        },
+        {
+          "w": "le",
+          "s": 5320,
+          "e": 5500
+        },
+        {
+          "w": "bruit",
+          "s": 5500,
+          "e": 5800
+        },
+        {
+          "w": "avec",
+          "s": 5800,
+          "e": 6080
+        },
+        {
+          "w": "ses",
+          "s": 6080,
+          "e": 6320
+        },
+        {
+          "w": "lèvres.",
+          "s": 6320,
+          "e": 6780
+        },
+        {
+          "w": "Nino",
+          "s": 7440,
+          "e": 7720
+        },
+        {
+          "w": "et",
+          "s": 7720,
+          "e": 7920
+        },
+        {
+          "w": "Zephyr",
+          "s": 7920,
+          "e": 8460
+        },
+        {
+          "w": "sourient",
+          "s": 8460,
+          "e": 9040
+        },
+        {
+          "w": ":",
+          "s": 9040,
+          "e": 9260
+        },
+        {
+          "w": "ils",
+          "s": 9260,
+          "e": 9620
+        },
+        {
+          "w": "ont",
+          "s": 9620,
+          "e": 9860
+        },
+        {
+          "w": "leur",
+          "s": 9860,
+          "e": 10080
+        },
+        {
+          "w": "propre",
+          "s": 10080,
+          "e": 10520
+        },
+        {
+          "w": "chanson.",
+          "s": 10520,
+          "e": 11000
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "nino_vent/audio/p18.mp3",
+      "durationMs": 9587,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "La nuit tombe. Le vent se couche derrière les collines. Nino flotte immobile, se souvenant des cerfs volants, des voiles et des feuilles. Son cœur bat doucement.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "nuit",
+          "s": 120,
+          "e": 320
+        },
+        {
+          "w": "tombe.",
+          "s": 320,
+          "e": 640
+        },
+        {
+          "w": "Le",
+          "s": 940,
+          "e": 1460
+        },
+        {
+          "w": "vent",
+          "s": 1460,
+          "e": 1660
+        },
+        {
+          "w": "se",
+          "s": 1660,
+          "e": 1900
+        },
+        {
+          "w": "couche",
+          "s": 1900,
+          "e": 2120
+        },
+        {
+          "w": "derrière",
+          "s": 2120,
+          "e": 2360
+        },
+        {
+          "w": "les",
+          "s": 2360,
+          "e": 2620
+        },
+        {
+          "w": "collines.",
+          "s": 2620,
+          "e": 3000
+        },
+        {
+          "w": "Nino",
+          "s": 3500,
+          "e": 3760
+        },
+        {
+          "w": "flotte",
+          "s": 3760,
+          "e": 4120
+        },
+        {
+          "w": "immobile,",
+          "s": 4120,
+          "e": 4680
+        },
+        {
+          "w": "se",
+          "s": 4900,
+          "e": 5260
+        },
+        {
+          "w": "souvenant",
+          "s": 5260,
+          "e": 5620
+        },
+        {
+          "w": "des",
+          "s": 5620,
+          "e": 5880
+        },
+        {
+          "w": "cerfs-volants,",
+          "s": 5880,
+          "e": 6440
+        },
+        {
+          "w": "des",
+          "s": 6680,
+          "e": 7020
+        },
+        {
+          "w": "voiles",
+          "s": 7020,
+          "e": 7400
+        },
+        {
+          "w": "et",
+          "s": 7400,
+          "e": 7560
+        },
+        {
+          "w": "des",
+          "s": 7560,
+          "e": 7720
+        },
+        {
+          "w": "feuilles.",
+          "s": 7720,
+          "e": 8080
+        },
+        {
+          "w": "Son",
+          "s": 8300,
+          "e": 8640
+        },
+        {
+          "w": "cœur",
+          "s": 8640,
+          "e": 8860
+        },
+        {
+          "w": "bat",
+          "s": 8860,
+          "e": 9040
+        },
+        {
+          "w": "doucement.",
+          "s": 9040,
+          "e": 9420
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "nino_vent/audio/p19.mp3",
+      "durationMs": 7497,
+      "matchRatio": 0.968,
+      "precision": 0.938,
+      "missing": [
+        "il"
+      ],
+      "extra": [
+        "j",
+        "y"
+      ],
+      "transcript": "Nino pense à tout ce qu'il a vu, les feuilles, la mer, les moulins. Le vent ne se voit pas, mais j'y change le monde. Nino veut le revoir demain.",
+      "words": [
+        {
+          "w": "Nino",
+          "s": 0,
+          "e": 260
+        },
+        {
+          "w": "pense",
+          "s": 260,
+          "e": 540
+        },
+        {
+          "w": "à",
+          "s": 540,
+          "e": 660
+        },
+        {
+          "w": "tout",
+          "s": 660,
+          "e": 780
+        },
+        {
+          "w": "ce",
+          "s": 780,
+          "e": 880
+        },
+        {
+          "w": "qu'il",
+          "s": 880,
+          "e": 1060
+        },
+        {
+          "w": "a",
+          "s": 1060,
+          "e": 1160
+        },
+        {
+          "w": "vu",
+          "s": 1160,
+          "e": 1340
+        },
+        {
+          "w": ":",
+          "s": 1340,
+          "e": 1440
+        },
+        {
+          "w": "les",
+          "s": 1440,
+          "e": 1640
+        },
+        {
+          "w": "feuilles,",
+          "s": 1640,
+          "e": 2020
+        },
+        {
+          "w": "la",
+          "s": 2260,
+          "e": 2440
+        },
+        {
+          "w": "mer,",
+          "s": 2440,
+          "e": 2700
+        },
+        {
+          "w": "les",
+          "s": 2960,
+          "e": 3080
+        },
+        {
+          "w": "moulins.",
+          "s": 3080,
+          "e": 3400
+        },
+        {
+          "w": "Le",
+          "s": 3600,
+          "e": 3940
+        },
+        {
+          "w": "vent",
+          "s": 3940,
+          "e": 4120
+        },
+        {
+          "w": "ne",
+          "s": 4120,
+          "e": 4240
+        },
+        {
+          "w": "se",
+          "s": 4240,
+          "e": 4380
+        },
+        {
+          "w": "voit",
+          "s": 4380,
+          "e": 4540
+        },
+        {
+          "w": "pas,",
+          "s": 4540,
+          "e": 4720
+        },
+        {
+          "w": "mais",
+          "s": 4880,
+          "e": 5020
+        },
+        {
+          "w": "il",
+          "s": 5020,
+          "e": 5200
+        },
+        {
+          "w": "change",
+          "s": 5200,
+          "e": 5380
+        },
+        {
+          "w": "le",
+          "s": 5380,
+          "e": 5560
+        },
+        {
+          "w": "monde.",
+          "s": 5560,
+          "e": 5780
+        },
+        {
+          "w": "Nino",
+          "s": 6160,
+          "e": 6520
+        },
+        {
+          "w": "veut",
+          "s": 6520,
+          "e": 6660
+        },
+        {
+          "w": "le",
+          "s": 6660,
+          "e": 6780
+        },
+        {
+          "w": "revoir",
+          "s": 6780,
+          "e": 7020
+        },
+        {
+          "w": "demain.",
+          "s": 7020,
+          "e": 7240
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "nino_vent/audio/p20.mp3",
+      "durationMs": 9744,
+      "matchRatio": 0.964,
+      "precision": 0.964,
+      "missing": [
+        "zephyr"
+      ],
+      "extra": [
+        "zephu"
+      ],
+      "transcript": "Au lever du soleil, Zephu reviendra peut-être. Nino est prêt. Il sait que le vent apporte des graines, de la musique et de grands voyages. Mot magique.",
+      "words": [
+        {
+          "w": "Au",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "lever",
+          "s": 140,
+          "e": 340
+        },
+        {
+          "w": "du",
+          "s": 340,
+          "e": 540
+        },
+        {
+          "w": "soleil,",
+          "s": 540,
+          "e": 1020
+        },
+        {
+          "w": "Zephyr",
+          "s": 1020,
+          "e": 1660
+        },
+        {
+          "w": "reviendra",
+          "s": 1660,
+          "e": 2140
+        },
+        {
+          "w": "peut-être.",
+          "s": 2140,
+          "e": 2620
+        },
+        {
+          "w": "Nino",
+          "s": 2940,
+          "e": 3240
+        },
+        {
+          "w": "est",
+          "s": 3240,
+          "e": 3420
+        },
+        {
+          "w": "prêt.",
+          "s": 3420,
+          "e": 3600
+        },
+        {
+          "w": "Il",
+          "s": 3880,
+          "e": 4260
+        },
+        {
+          "w": "sait",
+          "s": 4260,
+          "e": 4500
+        },
+        {
+          "w": "que",
+          "s": 4500,
+          "e": 4720
+        },
+        {
+          "w": "le",
+          "s": 4720,
+          "e": 4900
+        },
+        {
+          "w": "vent",
+          "s": 4900,
+          "e": 5140
+        },
+        {
+          "w": "apporte",
+          "s": 5140,
+          "e": 5640
+        },
+        {
+          "w": "des",
+          "s": 5640,
+          "e": 5840
+        },
+        {
+          "w": "graines,",
+          "s": 5840,
+          "e": 6280
+        },
+        {
+          "w": "de",
+          "s": 6440,
+          "e": 6740
+        },
+        {
+          "w": "la",
+          "s": 6740,
+          "e": 6880
+        },
+        {
+          "w": "musique",
+          "s": 6880,
+          "e": 7320
+        },
+        {
+          "w": "et",
+          "s": 7320,
+          "e": 7520
+        },
+        {
+          "w": "de",
+          "s": 7520,
+          "e": 7640
+        },
+        {
+          "w": "grands",
+          "s": 7640,
+          "e": 7880
+        },
+        {
+          "w": "voyages.",
+          "s": 7880,
+          "e": 8440
+        },
+        {
+          "w": "Mot",
+          "s": 8860,
+          "e": 9080
+        },
+        {
+          "w": "magique…",
+          "s": 9080,
+          "e": 9560
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,784 @@
+{
+  "bookId": "ms_sacha_pommes",
+  "language": "fr",
+  "title": "Sacha compte les pommes",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "sacha_pommes/audio/p01.mp3",
+      "durationMs": 8777,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Sacha entre dans le verger. Les pommes sont rouges, son gilet vert est bien boutonné. « Je vais compter, » dit-il.",
+      "words": [
+        {
+          "w": "Sacha",
+          "s": 0,
+          "e": 660
+        },
+        {
+          "w": "entre",
+          "s": 660,
+          "e": 1420
+        },
+        {
+          "w": "dans",
+          "s": 1420,
+          "e": 1660
+        },
+        {
+          "w": "le",
+          "s": 1660,
+          "e": 1860
+        },
+        {
+          "w": "verger.",
+          "s": 1860,
+          "e": 2280
+        },
+        {
+          "w": "Les",
+          "s": 2580,
+          "e": 2860
+        },
+        {
+          "w": "pommes",
+          "s": 2860,
+          "e": 3200
+        },
+        {
+          "w": "sont",
+          "s": 3200,
+          "e": 3440
+        },
+        {
+          "w": "rouges.",
+          "s": 3440,
+          "e": 3960
+        },
+        {
+          "w": "Son",
+          "s": 4140,
+          "e": 4540
+        },
+        {
+          "w": "gilet",
+          "s": 4540,
+          "e": 4920
+        },
+        {
+          "w": "vert",
+          "s": 4920,
+          "e": 5160
+        },
+        {
+          "w": "est",
+          "s": 5160,
+          "e": 5300
+        },
+        {
+          "w": "bien",
+          "s": 5300,
+          "e": 5580
+        },
+        {
+          "w": "boutonné.",
+          "s": 5580,
+          "e": 6080
+        },
+        {
+          "w": "«",
+          "s": 6080,
+          "e": 6580
+        },
+        {
+          "w": "Je",
+          "s": 6580,
+          "e": 6680
+        },
+        {
+          "w": "vais",
+          "s": 6680,
+          "e": 6920
+        },
+        {
+          "w": "compter",
+          "s": 6920,
+          "e": 7420
+        },
+        {
+          "w": "»,",
+          "s": 7420,
+          "e": 8100
+        },
+        {
+          "w": "dit-il.",
+          "s": 8100,
+          "e": 8600
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "sacha_pommes/audio/p02.mp3",
+      "durationMs": 5799,
+      "matchRatio": 0.933,
+      "precision": 1.0,
+      "missing": [
+        "un"
+      ],
+      "extra": [],
+      "transcript": "Une pomme est par terre, Sacha la ramasse, il la pose dans le panier.",
+      "words": [
+        {
+          "w": "Une",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "pomme",
+          "s": 160,
+          "e": 400
+        },
+        {
+          "w": "est",
+          "s": 400,
+          "e": 480
+        },
+        {
+          "w": "par",
+          "s": 480,
+          "e": 680
+        },
+        {
+          "w": "terre.",
+          "s": 680,
+          "e": 1000
+        },
+        {
+          "w": "Sacha",
+          "s": 1920,
+          "e": 2300
+        },
+        {
+          "w": "la",
+          "s": 2300,
+          "e": 2380
+        },
+        {
+          "w": "ramasse.",
+          "s": 2380,
+          "e": 2880
+        },
+        {
+          "w": "«",
+          "s": 2880,
+          "e": 3100
+        },
+        {
+          "w": "Un.",
+          "s": 3100,
+          "e": 3320
+        },
+        {
+          "w": "»",
+          "s": 3320,
+          "e": 3540
+        },
+        {
+          "w": "Il",
+          "s": 3540,
+          "e": 4560
+        },
+        {
+          "w": "la",
+          "s": 4560,
+          "e": 4720
+        },
+        {
+          "w": "pose",
+          "s": 4720,
+          "e": 5020
+        },
+        {
+          "w": "dans",
+          "s": 5020,
+          "e": 5140
+        },
+        {
+          "w": "le",
+          "s": 5140,
+          "e": 5220
+        },
+        {
+          "w": "panier.",
+          "s": 5220,
+          "e": 5580
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "sacha_pommes/audio/p03.mp3",
+      "durationMs": 6269,
+      "matchRatio": 0.812,
+      "precision": 0.812,
+      "missing": [
+        "deux",
+        "trois",
+        "quatre"
+      ],
+      "extra": [
+        "2",
+        "3",
+        "4"
+      ],
+      "transcript": "2, 3, Sacha lève les doigts pour ne pas se tromper. 4, le panier devient lourd.",
+      "words": [
+        {
+          "w": "Deux,",
+          "s": 0,
+          "e": 680
+        },
+        {
+          "w": "trois.",
+          "s": 680,
+          "e": 1360
+        },
+        {
+          "w": "Sacha",
+          "s": 1360,
+          "e": 2000
+        },
+        {
+          "w": "lève",
+          "s": 2000,
+          "e": 2220
+        },
+        {
+          "w": "les",
+          "s": 2220,
+          "e": 2360
+        },
+        {
+          "w": "doigts",
+          "s": 2360,
+          "e": 2580
+        },
+        {
+          "w": "pour",
+          "s": 2580,
+          "e": 2760
+        },
+        {
+          "w": "ne",
+          "s": 2760,
+          "e": 2880
+        },
+        {
+          "w": "pas",
+          "s": 2880,
+          "e": 3060
+        },
+        {
+          "w": "se",
+          "s": 3060,
+          "e": 3160
+        },
+        {
+          "w": "tromper.",
+          "s": 3160,
+          "e": 3460
+        },
+        {
+          "w": "Quatre.",
+          "s": 3460,
+          "e": 4700
+        },
+        {
+          "w": "Le",
+          "s": 4700,
+          "e": 5120
+        },
+        {
+          "w": "panier",
+          "s": 5120,
+          "e": 5400
+        },
+        {
+          "w": "devient",
+          "s": 5400,
+          "e": 5680
+        },
+        {
+          "w": "lourd.",
+          "s": 5680,
+          "e": 6000
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "sacha_pommes/audio/p04.mp3",
+      "durationMs": 5486,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Cinq pommes, Sacha s'arrête. Cinq, c'est assez pour goûter. Il ne cueille pas tout l'arbre.",
+      "words": [
+        {
+          "w": "Cinq",
+          "s": 0,
+          "e": 360
+        },
+        {
+          "w": "pommes.",
+          "s": 360,
+          "e": 700
+        },
+        {
+          "w": "Sacha",
+          "s": 920,
+          "e": 1700
+        },
+        {
+          "w": "s'arrête.",
+          "s": 1700,
+          "e": 2120
+        },
+        {
+          "w": "«",
+          "s": 2120,
+          "e": 2300
+        },
+        {
+          "w": "Cinq,",
+          "s": 2300,
+          "e": 2640
+        },
+        {
+          "w": "c'est",
+          "s": 2720,
+          "e": 2820
+        },
+        {
+          "w": "assez",
+          "s": 2820,
+          "e": 3180
+        },
+        {
+          "w": "pour",
+          "s": 3180,
+          "e": 3440
+        },
+        {
+          "w": "goûter.",
+          "s": 3440,
+          "e": 3760
+        },
+        {
+          "w": "»",
+          "s": 3760,
+          "e": 3960
+        },
+        {
+          "w": "Il",
+          "s": 3960,
+          "e": 4300
+        },
+        {
+          "w": "ne",
+          "s": 4300,
+          "e": 4480
+        },
+        {
+          "w": "cueille",
+          "s": 4480,
+          "e": 4660
+        },
+        {
+          "w": "pas",
+          "s": 4660,
+          "e": 4820
+        },
+        {
+          "w": "tout",
+          "s": 4820,
+          "e": 5020
+        },
+        {
+          "w": "l'arbre.",
+          "s": 5020,
+          "e": 5300
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "sacha_pommes/audio/p05.mp3",
+      "durationMs": 7027,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Il porte le panier des deux pattes. Sa queue blanche suit derrière. Il marche doucement pour ne rien faire tomber.",
+      "words": [
+        {
+          "w": "Il",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "porte",
+          "s": 140,
+          "e": 380
+        },
+        {
+          "w": "le",
+          "s": 380,
+          "e": 500
+        },
+        {
+          "w": "panier",
+          "s": 500,
+          "e": 800
+        },
+        {
+          "w": "des",
+          "s": 800,
+          "e": 940
+        },
+        {
+          "w": "deux",
+          "s": 940,
+          "e": 1080
+        },
+        {
+          "w": "pattes.",
+          "s": 1080,
+          "e": 1620
+        },
+        {
+          "w": "Sa",
+          "s": 2220,
+          "e": 2700
+        },
+        {
+          "w": "queue",
+          "s": 2700,
+          "e": 2860
+        },
+        {
+          "w": "blanche",
+          "s": 2860,
+          "e": 3240
+        },
+        {
+          "w": "suit",
+          "s": 3240,
+          "e": 3460
+        },
+        {
+          "w": "derrière.",
+          "s": 3460,
+          "e": 3900
+        },
+        {
+          "w": "Il",
+          "s": 4080,
+          "e": 4460
+        },
+        {
+          "w": "marche",
+          "s": 4460,
+          "e": 4920
+        },
+        {
+          "w": "doucement",
+          "s": 4920,
+          "e": 5520
+        },
+        {
+          "w": "pour",
+          "s": 5520,
+          "e": 5780
+        },
+        {
+          "w": "ne",
+          "s": 5780,
+          "e": 5920
+        },
+        {
+          "w": "rien",
+          "s": 5920,
+          "e": 6140
+        },
+        {
+          "w": "faire",
+          "s": 6140,
+          "e": 6500
+        },
+        {
+          "w": "tomber.",
+          "s": 6500,
+          "e": 6880
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "sacha_pommes/audio/p06.mp3",
+      "durationMs": 6922,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Mamie l'attend sur le banc, même pelage orange, museau un peu gris, châle crème, montre-moi, dit-elle.",
+      "words": [
+        {
+          "w": "Mamie",
+          "s": 0,
+          "e": 380
+        },
+        {
+          "w": "l'attend",
+          "s": 380,
+          "e": 660
+        },
+        {
+          "w": "sur",
+          "s": 660,
+          "e": 880
+        },
+        {
+          "w": "le",
+          "s": 880,
+          "e": 1020
+        },
+        {
+          "w": "banc.",
+          "s": 1020,
+          "e": 1220
+        },
+        {
+          "w": "Même",
+          "s": 1820,
+          "e": 1980
+        },
+        {
+          "w": "pelage",
+          "s": 1980,
+          "e": 2360
+        },
+        {
+          "w": "orange,",
+          "s": 2360,
+          "e": 2740
+        },
+        {
+          "w": "museau",
+          "s": 3140,
+          "e": 3420
+        },
+        {
+          "w": "un",
+          "s": 3420,
+          "e": 3580
+        },
+        {
+          "w": "peu",
+          "s": 3580,
+          "e": 3680
+        },
+        {
+          "w": "gris,",
+          "s": 3680,
+          "e": 4080
+        },
+        {
+          "w": "châle",
+          "s": 4440,
+          "e": 4640
+        },
+        {
+          "w": "crème.",
+          "s": 4640,
+          "e": 5000
+        },
+        {
+          "w": "«",
+          "s": 5000,
+          "e": 5500
+        },
+        {
+          "w": "Montre-moi",
+          "s": 5500,
+          "e": 6080
+        },
+        {
+          "w": "»,",
+          "s": 6080,
+          "e": 6300
+        },
+        {
+          "w": "dit-elle.",
+          "s": 6300,
+          "e": 6740
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "sacha_pommes/audio/p07.mp3",
+      "durationMs": 7210,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Il mange une pomme chacun. Il en reste trois. Sacha recompte. Un, deux, trois. Il est fier.",
+      "words": [
+        {
+          "w": "Ils",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "mangent",
+          "s": 160,
+          "e": 400
+        },
+        {
+          "w": "une",
+          "s": 400,
+          "e": 560
+        },
+        {
+          "w": "pomme",
+          "s": 560,
+          "e": 780
+        },
+        {
+          "w": "chacun.",
+          "s": 780,
+          "e": 1080
+        },
+        {
+          "w": "Il",
+          "s": 1540,
+          "e": 2060
+        },
+        {
+          "w": "en",
+          "s": 2060,
+          "e": 2180
+        },
+        {
+          "w": "reste",
+          "s": 2180,
+          "e": 2420
+        },
+        {
+          "w": "trois.",
+          "s": 2420,
+          "e": 2700
+        },
+        {
+          "w": "Sacha",
+          "s": 3320,
+          "e": 3700
+        },
+        {
+          "w": "recompte",
+          "s": 3700,
+          "e": 4520
+        },
+        {
+          "w": ":",
+          "s": 4520,
+          "e": 4580
+        },
+        {
+          "w": "un,",
+          "s": 4560,
+          "e": 4980
+        },
+        {
+          "w": "deux,",
+          "s": 5180,
+          "e": 5420
+        },
+        {
+          "w": "trois.",
+          "s": 5740,
+          "e": 5880
+        },
+        {
+          "w": "Il",
+          "s": 6160,
+          "e": 6460
+        },
+        {
+          "w": "est",
+          "s": 6460,
+          "e": 6620
+        },
+        {
+          "w": "fier.",
+          "s": 6620,
+          "e": 6880
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "sacha_pommes/audio/p08.mp3",
+      "durationMs": 3396,
+      "matchRatio": 0.857,
+      "precision": 0.857,
+      "missing": [
+        "compter"
+      ],
+      "extra": [
+        "comptir"
+      ],
+      "transcript": "Comptir, c'est regarder vraiment, mots magiques.",
+      "words": [
+        {
+          "w": "Compter,",
+          "s": 0,
+          "e": 700
+        },
+        {
+          "w": "c'est",
+          "s": 700,
+          "e": 1100
+        },
+        {
+          "w": "regarder",
+          "s": 1100,
+          "e": 1380
+        },
+        {
+          "w": "vraiment.",
+          "s": 1380,
+          "e": 1840
+        },
+        {
+          "w": "Mot",
+          "s": 2200,
+          "e": 2520
+        },
+        {
+          "w": "magique…",
+          "s": 2520,
+          "e": 3100
+        }
+      ]
+    }
+  ]
+}

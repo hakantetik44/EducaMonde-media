@@ -1,0 +1,1084 @@
+{
+  "bookId": "ms_banquet_nombres",
+  "language": "tr",
+  "title": "Sayı Şöleni",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "banquet_nombres/tr/audio/p01.mp3",
+      "durationMs": 16797,
+      "matchRatio": 1.0,
+      "text": "Güneş Mutlu Açıklığın üstünde doğar. Bugün Büyük Şölen! Bir (1) küçük Aslan, şölenin kralı, çiçekli örtüyü serer. \"Şölen açıldı!\" diye yumuşakça kükrer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Güneş",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "Mutlu",
+          "s": 544,
+          "e": 878
+        },
+        {
+          "w": "Açıklığın",
+          "s": 878,
+          "e": 1488
+        },
+        {
+          "w": "üstünde",
+          "s": 1518,
+          "e": 2041
+        },
+        {
+          "w": "doğar.",
+          "s": 2041,
+          "e": 2491
+        },
+        {
+          "w": "Bugün",
+          "s": 3793,
+          "e": 4199
+        },
+        {
+          "w": "Büyük",
+          "s": 4215,
+          "e": 4549
+        },
+        {
+          "w": "Şölen!",
+          "s": 4549,
+          "e": 5101
+        },
+        {
+          "w": "Bir",
+          "s": 6250,
+          "e": 6540
+        },
+        {
+          "w": "(1)",
+          "s": 6584,
+          "e": 6860
+        },
+        {
+          "w": "küçük",
+          "s": 6933,
+          "e": 7296
+        },
+        {
+          "w": "Aslan,",
+          "s": 7296,
+          "e": 7862
+        },
+        {
+          "w": "şölenin",
+          "s": 7979,
+          "e": 8502
+        },
+        {
+          "w": "kralı,",
+          "s": 8502,
+          "e": 8952
+        },
+        {
+          "w": "çiçekli",
+          "s": 9084,
+          "e": 9578
+        },
+        {
+          "w": "örtüyü",
+          "s": 9578,
+          "e": 10028
+        },
+        {
+          "w": "serer.",
+          "s": 10029,
+          "e": 10523
+        },
+        {
+          "w": "\"Şölen",
+          "s": 11729,
+          "e": 12179
+        },
+        {
+          "w": "açıldı!\"",
+          "s": 12180,
+          "e": 12717
+        },
+        {
+          "w": "diye",
+          "s": 13924,
+          "e": 14272
+        },
+        {
+          "w": "yumuşakça",
+          "s": 14273,
+          "e": 14941
+        },
+        {
+          "w": "kükrer.",
+          "s": 14941,
+          "e": 15536
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "banquet_nombres/tr/audio/p02.mp3",
+      "durationMs": 12434,
+      "matchRatio": 1.0,
+      "text": "İşte uzun boyunlu iki (2) zürafa geliyor. İki (2) güzel meyve tepsisi getiriyorlar. Herkes neşeyle selam veriyor.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İşte",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "uzun",
+          "s": 529,
+          "e": 892
+        },
+        {
+          "w": "boyunlu",
+          "s": 893,
+          "e": 1401
+        },
+        {
+          "w": "iki",
+          "s": 1401,
+          "e": 1822
+        },
+        {
+          "w": "(2)",
+          "s": 2026,
+          "e": 2345
+        },
+        {
+          "w": "zürafa",
+          "s": 2404,
+          "e": 2883
+        },
+        {
+          "w": "geliyor.",
+          "s": 2884,
+          "e": 3436
+        },
+        {
+          "w": "İki",
+          "s": 4680,
+          "e": 5028
+        },
+        {
+          "w": "(2)",
+          "s": 5174,
+          "e": 5479
+        },
+        {
+          "w": "güzel",
+          "s": 5537,
+          "e": 5987
+        },
+        {
+          "w": "meyve",
+          "s": 5988,
+          "e": 6307
+        },
+        {
+          "w": "tepsisi",
+          "s": 6308,
+          "e": 6816
+        },
+        {
+          "w": "getiriyorlar.",
+          "s": 6816,
+          "e": 7746
+        },
+        {
+          "w": "Herkes",
+          "s": 8997,
+          "e": 9607
+        },
+        {
+          "w": "neşeyle",
+          "s": 9622,
+          "e": 10217
+        },
+        {
+          "w": "selam",
+          "s": 10218,
+          "e": 10639
+        },
+        {
+          "w": "veriyor.",
+          "s": 10639,
+          "e": 11162
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "banquet_nombres/tr/audio/p03.mp3",
+      "durationMs": 15360,
+      "matchRatio": 1.0,
+      "text": "Üç (3) zebra patikada dörtnala gelir. Üç (3) taze portakal suyu testisi taşırlar. Çizgileri güneşte parlar. Şimdiden ne güzel şeyler!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Üç",
+          "s": 108,
+          "e": 267
+        },
+        {
+          "w": "(3)",
+          "s": 660,
+          "e": 834
+        },
+        {
+          "w": "zebra",
+          "s": 1009,
+          "e": 1488
+        },
+        {
+          "w": "patikada",
+          "s": 1547,
+          "e": 2099
+        },
+        {
+          "w": "dörtnala",
+          "s": 2099,
+          "e": 2665
+        },
+        {
+          "w": "gelir.",
+          "s": 2666,
+          "e": 3131
+        },
+        {
+          "w": "Üç",
+          "s": 4345,
+          "e": 4504
+        },
+        {
+          "w": "(3)",
+          "s": 4883,
+          "e": 5086
+        },
+        {
+          "w": "taze",
+          "s": 5276,
+          "e": 5741
+        },
+        {
+          "w": "portakal",
+          "s": 5770,
+          "e": 6438
+        },
+        {
+          "w": "suyu",
+          "s": 6438,
+          "e": 6699
+        },
+        {
+          "w": "testisi",
+          "s": 6700,
+          "e": 7223
+        },
+        {
+          "w": "taşırlar.",
+          "s": 7223,
+          "e": 7920
+        },
+        {
+          "w": "Çizgileri",
+          "s": 9156,
+          "e": 9839
+        },
+        {
+          "w": "güneşte",
+          "s": 9840,
+          "e": 10406
+        },
+        {
+          "w": "parlar.",
+          "s": 10421,
+          "e": 10987
+        },
+        {
+          "w": "Şimdiden",
+          "s": 12252,
+          "e": 12906
+        },
+        {
+          "w": "ne",
+          "s": 12906,
+          "e": 13080
+        },
+        {
+          "w": "güzel",
+          "s": 13081,
+          "e": 13517
+        },
+        {
+          "w": "şeyler!",
+          "s": 13517,
+          "e": 14083
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "banquet_nombres/tr/audio/p04.mp3",
+      "durationMs": 13270,
+      "matchRatio": 1.0,
+      "text": "Dört (4) kurnaz sincap ağaçtan iner. Pençelerinde dört (4) fındık sepeti vardır. Birlikte sayarız: bir, iki, üç, dört!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dört",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "(4)",
+          "s": 645,
+          "e": 1022
+        },
+        {
+          "w": "kurnaz",
+          "s": 1169,
+          "e": 1663
+        },
+        {
+          "w": "sincap",
+          "s": 1663,
+          "e": 2171
+        },
+        {
+          "w": "ağaçtan",
+          "s": 2186,
+          "e": 2723
+        },
+        {
+          "w": "iner.",
+          "s": 2724,
+          "e": 3101
+        },
+        {
+          "w": "Pençelerinde",
+          "s": 4316,
+          "e": 5159
+        },
+        {
+          "w": "dört",
+          "s": 5159,
+          "e": 5493
+        },
+        {
+          "w": "(4)",
+          "s": 5639,
+          "e": 6002
+        },
+        {
+          "w": "fındık",
+          "s": 6119,
+          "e": 6525
+        },
+        {
+          "w": "sepeti",
+          "s": 6526,
+          "e": 6976
+        },
+        {
+          "w": "vardır.",
+          "s": 6976,
+          "e": 7542
+        },
+        {
+          "w": "Birlikte",
+          "s": 8837,
+          "e": 9360
+        },
+        {
+          "w": "sayarız:",
+          "s": 9360,
+          "e": 9985
+        },
+        {
+          "w": "bir,",
+          "s": 10101,
+          "e": 10522
+        },
+        {
+          "w": "iki,",
+          "s": 10654,
+          "e": 11002
+        },
+        {
+          "w": "üç,",
+          "s": 11191,
+          "e": 11379
+        },
+        {
+          "w": "dört!",
+          "s": 11540,
+          "e": 11961
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "banquet_nombres/tr/audio/p05.mp3",
+      "durationMs": 12565,
+      "matchRatio": 1.0,
+      "text": "Beş (5) tavşan masaya zıplar. Beş (5) güzel turuncu havuç getirir. Yine sayarız: bir, iki, üç, dört, beş!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Beş",
+          "s": 108,
+          "e": 500
+        },
+        {
+          "w": "(5)",
+          "s": 573,
+          "e": 994
+        },
+        {
+          "w": "tavşan",
+          "s": 1052,
+          "e": 1633
+        },
+        {
+          "w": "masaya",
+          "s": 1634,
+          "e": 2099
+        },
+        {
+          "w": "zıplar.",
+          "s": 2099,
+          "e": 2622
+        },
+        {
+          "w": "Beş",
+          "s": 3895,
+          "e": 4272
+        },
+        {
+          "w": "(5)",
+          "s": 4331,
+          "e": 4737
+        },
+        {
+          "w": "güzel",
+          "s": 4752,
+          "e": 5246
+        },
+        {
+          "w": "turuncu",
+          "s": 5247,
+          "e": 5755
+        },
+        {
+          "w": "havuç",
+          "s": 5755,
+          "e": 6089
+        },
+        {
+          "w": "getirir.",
+          "s": 6148,
+          "e": 6714
+        },
+        {
+          "w": "Yine",
+          "s": 7892,
+          "e": 8197
+        },
+        {
+          "w": "sayarız:",
+          "s": 8197,
+          "e": 8778
+        },
+        {
+          "w": "bir,",
+          "s": 8880,
+          "e": 9286
+        },
+        {
+          "w": "iki,",
+          "s": 9404,
+          "e": 9767
+        },
+        {
+          "w": "üç,",
+          "s": 9956,
+          "e": 10144
+        },
+        {
+          "w": "dört,",
+          "s": 10319,
+          "e": 10740
+        },
+        {
+          "w": "beş!",
+          "s": 10857,
+          "e": 11336
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "banquet_nombres/tr/audio/p06.mp3",
+      "durationMs": 13767,
+      "matchRatio": 1.0,
+      "text": "Altı (6) leylek açıklığın üstünden uçar. Altı (6) lezzetli çilekli turta bırakır. Koku harika! Herkes çoktan acıkmıştır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Altı",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "(6)",
+          "s": 660,
+          "e": 1081
+        },
+        {
+          "w": "leylek",
+          "s": 1140,
+          "e": 1546
+        },
+        {
+          "w": "açıklığın",
+          "s": 1547,
+          "e": 2113
+        },
+        {
+          "w": "üstünden",
+          "s": 2143,
+          "e": 2695
+        },
+        {
+          "w": "uçar.",
+          "s": 2709,
+          "e": 3101
+        },
+        {
+          "w": "Altı",
+          "s": 4331,
+          "e": 4752
+        },
+        {
+          "w": "(6)",
+          "s": 4898,
+          "e": 5304
+        },
+        {
+          "w": "lezzetli",
+          "s": 5363,
+          "e": 5988
+        },
+        {
+          "w": "çilekli",
+          "s": 5988,
+          "e": 6438
+        },
+        {
+          "w": "turta",
+          "s": 6453,
+          "e": 6801
+        },
+        {
+          "w": "bırakır.",
+          "s": 6802,
+          "e": 7310
+        },
+        {
+          "w": "Koku",
+          "s": 8517,
+          "e": 8851
+        },
+        {
+          "w": "harika!",
+          "s": 8851,
+          "e": 9461
+        },
+        {
+          "w": "Herkes",
+          "s": 10654,
+          "e": 11235
+        },
+        {
+          "w": "çoktan",
+          "s": 11250,
+          "e": 11729
+        },
+        {
+          "w": "acıkmıştır.",
+          "s": 11729,
+          "e": 12528
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "banquet_nombres/tr/audio/p07.mp3",
+      "durationMs": 14681,
+      "matchRatio": 1.0,
+      "text": "Birdenbire yedi (7) oyuncu maymun bağırarak gelir. Yedi (7) demet sarı muz getirir. Konukları eğlendirmek için takla atarlar. Ne gösteri!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Birdenbire",
+          "s": 108,
+          "e": 834
+        },
+        {
+          "w": "yedi",
+          "s": 834,
+          "e": 1226
+        },
+        {
+          "w": "(7)",
+          "s": 1401,
+          "e": 1793
+        },
+        {
+          "w": "oyuncu",
+          "s": 1910,
+          "e": 2302
+        },
+        {
+          "w": "maymun",
+          "s": 2302,
+          "e": 2708
+        },
+        {
+          "w": "bağırarak",
+          "s": 2709,
+          "e": 3290
+        },
+        {
+          "w": "gelir.",
+          "s": 3305,
+          "e": 3770
+        },
+        {
+          "w": "Yedi",
+          "s": 4970,
+          "e": 5391
+        },
+        {
+          "w": "(7)",
+          "s": 5494,
+          "e": 5886
+        },
+        {
+          "w": "demet",
+          "s": 5959,
+          "e": 6365
+        },
+        {
+          "w": "sarı",
+          "s": 6366,
+          "e": 6656
+        },
+        {
+          "w": "muz",
+          "s": 6656,
+          "e": 6903
+        },
+        {
+          "w": "getirir.",
+          "s": 6904,
+          "e": 7456
+        },
+        {
+          "w": "Konukları",
+          "s": 8648,
+          "e": 9185
+        },
+        {
+          "w": "eğlendirmek",
+          "s": 9186,
+          "e": 9941
+        },
+        {
+          "w": "için",
+          "s": 9941,
+          "e": 10275
+        },
+        {
+          "w": "takla",
+          "s": 10276,
+          "e": 10653
+        },
+        {
+          "w": "atarlar.",
+          "s": 10654,
+          "e": 11293
+        },
+        {
+          "w": "Ne",
+          "s": 12558,
+          "e": 12732
+        },
+        {
+          "w": "gösteri!",
+          "s": 12732,
+          "e": 13415
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "banquet_nombres/tr/audio/p08.mp3",
+      "durationMs": 13636,
+      "matchRatio": 1.0,
+      "text": "Sekiz (8) kaplumbağa yavaş ama emin adımlarla yürür. Sekiz (8) küçük kase yabani meyve taşır. Düşmesin diye acele etmemişlerdir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sekiz",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "(8)",
+          "s": 675,
+          "e": 1169
+        },
+        {
+          "w": "kaplumbağa",
+          "s": 1241,
+          "e": 1938
+        },
+        {
+          "w": "yavaş",
+          "s": 1968,
+          "e": 2418
+        },
+        {
+          "w": "ama",
+          "s": 2462,
+          "e": 2709
+        },
+        {
+          "w": "emin",
+          "s": 2709,
+          "e": 3043
+        },
+        {
+          "w": "adımlarla",
+          "s": 3044,
+          "e": 3654
+        },
+        {
+          "w": "yürür.",
+          "s": 3654,
+          "e": 4060
+        },
+        {
+          "w": "Sekiz",
+          "s": 5276,
+          "e": 5799
+        },
+        {
+          "w": "(8)",
+          "s": 5857,
+          "e": 6365
+        },
+        {
+          "w": "küçük",
+          "s": 6468,
+          "e": 6845
+        },
+        {
+          "w": "kase",
+          "s": 6860,
+          "e": 7310
+        },
+        {
+          "w": "yabani",
+          "s": 7311,
+          "e": 7819
+        },
+        {
+          "w": "meyve",
+          "s": 7819,
+          "e": 8153
+        },
+        {
+          "w": "taşır.",
+          "s": 8154,
+          "e": 8633
+        },
+        {
+          "w": "Düşmesin",
+          "s": 9840,
+          "e": 10479
+        },
+        {
+          "w": "diye",
+          "s": 10479,
+          "e": 10769
+        },
+        {
+          "w": "acele",
+          "s": 10770,
+          "e": 11206
+        },
+        {
+          "w": "etmemişlerdir.",
+          "s": 11206,
+          "e": 12325
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "banquet_nombres/tr/audio/p09.mp3",
+      "durationMs": 12904,
+      "matchRatio": 1.0,
+      "text": "Dokuz (9) renkli kelebek masaya konar. Dokuz (9) kokulu çiçekle şöleni süsler. Artık yemek sevinç ve dostlukla başlayabilir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dokuz",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "(9)",
+          "s": 675,
+          "e": 1212
+        },
+        {
+          "w": "renkli",
+          "s": 1300,
+          "e": 1750
+        },
+        {
+          "w": "kelebek",
+          "s": 1750,
+          "e": 2229
+        },
+        {
+          "w": "masaya",
+          "s": 2230,
+          "e": 2695
+        },
+        {
+          "w": "konar.",
+          "s": 2695,
+          "e": 3160
+        },
+        {
+          "w": "Dokuz",
+          "s": 4404,
+          "e": 4869
+        },
+        {
+          "w": "(9)",
+          "s": 4956,
+          "e": 5450
+        },
+        {
+          "w": "kokulu",
+          "s": 5523,
+          "e": 5944
+        },
+        {
+          "w": "çiçekle",
+          "s": 5944,
+          "e": 6438
+        },
+        {
+          "w": "şöleni",
+          "s": 6438,
+          "e": 6830
+        },
+        {
+          "w": "süsler.",
+          "s": 6831,
+          "e": 7426
+        },
+        {
+          "w": "Artık",
+          "s": 8648,
+          "e": 9098
+        },
+        {
+          "w": "yemek",
+          "s": 9113,
+          "e": 9476
+        },
+        {
+          "w": "sevinç",
+          "s": 9476,
+          "e": 9941
+        },
+        {
+          "w": "ve",
+          "s": 10000,
+          "e": 10174
+        },
+        {
+          "w": "dostlukla",
+          "s": 10174,
+          "e": 10799
+        },
+        {
+          "w": "başlayabilir.",
+          "s": 10799,
+          "e": 11685
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "banquet_nombres/tr/audio/p10.mp3",
+      "durationMs": 17189,
+      "matchRatio": 1.0,
+      "text": "On (10) cesur karınca geçidi kapatır. On (10) küçük buğday tanesi getirir. Artık hep birlikteyiz. Bir, iki, üç, dört, beş, altı, yedi, sekiz, dokuz ve ON!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "On",
+          "s": 108,
+          "e": 326
+        },
+        {
+          "w": "(10)",
+          "s": 645,
+          "e": 906
+        },
+        {
+          "w": "cesur",
+          "s": 994,
+          "e": 1400
+        },
+        {
+          "w": "karınca",
+          "s": 1401,
+          "e": 1880
+        },
+        {
+          "w": "geçidi",
+          "s": 1881,
+          "e": 2302
+        },
+        {
+          "w": "kapatır.",
+          "s": 2302,
+          "e": 2897
+        },
+        {
+          "w": "On",
+          "s": 4127,
+          "e": 4330
+        },
+        {
+          "w": "(10)",
+          "s": 4622,
+          "e": 4898
+        },
+        {
+          "w": "küçük",
+          "s": 5000,
+          "e": 5406
+        },
+        {
+          "w": "buğday",
+          "s": 5406,
+          "e": 5871
+        },
+        {
+          "w": "tanesi",
+          "s": 5872,
+          "e": 6366
+        },
+        {
+          "w": "getirir.",
+          "s": 6366,
+          "e": 6918
+        },
+        {
+          "w": "Artık",
+          "s": 8095,
+          "e": 8574
+        },
+        {
+          "w": "hep",
+          "s": 8590,
+          "e": 8866
+        },
+        {
+          "w": "birlikteyiz.",
+          "s": 8880,
+          "e": 9766
+        },
+        {
+          "w": "Bir,",
+          "s": 10944,
+          "e": 11292
+        },
+        {
+          "w": "iki,",
+          "s": 11351,
+          "e": 11670
+        },
+        {
+          "w": "üç,",
+          "s": 11816,
+          "e": 12004
+        },
+        {
+          "w": "dört,",
+          "s": 12165,
+          "e": 12557
+        },
+        {
+          "w": "beş,",
+          "s": 12659,
+          "e": 13124
+        },
+        {
+          "w": "altı,",
+          "s": 13212,
+          "e": 13633
+        },
+        {
+          "w": "yedi,",
+          "s": 13822,
+          "e": 14214
+        },
+        {
+          "w": "sekiz,",
+          "s": 14375,
+          "e": 14956
+        },
+        {
+          "w": "dokuz",
+          "s": 15014,
+          "e": 15479
+        },
+        {
+          "w": "ve",
+          "s": 15479,
+          "e": 15638
+        },
+        {
+          "w": "ON!",
+          "s": 15668,
+          "e": 15973
+        }
+      ]
+    }
+  ]
+}

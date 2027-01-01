@@ -1,0 +1,861 @@
+{
+  "bookId": "ms_sacha_mamie",
+  "language": "fr",
+  "title": "Sacha aide mamie",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "sacha_mamie/audio/p01.mp3",
+      "durationMs": 5956,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Mamie s'assoit doucement. Mon dos est fatigué, dit-elle. Sacha pose sa patte sur la sienne.",
+      "words": [
+        {
+          "w": "Mamie",
+          "s": 0,
+          "e": 460
+        },
+        {
+          "w": "s'assoit",
+          "s": 460,
+          "e": 920
+        },
+        {
+          "w": "doucement.",
+          "s": 920,
+          "e": 1400
+        },
+        {
+          "w": "«",
+          "s": 1400,
+          "e": 1820
+        },
+        {
+          "w": "Mon",
+          "s": 1820,
+          "e": 2300
+        },
+        {
+          "w": "dos",
+          "s": 2300,
+          "e": 2420
+        },
+        {
+          "w": "est",
+          "s": 2420,
+          "e": 2580
+        },
+        {
+          "w": "fatigué",
+          "s": 2580,
+          "e": 3020
+        },
+        {
+          "w": "»,",
+          "s": 3020,
+          "e": 3080
+        },
+        {
+          "w": "dit-elle.",
+          "s": 3080,
+          "e": 3460
+        },
+        {
+          "w": "Sacha",
+          "s": 4020,
+          "e": 4400
+        },
+        {
+          "w": "pose",
+          "s": 4400,
+          "e": 4560
+        },
+        {
+          "w": "sa",
+          "s": 4560,
+          "e": 4740
+        },
+        {
+          "w": "patte",
+          "s": 4740,
+          "e": 5020
+        },
+        {
+          "w": "sur",
+          "s": 5020,
+          "e": 5160
+        },
+        {
+          "w": "la",
+          "s": 5160,
+          "e": 5300
+        },
+        {
+          "w": "sienne.",
+          "s": 5300,
+          "e": 5640
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "sacha_mamie/audio/p02.mp3",
+      "durationMs": 6217,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le linge est dans le panier. Sacha le porte jusqu'à la corde. Il ne traîne pas les draps dans la boue.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "linge",
+          "s": 180,
+          "e": 540
+        },
+        {
+          "w": "est",
+          "s": 540,
+          "e": 780
+        },
+        {
+          "w": "dans",
+          "s": 780,
+          "e": 880
+        },
+        {
+          "w": "le",
+          "s": 880,
+          "e": 1040
+        },
+        {
+          "w": "panier.",
+          "s": 1040,
+          "e": 1420
+        },
+        {
+          "w": "Sacha",
+          "s": 1900,
+          "e": 2300
+        },
+        {
+          "w": "le",
+          "s": 2300,
+          "e": 2440
+        },
+        {
+          "w": "porte",
+          "s": 2440,
+          "e": 2760
+        },
+        {
+          "w": "jusqu'à",
+          "s": 2760,
+          "e": 3240
+        },
+        {
+          "w": "la",
+          "s": 3240,
+          "e": 3360
+        },
+        {
+          "w": "corde.",
+          "s": 3360,
+          "e": 3780
+        },
+        {
+          "w": "Il",
+          "s": 3900,
+          "e": 4280
+        },
+        {
+          "w": "ne",
+          "s": 4280,
+          "e": 4480
+        },
+        {
+          "w": "traîne",
+          "s": 4480,
+          "e": 4700
+        },
+        {
+          "w": "pas",
+          "s": 4700,
+          "e": 4860
+        },
+        {
+          "w": "les",
+          "s": 4860,
+          "e": 5060
+        },
+        {
+          "w": "draps",
+          "s": 5060,
+          "e": 5320
+        },
+        {
+          "w": "dans",
+          "s": 5320,
+          "e": 5440
+        },
+        {
+          "w": "la",
+          "s": 5440,
+          "e": 5620
+        },
+        {
+          "w": "boue.",
+          "s": 5620,
+          "e": 5960
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "sacha_mamie/audio/p03.mp3",
+      "durationMs": 7340,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Mamie tend les pinces. Sacha accroche un torchon. Il est un peu de travers. Mamie dit « C'est très bien ».",
+      "words": [
+        {
+          "w": "Mamie",
+          "s": 0,
+          "e": 380
+        },
+        {
+          "w": "tend",
+          "s": 380,
+          "e": 640
+        },
+        {
+          "w": "les",
+          "s": 640,
+          "e": 900
+        },
+        {
+          "w": "pinces.",
+          "s": 900,
+          "e": 1480
+        },
+        {
+          "w": "Sacha",
+          "s": 2180,
+          "e": 2660
+        },
+        {
+          "w": "accroche",
+          "s": 2660,
+          "e": 3140
+        },
+        {
+          "w": "un",
+          "s": 3140,
+          "e": 3300
+        },
+        {
+          "w": "torchon.",
+          "s": 3300,
+          "e": 3660
+        },
+        {
+          "w": "Il",
+          "s": 3940,
+          "e": 4360
+        },
+        {
+          "w": "est",
+          "s": 4360,
+          "e": 4500
+        },
+        {
+          "w": "un",
+          "s": 4500,
+          "e": 4660
+        },
+        {
+          "w": "peu",
+          "s": 4660,
+          "e": 4820
+        },
+        {
+          "w": "de",
+          "s": 4820,
+          "e": 4980
+        },
+        {
+          "w": "travers.",
+          "s": 4980,
+          "e": 5300
+        },
+        {
+          "w": "Mamie",
+          "s": 5800,
+          "e": 6280
+        },
+        {
+          "w": "dit",
+          "s": 6280,
+          "e": 6400
+        },
+        {
+          "w": ":",
+          "s": 6400,
+          "e": 6510
+        },
+        {
+          "w": "«",
+          "s": 6510,
+          "e": 6620
+        },
+        {
+          "w": "C'est",
+          "s": 6620,
+          "e": 6860
+        },
+        {
+          "w": "très",
+          "s": 6860,
+          "e": 7000
+        },
+        {
+          "w": "bien.",
+          "s": 7000,
+          "e": 7180
+        },
+        {
+          "w": "»",
+          "s": 7180,
+          "e": 7340
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "sacha_mamie/audio/p04.mp3",
+      "durationMs": 5146,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Sacha apporte un verre d'eau à deux pattes tout doucement, pas une goutte par terre.",
+      "words": [
+        {
+          "w": "Sacha",
+          "s": 0,
+          "e": 380
+        },
+        {
+          "w": "apporte",
+          "s": 380,
+          "e": 760
+        },
+        {
+          "w": "un",
+          "s": 760,
+          "e": 940
+        },
+        {
+          "w": "verre",
+          "s": 940,
+          "e": 1300
+        },
+        {
+          "w": "d'eau,",
+          "s": 1300,
+          "e": 1500
+        },
+        {
+          "w": "à",
+          "s": 1500,
+          "e": 2020
+        },
+        {
+          "w": "deux",
+          "s": 2020,
+          "e": 2240
+        },
+        {
+          "w": "pattes,",
+          "s": 2240,
+          "e": 2800
+        },
+        {
+          "w": "tout",
+          "s": 2800,
+          "e": 3000
+        },
+        {
+          "w": "doucement.",
+          "s": 3000,
+          "e": 3540
+        },
+        {
+          "w": "Pas",
+          "s": 3660,
+          "e": 3900
+        },
+        {
+          "w": "une",
+          "s": 3900,
+          "e": 4080
+        },
+        {
+          "w": "goutte",
+          "s": 4080,
+          "e": 4440
+        },
+        {
+          "w": "par",
+          "s": 4440,
+          "e": 4720
+        },
+        {
+          "w": "terre.",
+          "s": 4720,
+          "e": 4980
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "sacha_mamie/audio/p05.mp3",
+      "durationMs": 6374,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Mamie veut son livre. Sacha le trouve sur la chaise. Il le pose sur ses genoux. Puis il écoute sans couper.",
+      "words": [
+        {
+          "w": "Mamie",
+          "s": 0,
+          "e": 360
+        },
+        {
+          "w": "veut",
+          "s": 360,
+          "e": 520
+        },
+        {
+          "w": "son",
+          "s": 520,
+          "e": 720
+        },
+        {
+          "w": "livre.",
+          "s": 720,
+          "e": 1000
+        },
+        {
+          "w": "Sacha",
+          "s": 1180,
+          "e": 1520
+        },
+        {
+          "w": "le",
+          "s": 1520,
+          "e": 1620
+        },
+        {
+          "w": "trouve",
+          "s": 1620,
+          "e": 1840
+        },
+        {
+          "w": "sur",
+          "s": 1840,
+          "e": 2020
+        },
+        {
+          "w": "la",
+          "s": 2020,
+          "e": 2200
+        },
+        {
+          "w": "chaise.",
+          "s": 2200,
+          "e": 2540
+        },
+        {
+          "w": "Il",
+          "s": 2660,
+          "e": 2980
+        },
+        {
+          "w": "le",
+          "s": 2980,
+          "e": 3120
+        },
+        {
+          "w": "pose",
+          "s": 3120,
+          "e": 3380
+        },
+        {
+          "w": "sur",
+          "s": 3380,
+          "e": 3560
+        },
+        {
+          "w": "ses",
+          "s": 3560,
+          "e": 3740
+        },
+        {
+          "w": "genoux.",
+          "s": 3740,
+          "e": 4080
+        },
+        {
+          "w": "Puis",
+          "s": 4220,
+          "e": 4620
+        },
+        {
+          "w": "il",
+          "s": 4620,
+          "e": 4900
+        },
+        {
+          "w": "écoute,",
+          "s": 4900,
+          "e": 5300
+        },
+        {
+          "w": "sans",
+          "s": 5300,
+          "e": 5800
+        },
+        {
+          "w": "couper.",
+          "s": 5800,
+          "e": 6160
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "sacha_mamie/audio/p06.mp3",
+      "durationMs": 5904,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "« Des miettes sous la table, Sacha prend la petite brosse ! » Il chante tout bas pour que le travail soit léger.",
+      "words": [
+        {
+          "w": "Des",
+          "s": 60,
+          "e": 140
+        },
+        {
+          "w": "miettes",
+          "s": 140,
+          "e": 560
+        },
+        {
+          "w": "sous",
+          "s": 560,
+          "e": 700
+        },
+        {
+          "w": "la",
+          "s": 700,
+          "e": 920
+        },
+        {
+          "w": "table.",
+          "s": 920,
+          "e": 1280
+        },
+        {
+          "w": "Sacha",
+          "s": 1580,
+          "e": 2220
+        },
+        {
+          "w": "prend",
+          "s": 2220,
+          "e": 2440
+        },
+        {
+          "w": "la",
+          "s": 2440,
+          "e": 2620
+        },
+        {
+          "w": "petite",
+          "s": 2620,
+          "e": 2880
+        },
+        {
+          "w": "brosse.",
+          "s": 2880,
+          "e": 3420
+        },
+        {
+          "w": "Il",
+          "s": 3940,
+          "e": 4100
+        },
+        {
+          "w": "chante",
+          "s": 4100,
+          "e": 4320
+        },
+        {
+          "w": "tout",
+          "s": 4320,
+          "e": 4420
+        },
+        {
+          "w": "bas",
+          "s": 4420,
+          "e": 4560
+        },
+        {
+          "w": "pour",
+          "s": 4560,
+          "e": 4740
+        },
+        {
+          "w": "que",
+          "s": 4740,
+          "e": 4840
+        },
+        {
+          "w": "le",
+          "s": 4840,
+          "e": 4940
+        },
+        {
+          "w": "travail",
+          "s": 4940,
+          "e": 5220
+        },
+        {
+          "w": "soit",
+          "s": 5220,
+          "e": 5420
+        },
+        {
+          "w": "léger.",
+          "s": 5420,
+          "e": 5680
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "sacha_mamie/audio/p07.mp3",
+      "durationMs": 8777,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Mamie le serre, tu as un cœur de gardien. Sacha rougite sous son pelage orange. Le gilet vert est un peu poussiéreux, mais c'est le même.",
+      "words": [
+        {
+          "w": "Mamie",
+          "s": 0,
+          "e": 400
+        },
+        {
+          "w": "le",
+          "s": 400,
+          "e": 580
+        },
+        {
+          "w": "serre.",
+          "s": 580,
+          "e": 1000
+        },
+        {
+          "w": "«",
+          "s": 1000,
+          "e": 1640
+        },
+        {
+          "w": "Tu",
+          "s": 1640,
+          "e": 1820
+        },
+        {
+          "w": "as",
+          "s": 1820,
+          "e": 1960
+        },
+        {
+          "w": "un",
+          "s": 1960,
+          "e": 2220
+        },
+        {
+          "w": "cœur",
+          "s": 2220,
+          "e": 2400
+        },
+        {
+          "w": "de",
+          "s": 2400,
+          "e": 2600
+        },
+        {
+          "w": "gardien.",
+          "s": 2600,
+          "e": 3060
+        },
+        {
+          "w": "»",
+          "s": 3060,
+          "e": 3640
+        },
+        {
+          "w": "Sacha",
+          "s": 3640,
+          "e": 4140
+        },
+        {
+          "w": "rougit",
+          "s": 4140,
+          "e": 4500
+        },
+        {
+          "w": "sous",
+          "s": 4500,
+          "e": 4680
+        },
+        {
+          "w": "son",
+          "s": 4680,
+          "e": 4940
+        },
+        {
+          "w": "pelage",
+          "s": 4940,
+          "e": 5280
+        },
+        {
+          "w": "orange.",
+          "s": 5280,
+          "e": 5600
+        },
+        {
+          "w": "Le",
+          "s": 5940,
+          "e": 6300
+        },
+        {
+          "w": "gilet",
+          "s": 6300,
+          "e": 6580
+        },
+        {
+          "w": "vert",
+          "s": 6580,
+          "e": 6720
+        },
+        {
+          "w": "est",
+          "s": 6720,
+          "e": 6860
+        },
+        {
+          "w": "un",
+          "s": 6860,
+          "e": 7000
+        },
+        {
+          "w": "peu",
+          "s": 7000,
+          "e": 7080
+        },
+        {
+          "w": "poussiéreux,",
+          "s": 7080,
+          "e": 7680
+        },
+        {
+          "w": "mais",
+          "s": 7780,
+          "e": 8020
+        },
+        {
+          "w": "c'est",
+          "s": 8020,
+          "e": 8180
+        },
+        {
+          "w": "le",
+          "s": 8180,
+          "e": 8280
+        },
+        {
+          "w": "même.",
+          "s": 8280,
+          "e": 8540
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "sacha_mamie/audio/p08.mp3",
+      "durationMs": 2926,
+      "matchRatio": 0.714,
+      "precision": 0.714,
+      "missing": [
+        "aider",
+        "pres"
+      ],
+      "extra": [
+        "aideur",
+        "pret"
+      ],
+      "transcript": "Aideur, c'est rester prêt. Mot magique.",
+      "words": [
+        {
+          "w": "Aider,",
+          "s": 0,
+          "e": 600
+        },
+        {
+          "w": "c'est",
+          "s": 600,
+          "e": 700
+        },
+        {
+          "w": "rester",
+          "s": 700,
+          "e": 940
+        },
+        {
+          "w": "près.",
+          "s": 940,
+          "e": 1840
+        },
+        {
+          "w": "Mot",
+          "s": 1840,
+          "e": 2100
+        },
+        {
+          "w": "magique…",
+          "s": 2100,
+          "e": 2620
+        }
+      ]
+    }
+  ]
+}

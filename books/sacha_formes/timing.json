@@ -1,0 +1,827 @@
+{
+  "bookId": "ms_sacha_formes",
+  "language": "fr",
+  "title": "Sacha et les formes",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "sacha_formes/audio/p01.mp3",
+      "durationMs": 7027,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Sacha cherche des formes. D'abord le rond. Son assiette est ronde. La lune, le soir, est ronde aussi.",
+      "words": [
+        {
+          "w": "Sacha",
+          "s": 0,
+          "e": 440
+        },
+        {
+          "w": "cherche",
+          "s": 440,
+          "e": 720
+        },
+        {
+          "w": "des",
+          "s": 720,
+          "e": 880
+        },
+        {
+          "w": "formes.",
+          "s": 880,
+          "e": 1400
+        },
+        {
+          "w": "D'abord",
+          "s": 1460,
+          "e": 2100
+        },
+        {
+          "w": "le",
+          "s": 2100,
+          "e": 2300
+        },
+        {
+          "w": "rond.",
+          "s": 2300,
+          "e": 2480
+        },
+        {
+          "w": "Son",
+          "s": 2700,
+          "e": 3060
+        },
+        {
+          "w": "assiette",
+          "s": 3060,
+          "e": 3540
+        },
+        {
+          "w": "est",
+          "s": 3540,
+          "e": 3680
+        },
+        {
+          "w": "ronde.",
+          "s": 3680,
+          "e": 3960
+        },
+        {
+          "w": "La",
+          "s": 4200,
+          "e": 4600
+        },
+        {
+          "w": "lune,",
+          "s": 4600,
+          "e": 4920
+        },
+        {
+          "w": "le",
+          "s": 5020,
+          "e": 5360
+        },
+        {
+          "w": "soir,",
+          "s": 5360,
+          "e": 5700
+        },
+        {
+          "w": "est",
+          "s": 5920,
+          "e": 6160
+        },
+        {
+          "w": "ronde",
+          "s": 6160,
+          "e": 6380
+        },
+        {
+          "w": "aussi.",
+          "s": 6380,
+          "e": 6680
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "sacha_formes/audio/p02.mp3",
+      "durationMs": 7654,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le carré a quatre côtés pareils. La fenêtre de la cuisine est un carré. Sacha pose la patte sur chaque coin.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "carré",
+          "s": 160,
+          "e": 540
+        },
+        {
+          "w": "a",
+          "s": 540,
+          "e": 680
+        },
+        {
+          "w": "quatre",
+          "s": 680,
+          "e": 860
+        },
+        {
+          "w": "côtés",
+          "s": 860,
+          "e": 1180
+        },
+        {
+          "w": "pareils.",
+          "s": 1180,
+          "e": 1600
+        },
+        {
+          "w": "La",
+          "s": 1860,
+          "e": 2280
+        },
+        {
+          "w": "fenêtre",
+          "s": 2280,
+          "e": 2660
+        },
+        {
+          "w": "de",
+          "s": 2660,
+          "e": 2820
+        },
+        {
+          "w": "la",
+          "s": 2820,
+          "e": 2960
+        },
+        {
+          "w": "cuisine",
+          "s": 2960,
+          "e": 3340
+        },
+        {
+          "w": "est",
+          "s": 3340,
+          "e": 3660
+        },
+        {
+          "w": "un",
+          "s": 3660,
+          "e": 3820
+        },
+        {
+          "w": "carré.",
+          "s": 3820,
+          "e": 4160
+        },
+        {
+          "w": "Sacha",
+          "s": 4660,
+          "e": 5300
+        },
+        {
+          "w": "pose",
+          "s": 5300,
+          "e": 5640
+        },
+        {
+          "w": "la",
+          "s": 5640,
+          "e": 5980
+        },
+        {
+          "w": "patte",
+          "s": 5980,
+          "e": 6460
+        },
+        {
+          "w": "sur",
+          "s": 6460,
+          "e": 6660
+        },
+        {
+          "w": "chaque",
+          "s": 6660,
+          "e": 6940
+        },
+        {
+          "w": "coin.",
+          "s": 6940,
+          "e": 7360
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "sacha_formes/audio/p03.mp3",
+      "durationMs": 6870,
+      "matchRatio": 0.941,
+      "precision": 0.941,
+      "missing": [
+        "nichoir"
+      ],
+      "extra": [
+        "unifoir"
+      ],
+      "transcript": "Le toit d'unifoir est un triangle, trois côtés. Sacha les comptes tout bas, un, deux, trois.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "toit",
+          "s": 140,
+          "e": 480
+        },
+        {
+          "w": "du",
+          "s": 480,
+          "e": 600
+        },
+        {
+          "w": "nichoir",
+          "s": 600,
+          "e": 1180
+        },
+        {
+          "w": "est",
+          "s": 1180,
+          "e": 1420
+        },
+        {
+          "w": "un",
+          "s": 1420,
+          "e": 1540
+        },
+        {
+          "w": "triangle.",
+          "s": 1540,
+          "e": 2140
+        },
+        {
+          "w": "Trois",
+          "s": 2320,
+          "e": 2720
+        },
+        {
+          "w": "côtés.",
+          "s": 2720,
+          "e": 3200
+        },
+        {
+          "w": "Sacha",
+          "s": 3580,
+          "e": 4060
+        },
+        {
+          "w": "les",
+          "s": 4060,
+          "e": 4180
+        },
+        {
+          "w": "compte",
+          "s": 4180,
+          "e": 4560
+        },
+        {
+          "w": "tout",
+          "s": 4560,
+          "e": 4680
+        },
+        {
+          "w": "bas",
+          "s": 4680,
+          "e": 4920
+        },
+        {
+          "w": ":",
+          "s": 4920,
+          "e": 5440
+        },
+        {
+          "w": "un,",
+          "s": 5440,
+          "e": 5640
+        },
+        {
+          "w": "deux,",
+          "s": 5840,
+          "e": 6140
+        },
+        {
+          "w": "trois.",
+          "s": 6420,
+          "e": 6580
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "sacha_formes/audio/p04.mp3",
+      "durationMs": 6870,
+      "matchRatio": 1.0,
+      "precision": 0.952,
+      "missing": [],
+      "extra": [
+        "et"
+      ],
+      "transcript": "Avec trois blocs, Sacha construit une maison. Un carré pour le mur, un triangle pour le toit. Et elle tient debout !",
+      "words": [
+        {
+          "w": "Avec",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "trois",
+          "s": 180,
+          "e": 400
+        },
+        {
+          "w": "blocs,",
+          "s": 400,
+          "e": 780
+        },
+        {
+          "w": "Sacha",
+          "s": 1260,
+          "e": 1600
+        },
+        {
+          "w": "construit",
+          "s": 1600,
+          "e": 1960
+        },
+        {
+          "w": "une",
+          "s": 1960,
+          "e": 2060
+        },
+        {
+          "w": "maison.",
+          "s": 2060,
+          "e": 2320
+        },
+        {
+          "w": "Un",
+          "s": 2580,
+          "e": 3060
+        },
+        {
+          "w": "carré",
+          "s": 3060,
+          "e": 3300
+        },
+        {
+          "w": "pour",
+          "s": 3300,
+          "e": 3440
+        },
+        {
+          "w": "le",
+          "s": 3440,
+          "e": 3580
+        },
+        {
+          "w": "mur,",
+          "s": 3580,
+          "e": 3820
+        },
+        {
+          "w": "un",
+          "s": 4080,
+          "e": 4260
+        },
+        {
+          "w": "triangle",
+          "s": 4260,
+          "e": 4620
+        },
+        {
+          "w": "pour",
+          "s": 4620,
+          "e": 4800
+        },
+        {
+          "w": "le",
+          "s": 4800,
+          "e": 4920
+        },
+        {
+          "w": "toit.",
+          "s": 4920,
+          "e": 5140
+        },
+        {
+          "w": "Elle",
+          "s": 5720,
+          "e": 5860
+        },
+        {
+          "w": "tient",
+          "s": 5860,
+          "e": 6220
+        },
+        {
+          "w": "debout.",
+          "s": 6220,
+          "e": 6700
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "sacha_formes/audio/p05.mp3",
+      "durationMs": 6870,
+      "matchRatio": 0.944,
+      "precision": 1.0,
+      "missing": [
+        "mamie"
+      ],
+      "extra": [],
+      "transcript": "Le fromage est un triangle. Sacha rite. Je mange une forme. Il en laisse la moitié pourISH.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "fromage",
+          "s": 160,
+          "e": 600
+        },
+        {
+          "w": "est",
+          "s": 600,
+          "e": 740
+        },
+        {
+          "w": "un",
+          "s": 740,
+          "e": 900
+        },
+        {
+          "w": "triangle.",
+          "s": 900,
+          "e": 1380
+        },
+        {
+          "w": "Sacha",
+          "s": 1900,
+          "e": 2540
+        },
+        {
+          "w": "rit",
+          "s": 2540,
+          "e": 2780
+        },
+        {
+          "w": ":",
+          "s": 2780,
+          "e": 3000
+        },
+        {
+          "w": "«",
+          "s": 3000,
+          "e": 3220
+        },
+        {
+          "w": "Je",
+          "s": 3220,
+          "e": 3720
+        },
+        {
+          "w": "mange",
+          "s": 3720,
+          "e": 4040
+        },
+        {
+          "w": "une",
+          "s": 4040,
+          "e": 4260
+        },
+        {
+          "w": "forme",
+          "s": 4260,
+          "e": 4640
+        },
+        {
+          "w": "!",
+          "s": 4640,
+          "e": 4750
+        },
+        {
+          "w": "»",
+          "s": 4750,
+          "e": 4860
+        },
+        {
+          "w": "Il",
+          "s": 4860,
+          "e": 5220
+        },
+        {
+          "w": "en",
+          "s": 5220,
+          "e": 5360
+        },
+        {
+          "w": "laisse",
+          "s": 5360,
+          "e": 5660
+        },
+        {
+          "w": "la",
+          "s": 5660,
+          "e": 5840
+        },
+        {
+          "w": "moitié",
+          "s": 5840,
+          "e": 6140
+        },
+        {
+          "w": "pour",
+          "s": 6140,
+          "e": 6480
+        },
+        {
+          "w": "mamie.",
+          "s": 6480,
+          "e": 6870
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "sacha_formes/audio/p06.mp3",
+      "durationMs": 8673,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Il dessine un rond soleil, un carré maison, un triangle toit. Mamie reconnaît le jardin.",
+      "words": [
+        {
+          "w": "Il",
+          "s": 0,
+          "e": 200
+        },
+        {
+          "w": "dessine",
+          "s": 200,
+          "e": 740
+        },
+        {
+          "w": ":",
+          "s": 740,
+          "e": 800
+        },
+        {
+          "w": "un",
+          "s": 740,
+          "e": 1500
+        },
+        {
+          "w": "rond",
+          "s": 1500,
+          "e": 1760
+        },
+        {
+          "w": "soleil,",
+          "s": 1760,
+          "e": 2420
+        },
+        {
+          "w": "un",
+          "s": 2620,
+          "e": 2880
+        },
+        {
+          "w": "carré",
+          "s": 2880,
+          "e": 3380
+        },
+        {
+          "w": "maison,",
+          "s": 3380,
+          "e": 3700
+        },
+        {
+          "w": "un",
+          "s": 4120,
+          "e": 4520
+        },
+        {
+          "w": "triangle",
+          "s": 4520,
+          "e": 5140
+        },
+        {
+          "w": "toit.",
+          "s": 5140,
+          "e": 5560
+        },
+        {
+          "w": "Mamie",
+          "s": 6120,
+          "e": 6940
+        },
+        {
+          "w": "reconnaît",
+          "s": 6940,
+          "e": 7880
+        },
+        {
+          "w": "le",
+          "s": 7880,
+          "e": 8020
+        },
+        {
+          "w": "jardin.",
+          "s": 8020,
+          "e": 8500
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "sacha_formes/audio/p07.mp3",
+      "durationMs": 8464,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Déhors, Sacha voit encore la roue ronde de la brouette, la porte carrée, le toit pointu. Les formes sont partout.",
+      "words": [
+        {
+          "w": "Dehors,",
+          "s": 0,
+          "e": 440
+        },
+        {
+          "w": "Sacha",
+          "s": 880,
+          "e": 1160
+        },
+        {
+          "w": "voit",
+          "s": 1160,
+          "e": 1360
+        },
+        {
+          "w": "encore",
+          "s": 1360,
+          "e": 1780
+        },
+        {
+          "w": ":",
+          "s": 1780,
+          "e": 1840
+        },
+        {
+          "w": "la",
+          "s": 1780,
+          "e": 2440
+        },
+        {
+          "w": "roue",
+          "s": 2440,
+          "e": 2700
+        },
+        {
+          "w": "ronde",
+          "s": 2700,
+          "e": 2880
+        },
+        {
+          "w": "de",
+          "s": 2880,
+          "e": 3000
+        },
+        {
+          "w": "la",
+          "s": 3000,
+          "e": 3140
+        },
+        {
+          "w": "brouette,",
+          "s": 3140,
+          "e": 3560
+        },
+        {
+          "w": "la",
+          "s": 3840,
+          "e": 4140
+        },
+        {
+          "w": "porte",
+          "s": 4140,
+          "e": 4400
+        },
+        {
+          "w": "carrée,",
+          "s": 4400,
+          "e": 4840
+        },
+        {
+          "w": "le",
+          "s": 5240,
+          "e": 5380
+        },
+        {
+          "w": "toit",
+          "s": 5380,
+          "e": 5580
+        },
+        {
+          "w": "pointu.",
+          "s": 5580,
+          "e": 6000
+        },
+        {
+          "w": "Les",
+          "s": 6220,
+          "e": 6700
+        },
+        {
+          "w": "formes",
+          "s": 6700,
+          "e": 7340
+        },
+        {
+          "w": "sont",
+          "s": 7340,
+          "e": 7660
+        },
+        {
+          "w": "partout.",
+          "s": 7660,
+          "e": 8160
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "sacha_formes/audio/p08.mp3",
+      "durationMs": 3709,
+      "matchRatio": 0.857,
+      "precision": 0.857,
+      "missing": [
+        "regarder"
+      ],
+      "extra": [
+        "regardez"
+      ],
+      "transcript": "Regardez, c'est déjà apprendre mot magique.",
+      "words": [
+        {
+          "w": "Regarder,",
+          "s": 0,
+          "e": 1220
+        },
+        {
+          "w": "c'est",
+          "s": 1220,
+          "e": 1440
+        },
+        {
+          "w": "déjà",
+          "s": 1440,
+          "e": 1640
+        },
+        {
+          "w": "apprendre.",
+          "s": 1640,
+          "e": 2120
+        },
+        {
+          "w": "Mot",
+          "s": 2120,
+          "e": 2980
+        },
+        {
+          "w": "magique…",
+          "s": 2980,
+          "e": 3440
+        }
+      ]
+    }
+  ]
+}

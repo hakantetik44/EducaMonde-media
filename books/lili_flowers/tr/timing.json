@@ -1,0 +1,1029 @@
+{
+  "bookId": "ms_lili_flowers",
+  "language": "tr",
+  "title": "Çiçek Partisi",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "lili_flowers/tr/audio/p01.mp3",
+      "durationMs": 14524,
+      "matchRatio": 1.0,
+      "text": "İlkbahar geldi! Minik tavşan Lili çayırında büyük bir parti ister. Bütün çiçeklerin parlak olmasını ister. Ama her şeyi yalnız hazırlamaktadır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İlkbahar",
+          "s": 108,
+          "e": 762
+        },
+        {
+          "w": "geldi!",
+          "s": 762,
+          "e": 1299
+        },
+        {
+          "w": "Minik",
+          "s": 2529,
+          "e": 2848
+        },
+        {
+          "w": "tavşan",
+          "s": 2863,
+          "e": 3429
+        },
+        {
+          "w": "Lili",
+          "s": 3430,
+          "e": 3706
+        },
+        {
+          "w": "çayırında",
+          "s": 3706,
+          "e": 4331
+        },
+        {
+          "w": "büyük",
+          "s": 4331,
+          "e": 4650
+        },
+        {
+          "w": "bir",
+          "s": 4651,
+          "e": 4767
+        },
+        {
+          "w": "parti",
+          "s": 4781,
+          "e": 5231
+        },
+        {
+          "w": "ister.",
+          "s": 5232,
+          "e": 5784
+        },
+        {
+          "w": "Bütün",
+          "s": 6976,
+          "e": 7353
+        },
+        {
+          "w": "çiçeklerin",
+          "s": 7354,
+          "e": 8037
+        },
+        {
+          "w": "parlak",
+          "s": 8037,
+          "e": 8487
+        },
+        {
+          "w": "olmasını",
+          "s": 8502,
+          "e": 9039
+        },
+        {
+          "w": "ister.",
+          "s": 9040,
+          "e": 9592
+        },
+        {
+          "w": "Ama",
+          "s": 10843,
+          "e": 11090
+        },
+        {
+          "w": "her",
+          "s": 11090,
+          "e": 11380
+        },
+        {
+          "w": "şeyi",
+          "s": 11380,
+          "e": 11743
+        },
+        {
+          "w": "yalnız",
+          "s": 11744,
+          "e": 12209
+        },
+        {
+          "w": "hazırlamaktadır.",
+          "s": 12209,
+          "e": 13284
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "lili_flowers/tr/audio/p02.mp3",
+      "durationMs": 13923,
+      "matchRatio": 1.0,
+      "text": "Lili mavi sulama kabıyla çiçekleri sulamaya başlar. \"Ah canım, yorucu!\" diye iç çeker. Birdenbire vızıltı: arkadaşı Bombus!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Lili",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "mavi",
+          "s": 427,
+          "e": 833
+        },
+        {
+          "w": "sulama",
+          "s": 834,
+          "e": 1255
+        },
+        {
+          "w": "kabıyla",
+          "s": 1270,
+          "e": 1749
+        },
+        {
+          "w": "çiçekleri",
+          "s": 1765,
+          "e": 2404
+        },
+        {
+          "w": "sulamaya",
+          "s": 2404,
+          "e": 2912
+        },
+        {
+          "w": "başlar.",
+          "s": 2913,
+          "e": 3494
+        },
+        {
+          "w": "\"Ah",
+          "s": 4796,
+          "e": 4970
+        },
+        {
+          "w": "canım,",
+          "s": 5029,
+          "e": 5508
+        },
+        {
+          "w": "yorucu!\"",
+          "s": 5712,
+          "e": 6278
+        },
+        {
+          "w": "diye",
+          "s": 7485,
+          "e": 7862
+        },
+        {
+          "w": "iç",
+          "s": 7877,
+          "e": 8095
+        },
+        {
+          "w": "çeker.",
+          "s": 8139,
+          "e": 8662
+        },
+        {
+          "w": "Birdenbire",
+          "s": 9869,
+          "e": 10581
+        },
+        {
+          "w": "vızıltı:",
+          "s": 10581,
+          "e": 11162
+        },
+        {
+          "w": "arkadaşı",
+          "s": 11424,
+          "e": 12034
+        },
+        {
+          "w": "Bombus!",
+          "s": 12034,
+          "e": 12673
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "lili_flowers/tr/audio/p03.mp3",
+      "durationMs": 14864,
+      "matchRatio": 1.0,
+      "text": "\"Üzülme Lili! Arılar sana yardım edecek!\" der Bombus. Bir sürü arı çiçekleri uyandırmaya gelir. Bir anda çayır bin ışıkla parlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "\"Üzülme",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "Lili!",
+          "s": 587,
+          "e": 1008
+        },
+        {
+          "w": "Arılar",
+          "s": 2209,
+          "e": 2703
+        },
+        {
+          "w": "sana",
+          "s": 2703,
+          "e": 3022
+        },
+        {
+          "w": "yardım",
+          "s": 3023,
+          "e": 3473
+        },
+        {
+          "w": "edecek!\"",
+          "s": 3473,
+          "e": 3952
+        },
+        {
+          "w": "der",
+          "s": 5232,
+          "e": 5580
+        },
+        {
+          "w": "Bombus.",
+          "s": 5581,
+          "e": 6220
+        },
+        {
+          "w": "Bir",
+          "s": 7412,
+          "e": 7688
+        },
+        {
+          "w": "sürü",
+          "s": 7688,
+          "e": 8022
+        },
+        {
+          "w": "arı",
+          "s": 8023,
+          "e": 8284
+        },
+        {
+          "w": "çiçekleri",
+          "s": 8284,
+          "e": 8923
+        },
+        {
+          "w": "uyandırmaya",
+          "s": 8924,
+          "e": 9723
+        },
+        {
+          "w": "gelir.",
+          "s": 9723,
+          "e": 10173
+        },
+        {
+          "w": "Bir",
+          "s": 11366,
+          "e": 11613
+        },
+        {
+          "w": "anda",
+          "s": 11613,
+          "e": 11990
+        },
+        {
+          "w": "çayır",
+          "s": 12005,
+          "e": 12382
+        },
+        {
+          "w": "bin",
+          "s": 12383,
+          "e": 12601
+        },
+        {
+          "w": "ışıkla",
+          "s": 12601,
+          "e": 13051
+        },
+        {
+          "w": "parlar.",
+          "s": 13052,
+          "e": 13589
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "lili_flowers/tr/audio/p04.mp3",
+      "durationMs": 13296,
+      "matchRatio": 1.0,
+      "text": "Bay Kunduz da büyük dişleriyle gelir. Patikadaki kuru dalları toplar. \"Partin için her şeyi temizlerim!\" diye nazikçe teklif eder.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bay",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "Kunduz",
+          "s": 413,
+          "e": 863
+        },
+        {
+          "w": "da",
+          "s": 863,
+          "e": 1008
+        },
+        {
+          "w": "büyük",
+          "s": 1009,
+          "e": 1328
+        },
+        {
+          "w": "dişleriyle",
+          "s": 1343,
+          "e": 2026
+        },
+        {
+          "w": "gelir.",
+          "s": 2026,
+          "e": 2462
+        },
+        {
+          "w": "Patikadaki",
+          "s": 3662,
+          "e": 4359
+        },
+        {
+          "w": "kuru",
+          "s": 4375,
+          "e": 4636
+        },
+        {
+          "w": "dalları",
+          "s": 4636,
+          "e": 5130
+        },
+        {
+          "w": "toplar.",
+          "s": 5130,
+          "e": 5667
+        },
+        {
+          "w": "\"Partin",
+          "s": 6889,
+          "e": 7397
+        },
+        {
+          "w": "için",
+          "s": 7398,
+          "e": 7703
+        },
+        {
+          "w": "her",
+          "s": 7703,
+          "e": 8037
+        },
+        {
+          "w": "şeyi",
+          "s": 8037,
+          "e": 8327
+        },
+        {
+          "w": "temizlerim!\"",
+          "s": 8328,
+          "e": 9069
+        },
+        {
+          "w": "diye",
+          "s": 10290,
+          "e": 10595
+        },
+        {
+          "w": "nazikçe",
+          "s": 10595,
+          "e": 11147
+        },
+        {
+          "w": "teklif",
+          "s": 11148,
+          "e": 11627
+        },
+        {
+          "w": "eder.",
+          "s": 11627,
+          "e": 12048
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "lili_flowers/tr/audio/p05.mp3",
+      "durationMs": 12408,
+      "matchRatio": 1.0,
+      "text": "Uğur böcekleri gül çalılarına bakar. Kuşlar dalları renkli kurdelelerle süsler. Bütün hayvanların neşeyle birlikte çalışması harika.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Uğur",
+          "s": 108,
+          "e": 326
+        },
+        {
+          "w": "böcekleri",
+          "s": 355,
+          "e": 1009
+        },
+        {
+          "w": "gül",
+          "s": 1009,
+          "e": 1285
+        },
+        {
+          "w": "çalılarına",
+          "s": 1285,
+          "e": 1910
+        },
+        {
+          "w": "bakar.",
+          "s": 1910,
+          "e": 2389
+        },
+        {
+          "w": "Kuşlar",
+          "s": 3677,
+          "e": 4171
+        },
+        {
+          "w": "dalları",
+          "s": 4171,
+          "e": 4679
+        },
+        {
+          "w": "renkli",
+          "s": 4680,
+          "e": 5116
+        },
+        {
+          "w": "kurdelelerle",
+          "s": 5130,
+          "e": 5943
+        },
+        {
+          "w": "süsler.",
+          "s": 5944,
+          "e": 6539
+        },
+        {
+          "w": "Bütün",
+          "s": 7761,
+          "e": 8109
+        },
+        {
+          "w": "hayvanların",
+          "s": 8110,
+          "e": 8909
+        },
+        {
+          "w": "neşeyle",
+          "s": 8909,
+          "e": 9432
+        },
+        {
+          "w": "birlikte",
+          "s": 9433,
+          "e": 9898
+        },
+        {
+          "w": "çalışması",
+          "s": 9898,
+          "e": 10523
+        },
+        {
+          "w": "harika.",
+          "s": 10523,
+          "e": 11089
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "lili_flowers/tr/audio/p06.mp3",
+      "durationMs": 14838,
+      "matchRatio": 1.0,
+      "text": "Ama güneş yakıyor! Çiçekler çok sıcak. Büyük Fil gelir. Kulaklarını dev şemsiye gibi kullanır. Ah — sonunda gölgede dinlenebilirler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ama",
+          "s": 108,
+          "e": 355
+        },
+        {
+          "w": "güneş",
+          "s": 355,
+          "e": 805
+        },
+        {
+          "w": "yakıyor!",
+          "s": 805,
+          "e": 1371
+        },
+        {
+          "w": "Çiçekler",
+          "s": 2645,
+          "e": 3328
+        },
+        {
+          "w": "çok",
+          "s": 3343,
+          "e": 3590
+        },
+        {
+          "w": "sıcak.",
+          "s": 3590,
+          "e": 4055
+        },
+        {
+          "w": "Büyük",
+          "s": 5290,
+          "e": 5653
+        },
+        {
+          "w": "Fil",
+          "s": 5654,
+          "e": 5930
+        },
+        {
+          "w": "gelir.",
+          "s": 5930,
+          "e": 6366
+        },
+        {
+          "w": "Kulaklarını",
+          "s": 7543,
+          "e": 8197
+        },
+        {
+          "w": "dev",
+          "s": 8197,
+          "e": 8458
+        },
+        {
+          "w": "şemsiye",
+          "s": 8459,
+          "e": 9054
+        },
+        {
+          "w": "gibi",
+          "s": 9055,
+          "e": 9287
+        },
+        {
+          "w": "kullanır.",
+          "s": 9302,
+          "e": 9927
+        },
+        {
+          "w": "Ah",
+          "s": 11148,
+          "e": 11336
+        },
+        {
+          "w": "—",
+          "s": 11336,
+          "e": 11424
+        },
+        {
+          "w": "sonunda",
+          "s": 11424,
+          "e": 11947
+        },
+        {
+          "w": "gölgede",
+          "s": 11947,
+          "e": 12499
+        },
+        {
+          "w": "dinlenebilirler.",
+          "s": 12500,
+          "e": 13575
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "lili_flowers/tr/audio/p07.mp3",
+      "durationMs": 13401,
+      "matchRatio": 1.0,
+      "text": "Parti başlayabilir! Fındıklı kekler ve çilek suyu var. Ateş böcekleri küçük ışıklarıyla gelir. Akşam olunca çayırı aydınlatırlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Parti",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "başlayabilir!",
+          "s": 529,
+          "e": 1415
+        },
+        {
+          "w": "Fındıklı",
+          "s": 2572,
+          "e": 3095
+        },
+        {
+          "w": "kekler",
+          "s": 3095,
+          "e": 3647
+        },
+        {
+          "w": "ve",
+          "s": 3648,
+          "e": 3793
+        },
+        {
+          "w": "çilek",
+          "s": 3808,
+          "e": 4156
+        },
+        {
+          "w": "suyu",
+          "s": 4156,
+          "e": 4475
+        },
+        {
+          "w": "var.",
+          "s": 4476,
+          "e": 4781
+        },
+        {
+          "w": "Ateş",
+          "s": 6031,
+          "e": 6408
+        },
+        {
+          "w": "böcekleri",
+          "s": 6409,
+          "e": 7034
+        },
+        {
+          "w": "küçük",
+          "s": 7049,
+          "e": 7397
+        },
+        {
+          "w": "ışıklarıyla",
+          "s": 7398,
+          "e": 8139
+        },
+        {
+          "w": "gelir.",
+          "s": 8139,
+          "e": 8589
+        },
+        {
+          "w": "Akşam",
+          "s": 9752,
+          "e": 10217
+        },
+        {
+          "w": "olunca",
+          "s": 10218,
+          "e": 10624
+        },
+        {
+          "w": "çayırı",
+          "s": 10625,
+          "e": 11046
+        },
+        {
+          "w": "aydınlatırlar.",
+          "s": 11046,
+          "e": 12092
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "lili_flowers/tr/audio/p08.mp3",
+      "durationMs": 13140,
+      "matchRatio": 1.0,
+      "text": "Lili sesini yükseltir: \"Tüm arkadaşlarıma teşekkürler! Birlikte muhteşem iş çıkardık!\" Herkes çok düzenli minik tavşan Lili'yi alkışlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Lili",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "sesini",
+          "s": 384,
+          "e": 820
+        },
+        {
+          "w": "yükseltir:",
+          "s": 820,
+          "e": 1561
+        },
+        {
+          "w": "\"Tüm",
+          "s": 1808,
+          "e": 2098
+        },
+        {
+          "w": "arkadaşlarıma",
+          "s": 2113,
+          "e": 2985
+        },
+        {
+          "w": "teşekkürler!",
+          "s": 2986,
+          "e": 3872
+        },
+        {
+          "w": "Birlikte",
+          "s": 5087,
+          "e": 5668
+        },
+        {
+          "w": "muhteşem",
+          "s": 5668,
+          "e": 6307
+        },
+        {
+          "w": "iş",
+          "s": 6337,
+          "e": 6540
+        },
+        {
+          "w": "çıkardık!\"",
+          "s": 6555,
+          "e": 7150
+        },
+        {
+          "w": "Herkes",
+          "s": 8561,
+          "e": 9113
+        },
+        {
+          "w": "çok",
+          "s": 9127,
+          "e": 9374
+        },
+        {
+          "w": "düzenli",
+          "s": 9375,
+          "e": 9912
+        },
+        {
+          "w": "minik",
+          "s": 9912,
+          "e": 10202
+        },
+        {
+          "w": "tavşan",
+          "s": 10218,
+          "e": 10770
+        },
+        {
+          "w": "Lili'yi",
+          "s": 10770,
+          "e": 11133
+        },
+        {
+          "w": "alkışlar.",
+          "s": 11133,
+          "e": 11845
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "lili_flowers/tr/audio/p09.mp3",
+      "durationMs": 15177,
+      "matchRatio": 1.0,
+      "text": "Kurbağalar nilüfer yapraklarında davul çalar. Müzik her yere yankılanır! Yıldızlar altında şarkı söyler ve dans ederler. En güzel ilkbahar partisi bu!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kurbağalar",
+          "s": 108,
+          "e": 776
+        },
+        {
+          "w": "nilüfer",
+          "s": 776,
+          "e": 1313
+        },
+        {
+          "w": "yapraklarında",
+          "s": 1314,
+          "e": 2171
+        },
+        {
+          "w": "davul",
+          "s": 2172,
+          "e": 2549
+        },
+        {
+          "w": "çalar.",
+          "s": 2550,
+          "e": 2986
+        },
+        {
+          "w": "Müzik",
+          "s": 4244,
+          "e": 4636
+        },
+        {
+          "w": "her",
+          "s": 4636,
+          "e": 4984
+        },
+        {
+          "w": "yere",
+          "s": 4985,
+          "e": 5290
+        },
+        {
+          "w": "yankılanır!",
+          "s": 5290,
+          "e": 6103
+        },
+        {
+          "w": "Yıldızlar",
+          "s": 7281,
+          "e": 7935
+        },
+        {
+          "w": "altında",
+          "s": 7936,
+          "e": 8488
+        },
+        {
+          "w": "şarkı",
+          "s": 8488,
+          "e": 8894
+        },
+        {
+          "w": "söyler",
+          "s": 8895,
+          "e": 9490
+        },
+        {
+          "w": "ve",
+          "s": 9520,
+          "e": 9665
+        },
+        {
+          "w": "dans",
+          "s": 9665,
+          "e": 10071
+        },
+        {
+          "w": "ederler.",
+          "s": 10072,
+          "e": 10697
+        },
+        {
+          "w": "En",
+          "s": 11933,
+          "e": 12078
+        },
+        {
+          "w": "güzel",
+          "s": 12151,
+          "e": 12572
+        },
+        {
+          "w": "ilkbahar",
+          "s": 12572,
+          "e": 13153
+        },
+        {
+          "w": "partisi",
+          "s": 13168,
+          "e": 13734
+        },
+        {
+          "w": "bu!",
+          "s": 13735,
+          "e": 13967
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "lili_flowers/tr/audio/p10.mp3",
+      "durationMs": 13740,
+      "matchRatio": 1.0,
+      "text": "Lili çiçekli çalıya yaslanarak nazikçe uyur. Gelecek yılki partiyi rüyasında görüyor. Bahçe sakin ve mutlu. İyi geceler Lili!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Lili",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "çiçekli",
+          "s": 413,
+          "e": 936
+        },
+        {
+          "w": "çalıya",
+          "s": 936,
+          "e": 1342
+        },
+        {
+          "w": "yaslanarak",
+          "s": 1343,
+          "e": 2084
+        },
+        {
+          "w": "nazikçe",
+          "s": 2113,
+          "e": 2650
+        },
+        {
+          "w": "uyur.",
+          "s": 2651,
+          "e": 3028
+        },
+        {
+          "w": "Gelecek",
+          "s": 4273,
+          "e": 4825
+        },
+        {
+          "w": "yılki",
+          "s": 4825,
+          "e": 5173
+        },
+        {
+          "w": "partiyi",
+          "s": 5188,
+          "e": 5725
+        },
+        {
+          "w": "rüyasında",
+          "s": 5726,
+          "e": 6452
+        },
+        {
+          "w": "görüyor.",
+          "s": 6453,
+          "e": 7005
+        },
+        {
+          "w": "Bahçe",
+          "s": 8255,
+          "e": 8705
+        },
+        {
+          "w": "sakin",
+          "s": 8720,
+          "e": 9301
+        },
+        {
+          "w": "ve",
+          "s": 9302,
+          "e": 9490
+        },
+        {
+          "w": "mutlu.",
+          "s": 9491,
+          "e": 9985
+        },
+        {
+          "w": "İyi",
+          "s": 11191,
+          "e": 11510
+        },
+        {
+          "w": "geceler",
+          "s": 11511,
+          "e": 12121
+        },
+        {
+          "w": "Lili!",
+          "s": 12122,
+          "e": 12499
+        }
+      ]
+    }
+  ]
+}

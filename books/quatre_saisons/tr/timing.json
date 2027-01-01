@@ -1,0 +1,779 @@
+{
+  "bookId": "ms_quatre_saisons",
+  "language": "tr",
+  "title": "Mevsimlerin Sırrı",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "quatre_saisons/tr/audio/p01.mp3",
+      "durationMs": 13453,
+      "matchRatio": 1.0,
+      "text": "Minik baykuş dalında uyanır. İlkbahar! Kiraz çiçekleri pembedir. Harika kokarlar. Doğa yavaşça uyanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Minik",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "baykuş",
+          "s": 442,
+          "e": 936
+        },
+        {
+          "w": "dalında",
+          "s": 936,
+          "e": 1401
+        },
+        {
+          "w": "uyanır.",
+          "s": 1401,
+          "e": 1953
+        },
+        {
+          "w": "İlkbahar!",
+          "s": 3197,
+          "e": 3880
+        },
+        {
+          "w": "Kiraz",
+          "s": 5101,
+          "e": 5507
+        },
+        {
+          "w": "çiçekleri",
+          "s": 5508,
+          "e": 6176
+        },
+        {
+          "w": "pembedir.",
+          "s": 6177,
+          "e": 6918
+        },
+        {
+          "w": "Harika",
+          "s": 8125,
+          "e": 8691
+        },
+        {
+          "w": "kokarlar.",
+          "s": 8706,
+          "e": 9476
+        },
+        {
+          "w": "Doğa",
+          "s": 10726,
+          "e": 11045
+        },
+        {
+          "w": "yavaşça",
+          "s": 11046,
+          "e": 11641
+        },
+        {
+          "w": "uyanır.",
+          "s": 11642,
+          "e": 12179
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "quatre_saisons/tr/audio/p02.mp3",
+      "durationMs": 16771,
+      "matchRatio": 1.0,
+      "text": "Sonra yaz gelir. Büyük güneşin altında çok sıcaktır. Minik baykuş yeşil yaprakların arasına saklanır. Gölgede kalır. Kelebekler mavi gökyüzünde dans eder.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sonra",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "yaz",
+          "s": 587,
+          "e": 964
+        },
+        {
+          "w": "gelir.",
+          "s": 965,
+          "e": 1401
+        },
+        {
+          "w": "Büyük",
+          "s": 2616,
+          "e": 2950
+        },
+        {
+          "w": "güneşin",
+          "s": 2965,
+          "e": 3444
+        },
+        {
+          "w": "altında",
+          "s": 3444,
+          "e": 4039
+        },
+        {
+          "w": "çok",
+          "s": 4055,
+          "e": 4302
+        },
+        {
+          "w": "sıcaktır.",
+          "s": 4302,
+          "e": 5014
+        },
+        {
+          "w": "Minik",
+          "s": 6235,
+          "e": 6554
+        },
+        {
+          "w": "baykuş",
+          "s": 6569,
+          "e": 7121
+        },
+        {
+          "w": "yeşil",
+          "s": 7122,
+          "e": 7543
+        },
+        {
+          "w": "yaprakların",
+          "s": 7543,
+          "e": 8269
+        },
+        {
+          "w": "arasına",
+          "s": 8270,
+          "e": 8720
+        },
+        {
+          "w": "saklanır.",
+          "s": 8720,
+          "e": 9403
+        },
+        {
+          "w": "Gölgede",
+          "s": 10610,
+          "e": 11191
+        },
+        {
+          "w": "kalır.",
+          "s": 11206,
+          "e": 11642
+        },
+        {
+          "w": "Kelebekler",
+          "s": 12848,
+          "e": 13589
+        },
+        {
+          "w": "mavi",
+          "s": 13590,
+          "e": 13996
+        },
+        {
+          "w": "gökyüzünde",
+          "s": 13997,
+          "e": 14680
+        },
+        {
+          "w": "dans",
+          "s": 14680,
+          "e": 15072
+        },
+        {
+          "w": "eder.",
+          "s": 15072,
+          "e": 15478
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "quatre_saisons/tr/audio/p03.mp3",
+      "durationMs": 13322,
+      "matchRatio": 1.0,
+      "text": "Rüzgâr daha sert eser. Sonbahar! Yapraklar turuncu, kırmızı ve sarı olur. Ağaçtan renkli küçük hediyeler gibi düşerler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Rüzgâr",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "daha",
+          "s": 747,
+          "e": 1052
+        },
+        {
+          "w": "sert",
+          "s": 1052,
+          "e": 1429
+        },
+        {
+          "w": "eser.",
+          "s": 1445,
+          "e": 1895
+        },
+        {
+          "w": "Sonbahar!",
+          "s": 3139,
+          "e": 3909
+        },
+        {
+          "w": "Yapraklar",
+          "s": 5145,
+          "e": 5900
+        },
+        {
+          "w": "turuncu,",
+          "s": 5915,
+          "e": 6481
+        },
+        {
+          "w": "kırmızı",
+          "s": 6569,
+          "e": 7164
+        },
+        {
+          "w": "ve",
+          "s": 7165,
+          "e": 7339
+        },
+        {
+          "w": "sarı",
+          "s": 7340,
+          "e": 7630
+        },
+        {
+          "w": "olur.",
+          "s": 7630,
+          "e": 7978
+        },
+        {
+          "w": "Ağaçtan",
+          "s": 9171,
+          "e": 9723
+        },
+        {
+          "w": "renkli",
+          "s": 9723,
+          "e": 10115
+        },
+        {
+          "w": "küçük",
+          "s": 10130,
+          "e": 10493
+        },
+        {
+          "w": "hediyeler",
+          "s": 10494,
+          "e": 11089
+        },
+        {
+          "w": "gibi",
+          "s": 11090,
+          "e": 11308
+        },
+        {
+          "w": "düşerler.",
+          "s": 11308,
+          "e": 12034
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "quatre_saisons/tr/audio/p04.mp3",
+      "durationMs": 15073,
+      "matchRatio": 1.0,
+      "text": "Üff! Şimdi soğuk. Kış! Kar ormanı kaplamıştır. Her şey beyazdır. Minik baykuş tüylerini kabartır, sıcak kalsın diye.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Üff!",
+          "s": 108,
+          "e": 296
+        },
+        {
+          "w": "Şimdi",
+          "s": 1424,
+          "e": 1889
+        },
+        {
+          "w": "soğuk.",
+          "s": 1889,
+          "e": 2368
+        },
+        {
+          "w": "Kış!",
+          "s": 3619,
+          "e": 3953
+        },
+        {
+          "w": "Kar",
+          "s": 5043,
+          "e": 5319
+        },
+        {
+          "w": "ormanı",
+          "s": 5334,
+          "e": 5740
+        },
+        {
+          "w": "kaplamıştır.",
+          "s": 5741,
+          "e": 6656
+        },
+        {
+          "w": "Her",
+          "s": 7863,
+          "e": 8168
+        },
+        {
+          "w": "şey",
+          "s": 8168,
+          "e": 8444
+        },
+        {
+          "w": "beyazdır.",
+          "s": 8444,
+          "e": 9228
+        },
+        {
+          "w": "Minik",
+          "s": 10421,
+          "e": 10726
+        },
+        {
+          "w": "baykuş",
+          "s": 10741,
+          "e": 11249
+        },
+        {
+          "w": "tüylerini",
+          "s": 11250,
+          "e": 11787
+        },
+        {
+          "w": "kabartır,",
+          "s": 11787,
+          "e": 12455
+        },
+        {
+          "w": "sıcak",
+          "s": 12616,
+          "e": 13022
+        },
+        {
+          "w": "kalsın",
+          "s": 13037,
+          "e": 13487
+        },
+        {
+          "w": "diye.",
+          "s": 13488,
+          "e": 13836
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "quatre_saisons/tr/audio/p05.mp3",
+      "durationMs": 14864,
+      "matchRatio": 1.0,
+      "text": "Minik baykuş hayvanların hazırlandığını izler. Ayı mağarasında bütün kış uyuyacaktır. Sincap fındıklarını iyi saklamıştır. Kimse aç kalmak istemez!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Minik",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "baykuş",
+          "s": 442,
+          "e": 936
+        },
+        {
+          "w": "hayvanların",
+          "s": 936,
+          "e": 1662
+        },
+        {
+          "w": "hazırlandığını",
+          "s": 1663,
+          "e": 2549
+        },
+        {
+          "w": "izler.",
+          "s": 2550,
+          "e": 3102
+        },
+        {
+          "w": "Ayı",
+          "s": 4345,
+          "e": 4577
+        },
+        {
+          "w": "mağarasında",
+          "s": 4578,
+          "e": 5333
+        },
+        {
+          "w": "bütün",
+          "s": 5334,
+          "e": 5711
+        },
+        {
+          "w": "kış",
+          "s": 5726,
+          "e": 6045
+        },
+        {
+          "w": "uyuyacaktır.",
+          "s": 6046,
+          "e": 6874
+        },
+        {
+          "w": "Sincap",
+          "s": 8081,
+          "e": 8647
+        },
+        {
+          "w": "fındıklarını",
+          "s": 8662,
+          "e": 9403
+        },
+        {
+          "w": "iyi",
+          "s": 9404,
+          "e": 9651
+        },
+        {
+          "w": "saklamıştır.",
+          "s": 9651,
+          "e": 10537
+        },
+        {
+          "w": "Kimse",
+          "s": 11744,
+          "e": 12194
+        },
+        {
+          "w": "aç",
+          "s": 12209,
+          "e": 12427
+        },
+        {
+          "w": "kalmak",
+          "s": 12485,
+          "e": 12906
+        },
+        {
+          "w": "istemez!",
+          "s": 12936,
+          "e": 13619
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "quatre_saisons/tr/audio/p06.mp3",
+      "durationMs": 17032,
+      "matchRatio": 1.0,
+      "text": "Birdenbire kardan minik bir çiçek çıkar. Güneş ısınır. \"Bak!\" diye haykırır baykuş. \"İlkbahar geri geliyor!\" Mevsimlerin döngüsü yeniden başlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Birdenbire",
+          "s": 108,
+          "e": 834
+        },
+        {
+          "w": "kardan",
+          "s": 849,
+          "e": 1386
+        },
+        {
+          "w": "minik",
+          "s": 1387,
+          "e": 1721
+        },
+        {
+          "w": "bir",
+          "s": 1736,
+          "e": 1866
+        },
+        {
+          "w": "çiçek",
+          "s": 1866,
+          "e": 2258
+        },
+        {
+          "w": "çıkar.",
+          "s": 2273,
+          "e": 2723
+        },
+        {
+          "w": "Güneş",
+          "s": 3953,
+          "e": 4418
+        },
+        {
+          "w": "ısınır.",
+          "s": 4418,
+          "e": 4955
+        },
+        {
+          "w": "\"Bak!\"",
+          "s": 6191,
+          "e": 6525
+        },
+        {
+          "w": "diye",
+          "s": 7732,
+          "e": 8051
+        },
+        {
+          "w": "haykırır",
+          "s": 8052,
+          "e": 8633
+        },
+        {
+          "w": "baykuş.",
+          "s": 8633,
+          "e": 9316
+        },
+        {
+          "w": "\"İlkbahar",
+          "s": 10494,
+          "e": 11133
+        },
+        {
+          "w": "geri",
+          "s": 11133,
+          "e": 11394
+        },
+        {
+          "w": "geliyor!\"",
+          "s": 11395,
+          "e": 11918
+        },
+        {
+          "w": "Mevsimlerin",
+          "s": 13168,
+          "e": 13967
+        },
+        {
+          "w": "döngüsü",
+          "s": 13968,
+          "e": 14607
+        },
+        {
+          "w": "yeniden",
+          "s": 14622,
+          "e": 15159
+        },
+        {
+          "w": "başlar.",
+          "s": 15159,
+          "e": 15725
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "quatre_saisons/tr/audio/p07.mp3",
+      "durationMs": 12826,
+      "matchRatio": 1.0,
+      "text": "Minik baykuş aklından sayar: ilkbahar, yaz, sonbahar, kış. Dört mevsim, dört renk, aynı ağaç. Yılın her anını sever.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Minik",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "baykuş",
+          "s": 442,
+          "e": 921
+        },
+        {
+          "w": "aklından",
+          "s": 936,
+          "e": 1531
+        },
+        {
+          "w": "sayar:",
+          "s": 1532,
+          "e": 1982
+        },
+        {
+          "w": "ilkbahar,",
+          "s": 2215,
+          "e": 2840
+        },
+        {
+          "w": "yaz,",
+          "s": 3015,
+          "e": 3480
+        },
+        {
+          "w": "sonbahar,",
+          "s": 3523,
+          "e": 4235
+        },
+        {
+          "w": "kış.",
+          "s": 4381,
+          "e": 4831
+        },
+        {
+          "w": "Dört",
+          "s": 6046,
+          "e": 6365
+        },
+        {
+          "w": "mevsim,",
+          "s": 6380,
+          "e": 6975
+        },
+        {
+          "w": "dört",
+          "s": 7093,
+          "e": 7456
+        },
+        {
+          "w": "renk,",
+          "s": 7470,
+          "e": 7833
+        },
+        {
+          "w": "aynı",
+          "s": 8008,
+          "e": 8342
+        },
+        {
+          "w": "ağaç.",
+          "s": 8343,
+          "e": 8662
+        },
+        {
+          "w": "Yılın",
+          "s": 9956,
+          "e": 10362
+        },
+        {
+          "w": "her",
+          "s": 10363,
+          "e": 10668
+        },
+        {
+          "w": "anını",
+          "s": 10668,
+          "e": 11031
+        },
+        {
+          "w": "sever.",
+          "s": 11031,
+          "e": 11554
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "quatre_saisons/tr/audio/p08.mp3",
+      "durationMs": 10501,
+      "matchRatio": 1.0,
+      "text": "Uyumak için gözlerini kapatır. Yarın renklerle dolu yeni bir gün olacaktır. İyi geceler, minik baykuş!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Uyumak",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "için",
+          "s": 486,
+          "e": 820
+        },
+        {
+          "w": "gözlerini",
+          "s": 820,
+          "e": 1445
+        },
+        {
+          "w": "kapatır.",
+          "s": 1445,
+          "e": 2055
+        },
+        {
+          "w": "Yarın",
+          "s": 3284,
+          "e": 3661
+        },
+        {
+          "w": "renklerle",
+          "s": 3662,
+          "e": 4359
+        },
+        {
+          "w": "dolu",
+          "s": 4360,
+          "e": 4679
+        },
+        {
+          "w": "yeni",
+          "s": 4680,
+          "e": 4985
+        },
+        {
+          "w": "bir",
+          "s": 4985,
+          "e": 5086
+        },
+        {
+          "w": "gün",
+          "s": 5087,
+          "e": 5275
+        },
+        {
+          "w": "olacaktır.",
+          "s": 5290,
+          "e": 6060
+        },
+        {
+          "w": "İyi",
+          "s": 7296,
+          "e": 7586
+        },
+        {
+          "w": "geceler,",
+          "s": 7587,
+          "e": 8197
+        },
+        {
+          "w": "minik",
+          "s": 8299,
+          "e": 8662
+        },
+        {
+          "w": "baykuş!",
+          "s": 8677,
+          "e": 9302
+        }
+      ]
+    }
+  ]
+}

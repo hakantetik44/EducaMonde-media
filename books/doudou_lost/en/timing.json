@@ -1,0 +1,1804 @@
+{
+  "bookId": "ms_doudou_lost",
+  "language": "en",
+  "title": "Soft Toy Missing!",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "doudou_lost/en/audio/p01.mp3",
+      "durationMs": 13558,
+      "matchRatio": 1.0,
+      "text": "Zoé searches everywhere in her bedroom. Her soft toy Lapinou, with his big blue ears, has disappeared! Zoé is very sad. She loves sleeping with him every night.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Zoé",
+          "s": 100,
+          "e": 565
+        },
+        {
+          "w": "searches",
+          "s": 579,
+          "e": 1145
+        },
+        {
+          "w": "everywhere",
+          "s": 1175,
+          "e": 1683
+        },
+        {
+          "w": "in",
+          "s": 1698,
+          "e": 1785
+        },
+        {
+          "w": "her",
+          "s": 1800,
+          "e": 1930
+        },
+        {
+          "w": "bedroom.",
+          "s": 1945,
+          "e": 2642
+        },
+        {
+          "w": "Her",
+          "s": 3073,
+          "e": 3349
+        },
+        {
+          "w": "soft",
+          "s": 3363,
+          "e": 3813
+        },
+        {
+          "w": "toy",
+          "s": 3829,
+          "e": 4032
+        },
+        {
+          "w": "Lapinou,",
+          "s": 4047,
+          "e": 4657
+        },
+        {
+          "w": "with",
+          "s": 4744,
+          "e": 4903
+        },
+        {
+          "w": "his",
+          "s": 4919,
+          "e": 5093
+        },
+        {
+          "w": "big",
+          "s": 5108,
+          "e": 5442
+        },
+        {
+          "w": "blue",
+          "s": 5456,
+          "e": 5717
+        },
+        {
+          "w": "ears,",
+          "s": 5733,
+          "e": 6227
+        },
+        {
+          "w": "has",
+          "s": 6343,
+          "e": 6648
+        },
+        {
+          "w": "disappeared!",
+          "s": 6677,
+          "e": 7534
+        },
+        {
+          "w": "Zoé",
+          "s": 7956,
+          "e": 8581
+        },
+        {
+          "w": "is",
+          "s": 8596,
+          "e": 8828
+        },
+        {
+          "w": "very",
+          "s": 8843,
+          "e": 9235
+        },
+        {
+          "w": "sad.",
+          "s": 9250,
+          "e": 9773
+        },
+        {
+          "w": "She",
+          "s": 10195,
+          "e": 10543
+        },
+        {
+          "w": "loves",
+          "s": 10558,
+          "e": 11052
+        },
+        {
+          "w": "sleeping",
+          "s": 11081,
+          "e": 11647
+        },
+        {
+          "w": "with",
+          "s": 11663,
+          "e": 11793
+        },
+        {
+          "w": "him",
+          "s": 11808,
+          "e": 12098
+        },
+        {
+          "w": "every",
+          "s": 12288,
+          "e": 12607
+        },
+        {
+          "w": "night.",
+          "s": 12622,
+          "e": 13087
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "doudou_lost/en/audio/p02.mp3",
+      "durationMs": 16274,
+      "matchRatio": 1.0,
+      "text": "Her big brother Théo arrives. “We’ll find him, Zoé! Let’s be detectives!” Théo takes a magnifying glass. He looks for clues under the bed. But there are only old socks. Théo looks for clues under the bed.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Her",
+          "s": 100,
+          "e": 405
+        },
+        {
+          "w": "big",
+          "s": 419,
+          "e": 753
+        },
+        {
+          "w": "brother",
+          "s": 768,
+          "e": 1160
+        },
+        {
+          "w": "Théo",
+          "s": 1175,
+          "e": 1509
+        },
+        {
+          "w": "arrives.",
+          "s": 1524,
+          "e": 2279
+        },
+        {
+          "w": "“We’ll",
+          "s": 2709,
+          "e": 2999
+        },
+        {
+          "w": "find",
+          "s": 3015,
+          "e": 3276
+        },
+        {
+          "w": "him,",
+          "s": 3291,
+          "e": 3509
+        },
+        {
+          "w": "Zoé!",
+          "s": 3581,
+          "e": 4133
+        },
+        {
+          "w": "Let’s",
+          "s": 4555,
+          "e": 4874
+        },
+        {
+          "w": "be",
+          "s": 4890,
+          "e": 5035
+        },
+        {
+          "w": "detectives!”",
+          "s": 5050,
+          "e": 5907
+        },
+        {
+          "w": "Théo",
+          "s": 6329,
+          "e": 6779
+        },
+        {
+          "w": "takes",
+          "s": 6794,
+          "e": 7142
+        },
+        {
+          "w": "a",
+          "s": 7157,
+          "e": 7217
+        },
+        {
+          "w": "magnifying",
+          "s": 7230,
+          "e": 8014
+        },
+        {
+          "w": "glass.",
+          "s": 8029,
+          "e": 8624
+        },
+        {
+          "w": "He",
+          "s": 9047,
+          "e": 9294
+        },
+        {
+          "w": "looks",
+          "s": 9308,
+          "e": 9598
+        },
+        {
+          "w": "for",
+          "s": 9613,
+          "e": 9772
+        },
+        {
+          "w": "clues",
+          "s": 9788,
+          "e": 10224
+        },
+        {
+          "w": "under",
+          "s": 10238,
+          "e": 10499
+        },
+        {
+          "w": "the",
+          "s": 10515,
+          "e": 10616
+        },
+        {
+          "w": "bed.",
+          "s": 10631,
+          "e": 11008
+        },
+        {
+          "w": "But",
+          "s": 11430,
+          "e": 11720
+        },
+        {
+          "w": "there",
+          "s": 11736,
+          "e": 11895
+        },
+        {
+          "w": "are",
+          "s": 11910,
+          "e": 12113
+        },
+        {
+          "w": "only",
+          "s": 12128,
+          "e": 12433
+        },
+        {
+          "w": "old",
+          "s": 12448,
+          "e": 12680
+        },
+        {
+          "w": "socks.",
+          "s": 12695,
+          "e": 13290
+        },
+        {
+          "w": "Théo",
+          "s": 13712,
+          "e": 14177
+        },
+        {
+          "w": "looks",
+          "s": 14192,
+          "e": 14468
+        },
+        {
+          "w": "for",
+          "s": 14483,
+          "e": 14642
+        },
+        {
+          "w": "clues",
+          "s": 14657,
+          "e": 15049
+        },
+        {
+          "w": "under",
+          "s": 15064,
+          "e": 15311
+        },
+        {
+          "w": "the",
+          "s": 15326,
+          "e": 15427
+        },
+        {
+          "w": "bed.",
+          "s": 15442,
+          "e": 15805
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "doudou_lost/en/audio/p03.mp3",
+      "durationMs": 14655,
+      "matchRatio": 1.0,
+      "text": "Zoé sees something blue in the toy box. She lifts the lid gently. But it is not Lapinou. It is only a fire engine. Where can he be? In the box, a lorry… not Lapinou.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Zoé",
+          "s": 100,
+          "e": 565
+        },
+        {
+          "w": "sees",
+          "s": 579,
+          "e": 927
+        },
+        {
+          "w": "something",
+          "s": 943,
+          "e": 1379
+        },
+        {
+          "w": "blue",
+          "s": 1393,
+          "e": 1669
+        },
+        {
+          "w": "in",
+          "s": 1684,
+          "e": 1771
+        },
+        {
+          "w": "the",
+          "s": 1786,
+          "e": 1873
+        },
+        {
+          "w": "toy",
+          "s": 1887,
+          "e": 2134
+        },
+        {
+          "w": "box.",
+          "s": 2149,
+          "e": 2774
+        },
+        {
+          "w": "She",
+          "s": 3204,
+          "e": 3509
+        },
+        {
+          "w": "lifts",
+          "s": 3523,
+          "e": 3929
+        },
+        {
+          "w": "the",
+          "s": 3945,
+          "e": 4090
+        },
+        {
+          "w": "lid",
+          "s": 4105,
+          "e": 4395
+        },
+        {
+          "w": "gently.",
+          "s": 4410,
+          "e": 5035
+        },
+        {
+          "w": "But",
+          "s": 5456,
+          "e": 5848
+        },
+        {
+          "w": "it",
+          "s": 6067,
+          "e": 6183
+        },
+        {
+          "w": "is",
+          "s": 6198,
+          "e": 6343
+        },
+        {
+          "w": "not",
+          "s": 6358,
+          "e": 6619
+        },
+        {
+          "w": "Lapinou.",
+          "s": 6634,
+          "e": 7244
+        },
+        {
+          "w": "It",
+          "s": 7666,
+          "e": 7913
+        },
+        {
+          "w": "is",
+          "s": 7942,
+          "e": 8160
+        },
+        {
+          "w": "only",
+          "s": 8175,
+          "e": 8494
+        },
+        {
+          "w": "a",
+          "s": 8509,
+          "e": 8596
+        },
+        {
+          "w": "fire",
+          "s": 8611,
+          "e": 8988
+        },
+        {
+          "w": "engine.",
+          "s": 9003,
+          "e": 9511
+        },
+        {
+          "w": "Where",
+          "s": 9933,
+          "e": 10180
+        },
+        {
+          "w": "can",
+          "s": 10195,
+          "e": 10340
+        },
+        {
+          "w": "he",
+          "s": 10355,
+          "e": 10456
+        },
+        {
+          "w": "be?",
+          "s": 10471,
+          "e": 10848
+        },
+        {
+          "w": "In",
+          "s": 11270,
+          "e": 11488
+        },
+        {
+          "w": "the",
+          "s": 11503,
+          "e": 11590
+        },
+        {
+          "w": "box,",
+          "s": 11605,
+          "e": 12157
+        },
+        {
+          "w": "a",
+          "s": 12215,
+          "e": 12275
+        },
+        {
+          "w": "lorry…",
+          "s": 12346,
+          "e": 13000
+        },
+        {
+          "w": "not",
+          "s": 13378,
+          "e": 13610
+        },
+        {
+          "w": "Lapinou.",
+          "s": 13625,
+          "e": 14264
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "doudou_lost/en/audio/p04.mp3",
+      "durationMs": 14393,
+      "matchRatio": 1.0,
+      "text": "They go into the living room. The cat is napping on the soft rug. “Have you seen Lapinou, Kitty?” The cat yawns but does not answer. Zoé begins to worry. The cat yawns on the living-room rug.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "They",
+          "s": 100,
+          "e": 332
+        },
+        {
+          "w": "go",
+          "s": 347,
+          "e": 579
+        },
+        {
+          "w": "into",
+          "s": 594,
+          "e": 768
+        },
+        {
+          "w": "the",
+          "s": 783,
+          "e": 899
+        },
+        {
+          "w": "living",
+          "s": 913,
+          "e": 1232
+        },
+        {
+          "w": "room.",
+          "s": 1248,
+          "e": 1669
+        },
+        {
+          "w": "The",
+          "s": 2099,
+          "e": 2273
+        },
+        {
+          "w": "cat",
+          "s": 2288,
+          "e": 2680
+        },
+        {
+          "w": "is",
+          "s": 2840,
+          "e": 3028
+        },
+        {
+          "w": "napping",
+          "s": 3044,
+          "e": 3509
+        },
+        {
+          "w": "on",
+          "s": 3523,
+          "e": 3610
+        },
+        {
+          "w": "the",
+          "s": 3625,
+          "e": 3712
+        },
+        {
+          "w": "soft",
+          "s": 3727,
+          "e": 4090
+        },
+        {
+          "w": "rug.",
+          "s": 4105,
+          "e": 4541
+        },
+        {
+          "w": "“Have",
+          "s": 4962,
+          "e": 5180
+        },
+        {
+          "w": "you",
+          "s": 5195,
+          "e": 5325
+        },
+        {
+          "w": "seen",
+          "s": 5340,
+          "e": 5572
+        },
+        {
+          "w": "Lapinou,",
+          "s": 5587,
+          "e": 6023
+        },
+        {
+          "w": "Kitty?”",
+          "s": 6052,
+          "e": 6458
+        },
+        {
+          "w": "The",
+          "s": 6881,
+          "e": 7040
+        },
+        {
+          "w": "cat",
+          "s": 7055,
+          "e": 7345
+        },
+        {
+          "w": "yawns",
+          "s": 7361,
+          "e": 7855
+        },
+        {
+          "w": "but",
+          "s": 7898,
+          "e": 8086
+        },
+        {
+          "w": "does",
+          "s": 8102,
+          "e": 8305
+        },
+        {
+          "w": "not",
+          "s": 8320,
+          "e": 8567
+        },
+        {
+          "w": "answer.",
+          "s": 8581,
+          "e": 9118
+        },
+        {
+          "w": "Zoé",
+          "s": 9541,
+          "e": 10093
+        },
+        {
+          "w": "begins",
+          "s": 10108,
+          "e": 10660
+        },
+        {
+          "w": "to",
+          "s": 10675,
+          "e": 10805
+        },
+        {
+          "w": "worry.",
+          "s": 10820,
+          "e": 11314
+        },
+        {
+          "w": "The",
+          "s": 11736,
+          "e": 11910
+        },
+        {
+          "w": "cat",
+          "s": 11925,
+          "e": 12259
+        },
+        {
+          "w": "yawns",
+          "s": 12273,
+          "e": 12665
+        },
+        {
+          "w": "on",
+          "s": 12680,
+          "e": 12810
+        },
+        {
+          "w": "the",
+          "s": 12826,
+          "e": 12927
+        },
+        {
+          "w": "living-room",
+          "s": 12942,
+          "e": 13494
+        },
+        {
+          "w": "rug.",
+          "s": 13509,
+          "e": 13930
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "doudou_lost/en/audio/p05.mp3",
+      "durationMs": 14184,
+      "matchRatio": 1.0,
+      "text": "On the sofa there are crumbs. “Zoé, did you eat cakes with Lapinou?” asks Théo. Zoé remembers: “Yes! We had a magic snack in the kitchen!” Crumbs on the sofa give a clue.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "On",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "the",
+          "s": 332,
+          "e": 433
+        },
+        {
+          "w": "sofa",
+          "s": 448,
+          "e": 884
+        },
+        {
+          "w": "there",
+          "s": 899,
+          "e": 1058
+        },
+        {
+          "w": "are",
+          "s": 1073,
+          "e": 1189
+        },
+        {
+          "w": "crumbs.",
+          "s": 1204,
+          "e": 1872
+        },
+        {
+          "w": "“Zoé,",
+          "s": 2302,
+          "e": 2825
+        },
+        {
+          "w": "did",
+          "s": 2986,
+          "e": 3174
+        },
+        {
+          "w": "you",
+          "s": 3189,
+          "e": 3319
+        },
+        {
+          "w": "eat",
+          "s": 3334,
+          "e": 3508
+        },
+        {
+          "w": "cakes",
+          "s": 3523,
+          "e": 3842
+        },
+        {
+          "w": "with",
+          "s": 3858,
+          "e": 3988
+        },
+        {
+          "w": "Lapinou?”",
+          "s": 4003,
+          "e": 4613
+        },
+        {
+          "w": "asks",
+          "s": 5035,
+          "e": 5601
+        },
+        {
+          "w": "Théo.",
+          "s": 5616,
+          "e": 6124
+        },
+        {
+          "w": "Zoé",
+          "s": 6547,
+          "e": 6983
+        },
+        {
+          "w": "remembers:",
+          "s": 6997,
+          "e": 7767
+        },
+        {
+          "w": "“Yes!",
+          "s": 8029,
+          "e": 8566
+        },
+        {
+          "w": "We",
+          "s": 8988,
+          "e": 9206
+        },
+        {
+          "w": "had",
+          "s": 9221,
+          "e": 9395
+        },
+        {
+          "w": "a",
+          "s": 9410,
+          "e": 9470
+        },
+        {
+          "w": "magic",
+          "s": 9483,
+          "e": 10108
+        },
+        {
+          "w": "snack",
+          "s": 10122,
+          "e": 10528
+        },
+        {
+          "w": "in",
+          "s": 10544,
+          "e": 10645
+        },
+        {
+          "w": "the",
+          "s": 10660,
+          "e": 10747
+        },
+        {
+          "w": "kitchen!”",
+          "s": 10762,
+          "e": 11387
+        },
+        {
+          "w": "Crumbs",
+          "s": 11808,
+          "e": 12244
+        },
+        {
+          "w": "on",
+          "s": 12259,
+          "e": 12375
+        },
+        {
+          "w": "the",
+          "s": 12390,
+          "e": 12477
+        },
+        {
+          "w": "sofa",
+          "s": 12491,
+          "e": 12927
+        },
+        {
+          "w": "give",
+          "s": 12942,
+          "e": 13130
+        },
+        {
+          "w": "a",
+          "s": 13145,
+          "e": 13217
+        },
+        {
+          "w": "clue.",
+          "s": 13233,
+          "e": 13698
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "doudou_lost/en/audio/p06.mp3",
+      "durationMs": 14811,
+      "matchRatio": 1.0,
+      "text": "They run to the kitchen. Under the table… nothing. But the washing machine makes a strange noise: “Vroom, vroom.” Zoé looks through the little round window. Zoé looks into the machine’s porthole.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "They",
+          "s": 100,
+          "e": 376
+        },
+        {
+          "w": "run",
+          "s": 390,
+          "e": 637
+        },
+        {
+          "w": "to",
+          "s": 652,
+          "e": 724
+        },
+        {
+          "w": "the",
+          "s": 739,
+          "e": 840
+        },
+        {
+          "w": "kitchen.",
+          "s": 855,
+          "e": 1436
+        },
+        {
+          "w": "Under",
+          "s": 1866,
+          "e": 2258
+        },
+        {
+          "w": "the",
+          "s": 2273,
+          "e": 2374
+        },
+        {
+          "w": "table…",
+          "s": 2390,
+          "e": 2913
+        },
+        {
+          "w": "nothing.",
+          "s": 3247,
+          "e": 3813
+        },
+        {
+          "w": "But",
+          "s": 4236,
+          "e": 4483
+        },
+        {
+          "w": "the",
+          "s": 4497,
+          "e": 4598
+        },
+        {
+          "w": "washing",
+          "s": 4613,
+          "e": 5063
+        },
+        {
+          "w": "machine",
+          "s": 5079,
+          "e": 5602
+        },
+        {
+          "w": "makes",
+          "s": 5616,
+          "e": 5892
+        },
+        {
+          "w": "a",
+          "s": 5907,
+          "e": 5967
+        },
+        {
+          "w": "strange",
+          "s": 5980,
+          "e": 6488
+        },
+        {
+          "w": "noise:",
+          "s": 6503,
+          "e": 7142
+        },
+        {
+          "w": "“Vroom,",
+          "s": 7506,
+          "e": 8072
+        },
+        {
+          "w": "vroom.”",
+          "s": 8233,
+          "e": 8741
+        },
+        {
+          "w": "Zoé",
+          "s": 9163,
+          "e": 9584
+        },
+        {
+          "w": "looks",
+          "s": 9599,
+          "e": 9962
+        },
+        {
+          "w": "through",
+          "s": 9977,
+          "e": 10165
+        },
+        {
+          "w": "the",
+          "s": 10180,
+          "e": 10325
+        },
+        {
+          "w": "little",
+          "s": 10340,
+          "e": 10674
+        },
+        {
+          "w": "round",
+          "s": 10689,
+          "e": 10950
+        },
+        {
+          "w": "window.",
+          "s": 10965,
+          "e": 11502
+        },
+        {
+          "w": "Zoé",
+          "s": 11925,
+          "e": 12375
+        },
+        {
+          "w": "looks",
+          "s": 12390,
+          "e": 12724
+        },
+        {
+          "w": "into",
+          "s": 12738,
+          "e": 12941
+        },
+        {
+          "w": "the",
+          "s": 12956,
+          "e": 13057
+        },
+        {
+          "w": "machine’s",
+          "s": 13073,
+          "e": 13668
+        },
+        {
+          "w": "porthole.",
+          "s": 13683,
+          "e": 14337
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "doudou_lost/en/audio/p07.mp3",
+      "durationMs": 14733,
+      "matchRatio": 1.0,
+      "text": "“Mum! Stop the machine!” Zoé shouts. She has seen something blue spinning in the soapy water. Mum stops the motor. The drum slows gently. Something blue spins in the machine.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "“Mum!",
+          "s": 100,
+          "e": 739
+        },
+        {
+          "w": "Stop",
+          "s": 1169,
+          "e": 1648
+        },
+        {
+          "w": "the",
+          "s": 1663,
+          "e": 1750
+        },
+        {
+          "w": "machine!”",
+          "s": 1765,
+          "e": 2448
+        },
+        {
+          "w": "Zoé",
+          "s": 2869,
+          "e": 3334
+        },
+        {
+          "w": "shouts.",
+          "s": 3349,
+          "e": 4032
+        },
+        {
+          "w": "She",
+          "s": 4454,
+          "e": 4744
+        },
+        {
+          "w": "has",
+          "s": 4759,
+          "e": 4904
+        },
+        {
+          "w": "seen",
+          "s": 4919,
+          "e": 5195
+        },
+        {
+          "w": "something",
+          "s": 5209,
+          "e": 5572
+        },
+        {
+          "w": "blue",
+          "s": 5587,
+          "e": 5848
+        },
+        {
+          "w": "spinning",
+          "s": 5863,
+          "e": 6313
+        },
+        {
+          "w": "in",
+          "s": 6329,
+          "e": 6401
+        },
+        {
+          "w": "the",
+          "s": 6416,
+          "e": 6503
+        },
+        {
+          "w": "soapy",
+          "s": 6518,
+          "e": 6895
+        },
+        {
+          "w": "water.",
+          "s": 6910,
+          "e": 7404
+        },
+        {
+          "w": "Mum",
+          "s": 7826,
+          "e": 8203
+        },
+        {
+          "w": "stops",
+          "s": 8218,
+          "e": 8726
+        },
+        {
+          "w": "the",
+          "s": 8741,
+          "e": 8842
+        },
+        {
+          "w": "motor.",
+          "s": 8858,
+          "e": 9395
+        },
+        {
+          "w": "The",
+          "s": 9817,
+          "e": 10020
+        },
+        {
+          "w": "drum",
+          "s": 10035,
+          "e": 10514
+        },
+        {
+          "w": "slows",
+          "s": 10529,
+          "e": 11168
+        },
+        {
+          "w": "gently.",
+          "s": 11183,
+          "e": 11808
+        },
+        {
+          "w": "Something",
+          "s": 12230,
+          "e": 12738
+        },
+        {
+          "w": "blue",
+          "s": 12753,
+          "e": 12985
+        },
+        {
+          "w": "spins",
+          "s": 13000,
+          "e": 13436
+        },
+        {
+          "w": "in",
+          "s": 13451,
+          "e": 13523
+        },
+        {
+          "w": "the",
+          "s": 13538,
+          "e": 13610
+        },
+        {
+          "w": "machine.",
+          "s": 13625,
+          "e": 14264
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "doudou_lost/en/audio/p08.mp3",
+      "durationMs": 16222,
+      "matchRatio": 1.0,
+      "text": "Mum opens the door. Lapinou comes out all clean, all wet. He smells of orange blossom! “You had a big shower, Lapinou!” Zoé laughs, relieved. Lapinou comes out clean from the washing machine.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mum",
+          "s": 100,
+          "e": 448
+        },
+        {
+          "w": "opens",
+          "s": 579,
+          "e": 956
+        },
+        {
+          "w": "the",
+          "s": 972,
+          "e": 1088
+        },
+        {
+          "w": "door.",
+          "s": 1102,
+          "e": 1567
+        },
+        {
+          "w": "Lapinou",
+          "s": 1997,
+          "e": 2592
+        },
+        {
+          "w": "comes",
+          "s": 2608,
+          "e": 3000
+        },
+        {
+          "w": "out",
+          "s": 3015,
+          "e": 3189
+        },
+        {
+          "w": "all",
+          "s": 3204,
+          "e": 3407
+        },
+        {
+          "w": "clean,",
+          "s": 3422,
+          "e": 3945
+        },
+        {
+          "w": "all",
+          "s": 4206,
+          "e": 4424
+        },
+        {
+          "w": "wet.",
+          "s": 4439,
+          "e": 4875
+        },
+        {
+          "w": "He",
+          "s": 5297,
+          "e": 5573
+        },
+        {
+          "w": "smells",
+          "s": 5587,
+          "e": 6066
+        },
+        {
+          "w": "of",
+          "s": 6081,
+          "e": 6211
+        },
+        {
+          "w": "orange",
+          "s": 6300,
+          "e": 6677
+        },
+        {
+          "w": "blossom!",
+          "s": 6692,
+          "e": 7389
+        },
+        {
+          "w": "“You",
+          "s": 7811,
+          "e": 8014
+        },
+        {
+          "w": "had",
+          "s": 8029,
+          "e": 8174
+        },
+        {
+          "w": "a",
+          "s": 8189,
+          "e": 8276
+        },
+        {
+          "w": "big",
+          "s": 8291,
+          "e": 8567
+        },
+        {
+          "w": "shower,",
+          "s": 8581,
+          "e": 9147
+        },
+        {
+          "w": "Lapinou!”",
+          "s": 9177,
+          "e": 9845
+        },
+        {
+          "w": "Zoé",
+          "s": 10268,
+          "e": 10704
+        },
+        {
+          "w": "laughs,",
+          "s": 10718,
+          "e": 11284
+        },
+        {
+          "w": "relieved.",
+          "s": 11314,
+          "e": 12157
+        },
+        {
+          "w": "Lapinou",
+          "s": 12579,
+          "e": 13174
+        },
+        {
+          "w": "comes",
+          "s": 13189,
+          "e": 13610
+        },
+        {
+          "w": "out",
+          "s": 13625,
+          "e": 13828
+        },
+        {
+          "w": "clean",
+          "s": 13843,
+          "e": 14279
+        },
+        {
+          "w": "from",
+          "s": 14294,
+          "e": 14512
+        },
+        {
+          "w": "the",
+          "s": 14526,
+          "e": 14642
+        },
+        {
+          "w": "washing",
+          "s": 14657,
+          "e": 15063
+        },
+        {
+          "w": "machine.",
+          "s": 15079,
+          "e": 15747
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "doudou_lost/en/audio/p09.mp3",
+      "durationMs": 14785,
+      "matchRatio": 1.0,
+      "text": "They hang Lapinou on the washing line in the garden. The sun will dry him very fast. Zoé stays beside him to watch. Théo brings a blanket while they wait. Lapinou dries in the sun on the line.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "They",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "hang",
+          "s": 332,
+          "e": 622
+        },
+        {
+          "w": "Lapinou",
+          "s": 637,
+          "e": 1174
+        },
+        {
+          "w": "on",
+          "s": 1190,
+          "e": 1335
+        },
+        {
+          "w": "the",
+          "s": 1350,
+          "e": 1466
+        },
+        {
+          "w": "washing",
+          "s": 1480,
+          "e": 1916
+        },
+        {
+          "w": "line",
+          "s": 1931,
+          "e": 2192
+        },
+        {
+          "w": "in",
+          "s": 2207,
+          "e": 2279
+        },
+        {
+          "w": "the",
+          "s": 2294,
+          "e": 2381
+        },
+        {
+          "w": "garden.",
+          "s": 2396,
+          "e": 2962
+        },
+        {
+          "w": "The",
+          "s": 3393,
+          "e": 3596
+        },
+        {
+          "w": "sun",
+          "s": 3611,
+          "e": 4047
+        },
+        {
+          "w": "will",
+          "s": 4061,
+          "e": 4206
+        },
+        {
+          "w": "dry",
+          "s": 4221,
+          "e": 4569
+        },
+        {
+          "w": "him",
+          "s": 4584,
+          "e": 4802
+        },
+        {
+          "w": "very",
+          "s": 4817,
+          "e": 5151
+        },
+        {
+          "w": "fast.",
+          "s": 5166,
+          "e": 5849
+        },
+        {
+          "w": "Zoé",
+          "s": 6270,
+          "e": 6764
+        },
+        {
+          "w": "stays",
+          "s": 6779,
+          "e": 7302
+        },
+        {
+          "w": "beside",
+          "s": 7317,
+          "e": 7825
+        },
+        {
+          "w": "him",
+          "s": 7840,
+          "e": 8014
+        },
+        {
+          "w": "to",
+          "s": 8029,
+          "e": 8145
+        },
+        {
+          "w": "watch.",
+          "s": 8160,
+          "e": 8785
+        },
+        {
+          "w": "Théo",
+          "s": 9206,
+          "e": 9685
+        },
+        {
+          "w": "brings",
+          "s": 9701,
+          "e": 9991
+        },
+        {
+          "w": "a",
+          "s": 10006,
+          "e": 10078
+        },
+        {
+          "w": "blanket",
+          "s": 10093,
+          "e": 10601
+        },
+        {
+          "w": "while",
+          "s": 10616,
+          "e": 10804
+        },
+        {
+          "w": "they",
+          "s": 10820,
+          "e": 10979
+        },
+        {
+          "w": "wait.",
+          "s": 10994,
+          "e": 11415
+        },
+        {
+          "w": "Lapinou",
+          "s": 11837,
+          "e": 12418
+        },
+        {
+          "w": "dries",
+          "s": 12433,
+          "e": 12985
+        },
+        {
+          "w": "in",
+          "s": 13000,
+          "e": 13145
+        },
+        {
+          "w": "the",
+          "s": 13160,
+          "e": 13247
+        },
+        {
+          "w": "sun",
+          "s": 13262,
+          "e": 13581
+        },
+        {
+          "w": "on",
+          "s": 13596,
+          "e": 13741
+        },
+        {
+          "w": "the",
+          "s": 13756,
+          "e": 13843
+        },
+        {
+          "w": "line.",
+          "s": 13858,
+          "e": 14308
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "doudou_lost/en/audio/p10.mp3",
+      "durationMs": 17319,
+      "matchRatio": 1.0,
+      "text": "In the evening, when Lapinou is quite dry, Zoé gives him a huge cuddle. She falls asleep peacefully with her favourite soft toy. The detectives succeeded! Good night, Zoé. Zoé falls asleep with Lapinou all dry.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "the",
+          "s": 318,
+          "e": 390
+        },
+        {
+          "w": "evening,",
+          "s": 405,
+          "e": 913
+        },
+        {
+          "w": "when",
+          "s": 1015,
+          "e": 1305
+        },
+        {
+          "w": "Lapinou",
+          "s": 1320,
+          "e": 1915
+        },
+        {
+          "w": "is",
+          "s": 1931,
+          "e": 2178
+        },
+        {
+          "w": "quite",
+          "s": 2193,
+          "e": 2629
+        },
+        {
+          "w": "dry,",
+          "s": 2643,
+          "e": 3137
+        },
+        {
+          "w": "Zoé",
+          "s": 3690,
+          "e": 4096
+        },
+        {
+          "w": "gives",
+          "s": 4126,
+          "e": 4460
+        },
+        {
+          "w": "him",
+          "s": 4475,
+          "e": 4707
+        },
+        {
+          "w": "a",
+          "s": 4736,
+          "e": 4796
+        },
+        {
+          "w": "huge",
+          "s": 4809,
+          "e": 5434
+        },
+        {
+          "w": "cuddle.",
+          "s": 5448,
+          "e": 6014
+        },
+        {
+          "w": "She",
+          "s": 6445,
+          "e": 6764
+        },
+        {
+          "w": "falls",
+          "s": 6779,
+          "e": 7142
+        },
+        {
+          "w": "asleep",
+          "s": 7157,
+          "e": 7651
+        },
+        {
+          "w": "peacefully",
+          "s": 7666,
+          "e": 8305
+        },
+        {
+          "w": "with",
+          "s": 8320,
+          "e": 8479
+        },
+        {
+          "w": "her",
+          "s": 8494,
+          "e": 8668
+        },
+        {
+          "w": "favourite",
+          "s": 8683,
+          "e": 9249
+        },
+        {
+          "w": "soft",
+          "s": 9265,
+          "e": 9701
+        },
+        {
+          "w": "toy.",
+          "s": 9715,
+          "e": 10107
+        },
+        {
+          "w": "The",
+          "s": 10529,
+          "e": 10703
+        },
+        {
+          "w": "detectives",
+          "s": 10718,
+          "e": 11357
+        },
+        {
+          "w": "succeeded!",
+          "s": 11372,
+          "e": 12142
+        },
+        {
+          "w": "Good",
+          "s": 12564,
+          "e": 12811
+        },
+        {
+          "w": "night,",
+          "s": 12826,
+          "e": 13116
+        },
+        {
+          "w": "Zoé.",
+          "s": 13145,
+          "e": 13668
+        },
+        {
+          "w": "Zoé",
+          "s": 14090,
+          "e": 14584
+        },
+        {
+          "w": "falls",
+          "s": 14599,
+          "e": 14962
+        },
+        {
+          "w": "asleep",
+          "s": 14977,
+          "e": 15456
+        },
+        {
+          "w": "with",
+          "s": 15471,
+          "e": 15630
+        },
+        {
+          "w": "Lapinou",
+          "s": 15645,
+          "e": 16182
+        },
+        {
+          "w": "all",
+          "s": 16198,
+          "e": 16401
+        },
+        {
+          "w": "dry.",
+          "s": 16416,
+          "e": 16852
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2789 @@
+{
+  "bookId": "ms_nino_vent",
+  "language": "en",
+  "title": "Nino and the Wind",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "nino_vent/en/audio/p01.mp3",
+      "durationMs": 12722,
+      "matchRatio": 1.0,
+      "text": "Nino wakes on a spring morning. Something tickles him: ffff… ffff… It is Zephyr, the morning wind. “Come travel with me!” Zephyr blows.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Nino",
+          "s": 100,
+          "e": 637
+        },
+        {
+          "w": "wakes",
+          "s": 652,
+          "e": 971
+        },
+        {
+          "w": "on",
+          "s": 986,
+          "e": 1131
+        },
+        {
+          "w": "a",
+          "s": 1146,
+          "e": 1206
+        },
+        {
+          "w": "spring",
+          "s": 1219,
+          "e": 1567
+        },
+        {
+          "w": "morning.",
+          "s": 1582,
+          "e": 2119
+        },
+        {
+          "w": "Something",
+          "s": 2550,
+          "e": 3087
+        },
+        {
+          "w": "tickles",
+          "s": 3102,
+          "e": 3479
+        },
+        {
+          "w": "him:",
+          "s": 3494,
+          "e": 3770
+        },
+        {
+          "w": "ffff…",
+          "s": 4192,
+          "e": 5209
+        },
+        {
+          "w": "ffff…",
+          "s": 5573,
+          "e": 6517
+        },
+        {
+          "w": "It",
+          "s": 6954,
+          "e": 7157
+        },
+        {
+          "w": "is",
+          "s": 7172,
+          "e": 7302
+        },
+        {
+          "w": "Zephyr,",
+          "s": 7317,
+          "e": 7883
+        },
+        {
+          "w": "the",
+          "s": 7986,
+          "e": 8087
+        },
+        {
+          "w": "morning",
+          "s": 8102,
+          "e": 8494
+        },
+        {
+          "w": "wind.",
+          "s": 8509,
+          "e": 9046
+        },
+        {
+          "w": "“Come",
+          "s": 9468,
+          "e": 9758
+        },
+        {
+          "w": "travel",
+          "s": 9773,
+          "e": 10179
+        },
+        {
+          "w": "with",
+          "s": 10195,
+          "e": 10354
+        },
+        {
+          "w": "me!”",
+          "s": 10369,
+          "e": 10674
+        },
+        {
+          "w": "Zephyr",
+          "s": 11096,
+          "e": 11604
+        },
+        {
+          "w": "blows.",
+          "s": 11619,
+          "e": 12244
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "nino_vent/en/audio/p02.mp3",
+      "durationMs": 11781,
+      "matchRatio": 1.0,
+      "text": "Zephyr pushes Nino over the trees. The leaves shiver and clap. Nino changes shape: he becomes long, then round, like modelling clay.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Zephyr",
+          "s": 100,
+          "e": 608
+        },
+        {
+          "w": "pushes",
+          "s": 623,
+          "e": 1044
+        },
+        {
+          "w": "Nino",
+          "s": 1059,
+          "e": 1524
+        },
+        {
+          "w": "over",
+          "s": 1538,
+          "e": 1770
+        },
+        {
+          "w": "the",
+          "s": 1786,
+          "e": 1887
+        },
+        {
+          "w": "trees.",
+          "s": 1902,
+          "e": 2614
+        },
+        {
+          "w": "The",
+          "s": 3044,
+          "e": 3276
+        },
+        {
+          "w": "leaves",
+          "s": 3291,
+          "e": 3683
+        },
+        {
+          "w": "shiver",
+          "s": 3698,
+          "e": 4235
+        },
+        {
+          "w": "and",
+          "s": 4250,
+          "e": 4395
+        },
+        {
+          "w": "clap.",
+          "s": 4410,
+          "e": 4947
+        },
+        {
+          "w": "Nino",
+          "s": 5369,
+          "e": 5848
+        },
+        {
+          "w": "changes",
+          "s": 5863,
+          "e": 6299
+        },
+        {
+          "w": "shape:",
+          "s": 6314,
+          "e": 6793
+        },
+        {
+          "w": "he",
+          "s": 7302,
+          "e": 7432
+        },
+        {
+          "w": "becomes",
+          "s": 7448,
+          "e": 7985
+        },
+        {
+          "w": "long,",
+          "s": 8000,
+          "e": 8508
+        },
+        {
+          "w": "then",
+          "s": 8800,
+          "e": 9032
+        },
+        {
+          "w": "round,",
+          "s": 9047,
+          "e": 9512
+        },
+        {
+          "w": "like",
+          "s": 9802,
+          "e": 10136
+        },
+        {
+          "w": "modelling",
+          "s": 10166,
+          "e": 10805
+        },
+        {
+          "w": "clay.",
+          "s": 10820,
+          "e": 11314
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "nino_vent/en/audio/p03.mp3",
+      "durationMs": 13061,
+      "matchRatio": 1.0,
+      "text": "In the park, a boy flies a blue kite. Zephyr catches it and pulls it up. Nino goes with it. The string pulls hard, but the child laughs with all his heart.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "the",
+          "s": 318,
+          "e": 419
+        },
+        {
+          "w": "park,",
+          "s": 434,
+          "e": 840
+        },
+        {
+          "w": "a",
+          "s": 943,
+          "e": 1030
+        },
+        {
+          "w": "boy",
+          "s": 1044,
+          "e": 1320
+        },
+        {
+          "w": "flies",
+          "s": 1335,
+          "e": 1858
+        },
+        {
+          "w": "a",
+          "s": 1873,
+          "e": 1945
+        },
+        {
+          "w": "blue",
+          "s": 1960,
+          "e": 2265
+        },
+        {
+          "w": "kite.",
+          "s": 2280,
+          "e": 2716
+        },
+        {
+          "w": "Zephyr",
+          "s": 3145,
+          "e": 3639
+        },
+        {
+          "w": "catches",
+          "s": 3654,
+          "e": 4104
+        },
+        {
+          "w": "it",
+          "s": 4119,
+          "e": 4322
+        },
+        {
+          "w": "and",
+          "s": 4613,
+          "e": 4787
+        },
+        {
+          "w": "pulls",
+          "s": 4817,
+          "e": 5136
+        },
+        {
+          "w": "it",
+          "s": 5151,
+          "e": 5238
+        },
+        {
+          "w": "up.",
+          "s": 5253,
+          "e": 5630
+        },
+        {
+          "w": "Nino",
+          "s": 6052,
+          "e": 6575
+        },
+        {
+          "w": "goes",
+          "s": 6590,
+          "e": 6909
+        },
+        {
+          "w": "with",
+          "s": 6925,
+          "e": 7113
+        },
+        {
+          "w": "it.",
+          "s": 7128,
+          "e": 7433
+        },
+        {
+          "w": "The",
+          "s": 7855,
+          "e": 8058
+        },
+        {
+          "w": "string",
+          "s": 8073,
+          "e": 8538
+        },
+        {
+          "w": "pulls",
+          "s": 8552,
+          "e": 8915
+        },
+        {
+          "w": "hard,",
+          "s": 8930,
+          "e": 9395
+        },
+        {
+          "w": "but",
+          "s": 9861,
+          "e": 10079
+        },
+        {
+          "w": "the",
+          "s": 10093,
+          "e": 10209
+        },
+        {
+          "w": "child",
+          "s": 10224,
+          "e": 10776
+        },
+        {
+          "w": "laughs",
+          "s": 10791,
+          "e": 11299
+        },
+        {
+          "w": "with",
+          "s": 11314,
+          "e": 11517
+        },
+        {
+          "w": "all",
+          "s": 11634,
+          "e": 11910
+        },
+        {
+          "w": "his",
+          "s": 11925,
+          "e": 12084
+        },
+        {
+          "w": "heart.",
+          "s": 12099,
+          "e": 12607
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "nino_vent/en/audio/p04.mp3",
+      "durationMs": 10789,
+      "matchRatio": 1.0,
+      "text": "Above a field, the wind makes the wheat ripple like a golden sea. Seeds fly with Nino. “I am travelling too!” says a light seed.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Above",
+          "s": 100,
+          "e": 506
+        },
+        {
+          "w": "a",
+          "s": 521,
+          "e": 637
+        },
+        {
+          "w": "field,",
+          "s": 652,
+          "e": 1189
+        },
+        {
+          "w": "the",
+          "s": 1611,
+          "e": 1770
+        },
+        {
+          "w": "wind",
+          "s": 1786,
+          "e": 2134
+        },
+        {
+          "w": "makes",
+          "s": 2149,
+          "e": 2468
+        },
+        {
+          "w": "the",
+          "s": 2483,
+          "e": 2642
+        },
+        {
+          "w": "wheat",
+          "s": 2658,
+          "e": 2919
+        },
+        {
+          "w": "ripple",
+          "s": 2934,
+          "e": 3399
+        },
+        {
+          "w": "like",
+          "s": 3413,
+          "e": 3645
+        },
+        {
+          "w": "a",
+          "s": 3661,
+          "e": 3748
+        },
+        {
+          "w": "golden",
+          "s": 3762,
+          "e": 4241
+        },
+        {
+          "w": "sea.",
+          "s": 4256,
+          "e": 4677
+        },
+        {
+          "w": "Seeds",
+          "s": 5108,
+          "e": 5631
+        },
+        {
+          "w": "fly",
+          "s": 5645,
+          "e": 5950
+        },
+        {
+          "w": "with",
+          "s": 5965,
+          "e": 6139
+        },
+        {
+          "w": "Nino.",
+          "s": 6154,
+          "e": 6764
+        },
+        {
+          "w": "“I",
+          "s": 7186,
+          "e": 7462
+        },
+        {
+          "w": "am",
+          "s": 7477,
+          "e": 7607
+        },
+        {
+          "w": "travelling",
+          "s": 7622,
+          "e": 8130
+        },
+        {
+          "w": "too!”",
+          "s": 8145,
+          "e": 8537
+        },
+        {
+          "w": "says",
+          "s": 8959,
+          "e": 9365
+        },
+        {
+          "w": "a",
+          "s": 9381,
+          "e": 9453
+        },
+        {
+          "w": "light",
+          "s": 9468,
+          "e": 9787
+        },
+        {
+          "w": "seed.",
+          "s": 9802,
+          "e": 10325
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "nino_vent/en/audio/p05.mp3",
+      "durationMs": 14158,
+      "matchRatio": 1.0,
+      "text": "A young eagle opens its wings. Zephyr carries it with no effort. Nino floats beside, impressed. “You are strong, wind,” says the bird. Zephyr blows a joyful tune.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "A",
+          "s": 100,
+          "e": 274
+        },
+        {
+          "w": "young",
+          "s": 303,
+          "e": 709
+        },
+        {
+          "w": "eagle",
+          "s": 754,
+          "e": 1160
+        },
+        {
+          "w": "opens",
+          "s": 1190,
+          "e": 1582
+        },
+        {
+          "w": "its",
+          "s": 1597,
+          "e": 1756
+        },
+        {
+          "w": "wings.",
+          "s": 1771,
+          "e": 2381
+        },
+        {
+          "w": "Zephyr",
+          "s": 2811,
+          "e": 3348
+        },
+        {
+          "w": "carries",
+          "s": 3363,
+          "e": 3769
+        },
+        {
+          "w": "it",
+          "s": 3785,
+          "e": 3901
+        },
+        {
+          "w": "with",
+          "s": 3916,
+          "e": 4090
+        },
+        {
+          "w": "no",
+          "s": 4105,
+          "e": 4395
+        },
+        {
+          "w": "effort.",
+          "s": 4410,
+          "e": 4947
+        },
+        {
+          "w": "Nino",
+          "s": 5369,
+          "e": 5921
+        },
+        {
+          "w": "floats",
+          "s": 5936,
+          "e": 6415
+        },
+        {
+          "w": "beside,",
+          "s": 6430,
+          "e": 7084
+        },
+        {
+          "w": "impressed.",
+          "s": 7244,
+          "e": 8043
+        },
+        {
+          "w": "“You",
+          "s": 8465,
+          "e": 8697
+        },
+        {
+          "w": "are",
+          "s": 8712,
+          "e": 8842
+        },
+        {
+          "w": "strong,",
+          "s": 8858,
+          "e": 9453
+        },
+        {
+          "w": "wind,”",
+          "s": 9483,
+          "e": 10006
+        },
+        {
+          "w": "says",
+          "s": 10180,
+          "e": 10456
+        },
+        {
+          "w": "the",
+          "s": 10471,
+          "e": 10616
+        },
+        {
+          "w": "bird.",
+          "s": 10631,
+          "e": 11197
+        },
+        {
+          "w": "Zephyr",
+          "s": 11619,
+          "e": 12156
+        },
+        {
+          "w": "blows",
+          "s": 12172,
+          "e": 12549
+        },
+        {
+          "w": "a",
+          "s": 12564,
+          "e": 12636
+        },
+        {
+          "w": "joyful",
+          "s": 12651,
+          "e": 13159
+        },
+        {
+          "w": "tune.",
+          "s": 13175,
+          "e": 13683
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "nino_vent/en/audio/p06.mp3",
+      "durationMs": 9953,
+      "matchRatio": 1.0,
+      "text": "They pass over a mill. The great arms turn and turn. The mill grinds grain to make flour. Nino smells bread.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "They",
+          "s": 100,
+          "e": 347
+        },
+        {
+          "w": "pass",
+          "s": 361,
+          "e": 826
+        },
+        {
+          "w": "over",
+          "s": 841,
+          "e": 1102
+        },
+        {
+          "w": "a",
+          "s": 1117,
+          "e": 1177
+        },
+        {
+          "w": "mill.",
+          "s": 1175,
+          "e": 1596
+        },
+        {
+          "w": "The",
+          "s": 2026,
+          "e": 2229
+        },
+        {
+          "w": "great",
+          "s": 2244,
+          "e": 2665
+        },
+        {
+          "w": "arms",
+          "s": 2695,
+          "e": 3218
+        },
+        {
+          "w": "turn",
+          "s": 3233,
+          "e": 3669
+        },
+        {
+          "w": "and",
+          "s": 3712,
+          "e": 3857
+        },
+        {
+          "w": "turn.",
+          "s": 3872,
+          "e": 4467
+        },
+        {
+          "w": "The",
+          "s": 4890,
+          "e": 5078
+        },
+        {
+          "w": "mill",
+          "s": 5093,
+          "e": 5412
+        },
+        {
+          "w": "grinds",
+          "s": 5427,
+          "e": 5921
+        },
+        {
+          "w": "grain",
+          "s": 5936,
+          "e": 6313
+        },
+        {
+          "w": "to",
+          "s": 6329,
+          "e": 6430
+        },
+        {
+          "w": "make",
+          "s": 6445,
+          "e": 6779
+        },
+        {
+          "w": "flour.",
+          "s": 6794,
+          "e": 7462
+        },
+        {
+          "w": "Nino",
+          "s": 7884,
+          "e": 8450
+        },
+        {
+          "w": "smells",
+          "s": 8465,
+          "e": 9002
+        },
+        {
+          "w": "bread.",
+          "s": 9018,
+          "e": 9483
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "nino_vent/en/audio/p07.mp3",
+      "durationMs": 11781,
+      "matchRatio": 1.0,
+      "text": "Farther on, the sea sparkles. A white sail swells like a chest that breathes. The boat moves without oars. Nino and Zephyr wave to the sailors.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Farther",
+          "s": 100,
+          "e": 565
+        },
+        {
+          "w": "on,",
+          "s": 579,
+          "e": 971
+        },
+        {
+          "w": "the",
+          "s": 1131,
+          "e": 1261
+        },
+        {
+          "w": "sea",
+          "s": 1277,
+          "e": 1553
+        },
+        {
+          "w": "sparkles.",
+          "s": 1568,
+          "e": 2440
+        },
+        {
+          "w": "A",
+          "s": 2869,
+          "e": 3116
+        },
+        {
+          "w": "white",
+          "s": 3131,
+          "e": 3450
+        },
+        {
+          "w": "sail",
+          "s": 3465,
+          "e": 3813
+        },
+        {
+          "w": "swells",
+          "s": 3829,
+          "e": 4366
+        },
+        {
+          "w": "like",
+          "s": 4381,
+          "e": 4555
+        },
+        {
+          "w": "a",
+          "s": 4570,
+          "e": 4642
+        },
+        {
+          "w": "chest",
+          "s": 4657,
+          "e": 5063
+        },
+        {
+          "w": "that",
+          "s": 5079,
+          "e": 5311
+        },
+        {
+          "w": "breathes.",
+          "s": 5326,
+          "e": 5994
+        },
+        {
+          "w": "The",
+          "s": 6416,
+          "e": 6604
+        },
+        {
+          "w": "boat",
+          "s": 6619,
+          "e": 6895
+        },
+        {
+          "w": "moves",
+          "s": 6910,
+          "e": 7302
+        },
+        {
+          "w": "without",
+          "s": 7317,
+          "e": 7694
+        },
+        {
+          "w": "oars.",
+          "s": 7709,
+          "e": 8304
+        },
+        {
+          "w": "Nino",
+          "s": 8727,
+          "e": 9395
+        },
+        {
+          "w": "and",
+          "s": 9410,
+          "e": 9628
+        },
+        {
+          "w": "Zephyr",
+          "s": 9657,
+          "e": 10063
+        },
+        {
+          "w": "wave",
+          "s": 10079,
+          "e": 10326
+        },
+        {
+          "w": "to",
+          "s": 10340,
+          "e": 10441
+        },
+        {
+          "w": "the",
+          "s": 10456,
+          "e": 10557
+        },
+        {
+          "w": "sailors.",
+          "s": 10573,
+          "e": 11299
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "nino_vent/en/audio/p08.mp3",
+      "durationMs": 11520,
+      "matchRatio": 1.0,
+      "text": "On a terrace, wind chimes tinkle: cling-clang! The wind makes them sing. Nino listens. It is fine music, made of glass and air.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "On",
+          "s": 100,
+          "e": 376
+        },
+        {
+          "w": "a",
+          "s": 390,
+          "e": 477
+        },
+        {
+          "w": "terrace,",
+          "s": 492,
+          "e": 1218
+        },
+        {
+          "w": "wind",
+          "s": 1597,
+          "e": 1931
+        },
+        {
+          "w": "chimes",
+          "s": 1945,
+          "e": 2395
+        },
+        {
+          "w": "tinkle:",
+          "s": 2411,
+          "e": 2963
+        },
+        {
+          "w": "cling-clang!",
+          "s": 3297,
+          "e": 4125
+        },
+        {
+          "w": "The",
+          "s": 4555,
+          "e": 4773
+        },
+        {
+          "w": "wind",
+          "s": 4788,
+          "e": 5180
+        },
+        {
+          "w": "makes",
+          "s": 5195,
+          "e": 5471
+        },
+        {
+          "w": "them",
+          "s": 5486,
+          "e": 5689
+        },
+        {
+          "w": "sing.",
+          "s": 5704,
+          "e": 6183
+        },
+        {
+          "w": "Nino",
+          "s": 6605,
+          "e": 7070
+        },
+        {
+          "w": "listens.",
+          "s": 7084,
+          "e": 7781
+        },
+        {
+          "w": "It",
+          "s": 8204,
+          "e": 8407
+        },
+        {
+          "w": "is",
+          "s": 8422,
+          "e": 8567
+        },
+        {
+          "w": "fine",
+          "s": 8581,
+          "e": 8944
+        },
+        {
+          "w": "music,",
+          "s": 8959,
+          "e": 9453
+        },
+        {
+          "w": "made",
+          "s": 9570,
+          "e": 9802
+        },
+        {
+          "w": "of",
+          "s": 9817,
+          "e": 9947
+        },
+        {
+          "w": "glass",
+          "s": 9962,
+          "e": 10485
+        },
+        {
+          "w": "and",
+          "s": 10500,
+          "e": 10674
+        },
+        {
+          "w": "air.",
+          "s": 10689,
+          "e": 11037
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "nino_vent/en/audio/p09.mp3",
+      "durationMs": 10684,
+      "matchRatio": 1.0,
+      "text": "Zephyr blows a little harder. Dead leaves swirl. Nino is a bit afraid, but Zephyr says: “Hold on — I will not take you far.”",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Zephyr",
+          "s": 100,
+          "e": 623
+        },
+        {
+          "w": "blows",
+          "s": 637,
+          "e": 1029
+        },
+        {
+          "w": "a",
+          "s": 1044,
+          "e": 1131
+        },
+        {
+          "w": "little",
+          "s": 1146,
+          "e": 1523
+        },
+        {
+          "w": "harder.",
+          "s": 1538,
+          "e": 2104
+        },
+        {
+          "w": "Dead",
+          "s": 2535,
+          "e": 2883
+        },
+        {
+          "w": "leaves",
+          "s": 2898,
+          "e": 3319
+        },
+        {
+          "w": "swirl.",
+          "s": 3334,
+          "e": 3988
+        },
+        {
+          "w": "Nino",
+          "s": 4410,
+          "e": 5005
+        },
+        {
+          "w": "is",
+          "s": 5020,
+          "e": 5150
+        },
+        {
+          "w": "a",
+          "s": 5166,
+          "e": 5253
+        },
+        {
+          "w": "bit",
+          "s": 5268,
+          "e": 5500
+        },
+        {
+          "w": "afraid,",
+          "s": 5515,
+          "e": 6140
+        },
+        {
+          "w": "but",
+          "s": 6372,
+          "e": 6604
+        },
+        {
+          "w": "Zephyr",
+          "s": 6634,
+          "e": 6997
+        },
+        {
+          "w": "says:",
+          "s": 7012,
+          "e": 7477
+        },
+        {
+          "w": "“Hold",
+          "s": 7986,
+          "e": 8305
+        },
+        {
+          "w": "on",
+          "s": 8320,
+          "e": 8712
+        },
+        {
+          "w": "—",
+          "s": 8712,
+          "e": 8772
+        },
+        {
+          "w": "I",
+          "s": 8756,
+          "e": 8816
+        },
+        {
+          "w": "will",
+          "s": 8829,
+          "e": 9003
+        },
+        {
+          "w": "not",
+          "s": 9018,
+          "e": 9265
+        },
+        {
+          "w": "take",
+          "s": 9279,
+          "e": 9497
+        },
+        {
+          "w": "you",
+          "s": 9512,
+          "e": 9657
+        },
+        {
+          "w": "far.”",
+          "s": 9672,
+          "e": 10224
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "nino_vent/en/audio/p10.mp3",
+      "durationMs": 13140,
+      "matchRatio": 1.0,
+      "text": "On the road, a lady holds her coat. A hat flies away! A child runs to catch it. Nino laughs: the wind plays tricks sometimes, but not unkindly.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "On",
+          "s": 100,
+          "e": 361
+        },
+        {
+          "w": "the",
+          "s": 376,
+          "e": 477
+        },
+        {
+          "w": "road,",
+          "s": 492,
+          "e": 1000
+        },
+        {
+          "w": "a",
+          "s": 1277,
+          "e": 1349
+        },
+        {
+          "w": "lady",
+          "s": 1364,
+          "e": 1843
+        },
+        {
+          "w": "holds",
+          "s": 1858,
+          "e": 2192
+        },
+        {
+          "w": "her",
+          "s": 2207,
+          "e": 2366
+        },
+        {
+          "w": "coat.",
+          "s": 2381,
+          "e": 2904
+        },
+        {
+          "w": "A",
+          "s": 3334,
+          "e": 3508
+        },
+        {
+          "w": "hat",
+          "s": 3523,
+          "e": 3799
+        },
+        {
+          "w": "flies",
+          "s": 3814,
+          "e": 4133
+        },
+        {
+          "w": "away!",
+          "s": 4148,
+          "e": 4656
+        },
+        {
+          "w": "A",
+          "s": 5079,
+          "e": 5282
+        },
+        {
+          "w": "child",
+          "s": 5297,
+          "e": 5878
+        },
+        {
+          "w": "runs",
+          "s": 5893,
+          "e": 6285
+        },
+        {
+          "w": "to",
+          "s": 6300,
+          "e": 6416
+        },
+        {
+          "w": "catch",
+          "s": 6430,
+          "e": 6807
+        },
+        {
+          "w": "it.",
+          "s": 6823,
+          "e": 7142
+        },
+        {
+          "w": "Nino",
+          "s": 7564,
+          "e": 8072
+        },
+        {
+          "w": "laughs:",
+          "s": 8087,
+          "e": 8668
+        },
+        {
+          "w": "the",
+          "s": 9134,
+          "e": 9279
+        },
+        {
+          "w": "wind",
+          "s": 9294,
+          "e": 9613
+        },
+        {
+          "w": "plays",
+          "s": 9628,
+          "e": 10005
+        },
+        {
+          "w": "tricks",
+          "s": 10020,
+          "e": 10383
+        },
+        {
+          "w": "sometimes,",
+          "s": 10398,
+          "e": 11153
+        },
+        {
+          "w": "but",
+          "s": 11285,
+          "e": 11517
+        },
+        {
+          "w": "not",
+          "s": 11532,
+          "e": 11851
+        },
+        {
+          "w": "unkindly.",
+          "s": 11866,
+          "e": 12679
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "nino_vent/en/audio/p11.mp3",
+      "durationMs": 12173,
+      "matchRatio": 1.0,
+      "text": "Zephyr calms down. He becomes a soft breeze on walkers’ faces. “The wind can be strong or gentle,” Nino whispers. He understands both faces.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Zephyr",
+          "s": 100,
+          "e": 608
+        },
+        {
+          "w": "calms",
+          "s": 623,
+          "e": 1029
+        },
+        {
+          "w": "down.",
+          "s": 1044,
+          "e": 1552
+        },
+        {
+          "w": "He",
+          "s": 1983,
+          "e": 2244
+        },
+        {
+          "w": "becomes",
+          "s": 2259,
+          "e": 2709
+        },
+        {
+          "w": "a",
+          "s": 2724,
+          "e": 2784
+        },
+        {
+          "w": "soft",
+          "s": 2797,
+          "e": 3320
+        },
+        {
+          "w": "breeze",
+          "s": 3334,
+          "e": 3711
+        },
+        {
+          "w": "on",
+          "s": 3727,
+          "e": 3901
+        },
+        {
+          "w": "walkers’",
+          "s": 3916,
+          "e": 4410
+        },
+        {
+          "w": "faces.",
+          "s": 4425,
+          "e": 5151
+        },
+        {
+          "w": "“The",
+          "s": 5573,
+          "e": 5791
+        },
+        {
+          "w": "wind",
+          "s": 5805,
+          "e": 6153
+        },
+        {
+          "w": "can",
+          "s": 6169,
+          "e": 6328
+        },
+        {
+          "w": "be",
+          "s": 6343,
+          "e": 6473
+        },
+        {
+          "w": "strong",
+          "s": 6488,
+          "e": 7054
+        },
+        {
+          "w": "or",
+          "s": 7070,
+          "e": 7244
+        },
+        {
+          "w": "gentle,”",
+          "s": 7259,
+          "e": 7898
+        },
+        {
+          "w": "Nino",
+          "s": 8015,
+          "e": 8349
+        },
+        {
+          "w": "whispers.",
+          "s": 8363,
+          "e": 9133
+        },
+        {
+          "w": "He",
+          "s": 9555,
+          "e": 9802
+        },
+        {
+          "w": "understands",
+          "s": 9817,
+          "e": 10587
+        },
+        {
+          "w": "both",
+          "s": 10602,
+          "e": 10936
+        },
+        {
+          "w": "faces.",
+          "s": 10951,
+          "e": 11706
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "nino_vent/en/audio/p12.mp3",
+      "durationMs": 13087,
+      "matchRatio": 1.0,
+      "text": "A feather falls slowly. Zephyr makes it dance in a spiral. Nino follows it with his eyes. It lands in an open hand. “Thank you, wind,” says the little girl.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "A",
+          "s": 100,
+          "e": 332
+        },
+        {
+          "w": "feather",
+          "s": 347,
+          "e": 783
+        },
+        {
+          "w": "falls",
+          "s": 797,
+          "e": 1189
+        },
+        {
+          "w": "slowly.",
+          "s": 1204,
+          "e": 1916
+        },
+        {
+          "w": "Zephyr",
+          "s": 2346,
+          "e": 2825
+        },
+        {
+          "w": "makes",
+          "s": 2840,
+          "e": 3101
+        },
+        {
+          "w": "it",
+          "s": 3116,
+          "e": 3246
+        },
+        {
+          "w": "dance",
+          "s": 3262,
+          "e": 3712
+        },
+        {
+          "w": "in",
+          "s": 3727,
+          "e": 3828
+        },
+        {
+          "w": "a",
+          "s": 3843,
+          "e": 3903
+        },
+        {
+          "w": "spiral.",
+          "s": 3916,
+          "e": 4642
+        },
+        {
+          "w": "Nino",
+          "s": 5064,
+          "e": 5601
+        },
+        {
+          "w": "follows",
+          "s": 5616,
+          "e": 6081
+        },
+        {
+          "w": "it",
+          "s": 6096,
+          "e": 6197
+        },
+        {
+          "w": "with",
+          "s": 6212,
+          "e": 6342
+        },
+        {
+          "w": "his",
+          "s": 6358,
+          "e": 6532
+        },
+        {
+          "w": "eyes.",
+          "s": 6547,
+          "e": 7172
+        },
+        {
+          "w": "It",
+          "s": 7593,
+          "e": 7854
+        },
+        {
+          "w": "lands",
+          "s": 7869,
+          "e": 8261
+        },
+        {
+          "w": "in",
+          "s": 8291,
+          "e": 8421
+        },
+        {
+          "w": "an",
+          "s": 8436,
+          "e": 8581
+        },
+        {
+          "w": "open",
+          "s": 8596,
+          "e": 8872
+        },
+        {
+          "w": "hand.",
+          "s": 8887,
+          "e": 9512
+        },
+        {
+          "w": "“Thank",
+          "s": 9933,
+          "e": 10310
+        },
+        {
+          "w": "you,",
+          "s": 10326,
+          "e": 10544
+        },
+        {
+          "w": "wind,”",
+          "s": 10573,
+          "e": 11081
+        },
+        {
+          "w": "says",
+          "s": 11343,
+          "e": 11604
+        },
+        {
+          "w": "the",
+          "s": 11619,
+          "e": 11793
+        },
+        {
+          "w": "little",
+          "s": 11808,
+          "e": 12127
+        },
+        {
+          "w": "girl.",
+          "s": 12143,
+          "e": 12622
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "nino_vent/en/audio/p13.mp3",
+      "durationMs": 11520,
+      "matchRatio": 1.0,
+      "text": "Above the school, plastic cups fly… then fall into the bin. The teacher says: “The wind reminds us to tidy up well.” Nino agrees.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Above",
+          "s": 100,
+          "e": 579
+        },
+        {
+          "w": "the",
+          "s": 594,
+          "e": 695
+        },
+        {
+          "w": "school,",
+          "s": 710,
+          "e": 1320
+        },
+        {
+          "w": "plastic",
+          "s": 1640,
+          "e": 2177
+        },
+        {
+          "w": "cups",
+          "s": 2193,
+          "e": 2498
+        },
+        {
+          "w": "fly…",
+          "s": 2512,
+          "e": 2948
+        },
+        {
+          "w": "then",
+          "s": 3326,
+          "e": 3558
+        },
+        {
+          "w": "fall",
+          "s": 3573,
+          "e": 3921
+        },
+        {
+          "w": "into",
+          "s": 3937,
+          "e": 4140
+        },
+        {
+          "w": "the",
+          "s": 4155,
+          "e": 4271
+        },
+        {
+          "w": "bin.",
+          "s": 4286,
+          "e": 4692
+        },
+        {
+          "w": "The",
+          "s": 5122,
+          "e": 5325
+        },
+        {
+          "w": "teacher",
+          "s": 5340,
+          "e": 5790
+        },
+        {
+          "w": "says:",
+          "s": 5805,
+          "e": 6299
+        },
+        {
+          "w": "“The",
+          "s": 6765,
+          "e": 6910
+        },
+        {
+          "w": "wind",
+          "s": 6925,
+          "e": 7201
+        },
+        {
+          "w": "reminds",
+          "s": 7215,
+          "e": 7781
+        },
+        {
+          "w": "us",
+          "s": 7797,
+          "e": 8029
+        },
+        {
+          "w": "to",
+          "s": 8044,
+          "e": 8160
+        },
+        {
+          "w": "tidy",
+          "s": 8175,
+          "e": 8683
+        },
+        {
+          "w": "up",
+          "s": 8698,
+          "e": 8901
+        },
+        {
+          "w": "well.”",
+          "s": 8916,
+          "e": 9381
+        },
+        {
+          "w": "Nino",
+          "s": 9802,
+          "e": 10296
+        },
+        {
+          "w": "agrees.",
+          "s": 10311,
+          "e": 11037
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "nino_vent/en/audio/p14.mp3",
+      "durationMs": 12330,
+      "matchRatio": 1.0,
+      "text": "Nino and Zephyr rise very high. Up there the wind is cold and quiet. You can see mountains, rivers, the whole land like a map. Nino is amazed.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Nino",
+          "s": 100,
+          "e": 754
+        },
+        {
+          "w": "and",
+          "s": 768,
+          "e": 986
+        },
+        {
+          "w": "Zephyr",
+          "s": 1001,
+          "e": 1437
+        },
+        {
+          "w": "rise",
+          "s": 1451,
+          "e": 1828
+        },
+        {
+          "w": "very",
+          "s": 1844,
+          "e": 2163
+        },
+        {
+          "w": "high.",
+          "s": 2178,
+          "e": 2614
+        },
+        {
+          "w": "Up",
+          "s": 3044,
+          "e": 3305
+        },
+        {
+          "w": "there",
+          "s": 3320,
+          "e": 3465
+        },
+        {
+          "w": "the",
+          "s": 3480,
+          "e": 3581
+        },
+        {
+          "w": "wind",
+          "s": 3596,
+          "e": 3973
+        },
+        {
+          "w": "is",
+          "s": 4032,
+          "e": 4235
+        },
+        {
+          "w": "cold",
+          "s": 4250,
+          "e": 4773
+        },
+        {
+          "w": "and",
+          "s": 4788,
+          "e": 4904
+        },
+        {
+          "w": "quiet.",
+          "s": 4919,
+          "e": 5573
+        },
+        {
+          "w": "You",
+          "s": 5994,
+          "e": 6212
+        },
+        {
+          "w": "can",
+          "s": 6227,
+          "e": 6415
+        },
+        {
+          "w": "see",
+          "s": 6430,
+          "e": 6589
+        },
+        {
+          "w": "mountains,",
+          "s": 6605,
+          "e": 7244
+        },
+        {
+          "w": "rivers,",
+          "s": 7288,
+          "e": 7898
+        },
+        {
+          "w": "the",
+          "s": 8204,
+          "e": 8334
+        },
+        {
+          "w": "whole",
+          "s": 8349,
+          "e": 8683
+        },
+        {
+          "w": "land",
+          "s": 8698,
+          "e": 9061
+        },
+        {
+          "w": "like",
+          "s": 9076,
+          "e": 9279
+        },
+        {
+          "w": "a",
+          "s": 9294,
+          "e": 9354
+        },
+        {
+          "w": "map.",
+          "s": 9366,
+          "e": 9889
+        },
+        {
+          "w": "Nino",
+          "s": 10311,
+          "e": 10965
+        },
+        {
+          "w": "is",
+          "s": 10980,
+          "e": 11125
+        },
+        {
+          "w": "amazed.",
+          "s": 11140,
+          "e": 11866
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "nino_vent/en/audio/p15.mp3",
+      "durationMs": 11546,
+      "matchRatio": 1.0,
+      "text": "Nuée waits farther on. “You have travelled well, little Nino.” Zephyr bows and goes back toward the sea. Nino watches him leave like a friend saying goodbye.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Nuée",
+          "s": 100,
+          "e": 550
+        },
+        {
+          "w": "waits",
+          "s": 565,
+          "e": 913
+        },
+        {
+          "w": "farther",
+          "s": 928,
+          "e": 1320
+        },
+        {
+          "w": "on.",
+          "s": 1335,
+          "e": 1712
+        },
+        {
+          "w": "“You",
+          "s": 2143,
+          "e": 2346
+        },
+        {
+          "w": "have",
+          "s": 2361,
+          "e": 2520
+        },
+        {
+          "w": "travelled",
+          "s": 2535,
+          "e": 2971
+        },
+        {
+          "w": "well,",
+          "s": 2986,
+          "e": 3378
+        },
+        {
+          "w": "little",
+          "s": 3509,
+          "e": 3785
+        },
+        {
+          "w": "Nino.”",
+          "s": 3800,
+          "e": 4294
+        },
+        {
+          "w": "Zephyr",
+          "s": 4715,
+          "e": 5151
+        },
+        {
+          "w": "bows",
+          "s": 5166,
+          "e": 5616
+        },
+        {
+          "w": "and",
+          "s": 5631,
+          "e": 5819
+        },
+        {
+          "w": "goes",
+          "s": 5834,
+          "e": 6168
+        },
+        {
+          "w": "back",
+          "s": 6183,
+          "e": 6517
+        },
+        {
+          "w": "toward",
+          "s": 6532,
+          "e": 6779
+        },
+        {
+          "w": "the",
+          "s": 6794,
+          "e": 6881
+        },
+        {
+          "w": "sea.",
+          "s": 6895,
+          "e": 7360
+        },
+        {
+          "w": "Nino",
+          "s": 7782,
+          "e": 8305
+        },
+        {
+          "w": "watches",
+          "s": 8320,
+          "e": 8741
+        },
+        {
+          "w": "him",
+          "s": 8756,
+          "e": 8944
+        },
+        {
+          "w": "leave",
+          "s": 8959,
+          "e": 9293
+        },
+        {
+          "w": "like",
+          "s": 9308,
+          "e": 9511
+        },
+        {
+          "w": "a",
+          "s": 9555,
+          "e": 9642
+        },
+        {
+          "w": "friend",
+          "s": 9657,
+          "e": 10107
+        },
+        {
+          "w": "saying",
+          "s": 10122,
+          "e": 10441
+        },
+        {
+          "w": "goodbye.",
+          "s": 10456,
+          "e": 11095
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "nino_vent/en/audio/p16.mp3",
+      "durationMs": 13113,
+      "matchRatio": 1.0,
+      "text": "In the evening, a child draws curved lines in a notebook: “The wind is invisible.” Nino reads over. “But you can feel it,” he adds softly, proud of his journey.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "the",
+          "s": 332,
+          "e": 419
+        },
+        {
+          "w": "evening,",
+          "s": 434,
+          "e": 1000
+        },
+        {
+          "w": "a",
+          "s": 1277,
+          "e": 1337
+        },
+        {
+          "w": "child",
+          "s": 1350,
+          "e": 2018
+        },
+        {
+          "w": "draws",
+          "s": 2033,
+          "e": 2512
+        },
+        {
+          "w": "curved",
+          "s": 2527,
+          "e": 2977
+        },
+        {
+          "w": "lines",
+          "s": 2992,
+          "e": 3471
+        },
+        {
+          "w": "in",
+          "s": 3486,
+          "e": 3616
+        },
+        {
+          "w": "a",
+          "s": 3631,
+          "e": 3691
+        },
+        {
+          "w": "notebook:",
+          "s": 3690,
+          "e": 4416
+        },
+        {
+          "w": "“The",
+          "s": 4852,
+          "e": 4982
+        },
+        {
+          "w": "wind",
+          "s": 4998,
+          "e": 5434
+        },
+        {
+          "w": "is",
+          "s": 5477,
+          "e": 5636
+        },
+        {
+          "w": "invisible.”",
+          "s": 5652,
+          "e": 6451
+        },
+        {
+          "w": "Nino",
+          "s": 6881,
+          "e": 7447
+        },
+        {
+          "w": "reads",
+          "s": 7462,
+          "e": 7738
+        },
+        {
+          "w": "over.",
+          "s": 7753,
+          "e": 8218
+        },
+        {
+          "w": "“But",
+          "s": 8640,
+          "e": 8887
+        },
+        {
+          "w": "you",
+          "s": 8901,
+          "e": 9002
+        },
+        {
+          "w": "can",
+          "s": 9018,
+          "e": 9221
+        },
+        {
+          "w": "feel",
+          "s": 9236,
+          "e": 9541
+        },
+        {
+          "w": "it,”",
+          "s": 9555,
+          "e": 9773
+        },
+        {
+          "w": "he",
+          "s": 10079,
+          "e": 10253
+        },
+        {
+          "w": "adds",
+          "s": 10268,
+          "e": 10515
+        },
+        {
+          "w": "softly,",
+          "s": 10529,
+          "e": 11183
+        },
+        {
+          "w": "proud",
+          "s": 11459,
+          "e": 11822
+        },
+        {
+          "w": "of",
+          "s": 11837,
+          "e": 11909
+        },
+        {
+          "w": "his",
+          "s": 11925,
+          "e": 12113
+        },
+        {
+          "w": "journey.",
+          "s": 12128,
+          "e": 12651
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "nino_vent/en/audio/p17.mp3",
+      "durationMs": 14524,
+      "matchRatio": 1.0,
+      "text": "On the path, a little girl closes her eyes and listens. “The wind goes shhhh…” She copies the sound with her lips. Nino and Zephyr smile: they have their own song.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "On",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "the",
+          "s": 332,
+          "e": 433
+        },
+        {
+          "w": "path,",
+          "s": 448,
+          "e": 942
+        },
+        {
+          "w": "a",
+          "s": 1059,
+          "e": 1119
+        },
+        {
+          "w": "little",
+          "s": 1131,
+          "e": 1537
+        },
+        {
+          "w": "girl",
+          "s": 1553,
+          "e": 1959
+        },
+        {
+          "w": "closes",
+          "s": 1975,
+          "e": 2541
+        },
+        {
+          "w": "her",
+          "s": 2556,
+          "e": 2759
+        },
+        {
+          "w": "eyes",
+          "s": 2788,
+          "e": 3354
+        },
+        {
+          "w": "and",
+          "s": 3370,
+          "e": 3573
+        },
+        {
+          "w": "listens.",
+          "s": 3588,
+          "e": 4314
+        },
+        {
+          "w": "“The",
+          "s": 4744,
+          "e": 4962
+        },
+        {
+          "w": "wind",
+          "s": 4977,
+          "e": 5296
+        },
+        {
+          "w": "goes",
+          "s": 5311,
+          "e": 5732
+        },
+        {
+          "w": "shhhh…”",
+          "s": 5762,
+          "e": 7375
+        },
+        {
+          "w": "She",
+          "s": 7811,
+          "e": 8101
+        },
+        {
+          "w": "copies",
+          "s": 8116,
+          "e": 8639
+        },
+        {
+          "w": "the",
+          "s": 8654,
+          "e": 8770
+        },
+        {
+          "w": "sound",
+          "s": 8785,
+          "e": 9221
+        },
+        {
+          "w": "with",
+          "s": 9236,
+          "e": 9366
+        },
+        {
+          "w": "her",
+          "s": 9381,
+          "e": 9555
+        },
+        {
+          "w": "lips.",
+          "s": 9570,
+          "e": 10136
+        },
+        {
+          "w": "Nino",
+          "s": 10558,
+          "e": 11139
+        },
+        {
+          "w": "and",
+          "s": 11154,
+          "e": 11328
+        },
+        {
+          "w": "Zephyr",
+          "s": 11343,
+          "e": 11706
+        },
+        {
+          "w": "smile:",
+          "s": 11721,
+          "e": 12360
+        },
+        {
+          "w": "they",
+          "s": 12680,
+          "e": 12781
+        },
+        {
+          "w": "have",
+          "s": 12797,
+          "e": 12956
+        },
+        {
+          "w": "their",
+          "s": 12971,
+          "e": 13189
+        },
+        {
+          "w": "own",
+          "s": 13204,
+          "e": 13436
+        },
+        {
+          "w": "song.",
+          "s": 13451,
+          "e": 14046
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "nino_vent/en/audio/p18.mp3",
+      "durationMs": 11833,
+      "matchRatio": 1.0,
+      "text": "Night falls. The wind lies down behind the hills. Nino floats still, remembering kites, sails and leaves. His heart beats softly.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Night",
+          "s": 100,
+          "e": 521
+        },
+        {
+          "w": "falls.",
+          "s": 536,
+          "e": 1175
+        },
+        {
+          "w": "The",
+          "s": 1605,
+          "e": 1837
+        },
+        {
+          "w": "wind",
+          "s": 1852,
+          "e": 2186
+        },
+        {
+          "w": "lies",
+          "s": 2201,
+          "e": 2637
+        },
+        {
+          "w": "down",
+          "s": 2651,
+          "e": 2970
+        },
+        {
+          "w": "behind",
+          "s": 2986,
+          "e": 3422
+        },
+        {
+          "w": "the",
+          "s": 3436,
+          "e": 3508
+        },
+        {
+          "w": "hills.",
+          "s": 3523,
+          "e": 4089
+        },
+        {
+          "w": "Nino",
+          "s": 4512,
+          "e": 5006
+        },
+        {
+          "w": "floats",
+          "s": 5020,
+          "e": 5499
+        },
+        {
+          "w": "still,",
+          "s": 5529,
+          "e": 5921
+        },
+        {
+          "w": "remembering",
+          "s": 6198,
+          "e": 6823
+        },
+        {
+          "w": "kites,",
+          "s": 6837,
+          "e": 7447
+        },
+        {
+          "w": "sails",
+          "s": 7797,
+          "e": 8465
+        },
+        {
+          "w": "and",
+          "s": 8480,
+          "e": 8668
+        },
+        {
+          "w": "leaves.",
+          "s": 8683,
+          "e": 9322
+        },
+        {
+          "w": "His",
+          "s": 9744,
+          "e": 10005
+        },
+        {
+          "w": "heart",
+          "s": 10020,
+          "e": 10397
+        },
+        {
+          "w": "beats",
+          "s": 10413,
+          "e": 10703
+        },
+        {
+          "w": "softly.",
+          "s": 10718,
+          "e": 11357
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "nino_vent/en/audio/p19.mp3",
+      "durationMs": 11076,
+      "matchRatio": 1.0,
+      "text": "Nino thinks of all he has seen: leaves, sea, mills. You cannot see the wind, but it changes the world. Nino wants to meet it again tomorrow.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Nino",
+          "s": 100,
+          "e": 521
+        },
+        {
+          "w": "thinks",
+          "s": 536,
+          "e": 812
+        },
+        {
+          "w": "of",
+          "s": 826,
+          "e": 942
+        },
+        {
+          "w": "all",
+          "s": 1030,
+          "e": 1262
+        },
+        {
+          "w": "he",
+          "s": 1277,
+          "e": 1378
+        },
+        {
+          "w": "has",
+          "s": 1393,
+          "e": 1523
+        },
+        {
+          "w": "seen:",
+          "s": 1538,
+          "e": 2017
+        },
+        {
+          "w": "leaves,",
+          "s": 2440,
+          "e": 3006
+        },
+        {
+          "w": "sea,",
+          "s": 3094,
+          "e": 3413
+        },
+        {
+          "w": "mills.",
+          "s": 3443,
+          "e": 4053
+        },
+        {
+          "w": "You",
+          "s": 4483,
+          "e": 4701
+        },
+        {
+          "w": "cannot",
+          "s": 4715,
+          "e": 5194
+        },
+        {
+          "w": "see",
+          "s": 5209,
+          "e": 5383
+        },
+        {
+          "w": "the",
+          "s": 5398,
+          "e": 5528
+        },
+        {
+          "w": "wind,",
+          "s": 5544,
+          "e": 5980
+        },
+        {
+          "w": "but",
+          "s": 6183,
+          "e": 6444
+        },
+        {
+          "w": "it",
+          "s": 6488,
+          "e": 6618
+        },
+        {
+          "w": "changes",
+          "s": 6634,
+          "e": 7215
+        },
+        {
+          "w": "the",
+          "s": 7230,
+          "e": 7375
+        },
+        {
+          "w": "world.",
+          "s": 7390,
+          "e": 8015
+        },
+        {
+          "w": "Nino",
+          "s": 8436,
+          "e": 8915
+        },
+        {
+          "w": "wants",
+          "s": 8930,
+          "e": 9148
+        },
+        {
+          "w": "to",
+          "s": 9163,
+          "e": 9264
+        },
+        {
+          "w": "meet",
+          "s": 9279,
+          "e": 9511
+        },
+        {
+          "w": "it",
+          "s": 9526,
+          "e": 9627
+        },
+        {
+          "w": "again",
+          "s": 9643,
+          "e": 9933
+        },
+        {
+          "w": "tomorrow.",
+          "s": 9948,
+          "e": 10602
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "nino_vent/en/audio/p20.mp3",
+      "durationMs": 11128,
+      "matchRatio": 1.0,
+      "text": "At sunrise, Zephyr may come back. Nino is ready. He knows the wind brings seeds, music and great journeys. Magic word…",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "At",
+          "s": 100,
+          "e": 390
+        },
+        {
+          "w": "sunrise,",
+          "s": 405,
+          "e": 1117
+        },
+        {
+          "w": "Zephyr",
+          "s": 1408,
+          "e": 1858
+        },
+        {
+          "w": "may",
+          "s": 1873,
+          "e": 2047
+        },
+        {
+          "w": "come",
+          "s": 2062,
+          "e": 2309
+        },
+        {
+          "w": "back.",
+          "s": 2323,
+          "e": 2817
+        },
+        {
+          "w": "Nino",
+          "s": 3247,
+          "e": 3828
+        },
+        {
+          "w": "is",
+          "s": 3843,
+          "e": 4017
+        },
+        {
+          "w": "ready.",
+          "s": 4032,
+          "e": 4526
+        },
+        {
+          "w": "He",
+          "s": 4948,
+          "e": 5195
+        },
+        {
+          "w": "knows",
+          "s": 5209,
+          "e": 5514
+        },
+        {
+          "w": "the",
+          "s": 5529,
+          "e": 5674
+        },
+        {
+          "w": "wind",
+          "s": 5689,
+          "e": 6008
+        },
+        {
+          "w": "brings",
+          "s": 6023,
+          "e": 6342
+        },
+        {
+          "w": "seeds,",
+          "s": 6358,
+          "e": 6924
+        },
+        {
+          "w": "music",
+          "s": 7026,
+          "e": 7651
+        },
+        {
+          "w": "and",
+          "s": 7753,
+          "e": 7883
+        },
+        {
+          "w": "great",
+          "s": 7898,
+          "e": 8319
+        },
+        {
+          "w": "journeys.",
+          "s": 8334,
+          "e": 9104
+        },
+        {
+          "w": "Magic",
+          "s": 9526,
+          "e": 10136
+        },
+        {
+          "w": "word…",
+          "s": 10151,
+          "e": 10630
+        }
+      ]
+    }
+  ]
+}

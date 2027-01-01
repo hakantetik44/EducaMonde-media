@@ -1,0 +1,2109 @@
+{
+  "bookId": "ms_nino_arc",
+  "language": "tr",
+  "title": "Nino ve Gökkuşağı",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "nino_arc/tr/audio/p01.mp3",
+      "durationMs": 13845,
+      "matchRatio": 1.0,
+      "text": "Yağmur yeni durdu. Nino ıslak ve parlak. Güneş iki bulut arasından görünür. Herkes yukarı bakar: sihirli bir şey olmak üzere.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yağmur",
+          "s": 108,
+          "e": 660
+        },
+        {
+          "w": "yeni",
+          "s": 660,
+          "e": 979
+        },
+        {
+          "w": "durdu.",
+          "s": 980,
+          "e": 1488
+        },
+        {
+          "w": "Nino",
+          "s": 2732,
+          "e": 3124
+        },
+        {
+          "w": "ıslak",
+          "s": 3139,
+          "e": 3604
+        },
+        {
+          "w": "ve",
+          "s": 3633,
+          "e": 3821
+        },
+        {
+          "w": "parlak.",
+          "s": 3851,
+          "e": 4374
+        },
+        {
+          "w": "Güneş",
+          "s": 5697,
+          "e": 6176
+        },
+        {
+          "w": "iki",
+          "s": 6191,
+          "e": 6438
+        },
+        {
+          "w": "bulut",
+          "s": 6438,
+          "e": 6772
+        },
+        {
+          "w": "arasından",
+          "s": 6787,
+          "e": 7455
+        },
+        {
+          "w": "görünür.",
+          "s": 7456,
+          "e": 8008
+        },
+        {
+          "w": "Herkes",
+          "s": 9215,
+          "e": 9825
+        },
+        {
+          "w": "yukarı",
+          "s": 9825,
+          "e": 10188
+        },
+        {
+          "w": "bakar:",
+          "s": 10188,
+          "e": 10696
+        },
+        {
+          "w": "sihirli",
+          "s": 10930,
+          "e": 11467
+        },
+        {
+          "w": "bir",
+          "s": 11468,
+          "e": 11569
+        },
+        {
+          "w": "şey",
+          "s": 11569,
+          "e": 11801
+        },
+        {
+          "w": "olmak",
+          "s": 11802,
+          "e": 12121
+        },
+        {
+          "w": "üzere.",
+          "s": 12136,
+          "e": 12586
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "nino_arc/tr/audio/p02.mp3",
+      "durationMs": 13923,
+      "matchRatio": 1.0,
+      "text": "Güneş ışınlarını Nino'nun damlalarından geçirir. Her damla küçük bir ayna olur. Işık renkli parçalara ayrılır. Nino sevinçten titrer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Güneş",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "ışınlarını",
+          "s": 515,
+          "e": 1154
+        },
+        {
+          "w": "Nino'nun",
+          "s": 1154,
+          "e": 1662
+        },
+        {
+          "w": "damlalarından",
+          "s": 1677,
+          "e": 2578
+        },
+        {
+          "w": "geçirir.",
+          "s": 2593,
+          "e": 3174
+        },
+        {
+          "w": "Her",
+          "s": 4418,
+          "e": 4737
+        },
+        {
+          "w": "damla",
+          "s": 4752,
+          "e": 5144
+        },
+        {
+          "w": "küçük",
+          "s": 5159,
+          "e": 5536
+        },
+        {
+          "w": "bir",
+          "s": 5537,
+          "e": 5711
+        },
+        {
+          "w": "ayna",
+          "s": 5712,
+          "e": 6060
+        },
+        {
+          "w": "olur.",
+          "s": 6061,
+          "e": 6409
+        },
+        {
+          "w": "Işık",
+          "s": 7601,
+          "e": 7964
+        },
+        {
+          "w": "renkli",
+          "s": 7979,
+          "e": 8429
+        },
+        {
+          "w": "parçalara",
+          "s": 8444,
+          "e": 9112
+        },
+        {
+          "w": "ayrılır.",
+          "s": 9113,
+          "e": 9738
+        },
+        {
+          "w": "Nino",
+          "s": 10944,
+          "e": 11321
+        },
+        {
+          "w": "sevinçten",
+          "s": 11322,
+          "e": 12077
+        },
+        {
+          "w": "titrer.",
+          "s": 12078,
+          "e": 12644
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "nino_arc/tr/audio/p03.mp3",
+      "durationMs": 12722,
+      "matchRatio": 1.0,
+      "text": "Önce kırmızı gelir, olgun çilek gibi sıcak. Sonra turuncu, mandalina gibi yumuşak. Nino onları görünmez bir ipe boncuk gibi dizer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Önce",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "kırmızı",
+          "s": 471,
+          "e": 965
+        },
+        {
+          "w": "gelir,",
+          "s": 965,
+          "e": 1357
+        },
+        {
+          "w": "olgun",
+          "s": 1648,
+          "e": 2040
+        },
+        {
+          "w": "çilek",
+          "s": 2041,
+          "e": 2375
+        },
+        {
+          "w": "gibi",
+          "s": 2375,
+          "e": 2636
+        },
+        {
+          "w": "sıcak.",
+          "s": 2637,
+          "e": 3073
+        },
+        {
+          "w": "Sonra",
+          "s": 4534,
+          "e": 4999
+        },
+        {
+          "w": "turuncu,",
+          "s": 5014,
+          "e": 5595
+        },
+        {
+          "w": "mandalina",
+          "s": 5668,
+          "e": 6322
+        },
+        {
+          "w": "gibi",
+          "s": 6322,
+          "e": 6583
+        },
+        {
+          "w": "yumuşak.",
+          "s": 6584,
+          "e": 7150
+        },
+        {
+          "w": "Nino",
+          "s": 8444,
+          "e": 8821
+        },
+        {
+          "w": "onları",
+          "s": 8837,
+          "e": 9229
+        },
+        {
+          "w": "görünmez",
+          "s": 9229,
+          "e": 9854
+        },
+        {
+          "w": "bir",
+          "s": 9854,
+          "e": 9999
+        },
+        {
+          "w": "ipe",
+          "s": 10000,
+          "e": 10247
+        },
+        {
+          "w": "boncuk",
+          "s": 10247,
+          "e": 10712
+        },
+        {
+          "w": "gibi",
+          "s": 10712,
+          "e": 10944
+        },
+        {
+          "w": "dizer.",
+          "s": 10944,
+          "e": 11452
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "nino_arc/tr/audio/p04.mp3",
+      "durationMs": 10527,
+      "matchRatio": 1.0,
+      "text": "Sonra sarı, ayçiçeği kadar parlak; yeşil, yağmurdan sonra çimen gibi taze. Çocuklar işaret eder: \"Gökkuşağı!\"",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sonra",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "sarı,",
+          "s": 515,
+          "e": 892
+        },
+        {
+          "w": "ayçiçeği",
+          "s": 1038,
+          "e": 1590
+        },
+        {
+          "w": "kadar",
+          "s": 1590,
+          "e": 1967
+        },
+        {
+          "w": "parlak;",
+          "s": 1983,
+          "e": 2477
+        },
+        {
+          "w": "yeşil,",
+          "s": 2811,
+          "e": 3319
+        },
+        {
+          "w": "yağmurdan",
+          "s": 3451,
+          "e": 4105
+        },
+        {
+          "w": "sonra",
+          "s": 4105,
+          "e": 4453
+        },
+        {
+          "w": "çimen",
+          "s": 4454,
+          "e": 4831
+        },
+        {
+          "w": "gibi",
+          "s": 4831,
+          "e": 5063
+        },
+        {
+          "w": "taze.",
+          "s": 5064,
+          "e": 5601
+        },
+        {
+          "w": "Çocuklar",
+          "s": 6904,
+          "e": 7441
+        },
+        {
+          "w": "işaret",
+          "s": 7441,
+          "e": 7964
+        },
+        {
+          "w": "eder:",
+          "s": 7965,
+          "e": 8357
+        },
+        {
+          "w": "\"Gökkuşağı!\"",
+          "s": 8517,
+          "e": 9287
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "nino_arc/tr/audio/p05.mp3",
+      "durationMs": 13688,
+      "matchRatio": 1.0,
+      "text": "Mavi gelir, sakin deniz kadar derin. Sonra lacivert, neredeyse gece. En sonunda menekşe, ilkbaharda leylak çiçeği gibi yumuşak.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mavi",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "gelir,",
+          "s": 529,
+          "e": 965
+        },
+        {
+          "w": "sakin",
+          "s": 1111,
+          "e": 1677
+        },
+        {
+          "w": "deniz",
+          "s": 1677,
+          "e": 2054
+        },
+        {
+          "w": "kadar",
+          "s": 2055,
+          "e": 2432
+        },
+        {
+          "w": "derin.",
+          "s": 2433,
+          "e": 2869
+        },
+        {
+          "w": "Sonra",
+          "s": 4011,
+          "e": 4447
+        },
+        {
+          "w": "lacivert,",
+          "s": 4447,
+          "e": 5202
+        },
+        {
+          "w": "neredeyse",
+          "s": 5334,
+          "e": 6075
+        },
+        {
+          "w": "gece.",
+          "s": 6075,
+          "e": 6496
+        },
+        {
+          "w": "En",
+          "s": 7688,
+          "e": 7862
+        },
+        {
+          "w": "sonunda",
+          "s": 7921,
+          "e": 8415
+        },
+        {
+          "w": "menekşe,",
+          "s": 8415,
+          "e": 9040
+        },
+        {
+          "w": "ilkbaharda",
+          "s": 9215,
+          "e": 9883
+        },
+        {
+          "w": "leylak",
+          "s": 9883,
+          "e": 10289
+        },
+        {
+          "w": "çiçeği",
+          "s": 10305,
+          "e": 10682
+        },
+        {
+          "w": "gibi",
+          "s": 10683,
+          "e": 10915
+        },
+        {
+          "w": "yumuşak.",
+          "s": 10915,
+          "e": 11452
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "nino_arc/tr/audio/p06.mp3",
+      "durationMs": 13192,
+      "matchRatio": 1.0,
+      "text": "Lila parmaklarında renkleri sayar: bir, iki, üç… yediye kadar! Kardeşi Tom çubukla ıslak toprağa yayı çizer. Nino onları izler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Lila",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "parmaklarında",
+          "s": 442,
+          "e": 1314
+        },
+        {
+          "w": "renkleri",
+          "s": 1314,
+          "e": 1837
+        },
+        {
+          "w": "sayar:",
+          "s": 1837,
+          "e": 2316
+        },
+        {
+          "w": "bir,",
+          "s": 2491,
+          "e": 2897
+        },
+        {
+          "w": "iki,",
+          "s": 3044,
+          "e": 3392
+        },
+        {
+          "w": "üç…",
+          "s": 3538,
+          "e": 3741
+        },
+        {
+          "w": "yediye",
+          "s": 3959,
+          "e": 4336
+        },
+        {
+          "w": "kadar!",
+          "s": 4337,
+          "e": 4787
+        },
+        {
+          "w": "Kardeşi",
+          "s": 6061,
+          "e": 6656
+        },
+        {
+          "w": "Tom",
+          "s": 6671,
+          "e": 6961
+        },
+        {
+          "w": "çubukla",
+          "s": 6991,
+          "e": 7456
+        },
+        {
+          "w": "ıslak",
+          "s": 7456,
+          "e": 7892
+        },
+        {
+          "w": "toprağa",
+          "s": 7921,
+          "e": 8386
+        },
+        {
+          "w": "yayı",
+          "s": 8415,
+          "e": 8676
+        },
+        {
+          "w": "çizer.",
+          "s": 8677,
+          "e": 9185
+        },
+        {
+          "w": "Nino",
+          "s": 10392,
+          "e": 10798
+        },
+        {
+          "w": "onları",
+          "s": 10813,
+          "e": 11292
+        },
+        {
+          "w": "izler.",
+          "s": 11293,
+          "e": 11888
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "nino_arc/tr/audio/p07.mp3",
+      "durationMs": 12513,
+      "matchRatio": 1.0,
+      "text": "Gökkuşağı bahçeden tepeye bir köprü kurar. Kimse üstünde yürüyemez ama herkes bakabilir. Nino gururlu: en güzel hediyesi bu.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gökkuşağı",
+          "s": 108,
+          "e": 762
+        },
+        {
+          "w": "bahçeden",
+          "s": 762,
+          "e": 1401
+        },
+        {
+          "w": "tepeye",
+          "s": 1401,
+          "e": 1837
+        },
+        {
+          "w": "bir",
+          "s": 1837,
+          "e": 1953
+        },
+        {
+          "w": "köprü",
+          "s": 1954,
+          "e": 2317
+        },
+        {
+          "w": "kurar.",
+          "s": 2317,
+          "e": 2767
+        },
+        {
+          "w": "Kimse",
+          "s": 4011,
+          "e": 4476
+        },
+        {
+          "w": "üstünde",
+          "s": 4491,
+          "e": 5057
+        },
+        {
+          "w": "yürüyemez",
+          "s": 5058,
+          "e": 5770
+        },
+        {
+          "w": "ama",
+          "s": 5930,
+          "e": 6162
+        },
+        {
+          "w": "herkes",
+          "s": 6162,
+          "e": 6714
+        },
+        {
+          "w": "bakabilir.",
+          "s": 6715,
+          "e": 7398
+        },
+        {
+          "w": "Nino",
+          "s": 8648,
+          "e": 8967
+        },
+        {
+          "w": "gururlu:",
+          "s": 8968,
+          "e": 9578
+        },
+        {
+          "w": "en",
+          "s": 9898,
+          "e": 10028
+        },
+        {
+          "w": "güzel",
+          "s": 10101,
+          "e": 10507
+        },
+        {
+          "w": "hediyesi",
+          "s": 10508,
+          "e": 11031
+        },
+        {
+          "w": "bu.",
+          "s": 11031,
+          "e": 11278
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "nino_arc/tr/audio/p08.mp3",
+      "durationMs": 15726,
+      "matchRatio": 1.0,
+      "text": "Dede fotoğraf makinesini çıkarır. Çıt! Anne de. Lila gökyüzüne öpücük gönderir. Nino fotoğraf için poz verir, kimse onu gerçekten görmese bile.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dede",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "fotoğraf",
+          "s": 442,
+          "e": 1052
+        },
+        {
+          "w": "makinesini",
+          "s": 1052,
+          "e": 1706
+        },
+        {
+          "w": "çıkarır.",
+          "s": 1706,
+          "e": 2287
+        },
+        {
+          "w": "Çıt!",
+          "s": 3488,
+          "e": 3749
+        },
+        {
+          "w": "Anne",
+          "s": 4898,
+          "e": 5246
+        },
+        {
+          "w": "de.",
+          "s": 5247,
+          "e": 5479
+        },
+        {
+          "w": "Lila",
+          "s": 6700,
+          "e": 7034
+        },
+        {
+          "w": "gökyüzüne",
+          "s": 7049,
+          "e": 7761
+        },
+        {
+          "w": "öpücük",
+          "s": 7761,
+          "e": 8255
+        },
+        {
+          "w": "gönderir.",
+          "s": 8255,
+          "e": 8923
+        },
+        {
+          "w": "Nino",
+          "s": 10101,
+          "e": 10406
+        },
+        {
+          "w": "fotoğraf",
+          "s": 10406,
+          "e": 10900
+        },
+        {
+          "w": "için",
+          "s": 10901,
+          "e": 11177
+        },
+        {
+          "w": "poz",
+          "s": 11177,
+          "e": 11496
+        },
+        {
+          "w": "verir,",
+          "s": 11497,
+          "e": 11860
+        },
+        {
+          "w": "kimse",
+          "s": 12093,
+          "e": 12572
+        },
+        {
+          "w": "onu",
+          "s": 12630,
+          "e": 12848
+        },
+        {
+          "w": "gerçekten",
+          "s": 12848,
+          "e": 13560
+        },
+        {
+          "w": "görmese",
+          "s": 13561,
+          "e": 14127
+        },
+        {
+          "w": "bile.",
+          "s": 14127,
+          "e": 14446
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "nino_arc/tr/audio/p09.mp3",
+      "durationMs": 11259,
+      "matchRatio": 1.0,
+      "text": "Aile köpeği mutlu havlar. Islak çimende koşar, sonra durup renklere bakar. Hayvanlar bile gökkuşağını sever.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Aile",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "köpeği",
+          "s": 500,
+          "e": 921
+        },
+        {
+          "w": "mutlu",
+          "s": 922,
+          "e": 1285
+        },
+        {
+          "w": "havlar.",
+          "s": 1285,
+          "e": 1851
+        },
+        {
+          "w": "Islak",
+          "s": 3110,
+          "e": 3531
+        },
+        {
+          "w": "çimende",
+          "s": 3546,
+          "e": 4011
+        },
+        {
+          "w": "koşar,",
+          "s": 4026,
+          "e": 4563
+        },
+        {
+          "w": "sonra",
+          "s": 4752,
+          "e": 5158
+        },
+        {
+          "w": "durup",
+          "s": 5159,
+          "e": 5478
+        },
+        {
+          "w": "renklere",
+          "s": 5494,
+          "e": 6017
+        },
+        {
+          "w": "bakar.",
+          "s": 6017,
+          "e": 6511
+        },
+        {
+          "w": "Hayvanlar",
+          "s": 7790,
+          "e": 8516
+        },
+        {
+          "w": "bile",
+          "s": 8517,
+          "e": 8749
+        },
+        {
+          "w": "gökkuşağını",
+          "s": 8750,
+          "e": 9491
+        },
+        {
+          "w": "sever.",
+          "s": 9491,
+          "e": 9985
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "nino_arc/tr/audio/p10.mp3",
+      "durationMs": 13035,
+      "matchRatio": 1.0,
+      "text": "Okulda öğretmen boyaları çıkarır. Kırmızı, turuncu, sarı… \"Gördüğümüzü boyayalım,\" der. Fırçalar kağıtta dans eder.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Okulda",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "öğretmen",
+          "s": 602,
+          "e": 1241
+        },
+        {
+          "w": "boyaları",
+          "s": 1241,
+          "e": 1749
+        },
+        {
+          "w": "çıkarır.",
+          "s": 1750,
+          "e": 2331
+        },
+        {
+          "w": "Kırmızı,",
+          "s": 3561,
+          "e": 4156
+        },
+        {
+          "w": "turuncu,",
+          "s": 4244,
+          "e": 4898
+        },
+        {
+          "w": "sarı…",
+          "s": 4956,
+          "e": 5406
+        },
+        {
+          "w": "\"Gördüğümüzü",
+          "s": 6642,
+          "e": 7441
+        },
+        {
+          "w": "boyayalım,\"",
+          "s": 7441,
+          "e": 8124
+        },
+        {
+          "w": "der.",
+          "s": 8299,
+          "e": 8720
+        },
+        {
+          "w": "Fırçalar",
+          "s": 9927,
+          "e": 10522
+        },
+        {
+          "w": "kağıtta",
+          "s": 10537,
+          "e": 11031
+        },
+        {
+          "w": "dans",
+          "s": 11031,
+          "e": 11423
+        },
+        {
+          "w": "eder.",
+          "s": 11424,
+          "e": 11816
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "nino_arc/tr/audio/p11.mp3",
+      "durationMs": 13035,
+      "matchRatio": 1.0,
+      "text": "Bazen birincinin üstünde daha soluk ikinci bir yay belirir. Nino onu en ince damlalarla yapar. \"İki kez yukarı bakanlar için,\" fısıldar Nuée.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bazen",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "birincinin",
+          "s": 616,
+          "e": 1197
+        },
+        {
+          "w": "üstünde",
+          "s": 1212,
+          "e": 1778
+        },
+        {
+          "w": "daha",
+          "s": 1779,
+          "e": 2084
+        },
+        {
+          "w": "soluk",
+          "s": 2084,
+          "e": 2418
+        },
+        {
+          "w": "ikinci",
+          "s": 2419,
+          "e": 2869
+        },
+        {
+          "w": "bir",
+          "s": 2869,
+          "e": 2985
+        },
+        {
+          "w": "yay",
+          "s": 2986,
+          "e": 3218
+        },
+        {
+          "w": "belirir.",
+          "s": 3218,
+          "e": 3741
+        },
+        {
+          "w": "Nino",
+          "s": 4985,
+          "e": 5377
+        },
+        {
+          "w": "onu",
+          "s": 5406,
+          "e": 5725
+        },
+        {
+          "w": "en",
+          "s": 5726,
+          "e": 5987
+        },
+        {
+          "w": "ince",
+          "s": 6002,
+          "e": 6307
+        },
+        {
+          "w": "damlalarla",
+          "s": 6308,
+          "e": 7049
+        },
+        {
+          "w": "yapar.",
+          "s": 7049,
+          "e": 7528
+        },
+        {
+          "w": "\"İki",
+          "s": 8822,
+          "e": 9069
+        },
+        {
+          "w": "kez",
+          "s": 9084,
+          "e": 9432
+        },
+        {
+          "w": "yukarı",
+          "s": 9433,
+          "e": 9796
+        },
+        {
+          "w": "bakanlar",
+          "s": 9796,
+          "e": 10377
+        },
+        {
+          "w": "için,\"",
+          "s": 10377,
+          "e": 10783
+        },
+        {
+          "w": "fısıldar",
+          "s": 10828,
+          "e": 11453
+        },
+        {
+          "w": "Nuée.",
+          "s": 11453,
+          "e": 11758
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "nino_arc/tr/audio/p12.mp3",
+      "durationMs": 13087,
+      "matchRatio": 1.0,
+      "text": "Uzak, uzakta başka çocuklar da yayı görür. Komşu köyde, deniz kenarında, dağlarda. Nino anlar: gökkuşağı bütün dünyaya bir mesaj.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Uzak,",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "uzakta",
+          "s": 689,
+          "e": 1154
+        },
+        {
+          "w": "başka",
+          "s": 1154,
+          "e": 1546
+        },
+        {
+          "w": "çocuklar",
+          "s": 1547,
+          "e": 2142
+        },
+        {
+          "w": "da",
+          "s": 2143,
+          "e": 2259
+        },
+        {
+          "w": "yayı",
+          "s": 2259,
+          "e": 2535
+        },
+        {
+          "w": "görür.",
+          "s": 2535,
+          "e": 2956
+        },
+        {
+          "w": "Komşu",
+          "s": 4142,
+          "e": 4592
+        },
+        {
+          "w": "köyde,",
+          "s": 4593,
+          "e": 5087
+        },
+        {
+          "w": "deniz",
+          "s": 5174,
+          "e": 5580
+        },
+        {
+          "w": "kenarında,",
+          "s": 5581,
+          "e": 6235
+        },
+        {
+          "w": "dağlarda.",
+          "s": 6380,
+          "e": 7164
+        },
+        {
+          "w": "Nino",
+          "s": 8430,
+          "e": 8764
+        },
+        {
+          "w": "anlar:",
+          "s": 8764,
+          "e": 9229
+        },
+        {
+          "w": "gökkuşağı",
+          "s": 9447,
+          "e": 10173
+        },
+        {
+          "w": "bütün",
+          "s": 10174,
+          "e": 10522
+        },
+        {
+          "w": "dünyaya",
+          "s": 10523,
+          "e": 11046
+        },
+        {
+          "w": "bir",
+          "s": 11046,
+          "e": 11176
+        },
+        {
+          "w": "mesaj.",
+          "s": 11177,
+          "e": 11787
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "nino_arc/tr/audio/p13.mp3",
+      "durationMs": 15125,
+      "matchRatio": 1.0,
+      "text": "Yavaş yavaş güneş kayar. Renkler nazikçe solar, uçup giden bir çizim gibi. Lila der ki: \"Yarın geri gel!\" Nino elinden geleni yapacağına söz verir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yavaş",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "yavaş",
+          "s": 631,
+          "e": 1096
+        },
+        {
+          "w": "güneş",
+          "s": 1096,
+          "e": 1502
+        },
+        {
+          "w": "kayar.",
+          "s": 1518,
+          "e": 1954
+        },
+        {
+          "w": "Renkler",
+          "s": 3197,
+          "e": 3778
+        },
+        {
+          "w": "nazikçe",
+          "s": 3779,
+          "e": 4287
+        },
+        {
+          "w": "solar,",
+          "s": 4287,
+          "e": 4766
+        },
+        {
+          "w": "uçup",
+          "s": 4956,
+          "e": 5275
+        },
+        {
+          "w": "giden",
+          "s": 5290,
+          "e": 5667
+        },
+        {
+          "w": "bir",
+          "s": 5668,
+          "e": 5813
+        },
+        {
+          "w": "çizim",
+          "s": 5813,
+          "e": 6190
+        },
+        {
+          "w": "gibi.",
+          "s": 6206,
+          "e": 6554
+        },
+        {
+          "w": "Lila",
+          "s": 7761,
+          "e": 8138
+        },
+        {
+          "w": "der",
+          "s": 8154,
+          "e": 8444
+        },
+        {
+          "w": "ki:",
+          "s": 8459,
+          "e": 8706
+        },
+        {
+          "w": "\"Yarın",
+          "s": 8997,
+          "e": 9360
+        },
+        {
+          "w": "geri",
+          "s": 9375,
+          "e": 9665
+        },
+        {
+          "w": "gel!\"",
+          "s": 9665,
+          "e": 10042
+        },
+        {
+          "w": "Nino",
+          "s": 11191,
+          "e": 11554
+        },
+        {
+          "w": "elinden",
+          "s": 11569,
+          "e": 12135
+        },
+        {
+          "w": "geleni",
+          "s": 12136,
+          "e": 12513
+        },
+        {
+          "w": "yapacağına",
+          "s": 12514,
+          "e": 13109
+        },
+        {
+          "w": "söz",
+          "s": 13110,
+          "e": 13429
+        },
+        {
+          "w": "verir.",
+          "s": 13430,
+          "e": 13851
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "nino_arc/tr/audio/p14.mp3",
+      "durationMs": 15543,
+      "matchRatio": 1.0,
+      "text": "Tom gökyüzünü yansıtan bir su birikintisi bulur. Hâlâ biraz kırmızı ve mavi görür. \"Hediye biraz kalıyor,\" der. Nino gülümser: sihir yerde de sürer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Tom",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "gökyüzünü",
+          "s": 398,
+          "e": 1066
+        },
+        {
+          "w": "yansıtan",
+          "s": 1067,
+          "e": 1721
+        },
+        {
+          "w": "bir",
+          "s": 1721,
+          "e": 1953
+        },
+        {
+          "w": "su",
+          "s": 1954,
+          "e": 2157
+        },
+        {
+          "w": "birikintisi",
+          "s": 2157,
+          "e": 2854
+        },
+        {
+          "w": "bulur.",
+          "s": 2855,
+          "e": 3247
+        },
+        {
+          "w": "Hâlâ",
+          "s": 4476,
+          "e": 4970
+        },
+        {
+          "w": "biraz",
+          "s": 5043,
+          "e": 5522
+        },
+        {
+          "w": "kırmızı",
+          "s": 5523,
+          "e": 6089
+        },
+        {
+          "w": "ve",
+          "s": 6104,
+          "e": 6292
+        },
+        {
+          "w": "mavi",
+          "s": 6293,
+          "e": 6699
+        },
+        {
+          "w": "görür.",
+          "s": 6700,
+          "e": 7121
+        },
+        {
+          "w": "\"Hediye",
+          "s": 8313,
+          "e": 8763
+        },
+        {
+          "w": "biraz",
+          "s": 8764,
+          "e": 9185
+        },
+        {
+          "w": "kalıyor,\"",
+          "s": 9186,
+          "e": 9752
+        },
+        {
+          "w": "der.",
+          "s": 9883,
+          "e": 10304
+        },
+        {
+          "w": "Nino",
+          "s": 11482,
+          "e": 11816
+        },
+        {
+          "w": "gülümser:",
+          "s": 11816,
+          "e": 12499
+        },
+        {
+          "w": "sihir",
+          "s": 12732,
+          "e": 13197
+        },
+        {
+          "w": "yerde",
+          "s": 13197,
+          "e": 13589
+        },
+        {
+          "w": "de",
+          "s": 13590,
+          "e": 13749
+        },
+        {
+          "w": "sürer.",
+          "s": 13750,
+          "e": 14244
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "nino_arc/tr/audio/p15.mp3",
+      "durationMs": 12016,
+      "matchRatio": 1.0,
+      "text": "Öğretmen bir hikâye okur: yağmurdan sonra ışık ve su harikalar yapar. Nino pencereden dinler. Kendini kitapta tanır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Öğretmen",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "bir",
+          "s": 704,
+          "e": 878
+        },
+        {
+          "w": "hikâye",
+          "s": 878,
+          "e": 1386
+        },
+        {
+          "w": "okur:",
+          "s": 1401,
+          "e": 1807
+        },
+        {
+          "w": "yağmurdan",
+          "s": 2143,
+          "e": 2797
+        },
+        {
+          "w": "sonra",
+          "s": 2797,
+          "e": 3174
+        },
+        {
+          "w": "ışık",
+          "s": 3204,
+          "e": 3581
+        },
+        {
+          "w": "ve",
+          "s": 3596,
+          "e": 3770
+        },
+        {
+          "w": "su",
+          "s": 3770,
+          "e": 3973
+        },
+        {
+          "w": "harikalar",
+          "s": 3974,
+          "e": 4613
+        },
+        {
+          "w": "yapar.",
+          "s": 4613,
+          "e": 5049
+        },
+        {
+          "w": "Nino",
+          "s": 6351,
+          "e": 6714
+        },
+        {
+          "w": "pencereden",
+          "s": 6715,
+          "e": 7485
+        },
+        {
+          "w": "dinler.",
+          "s": 7485,
+          "e": 8037
+        },
+        {
+          "w": "Kendini",
+          "s": 9287,
+          "e": 9781
+        },
+        {
+          "w": "kitapta",
+          "s": 9781,
+          "e": 10318
+        },
+        {
+          "w": "tanır.",
+          "s": 10319,
+          "e": 10769
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "nino_arc/tr/audio/p16.mp3",
+      "durationMs": 14994,
+      "matchRatio": 1.0,
+      "text": "Bahçede çiçekler hâlâ ıslakken başlarını kaldırır. Şimdi güneşe susamışlardır. Nino bir gün yine yağmur yağacağını bilir. Ve yeni bir yay doğacak.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bahçede",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "çiçekler",
+          "s": 704,
+          "e": 1329
+        },
+        {
+          "w": "hâlâ",
+          "s": 1329,
+          "e": 1794
+        },
+        {
+          "w": "ıslakken",
+          "s": 1881,
+          "e": 2549
+        },
+        {
+          "w": "başlarını",
+          "s": 2550,
+          "e": 3087
+        },
+        {
+          "w": "kaldırır.",
+          "s": 3087,
+          "e": 3770
+        },
+        {
+          "w": "Şimdi",
+          "s": 4985,
+          "e": 5421
+        },
+        {
+          "w": "güneşe",
+          "s": 5421,
+          "e": 5871
+        },
+        {
+          "w": "susamışlardır.",
+          "s": 5872,
+          "e": 6976
+        },
+        {
+          "w": "Nino",
+          "s": 8183,
+          "e": 8546
+        },
+        {
+          "w": "bir",
+          "s": 8546,
+          "e": 8720
+        },
+        {
+          "w": "gün",
+          "s": 8720,
+          "e": 8981
+        },
+        {
+          "w": "yine",
+          "s": 8982,
+          "e": 9359
+        },
+        {
+          "w": "yağmur",
+          "s": 9360,
+          "e": 9825
+        },
+        {
+          "w": "yağacağını",
+          "s": 9825,
+          "e": 10464
+        },
+        {
+          "w": "bilir.",
+          "s": 10465,
+          "e": 10886
+        },
+        {
+          "w": "Ve",
+          "s": 12078,
+          "e": 12266
+        },
+        {
+          "w": "yeni",
+          "s": 12267,
+          "e": 12601
+        },
+        {
+          "w": "bir",
+          "s": 12601,
+          "e": 12804
+        },
+        {
+          "w": "yay",
+          "s": 12805,
+          "e": 13066
+        },
+        {
+          "w": "doğacak.",
+          "s": 13066,
+          "e": 13661
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "nino_arc/tr/audio/p17.mp3",
+      "durationMs": 14211,
+      "matchRatio": 1.0,
+      "text": "Nuée Nino'yu sarar. \"İyi çalıştın. Yağmur, rüzgâr, ışık: artık gökyüzünü tanıyorsun.\" Nino akşam bulutları gibi beyaz-pembe kızarır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Nuée",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "Nino'yu",
+          "s": 442,
+          "e": 936
+        },
+        {
+          "w": "sarar.",
+          "s": 936,
+          "e": 1473
+        },
+        {
+          "w": "\"İyi",
+          "s": 2747,
+          "e": 3052
+        },
+        {
+          "w": "çalıştın.",
+          "s": 3052,
+          "e": 3778
+        },
+        {
+          "w": "Yağmur,",
+          "s": 4970,
+          "e": 5522
+        },
+        {
+          "w": "rüzgâr,",
+          "s": 5639,
+          "e": 6249
+        },
+        {
+          "w": "ışık:",
+          "s": 6322,
+          "e": 6714
+        },
+        {
+          "w": "artık",
+          "s": 7005,
+          "e": 7411
+        },
+        {
+          "w": "gökyüzünü",
+          "s": 7427,
+          "e": 8008
+        },
+        {
+          "w": "tanıyorsun.\"",
+          "s": 8008,
+          "e": 8792
+        },
+        {
+          "w": "Nino",
+          "s": 10014,
+          "e": 10348
+        },
+        {
+          "w": "akşam",
+          "s": 10348,
+          "e": 10798
+        },
+        {
+          "w": "bulutları",
+          "s": 10799,
+          "e": 11322
+        },
+        {
+          "w": "gibi",
+          "s": 11322,
+          "e": 11612
+        },
+        {
+          "w": "beyaz-pembe",
+          "s": 11613,
+          "e": 12368
+        },
+        {
+          "w": "kızarır.",
+          "s": 12383,
+          "e": 12964
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "nino_arc/tr/audio/p18.mp3",
+      "durationMs": 15099,
+      "matchRatio": 1.0,
+      "text": "Lila yumuşakça teşekkür eder: \"Renkler için teşekkürler.\" Tom ekler: \"Dünkü yağmur için de.\" Nino hepsini duyar. İşinin çocukları mutlu ettiğini bilir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Lila",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "yumuşakça",
+          "s": 471,
+          "e": 1110
+        },
+        {
+          "w": "teşekkür",
+          "s": 1111,
+          "e": 1692
+        },
+        {
+          "w": "eder:",
+          "s": 1692,
+          "e": 2098
+        },
+        {
+          "w": "\"Renkler",
+          "s": 2361,
+          "e": 2855
+        },
+        {
+          "w": "için",
+          "s": 2855,
+          "e": 3145
+        },
+        {
+          "w": "teşekkürler.\"",
+          "s": 3145,
+          "e": 4046
+        },
+        {
+          "w": "Tom",
+          "s": 5261,
+          "e": 5522
+        },
+        {
+          "w": "ekler:",
+          "s": 5537,
+          "e": 6031
+        },
+        {
+          "w": "\"Dünkü",
+          "s": 6279,
+          "e": 6758
+        },
+        {
+          "w": "yağmur",
+          "s": 6758,
+          "e": 7179
+        },
+        {
+          "w": "için",
+          "s": 7180,
+          "e": 7514
+        },
+        {
+          "w": "de.\"",
+          "s": 7514,
+          "e": 7746
+        },
+        {
+          "w": "Nino",
+          "s": 8953,
+          "e": 9330
+        },
+        {
+          "w": "hepsini",
+          "s": 9331,
+          "e": 9854
+        },
+        {
+          "w": "duyar.",
+          "s": 9854,
+          "e": 10290
+        },
+        {
+          "w": "İşinin",
+          "s": 11569,
+          "e": 12019
+        },
+        {
+          "w": "çocukları",
+          "s": 12020,
+          "e": 12630
+        },
+        {
+          "w": "mutlu",
+          "s": 12630,
+          "e": 12964
+        },
+        {
+          "w": "ettiğini",
+          "s": 12965,
+          "e": 13444
+        },
+        {
+          "w": "bilir.",
+          "s": 13444,
+          "e": 13865
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "nino_arc/tr/audio/p19.mp3",
+      "durationMs": 13035,
+      "matchRatio": 1.0,
+      "text": "Akşam ufukta ince bir renk şeridi kalır. Yıldızlar tek tek gelir. Nino yorgun ama mutlu uzanır. Yarın yine gökyüzü günü.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Akşam",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "ufukta",
+          "s": 587,
+          "e": 1052
+        },
+        {
+          "w": "ince",
+          "s": 1052,
+          "e": 1444
+        },
+        {
+          "w": "bir",
+          "s": 1445,
+          "e": 1590
+        },
+        {
+          "w": "renk",
+          "s": 1590,
+          "e": 1895
+        },
+        {
+          "w": "şeridi",
+          "s": 1895,
+          "e": 2301
+        },
+        {
+          "w": "kalır.",
+          "s": 2302,
+          "e": 2752
+        },
+        {
+          "w": "Yıldızlar",
+          "s": 3953,
+          "e": 4723
+        },
+        {
+          "w": "tek",
+          "s": 4738,
+          "e": 4999
+        },
+        {
+          "w": "tek",
+          "s": 5014,
+          "e": 5275
+        },
+        {
+          "w": "gelir.",
+          "s": 5290,
+          "e": 5740
+        },
+        {
+          "w": "Nino",
+          "s": 6918,
+          "e": 7252
+        },
+        {
+          "w": "yorgun",
+          "s": 7252,
+          "e": 7731
+        },
+        {
+          "w": "ama",
+          "s": 7790,
+          "e": 8022
+        },
+        {
+          "w": "mutlu",
+          "s": 8023,
+          "e": 8342
+        },
+        {
+          "w": "uzanır.",
+          "s": 8343,
+          "e": 8909
+        },
+        {
+          "w": "Yarın",
+          "s": 10130,
+          "e": 10507
+        },
+        {
+          "w": "yine",
+          "s": 10523,
+          "e": 10886
+        },
+        {
+          "w": "gökyüzü",
+          "s": 10886,
+          "e": 11409
+        },
+        {
+          "w": "günü.",
+          "s": 11409,
+          "e": 11772
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "nino_arc/tr/audio/p20.mp3",
+      "durationMs": 15491,
+      "matchRatio": 1.0,
+      "text": "Nino gözlerini kapatır. Etrafında dans eden yedi renk rüyasında. Kırmızı, turuncu, sarı, yeşil, mavi, lacivert, menekşe… Sihirli kelime…",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Nino",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "gözlerini",
+          "s": 456,
+          "e": 1095
+        },
+        {
+          "w": "kapatır.",
+          "s": 1096,
+          "e": 1706
+        },
+        {
+          "w": "Etrafında",
+          "s": 2950,
+          "e": 3691
+        },
+        {
+          "w": "dans",
+          "s": 3691,
+          "e": 4068
+        },
+        {
+          "w": "eden",
+          "s": 4069,
+          "e": 4403
+        },
+        {
+          "w": "yedi",
+          "s": 4404,
+          "e": 4709
+        },
+        {
+          "w": "renk",
+          "s": 4709,
+          "e": 4999
+        },
+        {
+          "w": "rüyasında.",
+          "s": 5000,
+          "e": 5843
+        },
+        {
+          "w": "Kırmızı,",
+          "s": 7107,
+          "e": 7673
+        },
+        {
+          "w": "turuncu,",
+          "s": 7747,
+          "e": 8313
+        },
+        {
+          "w": "sarı,",
+          "s": 8357,
+          "e": 8763
+        },
+        {
+          "w": "yeşil,",
+          "s": 8953,
+          "e": 9461
+        },
+        {
+          "w": "mavi,",
+          "s": 9534,
+          "e": 10100
+        },
+        {
+          "w": "lacivert,",
+          "s": 10247,
+          "e": 10988
+        },
+        {
+          "w": "menekşe…",
+          "s": 11133,
+          "e": 11758
+        },
+        {
+          "w": "Sihirli",
+          "s": 13052,
+          "e": 13618
+        },
+        {
+          "w": "kelime…",
+          "s": 13619,
+          "e": 14171
+        }
+      ]
+    }
+  ]
+}

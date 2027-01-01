@@ -1,0 +1,1519 @@
+{
+  "bookId": "ms_noisette_squirrel",
+  "language": "en",
+  "title": "Hazel and the Treasure",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "noisette_squirrel/en/audio/p01.mp3",
+      "durationMs": 12565,
+      "matchRatio": 1.0,
+      "text": "It is autumn in the big forest. The leaves shine like gold. Hazel, the little squirrel, prepares his store for winter. He loves crunchy hazelnuts.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "It",
+          "s": 100,
+          "e": 288
+        },
+        {
+          "w": "is",
+          "s": 303,
+          "e": 462
+        },
+        {
+          "w": "autumn",
+          "s": 477,
+          "e": 898
+        },
+        {
+          "w": "in",
+          "s": 913,
+          "e": 1000
+        },
+        {
+          "w": "the",
+          "s": 1015,
+          "e": 1102
+        },
+        {
+          "w": "big",
+          "s": 1117,
+          "e": 1407
+        },
+        {
+          "w": "forest.",
+          "s": 1422,
+          "e": 2134
+        },
+        {
+          "w": "The",
+          "s": 2564,
+          "e": 2782
+        },
+        {
+          "w": "leaves",
+          "s": 2797,
+          "e": 3131
+        },
+        {
+          "w": "shine",
+          "s": 3145,
+          "e": 3566
+        },
+        {
+          "w": "like",
+          "s": 3581,
+          "e": 3813
+        },
+        {
+          "w": "gold.",
+          "s": 3829,
+          "e": 4366
+        },
+        {
+          "w": "Hazel,",
+          "s": 4788,
+          "e": 5471
+        },
+        {
+          "w": "the",
+          "s": 5805,
+          "e": 5950
+        },
+        {
+          "w": "little",
+          "s": 5965,
+          "e": 6255
+        },
+        {
+          "w": "squirrel,",
+          "s": 6270,
+          "e": 6924
+        },
+        {
+          "w": "prepares",
+          "s": 7230,
+          "e": 7840
+        },
+        {
+          "w": "his",
+          "s": 7855,
+          "e": 8014
+        },
+        {
+          "w": "store",
+          "s": 8029,
+          "e": 8479
+        },
+        {
+          "w": "for",
+          "s": 8494,
+          "e": 8697
+        },
+        {
+          "w": "winter.",
+          "s": 8712,
+          "e": 9293
+        },
+        {
+          "w": "He",
+          "s": 9715,
+          "e": 9962
+        },
+        {
+          "w": "loves",
+          "s": 9977,
+          "e": 10558
+        },
+        {
+          "w": "crunchy",
+          "s": 10573,
+          "e": 11154
+        },
+        {
+          "w": "hazelnuts.",
+          "s": 11169,
+          "e": 12099
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "noisette_squirrel/en/audio/p02.mp3",
+      "durationMs": 11860,
+      "matchRatio": 1.0,
+      "text": "But this morning — disaster! Hazel scratches his head. “Where are my hazelnuts?” The hiding place is empty. He must go and find the lost treasure.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "But",
+          "s": 100,
+          "e": 361
+        },
+        {
+          "w": "this",
+          "s": 390,
+          "e": 608
+        },
+        {
+          "w": "morning",
+          "s": 623,
+          "e": 1131
+        },
+        {
+          "w": "—",
+          "s": 1131,
+          "e": 1191
+        },
+        {
+          "w": "disaster!",
+          "s": 1190,
+          "e": 2018
+        },
+        {
+          "w": "Hazel",
+          "s": 2448,
+          "e": 3029
+        },
+        {
+          "w": "scratches",
+          "s": 3044,
+          "e": 3669
+        },
+        {
+          "w": "his",
+          "s": 3683,
+          "e": 3842
+        },
+        {
+          "w": "head.",
+          "s": 3858,
+          "e": 4323
+        },
+        {
+          "w": "“Where",
+          "s": 4744,
+          "e": 5005
+        },
+        {
+          "w": "are",
+          "s": 5020,
+          "e": 5092
+        },
+        {
+          "w": "my",
+          "s": 5108,
+          "e": 5238
+        },
+        {
+          "w": "hazelnuts?”",
+          "s": 5253,
+          "e": 6183
+        },
+        {
+          "w": "The",
+          "s": 6605,
+          "e": 6779
+        },
+        {
+          "w": "hiding",
+          "s": 6794,
+          "e": 7244
+        },
+        {
+          "w": "place",
+          "s": 7259,
+          "e": 7593
+        },
+        {
+          "w": "is",
+          "s": 7608,
+          "e": 7796
+        },
+        {
+          "w": "empty.",
+          "s": 7826,
+          "e": 8378
+        },
+        {
+          "w": "He",
+          "s": 8800,
+          "e": 9003
+        },
+        {
+          "w": "must",
+          "s": 9018,
+          "e": 9352
+        },
+        {
+          "w": "go",
+          "s": 9366,
+          "e": 9685
+        },
+        {
+          "w": "and",
+          "s": 9701,
+          "e": 9948
+        },
+        {
+          "w": "find",
+          "s": 9962,
+          "e": 10310
+        },
+        {
+          "w": "the",
+          "s": 10326,
+          "e": 10427
+        },
+        {
+          "w": "lost",
+          "s": 10442,
+          "e": 10790
+        },
+        {
+          "w": "treasure.",
+          "s": 10805,
+          "e": 11371
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "noisette_squirrel/en/audio/p03.mp3",
+      "durationMs": 12748,
+      "matchRatio": 1.0,
+      "text": "Hazel meets Mister Rabbit and his big ears. “Have you seen my hazelnuts?” he asks. But the rabbit has only seen big orange carrots. He shakes his head kindly.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Hazel",
+          "s": 100,
+          "e": 652
+        },
+        {
+          "w": "meets",
+          "s": 666,
+          "e": 913
+        },
+        {
+          "w": "Mister",
+          "s": 928,
+          "e": 1349
+        },
+        {
+          "w": "Rabbit",
+          "s": 1364,
+          "e": 1800
+        },
+        {
+          "w": "and",
+          "s": 1887,
+          "e": 2017
+        },
+        {
+          "w": "his",
+          "s": 2033,
+          "e": 2192
+        },
+        {
+          "w": "big",
+          "s": 2207,
+          "e": 2497
+        },
+        {
+          "w": "ears.",
+          "s": 2527,
+          "e": 3050
+        },
+        {
+          "w": "“Have",
+          "s": 3480,
+          "e": 3712
+        },
+        {
+          "w": "you",
+          "s": 3727,
+          "e": 3857
+        },
+        {
+          "w": "seen",
+          "s": 3872,
+          "e": 4104
+        },
+        {
+          "w": "my",
+          "s": 4119,
+          "e": 4264
+        },
+        {
+          "w": "hazelnuts?”",
+          "s": 4279,
+          "e": 5151
+        },
+        {
+          "w": "he",
+          "s": 5573,
+          "e": 5805
+        },
+        {
+          "w": "asks.",
+          "s": 5820,
+          "e": 6401
+        },
+        {
+          "w": "But",
+          "s": 6823,
+          "e": 7084
+        },
+        {
+          "w": "the",
+          "s": 7099,
+          "e": 7215
+        },
+        {
+          "w": "rabbit",
+          "s": 7230,
+          "e": 7666
+        },
+        {
+          "w": "has",
+          "s": 7680,
+          "e": 8014
+        },
+        {
+          "w": "only",
+          "s": 8058,
+          "e": 8450
+        },
+        {
+          "w": "seen",
+          "s": 8465,
+          "e": 8799
+        },
+        {
+          "w": "big",
+          "s": 8814,
+          "e": 9046
+        },
+        {
+          "w": "orange",
+          "s": 9076,
+          "e": 9424
+        },
+        {
+          "w": "carrots.",
+          "s": 9439,
+          "e": 10136
+        },
+        {
+          "w": "He",
+          "s": 10558,
+          "e": 10790
+        },
+        {
+          "w": "shakes",
+          "s": 10805,
+          "e": 11182
+        },
+        {
+          "w": "his",
+          "s": 11198,
+          "e": 11357
+        },
+        {
+          "w": "head",
+          "s": 11372,
+          "e": 11648
+        },
+        {
+          "w": "kindly.",
+          "s": 11663,
+          "e": 12273
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "noisette_squirrel/en/audio/p04.mp3",
+      "durationMs": 10580,
+      "matchRatio": 1.0,
+      "text": "His friend the Owl wakes gently. “Look toward the little stream, Hazel,” he says in a calm voice. “I saw something shining under the leaves.”",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "His",
+          "s": 100,
+          "e": 448
+        },
+        {
+          "w": "friend",
+          "s": 463,
+          "e": 797
+        },
+        {
+          "w": "the",
+          "s": 812,
+          "e": 899
+        },
+        {
+          "w": "Owl",
+          "s": 913,
+          "e": 1203
+        },
+        {
+          "w": "wakes",
+          "s": 1219,
+          "e": 1567
+        },
+        {
+          "w": "gently.",
+          "s": 1582,
+          "e": 2163
+        },
+        {
+          "w": "“Look",
+          "s": 2593,
+          "e": 2927
+        },
+        {
+          "w": "toward",
+          "s": 2942,
+          "e": 3232
+        },
+        {
+          "w": "the",
+          "s": 3247,
+          "e": 3348
+        },
+        {
+          "w": "little",
+          "s": 3363,
+          "e": 3624
+        },
+        {
+          "w": "stream,",
+          "s": 3640,
+          "e": 4148
+        },
+        {
+          "w": "Hazel,”",
+          "s": 4468,
+          "e": 4991
+        },
+        {
+          "w": "he",
+          "s": 5471,
+          "e": 5630
+        },
+        {
+          "w": "says",
+          "s": 5645,
+          "e": 5950
+        },
+        {
+          "w": "in",
+          "s": 5965,
+          "e": 6095
+        },
+        {
+          "w": "a",
+          "s": 6111,
+          "e": 6183
+        },
+        {
+          "w": "calm",
+          "s": 6198,
+          "e": 6546
+        },
+        {
+          "w": "voice.",
+          "s": 6561,
+          "e": 7156
+        },
+        {
+          "w": "“I",
+          "s": 7579,
+          "e": 7826
+        },
+        {
+          "w": "saw",
+          "s": 7840,
+          "e": 8058
+        },
+        {
+          "w": "something",
+          "s": 8073,
+          "e": 8509
+        },
+        {
+          "w": "shining",
+          "s": 8523,
+          "e": 9075
+        },
+        {
+          "w": "under",
+          "s": 9090,
+          "e": 9337
+        },
+        {
+          "w": "the",
+          "s": 9352,
+          "e": 9453
+        },
+        {
+          "w": "leaves.”",
+          "s": 9468,
+          "e": 10107
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "noisette_squirrel/en/audio/p05.mp3",
+      "durationMs": 11546,
+      "matchRatio": 1.0,
+      "text": "Hazel runs to the stream. Under a big fern leaf he spots three golden hazelnuts. His eyes shine with joy! He has found the start of his treasure.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Hazel",
+          "s": 100,
+          "e": 725
+        },
+        {
+          "w": "runs",
+          "s": 739,
+          "e": 1058
+        },
+        {
+          "w": "to",
+          "s": 1073,
+          "e": 1145
+        },
+        {
+          "w": "the",
+          "s": 1161,
+          "e": 1262
+        },
+        {
+          "w": "stream.",
+          "s": 1277,
+          "e": 1902
+        },
+        {
+          "w": "Under",
+          "s": 2331,
+          "e": 2708
+        },
+        {
+          "w": "a",
+          "s": 2724,
+          "e": 2811
+        },
+        {
+          "w": "big",
+          "s": 2826,
+          "e": 3145
+        },
+        {
+          "w": "fern",
+          "s": 3160,
+          "e": 3479
+        },
+        {
+          "w": "leaf",
+          "s": 3494,
+          "e": 3799
+        },
+        {
+          "w": "he",
+          "s": 3843,
+          "e": 4031
+        },
+        {
+          "w": "spots",
+          "s": 4047,
+          "e": 4599
+        },
+        {
+          "w": "three",
+          "s": 4613,
+          "e": 4961
+        },
+        {
+          "w": "golden",
+          "s": 4977,
+          "e": 5398
+        },
+        {
+          "w": "hazelnuts.",
+          "s": 5413,
+          "e": 6328
+        },
+        {
+          "w": "His",
+          "s": 6750,
+          "e": 7055
+        },
+        {
+          "w": "eyes",
+          "s": 7070,
+          "e": 7389
+        },
+        {
+          "w": "shine",
+          "s": 7404,
+          "e": 7723
+        },
+        {
+          "w": "with",
+          "s": 7738,
+          "e": 7883
+        },
+        {
+          "w": "joy!",
+          "s": 7898,
+          "e": 8363
+        },
+        {
+          "w": "He",
+          "s": 8785,
+          "e": 9017
+        },
+        {
+          "w": "has",
+          "s": 9032,
+          "e": 9220
+        },
+        {
+          "w": "found",
+          "s": 9236,
+          "e": 9613
+        },
+        {
+          "w": "the",
+          "s": 9628,
+          "e": 9715
+        },
+        {
+          "w": "start",
+          "s": 9730,
+          "e": 10136
+        },
+        {
+          "w": "of",
+          "s": 10151,
+          "e": 10223
+        },
+        {
+          "w": "his",
+          "s": 10238,
+          "e": 10397
+        },
+        {
+          "w": "treasure.",
+          "s": 10413,
+          "e": 11052
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "noisette_squirrel/en/audio/p06.mp3",
+      "durationMs": 12460,
+      "matchRatio": 1.0,
+      "text": "There is still farther to go. Hazel sees little tracks in the mud. They lead toward the bramble bush. “It must be a little thief!” He follows the tracks very quietly.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "There",
+          "s": 100,
+          "e": 376
+        },
+        {
+          "w": "is",
+          "s": 390,
+          "e": 535
+        },
+        {
+          "w": "still",
+          "s": 550,
+          "e": 840
+        },
+        {
+          "w": "farther",
+          "s": 855,
+          "e": 1232
+        },
+        {
+          "w": "to",
+          "s": 1248,
+          "e": 1349
+        },
+        {
+          "w": "go.",
+          "s": 1364,
+          "e": 1756
+        },
+        {
+          "w": "Hazel",
+          "s": 2186,
+          "e": 2752
+        },
+        {
+          "w": "sees",
+          "s": 2768,
+          "e": 3087
+        },
+        {
+          "w": "little",
+          "s": 3102,
+          "e": 3450
+        },
+        {
+          "w": "tracks",
+          "s": 3465,
+          "e": 3871
+        },
+        {
+          "w": "in",
+          "s": 3887,
+          "e": 3974
+        },
+        {
+          "w": "the",
+          "s": 3988,
+          "e": 4075
+        },
+        {
+          "w": "mud.",
+          "s": 4090,
+          "e": 4511
+        },
+        {
+          "w": "They",
+          "s": 4933,
+          "e": 5223
+        },
+        {
+          "w": "lead",
+          "s": 5238,
+          "e": 5557
+        },
+        {
+          "w": "toward",
+          "s": 5573,
+          "e": 5834
+        },
+        {
+          "w": "the",
+          "s": 5849,
+          "e": 5950
+        },
+        {
+          "w": "bramble",
+          "s": 5965,
+          "e": 6401
+        },
+        {
+          "w": "bush.",
+          "s": 6416,
+          "e": 6953
+        },
+        {
+          "w": "“It",
+          "s": 7375,
+          "e": 7549
+        },
+        {
+          "w": "must",
+          "s": 7564,
+          "e": 7825
+        },
+        {
+          "w": "be",
+          "s": 7840,
+          "e": 7956
+        },
+        {
+          "w": "a",
+          "s": 7971,
+          "e": 8043
+        },
+        {
+          "w": "little",
+          "s": 8058,
+          "e": 8421
+        },
+        {
+          "w": "thief!”",
+          "s": 8436,
+          "e": 9046
+        },
+        {
+          "w": "He",
+          "s": 9468,
+          "e": 9744
+        },
+        {
+          "w": "follows",
+          "s": 9759,
+          "e": 10238
+        },
+        {
+          "w": "the",
+          "s": 10253,
+          "e": 10369
+        },
+        {
+          "w": "tracks",
+          "s": 10384,
+          "e": 10892
+        },
+        {
+          "w": "very",
+          "s": 10907,
+          "e": 11284
+        },
+        {
+          "w": "quietly.",
+          "s": 11300,
+          "e": 11997
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "noisette_squirrel/en/audio/p07.mp3",
+      "durationMs": 14211,
+      "matchRatio": 1.0,
+      "text": "Behind the bush he finds his friend the Field Mouse. The little mouse looks embarrassed. “Sorry, Hazel — I was so hungry for my family…” he says softly. Hazel smiles kindly.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Behind",
+          "s": 100,
+          "e": 608
+        },
+        {
+          "w": "the",
+          "s": 623,
+          "e": 710
+        },
+        {
+          "w": "bush",
+          "s": 725,
+          "e": 1161
+        },
+        {
+          "w": "he",
+          "s": 1204,
+          "e": 1422
+        },
+        {
+          "w": "finds",
+          "s": 1437,
+          "e": 1843
+        },
+        {
+          "w": "his",
+          "s": 1858,
+          "e": 2061
+        },
+        {
+          "w": "friend",
+          "s": 2076,
+          "e": 2439
+        },
+        {
+          "w": "the",
+          "s": 2454,
+          "e": 2541
+        },
+        {
+          "w": "Field",
+          "s": 2556,
+          "e": 2948
+        },
+        {
+          "w": "Mouse.",
+          "s": 2963,
+          "e": 3515
+        },
+        {
+          "w": "The",
+          "s": 3945,
+          "e": 4192
+        },
+        {
+          "w": "little",
+          "s": 4206,
+          "e": 4525
+        },
+        {
+          "w": "mouse",
+          "s": 4541,
+          "e": 4933
+        },
+        {
+          "w": "looks",
+          "s": 4948,
+          "e": 5209
+        },
+        {
+          "w": "embarrassed.",
+          "s": 5224,
+          "e": 6096
+        },
+        {
+          "w": "“Sorry,",
+          "s": 6518,
+          "e": 7201
+        },
+        {
+          "w": "Hazel",
+          "s": 7302,
+          "e": 7854
+        },
+        {
+          "w": "—",
+          "s": 7854,
+          "e": 8102
+        },
+        {
+          "w": "I",
+          "s": 8102,
+          "e": 8162
+        },
+        {
+          "w": "was",
+          "s": 8160,
+          "e": 8378
+        },
+        {
+          "w": "so",
+          "s": 8393,
+          "e": 8712
+        },
+        {
+          "w": "hungry",
+          "s": 8727,
+          "e": 9235
+        },
+        {
+          "w": "for",
+          "s": 9250,
+          "e": 9380
+        },
+        {
+          "w": "my",
+          "s": 9395,
+          "e": 9554
+        },
+        {
+          "w": "family…”",
+          "s": 9570,
+          "e": 10165
+        },
+        {
+          "w": "he",
+          "s": 10471,
+          "e": 10630
+        },
+        {
+          "w": "says",
+          "s": 10645,
+          "e": 10950
+        },
+        {
+          "w": "softly.",
+          "s": 10965,
+          "e": 11633
+        },
+        {
+          "w": "Hazel",
+          "s": 12055,
+          "e": 12592
+        },
+        {
+          "w": "smiles",
+          "s": 12608,
+          "e": 13102
+        },
+        {
+          "w": "kindly.",
+          "s": 13116,
+          "e": 13755
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "noisette_squirrel/en/audio/p08.mp3",
+      "durationMs": 12931,
+      "matchRatio": 1.0,
+      "text": "“It’s all right, little Field Mouse,” Hazel answers. “We will share my treasure!” The two friends gather everything together. Sharing is even better than keeping it all alone.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "“It’s",
+          "s": 100,
+          "e": 361
+        },
+        {
+          "w": "all",
+          "s": 390,
+          "e": 709
+        },
+        {
+          "w": "right,",
+          "s": 725,
+          "e": 1088
+        },
+        {
+          "w": "little",
+          "s": 1161,
+          "e": 1480
+        },
+        {
+          "w": "Field",
+          "s": 1495,
+          "e": 1916
+        },
+        {
+          "w": "Mouse,”",
+          "s": 1931,
+          "e": 2512
+        },
+        {
+          "w": "Hazel",
+          "s": 2643,
+          "e": 2991
+        },
+        {
+          "w": "answers.",
+          "s": 3006,
+          "e": 3660
+        },
+        {
+          "w": "“We",
+          "s": 4090,
+          "e": 4308
+        },
+        {
+          "w": "will",
+          "s": 4323,
+          "e": 4453
+        },
+        {
+          "w": "share",
+          "s": 4468,
+          "e": 4744
+        },
+        {
+          "w": "my",
+          "s": 4759,
+          "e": 4889
+        },
+        {
+          "w": "treasure!”",
+          "s": 4904,
+          "e": 5543
+        },
+        {
+          "w": "The",
+          "s": 5965,
+          "e": 6153
+        },
+        {
+          "w": "two",
+          "s": 6169,
+          "e": 6459
+        },
+        {
+          "w": "friends",
+          "s": 6474,
+          "e": 6895
+        },
+        {
+          "w": "gather",
+          "s": 6910,
+          "e": 7389
+        },
+        {
+          "w": "everything",
+          "s": 7564,
+          "e": 8087
+        },
+        {
+          "w": "together.",
+          "s": 8102,
+          "e": 8741
+        },
+        {
+          "w": "Sharing",
+          "s": 9163,
+          "e": 9788
+        },
+        {
+          "w": "is",
+          "s": 9802,
+          "e": 10020
+        },
+        {
+          "w": "even",
+          "s": 10151,
+          "e": 10456
+        },
+        {
+          "w": "better",
+          "s": 10471,
+          "e": 10848
+        },
+        {
+          "w": "than",
+          "s": 10863,
+          "e": 11051
+        },
+        {
+          "w": "keeping",
+          "s": 11067,
+          "e": 11517
+        },
+        {
+          "w": "it",
+          "s": 11532,
+          "e": 11619
+        },
+        {
+          "w": "all",
+          "s": 11634,
+          "e": 11822
+        },
+        {
+          "w": "alone.",
+          "s": 11837,
+          "e": 12447
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "noisette_squirrel/en/audio/p09.mp3",
+      "durationMs": 12643,
+      "matchRatio": 1.0,
+      "text": "Now Hazel’s store is full again. With the Field Mouse and the Rabbit they organise a big snack. Everyone laughs under the great oak. What a lovely autumn party!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Now",
+          "s": 100,
+          "e": 434
+        },
+        {
+          "w": "Hazel’s",
+          "s": 448,
+          "e": 971
+        },
+        {
+          "w": "store",
+          "s": 986,
+          "e": 1378
+        },
+        {
+          "w": "is",
+          "s": 1393,
+          "e": 1640
+        },
+        {
+          "w": "full",
+          "s": 1655,
+          "e": 1931
+        },
+        {
+          "w": "again.",
+          "s": 1945,
+          "e": 2482
+        },
+        {
+          "w": "With",
+          "s": 2913,
+          "e": 3145
+        },
+        {
+          "w": "the",
+          "s": 3160,
+          "e": 3276
+        },
+        {
+          "w": "Field",
+          "s": 3291,
+          "e": 3712
+        },
+        {
+          "w": "Mouse",
+          "s": 3727,
+          "e": 4177
+        },
+        {
+          "w": "and",
+          "s": 4221,
+          "e": 4380
+        },
+        {
+          "w": "the",
+          "s": 4395,
+          "e": 4496
+        },
+        {
+          "w": "Rabbit",
+          "s": 4512,
+          "e": 5020
+        },
+        {
+          "w": "they",
+          "s": 5137,
+          "e": 5311
+        },
+        {
+          "w": "organise",
+          "s": 5326,
+          "e": 5921
+        },
+        {
+          "w": "a",
+          "s": 5951,
+          "e": 6038
+        },
+        {
+          "w": "big",
+          "s": 6052,
+          "e": 6400
+        },
+        {
+          "w": "snack.",
+          "s": 6416,
+          "e": 7070
+        },
+        {
+          "w": "Everyone",
+          "s": 7491,
+          "e": 8101
+        },
+        {
+          "w": "laughs",
+          "s": 8116,
+          "e": 8552
+        },
+        {
+          "w": "under",
+          "s": 8596,
+          "e": 8886
+        },
+        {
+          "w": "the",
+          "s": 8901,
+          "e": 9002
+        },
+        {
+          "w": "great",
+          "s": 9018,
+          "e": 9395
+        },
+        {
+          "w": "oak.",
+          "s": 9410,
+          "e": 9860
+        },
+        {
+          "w": "What",
+          "s": 10282,
+          "e": 10572
+        },
+        {
+          "w": "a",
+          "s": 10616,
+          "e": 10676
+        },
+        {
+          "w": "lovely",
+          "s": 10689,
+          "e": 11328
+        },
+        {
+          "w": "autumn",
+          "s": 11343,
+          "e": 11662
+        },
+        {
+          "w": "party!",
+          "s": 11677,
+          "e": 12171
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "noisette_squirrel/en/audio/p10.mp3",
+      "durationMs": 13819,
+      "matchRatio": 1.0,
+      "text": "The sun sets gently. Hazel is the happiest of squirrels. He found his hazelnuts. And most of all, he gained new friends. That is the true treasure of the forest!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "sun",
+          "s": 318,
+          "e": 695
+        },
+        {
+          "w": "sets",
+          "s": 710,
+          "e": 1044
+        },
+        {
+          "w": "gently.",
+          "s": 1059,
+          "e": 1625
+        },
+        {
+          "w": "Hazel",
+          "s": 2055,
+          "e": 2694
+        },
+        {
+          "w": "is",
+          "s": 2709,
+          "e": 2854
+        },
+        {
+          "w": "the",
+          "s": 2869,
+          "e": 2985
+        },
+        {
+          "w": "happiest",
+          "s": 3000,
+          "e": 3683
+        },
+        {
+          "w": "of",
+          "s": 3698,
+          "e": 3785
+        },
+        {
+          "w": "squirrels.",
+          "s": 3800,
+          "e": 4555
+        },
+        {
+          "w": "He",
+          "s": 4977,
+          "e": 5253
+        },
+        {
+          "w": "found",
+          "s": 5268,
+          "e": 5587
+        },
+        {
+          "w": "his",
+          "s": 5602,
+          "e": 5776
+        },
+        {
+          "w": "hazelnuts.",
+          "s": 5791,
+          "e": 6779
+        },
+        {
+          "w": "And",
+          "s": 7201,
+          "e": 7477
+        },
+        {
+          "w": "most",
+          "s": 7506,
+          "e": 7840
+        },
+        {
+          "w": "of",
+          "s": 7855,
+          "e": 7956
+        },
+        {
+          "w": "all,",
+          "s": 7971,
+          "e": 8479
+        },
+        {
+          "w": "he",
+          "s": 8756,
+          "e": 8915
+        },
+        {
+          "w": "gained",
+          "s": 8930,
+          "e": 9264
+        },
+        {
+          "w": "new",
+          "s": 9279,
+          "e": 9511
+        },
+        {
+          "w": "friends.",
+          "s": 9526,
+          "e": 10238
+        },
+        {
+          "w": "That",
+          "s": 10660,
+          "e": 11066
+        },
+        {
+          "w": "is",
+          "s": 11154,
+          "e": 11299
+        },
+        {
+          "w": "the",
+          "s": 11314,
+          "e": 11444
+        },
+        {
+          "w": "true",
+          "s": 11459,
+          "e": 11822
+        },
+        {
+          "w": "treasure",
+          "s": 11837,
+          "e": 12316
+        },
+        {
+          "w": "of",
+          "s": 12331,
+          "e": 12432
+        },
+        {
+          "w": "the",
+          "s": 12448,
+          "e": 12549
+        },
+        {
+          "w": "forest!",
+          "s": 12564,
+          "e": 13334
+        }
+      ]
+    }
+  ]
+}

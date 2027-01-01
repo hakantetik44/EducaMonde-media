@@ -1,0 +1,889 @@
+{
+  "bookId": "ms_cite_formes",
+  "language": "tr",
+  "title": "Şekiller Şehri",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "cite_formes/tr/audio/p01.mp3",
+      "durationMs": 16405,
+      "matchRatio": 1.0,
+      "text": "Şekiller Şehrine hoş geldin! Burada her şey özeldir. Evlerin sivri üçgen çatıları vardır. Bütün pencereler yuvarlaktır. Canlı bir çizim gibidir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Şekiller",
+          "s": 108,
+          "e": 834
+        },
+        {
+          "w": "Şehrine",
+          "s": 834,
+          "e": 1386
+        },
+        {
+          "w": "hoş",
+          "s": 1387,
+          "e": 1721
+        },
+        {
+          "w": "geldin!",
+          "s": 1721,
+          "e": 2316
+        },
+        {
+          "w": "Burada",
+          "s": 3430,
+          "e": 3938
+        },
+        {
+          "w": "her",
+          "s": 3938,
+          "e": 4257
+        },
+        {
+          "w": "şey",
+          "s": 4258,
+          "e": 4534
+        },
+        {
+          "w": "özeldir.",
+          "s": 4534,
+          "e": 5246
+        },
+        {
+          "w": "Evlerin",
+          "s": 6438,
+          "e": 6975
+        },
+        {
+          "w": "sivri",
+          "s": 6976,
+          "e": 7382
+        },
+        {
+          "w": "üçgen",
+          "s": 7383,
+          "e": 7920
+        },
+        {
+          "w": "çatıları",
+          "s": 7921,
+          "e": 8444
+        },
+        {
+          "w": "vardır.",
+          "s": 8444,
+          "e": 9054
+        },
+        {
+          "w": "Bütün",
+          "s": 10334,
+          "e": 10711
+        },
+        {
+          "w": "pencereler",
+          "s": 10712,
+          "e": 11496
+        },
+        {
+          "w": "yuvarlaktır.",
+          "s": 11497,
+          "e": 12383
+        },
+        {
+          "w": "Canlı",
+          "s": 13590,
+          "e": 14055
+        },
+        {
+          "w": "bir",
+          "s": 14055,
+          "e": 14243
+        },
+        {
+          "w": "çizim",
+          "s": 14244,
+          "e": 14607
+        },
+        {
+          "w": "gibidir.",
+          "s": 14622,
+          "e": 15174
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "cite_formes/tr/audio/p02.mp3",
+      "durationMs": 15099,
+      "matchRatio": 1.0,
+      "text": "Carré-Bot şehirdeki en kare robottur. Karnı mükemmel bir karedir. Kolları dikdörtgendir. Ayakları küçük mavi küplerdir. Çok düz yürür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Carré-Bot",
+          "s": 108,
+          "e": 733
+        },
+        {
+          "w": "şehirdeki",
+          "s": 733,
+          "e": 1445
+        },
+        {
+          "w": "en",
+          "s": 1445,
+          "e": 1706
+        },
+        {
+          "w": "kare",
+          "s": 1706,
+          "e": 2011
+        },
+        {
+          "w": "robottur.",
+          "s": 2012,
+          "e": 2695
+        },
+        {
+          "w": "Karnı",
+          "s": 3924,
+          "e": 4345
+        },
+        {
+          "w": "mükemmel",
+          "s": 4345,
+          "e": 5042
+        },
+        {
+          "w": "bir",
+          "s": 5043,
+          "e": 5144
+        },
+        {
+          "w": "karedir.",
+          "s": 5145,
+          "e": 5740
+        },
+        {
+          "w": "Kolları",
+          "s": 6933,
+          "e": 7398
+        },
+        {
+          "w": "dikdörtgendir.",
+          "s": 7398,
+          "e": 8444
+        },
+        {
+          "w": "Ayakları",
+          "s": 9622,
+          "e": 10174
+        },
+        {
+          "w": "küçük",
+          "s": 10174,
+          "e": 10537
+        },
+        {
+          "w": "mavi",
+          "s": 10537,
+          "e": 10914
+        },
+        {
+          "w": "küplerdir.",
+          "s": 10930,
+          "e": 11714
+        },
+        {
+          "w": "Çok",
+          "s": 12892,
+          "e": 13139
+        },
+        {
+          "w": "düz",
+          "s": 13154,
+          "e": 13459
+        },
+        {
+          "w": "yürür.",
+          "s": 13459,
+          "e": 13865
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "cite_formes/tr/audio/p03.mp3",
+      "durationMs": 18024,
+      "matchRatio": 1.0,
+      "text": "Birdenbire Carré-Bot bir kahkaha duyar. \"Merhaba! Bana bak!\" Bu arkadaşı Ronde-Line'dır. Top gibi tamamen yuvarlaktır. Yuvarlak kaldırımlarda yuvarlanmayı sever.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Birdenbire",
+          "s": 108,
+          "e": 849
+        },
+        {
+          "w": "Carré-Bot",
+          "s": 878,
+          "e": 1488
+        },
+        {
+          "w": "bir",
+          "s": 1503,
+          "e": 1633
+        },
+        {
+          "w": "kahkaha",
+          "s": 1634,
+          "e": 2200
+        },
+        {
+          "w": "duyar.",
+          "s": 2201,
+          "e": 2637
+        },
+        {
+          "w": "\"Merhaba!",
+          "s": 3895,
+          "e": 4520
+        },
+        {
+          "w": "Bana",
+          "s": 5726,
+          "e": 6060
+        },
+        {
+          "w": "bak!\"",
+          "s": 6061,
+          "e": 6366
+        },
+        {
+          "w": "Bu",
+          "s": 7616,
+          "e": 7819
+        },
+        {
+          "w": "arkadaşı",
+          "s": 7819,
+          "e": 8516
+        },
+        {
+          "w": "Ronde-Line'dır.",
+          "s": 8517,
+          "e": 9447
+        },
+        {
+          "w": "Top",
+          "s": 10625,
+          "e": 10857
+        },
+        {
+          "w": "gibi",
+          "s": 10886,
+          "e": 11191
+        },
+        {
+          "w": "tamamen",
+          "s": 11206,
+          "e": 11801
+        },
+        {
+          "w": "yuvarlaktır.",
+          "s": 11802,
+          "e": 12688
+        },
+        {
+          "w": "Yuvarlak",
+          "s": 13909,
+          "e": 14504
+        },
+        {
+          "w": "kaldırımlarda",
+          "s": 14520,
+          "e": 15421
+        },
+        {
+          "w": "yuvarlanmayı",
+          "s": 15421,
+          "e": 16264
+        },
+        {
+          "w": "sever.",
+          "s": 16264,
+          "e": 16758
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "cite_formes/tr/audio/p04.mp3",
+      "durationMs": 18547,
+      "matchRatio": 1.0,
+      "text": "Büyük Üçgen'e gelirler. Şehirdeki en yüksek dağdır. \"Bir, iki, üç köşe!\" diye sayar Carré-Bot. Bu şekil sağlam ve sivridir. Büyük Üçgen gökyüzünü gösterir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Büyük",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "Üçgen'e",
+          "s": 515,
+          "e": 1067
+        },
+        {
+          "w": "gelirler.",
+          "s": 1067,
+          "e": 1735
+        },
+        {
+          "w": "Şehirdeki",
+          "s": 2979,
+          "e": 3749
+        },
+        {
+          "w": "en",
+          "s": 3750,
+          "e": 4026
+        },
+        {
+          "w": "yüksek",
+          "s": 4026,
+          "e": 4447
+        },
+        {
+          "w": "dağdır.",
+          "s": 4447,
+          "e": 5028
+        },
+        {
+          "w": "\"Bir,",
+          "s": 6293,
+          "e": 6670
+        },
+        {
+          "w": "iki,",
+          "s": 6758,
+          "e": 7121
+        },
+        {
+          "w": "üç",
+          "s": 7281,
+          "e": 7426
+        },
+        {
+          "w": "köşe!\"",
+          "s": 7500,
+          "e": 7936
+        },
+        {
+          "w": "diye",
+          "s": 9113,
+          "e": 9447
+        },
+        {
+          "w": "sayar",
+          "s": 9447,
+          "e": 9883
+        },
+        {
+          "w": "Carré-Bot.",
+          "s": 9898,
+          "e": 10595
+        },
+        {
+          "w": "Bu",
+          "s": 11831,
+          "e": 12005
+        },
+        {
+          "w": "şekil",
+          "s": 12020,
+          "e": 12441
+        },
+        {
+          "w": "sağlam",
+          "s": 12441,
+          "e": 13022
+        },
+        {
+          "w": "ve",
+          "s": 13037,
+          "e": 13225
+        },
+        {
+          "w": "sivridir.",
+          "s": 13226,
+          "e": 13909
+        },
+        {
+          "w": "Büyük",
+          "s": 15116,
+          "e": 15450
+        },
+        {
+          "w": "Üçgen",
+          "s": 15479,
+          "e": 15973
+        },
+        {
+          "w": "gökyüzünü",
+          "s": 15973,
+          "e": 16598
+        },
+        {
+          "w": "gösterir.",
+          "s": 16598,
+          "e": 17295
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "cite_formes/tr/audio/p05.mp3",
+      "durationMs": 18364,
+      "matchRatio": 1.0,
+      "text": "Ama dikkat! Yaramaz dikdörtgenler parkta saklanıyor. Uzun banklar gibi görünüyorlar. \"Ah, meşenin altında bir tane!\" diye haykırır Ronde-Line. Sen de bulabilir misin?",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ama",
+          "s": 108,
+          "e": 355
+        },
+        {
+          "w": "dikkat!",
+          "s": 355,
+          "e": 863
+        },
+        {
+          "w": "Yaramaz",
+          "s": 2093,
+          "e": 2645
+        },
+        {
+          "w": "dikdörtgenler",
+          "s": 2645,
+          "e": 3618
+        },
+        {
+          "w": "parkta",
+          "s": 3633,
+          "e": 4039
+        },
+        {
+          "w": "saklanıyor.",
+          "s": 4040,
+          "e": 4824
+        },
+        {
+          "w": "Uzun",
+          "s": 6075,
+          "e": 6438
+        },
+        {
+          "w": "banklar",
+          "s": 6453,
+          "e": 7063
+        },
+        {
+          "w": "gibi",
+          "s": 7063,
+          "e": 7310
+        },
+        {
+          "w": "görünüyorlar.",
+          "s": 7311,
+          "e": 8212
+        },
+        {
+          "w": "\"Ah,",
+          "s": 9476,
+          "e": 9679
+        },
+        {
+          "w": "meşenin",
+          "s": 9811,
+          "e": 10334
+        },
+        {
+          "w": "altında",
+          "s": 10348,
+          "e": 10914
+        },
+        {
+          "w": "bir",
+          "s": 10915,
+          "e": 11074
+        },
+        {
+          "w": "tane!\"",
+          "s": 11090,
+          "e": 11598
+        },
+        {
+          "w": "diye",
+          "s": 12790,
+          "e": 13124
+        },
+        {
+          "w": "haykırır",
+          "s": 13125,
+          "e": 13720
+        },
+        {
+          "w": "Ronde-Line.",
+          "s": 13720,
+          "e": 14446
+        },
+        {
+          "w": "Sen",
+          "s": 15654,
+          "e": 15988
+        },
+        {
+          "w": "de",
+          "s": 16002,
+          "e": 16132
+        },
+        {
+          "w": "bulabilir",
+          "s": 16133,
+          "e": 16699
+        },
+        {
+          "w": "misin?",
+          "s": 16700,
+          "e": 17179
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "cite_formes/tr/audio/p06.mp3",
+      "durationMs": 13270,
+      "matchRatio": 1.0,
+      "text": "Eve dönmek için yıldız yolunu izlerler. Yıldızlar yerde parlar. \"Bak, ne çok köşeleri var!\" diye hayran kalır Ronde-Line.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Eve",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "dönmek",
+          "s": 369,
+          "e": 834
+        },
+        {
+          "w": "için",
+          "s": 834,
+          "e": 1211
+        },
+        {
+          "w": "yıldız",
+          "s": 1212,
+          "e": 1662
+        },
+        {
+          "w": "yolunu",
+          "s": 1663,
+          "e": 2040
+        },
+        {
+          "w": "izlerler.",
+          "s": 2041,
+          "e": 2811
+        },
+        {
+          "w": "Yıldızlar",
+          "s": 4040,
+          "e": 4824
+        },
+        {
+          "w": "yerde",
+          "s": 4825,
+          "e": 5246
+        },
+        {
+          "w": "parlar.",
+          "s": 5261,
+          "e": 5827
+        },
+        {
+          "w": "\"Bak,",
+          "s": 7078,
+          "e": 7397
+        },
+        {
+          "w": "ne",
+          "s": 7558,
+          "e": 7761
+        },
+        {
+          "w": "çok",
+          "s": 7776,
+          "e": 8008
+        },
+        {
+          "w": "köşeleri",
+          "s": 8008,
+          "e": 8560
+        },
+        {
+          "w": "var!\"",
+          "s": 8561,
+          "e": 8851
+        },
+        {
+          "w": "diye",
+          "s": 10087,
+          "e": 10406
+        },
+        {
+          "w": "hayran",
+          "s": 10406,
+          "e": 10900
+        },
+        {
+          "w": "kalır",
+          "s": 10901,
+          "e": 11278
+        },
+        {
+          "w": "Ronde-Line.",
+          "s": 11279,
+          "e": 12005
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "cite_formes/tr/audio/p07.mp3",
+      "durationMs": 16091,
+      "matchRatio": 1.0,
+      "text": "Akşam bütün şekiller büyük partide dans eder! Kareler, daireler, üçgenler ve yıldızlar birlikte döner. Carré-Bot ve Ronde-Line güler: herkesin yeri olunca şehir güzeldir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Akşam",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "bütün",
+          "s": 616,
+          "e": 964
+        },
+        {
+          "w": "şekiller",
+          "s": 965,
+          "e": 1619
+        },
+        {
+          "w": "büyük",
+          "s": 1619,
+          "e": 1880
+        },
+        {
+          "w": "partide",
+          "s": 1895,
+          "e": 2403
+        },
+        {
+          "w": "dans",
+          "s": 2404,
+          "e": 2781
+        },
+        {
+          "w": "eder!",
+          "s": 2782,
+          "e": 3159
+        },
+        {
+          "w": "Kareler,",
+          "s": 4404,
+          "e": 4985
+        },
+        {
+          "w": "daireler,",
+          "s": 5029,
+          "e": 5799
+        },
+        {
+          "w": "üçgenler",
+          "s": 5988,
+          "e": 6685
+        },
+        {
+          "w": "ve",
+          "s": 6686,
+          "e": 6816
+        },
+        {
+          "w": "yıldızlar",
+          "s": 6816,
+          "e": 7470
+        },
+        {
+          "w": "birlikte",
+          "s": 7470,
+          "e": 7906
+        },
+        {
+          "w": "döner.",
+          "s": 7906,
+          "e": 8356
+        },
+        {
+          "w": "Carré-Bot",
+          "s": 9593,
+          "e": 10203
+        },
+        {
+          "w": "ve",
+          "s": 10218,
+          "e": 10392
+        },
+        {
+          "w": "Ronde-Line",
+          "s": 10392,
+          "e": 11002
+        },
+        {
+          "w": "güler:",
+          "s": 11002,
+          "e": 11438
+        },
+        {
+          "w": "herkesin",
+          "s": 11744,
+          "e": 12369
+        },
+        {
+          "w": "yeri",
+          "s": 12369,
+          "e": 12630
+        },
+        {
+          "w": "olunca",
+          "s": 12630,
+          "e": 13051
+        },
+        {
+          "w": "şehir",
+          "s": 13052,
+          "e": 13415
+        },
+        {
+          "w": "güzeldir.",
+          "s": 13415,
+          "e": 14156
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "cite_formes/tr/audio/p08.mp3",
+      "durationMs": 12095,
+      "matchRatio": 1.0,
+      "text": "Şekiller Şehri yuvarlak ayın altında uyur. Carré-Bot yeni bir kule yapmayı rüyasında görür. Yarın görüşürüz, geometrik şehir!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Şekiller",
+          "s": 108,
+          "e": 805
+        },
+        {
+          "w": "Şehri",
+          "s": 805,
+          "e": 1241
+        },
+        {
+          "w": "yuvarlak",
+          "s": 1241,
+          "e": 1822
+        },
+        {
+          "w": "ayın",
+          "s": 1837,
+          "e": 2127
+        },
+        {
+          "w": "altında",
+          "s": 2143,
+          "e": 2709
+        },
+        {
+          "w": "uyur.",
+          "s": 2709,
+          "e": 3115
+        },
+        {
+          "w": "Carré-Bot",
+          "s": 4360,
+          "e": 4985
+        },
+        {
+          "w": "yeni",
+          "s": 5000,
+          "e": 5276
+        },
+        {
+          "w": "bir",
+          "s": 5276,
+          "e": 5406
+        },
+        {
+          "w": "kule",
+          "s": 5421,
+          "e": 5697
+        },
+        {
+          "w": "yapmayı",
+          "s": 5697,
+          "e": 6162
+        },
+        {
+          "w": "rüyasında",
+          "s": 6162,
+          "e": 6888
+        },
+        {
+          "w": "görür.",
+          "s": 6889,
+          "e": 7325
+        },
+        {
+          "w": "Yarın",
+          "s": 8531,
+          "e": 8879
+        },
+        {
+          "w": "görüşürüz,",
+          "s": 8895,
+          "e": 9621
+        },
+        {
+          "w": "geometrik",
+          "s": 9723,
+          "e": 10391
+        },
+        {
+          "w": "şehir!",
+          "s": 10392,
+          "e": 10857
+        }
+      ]
+    }
+  ]
+}

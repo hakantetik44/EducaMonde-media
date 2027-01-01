@@ -1,0 +1,1054 @@
+{
+  "bookId": "ms_doudou_lost",
+  "language": "tr",
+  "title": "Peluş Oyuncak Kayıp!",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "doudou_lost/tr/audio/p01.mp3",
+      "durationMs": 13767,
+      "matchRatio": 1.0,
+      "text": "Zoé yatak odasında her yeri arar. Mavi kulaklı peluş oyuncağı Lapinou kaybolmuş! Zoé çok üzgün. Her gece onunla uyumayı sever.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Zoé",
+          "s": 108,
+          "e": 355
+        },
+        {
+          "w": "yatak",
+          "s": 413,
+          "e": 776
+        },
+        {
+          "w": "odasında",
+          "s": 791,
+          "e": 1445
+        },
+        {
+          "w": "her",
+          "s": 1445,
+          "e": 1808
+        },
+        {
+          "w": "yeri",
+          "s": 1808,
+          "e": 2084
+        },
+        {
+          "w": "arar.",
+          "s": 2084,
+          "e": 2549
+        },
+        {
+          "w": "Mavi",
+          "s": 3851,
+          "e": 4257
+        },
+        {
+          "w": "kulaklı",
+          "s": 4273,
+          "e": 4738
+        },
+        {
+          "w": "peluş",
+          "s": 4738,
+          "e": 5130
+        },
+        {
+          "w": "oyuncağı",
+          "s": 5130,
+          "e": 5595
+        },
+        {
+          "w": "Lapinou",
+          "s": 5595,
+          "e": 5972
+        },
+        {
+          "w": "kaybolmuş!",
+          "s": 5973,
+          "e": 6772
+        },
+        {
+          "w": "Zoé",
+          "s": 7950,
+          "e": 8211
+        },
+        {
+          "w": "çok",
+          "s": 8255,
+          "e": 8516
+        },
+        {
+          "w": "üzgün.",
+          "s": 8517,
+          "e": 9040
+        },
+        {
+          "w": "Her",
+          "s": 10232,
+          "e": 10522
+        },
+        {
+          "w": "gece",
+          "s": 10537,
+          "e": 10914
+        },
+        {
+          "w": "onunla",
+          "s": 10930,
+          "e": 11438
+        },
+        {
+          "w": "uyumayı",
+          "s": 11468,
+          "e": 11991
+        },
+        {
+          "w": "sever.",
+          "s": 11991,
+          "e": 12499
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "doudou_lost/tr/audio/p02.mp3",
+      "durationMs": 16274,
+      "matchRatio": 1.0,
+      "text": "Ağabeyi Théo gelir. \"Onu bulacağız Zoé! Dedektif olalım!\" Théo büyüteç alır. Yatak altında ipucu arar. Ama sadece eski çoraplar var.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ağabeyi",
+          "s": 108,
+          "e": 558
+        },
+        {
+          "w": "Théo",
+          "s": 558,
+          "e": 848
+        },
+        {
+          "w": "gelir.",
+          "s": 849,
+          "e": 1314
+        },
+        {
+          "w": "\"Onu",
+          "s": 2529,
+          "e": 2776
+        },
+        {
+          "w": "bulacağız",
+          "s": 2776,
+          "e": 3415
+        },
+        {
+          "w": "Zoé!",
+          "s": 3415,
+          "e": 3720
+        },
+        {
+          "w": "Dedektif",
+          "s": 4941,
+          "e": 5536
+        },
+        {
+          "w": "olalım!\"",
+          "s": 5537,
+          "e": 5958
+        },
+        {
+          "w": "Théo",
+          "s": 7194,
+          "e": 7557
+        },
+        {
+          "w": "büyüteç",
+          "s": 7558,
+          "e": 8066
+        },
+        {
+          "w": "alır.",
+          "s": 8066,
+          "e": 8429
+        },
+        {
+          "w": "Yatak",
+          "s": 9636,
+          "e": 10013
+        },
+        {
+          "w": "altında",
+          "s": 10014,
+          "e": 10595
+        },
+        {
+          "w": "ipucu",
+          "s": 10595,
+          "e": 11045
+        },
+        {
+          "w": "arar.",
+          "s": 11046,
+          "e": 11482
+        },
+        {
+          "w": "Ama",
+          "s": 12747,
+          "e": 13008
+        },
+        {
+          "w": "sadece",
+          "s": 13008,
+          "e": 13603
+        },
+        {
+          "w": "eski",
+          "s": 13604,
+          "e": 14010
+        },
+        {
+          "w": "çoraplar",
+          "s": 14011,
+          "e": 14679
+        },
+        {
+          "w": "var.",
+          "s": 14680,
+          "e": 14970
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "doudou_lost/tr/audio/p03.mp3",
+      "durationMs": 14785,
+      "matchRatio": 1.0,
+      "text": "Zoé oyuncak kutusunda mavi bir şey görür. Kapağı nazikçe kaldırır. Ama Lapinou değil. Sadece bir itfaiye aracı. Nerede olabilir?",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Zoé",
+          "s": 108,
+          "e": 384
+        },
+        {
+          "w": "oyuncak",
+          "s": 427,
+          "e": 979
+        },
+        {
+          "w": "kutusunda",
+          "s": 980,
+          "e": 1663
+        },
+        {
+          "w": "mavi",
+          "s": 1663,
+          "e": 2099
+        },
+        {
+          "w": "bir",
+          "s": 2099,
+          "e": 2215
+        },
+        {
+          "w": "şey",
+          "s": 2215,
+          "e": 2462
+        },
+        {
+          "w": "görür.",
+          "s": 2462,
+          "e": 2883
+        },
+        {
+          "w": "Kapağı",
+          "s": 4084,
+          "e": 4520
+        },
+        {
+          "w": "nazikçe",
+          "s": 4520,
+          "e": 5057
+        },
+        {
+          "w": "kaldırır.",
+          "s": 5058,
+          "e": 5726
+        },
+        {
+          "w": "Ama",
+          "s": 6933,
+          "e": 7180
+        },
+        {
+          "w": "Lapinou",
+          "s": 7180,
+          "e": 7616
+        },
+        {
+          "w": "değil.",
+          "s": 7616,
+          "e": 8066
+        },
+        {
+          "w": "Sadece",
+          "s": 9229,
+          "e": 9854
+        },
+        {
+          "w": "bir",
+          "s": 9854,
+          "e": 10042
+        },
+        {
+          "w": "itfaiye",
+          "s": 10043,
+          "e": 10682
+        },
+        {
+          "w": "aracı.",
+          "s": 10683,
+          "e": 11148
+        },
+        {
+          "w": "Nerede",
+          "s": 12383,
+          "e": 12819
+        },
+        {
+          "w": "olabilir?",
+          "s": 12848,
+          "e": 13516
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "doudou_lost/tr/audio/p04.mp3",
+      "durationMs": 16144,
+      "matchRatio": 1.0,
+      "text": "Salona giderler. Kedi yumuşak halının üstünde uyukluyor. \"Lapinou'yu gördün mü Kedicik?\" Kedi esner ama cevap vermez. Zoé endişelenmeye başlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Salona",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "giderler.",
+          "s": 616,
+          "e": 1357
+        },
+        {
+          "w": "Kedi",
+          "s": 2616,
+          "e": 2950
+        },
+        {
+          "w": "yumuşak",
+          "s": 2950,
+          "e": 3473
+        },
+        {
+          "w": "halının",
+          "s": 3473,
+          "e": 3894
+        },
+        {
+          "w": "üstünde",
+          "s": 3938,
+          "e": 4490
+        },
+        {
+          "w": "uyukluyor.",
+          "s": 4491,
+          "e": 5217
+        },
+        {
+          "w": "\"Lapinou'yu",
+          "s": 6468,
+          "e": 7020
+        },
+        {
+          "w": "gördün",
+          "s": 7020,
+          "e": 7514
+        },
+        {
+          "w": "mü",
+          "s": 7514,
+          "e": 7659
+        },
+        {
+          "w": "Kedicik?\"",
+          "s": 7659,
+          "e": 8225
+        },
+        {
+          "w": "Kedi",
+          "s": 9578,
+          "e": 9912
+        },
+        {
+          "w": "esner",
+          "s": 9927,
+          "e": 10479
+        },
+        {
+          "w": "ama",
+          "s": 10494,
+          "e": 10726
+        },
+        {
+          "w": "cevap",
+          "s": 10726,
+          "e": 11132
+        },
+        {
+          "w": "vermez.",
+          "s": 11148,
+          "e": 11816
+        },
+        {
+          "w": "Zoé",
+          "s": 13095,
+          "e": 13342
+        },
+        {
+          "w": "endişelenmeye",
+          "s": 13372,
+          "e": 14273
+        },
+        {
+          "w": "başlar.",
+          "s": 14273,
+          "e": 14839
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "doudou_lost/tr/audio/p05.mp3",
+      "durationMs": 15386,
+      "matchRatio": 1.0,
+      "text": "Kanepede kırıntılar var. \"Zoé, Lapinou ile kek mi yedin?\" diye sorar Théo. Zoé hatırlar: \"Evet! Mutfakta sihirli bir atıştırmalık yapmıştık!\"",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kanepede",
+          "s": 108,
+          "e": 718
+        },
+        {
+          "w": "kırıntılar",
+          "s": 733,
+          "e": 1459
+        },
+        {
+          "w": "var.",
+          "s": 1459,
+          "e": 1749
+        },
+        {
+          "w": "\"Zoé,",
+          "s": 3023,
+          "e": 3313
+        },
+        {
+          "w": "Lapinou",
+          "s": 3415,
+          "e": 3894
+        },
+        {
+          "w": "ile",
+          "s": 3895,
+          "e": 4098
+        },
+        {
+          "w": "kek",
+          "s": 4113,
+          "e": 4374
+        },
+        {
+          "w": "mi",
+          "s": 4389,
+          "e": 4563
+        },
+        {
+          "w": "yedin?\"",
+          "s": 4563,
+          "e": 5013
+        },
+        {
+          "w": "diye",
+          "s": 6148,
+          "e": 6482
+        },
+        {
+          "w": "sorar",
+          "s": 6482,
+          "e": 6990
+        },
+        {
+          "w": "Théo.",
+          "s": 6991,
+          "e": 7397
+        },
+        {
+          "w": "Zoé",
+          "s": 8604,
+          "e": 8836
+        },
+        {
+          "w": "hatırlar:",
+          "s": 8866,
+          "e": 9549
+        },
+        {
+          "w": "\"Evet!",
+          "s": 9854,
+          "e": 10231
+        },
+        {
+          "w": "Mutfakta",
+          "s": 11438,
+          "e": 12048
+        },
+        {
+          "w": "sihirli",
+          "s": 12049,
+          "e": 12543
+        },
+        {
+          "w": "bir",
+          "s": 12543,
+          "e": 12688
+        },
+        {
+          "w": "atıştırmalık",
+          "s": 12688,
+          "e": 13443
+        },
+        {
+          "w": "yapmıştık!\"",
+          "s": 13444,
+          "e": 14112
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "doudou_lost/tr/audio/p06.mp3",
+      "durationMs": 14576,
+      "matchRatio": 1.0,
+      "text": "Mutfağa koşarlar. Masanın altında… hiçbir şey. Ama çamaşır makinesi garip ses çıkarır: \"Vroom, vroom.\" Zoé küçük yuvarlak camdan bakar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mutfağa",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "koşarlar.",
+          "s": 616,
+          "e": 1386
+        },
+        {
+          "w": "Masanın",
+          "s": 2630,
+          "e": 3153
+        },
+        {
+          "w": "altında…",
+          "s": 3183,
+          "e": 3822
+        },
+        {
+          "w": "hiçbir",
+          "s": 4026,
+          "e": 4403
+        },
+        {
+          "w": "şey.",
+          "s": 4404,
+          "e": 4767
+        },
+        {
+          "w": "Ama",
+          "s": 5959,
+          "e": 6191
+        },
+        {
+          "w": "çamaşır",
+          "s": 6191,
+          "e": 6685
+        },
+        {
+          "w": "makinesi",
+          "s": 6686,
+          "e": 7238
+        },
+        {
+          "w": "garip",
+          "s": 7238,
+          "e": 7543
+        },
+        {
+          "w": "ses",
+          "s": 7558,
+          "e": 7848
+        },
+        {
+          "w": "çıkarır:",
+          "s": 7848,
+          "e": 8371
+        },
+        {
+          "w": "\"Vroom,",
+          "s": 8604,
+          "e": 9185
+        },
+        {
+          "w": "vroom.\"",
+          "s": 9331,
+          "e": 9796
+        },
+        {
+          "w": "Zoé",
+          "s": 11017,
+          "e": 11249
+        },
+        {
+          "w": "küçük",
+          "s": 11264,
+          "e": 11670
+        },
+        {
+          "w": "yuvarlak",
+          "s": 11686,
+          "e": 12252
+        },
+        {
+          "w": "camdan",
+          "s": 12281,
+          "e": 12804
+        },
+        {
+          "w": "bakar.",
+          "s": 12805,
+          "e": 13299
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "doudou_lost/tr/audio/p07.mp3",
+      "durationMs": 15621,
+      "matchRatio": 1.0,
+      "text": "\"Anne! Makineyi durdur!\" diye haykırır Zoé. Köpüklü suda dönen mavi bir şey görmüştür. Anne motoru durdurur. Tambur yavaşlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "\"Anne!",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "Makineyi",
+          "s": 1656,
+          "e": 2208
+        },
+        {
+          "w": "durdur!\"",
+          "s": 2209,
+          "e": 2746
+        },
+        {
+          "w": "diye",
+          "s": 3953,
+          "e": 4301
+        },
+        {
+          "w": "haykırır",
+          "s": 4302,
+          "e": 4897
+        },
+        {
+          "w": "Zoé.",
+          "s": 4898,
+          "e": 5217
+        },
+        {
+          "w": "Köpüklü",
+          "s": 6438,
+          "e": 6961
+        },
+        {
+          "w": "suda",
+          "s": 6962,
+          "e": 7281
+        },
+        {
+          "w": "dönen",
+          "s": 7281,
+          "e": 7687
+        },
+        {
+          "w": "mavi",
+          "s": 7688,
+          "e": 8109
+        },
+        {
+          "w": "bir",
+          "s": 8110,
+          "e": 8226
+        },
+        {
+          "w": "şey",
+          "s": 8226,
+          "e": 8458
+        },
+        {
+          "w": "görmüştür.",
+          "s": 8459,
+          "e": 9243
+        },
+        {
+          "w": "Anne",
+          "s": 10450,
+          "e": 10798
+        },
+        {
+          "w": "motoru",
+          "s": 10799,
+          "e": 11205
+        },
+        {
+          "w": "durdurur.",
+          "s": 11206,
+          "e": 11831
+        },
+        {
+          "w": "Tambur",
+          "s": 13052,
+          "e": 13575
+        },
+        {
+          "w": "yavaşlar.",
+          "s": 13575,
+          "e": 14316
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "doudou_lost/tr/audio/p08.mp3",
+      "durationMs": 14446,
+      "matchRatio": 1.0,
+      "text": "Anne kapıyı açar. Lapinou tertemiz, ıslak çıkar. Portakal çiçeği kokar! \"Büyük bir duş aldın Lapinou!\" Zoé rahatlayarak güler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Anne",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "kapıyı",
+          "s": 427,
+          "e": 877
+        },
+        {
+          "w": "açar.",
+          "s": 878,
+          "e": 1328
+        },
+        {
+          "w": "Lapinou",
+          "s": 2587,
+          "e": 3008
+        },
+        {
+          "w": "tertemiz,",
+          "s": 3008,
+          "e": 3763
+        },
+        {
+          "w": "ıslak",
+          "s": 3866,
+          "e": 4258
+        },
+        {
+          "w": "çıkar.",
+          "s": 4273,
+          "e": 4738
+        },
+        {
+          "w": "Portakal",
+          "s": 5988,
+          "e": 6627
+        },
+        {
+          "w": "çiçeği",
+          "s": 6627,
+          "e": 7019
+        },
+        {
+          "w": "kokar!",
+          "s": 7020,
+          "e": 7499
+        },
+        {
+          "w": "\"Büyük",
+          "s": 8735,
+          "e": 9069
+        },
+        {
+          "w": "bir",
+          "s": 9069,
+          "e": 9257
+        },
+        {
+          "w": "duş",
+          "s": 9258,
+          "e": 9548
+        },
+        {
+          "w": "aldın",
+          "s": 9549,
+          "e": 9941
+        },
+        {
+          "w": "Lapinou!\"",
+          "s": 9941,
+          "e": 10449
+        },
+        {
+          "w": "Zoé",
+          "s": 11613,
+          "e": 11845
+        },
+        {
+          "w": "rahatlayarak",
+          "s": 11889,
+          "e": 12732
+        },
+        {
+          "w": "güler.",
+          "s": 12732,
+          "e": 13197
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "doudou_lost/tr/audio/p09.mp3",
+      "durationMs": 13192,
+      "matchRatio": 1.0,
+      "text": "Lapinou'yu bahçede çamaşır ipine asarlar. Güneş çok çabuk kurutacak. Zoé yanında bekler. Théo beklerken battaniye getirir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Lapinou'yu",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "bahçede",
+          "s": 631,
+          "e": 1168
+        },
+        {
+          "w": "çamaşır",
+          "s": 1169,
+          "e": 1663
+        },
+        {
+          "w": "ipine",
+          "s": 1663,
+          "e": 2026
+        },
+        {
+          "w": "asarlar.",
+          "s": 2026,
+          "e": 2738
+        },
+        {
+          "w": "Güneş",
+          "s": 4055,
+          "e": 4491
+        },
+        {
+          "w": "çok",
+          "s": 4491,
+          "e": 4723
+        },
+        {
+          "w": "çabuk",
+          "s": 4738,
+          "e": 5072
+        },
+        {
+          "w": "kurutacak.",
+          "s": 5087,
+          "e": 5784
+        },
+        {
+          "w": "Zoé",
+          "s": 7020,
+          "e": 7267
+        },
+        {
+          "w": "yanında",
+          "s": 7325,
+          "e": 7833
+        },
+        {
+          "w": "bekler.",
+          "s": 7834,
+          "e": 8444
+        },
+        {
+          "w": "Théo",
+          "s": 9680,
+          "e": 9999
+        },
+        {
+          "w": "beklerken",
+          "s": 10000,
+          "e": 10755
+        },
+        {
+          "w": "battaniye",
+          "s": 10755,
+          "e": 11394
+        },
+        {
+          "w": "getirir.",
+          "s": 11395,
+          "e": 11961
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "doudou_lost/tr/audio/p10.mp3",
+      "durationMs": 14576,
+      "matchRatio": 1.0,
+      "text": "Akşam Lapinou tamamen kuruyunca Zoé ona kocaman sarılır. En sevdiği peluş oyuncağıyla huzur içinde uyur. Dedektifler başardı! İyi geceler Zoé.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Akşam",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "Lapinou",
+          "s": 573,
+          "e": 965
+        },
+        {
+          "w": "tamamen",
+          "s": 980,
+          "e": 1561
+        },
+        {
+          "w": "kuruyunca",
+          "s": 1561,
+          "e": 2171
+        },
+        {
+          "w": "Zoé",
+          "s": 2172,
+          "e": 2433
+        },
+        {
+          "w": "ona",
+          "s": 2448,
+          "e": 2695
+        },
+        {
+          "w": "kocaman",
+          "s": 2709,
+          "e": 3232
+        },
+        {
+          "w": "sarılır.",
+          "s": 3233,
+          "e": 3785
+        },
+        {
+          "w": "En",
+          "s": 5043,
+          "e": 5217
+        },
+        {
+          "w": "sevdiği",
+          "s": 5276,
+          "e": 5755
+        },
+        {
+          "w": "peluş",
+          "s": 5770,
+          "e": 6176
+        },
+        {
+          "w": "oyuncağıyla",
+          "s": 6177,
+          "e": 6903
+        },
+        {
+          "w": "huzur",
+          "s": 6918,
+          "e": 7281
+        },
+        {
+          "w": "içinde",
+          "s": 7281,
+          "e": 7702
+        },
+        {
+          "w": "uyur.",
+          "s": 7703,
+          "e": 8109
+        },
+        {
+          "w": "Dedektifler",
+          "s": 9331,
+          "e": 10174
+        },
+        {
+          "w": "başardı!",
+          "s": 10174,
+          "e": 10857
+        },
+        {
+          "w": "İyi",
+          "s": 12063,
+          "e": 12397
+        },
+        {
+          "w": "geceler",
+          "s": 12398,
+          "e": 13008
+        },
+        {
+          "w": "Zoé.",
+          "s": 13008,
+          "e": 13313
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1641 @@
+{
+  "bookId": "ms_banquet_nombres",
+  "language": "fr",
+  "title": "Le Banquet des Nombres",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "banquet_nombres/audio/p01.mp3",
+      "durationMs": 10789,
+      "matchRatio": 0.971,
+      "precision": 0.971,
+      "missing": [
+        "1"
+      ],
+      "extra": [
+        "aujourd"
+      ],
+      "transcript": "Le soleil se lève sur la clairière joyeuse. Aujourd'hui, c'est le grand banquet. Une petite lion, le roi de la fête, installe une nappe fleurie. Le banquet est ouvert, rugit-il doucement.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "soleil",
+          "s": 120,
+          "e": 460
+        },
+        {
+          "w": "se",
+          "s": 460,
+          "e": 620
+        },
+        {
+          "w": "lève",
+          "s": 620,
+          "e": 800
+        },
+        {
+          "w": "sur",
+          "s": 800,
+          "e": 940
+        },
+        {
+          "w": "la",
+          "s": 940,
+          "e": 1080
+        },
+        {
+          "w": "Clairière",
+          "s": 1080,
+          "e": 1420
+        },
+        {
+          "w": "Joyeuse.",
+          "s": 1420,
+          "e": 1880
+        },
+        {
+          "w": "Aujourd'hui,",
+          "s": 2320,
+          "e": 2540
+        },
+        {
+          "w": "c'est",
+          "s": 2600,
+          "e": 2720
+        },
+        {
+          "w": "le",
+          "s": 2720,
+          "e": 2800
+        },
+        {
+          "w": "Grand",
+          "s": 2800,
+          "e": 2980
+        },
+        {
+          "w": "Banquet",
+          "s": 2980,
+          "e": 3260
+        },
+        {
+          "w": "!",
+          "s": 3260,
+          "e": 3700
+        },
+        {
+          "w": "Un",
+          "s": 3700,
+          "e": 3940
+        },
+        {
+          "w": "(1)",
+          "s": 3940,
+          "e": 4000
+        },
+        {
+          "w": "petit",
+          "s": 3940,
+          "e": 4180
+        },
+        {
+          "w": "Lion,",
+          "s": 4180,
+          "e": 4480
+        },
+        {
+          "w": "le",
+          "s": 4740,
+          "e": 4920
+        },
+        {
+          "w": "roi",
+          "s": 4920,
+          "e": 5140
+        },
+        {
+          "w": "de",
+          "s": 5140,
+          "e": 5260
+        },
+        {
+          "w": "la",
+          "s": 5260,
+          "e": 5400
+        },
+        {
+          "w": "fête,",
+          "s": 5400,
+          "e": 5780
+        },
+        {
+          "w": "installe",
+          "s": 6260,
+          "e": 6680
+        },
+        {
+          "w": "une",
+          "s": 6680,
+          "e": 6900
+        },
+        {
+          "w": "nappe",
+          "s": 6900,
+          "e": 7240
+        },
+        {
+          "w": "fleurie.",
+          "s": 7240,
+          "e": 7700
+        },
+        {
+          "w": "«",
+          "s": 7700,
+          "e": 7960
+        },
+        {
+          "w": "Le",
+          "s": 7960,
+          "e": 8360
+        },
+        {
+          "w": "banquet",
+          "s": 8360,
+          "e": 8720
+        },
+        {
+          "w": "est",
+          "s": 8720,
+          "e": 9000
+        },
+        {
+          "w": "ouvert",
+          "s": 9000,
+          "e": 9440
+        },
+        {
+          "w": "!",
+          "s": 9440,
+          "e": 9580
+        },
+        {
+          "w": "»",
+          "s": 9580,
+          "e": 9720
+        },
+        {
+          "w": "rugit-il",
+          "s": 9720,
+          "e": 10260
+        },
+        {
+          "w": "doucement.",
+          "s": 10260,
+          "e": 10680
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "banquet_nombres/audio/p02.mp3",
+      "durationMs": 11807,
+      "matchRatio": 0.917,
+      "precision": 0.917,
+      "missing": [
+        "2",
+        "2"
+      ],
+      "extra": [
+        "deux",
+        "deux"
+      ],
+      "transcript": "Voici deux, deux girafes qui arrivent avec leur long cou. Elles apportent deux, deux magnifiques plateaux de fruits. Tout le monde les salue joyeusement.",
+      "words": [
+        {
+          "w": "Voici",
+          "s": 0,
+          "e": 500
+        },
+        {
+          "w": "deux",
+          "s": 500,
+          "e": 880
+        },
+        {
+          "w": "(2)",
+          "s": 880,
+          "e": 1360
+        },
+        {
+          "w": "girafes",
+          "s": 1360,
+          "e": 2260
+        },
+        {
+          "w": "qui",
+          "s": 2260,
+          "e": 2540
+        },
+        {
+          "w": "arrivent",
+          "s": 2540,
+          "e": 2960
+        },
+        {
+          "w": "avec",
+          "s": 2960,
+          "e": 3260
+        },
+        {
+          "w": "leurs",
+          "s": 3260,
+          "e": 3520
+        },
+        {
+          "w": "longs",
+          "s": 3520,
+          "e": 3840
+        },
+        {
+          "w": "cous.",
+          "s": 3840,
+          "e": 4120
+        },
+        {
+          "w": "Elles",
+          "s": 4420,
+          "e": 4980
+        },
+        {
+          "w": "apportent",
+          "s": 4980,
+          "e": 5680
+        },
+        {
+          "w": "deux",
+          "s": 5680,
+          "e": 5900
+        },
+        {
+          "w": "(2)",
+          "s": 5900,
+          "e": 6900
+        },
+        {
+          "w": "magnifiques",
+          "s": 6900,
+          "e": 8040
+        },
+        {
+          "w": "plateaux",
+          "s": 8040,
+          "e": 8460
+        },
+        {
+          "w": "de",
+          "s": 8460,
+          "e": 8620
+        },
+        {
+          "w": "fruits.",
+          "s": 8620,
+          "e": 8880
+        },
+        {
+          "w": "Tout",
+          "s": 9560,
+          "e": 9680
+        },
+        {
+          "w": "le",
+          "s": 9680,
+          "e": 9820
+        },
+        {
+          "w": "monde",
+          "s": 9820,
+          "e": 10120
+        },
+        {
+          "w": "les",
+          "s": 10120,
+          "e": 10680
+        },
+        {
+          "w": "salue",
+          "s": 10680,
+          "e": 10960
+        },
+        {
+          "w": "joyeusement.",
+          "s": 10960,
+          "e": 11540
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "banquet_nombres/audio/p03.mp3",
+      "durationMs": 10371,
+      "matchRatio": 0.938,
+      "precision": 1.0,
+      "missing": [
+        "3",
+        "3"
+      ],
+      "extra": [],
+      "transcript": "Trois, zèbres galopent sur le chemin. Ils portent trois pichets de jus d'orange bien frais. Leurs rayures brillent sous le soleil. Ça commence à faire beaucoup de bonnes choses.",
+      "words": [
+        {
+          "w": "Trois",
+          "s": 0,
+          "e": 340
+        },
+        {
+          "w": "(3)",
+          "s": 340,
+          "e": 880
+        },
+        {
+          "w": "Zèbres",
+          "s": 880,
+          "e": 1240
+        },
+        {
+          "w": "galopent",
+          "s": 1240,
+          "e": 1700
+        },
+        {
+          "w": "sur",
+          "s": 1700,
+          "e": 1900
+        },
+        {
+          "w": "le",
+          "s": 1900,
+          "e": 2040
+        },
+        {
+          "w": "chemin.",
+          "s": 2040,
+          "e": 2340
+        },
+        {
+          "w": "Ils",
+          "s": 2720,
+          "e": 3160
+        },
+        {
+          "w": "portent",
+          "s": 3160,
+          "e": 3680
+        },
+        {
+          "w": "trois",
+          "s": 3680,
+          "e": 3920
+        },
+        {
+          "w": "(3)",
+          "s": 3920,
+          "e": 3980
+        },
+        {
+          "w": "pichets",
+          "s": 3920,
+          "e": 4740
+        },
+        {
+          "w": "de",
+          "s": 4740,
+          "e": 4880
+        },
+        {
+          "w": "jus",
+          "s": 4880,
+          "e": 5040
+        },
+        {
+          "w": "d'orange",
+          "s": 5040,
+          "e": 5480
+        },
+        {
+          "w": "bien",
+          "s": 5480,
+          "e": 5700
+        },
+        {
+          "w": "frais.",
+          "s": 5700,
+          "e": 6080
+        },
+        {
+          "w": "Leurs",
+          "s": 6340,
+          "e": 6740
+        },
+        {
+          "w": "rayures",
+          "s": 6740,
+          "e": 7040
+        },
+        {
+          "w": "brillent",
+          "s": 7040,
+          "e": 7360
+        },
+        {
+          "w": "sous",
+          "s": 7360,
+          "e": 7520
+        },
+        {
+          "w": "le",
+          "s": 7520,
+          "e": 7660
+        },
+        {
+          "w": "soleil.",
+          "s": 7660,
+          "e": 8080
+        },
+        {
+          "w": "Ça",
+          "s": 8300,
+          "e": 8760
+        },
+        {
+          "w": "commence",
+          "s": 8760,
+          "e": 9020
+        },
+        {
+          "w": "à",
+          "s": 9020,
+          "e": 9180
+        },
+        {
+          "w": "faire",
+          "s": 9180,
+          "e": 9340
+        },
+        {
+          "w": "beaucoup",
+          "s": 9340,
+          "e": 9580
+        },
+        {
+          "w": "de",
+          "s": 9580,
+          "e": 9700
+        },
+        {
+          "w": "bonnes",
+          "s": 9700,
+          "e": 9900
+        },
+        {
+          "w": "choses",
+          "s": 9900,
+          "e": 10120
+        },
+        {
+          "w": "!",
+          "s": 10120,
+          "e": 10371
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "banquet_nombres/audio/p04.mp3",
+      "durationMs": 13688,
+      "matchRatio": 0.92,
+      "precision": 0.885,
+      "missing": [
+        "4",
+        "4"
+      ],
+      "extra": [
+        "et",
+        "quatre",
+        "quatre"
+      ],
+      "transcript": "Quatre et quatre, écureuils malins, descendent de leur arbre. Dans leurs pattes, ils ont quatre, quatre paniers de noisettes. On compte ensemble un, deux, trois, quatre.",
+      "words": [
+        {
+          "w": "Quatre",
+          "s": 0,
+          "e": 340
+        },
+        {
+          "w": "(4)",
+          "s": 340,
+          "e": 1240
+        },
+        {
+          "w": "écureuils",
+          "s": 1240,
+          "e": 2040
+        },
+        {
+          "w": "malins",
+          "s": 2040,
+          "e": 2560
+        },
+        {
+          "w": "descendent",
+          "s": 3040,
+          "e": 3940
+        },
+        {
+          "w": "de",
+          "s": 3940,
+          "e": 4040
+        },
+        {
+          "w": "leur",
+          "s": 4040,
+          "e": 4160
+        },
+        {
+          "w": "arbre.",
+          "s": 4160,
+          "e": 4620
+        },
+        {
+          "w": "Dans",
+          "s": 4840,
+          "e": 5280
+        },
+        {
+          "w": "leurs",
+          "s": 5280,
+          "e": 5580
+        },
+        {
+          "w": "pattes,",
+          "s": 5580,
+          "e": 6060
+        },
+        {
+          "w": "ils",
+          "s": 6380,
+          "e": 6460
+        },
+        {
+          "w": "ont",
+          "s": 6460,
+          "e": 6660
+        },
+        {
+          "w": "quatre",
+          "s": 6660,
+          "e": 7060
+        },
+        {
+          "w": "(4)",
+          "s": 7060,
+          "e": 7440
+        },
+        {
+          "w": "paniers",
+          "s": 7440,
+          "e": 7940
+        },
+        {
+          "w": "de",
+          "s": 7940,
+          "e": 8080
+        },
+        {
+          "w": "noisettes.",
+          "s": 8080,
+          "e": 8600
+        },
+        {
+          "w": "On",
+          "s": 8860,
+          "e": 9160
+        },
+        {
+          "w": "compte",
+          "s": 9160,
+          "e": 9480
+        },
+        {
+          "w": "ensemble",
+          "s": 9480,
+          "e": 9980
+        },
+        {
+          "w": ":",
+          "s": 9980,
+          "e": 10040
+        },
+        {
+          "w": "un,",
+          "s": 9980,
+          "e": 10860
+        },
+        {
+          "w": "deux,",
+          "s": 11260,
+          "e": 11660
+        },
+        {
+          "w": "trois,",
+          "s": 12220,
+          "e": 12460
+        },
+        {
+          "w": "quatre",
+          "s": 13000,
+          "e": 13260
+        },
+        {
+          "w": "!",
+          "s": 13260,
+          "e": 13688
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "banquet_nombres/audio/p05.mp3",
+      "durationMs": 11651,
+      "matchRatio": 0.696,
+      "precision": 0.696,
+      "missing": [
+        "cinq",
+        "cinq",
+        "un",
+        "deux",
+        "trois",
+        "quatre",
+        "cinq"
+      ],
+      "extra": [
+        "5",
+        "5",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "transcript": "5, 5 lapins sautillent jusqu'à la table. Ils apportent 5, 5 belles carottes oranges. On compte encore 1, 2, 3, 4, 5.",
+      "words": [
+        {
+          "w": "Cinq",
+          "s": 0,
+          "e": 660
+        },
+        {
+          "w": "(5)",
+          "s": 660,
+          "e": 1160
+        },
+        {
+          "w": "lapins",
+          "s": 1160,
+          "e": 2000
+        },
+        {
+          "w": "sautillent",
+          "s": 2000,
+          "e": 2520
+        },
+        {
+          "w": "jusqu'à",
+          "s": 2520,
+          "e": 3000
+        },
+        {
+          "w": "la",
+          "s": 3000,
+          "e": 3140
+        },
+        {
+          "w": "table.",
+          "s": 3140,
+          "e": 3420
+        },
+        {
+          "w": "Ils",
+          "s": 3640,
+          "e": 4100
+        },
+        {
+          "w": "apportent",
+          "s": 4100,
+          "e": 4540
+        },
+        {
+          "w": "cinq",
+          "s": 4540,
+          "e": 5040
+        },
+        {
+          "w": "(5)",
+          "s": 5040,
+          "e": 5660
+        },
+        {
+          "w": "belles",
+          "s": 5660,
+          "e": 6220
+        },
+        {
+          "w": "carottes",
+          "s": 6220,
+          "e": 6560
+        },
+        {
+          "w": "orange.",
+          "s": 6560,
+          "e": 6840
+        },
+        {
+          "w": "On",
+          "s": 7140,
+          "e": 7420
+        },
+        {
+          "w": "compte",
+          "s": 7420,
+          "e": 7660
+        },
+        {
+          "w": "encore",
+          "s": 7660,
+          "e": 8100
+        },
+        {
+          "w": ":",
+          "s": 8100,
+          "e": 8607
+        },
+        {
+          "w": "un,",
+          "s": 8607,
+          "e": 9114
+        },
+        {
+          "w": "deux,",
+          "s": 9114,
+          "e": 9621
+        },
+        {
+          "w": "trois,",
+          "s": 9621,
+          "e": 10129
+        },
+        {
+          "w": "quatre,",
+          "s": 10129,
+          "e": 10636
+        },
+        {
+          "w": "cinq",
+          "s": 10636,
+          "e": 11143
+        },
+        {
+          "w": "!",
+          "s": 11143,
+          "e": 11651
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "banquet_nombres/audio/p06.mp3",
+      "durationMs": 11337,
+      "matchRatio": 0.857,
+      "precision": 0.923,
+      "missing": [
+        "6",
+        "cigognes",
+        "volent",
+        "6"
+      ],
+      "extra": [
+        "sigonnes",
+        "volant"
+      ],
+      "transcript": "six sigonnes volant au-dessus de la clairière. Elle dépose six délicieuses tartes aux fraises. L'odeur est merveilleuse. Tout le monde a déjà très faim.",
+      "words": [
+        {
+          "w": "Six",
+          "s": 0,
+          "e": 300
+        },
+        {
+          "w": "(6)",
+          "s": 300,
+          "e": 773
+        },
+        {
+          "w": "cigognes",
+          "s": 773,
+          "e": 1246
+        },
+        {
+          "w": "volent",
+          "s": 1246,
+          "e": 1720
+        },
+        {
+          "w": "au-dessus",
+          "s": 1720,
+          "e": 2300
+        },
+        {
+          "w": "de",
+          "s": 2300,
+          "e": 2500
+        },
+        {
+          "w": "la",
+          "s": 2500,
+          "e": 2660
+        },
+        {
+          "w": "clairière.",
+          "s": 2660,
+          "e": 3160
+        },
+        {
+          "w": "Elles",
+          "s": 3380,
+          "e": 3960
+        },
+        {
+          "w": "déposent",
+          "s": 3960,
+          "e": 4500
+        },
+        {
+          "w": "six",
+          "s": 4500,
+          "e": 5060
+        },
+        {
+          "w": "(6)",
+          "s": 5060,
+          "e": 5120
+        },
+        {
+          "w": "délicieuses",
+          "s": 5060,
+          "e": 6240
+        },
+        {
+          "w": "tartes",
+          "s": 6240,
+          "e": 6640
+        },
+        {
+          "w": "aux",
+          "s": 6640,
+          "e": 6700
+        },
+        {
+          "w": "fraises.",
+          "s": 6680,
+          "e": 7060
+        },
+        {
+          "w": "L'odeur",
+          "s": 7280,
+          "e": 8060
+        },
+        {
+          "w": "est",
+          "s": 8060,
+          "e": 8280
+        },
+        {
+          "w": "merveilleuse",
+          "s": 8280,
+          "e": 9080
+        },
+        {
+          "w": "!",
+          "s": 9080,
+          "e": 9280
+        },
+        {
+          "w": "Tout",
+          "s": 9280,
+          "e": 9780
+        },
+        {
+          "w": "le",
+          "s": 9780,
+          "e": 9940
+        },
+        {
+          "w": "monde",
+          "s": 9940,
+          "e": 10200
+        },
+        {
+          "w": "a",
+          "s": 10200,
+          "e": 10380
+        },
+        {
+          "w": "déjà",
+          "s": 10380,
+          "e": 10660
+        },
+        {
+          "w": "très",
+          "s": 10660,
+          "e": 10940
+        },
+        {
+          "w": "faim.",
+          "s": 10940,
+          "e": 11220
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "banquet_nombres/audio/p07.mp3",
+      "durationMs": 13270,
+      "matchRatio": 0.926,
+      "precision": 0.926,
+      "missing": [
+        "7",
+        "7"
+      ],
+      "extra": [
+        "sept",
+        "sept"
+      ],
+      "transcript": "Soudain, sept, sept singes-gisfarceurs arrivent en criant, ils apportent sept, sept mains de bananes toutes jaunes. Ils font des cabrioles pour amuser les invités. Quel spectacle !",
+      "words": [
+        {
+          "w": "Soudain,",
+          "s": 0,
+          "e": 1040
+        },
+        {
+          "w": "sept",
+          "s": 1360,
+          "e": 1720
+        },
+        {
+          "w": "(7)",
+          "s": 1720,
+          "e": 2640
+        },
+        {
+          "w": "Singes",
+          "s": 2640,
+          "e": 3020
+        },
+        {
+          "w": "farceurs",
+          "s": 3020,
+          "e": 3680
+        },
+        {
+          "w": "arrivent",
+          "s": 3680,
+          "e": 4040
+        },
+        {
+          "w": "en",
+          "s": 4040,
+          "e": 4320
+        },
+        {
+          "w": "criant.",
+          "s": 4320,
+          "e": 4780
+        },
+        {
+          "w": "Ils",
+          "s": 5060,
+          "e": 5260
+        },
+        {
+          "w": "apportent",
+          "s": 5260,
+          "e": 6000
+        },
+        {
+          "w": "sept",
+          "s": 6000,
+          "e": 6440
+        },
+        {
+          "w": "(7)",
+          "s": 6440,
+          "e": 7180
+        },
+        {
+          "w": "mains",
+          "s": 7180,
+          "e": 7420
+        },
+        {
+          "w": "de",
+          "s": 7420,
+          "e": 7700
+        },
+        {
+          "w": "bananes",
+          "s": 7700,
+          "e": 8100
+        },
+        {
+          "w": "toutes",
+          "s": 8100,
+          "e": 8360
+        },
+        {
+          "w": "jaunes.",
+          "s": 8360,
+          "e": 8800
+        },
+        {
+          "w": "Ils",
+          "s": 9100,
+          "e": 9260
+        },
+        {
+          "w": "font",
+          "s": 9260,
+          "e": 9460
+        },
+        {
+          "w": "des",
+          "s": 9460,
+          "e": 9780
+        },
+        {
+          "w": "cabrioles",
+          "s": 9780,
+          "e": 10340
+        },
+        {
+          "w": "pour",
+          "s": 10340,
+          "e": 10720
+        },
+        {
+          "w": "amuser",
+          "s": 10720,
+          "e": 11200
+        },
+        {
+          "w": "les",
+          "s": 11200,
+          "e": 11520
+        },
+        {
+          "w": "invités.",
+          "s": 11520,
+          "e": 11860
+        },
+        {
+          "w": "Quel",
+          "s": 12260,
+          "e": 12400
+        },
+        {
+          "w": "spectacle",
+          "s": 12400,
+          "e": 13060
+        },
+        {
+          "w": "!",
+          "s": 13060,
+          "e": 13270
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "banquet_nombres/audio/p08.mp3",
+      "durationMs": 10214,
+      "matchRatio": 0.893,
+      "precision": 0.893,
+      "missing": [
+        "huit",
+        "marchent",
+        "8"
+      ],
+      "extra": [
+        "marchant",
+        "8",
+        "et"
+      ],
+      "transcript": "8 tortues marchant lentement mais sûrement, elles portent 8 huit petites coupelles remplies de baies sauvages, et les ont pris leur temps pour n'en faire tomber aucune.",
+      "words": [
+        {
+          "w": "Huit",
+          "s": 0,
+          "e": 0
+        },
+        {
+          "w": "(8)",
+          "s": 0,
+          "e": 620
+        },
+        {
+          "w": "Tortues",
+          "s": 620,
+          "e": 1680
+        },
+        {
+          "w": "marchent",
+          "s": 1680,
+          "e": 2100
+        },
+        {
+          "w": "lentement",
+          "s": 2100,
+          "e": 2500
+        },
+        {
+          "w": "mais",
+          "s": 2500,
+          "e": 2760
+        },
+        {
+          "w": "sûrement.",
+          "s": 2760,
+          "e": 3320
+        },
+        {
+          "w": "Elles",
+          "s": 3580,
+          "e": 3760
+        },
+        {
+          "w": "portent",
+          "s": 3760,
+          "e": 4200
+        },
+        {
+          "w": "huit",
+          "s": 4480,
+          "e": 4900
+        },
+        {
+          "w": "(8)",
+          "s": 4900,
+          "e": 4960
+        },
+        {
+          "w": "petites",
+          "s": 4900,
+          "e": 5480
+        },
+        {
+          "w": "coupelles",
+          "s": 5480,
+          "e": 6040
+        },
+        {
+          "w": "remplies",
+          "s": 6040,
+          "e": 6480
+        },
+        {
+          "w": "de",
+          "s": 6480,
+          "e": 6620
+        },
+        {
+          "w": "baies",
+          "s": 6620,
+          "e": 6880
+        },
+        {
+          "w": "sauvages.",
+          "s": 6880,
+          "e": 7460
+        },
+        {
+          "w": "Elles",
+          "s": 7980,
+          "e": 8060
+        },
+        {
+          "w": "ont",
+          "s": 8060,
+          "e": 8240
+        },
+        {
+          "w": "pris",
+          "s": 8240,
+          "e": 8400
+        },
+        {
+          "w": "leur",
+          "s": 8400,
+          "e": 8580
+        },
+        {
+          "w": "temps",
+          "s": 8580,
+          "e": 8780
+        },
+        {
+          "w": "pour",
+          "s": 8780,
+          "e": 8960
+        },
+        {
+          "w": "n'en",
+          "s": 8960,
+          "e": 9180
+        },
+        {
+          "w": "faire",
+          "s": 9180,
+          "e": 9360
+        },
+        {
+          "w": "tomber",
+          "s": 9360,
+          "e": 9680
+        },
+        {
+          "w": "aucune.",
+          "s": 9680,
+          "e": 9980
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "banquet_nombres/audio/p09.mp3",
+      "durationMs": 12565,
+      "matchRatio": 0.867,
+      "precision": 0.897,
+      "missing": [
+        "neuf",
+        "9",
+        "posent",
+        "9"
+      ],
+      "extra": [
+        "maffoniscons",
+        "posant",
+        "mantouins"
+      ],
+      "transcript": "Maffoniscons papillons multicolores se posant sur la table. Ils apportent neuf mantouins fleurs parfumées pour décorer le banquet. Le repas peut enfin commencer dans la joie et l'amitié.",
+      "words": [
+        {
+          "w": "Neuf",
+          "s": 0,
+          "e": 440
+        },
+        {
+          "w": "(9)",
+          "s": 440,
+          "e": 880
+        },
+        {
+          "w": "Papillons",
+          "s": 880,
+          "e": 1520
+        },
+        {
+          "w": "multicolores",
+          "s": 1520,
+          "e": 2280
+        },
+        {
+          "w": "se",
+          "s": 2280,
+          "e": 2500
+        },
+        {
+          "w": "posent",
+          "s": 2500,
+          "e": 2920
+        },
+        {
+          "w": "sur",
+          "s": 2920,
+          "e": 3220
+        },
+        {
+          "w": "la",
+          "s": 3220,
+          "e": 3400
+        },
+        {
+          "w": "table.",
+          "s": 3400,
+          "e": 3700
+        },
+        {
+          "w": "Ils",
+          "s": 3940,
+          "e": 4400
+        },
+        {
+          "w": "apportent",
+          "s": 4400,
+          "e": 4960
+        },
+        {
+          "w": "neuf",
+          "s": 4960,
+          "e": 5480
+        },
+        {
+          "w": "(9)",
+          "s": 5480,
+          "e": 6060
+        },
+        {
+          "w": "fleurs",
+          "s": 6060,
+          "e": 6840
+        },
+        {
+          "w": "parfumées",
+          "s": 6840,
+          "e": 7380
+        },
+        {
+          "w": "pour",
+          "s": 7380,
+          "e": 7620
+        },
+        {
+          "w": "décorer",
+          "s": 7620,
+          "e": 8060
+        },
+        {
+          "w": "le",
+          "s": 8060,
+          "e": 8180
+        },
+        {
+          "w": "banquet.",
+          "s": 8180,
+          "e": 8440
+        },
+        {
+          "w": "Le",
+          "s": 8800,
+          "e": 9160
+        },
+        {
+          "w": "repas",
+          "s": 9160,
+          "e": 9520
+        },
+        {
+          "w": "peut",
+          "s": 9520,
+          "e": 9740
+        },
+        {
+          "w": "enfin",
+          "s": 9740,
+          "e": 10160
+        },
+        {
+          "w": "commencer",
+          "s": 10160,
+          "e": 11020
+        },
+        {
+          "w": "dans",
+          "s": 11020,
+          "e": 11200
+        },
+        {
+          "w": "la",
+          "s": 11200,
+          "e": 11360
+        },
+        {
+          "w": "joie",
+          "s": 11360,
+          "e": 11640
+        },
+        {
+          "w": "et",
+          "s": 11640,
+          "e": 11840
+        },
+        {
+          "w": "l'amitié.",
+          "s": 11840,
+          "e": 12240
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "banquet_nombres/audio/p10.mp3",
+      "durationMs": 17267,
+      "matchRatio": 0.774,
+      "precision": 0.8,
+      "missing": [
+        "10",
+        "fourmis",
+        "ferment",
+        "10",
+        "nous",
+        "sommes",
+        "tous"
+      ],
+      "extra": [
+        "steny",
+        "formise",
+        "fermante",
+        "n",
+        "ca",
+        "pousse"
+      ],
+      "transcript": "Dix, Steny, formise courageuse, fermante la marche. Elle apporte dix, n, petits grains de blé. Maintenant, ça pousse ensemble. Un, deux, trois, quatre, cinq, six, sept, huit, neuf et dix.",
+      "words": [
+        {
+          "w": "Dix",
+          "s": 0,
+          "e": 400
+        },
+        {
+          "w": "(10)",
+          "s": 400,
+          "e": 1020
+        },
+        {
+          "w": "Fourmis",
+          "s": 1020,
+          "e": 1640
+        },
+        {
+          "w": "courageuses",
+          "s": 1640,
+          "e": 2380
+        },
+        {
+          "w": "ferment",
+          "s": 2380,
+          "e": 2980
+        },
+        {
+          "w": "la",
+          "s": 2980,
+          "e": 3180
+        },
+        {
+          "w": "marche.",
+          "s": 3180,
+          "e": 3580
+        },
+        {
+          "w": "Elles",
+          "s": 4240,
+          "e": 4440
+        },
+        {
+          "w": "apportent",
+          "s": 4440,
+          "e": 5160
+        },
+        {
+          "w": "dix",
+          "s": 5160,
+          "e": 5620
+        },
+        {
+          "w": "(10)",
+          "s": 5620,
+          "e": 6260
+        },
+        {
+          "w": "petits",
+          "s": 6260,
+          "e": 6600
+        },
+        {
+          "w": "grains",
+          "s": 6600,
+          "e": 6880
+        },
+        {
+          "w": "de",
+          "s": 6880,
+          "e": 7060
+        },
+        {
+          "w": "blé.",
+          "s": 7060,
+          "e": 7280
+        },
+        {
+          "w": "Maintenant,",
+          "s": 8860,
+          "e": 9420
+        },
+        {
+          "w": "nous",
+          "s": 9420,
+          "e": 9660
+        },
+        {
+          "w": "sommes",
+          "s": 9660,
+          "e": 9900
+        },
+        {
+          "w": "tous",
+          "s": 9900,
+          "e": 10140
+        },
+        {
+          "w": "ensemble.",
+          "s": 10140,
+          "e": 10620
+        },
+        {
+          "w": "Un,",
+          "s": 11320,
+          "e": 11480
+        },
+        {
+          "w": "deux,",
+          "s": 11920,
+          "e": 12080
+        },
+        {
+          "w": "trois,",
+          "s": 12900,
+          "e": 13180
+        },
+        {
+          "w": "quatre,",
+          "s": 13700,
+          "e": 14040
+        },
+        {
+          "w": "cinq,",
+          "s": 14280,
+          "e": 14500
+        },
+        {
+          "w": "six,",
+          "s": 14760,
+          "e": 14900
+        },
+        {
+          "w": "sept,",
+          "s": 15200,
+          "e": 15440
+        },
+        {
+          "w": "huit,",
+          "s": 15700,
+          "e": 15880
+        },
+        {
+          "w": "neuf",
+          "s": 16120,
+          "e": 16380
+        },
+        {
+          "w": "et",
+          "s": 16380,
+          "e": 16560
+        },
+        {
+          "w": "DIX",
+          "s": 16560,
+          "e": 16940
+        },
+        {
+          "w": "!",
+          "s": 16940,
+          "e": 17267
+        }
+      ]
+    }
+  ]
+}

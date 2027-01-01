@@ -1,0 +1,1774 @@
+{
+  "bookId": "ms_lili_flowers",
+  "language": "en",
+  "title": "The Flower Party",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "lili_flowers/en/audio/p01.mp3",
+      "durationMs": 15334,
+      "matchRatio": 1.0,
+      "text": "Spring is here! Lili the little rabbit wants to organise a big party in her meadow. She wants all the flowers to be bright. But Lili is all alone to prepare everything. Lili dreams of a big party in the meadow.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Spring",
+          "s": 100,
+          "e": 594
+        },
+        {
+          "w": "is",
+          "s": 608,
+          "e": 738
+        },
+        {
+          "w": "here!",
+          "s": 754,
+          "e": 1175
+        },
+        {
+          "w": "Lili",
+          "s": 1605,
+          "e": 2070
+        },
+        {
+          "w": "the",
+          "s": 2084,
+          "e": 2258
+        },
+        {
+          "w": "little",
+          "s": 2273,
+          "e": 2650
+        },
+        {
+          "w": "rabbit",
+          "s": 2666,
+          "e": 3102
+        },
+        {
+          "w": "wants",
+          "s": 3116,
+          "e": 3348
+        },
+        {
+          "w": "to",
+          "s": 3363,
+          "e": 3522
+        },
+        {
+          "w": "organise",
+          "s": 3538,
+          "e": 4104
+        },
+        {
+          "w": "a",
+          "s": 4134,
+          "e": 4235
+        },
+        {
+          "w": "big",
+          "s": 4250,
+          "e": 4584
+        },
+        {
+          "w": "party",
+          "s": 4599,
+          "e": 4976
+        },
+        {
+          "w": "in",
+          "s": 4991,
+          "e": 5092
+        },
+        {
+          "w": "her",
+          "s": 5108,
+          "e": 5238
+        },
+        {
+          "w": "meadow.",
+          "s": 5253,
+          "e": 5718
+        },
+        {
+          "w": "She",
+          "s": 6140,
+          "e": 6430
+        },
+        {
+          "w": "wants",
+          "s": 6445,
+          "e": 6721
+        },
+        {
+          "w": "all",
+          "s": 6808,
+          "e": 7026
+        },
+        {
+          "w": "the",
+          "s": 7041,
+          "e": 7157
+        },
+        {
+          "w": "flowers",
+          "s": 7172,
+          "e": 7767
+        },
+        {
+          "w": "to",
+          "s": 7782,
+          "e": 7869
+        },
+        {
+          "w": "be",
+          "s": 7884,
+          "e": 8014
+        },
+        {
+          "w": "bright.",
+          "s": 8029,
+          "e": 8494
+        },
+        {
+          "w": "But",
+          "s": 8916,
+          "e": 9221
+        },
+        {
+          "w": "Lili",
+          "s": 9236,
+          "e": 9642
+        },
+        {
+          "w": "is",
+          "s": 9657,
+          "e": 9875
+        },
+        {
+          "w": "all",
+          "s": 9948,
+          "e": 10166
+        },
+        {
+          "w": "alone",
+          "s": 10180,
+          "e": 10616
+        },
+        {
+          "w": "to",
+          "s": 10631,
+          "e": 10732
+        },
+        {
+          "w": "prepare",
+          "s": 10747,
+          "e": 11212
+        },
+        {
+          "w": "everything.",
+          "s": 11241,
+          "e": 11967
+        },
+        {
+          "w": "Lili",
+          "s": 12390,
+          "e": 12796
+        },
+        {
+          "w": "dreams",
+          "s": 12811,
+          "e": 13261
+        },
+        {
+          "w": "of",
+          "s": 13276,
+          "e": 13348
+        },
+        {
+          "w": "a",
+          "s": 13363,
+          "e": 13464
+        },
+        {
+          "w": "big",
+          "s": 13480,
+          "e": 13785
+        },
+        {
+          "w": "party",
+          "s": 13800,
+          "e": 14163
+        },
+        {
+          "w": "in",
+          "s": 14177,
+          "e": 14264
+        },
+        {
+          "w": "the",
+          "s": 14279,
+          "e": 14351
+        },
+        {
+          "w": "meadow.",
+          "s": 14366,
+          "e": 14845
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "lili_flowers/en/audio/p02.mp3",
+      "durationMs": 16536,
+      "matchRatio": 1.0,
+      "text": "Lili begins by watering the flowers with her little blue watering can. “Oh dear, it’s tiring!” she sighs. Suddenly there is a buzz: it is her friend Bumble! Lili waters the flowers; Bumble arrives.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Lili",
+          "s": 100,
+          "e": 521
+        },
+        {
+          "w": "begins",
+          "s": 536,
+          "e": 1102
+        },
+        {
+          "w": "by",
+          "s": 1117,
+          "e": 1320
+        },
+        {
+          "w": "watering",
+          "s": 1335,
+          "e": 1814
+        },
+        {
+          "w": "the",
+          "s": 1829,
+          "e": 1930
+        },
+        {
+          "w": "flowers",
+          "s": 1945,
+          "e": 2628
+        },
+        {
+          "w": "with",
+          "s": 2643,
+          "e": 2788
+        },
+        {
+          "w": "her",
+          "s": 2803,
+          "e": 2962
+        },
+        {
+          "w": "little",
+          "s": 2977,
+          "e": 3311
+        },
+        {
+          "w": "blue",
+          "s": 3326,
+          "e": 3587
+        },
+        {
+          "w": "watering",
+          "s": 3602,
+          "e": 4008
+        },
+        {
+          "w": "can.",
+          "s": 4024,
+          "e": 4460
+        },
+        {
+          "w": "“Oh",
+          "s": 4890,
+          "e": 5296
+        },
+        {
+          "w": "dear,",
+          "s": 5442,
+          "e": 6052
+        },
+        {
+          "w": "it’s",
+          "s": 6241,
+          "e": 6444
+        },
+        {
+          "w": "tiring!”",
+          "s": 6459,
+          "e": 7171
+        },
+        {
+          "w": "she",
+          "s": 7593,
+          "e": 7883
+        },
+        {
+          "w": "sighs.",
+          "s": 7898,
+          "e": 8610
+        },
+        {
+          "w": "Suddenly",
+          "s": 9032,
+          "e": 9627
+        },
+        {
+          "w": "there",
+          "s": 9643,
+          "e": 9831
+        },
+        {
+          "w": "is",
+          "s": 9846,
+          "e": 9976
+        },
+        {
+          "w": "a",
+          "s": 9991,
+          "e": 10092
+        },
+        {
+          "w": "buzz:",
+          "s": 10108,
+          "e": 10631
+        },
+        {
+          "w": "it",
+          "s": 10922,
+          "e": 11023
+        },
+        {
+          "w": "is",
+          "s": 11038,
+          "e": 11168
+        },
+        {
+          "w": "her",
+          "s": 11183,
+          "e": 11386
+        },
+        {
+          "w": "friend",
+          "s": 11401,
+          "e": 11793
+        },
+        {
+          "w": "Bumble!",
+          "s": 11808,
+          "e": 12345
+        },
+        {
+          "w": "Lili",
+          "s": 12768,
+          "e": 13174
+        },
+        {
+          "w": "waters",
+          "s": 13189,
+          "e": 13581
+        },
+        {
+          "w": "the",
+          "s": 13596,
+          "e": 13712
+        },
+        {
+          "w": "flowers;",
+          "s": 13727,
+          "e": 14439
+        },
+        {
+          "w": "Bumble",
+          "s": 14802,
+          "e": 15252
+        },
+        {
+          "w": "arrives.",
+          "s": 15268,
+          "e": 16052
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "lili_flowers/en/audio/p03.mp3",
+      "durationMs": 15229,
+      "matchRatio": 1.0,
+      "text": "“Don’t be sad, Lili! The bees will help you!” says Bumble. Dozens of bees arrive to wake the flowers. In a moment the meadow shines with a thousand lights. The bees help Lili wake the flowers.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "“Don’t",
+          "s": 100,
+          "e": 419
+        },
+        {
+          "w": "be",
+          "s": 434,
+          "e": 593
+        },
+        {
+          "w": "sad,",
+          "s": 608,
+          "e": 1073
+        },
+        {
+          "w": "Lili!",
+          "s": 1102,
+          "e": 1596
+        },
+        {
+          "w": "The",
+          "s": 2026,
+          "e": 2229
+        },
+        {
+          "w": "bees",
+          "s": 2244,
+          "e": 2592
+        },
+        {
+          "w": "will",
+          "s": 2608,
+          "e": 2738
+        },
+        {
+          "w": "help",
+          "s": 2753,
+          "e": 2971
+        },
+        {
+          "w": "you!”",
+          "s": 2986,
+          "e": 3363
+        },
+        {
+          "w": "says",
+          "s": 3785,
+          "e": 4380
+        },
+        {
+          "w": "Bumble.",
+          "s": 4395,
+          "e": 5005
+        },
+        {
+          "w": "Dozens",
+          "s": 5427,
+          "e": 5921
+        },
+        {
+          "w": "of",
+          "s": 5936,
+          "e": 6037
+        },
+        {
+          "w": "bees",
+          "s": 6052,
+          "e": 6371
+        },
+        {
+          "w": "arrive",
+          "s": 6387,
+          "e": 6852
+        },
+        {
+          "w": "to",
+          "s": 6866,
+          "e": 6982
+        },
+        {
+          "w": "wake",
+          "s": 6997,
+          "e": 7229
+        },
+        {
+          "w": "the",
+          "s": 7244,
+          "e": 7360
+        },
+        {
+          "w": "flowers.",
+          "s": 7375,
+          "e": 8145
+        },
+        {
+          "w": "In",
+          "s": 8567,
+          "e": 8785
+        },
+        {
+          "w": "a",
+          "s": 8800,
+          "e": 8860
+        },
+        {
+          "w": "moment",
+          "s": 8872,
+          "e": 9322
+        },
+        {
+          "w": "the",
+          "s": 9337,
+          "e": 9438
+        },
+        {
+          "w": "meadow",
+          "s": 9454,
+          "e": 9875
+        },
+        {
+          "w": "shines",
+          "s": 9890,
+          "e": 10529
+        },
+        {
+          "w": "with",
+          "s": 10544,
+          "e": 10703
+        },
+        {
+          "w": "a",
+          "s": 10718,
+          "e": 10790
+        },
+        {
+          "w": "thousand",
+          "s": 10805,
+          "e": 11386
+        },
+        {
+          "w": "lights.",
+          "s": 11401,
+          "e": 11953
+        },
+        {
+          "w": "The",
+          "s": 12375,
+          "e": 12593
+        },
+        {
+          "w": "bees",
+          "s": 12608,
+          "e": 13000
+        },
+        {
+          "w": "help",
+          "s": 13015,
+          "e": 13262
+        },
+        {
+          "w": "Lili",
+          "s": 13276,
+          "e": 13639
+        },
+        {
+          "w": "wake",
+          "s": 13654,
+          "e": 13857
+        },
+        {
+          "w": "the",
+          "s": 13872,
+          "e": 13988
+        },
+        {
+          "w": "flowers.",
+          "s": 14003,
+          "e": 14758
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "lili_flowers/en/audio/p04.mp3",
+      "durationMs": 13322,
+      "matchRatio": 1.0,
+      "text": "Mister Beaver arrives too with his big teeth. He picks up little dry branches on the path. “I’ll clean everything for your party!” he offers kindly. Mister Beaver cleans the party path.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Mister",
+          "s": 100,
+          "e": 608
+        },
+        {
+          "w": "Beaver",
+          "s": 623,
+          "e": 884
+        },
+        {
+          "w": "arrives",
+          "s": 899,
+          "e": 1407
+        },
+        {
+          "w": "too",
+          "s": 1422,
+          "e": 1596
+        },
+        {
+          "w": "with",
+          "s": 1611,
+          "e": 1741
+        },
+        {
+          "w": "his",
+          "s": 1756,
+          "e": 1915
+        },
+        {
+          "w": "big",
+          "s": 1931,
+          "e": 2207
+        },
+        {
+          "w": "teeth.",
+          "s": 2222,
+          "e": 2745
+        },
+        {
+          "w": "He",
+          "s": 3175,
+          "e": 3422
+        },
+        {
+          "w": "picks",
+          "s": 3436,
+          "e": 3770
+        },
+        {
+          "w": "up",
+          "s": 3785,
+          "e": 3944
+        },
+        {
+          "w": "little",
+          "s": 3959,
+          "e": 4249
+        },
+        {
+          "w": "dry",
+          "s": 4265,
+          "e": 4497
+        },
+        {
+          "w": "branches",
+          "s": 4512,
+          "e": 5035
+        },
+        {
+          "w": "on",
+          "s": 5050,
+          "e": 5166
+        },
+        {
+          "w": "the",
+          "s": 5180,
+          "e": 5267
+        },
+        {
+          "w": "path.",
+          "s": 5282,
+          "e": 5761
+        },
+        {
+          "w": "“I’ll",
+          "s": 6183,
+          "e": 6517
+        },
+        {
+          "w": "clean",
+          "s": 6532,
+          "e": 6895
+        },
+        {
+          "w": "everything",
+          "s": 6997,
+          "e": 7563
+        },
+        {
+          "w": "for",
+          "s": 7579,
+          "e": 7709
+        },
+        {
+          "w": "your",
+          "s": 7724,
+          "e": 7840
+        },
+        {
+          "w": "party!”",
+          "s": 7855,
+          "e": 8378
+        },
+        {
+          "w": "he",
+          "s": 8800,
+          "e": 9061
+        },
+        {
+          "w": "offers",
+          "s": 9076,
+          "e": 9497
+        },
+        {
+          "w": "kindly.",
+          "s": 9512,
+          "e": 10122
+        },
+        {
+          "w": "Mister",
+          "s": 10544,
+          "e": 11009
+        },
+        {
+          "w": "Beaver",
+          "s": 11023,
+          "e": 11415
+        },
+        {
+          "w": "cleans",
+          "s": 11430,
+          "e": 11851
+        },
+        {
+          "w": "the",
+          "s": 11866,
+          "e": 11982
+        },
+        {
+          "w": "party",
+          "s": 11997,
+          "e": 12345
+        },
+        {
+          "w": "path.",
+          "s": 12361,
+          "e": 12869
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "lili_flowers/en/audio/p05.mp3",
+      "durationMs": 14942,
+      "matchRatio": 1.0,
+      "text": "The ladybirds look after the rose bushes. The birds decorate the branches with colourful ribbons. It is wonderful to see all the animals working together with joy. Ladybirds and birds decorate the meadow.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 332
+        },
+        {
+          "w": "ladybirds",
+          "s": 347,
+          "e": 1102
+        },
+        {
+          "w": "look",
+          "s": 1117,
+          "e": 1335
+        },
+        {
+          "w": "after",
+          "s": 1364,
+          "e": 1640
+        },
+        {
+          "w": "the",
+          "s": 1655,
+          "e": 1756
+        },
+        {
+          "w": "rose",
+          "s": 1771,
+          "e": 2105
+        },
+        {
+          "w": "bushes.",
+          "s": 2120,
+          "e": 2817
+        },
+        {
+          "w": "The",
+          "s": 3247,
+          "e": 3465
+        },
+        {
+          "w": "birds",
+          "s": 3480,
+          "e": 3930
+        },
+        {
+          "w": "decorate",
+          "s": 4003,
+          "e": 4511
+        },
+        {
+          "w": "the",
+          "s": 4526,
+          "e": 4627
+        },
+        {
+          "w": "branches",
+          "s": 4643,
+          "e": 5311
+        },
+        {
+          "w": "with",
+          "s": 5326,
+          "e": 5514
+        },
+        {
+          "w": "colourful",
+          "s": 5529,
+          "e": 6212
+        },
+        {
+          "w": "ribbons.",
+          "s": 6227,
+          "e": 6866
+        },
+        {
+          "w": "It",
+          "s": 7288,
+          "e": 7476
+        },
+        {
+          "w": "is",
+          "s": 7491,
+          "e": 7621
+        },
+        {
+          "w": "wonderful",
+          "s": 7637,
+          "e": 8145
+        },
+        {
+          "w": "to",
+          "s": 8160,
+          "e": 8261
+        },
+        {
+          "w": "see",
+          "s": 8276,
+          "e": 8595
+        },
+        {
+          "w": "all",
+          "s": 8611,
+          "e": 8843
+        },
+        {
+          "w": "the",
+          "s": 8858,
+          "e": 8945
+        },
+        {
+          "w": "animals",
+          "s": 8959,
+          "e": 9525
+        },
+        {
+          "w": "working",
+          "s": 9541,
+          "e": 9962
+        },
+        {
+          "w": "together",
+          "s": 9977,
+          "e": 10471
+        },
+        {
+          "w": "with",
+          "s": 10486,
+          "e": 10689
+        },
+        {
+          "w": "joy.",
+          "s": 10704,
+          "e": 11140
+        },
+        {
+          "w": "Ladybirds",
+          "s": 11561,
+          "e": 12447
+        },
+        {
+          "w": "and",
+          "s": 12462,
+          "e": 12694
+        },
+        {
+          "w": "birds",
+          "s": 12709,
+          "e": 13275
+        },
+        {
+          "w": "decorate",
+          "s": 13320,
+          "e": 13872
+        },
+        {
+          "w": "the",
+          "s": 13887,
+          "e": 13974
+        },
+        {
+          "w": "meadow.",
+          "s": 13988,
+          "e": 14482
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "lili_flowers/en/audio/p06.mp3",
+      "durationMs": 15256,
+      "matchRatio": 1.0,
+      "text": "But the sun burns! The flowers are too hot. Big Elephant arrives. He uses his ears like giant parasols. Phew — they can rest in the shade at last. The elephant makes shade with his ears.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "But",
+          "s": 100,
+          "e": 347
+        },
+        {
+          "w": "the",
+          "s": 361,
+          "e": 477
+        },
+        {
+          "w": "sun",
+          "s": 492,
+          "e": 797
+        },
+        {
+          "w": "burns!",
+          "s": 812,
+          "e": 1378
+        },
+        {
+          "w": "The",
+          "s": 1808,
+          "e": 1996
+        },
+        {
+          "w": "flowers",
+          "s": 2012,
+          "e": 2637
+        },
+        {
+          "w": "are",
+          "s": 2651,
+          "e": 2796
+        },
+        {
+          "w": "too",
+          "s": 2811,
+          "e": 3014
+        },
+        {
+          "w": "hot.",
+          "s": 3029,
+          "e": 3494
+        },
+        {
+          "w": "Big",
+          "s": 3916,
+          "e": 4250
+        },
+        {
+          "w": "Elephant",
+          "s": 4381,
+          "e": 4860
+        },
+        {
+          "w": "arrives.",
+          "s": 4875,
+          "e": 5572
+        },
+        {
+          "w": "He",
+          "s": 5994,
+          "e": 6226
+        },
+        {
+          "w": "uses",
+          "s": 6241,
+          "e": 6575
+        },
+        {
+          "w": "his",
+          "s": 6590,
+          "e": 6764
+        },
+        {
+          "w": "ears",
+          "s": 6852,
+          "e": 7229
+        },
+        {
+          "w": "like",
+          "s": 7244,
+          "e": 7505
+        },
+        {
+          "w": "giant",
+          "s": 7535,
+          "e": 7941
+        },
+        {
+          "w": "parasols.",
+          "s": 7956,
+          "e": 8842
+        },
+        {
+          "w": "Phew",
+          "s": 9265,
+          "e": 9773
+        },
+        {
+          "w": "—",
+          "s": 9773,
+          "e": 10020
+        },
+        {
+          "w": "they",
+          "s": 10020,
+          "e": 10150
+        },
+        {
+          "w": "can",
+          "s": 10166,
+          "e": 10369
+        },
+        {
+          "w": "rest",
+          "s": 10384,
+          "e": 10761
+        },
+        {
+          "w": "in",
+          "s": 10776,
+          "e": 10863
+        },
+        {
+          "w": "the",
+          "s": 10878,
+          "e": 10965
+        },
+        {
+          "w": "shade",
+          "s": 10980,
+          "e": 11343
+        },
+        {
+          "w": "at",
+          "s": 11358,
+          "e": 11459
+        },
+        {
+          "w": "last.",
+          "s": 11474,
+          "e": 12011
+        },
+        {
+          "w": "The",
+          "s": 12433,
+          "e": 12621
+        },
+        {
+          "w": "elephant",
+          "s": 12637,
+          "e": 13203
+        },
+        {
+          "w": "makes",
+          "s": 13218,
+          "e": 13450
+        },
+        {
+          "w": "shade",
+          "s": 13465,
+          "e": 13886
+        },
+        {
+          "w": "with",
+          "s": 13901,
+          "e": 14031
+        },
+        {
+          "w": "his",
+          "s": 14047,
+          "e": 14206
+        },
+        {
+          "w": "ears.",
+          "s": 14236,
+          "e": 14788
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "lili_flowers/en/audio/p07.mp3",
+      "durationMs": 15412,
+      "matchRatio": 1.0,
+      "text": "The party can begin! There are hazelnut cakes and strawberry juice. Fireflies arrive with their little lights. They light the meadow when evening comes. Cakes, strawberry juice and fireflies for the party.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 288
+        },
+        {
+          "w": "party",
+          "s": 303,
+          "e": 666
+        },
+        {
+          "w": "can",
+          "s": 681,
+          "e": 869
+        },
+        {
+          "w": "begin!",
+          "s": 884,
+          "e": 1479
+        },
+        {
+          "w": "There",
+          "s": 1910,
+          "e": 2157
+        },
+        {
+          "w": "are",
+          "s": 2172,
+          "e": 2288
+        },
+        {
+          "w": "hazelnut",
+          "s": 2302,
+          "e": 2912
+        },
+        {
+          "w": "cakes",
+          "s": 2927,
+          "e": 3333
+        },
+        {
+          "w": "and",
+          "s": 3349,
+          "e": 3537
+        },
+        {
+          "w": "strawberry",
+          "s": 3552,
+          "e": 4162
+        },
+        {
+          "w": "juice.",
+          "s": 4177,
+          "e": 4816
+        },
+        {
+          "w": "Fireflies",
+          "s": 5238,
+          "e": 6139
+        },
+        {
+          "w": "arrive",
+          "s": 6154,
+          "e": 6662
+        },
+        {
+          "w": "with",
+          "s": 6677,
+          "e": 6807
+        },
+        {
+          "w": "their",
+          "s": 6823,
+          "e": 7055
+        },
+        {
+          "w": "little",
+          "s": 7070,
+          "e": 7433
+        },
+        {
+          "w": "lights.",
+          "s": 7448,
+          "e": 8043
+        },
+        {
+          "w": "They",
+          "s": 8465,
+          "e": 8726
+        },
+        {
+          "w": "light",
+          "s": 8741,
+          "e": 9031
+        },
+        {
+          "w": "the",
+          "s": 9047,
+          "e": 9134
+        },
+        {
+          "w": "meadow",
+          "s": 9148,
+          "e": 9569
+        },
+        {
+          "w": "when",
+          "s": 9584,
+          "e": 9787
+        },
+        {
+          "w": "evening",
+          "s": 9802,
+          "e": 10165
+        },
+        {
+          "w": "comes.",
+          "s": 10180,
+          "e": 10746
+        },
+        {
+          "w": "Cakes,",
+          "s": 11169,
+          "e": 11721
+        },
+        {
+          "w": "strawberry",
+          "s": 11866,
+          "e": 12563
+        },
+        {
+          "w": "juice",
+          "s": 12579,
+          "e": 13000
+        },
+        {
+          "w": "and",
+          "s": 13015,
+          "e": 13276
+        },
+        {
+          "w": "fireflies",
+          "s": 13291,
+          "e": 14134
+        },
+        {
+          "w": "for",
+          "s": 14148,
+          "e": 14293
+        },
+        {
+          "w": "the",
+          "s": 14308,
+          "e": 14409
+        },
+        {
+          "w": "party.",
+          "s": 14425,
+          "e": 14948
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "lili_flowers/en/audio/p08.mp3",
+      "durationMs": 14211,
+      "matchRatio": 1.0,
+      "text": "Lili speaks up: “Thank you to all my friends! Together we did magnificent work!” Everyone applauds Lili, the very organised little rabbit. Lili thanks all her animal friends.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Lili",
+          "s": 100,
+          "e": 579
+        },
+        {
+          "w": "speaks",
+          "s": 594,
+          "e": 1044
+        },
+        {
+          "w": "up:",
+          "s": 1059,
+          "e": 1364
+        },
+        {
+          "w": "“Thank",
+          "s": 1611,
+          "e": 1872
+        },
+        {
+          "w": "you",
+          "s": 1887,
+          "e": 2032
+        },
+        {
+          "w": "to",
+          "s": 2047,
+          "e": 2206
+        },
+        {
+          "w": "all",
+          "s": 2222,
+          "e": 2440
+        },
+        {
+          "w": "my",
+          "s": 2454,
+          "e": 2642
+        },
+        {
+          "w": "friends!",
+          "s": 2658,
+          "e": 3297
+        },
+        {
+          "w": "Together",
+          "s": 3727,
+          "e": 4352
+        },
+        {
+          "w": "we",
+          "s": 4366,
+          "e": 4540
+        },
+        {
+          "w": "did",
+          "s": 4555,
+          "e": 4773
+        },
+        {
+          "w": "magnificent",
+          "s": 4788,
+          "e": 5718
+        },
+        {
+          "w": "work!”",
+          "s": 5733,
+          "e": 6241
+        },
+        {
+          "w": "Everyone",
+          "s": 6663,
+          "e": 7229
+        },
+        {
+          "w": "applauds",
+          "s": 7244,
+          "e": 7752
+        },
+        {
+          "w": "Lili,",
+          "s": 7768,
+          "e": 8218
+        },
+        {
+          "w": "the",
+          "s": 8567,
+          "e": 8683
+        },
+        {
+          "w": "very",
+          "s": 8698,
+          "e": 9264
+        },
+        {
+          "w": "organised",
+          "s": 9279,
+          "e": 10005
+        },
+        {
+          "w": "little",
+          "s": 10020,
+          "e": 10354
+        },
+        {
+          "w": "rabbit.",
+          "s": 10369,
+          "e": 10935
+        },
+        {
+          "w": "Lili",
+          "s": 11358,
+          "e": 11808
+        },
+        {
+          "w": "thanks",
+          "s": 11823,
+          "e": 12171
+        },
+        {
+          "w": "all",
+          "s": 12201,
+          "e": 12404
+        },
+        {
+          "w": "her",
+          "s": 12419,
+          "e": 12651
+        },
+        {
+          "w": "animal",
+          "s": 12666,
+          "e": 13029
+        },
+        {
+          "w": "friends.",
+          "s": 13044,
+          "e": 13727
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "lili_flowers/en/audio/p09.mp3",
+      "durationMs": 14420,
+      "matchRatio": 1.0,
+      "text": "The frogs drum on water-lily pads. Music echoes everywhere! They sing and dance under the stars. It is the most beautiful spring party! The frogs drum on the water-lily pads.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "frogs",
+          "s": 318,
+          "e": 855
+        },
+        {
+          "w": "drum",
+          "s": 870,
+          "e": 1233
+        },
+        {
+          "w": "on",
+          "s": 1320,
+          "e": 1523
+        },
+        {
+          "w": "water-lily",
+          "s": 1538,
+          "e": 2192
+        },
+        {
+          "w": "pads.",
+          "s": 2207,
+          "e": 2861
+        },
+        {
+          "w": "Music",
+          "s": 3291,
+          "e": 3799
+        },
+        {
+          "w": "echoes",
+          "s": 3829,
+          "e": 4265
+        },
+        {
+          "w": "everywhere!",
+          "s": 4279,
+          "e": 4991
+        },
+        {
+          "w": "They",
+          "s": 5413,
+          "e": 5645
+        },
+        {
+          "w": "sing",
+          "s": 5660,
+          "e": 6125
+        },
+        {
+          "w": "and",
+          "s": 6140,
+          "e": 6299
+        },
+        {
+          "w": "dance",
+          "s": 6314,
+          "e": 6779
+        },
+        {
+          "w": "under",
+          "s": 6794,
+          "e": 7041
+        },
+        {
+          "w": "the",
+          "s": 7055,
+          "e": 7142
+        },
+        {
+          "w": "stars.",
+          "s": 7157,
+          "e": 7869
+        },
+        {
+          "w": "It",
+          "s": 8291,
+          "e": 8479
+        },
+        {
+          "w": "is",
+          "s": 8494,
+          "e": 8639
+        },
+        {
+          "w": "the",
+          "s": 8654,
+          "e": 8770
+        },
+        {
+          "w": "most",
+          "s": 8785,
+          "e": 9221
+        },
+        {
+          "w": "beautiful",
+          "s": 9236,
+          "e": 9875
+        },
+        {
+          "w": "spring",
+          "s": 9890,
+          "e": 10238
+        },
+        {
+          "w": "party!",
+          "s": 10253,
+          "e": 10761
+        },
+        {
+          "w": "The",
+          "s": 11183,
+          "e": 11371
+        },
+        {
+          "w": "frogs",
+          "s": 11387,
+          "e": 11924
+        },
+        {
+          "w": "drum",
+          "s": 11939,
+          "e": 12302
+        },
+        {
+          "w": "on",
+          "s": 12317,
+          "e": 12447
+        },
+        {
+          "w": "the",
+          "s": 12462,
+          "e": 12607
+        },
+        {
+          "w": "water-lily",
+          "s": 12622,
+          "e": 13290
+        },
+        {
+          "w": "pads.",
+          "s": 13305,
+          "e": 13944
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "lili_flowers/en/audio/p10.mp3",
+      "durationMs": 14472,
+      "matchRatio": 1.0,
+      "text": "Lili falls asleep gently against a flowering bush. She already dreams of next year’s party. The garden is calm and happy. Good night, Lili! Lili falls asleep near the flowering bush.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Lili",
+          "s": 100,
+          "e": 477
+        },
+        {
+          "w": "falls",
+          "s": 492,
+          "e": 855
+        },
+        {
+          "w": "asleep",
+          "s": 870,
+          "e": 1393
+        },
+        {
+          "w": "gently",
+          "s": 1408,
+          "e": 1814
+        },
+        {
+          "w": "against",
+          "s": 1829,
+          "e": 2279
+        },
+        {
+          "w": "a",
+          "s": 2294,
+          "e": 2366
+        },
+        {
+          "w": "flowering",
+          "s": 2381,
+          "e": 3006
+        },
+        {
+          "w": "bush.",
+          "s": 3021,
+          "e": 3558
+        },
+        {
+          "w": "She",
+          "s": 3988,
+          "e": 4351
+        },
+        {
+          "w": "already",
+          "s": 4366,
+          "e": 4743
+        },
+        {
+          "w": "dreams",
+          "s": 4759,
+          "e": 5267
+        },
+        {
+          "w": "of",
+          "s": 5282,
+          "e": 5398
+        },
+        {
+          "w": "next",
+          "s": 5413,
+          "e": 5732
+        },
+        {
+          "w": "year’s",
+          "s": 5747,
+          "e": 6037
+        },
+        {
+          "w": "party.",
+          "s": 6052,
+          "e": 6589
+        },
+        {
+          "w": "The",
+          "s": 7012,
+          "e": 7186
+        },
+        {
+          "w": "garden",
+          "s": 7201,
+          "e": 7651
+        },
+        {
+          "w": "is",
+          "s": 7666,
+          "e": 7854
+        },
+        {
+          "w": "calm",
+          "s": 7869,
+          "e": 8421
+        },
+        {
+          "w": "and",
+          "s": 8611,
+          "e": 8741
+        },
+        {
+          "w": "happy.",
+          "s": 8756,
+          "e": 9322
+        },
+        {
+          "w": "Good",
+          "s": 9744,
+          "e": 10005
+        },
+        {
+          "w": "night,",
+          "s": 10020,
+          "e": 10296
+        },
+        {
+          "w": "Lili!",
+          "s": 10326,
+          "e": 10805
+        },
+        {
+          "w": "Lili",
+          "s": 11227,
+          "e": 11604
+        },
+        {
+          "w": "falls",
+          "s": 11619,
+          "e": 11982
+        },
+        {
+          "w": "asleep",
+          "s": 11997,
+          "e": 12491
+        },
+        {
+          "w": "near",
+          "s": 12506,
+          "e": 12724
+        },
+        {
+          "w": "the",
+          "s": 12738,
+          "e": 12839
+        },
+        {
+          "w": "flowering",
+          "s": 12855,
+          "e": 13436
+        },
+        {
+          "w": "bush.",
+          "s": 13451,
+          "e": 13988
+        }
+      ]
+    }
+  ]
+}

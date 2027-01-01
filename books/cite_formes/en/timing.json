@@ -1,0 +1,1344 @@
+{
+  "bookId": "ms_cite_formes",
+  "language": "en",
+  "title": "The City of Shapes",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "cite_formes/en/audio/p01.mp3",
+      "durationMs": 16065,
+      "matchRatio": 1.0,
+      "text": "Welcome to the City of Shapes! Here everything is special. Houses have pointed triangle roofs. All the windows are round. It looks like a living drawing. The city of triangle roofs and round windows.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Welcome",
+          "s": 100,
+          "e": 666
+        },
+        {
+          "w": "to",
+          "s": 681,
+          "e": 768
+        },
+        {
+          "w": "the",
+          "s": 783,
+          "e": 899
+        },
+        {
+          "w": "City",
+          "s": 913,
+          "e": 1247
+        },
+        {
+          "w": "of",
+          "s": 1262,
+          "e": 1349
+        },
+        {
+          "w": "Shapes!",
+          "s": 1364,
+          "e": 2018
+        },
+        {
+          "w": "Here",
+          "s": 2448,
+          "e": 2854
+        },
+        {
+          "w": "everything",
+          "s": 2986,
+          "e": 3509
+        },
+        {
+          "w": "is",
+          "s": 3523,
+          "e": 3624
+        },
+        {
+          "w": "special.",
+          "s": 3640,
+          "e": 4308
+        },
+        {
+          "w": "Houses",
+          "s": 4730,
+          "e": 5325
+        },
+        {
+          "w": "have",
+          "s": 5340,
+          "e": 5572
+        },
+        {
+          "w": "pointed",
+          "s": 5587,
+          "e": 6095
+        },
+        {
+          "w": "triangle",
+          "s": 6111,
+          "e": 6779
+        },
+        {
+          "w": "roofs.",
+          "s": 6794,
+          "e": 7404
+        },
+        {
+          "w": "All",
+          "s": 7826,
+          "e": 8145
+        },
+        {
+          "w": "the",
+          "s": 8160,
+          "e": 8290
+        },
+        {
+          "w": "windows",
+          "s": 8305,
+          "e": 8755
+        },
+        {
+          "w": "are",
+          "s": 8770,
+          "e": 8929
+        },
+        {
+          "w": "round.",
+          "s": 8945,
+          "e": 9511
+        },
+        {
+          "w": "It",
+          "s": 9933,
+          "e": 10180
+        },
+        {
+          "w": "looks",
+          "s": 10195,
+          "e": 10471
+        },
+        {
+          "w": "like",
+          "s": 10486,
+          "e": 10674
+        },
+        {
+          "w": "a",
+          "s": 10689,
+          "e": 10776
+        },
+        {
+          "w": "living",
+          "s": 10791,
+          "e": 11227
+        },
+        {
+          "w": "drawing.",
+          "s": 11241,
+          "e": 11851
+        },
+        {
+          "w": "The",
+          "s": 12273,
+          "e": 12476
+        },
+        {
+          "w": "city",
+          "s": 12491,
+          "e": 12883
+        },
+        {
+          "w": "of",
+          "s": 12898,
+          "e": 13086
+        },
+        {
+          "w": "triangle",
+          "s": 13102,
+          "e": 13727
+        },
+        {
+          "w": "roofs",
+          "s": 13741,
+          "e": 14220
+        },
+        {
+          "w": "and",
+          "s": 14236,
+          "e": 14512
+        },
+        {
+          "w": "round",
+          "s": 14526,
+          "e": 14889
+        },
+        {
+          "w": "windows.",
+          "s": 14904,
+          "e": 15601
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "cite_formes/en/audio/p02.mp3",
+      "durationMs": 17842,
+      "matchRatio": 1.0,
+      "text": "Square-Bot is the squarest robot in town. His tummy is a perfect square. His arms are rectangles. His feet are little blue cubes. He walks in a very straight way. Square-Bot, the robot with straight sides.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Square-Bot",
+          "s": 100,
+          "e": 957
+        },
+        {
+          "w": "is",
+          "s": 1073,
+          "e": 1247
+        },
+        {
+          "w": "the",
+          "s": 1262,
+          "e": 1378
+        },
+        {
+          "w": "squarest",
+          "s": 1393,
+          "e": 2148
+        },
+        {
+          "w": "robot",
+          "s": 2163,
+          "e": 2613
+        },
+        {
+          "w": "in",
+          "s": 2629,
+          "e": 2774
+        },
+        {
+          "w": "town.",
+          "s": 2788,
+          "e": 3340
+        },
+        {
+          "w": "His",
+          "s": 3770,
+          "e": 4075
+        },
+        {
+          "w": "tummy",
+          "s": 4090,
+          "e": 4642
+        },
+        {
+          "w": "is",
+          "s": 4657,
+          "e": 4831
+        },
+        {
+          "w": "a",
+          "s": 4846,
+          "e": 4947
+        },
+        {
+          "w": "perfect",
+          "s": 4962,
+          "e": 5557
+        },
+        {
+          "w": "square.",
+          "s": 5573,
+          "e": 6183
+        },
+        {
+          "w": "His",
+          "s": 6605,
+          "e": 6866
+        },
+        {
+          "w": "arms",
+          "s": 6895,
+          "e": 7331
+        },
+        {
+          "w": "are",
+          "s": 7346,
+          "e": 7564
+        },
+        {
+          "w": "rectangles.",
+          "s": 7579,
+          "e": 8451
+        },
+        {
+          "w": "His",
+          "s": 8872,
+          "e": 9191
+        },
+        {
+          "w": "feet",
+          "s": 9206,
+          "e": 9569
+        },
+        {
+          "w": "are",
+          "s": 9628,
+          "e": 9787
+        },
+        {
+          "w": "little",
+          "s": 9802,
+          "e": 10107
+        },
+        {
+          "w": "blue",
+          "s": 10122,
+          "e": 10354
+        },
+        {
+          "w": "cubes.",
+          "s": 10369,
+          "e": 10994
+        },
+        {
+          "w": "He",
+          "s": 11416,
+          "e": 11677
+        },
+        {
+          "w": "walks",
+          "s": 11692,
+          "e": 12084
+        },
+        {
+          "w": "in",
+          "s": 12099,
+          "e": 12258
+        },
+        {
+          "w": "a",
+          "s": 12273,
+          "e": 12345
+        },
+        {
+          "w": "very",
+          "s": 12361,
+          "e": 12826
+        },
+        {
+          "w": "straight",
+          "s": 12840,
+          "e": 13203
+        },
+        {
+          "w": "way.",
+          "s": 13218,
+          "e": 13683
+        },
+        {
+          "w": "Square-Bot,",
+          "s": 14105,
+          "e": 14991
+        },
+        {
+          "w": "the",
+          "s": 15238,
+          "e": 15354
+        },
+        {
+          "w": "robot",
+          "s": 15369,
+          "e": 15906
+        },
+        {
+          "w": "with",
+          "s": 15922,
+          "e": 16154
+        },
+        {
+          "w": "straight",
+          "s": 16169,
+          "e": 16663
+        },
+        {
+          "w": "sides.",
+          "s": 16677,
+          "e": 17374
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "cite_formes/en/audio/p03.mp3",
+      "durationMs": 16562,
+      "matchRatio": 1.0,
+      "text": "Suddenly Square-Bot hears a laugh. “Hello! Look at me!” It is his friend Round-Line. She is all round like a ball. She loves rolling on the circular pavements. Round-Line rolls, laughing, toward Square-Bot.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Suddenly",
+          "s": 100,
+          "e": 710
+        },
+        {
+          "w": "Square-Bot",
+          "s": 725,
+          "e": 1379
+        },
+        {
+          "w": "hears",
+          "s": 1393,
+          "e": 1669
+        },
+        {
+          "w": "a",
+          "s": 1684,
+          "e": 1744
+        },
+        {
+          "w": "laugh.",
+          "s": 1756,
+          "e": 2366
+        },
+        {
+          "w": "“Hello!",
+          "s": 2797,
+          "e": 3436
+        },
+        {
+          "w": "Look",
+          "s": 3858,
+          "e": 4134
+        },
+        {
+          "w": "at",
+          "s": 4148,
+          "e": 4264
+        },
+        {
+          "w": "me!”",
+          "s": 4279,
+          "e": 4598
+        },
+        {
+          "w": "It",
+          "s": 5020,
+          "e": 5223
+        },
+        {
+          "w": "is",
+          "s": 5238,
+          "e": 5339
+        },
+        {
+          "w": "his",
+          "s": 5355,
+          "e": 5558
+        },
+        {
+          "w": "friend",
+          "s": 5573,
+          "e": 5965
+        },
+        {
+          "w": "Round-Line.",
+          "s": 5980,
+          "e": 6721
+        },
+        {
+          "w": "She",
+          "s": 7143,
+          "e": 7491
+        },
+        {
+          "w": "is",
+          "s": 7506,
+          "e": 7680
+        },
+        {
+          "w": "all",
+          "s": 7724,
+          "e": 8014
+        },
+        {
+          "w": "round",
+          "s": 8029,
+          "e": 8276
+        },
+        {
+          "w": "like",
+          "s": 8291,
+          "e": 8450
+        },
+        {
+          "w": "a",
+          "s": 8465,
+          "e": 8552
+        },
+        {
+          "w": "ball.",
+          "s": 8567,
+          "e": 8988
+        },
+        {
+          "w": "She",
+          "s": 9410,
+          "e": 9729
+        },
+        {
+          "w": "loves",
+          "s": 9744,
+          "e": 10281
+        },
+        {
+          "w": "rolling",
+          "s": 10297,
+          "e": 10878
+        },
+        {
+          "w": "on",
+          "s": 10893,
+          "e": 11023
+        },
+        {
+          "w": "the",
+          "s": 11038,
+          "e": 11125
+        },
+        {
+          "w": "circular",
+          "s": 11140,
+          "e": 11706
+        },
+        {
+          "w": "pavements.",
+          "s": 11721,
+          "e": 12549
+        },
+        {
+          "w": "Round-Line",
+          "s": 12971,
+          "e": 13596
+        },
+        {
+          "w": "rolls,",
+          "s": 13611,
+          "e": 14119
+        },
+        {
+          "w": "laughing,",
+          "s": 14236,
+          "e": 14875
+        },
+        {
+          "w": "toward",
+          "s": 14991,
+          "e": 15296
+        },
+        {
+          "w": "Square-Bot.",
+          "s": 15311,
+          "e": 16066
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "cite_formes/en/audio/p04.mp3",
+      "durationMs": 15020,
+      "matchRatio": 1.0,
+      "text": "They arrive at the Great Triangle. It is the highest mountain in the city. “One, two, three points!” counts Square-Bot. This shape is solid and pointed. The Great Triangle points to the sky.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "They",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "arrive",
+          "s": 332,
+          "e": 913
+        },
+        {
+          "w": "at",
+          "s": 928,
+          "e": 1015
+        },
+        {
+          "w": "the",
+          "s": 1030,
+          "e": 1131
+        },
+        {
+          "w": "Great",
+          "s": 1146,
+          "e": 1494
+        },
+        {
+          "w": "Triangle.",
+          "s": 1509,
+          "e": 2250
+        },
+        {
+          "w": "It",
+          "s": 2680,
+          "e": 2868
+        },
+        {
+          "w": "is",
+          "s": 2884,
+          "e": 3014
+        },
+        {
+          "w": "the",
+          "s": 3029,
+          "e": 3130
+        },
+        {
+          "w": "highest",
+          "s": 3145,
+          "e": 3799
+        },
+        {
+          "w": "mountain",
+          "s": 3814,
+          "e": 4235
+        },
+        {
+          "w": "in",
+          "s": 4250,
+          "e": 4337
+        },
+        {
+          "w": "the",
+          "s": 4352,
+          "e": 4439
+        },
+        {
+          "w": "city.",
+          "s": 4454,
+          "e": 4919
+        },
+        {
+          "w": "“One,",
+          "s": 5340,
+          "e": 5746
+        },
+        {
+          "w": "two,",
+          "s": 5791,
+          "e": 6197
+        },
+        {
+          "w": "three",
+          "s": 6430,
+          "e": 6662
+        },
+        {
+          "w": "points!”",
+          "s": 6677,
+          "e": 7360
+        },
+        {
+          "w": "counts",
+          "s": 7782,
+          "e": 8188
+        },
+        {
+          "w": "Square-Bot.",
+          "s": 8204,
+          "e": 8887
+        },
+        {
+          "w": "This",
+          "s": 9308,
+          "e": 9569
+        },
+        {
+          "w": "shape",
+          "s": 9584,
+          "e": 9990
+        },
+        {
+          "w": "is",
+          "s": 10006,
+          "e": 10151
+        },
+        {
+          "w": "solid",
+          "s": 10166,
+          "e": 10805
+        },
+        {
+          "w": "and",
+          "s": 10834,
+          "e": 11037
+        },
+        {
+          "w": "pointed.",
+          "s": 11052,
+          "e": 11677
+        },
+        {
+          "w": "The",
+          "s": 12099,
+          "e": 12302
+        },
+        {
+          "w": "Great",
+          "s": 12317,
+          "e": 12636
+        },
+        {
+          "w": "Triangle",
+          "s": 12651,
+          "e": 13261
+        },
+        {
+          "w": "points",
+          "s": 13276,
+          "e": 13712
+        },
+        {
+          "w": "to",
+          "s": 13727,
+          "e": 13857
+        },
+        {
+          "w": "the",
+          "s": 13872,
+          "e": 13973
+        },
+        {
+          "w": "sky.",
+          "s": 13988,
+          "e": 14540
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "cite_formes/en/audio/p05.mp3",
+      "durationMs": 15203,
+      "matchRatio": 1.0,
+      "text": "But watch out! Mischievous rectangles are hiding in the park. They look like long benches. “Oh, here is one under the oak!” cries Round-Line. Can you find them too? Rectangles hide under the oak.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "But",
+          "s": 100,
+          "e": 376
+        },
+        {
+          "w": "watch",
+          "s": 390,
+          "e": 666
+        },
+        {
+          "w": "out!",
+          "s": 681,
+          "e": 1044
+        },
+        {
+          "w": "Mischievous",
+          "s": 1474,
+          "e": 2142
+        },
+        {
+          "w": "rectangles",
+          "s": 2157,
+          "e": 2869
+        },
+        {
+          "w": "are",
+          "s": 2884,
+          "e": 3072
+        },
+        {
+          "w": "hiding",
+          "s": 3087,
+          "e": 3610
+        },
+        {
+          "w": "in",
+          "s": 3625,
+          "e": 3697
+        },
+        {
+          "w": "the",
+          "s": 3712,
+          "e": 3799
+        },
+        {
+          "w": "park.",
+          "s": 3814,
+          "e": 4380
+        },
+        {
+          "w": "They",
+          "s": 4802,
+          "e": 5020
+        },
+        {
+          "w": "look",
+          "s": 5035,
+          "e": 5209
+        },
+        {
+          "w": "like",
+          "s": 5224,
+          "e": 5456
+        },
+        {
+          "w": "long",
+          "s": 5471,
+          "e": 5805
+        },
+        {
+          "w": "benches.",
+          "s": 5820,
+          "e": 6532
+        },
+        {
+          "w": "“Oh,",
+          "s": 6954,
+          "e": 7433
+        },
+        {
+          "w": "here",
+          "s": 7608,
+          "e": 7796
+        },
+        {
+          "w": "is",
+          "s": 7811,
+          "e": 7956
+        },
+        {
+          "w": "one",
+          "s": 7971,
+          "e": 8116
+        },
+        {
+          "w": "under",
+          "s": 8131,
+          "e": 8378
+        },
+        {
+          "w": "the",
+          "s": 8393,
+          "e": 8523
+        },
+        {
+          "w": "oak!”",
+          "s": 8538,
+          "e": 9032
+        },
+        {
+          "w": "cries",
+          "s": 9454,
+          "e": 9948
+        },
+        {
+          "w": "Round-Line.",
+          "s": 9962,
+          "e": 10659
+        },
+        {
+          "w": "Can",
+          "s": 11081,
+          "e": 11284
+        },
+        {
+          "w": "you",
+          "s": 11300,
+          "e": 11401
+        },
+        {
+          "w": "find",
+          "s": 11416,
+          "e": 11692
+        },
+        {
+          "w": "them",
+          "s": 11706,
+          "e": 11851
+        },
+        {
+          "w": "too?",
+          "s": 11866,
+          "e": 12185
+        },
+        {
+          "w": "Rectangles",
+          "s": 12608,
+          "e": 13349
+        },
+        {
+          "w": "hide",
+          "s": 13363,
+          "e": 13828
+        },
+        {
+          "w": "under",
+          "s": 13843,
+          "e": 14119
+        },
+        {
+          "w": "the",
+          "s": 14134,
+          "e": 14264
+        },
+        {
+          "w": "oak.",
+          "s": 14279,
+          "e": 14729
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "cite_formes/en/audio/p06.mp3",
+      "durationMs": 12487,
+      "matchRatio": 1.0,
+      "text": "To go home they follow the star path. Stars shine on the ground. “Look, they have so many points!” marvels Round-Line. The star path shines under their feet.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "To",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "go",
+          "s": 318,
+          "e": 521
+        },
+        {
+          "w": "home",
+          "s": 536,
+          "e": 884
+        },
+        {
+          "w": "they",
+          "s": 899,
+          "e": 1073
+        },
+        {
+          "w": "follow",
+          "s": 1088,
+          "e": 1480
+        },
+        {
+          "w": "the",
+          "s": 1495,
+          "e": 1596
+        },
+        {
+          "w": "star",
+          "s": 1611,
+          "e": 1945
+        },
+        {
+          "w": "path.",
+          "s": 1960,
+          "e": 2454
+        },
+        {
+          "w": "Stars",
+          "s": 2884,
+          "e": 3450
+        },
+        {
+          "w": "shine",
+          "s": 3465,
+          "e": 3842
+        },
+        {
+          "w": "on",
+          "s": 3858,
+          "e": 3988
+        },
+        {
+          "w": "the",
+          "s": 4003,
+          "e": 4075
+        },
+        {
+          "w": "ground.",
+          "s": 4090,
+          "e": 4685
+        },
+        {
+          "w": "“Look,",
+          "s": 5108,
+          "e": 5558
+        },
+        {
+          "w": "they",
+          "s": 5762,
+          "e": 5849
+        },
+        {
+          "w": "have",
+          "s": 5863,
+          "e": 6008
+        },
+        {
+          "w": "so",
+          "s": 6023,
+          "e": 6429
+        },
+        {
+          "w": "many",
+          "s": 6445,
+          "e": 6706
+        },
+        {
+          "w": "points!”",
+          "s": 6721,
+          "e": 7375
+        },
+        {
+          "w": "marvels",
+          "s": 7797,
+          "e": 8392
+        },
+        {
+          "w": "Round-Line.",
+          "s": 8407,
+          "e": 9104
+        },
+        {
+          "w": "The",
+          "s": 9526,
+          "e": 9729
+        },
+        {
+          "w": "star",
+          "s": 9744,
+          "e": 10150
+        },
+        {
+          "w": "path",
+          "s": 10166,
+          "e": 10456
+        },
+        {
+          "w": "shines",
+          "s": 10471,
+          "e": 10979
+        },
+        {
+          "w": "under",
+          "s": 11009,
+          "e": 11270
+        },
+        {
+          "w": "their",
+          "s": 11285,
+          "e": 11473
+        },
+        {
+          "w": "feet.",
+          "s": 11488,
+          "e": 12011
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "cite_formes/en/audio/p07.mp3",
+      "durationMs": 15047,
+      "matchRatio": 1.0,
+      "text": "In the evening all the shapes dance at the big party! Squares, circles, triangles and stars whirl together. Square-Bot and Round-Line laugh: the city is beautiful when everyone has a place.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 288
+        },
+        {
+          "w": "the",
+          "s": 303,
+          "e": 390
+        },
+        {
+          "w": "evening",
+          "s": 405,
+          "e": 928
+        },
+        {
+          "w": "all",
+          "s": 1001,
+          "e": 1189
+        },
+        {
+          "w": "the",
+          "s": 1204,
+          "e": 1305
+        },
+        {
+          "w": "shapes",
+          "s": 1320,
+          "e": 1741
+        },
+        {
+          "w": "dance",
+          "s": 1756,
+          "e": 2177
+        },
+        {
+          "w": "at",
+          "s": 2193,
+          "e": 2280
+        },
+        {
+          "w": "the",
+          "s": 2294,
+          "e": 2410
+        },
+        {
+          "w": "big",
+          "s": 2425,
+          "e": 2730
+        },
+        {
+          "w": "party!",
+          "s": 2745,
+          "e": 3297
+        },
+        {
+          "w": "Squares,",
+          "s": 3727,
+          "e": 4540
+        },
+        {
+          "w": "circles,",
+          "s": 4686,
+          "e": 5311
+        },
+        {
+          "w": "triangles",
+          "s": 5442,
+          "e": 6270
+        },
+        {
+          "w": "and",
+          "s": 6285,
+          "e": 6575
+        },
+        {
+          "w": "stars",
+          "s": 6590,
+          "e": 7287
+        },
+        {
+          "w": "whirl",
+          "s": 7302,
+          "e": 7708
+        },
+        {
+          "w": "together.",
+          "s": 7724,
+          "e": 8363
+        },
+        {
+          "w": "Square-Bot",
+          "s": 8785,
+          "e": 9671
+        },
+        {
+          "w": "and",
+          "s": 9730,
+          "e": 9889
+        },
+        {
+          "w": "Round-Line",
+          "s": 9904,
+          "e": 10470
+        },
+        {
+          "w": "laugh:",
+          "s": 10486,
+          "e": 10965
+        },
+        {
+          "w": "the",
+          "s": 11401,
+          "e": 11517
+        },
+        {
+          "w": "city",
+          "s": 11532,
+          "e": 11909
+        },
+        {
+          "w": "is",
+          "s": 11925,
+          "e": 12172
+        },
+        {
+          "w": "beautiful",
+          "s": 12186,
+          "e": 12840
+        },
+        {
+          "w": "when",
+          "s": 12855,
+          "e": 13087
+        },
+        {
+          "w": "everyone",
+          "s": 13189,
+          "e": 13639
+        },
+        {
+          "w": "has",
+          "s": 13654,
+          "e": 13828
+        },
+        {
+          "w": "a",
+          "s": 13843,
+          "e": 13915
+        },
+        {
+          "w": "place.",
+          "s": 13930,
+          "e": 14555
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "cite_formes/en/audio/p08.mp3",
+      "durationMs": 10057,
+      "matchRatio": 1.0,
+      "text": "The City of Shapes falls asleep under a round moon. Square-Bot dreams of building a new tower. See you tomorrow, geometric city!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 288
+        },
+        {
+          "w": "City",
+          "s": 303,
+          "e": 608
+        },
+        {
+          "w": "of",
+          "s": 623,
+          "e": 710
+        },
+        {
+          "w": "Shapes",
+          "s": 725,
+          "e": 1248
+        },
+        {
+          "w": "falls",
+          "s": 1262,
+          "e": 1581
+        },
+        {
+          "w": "asleep",
+          "s": 1597,
+          "e": 2134
+        },
+        {
+          "w": "under",
+          "s": 2193,
+          "e": 2454
+        },
+        {
+          "w": "a",
+          "s": 2469,
+          "e": 2541
+        },
+        {
+          "w": "round",
+          "s": 2556,
+          "e": 2948
+        },
+        {
+          "w": "moon.",
+          "s": 2963,
+          "e": 3428
+        },
+        {
+          "w": "Square-Bot",
+          "s": 3858,
+          "e": 4701
+        },
+        {
+          "w": "dreams",
+          "s": 4715,
+          "e": 5136
+        },
+        {
+          "w": "of",
+          "s": 5151,
+          "e": 5281
+        },
+        {
+          "w": "building",
+          "s": 5297,
+          "e": 5776
+        },
+        {
+          "w": "a",
+          "s": 5791,
+          "e": 5851
+        },
+        {
+          "w": "new",
+          "s": 5849,
+          "e": 6110
+        },
+        {
+          "w": "tower.",
+          "s": 6125,
+          "e": 6706
+        },
+        {
+          "w": "See",
+          "s": 7128,
+          "e": 7505
+        },
+        {
+          "w": "you",
+          "s": 7520,
+          "e": 7636
+        },
+        {
+          "w": "tomorrow,",
+          "s": 7651,
+          "e": 8319
+        },
+        {
+          "w": "geometric",
+          "s": 8407,
+          "e": 9090
+        },
+        {
+          "w": "city!",
+          "s": 9105,
+          "e": 9584
+        }
+      ]
+    }
+  ]
+}

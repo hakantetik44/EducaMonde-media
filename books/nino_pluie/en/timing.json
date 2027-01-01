@@ -1,0 +1,3024 @@
+{
+  "bookId": "ms_nino_pluie",
+  "language": "en",
+  "title": "Nino and the Rain",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "nino_pluie/en/audio/p01.mp3",
+      "durationMs": 14524,
+      "matchRatio": 1.0,
+      "text": "Early in the morning, Nino floats high in the blue sky. He is round, all white, and a little lazy. The sun warms him gently. Nino yawns and says hello to the birds that pass.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Early",
+          "s": 100,
+          "e": 536
+        },
+        {
+          "w": "in",
+          "s": 550,
+          "e": 637
+        },
+        {
+          "w": "the",
+          "s": 652,
+          "e": 724
+        },
+        {
+          "w": "morning,",
+          "s": 739,
+          "e": 1218
+        },
+        {
+          "w": "Nino",
+          "s": 1495,
+          "e": 1901
+        },
+        {
+          "w": "floats",
+          "s": 1916,
+          "e": 2366
+        },
+        {
+          "w": "high",
+          "s": 2381,
+          "e": 2642
+        },
+        {
+          "w": "in",
+          "s": 2658,
+          "e": 2759
+        },
+        {
+          "w": "the",
+          "s": 2774,
+          "e": 2861
+        },
+        {
+          "w": "blue",
+          "s": 2876,
+          "e": 3108
+        },
+        {
+          "w": "sky.",
+          "s": 3123,
+          "e": 3617
+        },
+        {
+          "w": "He",
+          "s": 4047,
+          "e": 4294
+        },
+        {
+          "w": "is",
+          "s": 4308,
+          "e": 4482
+        },
+        {
+          "w": "round,",
+          "s": 4497,
+          "e": 5005
+        },
+        {
+          "w": "all",
+          "s": 5340,
+          "e": 5645
+        },
+        {
+          "w": "white,",
+          "s": 5660,
+          "e": 6081
+        },
+        {
+          "w": "and",
+          "s": 6270,
+          "e": 6531
+        },
+        {
+          "w": "a",
+          "s": 6590,
+          "e": 6662
+        },
+        {
+          "w": "little",
+          "s": 6677,
+          "e": 7069
+        },
+        {
+          "w": "lazy.",
+          "s": 7084,
+          "e": 7665
+        },
+        {
+          "w": "The",
+          "s": 8087,
+          "e": 8305
+        },
+        {
+          "w": "sun",
+          "s": 8320,
+          "e": 8814
+        },
+        {
+          "w": "warms",
+          "s": 8829,
+          "e": 9235
+        },
+        {
+          "w": "him",
+          "s": 9250,
+          "e": 9482
+        },
+        {
+          "w": "gently.",
+          "s": 9497,
+          "e": 10122
+        },
+        {
+          "w": "Nino",
+          "s": 10544,
+          "e": 11009
+        },
+        {
+          "w": "yawns",
+          "s": 11023,
+          "e": 11502
+        },
+        {
+          "w": "and",
+          "s": 11532,
+          "e": 11720
+        },
+        {
+          "w": "says",
+          "s": 11736,
+          "e": 12084
+        },
+        {
+          "w": "hello",
+          "s": 12099,
+          "e": 12505
+        },
+        {
+          "w": "to",
+          "s": 12520,
+          "e": 12650
+        },
+        {
+          "w": "the",
+          "s": 12666,
+          "e": 12811
+        },
+        {
+          "w": "birds",
+          "s": 12826,
+          "e": 13247
+        },
+        {
+          "w": "that",
+          "s": 13262,
+          "e": 13480
+        },
+        {
+          "w": "pass.",
+          "s": 13494,
+          "e": 14046
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "nino_pluie/en/audio/p02.mp3",
+      "durationMs": 15256,
+      "matchRatio": 1.0,
+      "text": "Below, the sea sparkles. The sun heats the water: it rises, rises, rises, invisible like vapour. Nino sees nothing, but he feels the air grow damp around him. Something is beginning.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Below,",
+          "s": 100,
+          "e": 666
+        },
+        {
+          "w": "the",
+          "s": 783,
+          "e": 913
+        },
+        {
+          "w": "sea",
+          "s": 928,
+          "e": 1175
+        },
+        {
+          "w": "sparkles.",
+          "s": 1190,
+          "e": 2033
+        },
+        {
+          "w": "The",
+          "s": 2462,
+          "e": 2665
+        },
+        {
+          "w": "sun",
+          "s": 2680,
+          "e": 3057
+        },
+        {
+          "w": "heats",
+          "s": 3073,
+          "e": 3392
+        },
+        {
+          "w": "the",
+          "s": 3407,
+          "e": 3523
+        },
+        {
+          "w": "water:",
+          "s": 3538,
+          "e": 3930
+        },
+        {
+          "w": "it",
+          "s": 4294,
+          "e": 4439
+        },
+        {
+          "w": "rises,",
+          "s": 4454,
+          "e": 5079
+        },
+        {
+          "w": "rises,",
+          "s": 5122,
+          "e": 5790
+        },
+        {
+          "w": "rises,",
+          "s": 5820,
+          "e": 6474
+        },
+        {
+          "w": "invisible",
+          "s": 6576,
+          "e": 7360
+        },
+        {
+          "w": "like",
+          "s": 7375,
+          "e": 7622
+        },
+        {
+          "w": "vapour.",
+          "s": 7637,
+          "e": 8160
+        },
+        {
+          "w": "Nino",
+          "s": 8581,
+          "e": 9046
+        },
+        {
+          "w": "sees",
+          "s": 9061,
+          "e": 9395
+        },
+        {
+          "w": "nothing,",
+          "s": 9410,
+          "e": 9976
+        },
+        {
+          "w": "but",
+          "s": 10326,
+          "e": 10500
+        },
+        {
+          "w": "he",
+          "s": 10515,
+          "e": 10674
+        },
+        {
+          "w": "feels",
+          "s": 10689,
+          "e": 11037
+        },
+        {
+          "w": "the",
+          "s": 11052,
+          "e": 11153
+        },
+        {
+          "w": "air",
+          "s": 11169,
+          "e": 11445
+        },
+        {
+          "w": "grow",
+          "s": 11459,
+          "e": 11793
+        },
+        {
+          "w": "damp",
+          "s": 11808,
+          "e": 12214
+        },
+        {
+          "w": "around",
+          "s": 12244,
+          "e": 12592
+        },
+        {
+          "w": "him.",
+          "s": 12608,
+          "e": 12985
+        },
+        {
+          "w": "Something",
+          "s": 13407,
+          "e": 13988
+        },
+        {
+          "w": "is",
+          "s": 14003,
+          "e": 14119
+        },
+        {
+          "w": "beginning.",
+          "s": 14134,
+          "e": 14788
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "nino_pluie/en/audio/p03.mp3",
+      "durationMs": 12931,
+      "matchRatio": 1.0,
+      "text": "The vapour gathers near Nino. He grows a tiny bit. His edges become softer, like cotton. “I am heavier,” Nino whispers. The sky turns a little grey.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "vapour",
+          "s": 318,
+          "e": 783
+        },
+        {
+          "w": "gathers",
+          "s": 797,
+          "e": 1276
+        },
+        {
+          "w": "near",
+          "s": 1291,
+          "e": 1523
+        },
+        {
+          "w": "Nino.",
+          "s": 1538,
+          "e": 2104
+        },
+        {
+          "w": "He",
+          "s": 2535,
+          "e": 2796
+        },
+        {
+          "w": "grows",
+          "s": 2811,
+          "e": 3159
+        },
+        {
+          "w": "a",
+          "s": 3175,
+          "e": 3247
+        },
+        {
+          "w": "tiny",
+          "s": 3262,
+          "e": 3741
+        },
+        {
+          "w": "bit.",
+          "s": 3756,
+          "e": 4177
+        },
+        {
+          "w": "His",
+          "s": 4599,
+          "e": 4947
+        },
+        {
+          "w": "edges",
+          "s": 4962,
+          "e": 5354
+        },
+        {
+          "w": "become",
+          "s": 5369,
+          "e": 5790
+        },
+        {
+          "w": "softer,",
+          "s": 5805,
+          "e": 6430
+        },
+        {
+          "w": "like",
+          "s": 6576,
+          "e": 6837
+        },
+        {
+          "w": "cotton.",
+          "s": 6852,
+          "e": 7491
+        },
+        {
+          "w": "“I",
+          "s": 7913,
+          "e": 8160
+        },
+        {
+          "w": "am",
+          "s": 8175,
+          "e": 8305
+        },
+        {
+          "w": "heavier,”",
+          "s": 8320,
+          "e": 8886
+        },
+        {
+          "w": "Nino",
+          "s": 8945,
+          "e": 9264
+        },
+        {
+          "w": "whispers.",
+          "s": 9279,
+          "e": 10020
+        },
+        {
+          "w": "The",
+          "s": 10442,
+          "e": 10630
+        },
+        {
+          "w": "sky",
+          "s": 10645,
+          "e": 11037
+        },
+        {
+          "w": "turns",
+          "s": 11052,
+          "e": 11473
+        },
+        {
+          "w": "a",
+          "s": 11503,
+          "e": 11575
+        },
+        {
+          "w": "little",
+          "s": 11590,
+          "e": 11953
+        },
+        {
+          "w": "grey.",
+          "s": 11968,
+          "e": 12447
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "nino_pluie/en/audio/p04.mp3",
+      "durationMs": 13061,
+      "matchRatio": 1.0,
+      "text": "On the ground, the flowers wait. The leaves are dusty. A bee gathers nectar, but the soil is dry. The plants are thirsty. Nino looks down with tenderness.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "On",
+          "s": 100,
+          "e": 332
+        },
+        {
+          "w": "the",
+          "s": 347,
+          "e": 434
+        },
+        {
+          "w": "ground,",
+          "s": 448,
+          "e": 1014
+        },
+        {
+          "w": "the",
+          "s": 1262,
+          "e": 1392
+        },
+        {
+          "w": "flowers",
+          "s": 1408,
+          "e": 2105
+        },
+        {
+          "w": "wait.",
+          "s": 2120,
+          "e": 2585
+        },
+        {
+          "w": "The",
+          "s": 3015,
+          "e": 3233
+        },
+        {
+          "w": "leaves",
+          "s": 3247,
+          "e": 3624
+        },
+        {
+          "w": "are",
+          "s": 3640,
+          "e": 3785
+        },
+        {
+          "w": "dusty.",
+          "s": 3800,
+          "e": 4425
+        },
+        {
+          "w": "A",
+          "s": 4846,
+          "e": 5034
+        },
+        {
+          "w": "bee",
+          "s": 5050,
+          "e": 5180
+        },
+        {
+          "w": "gathers",
+          "s": 5195,
+          "e": 5703
+        },
+        {
+          "w": "nectar,",
+          "s": 5718,
+          "e": 6255
+        },
+        {
+          "w": "but",
+          "s": 6488,
+          "e": 6735
+        },
+        {
+          "w": "the",
+          "s": 6750,
+          "e": 6851
+        },
+        {
+          "w": "soil",
+          "s": 6866,
+          "e": 7403
+        },
+        {
+          "w": "is",
+          "s": 7419,
+          "e": 7607
+        },
+        {
+          "w": "dry.",
+          "s": 7622,
+          "e": 8188
+        },
+        {
+          "w": "The",
+          "s": 8611,
+          "e": 8785
+        },
+        {
+          "w": "plants",
+          "s": 8800,
+          "e": 9192
+        },
+        {
+          "w": "are",
+          "s": 9206,
+          "e": 9365
+        },
+        {
+          "w": "thirsty.",
+          "s": 9381,
+          "e": 10035
+        },
+        {
+          "w": "Nino",
+          "s": 10456,
+          "e": 10964
+        },
+        {
+          "w": "looks",
+          "s": 10980,
+          "e": 11256
+        },
+        {
+          "w": "down",
+          "s": 11270,
+          "e": 11560
+        },
+        {
+          "w": "with",
+          "s": 11576,
+          "e": 11750
+        },
+        {
+          "w": "tenderness.",
+          "s": 11765,
+          "e": 12593
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "nino_pluie/en/audio/p05.mp3",
+      "durationMs": 12722,
+      "matchRatio": 1.0,
+      "text": "Nino becomes very heavy. Drops form inside him, small, then bigger. He shivers. “I cannot hold on,” he says. The first drop falls: plip!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Nino",
+          "s": 100,
+          "e": 666
+        },
+        {
+          "w": "becomes",
+          "s": 681,
+          "e": 1204
+        },
+        {
+          "w": "very",
+          "s": 1219,
+          "e": 1567
+        },
+        {
+          "w": "heavy.",
+          "s": 1582,
+          "e": 2090
+        },
+        {
+          "w": "Drops",
+          "s": 2520,
+          "e": 3014
+        },
+        {
+          "w": "form",
+          "s": 3029,
+          "e": 3319
+        },
+        {
+          "w": "inside",
+          "s": 3334,
+          "e": 3770
+        },
+        {
+          "w": "him,",
+          "s": 3785,
+          "e": 4090
+        },
+        {
+          "w": "small,",
+          "s": 4221,
+          "e": 4729
+        },
+        {
+          "w": "then",
+          "s": 4890,
+          "e": 5137
+        },
+        {
+          "w": "bigger.",
+          "s": 5151,
+          "e": 5703
+        },
+        {
+          "w": "He",
+          "s": 6125,
+          "e": 6357
+        },
+        {
+          "w": "shivers.",
+          "s": 6372,
+          "e": 7069
+        },
+        {
+          "w": "“I",
+          "s": 7491,
+          "e": 7796
+        },
+        {
+          "w": "cannot",
+          "s": 7811,
+          "e": 8217
+        },
+        {
+          "w": "hold",
+          "s": 8233,
+          "e": 8494
+        },
+        {
+          "w": "on,”",
+          "s": 8509,
+          "e": 8785
+        },
+        {
+          "w": "he",
+          "s": 8814,
+          "e": 9002
+        },
+        {
+          "w": "says.",
+          "s": 9018,
+          "e": 9541
+        },
+        {
+          "w": "The",
+          "s": 9962,
+          "e": 10194
+        },
+        {
+          "w": "first",
+          "s": 10209,
+          "e": 10630
+        },
+        {
+          "w": "drop",
+          "s": 10645,
+          "e": 10906
+        },
+        {
+          "w": "falls:",
+          "s": 10922,
+          "e": 11474
+        },
+        {
+          "w": "plip!",
+          "s": 11750,
+          "e": 12229
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "nino_pluie/en/audio/p06.mp3",
+      "durationMs": 13322,
+      "matchRatio": 1.0,
+      "text": "Plip, plip, plip… The rain falls softly. It does not shout; it sings. Nino empties little by little and feels lighter. He smiles as he looks at the earth.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Plip,",
+          "s": 100,
+          "e": 565
+        },
+        {
+          "w": "plip,",
+          "s": 695,
+          "e": 1058
+        },
+        {
+          "w": "plip…",
+          "s": 1131,
+          "e": 1596
+        },
+        {
+          "w": "The",
+          "s": 2055,
+          "e": 2258
+        },
+        {
+          "w": "rain",
+          "s": 2273,
+          "e": 2592
+        },
+        {
+          "w": "falls",
+          "s": 2608,
+          "e": 2971
+        },
+        {
+          "w": "softly.",
+          "s": 2986,
+          "e": 3669
+        },
+        {
+          "w": "It",
+          "s": 4090,
+          "e": 4293
+        },
+        {
+          "w": "does",
+          "s": 4308,
+          "e": 4496
+        },
+        {
+          "w": "not",
+          "s": 4512,
+          "e": 4759
+        },
+        {
+          "w": "shout;",
+          "s": 4773,
+          "e": 5296
+        },
+        {
+          "w": "it",
+          "s": 5573,
+          "e": 5689
+        },
+        {
+          "w": "sings.",
+          "s": 5704,
+          "e": 6387
+        },
+        {
+          "w": "Nino",
+          "s": 6808,
+          "e": 7316
+        },
+        {
+          "w": "empties",
+          "s": 7331,
+          "e": 7781
+        },
+        {
+          "w": "little",
+          "s": 7797,
+          "e": 8160
+        },
+        {
+          "w": "by",
+          "s": 8175,
+          "e": 8363
+        },
+        {
+          "w": "little",
+          "s": 8378,
+          "e": 8843
+        },
+        {
+          "w": "and",
+          "s": 8858,
+          "e": 8974
+        },
+        {
+          "w": "feels",
+          "s": 8988,
+          "e": 9409
+        },
+        {
+          "w": "lighter.",
+          "s": 9425,
+          "e": 9948
+        },
+        {
+          "w": "He",
+          "s": 10369,
+          "e": 10630
+        },
+        {
+          "w": "smiles",
+          "s": 10645,
+          "e": 11444
+        },
+        {
+          "w": "as",
+          "s": 11459,
+          "e": 11618
+        },
+        {
+          "w": "he",
+          "s": 11634,
+          "e": 11779
+        },
+        {
+          "w": "looks",
+          "s": 11794,
+          "e": 12128
+        },
+        {
+          "w": "at",
+          "s": 12143,
+          "e": 12215
+        },
+        {
+          "w": "the",
+          "s": 12230,
+          "e": 12346
+        },
+        {
+          "w": "earth.",
+          "s": 12361,
+          "e": 12869
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "nino_pluie/en/audio/p07.mp3",
+      "durationMs": 14158,
+      "matchRatio": 1.0,
+      "text": "In the street, a little girl opens her red umbrella. Her brother jumps in a puddle: splash! They laugh. Nino listens to their joy like music. Rain can be fun.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 332
+        },
+        {
+          "w": "the",
+          "s": 347,
+          "e": 448
+        },
+        {
+          "w": "street,",
+          "s": 463,
+          "e": 971
+        },
+        {
+          "w": "a",
+          "s": 1277,
+          "e": 1337
+        },
+        {
+          "w": "little",
+          "s": 1350,
+          "e": 1829
+        },
+        {
+          "w": "girl",
+          "s": 1844,
+          "e": 2323
+        },
+        {
+          "w": "opens",
+          "s": 2352,
+          "e": 2817
+        },
+        {
+          "w": "her",
+          "s": 2832,
+          "e": 3064
+        },
+        {
+          "w": "red",
+          "s": 3079,
+          "e": 3427
+        },
+        {
+          "w": "umbrella.",
+          "s": 3443,
+          "e": 4140
+        },
+        {
+          "w": "Her",
+          "s": 4570,
+          "e": 4860
+        },
+        {
+          "w": "brother",
+          "s": 4875,
+          "e": 5267
+        },
+        {
+          "w": "jumps",
+          "s": 5282,
+          "e": 5674
+        },
+        {
+          "w": "in",
+          "s": 5689,
+          "e": 5819
+        },
+        {
+          "w": "a",
+          "s": 5834,
+          "e": 5906
+        },
+        {
+          "w": "puddle:",
+          "s": 5922,
+          "e": 6401
+        },
+        {
+          "w": "splash!",
+          "s": 6721,
+          "e": 7491
+        },
+        {
+          "w": "They",
+          "s": 7913,
+          "e": 8160
+        },
+        {
+          "w": "laugh.",
+          "s": 8175,
+          "e": 8800
+        },
+        {
+          "w": "Nino",
+          "s": 9221,
+          "e": 9657
+        },
+        {
+          "w": "listens",
+          "s": 9672,
+          "e": 10151
+        },
+        {
+          "w": "to",
+          "s": 10166,
+          "e": 10267
+        },
+        {
+          "w": "their",
+          "s": 10282,
+          "e": 10500
+        },
+        {
+          "w": "joy",
+          "s": 10515,
+          "e": 10921
+        },
+        {
+          "w": "like",
+          "s": 10936,
+          "e": 11212
+        },
+        {
+          "w": "music.",
+          "s": 11227,
+          "e": 11866
+        },
+        {
+          "w": "Rain",
+          "s": 12288,
+          "e": 12724
+        },
+        {
+          "w": "can",
+          "s": 12738,
+          "e": 12970
+        },
+        {
+          "w": "be",
+          "s": 12986,
+          "e": 13116
+        },
+        {
+          "w": "fun.",
+          "s": 13131,
+          "e": 13668
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "nino_pluie/en/audio/p08.mp3",
+      "durationMs": 13166,
+      "matchRatio": 1.0,
+      "text": "On the flowers, the drops shine like diamonds. The petals drink. The stems stand taller. The garden breathes at last. Nino is proud to have helped.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "On",
+          "s": 100,
+          "e": 332
+        },
+        {
+          "w": "the",
+          "s": 347,
+          "e": 448
+        },
+        {
+          "w": "flowers,",
+          "s": 463,
+          "e": 1233
+        },
+        {
+          "w": "the",
+          "s": 1568,
+          "e": 1713
+        },
+        {
+          "w": "drops",
+          "s": 1727,
+          "e": 2148
+        },
+        {
+          "w": "shine",
+          "s": 2163,
+          "e": 2613
+        },
+        {
+          "w": "like",
+          "s": 2629,
+          "e": 2934
+        },
+        {
+          "w": "diamonds.",
+          "s": 2977,
+          "e": 3747
+        },
+        {
+          "w": "The",
+          "s": 4177,
+          "e": 4365
+        },
+        {
+          "w": "petals",
+          "s": 4381,
+          "e": 4947
+        },
+        {
+          "w": "drink.",
+          "s": 4962,
+          "e": 5514
+        },
+        {
+          "w": "The",
+          "s": 5936,
+          "e": 6124
+        },
+        {
+          "w": "stems",
+          "s": 6140,
+          "e": 6692
+        },
+        {
+          "w": "stand",
+          "s": 6706,
+          "e": 7098
+        },
+        {
+          "w": "taller.",
+          "s": 7113,
+          "e": 7723
+        },
+        {
+          "w": "The",
+          "s": 8145,
+          "e": 8348
+        },
+        {
+          "w": "garden",
+          "s": 8363,
+          "e": 8828
+        },
+        {
+          "w": "breathes",
+          "s": 8843,
+          "e": 9468
+        },
+        {
+          "w": "at",
+          "s": 9483,
+          "e": 9613
+        },
+        {
+          "w": "last.",
+          "s": 9628,
+          "e": 10223
+        },
+        {
+          "w": "Nino",
+          "s": 10645,
+          "e": 11284
+        },
+        {
+          "w": "is",
+          "s": 11300,
+          "e": 11561
+        },
+        {
+          "w": "proud",
+          "s": 11576,
+          "e": 11939
+        },
+        {
+          "w": "to",
+          "s": 11954,
+          "e": 12026
+        },
+        {
+          "w": "have",
+          "s": 12041,
+          "e": 12186
+        },
+        {
+          "w": "helped.",
+          "s": 12201,
+          "e": 12695
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "nino_pluie/en/audio/p09.mp3",
+      "durationMs": 12460,
+      "matchRatio": 1.0,
+      "text": "In the pond, a little frog sings: croak-croak! Water fills the marshes. The fish swim higher. Nino listens to nature’s concert after the rain.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "the",
+          "s": 318,
+          "e": 419
+        },
+        {
+          "w": "pond,",
+          "s": 434,
+          "e": 986
+        },
+        {
+          "w": "a",
+          "s": 1466,
+          "e": 1526
+        },
+        {
+          "w": "little",
+          "s": 1538,
+          "e": 1915
+        },
+        {
+          "w": "frog",
+          "s": 1931,
+          "e": 2337
+        },
+        {
+          "w": "sings:",
+          "s": 2352,
+          "e": 2947
+        },
+        {
+          "w": "croak-croak!",
+          "s": 3050,
+          "e": 3820
+        },
+        {
+          "w": "Water",
+          "s": 4250,
+          "e": 4816
+        },
+        {
+          "w": "fills",
+          "s": 4831,
+          "e": 5237
+        },
+        {
+          "w": "the",
+          "s": 5253,
+          "e": 5354
+        },
+        {
+          "w": "marshes.",
+          "s": 5369,
+          "e": 6110
+        },
+        {
+          "w": "The",
+          "s": 6532,
+          "e": 6720
+        },
+        {
+          "w": "fish",
+          "s": 6736,
+          "e": 7259
+        },
+        {
+          "w": "swim",
+          "s": 7273,
+          "e": 7665
+        },
+        {
+          "w": "higher.",
+          "s": 7680,
+          "e": 8305
+        },
+        {
+          "w": "Nino",
+          "s": 8727,
+          "e": 9192
+        },
+        {
+          "w": "listens",
+          "s": 9206,
+          "e": 9685
+        },
+        {
+          "w": "to",
+          "s": 9701,
+          "e": 9817
+        },
+        {
+          "w": "nature’s",
+          "s": 9831,
+          "e": 10426
+        },
+        {
+          "w": "concert",
+          "s": 10442,
+          "e": 11008
+        },
+        {
+          "w": "after",
+          "s": 11052,
+          "e": 11371
+        },
+        {
+          "w": "the",
+          "s": 11387,
+          "e": 11488
+        },
+        {
+          "w": "rain.",
+          "s": 11503,
+          "e": 11997
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "nino_pluie/en/audio/p10.mp3",
+      "durationMs": 13793,
+      "matchRatio": 1.0,
+      "text": "A window opens. Mum looks outside: “It’s raining — stay warm.” On the other side, Grandad still goes out to water his tomatoes. Everyone lives the rain in their own way.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "A",
+          "s": 100,
+          "e": 347
+        },
+        {
+          "w": "window",
+          "s": 361,
+          "e": 767
+        },
+        {
+          "w": "opens.",
+          "s": 783,
+          "e": 1422
+        },
+        {
+          "w": "Mum",
+          "s": 1852,
+          "e": 2215
+        },
+        {
+          "w": "looks",
+          "s": 2230,
+          "e": 2506
+        },
+        {
+          "w": "outside:",
+          "s": 2520,
+          "e": 3188
+        },
+        {
+          "w": "“It’s",
+          "s": 3523,
+          "e": 3726
+        },
+        {
+          "w": "raining",
+          "s": 3756,
+          "e": 4293
+        },
+        {
+          "w": "—",
+          "s": 4293,
+          "e": 4353
+        },
+        {
+          "w": "stay",
+          "s": 4323,
+          "e": 4642
+        },
+        {
+          "w": "warm.”",
+          "s": 4657,
+          "e": 5209
+        },
+        {
+          "w": "On",
+          "s": 5631,
+          "e": 5863
+        },
+        {
+          "w": "the",
+          "s": 5878,
+          "e": 5965
+        },
+        {
+          "w": "other",
+          "s": 5980,
+          "e": 6256
+        },
+        {
+          "w": "side,",
+          "s": 6270,
+          "e": 6764
+        },
+        {
+          "w": "Grandad",
+          "s": 7143,
+          "e": 7811
+        },
+        {
+          "w": "still",
+          "s": 7913,
+          "e": 8290
+        },
+        {
+          "w": "goes",
+          "s": 8305,
+          "e": 8566
+        },
+        {
+          "w": "out",
+          "s": 8581,
+          "e": 8784
+        },
+        {
+          "w": "to",
+          "s": 8800,
+          "e": 8930
+        },
+        {
+          "w": "water",
+          "s": 8945,
+          "e": 9351
+        },
+        {
+          "w": "his",
+          "s": 9366,
+          "e": 9554
+        },
+        {
+          "w": "tomatoes.",
+          "s": 9570,
+          "e": 10383
+        },
+        {
+          "w": "Everyone",
+          "s": 10805,
+          "e": 11473
+        },
+        {
+          "w": "lives",
+          "s": 11488,
+          "e": 11851
+        },
+        {
+          "w": "the",
+          "s": 11866,
+          "e": 12011
+        },
+        {
+          "w": "rain",
+          "s": 12026,
+          "e": 12360
+        },
+        {
+          "w": "in",
+          "s": 12375,
+          "e": 12491
+        },
+        {
+          "w": "their",
+          "s": 12506,
+          "e": 12694
+        },
+        {
+          "w": "own",
+          "s": 12709,
+          "e": 12912
+        },
+        {
+          "w": "way.",
+          "s": 12927,
+          "e": 13319
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "nino_pluie/en/audio/p11.mp3",
+      "durationMs": 12016,
+      "matchRatio": 1.0,
+      "text": "The sun returns between two clouds. Nino turns golden at the edge. He sees a rainbow glow far away. “Tomorrow, maybe,” he thinks, smiling.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "sun",
+          "s": 318,
+          "e": 666
+        },
+        {
+          "w": "returns",
+          "s": 681,
+          "e": 1233
+        },
+        {
+          "w": "between",
+          "s": 1248,
+          "e": 1713
+        },
+        {
+          "w": "two",
+          "s": 1727,
+          "e": 2046
+        },
+        {
+          "w": "clouds.",
+          "s": 2062,
+          "e": 2803
+        },
+        {
+          "w": "Nino",
+          "s": 3233,
+          "e": 3770
+        },
+        {
+          "w": "turns",
+          "s": 3785,
+          "e": 4221
+        },
+        {
+          "w": "golden",
+          "s": 4236,
+          "e": 4701
+        },
+        {
+          "w": "at",
+          "s": 4715,
+          "e": 4816
+        },
+        {
+          "w": "the",
+          "s": 4831,
+          "e": 4918
+        },
+        {
+          "w": "edge.",
+          "s": 4933,
+          "e": 5456
+        },
+        {
+          "w": "He",
+          "s": 5878,
+          "e": 6125
+        },
+        {
+          "w": "sees",
+          "s": 6140,
+          "e": 6401
+        },
+        {
+          "w": "a",
+          "s": 6416,
+          "e": 6476
+        },
+        {
+          "w": "rainbow",
+          "s": 6488,
+          "e": 7040
+        },
+        {
+          "w": "glow",
+          "s": 7055,
+          "e": 7389
+        },
+        {
+          "w": "far",
+          "s": 7404,
+          "e": 7636
+        },
+        {
+          "w": "away.",
+          "s": 7651,
+          "e": 8174
+        },
+        {
+          "w": "“Tomorrow,",
+          "s": 8596,
+          "e": 9366
+        },
+        {
+          "w": "maybe,”",
+          "s": 9512,
+          "e": 10020
+        },
+        {
+          "w": "he",
+          "s": 10122,
+          "e": 10310
+        },
+        {
+          "w": "thinks,",
+          "s": 10326,
+          "e": 10747
+        },
+        {
+          "w": "smiling.",
+          "s": 10820,
+          "e": 11546
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "nino_pluie/en/audio/p12.mp3",
+      "durationMs": 12304,
+      "matchRatio": 1.0,
+      "text": "Puddles stay on the path. A snail moves slowly on the wet pavement. Nino greets him. “Thank you for the rain,” says the snail. Nino blushes with pleasure.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Puddles",
+          "s": 100,
+          "e": 623
+        },
+        {
+          "w": "stay",
+          "s": 637,
+          "e": 884
+        },
+        {
+          "w": "on",
+          "s": 899,
+          "e": 1015
+        },
+        {
+          "w": "the",
+          "s": 1030,
+          "e": 1117
+        },
+        {
+          "w": "path.",
+          "s": 1131,
+          "e": 1625
+        },
+        {
+          "w": "A",
+          "s": 2055,
+          "e": 2243
+        },
+        {
+          "w": "snail",
+          "s": 2259,
+          "e": 2782
+        },
+        {
+          "w": "moves",
+          "s": 2797,
+          "e": 3145
+        },
+        {
+          "w": "slowly",
+          "s": 3160,
+          "e": 3741
+        },
+        {
+          "w": "on",
+          "s": 3756,
+          "e": 3901
+        },
+        {
+          "w": "the",
+          "s": 3916,
+          "e": 4017
+        },
+        {
+          "w": "wet",
+          "s": 4032,
+          "e": 4250
+        },
+        {
+          "w": "pavement.",
+          "s": 4265,
+          "e": 4933
+        },
+        {
+          "w": "Nino",
+          "s": 5355,
+          "e": 5892
+        },
+        {
+          "w": "greets",
+          "s": 5907,
+          "e": 6270
+        },
+        {
+          "w": "him.",
+          "s": 6285,
+          "e": 6648
+        },
+        {
+          "w": "“Thank",
+          "s": 7070,
+          "e": 7389
+        },
+        {
+          "w": "you",
+          "s": 7404,
+          "e": 7534
+        },
+        {
+          "w": "for",
+          "s": 7550,
+          "e": 7666
+        },
+        {
+          "w": "the",
+          "s": 7680,
+          "e": 7781
+        },
+        {
+          "w": "rain,”",
+          "s": 7797,
+          "e": 8218
+        },
+        {
+          "w": "says",
+          "s": 8334,
+          "e": 8624
+        },
+        {
+          "w": "the",
+          "s": 8640,
+          "e": 8756
+        },
+        {
+          "w": "snail.",
+          "s": 8770,
+          "e": 9336
+        },
+        {
+          "w": "Nino",
+          "s": 9759,
+          "e": 10311
+        },
+        {
+          "w": "blushes",
+          "s": 10326,
+          "e": 10980
+        },
+        {
+          "w": "with",
+          "s": 10994,
+          "e": 11197
+        },
+        {
+          "w": "pleasure.",
+          "s": 11212,
+          "e": 11822
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "nino_pluie/en/audio/p13.mp3",
+      "durationMs": 12278,
+      "matchRatio": 1.0,
+      "text": "In the school garden, the children place a bucket. Plip, plip… it fills. Tomorrow they will water the lettuces with sky-water. Nino thinks that is very clever.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "the",
+          "s": 332,
+          "e": 419
+        },
+        {
+          "w": "school",
+          "s": 434,
+          "e": 782
+        },
+        {
+          "w": "garden,",
+          "s": 797,
+          "e": 1334
+        },
+        {
+          "w": "the",
+          "s": 1640,
+          "e": 1756
+        },
+        {
+          "w": "children",
+          "s": 1771,
+          "e": 2366
+        },
+        {
+          "w": "place",
+          "s": 2381,
+          "e": 2715
+        },
+        {
+          "w": "a",
+          "s": 2730,
+          "e": 2802
+        },
+        {
+          "w": "bucket.",
+          "s": 2818,
+          "e": 3370
+        },
+        {
+          "w": "Plip,",
+          "s": 3800,
+          "e": 4236
+        },
+        {
+          "w": "plip…",
+          "s": 4381,
+          "e": 4787
+        },
+        {
+          "w": "it",
+          "s": 5006,
+          "e": 5122
+        },
+        {
+          "w": "fills.",
+          "s": 5137,
+          "e": 5732
+        },
+        {
+          "w": "Tomorrow",
+          "s": 6154,
+          "e": 6779
+        },
+        {
+          "w": "they",
+          "s": 6794,
+          "e": 6924
+        },
+        {
+          "w": "will",
+          "s": 6939,
+          "e": 7127
+        },
+        {
+          "w": "water",
+          "s": 7143,
+          "e": 7477
+        },
+        {
+          "w": "the",
+          "s": 7491,
+          "e": 7607
+        },
+        {
+          "w": "lettuces",
+          "s": 7622,
+          "e": 8203
+        },
+        {
+          "w": "with",
+          "s": 8218,
+          "e": 8392
+        },
+        {
+          "w": "sky-water.",
+          "s": 8407,
+          "e": 9220
+        },
+        {
+          "w": "Nino",
+          "s": 9643,
+          "e": 10093
+        },
+        {
+          "w": "thinks",
+          "s": 10108,
+          "e": 10442
+        },
+        {
+          "w": "that",
+          "s": 10456,
+          "e": 10644
+        },
+        {
+          "w": "is",
+          "s": 10660,
+          "e": 10790
+        },
+        {
+          "w": "very",
+          "s": 10805,
+          "e": 11197
+        },
+        {
+          "w": "clever.",
+          "s": 11212,
+          "e": 11793
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "nino_pluie/en/audio/p14.mp3",
+      "durationMs": 14315,
+      "matchRatio": 1.0,
+      "text": "The teacher draws a circle on the board: sun, vapour, cloud, rain, river, sea. “Water travels in a loop,” she says. Nino listens and understands his great journey.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 288
+        },
+        {
+          "w": "teacher",
+          "s": 303,
+          "e": 768
+        },
+        {
+          "w": "draws",
+          "s": 783,
+          "e": 1088
+        },
+        {
+          "w": "a",
+          "s": 1102,
+          "e": 1189
+        },
+        {
+          "w": "circle",
+          "s": 1204,
+          "e": 1640
+        },
+        {
+          "w": "on",
+          "s": 1655,
+          "e": 1785
+        },
+        {
+          "w": "the",
+          "s": 1800,
+          "e": 1901
+        },
+        {
+          "w": "board:",
+          "s": 1916,
+          "e": 2381
+        },
+        {
+          "w": "sun,",
+          "s": 2788,
+          "e": 3296
+        },
+        {
+          "w": "vapour,",
+          "s": 3762,
+          "e": 4314
+        },
+        {
+          "w": "cloud,",
+          "s": 4634,
+          "e": 5186
+        },
+        {
+          "w": "rain,",
+          "s": 5623,
+          "e": 6059
+        },
+        {
+          "w": "river,",
+          "s": 6509,
+          "e": 6930
+        },
+        {
+          "w": "sea.",
+          "s": 6975,
+          "e": 7411
+        },
+        {
+          "w": "“Water",
+          "s": 7840,
+          "e": 8261
+        },
+        {
+          "w": "travels",
+          "s": 8276,
+          "e": 8784
+        },
+        {
+          "w": "in",
+          "s": 8800,
+          "e": 8930
+        },
+        {
+          "w": "a",
+          "s": 8945,
+          "e": 9005
+        },
+        {
+          "w": "loop,”",
+          "s": 9018,
+          "e": 9337
+        },
+        {
+          "w": "she",
+          "s": 9395,
+          "e": 9569
+        },
+        {
+          "w": "says.",
+          "s": 9584,
+          "e": 10092
+        },
+        {
+          "w": "Nino",
+          "s": 10515,
+          "e": 10965
+        },
+        {
+          "w": "listens",
+          "s": 10980,
+          "e": 11517
+        },
+        {
+          "w": "and",
+          "s": 11532,
+          "e": 11779
+        },
+        {
+          "w": "understands",
+          "s": 11837,
+          "e": 12636
+        },
+        {
+          "w": "his",
+          "s": 12651,
+          "e": 12839
+        },
+        {
+          "w": "great",
+          "s": 12855,
+          "e": 13261
+        },
+        {
+          "w": "journey.",
+          "s": 13276,
+          "e": 13842
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "nino_pluie/en/audio/p15.mp3",
+      "durationMs": 16431,
+      "matchRatio": 1.0,
+      "text": "In the evening the rain finally stops. Nino is small again, light as a feather. Stars appear one by one in the black sky. He floats gently, rocked by the wind, and closes his eyes to dream of tomorrow.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "the",
+          "s": 318,
+          "e": 405
+        },
+        {
+          "w": "evening",
+          "s": 419,
+          "e": 796
+        },
+        {
+          "w": "the",
+          "s": 812,
+          "e": 957
+        },
+        {
+          "w": "rain",
+          "s": 972,
+          "e": 1349
+        },
+        {
+          "w": "finally",
+          "s": 1364,
+          "e": 1843
+        },
+        {
+          "w": "stops.",
+          "s": 1858,
+          "e": 2555
+        },
+        {
+          "w": "Nino",
+          "s": 2986,
+          "e": 3509
+        },
+        {
+          "w": "is",
+          "s": 3523,
+          "e": 3697
+        },
+        {
+          "w": "small",
+          "s": 3712,
+          "e": 4133
+        },
+        {
+          "w": "again,",
+          "s": 4148,
+          "e": 4598
+        },
+        {
+          "w": "light",
+          "s": 5006,
+          "e": 5311
+        },
+        {
+          "w": "as",
+          "s": 5326,
+          "e": 5413
+        },
+        {
+          "w": "a",
+          "s": 5427,
+          "e": 5499
+        },
+        {
+          "w": "feather.",
+          "s": 5515,
+          "e": 6052
+        },
+        {
+          "w": "Stars",
+          "s": 6474,
+          "e": 7011
+        },
+        {
+          "w": "appear",
+          "s": 7026,
+          "e": 7491
+        },
+        {
+          "w": "one",
+          "s": 7506,
+          "e": 7709
+        },
+        {
+          "w": "by",
+          "s": 7724,
+          "e": 7912
+        },
+        {
+          "w": "one",
+          "s": 7927,
+          "e": 8246
+        },
+        {
+          "w": "in",
+          "s": 8262,
+          "e": 8334
+        },
+        {
+          "w": "the",
+          "s": 8349,
+          "e": 8436
+        },
+        {
+          "w": "black",
+          "s": 8451,
+          "e": 8756
+        },
+        {
+          "w": "sky.",
+          "s": 8770,
+          "e": 9249
+        },
+        {
+          "w": "He",
+          "s": 9672,
+          "e": 9933
+        },
+        {
+          "w": "floats",
+          "s": 9948,
+          "e": 10471
+        },
+        {
+          "w": "gently,",
+          "s": 10486,
+          "e": 11038
+        },
+        {
+          "w": "rocked",
+          "s": 11416,
+          "e": 11793
+        },
+        {
+          "w": "by",
+          "s": 11808,
+          "e": 11982
+        },
+        {
+          "w": "the",
+          "s": 11997,
+          "e": 12142
+        },
+        {
+          "w": "wind,",
+          "s": 12157,
+          "e": 12651
+        },
+        {
+          "w": "and",
+          "s": 12927,
+          "e": 13174
+        },
+        {
+          "w": "closes",
+          "s": 13218,
+          "e": 13799
+        },
+        {
+          "w": "his",
+          "s": 13814,
+          "e": 14032
+        },
+        {
+          "w": "eyes",
+          "s": 14047,
+          "e": 14526
+        },
+        {
+          "w": "to",
+          "s": 14541,
+          "e": 14657
+        },
+        {
+          "w": "dream",
+          "s": 14672,
+          "e": 15078
+        },
+        {
+          "w": "of",
+          "s": 15093,
+          "e": 15238
+        },
+        {
+          "w": "tomorrow.",
+          "s": 15253,
+          "e": 15950
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "nino_pluie/en/audio/p16.mp3",
+      "durationMs": 12173,
+      "matchRatio": 1.0,
+      "text": "Other clouds gather round him. “Well done, Nino,” says Nuée, the oldest cloud. “Tomorrow you can help the earth again.” Nino feels useful and happy.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Other",
+          "s": 100,
+          "e": 492
+        },
+        {
+          "w": "clouds",
+          "s": 506,
+          "e": 1000
+        },
+        {
+          "w": "gather",
+          "s": 1015,
+          "e": 1465
+        },
+        {
+          "w": "round",
+          "s": 1480,
+          "e": 1756
+        },
+        {
+          "w": "him.",
+          "s": 1771,
+          "e": 2148
+        },
+        {
+          "w": "“Well",
+          "s": 2579,
+          "e": 2898
+        },
+        {
+          "w": "done,",
+          "s": 2913,
+          "e": 3334
+        },
+        {
+          "w": "Nino,”",
+          "s": 3451,
+          "e": 3988
+        },
+        {
+          "w": "says",
+          "s": 4047,
+          "e": 4424
+        },
+        {
+          "w": "Nuée,",
+          "s": 4439,
+          "e": 4918
+        },
+        {
+          "w": "the",
+          "s": 5064,
+          "e": 5223
+        },
+        {
+          "w": "oldest",
+          "s": 5282,
+          "e": 5761
+        },
+        {
+          "w": "cloud.",
+          "s": 5776,
+          "e": 6299
+        },
+        {
+          "w": "“Tomorrow",
+          "s": 6721,
+          "e": 7375
+        },
+        {
+          "w": "you",
+          "s": 7390,
+          "e": 7491
+        },
+        {
+          "w": "can",
+          "s": 7506,
+          "e": 7636
+        },
+        {
+          "w": "help",
+          "s": 7651,
+          "e": 7883
+        },
+        {
+          "w": "the",
+          "s": 7898,
+          "e": 8014
+        },
+        {
+          "w": "earth",
+          "s": 8029,
+          "e": 8290
+        },
+        {
+          "w": "again.”",
+          "s": 8305,
+          "e": 8799
+        },
+        {
+          "w": "Nino",
+          "s": 9221,
+          "e": 9831
+        },
+        {
+          "w": "feels",
+          "s": 9846,
+          "e": 10296
+        },
+        {
+          "w": "useful",
+          "s": 10311,
+          "e": 10994
+        },
+        {
+          "w": "and",
+          "s": 11009,
+          "e": 11125
+        },
+        {
+          "w": "happy.",
+          "s": 11140,
+          "e": 11706
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "nino_pluie/en/audio/p17.mp3",
+      "durationMs": 12251,
+      "matchRatio": 1.0,
+      "text": "A little girl writes in her notebook: “Today it rained. I read under the duvet.” Nino reads over her shoulder, invisible. He loves stories about rain.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "A",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "little",
+          "s": 318,
+          "e": 695
+        },
+        {
+          "w": "girl",
+          "s": 710,
+          "e": 1073
+        },
+        {
+          "w": "writes",
+          "s": 1088,
+          "e": 1393
+        },
+        {
+          "w": "in",
+          "s": 1408,
+          "e": 1495
+        },
+        {
+          "w": "her",
+          "s": 1509,
+          "e": 1639
+        },
+        {
+          "w": "notebook:",
+          "s": 1655,
+          "e": 2294
+        },
+        {
+          "w": "“Today",
+          "s": 2672,
+          "e": 2977
+        },
+        {
+          "w": "it",
+          "s": 2992,
+          "e": 3151
+        },
+        {
+          "w": "rained.",
+          "s": 3166,
+          "e": 3776
+        },
+        {
+          "w": "I",
+          "s": 4206,
+          "e": 4496
+        },
+        {
+          "w": "read",
+          "s": 4512,
+          "e": 4977
+        },
+        {
+          "w": "under",
+          "s": 4991,
+          "e": 5267
+        },
+        {
+          "w": "the",
+          "s": 5282,
+          "e": 5369
+        },
+        {
+          "w": "duvet.”",
+          "s": 5384,
+          "e": 6052
+        },
+        {
+          "w": "Nino",
+          "s": 6474,
+          "e": 7011
+        },
+        {
+          "w": "reads",
+          "s": 7026,
+          "e": 7331
+        },
+        {
+          "w": "over",
+          "s": 7346,
+          "e": 7593
+        },
+        {
+          "w": "her",
+          "s": 7608,
+          "e": 7796
+        },
+        {
+          "w": "shoulder,",
+          "s": 7811,
+          "e": 8494
+        },
+        {
+          "w": "invisible.",
+          "s": 8581,
+          "e": 9380
+        },
+        {
+          "w": "He",
+          "s": 9802,
+          "e": 10034
+        },
+        {
+          "w": "loves",
+          "s": 10050,
+          "e": 10486
+        },
+        {
+          "w": "stories",
+          "s": 10500,
+          "e": 10994
+        },
+        {
+          "w": "about",
+          "s": 11009,
+          "e": 11299
+        },
+        {
+          "w": "rain.",
+          "s": 11314,
+          "e": 11779
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "nino_pluie/en/audio/p18.mp3",
+      "durationMs": 11860,
+      "matchRatio": 1.0,
+      "text": "Under the soil, a seed drinks at last. Tomorrow a sprout will come out. Nino knows without seeing it: rain is a silent gift for everything that lives.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Under",
+          "s": 100,
+          "e": 463
+        },
+        {
+          "w": "the",
+          "s": 477,
+          "e": 578
+        },
+        {
+          "w": "soil,",
+          "s": 594,
+          "e": 1175
+        },
+        {
+          "w": "a",
+          "s": 1306,
+          "e": 1378
+        },
+        {
+          "w": "seed",
+          "s": 1393,
+          "e": 1799
+        },
+        {
+          "w": "drinks",
+          "s": 1815,
+          "e": 2163
+        },
+        {
+          "w": "at",
+          "s": 2178,
+          "e": 2308
+        },
+        {
+          "w": "last.",
+          "s": 2323,
+          "e": 2948
+        },
+        {
+          "w": "Tomorrow",
+          "s": 3378,
+          "e": 3944
+        },
+        {
+          "w": "a",
+          "s": 3959,
+          "e": 4031
+        },
+        {
+          "w": "sprout",
+          "s": 4047,
+          "e": 4439
+        },
+        {
+          "w": "will",
+          "s": 4454,
+          "e": 4584
+        },
+        {
+          "w": "come",
+          "s": 4599,
+          "e": 4817
+        },
+        {
+          "w": "out.",
+          "s": 4831,
+          "e": 5208
+        },
+        {
+          "w": "Nino",
+          "s": 5631,
+          "e": 6096
+        },
+        {
+          "w": "knows",
+          "s": 6111,
+          "e": 6459
+        },
+        {
+          "w": "without",
+          "s": 6474,
+          "e": 6822
+        },
+        {
+          "w": "seeing",
+          "s": 6837,
+          "e": 7200
+        },
+        {
+          "w": "it:",
+          "s": 7215,
+          "e": 7433
+        },
+        {
+          "w": "rain",
+          "s": 7927,
+          "e": 8261
+        },
+        {
+          "w": "is",
+          "s": 8291,
+          "e": 8421
+        },
+        {
+          "w": "a",
+          "s": 8436,
+          "e": 8523
+        },
+        {
+          "w": "silent",
+          "s": 8538,
+          "e": 9090
+        },
+        {
+          "w": "gift",
+          "s": 9105,
+          "e": 9497
+        },
+        {
+          "w": "for",
+          "s": 9512,
+          "e": 9730
+        },
+        {
+          "w": "everything",
+          "s": 9962,
+          "e": 10543
+        },
+        {
+          "w": "that",
+          "s": 10558,
+          "e": 10761
+        },
+        {
+          "w": "lives.",
+          "s": 10776,
+          "e": 11386
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "nino_pluie/en/audio/p19.mp3",
+      "durationMs": 12330,
+      "matchRatio": 1.0,
+      "text": "A dragonfly flies between the drops. Nino follows her with his eyes. “Aren’t you afraid of the rain?” he asks. She answers: “Rain cleans my wings.”",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "A",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "dragonfly",
+          "s": 332,
+          "e": 1131
+        },
+        {
+          "w": "flies",
+          "s": 1146,
+          "e": 1683
+        },
+        {
+          "w": "between",
+          "s": 1698,
+          "e": 2090
+        },
+        {
+          "w": "the",
+          "s": 2105,
+          "e": 2192
+        },
+        {
+          "w": "drops.",
+          "s": 2207,
+          "e": 2817
+        },
+        {
+          "w": "Nino",
+          "s": 3247,
+          "e": 3784
+        },
+        {
+          "w": "follows",
+          "s": 3800,
+          "e": 4265
+        },
+        {
+          "w": "her",
+          "s": 4279,
+          "e": 4438
+        },
+        {
+          "w": "with",
+          "s": 4454,
+          "e": 4599
+        },
+        {
+          "w": "his",
+          "s": 4613,
+          "e": 4772
+        },
+        {
+          "w": "eyes.",
+          "s": 4788,
+          "e": 5413
+        },
+        {
+          "w": "“Aren’t",
+          "s": 5834,
+          "e": 6081
+        },
+        {
+          "w": "you",
+          "s": 6096,
+          "e": 6212
+        },
+        {
+          "w": "afraid",
+          "s": 6227,
+          "e": 6590
+        },
+        {
+          "w": "of",
+          "s": 6605,
+          "e": 6677
+        },
+        {
+          "w": "the",
+          "s": 6692,
+          "e": 6793
+        },
+        {
+          "w": "rain?”",
+          "s": 6808,
+          "e": 7229
+        },
+        {
+          "w": "he",
+          "s": 7651,
+          "e": 7883
+        },
+        {
+          "w": "asks.",
+          "s": 7898,
+          "e": 8479
+        },
+        {
+          "w": "She",
+          "s": 8901,
+          "e": 9235
+        },
+        {
+          "w": "answers:",
+          "s": 9250,
+          "e": 9933
+        },
+        {
+          "w": "“Rain",
+          "s": 10238,
+          "e": 10528
+        },
+        {
+          "w": "cleans",
+          "s": 10544,
+          "e": 10994
+        },
+        {
+          "w": "my",
+          "s": 11009,
+          "e": 11168
+        },
+        {
+          "w": "wings.”",
+          "s": 11183,
+          "e": 11851
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "nino_pluie/en/audio/p20.mp3",
+      "durationMs": 12826,
+      "matchRatio": 1.0,
+      "text": "Nino closes his eyes. He dreams of drops, flowers and laughter. Tomorrow the sun will warm him again. And maybe it will rain once more. Magic word…",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Nino",
+          "s": 100,
+          "e": 681
+        },
+        {
+          "w": "closes",
+          "s": 695,
+          "e": 1174
+        },
+        {
+          "w": "his",
+          "s": 1190,
+          "e": 1378
+        },
+        {
+          "w": "eyes.",
+          "s": 1393,
+          "e": 1974
+        },
+        {
+          "w": "He",
+          "s": 2404,
+          "e": 2651
+        },
+        {
+          "w": "dreams",
+          "s": 2666,
+          "e": 3058
+        },
+        {
+          "w": "of",
+          "s": 3073,
+          "e": 3174
+        },
+        {
+          "w": "drops,",
+          "s": 3189,
+          "e": 3770
+        },
+        {
+          "w": "flowers",
+          "s": 3887,
+          "e": 4541
+        },
+        {
+          "w": "and",
+          "s": 4555,
+          "e": 4729
+        },
+        {
+          "w": "laughter.",
+          "s": 4744,
+          "e": 5412
+        },
+        {
+          "w": "Tomorrow",
+          "s": 5834,
+          "e": 6415
+        },
+        {
+          "w": "the",
+          "s": 6430,
+          "e": 6575
+        },
+        {
+          "w": "sun",
+          "s": 6590,
+          "e": 7040
+        },
+        {
+          "w": "will",
+          "s": 7055,
+          "e": 7287
+        },
+        {
+          "w": "warm",
+          "s": 7302,
+          "e": 7636
+        },
+        {
+          "w": "him",
+          "s": 7651,
+          "e": 7825
+        },
+        {
+          "w": "again.",
+          "s": 7840,
+          "e": 8421
+        },
+        {
+          "w": "And",
+          "s": 8843,
+          "e": 9148
+        },
+        {
+          "w": "maybe",
+          "s": 9236,
+          "e": 9570
+        },
+        {
+          "w": "it",
+          "s": 9584,
+          "e": 9656
+        },
+        {
+          "w": "will",
+          "s": 9672,
+          "e": 9846
+        },
+        {
+          "w": "rain",
+          "s": 9861,
+          "e": 10108
+        },
+        {
+          "w": "once",
+          "s": 10122,
+          "e": 10369
+        },
+        {
+          "w": "more.",
+          "s": 10384,
+          "e": 10820
+        },
+        {
+          "w": "Magic",
+          "s": 11241,
+          "e": 11851
+        },
+        {
+          "w": "word…",
+          "s": 11866,
+          "e": 12345
+        }
+      ]
+    }
+  ]
+}

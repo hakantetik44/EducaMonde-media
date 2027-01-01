@@ -1,0 +1,733 @@
+{
+  "bookId": "ms_malo_recolte",
+  "language": "fr",
+  "title": "Malo récolte",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "malo_recolte/audio/p01.mp3",
+      "durationMs": 5642,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le soleil d'été chauffe le jardin, les tiges sont hautes, Malo n'en croit pas ses yeux.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "soleil",
+          "s": 160,
+          "e": 580
+        },
+        {
+          "w": "d'été",
+          "s": 580,
+          "e": 820
+        },
+        {
+          "w": "chauffe",
+          "s": 820,
+          "e": 1180
+        },
+        {
+          "w": "le",
+          "s": 1180,
+          "e": 1280
+        },
+        {
+          "w": "jardin.",
+          "s": 1280,
+          "e": 1720
+        },
+        {
+          "w": "Les",
+          "s": 1940,
+          "e": 2400
+        },
+        {
+          "w": "tiges",
+          "s": 2400,
+          "e": 2700
+        },
+        {
+          "w": "sont",
+          "s": 2700,
+          "e": 3020
+        },
+        {
+          "w": "hautes.",
+          "s": 3020,
+          "e": 3380
+        },
+        {
+          "w": "Malo",
+          "s": 4120,
+          "e": 4380
+        },
+        {
+          "w": "n'en",
+          "s": 4380,
+          "e": 4560
+        },
+        {
+          "w": "croit",
+          "s": 4560,
+          "e": 4760
+        },
+        {
+          "w": "pas",
+          "s": 4760,
+          "e": 4940
+        },
+        {
+          "w": "ses",
+          "s": 4940,
+          "e": 5160
+        },
+        {
+          "w": "yeux.",
+          "s": 5160,
+          "e": 5400
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "malo_recolte/audio/p02.mp3",
+      "durationMs": 5642,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Il tire doucement une carotte orange. Pop ! Merci terre, merci pluie, merci temps.",
+      "words": [
+        {
+          "w": "Il",
+          "s": 0,
+          "e": 200
+        },
+        {
+          "w": "tire",
+          "s": 200,
+          "e": 440
+        },
+        {
+          "w": "doucement",
+          "s": 440,
+          "e": 860
+        },
+        {
+          "w": "une",
+          "s": 860,
+          "e": 1020
+        },
+        {
+          "w": "carotte",
+          "s": 1020,
+          "e": 1380
+        },
+        {
+          "w": "orange.",
+          "s": 1380,
+          "e": 1740
+        },
+        {
+          "w": "Pop",
+          "s": 2120,
+          "e": 2540
+        },
+        {
+          "w": "!",
+          "s": 2540,
+          "e": 2670
+        },
+        {
+          "w": "«",
+          "s": 2670,
+          "e": 2800
+        },
+        {
+          "w": "Merci,",
+          "s": 2800,
+          "e": 3160
+        },
+        {
+          "w": "terre.",
+          "s": 3160,
+          "e": 3480
+        },
+        {
+          "w": "Merci,",
+          "s": 3760,
+          "e": 4120
+        },
+        {
+          "w": "pluie.",
+          "s": 4120,
+          "e": 4460
+        },
+        {
+          "w": "Merci,",
+          "s": 4900,
+          "e": 5220
+        },
+        {
+          "w": "temps.",
+          "s": 5220,
+          "e": 5440
+        },
+        {
+          "w": "»",
+          "s": 5440,
+          "e": 5642
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "malo_recolte/audio/p03.mp3",
+      "durationMs": 7236,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Des tomates rouges brillent, Malo les pose dans un panier. Ils comptent une, deux, trois.",
+      "words": [
+        {
+          "w": "Des",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "tomates",
+          "s": 120,
+          "e": 460
+        },
+        {
+          "w": "rouges",
+          "s": 460,
+          "e": 760
+        },
+        {
+          "w": "brillent.",
+          "s": 760,
+          "e": 1220
+        },
+        {
+          "w": "Malo",
+          "s": 1760,
+          "e": 2040
+        },
+        {
+          "w": "les",
+          "s": 2040,
+          "e": 2200
+        },
+        {
+          "w": "pose",
+          "s": 2200,
+          "e": 2460
+        },
+        {
+          "w": "dans",
+          "s": 2460,
+          "e": 2620
+        },
+        {
+          "w": "un",
+          "s": 2620,
+          "e": 2820
+        },
+        {
+          "w": "panier.",
+          "s": 2820,
+          "e": 3180
+        },
+        {
+          "w": "Il",
+          "s": 3640,
+          "e": 4200
+        },
+        {
+          "w": "compte",
+          "s": 4200,
+          "e": 5020
+        },
+        {
+          "w": ":",
+          "s": 5020,
+          "e": 5080
+        },
+        {
+          "w": "une,",
+          "s": 5020,
+          "e": 5520
+        },
+        {
+          "w": "deux,",
+          "s": 5900,
+          "e": 6220
+        },
+        {
+          "w": "trois…",
+          "s": 6600,
+          "e": 6920
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "malo_recolte/audio/p04.mp3",
+      "durationMs": 7706,
+      "matchRatio": 0.938,
+      "precision": 0.938,
+      "missing": [
+        "ses"
+      ],
+      "extra": [
+        "ces"
+      ],
+      "transcript": "Il sent une feuille de basilic. Oh, ça sent bon ! Ces cinq sens fêtent la récolte.",
+      "words": [
+        {
+          "w": "Il",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "sent",
+          "s": 180,
+          "e": 440
+        },
+        {
+          "w": "une",
+          "s": 440,
+          "e": 680
+        },
+        {
+          "w": "feuille",
+          "s": 680,
+          "e": 1140
+        },
+        {
+          "w": "de",
+          "s": 1140,
+          "e": 1340
+        },
+        {
+          "w": "basilic.",
+          "s": 1340,
+          "e": 2060
+        },
+        {
+          "w": "Oh,",
+          "s": 2840,
+          "e": 3520
+        },
+        {
+          "w": "ça",
+          "s": 3980,
+          "e": 4280
+        },
+        {
+          "w": "sent",
+          "s": 4280,
+          "e": 4540
+        },
+        {
+          "w": "bon",
+          "s": 4540,
+          "e": 4860
+        },
+        {
+          "w": "!",
+          "s": 4860,
+          "e": 5310
+        },
+        {
+          "w": "Ses",
+          "s": 5310,
+          "e": 5760
+        },
+        {
+          "w": "cinq",
+          "s": 5760,
+          "e": 6120
+        },
+        {
+          "w": "sens",
+          "s": 6120,
+          "e": 6440
+        },
+        {
+          "w": "fêtent",
+          "s": 6440,
+          "e": 6860
+        },
+        {
+          "w": "la",
+          "s": 6860,
+          "e": 6960
+        },
+        {
+          "w": "récolte.",
+          "s": 6960,
+          "e": 7520
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "malo_recolte/audio/p05.mp3",
+      "durationMs": 4362,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Grand-père arrive avec un panier plus grand, on partage avec les amis du jardin.",
+      "words": [
+        {
+          "w": "Grand-père",
+          "s": 0,
+          "e": 540
+        },
+        {
+          "w": "arrive",
+          "s": 540,
+          "e": 840
+        },
+        {
+          "w": "avec",
+          "s": 840,
+          "e": 1060
+        },
+        {
+          "w": "un",
+          "s": 1060,
+          "e": 1200
+        },
+        {
+          "w": "panier",
+          "s": 1200,
+          "e": 1520
+        },
+        {
+          "w": "plus",
+          "s": 1520,
+          "e": 1780
+        },
+        {
+          "w": "grand.",
+          "s": 1780,
+          "e": 2040
+        },
+        {
+          "w": "«",
+          "s": 2040,
+          "e": 2220
+        },
+        {
+          "w": "On",
+          "s": 2220,
+          "e": 2520
+        },
+        {
+          "w": "partage",
+          "s": 2520,
+          "e": 3020
+        },
+        {
+          "w": "avec",
+          "s": 3020,
+          "e": 3220
+        },
+        {
+          "w": "les",
+          "s": 3220,
+          "e": 3400
+        },
+        {
+          "w": "amis",
+          "s": 3400,
+          "e": 3620
+        },
+        {
+          "w": "du",
+          "s": 3620,
+          "e": 3780
+        },
+        {
+          "w": "jardin.",
+          "s": 3780,
+          "e": 4160
+        },
+        {
+          "w": "»",
+          "s": 4160,
+          "e": 4362
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "malo_recolte/audio/p06.mp3",
+      "durationMs": 5956,
+      "matchRatio": 0.923,
+      "precision": 1.0,
+      "missing": [
+        "goutent"
+      ],
+      "extra": [],
+      "transcript": "Lila, Tom et Pipougout. Croc, c'est délicieux. Malo rougit de joie.",
+      "words": [
+        {
+          "w": "Lila,",
+          "s": 0,
+          "e": 440
+        },
+        {
+          "w": "Tom",
+          "s": 720,
+          "e": 1040
+        },
+        {
+          "w": "et",
+          "s": 1040,
+          "e": 1440
+        },
+        {
+          "w": "Pipou",
+          "s": 1440,
+          "e": 2140
+        },
+        {
+          "w": "goûtent.",
+          "s": 2140,
+          "e": 2460
+        },
+        {
+          "w": "Croc",
+          "s": 2460,
+          "e": 3060
+        },
+        {
+          "w": "!",
+          "s": 3060,
+          "e": 3180
+        },
+        {
+          "w": "«",
+          "s": 3180,
+          "e": 3300
+        },
+        {
+          "w": "C'est",
+          "s": 3300,
+          "e": 3600
+        },
+        {
+          "w": "délicieux",
+          "s": 3600,
+          "e": 4340
+        },
+        {
+          "w": "!",
+          "s": 4340,
+          "e": 4550
+        },
+        {
+          "w": "»",
+          "s": 4550,
+          "e": 4760
+        },
+        {
+          "w": "Malo",
+          "s": 4760,
+          "e": 5060
+        },
+        {
+          "w": "rougit",
+          "s": 5060,
+          "e": 5380
+        },
+        {
+          "w": "de",
+          "s": 5380,
+          "e": 5520
+        },
+        {
+          "w": "joie.",
+          "s": 5520,
+          "e": 5820
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "malo_recolte/audio/p07.mp3",
+      "durationMs": 6269,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Malo écrit dans son carnet « planter, attendre, récolter ». Trois mots pour une grande aventure.",
+      "words": [
+        {
+          "w": "Malo",
+          "s": 0,
+          "e": 460
+        },
+        {
+          "w": "écrit",
+          "s": 460,
+          "e": 920
+        },
+        {
+          "w": "dans",
+          "s": 920,
+          "e": 1140
+        },
+        {
+          "w": "son",
+          "s": 1140,
+          "e": 1400
+        },
+        {
+          "w": "carnet",
+          "s": 1400,
+          "e": 1780
+        },
+        {
+          "w": ":",
+          "s": 1780,
+          "e": 2000
+        },
+        {
+          "w": "planter,",
+          "s": 2000,
+          "e": 2440
+        },
+        {
+          "w": "attendre,",
+          "s": 2660,
+          "e": 3160
+        },
+        {
+          "w": "récolter.",
+          "s": 3380,
+          "e": 3840
+        },
+        {
+          "w": "Trois",
+          "s": 4220,
+          "e": 4720
+        },
+        {
+          "w": "mots",
+          "s": 4720,
+          "e": 4860
+        },
+        {
+          "w": "pour",
+          "s": 4860,
+          "e": 5160
+        },
+        {
+          "w": "une",
+          "s": 5160,
+          "e": 5300
+        },
+        {
+          "w": "grande",
+          "s": 5300,
+          "e": 5560
+        },
+        {
+          "w": "aventure.",
+          "s": 5560,
+          "e": 6080
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "malo_recolte/audio/p08.mp3",
+      "durationMs": 5486,
+      "matchRatio": 1.0,
+      "precision": 0.923,
+      "missing": [],
+      "extra": [
+        "hort"
+      ],
+      "transcript": "Le jardin d'Hort, Malo aussi, le panier près de lui, mot magique.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "jardin",
+          "s": 140,
+          "e": 580
+        },
+        {
+          "w": "dort.",
+          "s": 580,
+          "e": 700
+        },
+        {
+          "w": "Malo",
+          "s": 1540,
+          "e": 1980
+        },
+        {
+          "w": "aussi,",
+          "s": 1980,
+          "e": 2240
+        },
+        {
+          "w": "le",
+          "s": 2440,
+          "e": 2640
+        },
+        {
+          "w": "panier",
+          "s": 2640,
+          "e": 3060
+        },
+        {
+          "w": "près",
+          "s": 3060,
+          "e": 3300
+        },
+        {
+          "w": "de",
+          "s": 3300,
+          "e": 3440
+        },
+        {
+          "w": "lui.",
+          "s": 3440,
+          "e": 3640
+        },
+        {
+          "w": "Mot",
+          "s": 4580,
+          "e": 4740
+        },
+        {
+          "w": "magique…",
+          "s": 4740,
+          "e": 5180
+        }
+      ]
+    }
+  ]
+}

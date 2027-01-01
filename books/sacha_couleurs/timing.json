@@ -1,0 +1,871 @@
+{
+  "bookId": "ms_sacha_couleurs",
+  "language": "fr",
+  "title": "Sacha et les couleurs",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "sacha_couleurs/audio/p01.mp3",
+      "durationMs": 9247,
+      "matchRatio": 0.955,
+      "precision": 0.955,
+      "missing": [
+        "tomate"
+      ],
+      "extra": [
+        "anomate"
+      ],
+      "transcript": "L'anomate est rouge, sachant la touche du bout du doigt. « Rouge comme ma truffe, » dit-il. « Sa truffe est bien rouge. »",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "tomate",
+          "s": 140,
+          "e": 520
+        },
+        {
+          "w": "est",
+          "s": 520,
+          "e": 640
+        },
+        {
+          "w": "rouge.",
+          "s": 640,
+          "e": 960
+        },
+        {
+          "w": "Sacha",
+          "s": 1340,
+          "e": 1640
+        },
+        {
+          "w": "la",
+          "s": 1640,
+          "e": 1820
+        },
+        {
+          "w": "touche",
+          "s": 1820,
+          "e": 2120
+        },
+        {
+          "w": "du",
+          "s": 2120,
+          "e": 2300
+        },
+        {
+          "w": "bout",
+          "s": 2300,
+          "e": 2440
+        },
+        {
+          "w": "du",
+          "s": 2440,
+          "e": 2580
+        },
+        {
+          "w": "doigt.",
+          "s": 2580,
+          "e": 2840
+        },
+        {
+          "w": "«",
+          "s": 2840,
+          "e": 4060
+        },
+        {
+          "w": "Rouge",
+          "s": 4060,
+          "e": 4360
+        },
+        {
+          "w": "comme",
+          "s": 4360,
+          "e": 4620
+        },
+        {
+          "w": "ma",
+          "s": 4620,
+          "e": 4860
+        },
+        {
+          "w": "truffe",
+          "s": 4860,
+          "e": 5360
+        },
+        {
+          "w": "»,",
+          "s": 5360,
+          "e": 5420
+        },
+        {
+          "w": "dit-il.",
+          "s": 5420,
+          "e": 5800
+        },
+        {
+          "w": "Sa",
+          "s": 6200,
+          "e": 6820
+        },
+        {
+          "w": "truffe",
+          "s": 6820,
+          "e": 7680
+        },
+        {
+          "w": "est",
+          "s": 7680,
+          "e": 7800
+        },
+        {
+          "w": "bien",
+          "s": 7800,
+          "e": 8240
+        },
+        {
+          "w": "rouge.",
+          "s": 8240,
+          "e": 8860
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "sacha_couleurs/audio/p02.mp3",
+      "durationMs": 7340,
+      "matchRatio": 0.957,
+      "precision": 1.0,
+      "missing": [
+        "vert"
+      ],
+      "extra": [],
+      "transcript": "Le tournesol est jaune, il est plus grand que Sacha, Sacha lève la tête. Son gilet fait une tâche vive en dessous.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "tournesol",
+          "s": 120,
+          "e": 600
+        },
+        {
+          "w": "est",
+          "s": 600,
+          "e": 760
+        },
+        {
+          "w": "jaune.",
+          "s": 760,
+          "e": 1120
+        },
+        {
+          "w": "Il",
+          "s": 1380,
+          "e": 1820
+        },
+        {
+          "w": "est",
+          "s": 1820,
+          "e": 1940
+        },
+        {
+          "w": "plus",
+          "s": 1940,
+          "e": 2080
+        },
+        {
+          "w": "grand",
+          "s": 2080,
+          "e": 2300
+        },
+        {
+          "w": "que",
+          "s": 2300,
+          "e": 2500
+        },
+        {
+          "w": "Sacha.",
+          "s": 2500,
+          "e": 2960
+        },
+        {
+          "w": "Sacha",
+          "s": 3340,
+          "e": 3760
+        },
+        {
+          "w": "lève",
+          "s": 3760,
+          "e": 3940
+        },
+        {
+          "w": "la",
+          "s": 3940,
+          "e": 4100
+        },
+        {
+          "w": "tête.",
+          "s": 4100,
+          "e": 4460
+        },
+        {
+          "w": "Son",
+          "s": 4900,
+          "e": 5080
+        },
+        {
+          "w": "gilet",
+          "s": 5080,
+          "e": 5440
+        },
+        {
+          "w": "vert",
+          "s": 5440,
+          "e": 5500
+        },
+        {
+          "w": "fait",
+          "s": 5440,
+          "e": 5740
+        },
+        {
+          "w": "une",
+          "s": 5740,
+          "e": 6100
+        },
+        {
+          "w": "tache",
+          "s": 6100,
+          "e": 6380
+        },
+        {
+          "w": "vive",
+          "s": 6380,
+          "e": 6680
+        },
+        {
+          "w": "en",
+          "s": 6680,
+          "e": 6980
+        },
+        {
+          "w": "dessous.",
+          "s": 6980,
+          "e": 7220
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "sacha_couleurs/audio/p03.mp3",
+      "durationMs": 5904,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le seau est bleu, l'eau dedans est claire. Sacha dit « bleu ». Il ne renverse pas le seau.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "seau",
+          "s": 140,
+          "e": 340
+        },
+        {
+          "w": "est",
+          "s": 340,
+          "e": 460
+        },
+        {
+          "w": "bleu.",
+          "s": 460,
+          "e": 800
+        },
+        {
+          "w": "L'eau",
+          "s": 1040,
+          "e": 1240
+        },
+        {
+          "w": "dedans",
+          "s": 1240,
+          "e": 1480
+        },
+        {
+          "w": "est",
+          "s": 1480,
+          "e": 1660
+        },
+        {
+          "w": "claire.",
+          "s": 1660,
+          "e": 2000
+        },
+        {
+          "w": "Sacha",
+          "s": 2300,
+          "e": 2740
+        },
+        {
+          "w": "dit",
+          "s": 2740,
+          "e": 2920
+        },
+        {
+          "w": ":",
+          "s": 2920,
+          "e": 3020
+        },
+        {
+          "w": "«",
+          "s": 3020,
+          "e": 3120
+        },
+        {
+          "w": "Bleu.",
+          "s": 3120,
+          "e": 3480
+        },
+        {
+          "w": "»",
+          "s": 3480,
+          "e": 3760
+        },
+        {
+          "w": "Il",
+          "s": 3760,
+          "e": 4120
+        },
+        {
+          "w": "ne",
+          "s": 4120,
+          "e": 4320
+        },
+        {
+          "w": "renverse",
+          "s": 4320,
+          "e": 4940
+        },
+        {
+          "w": "pas",
+          "s": 4940,
+          "e": 5200
+        },
+        {
+          "w": "le",
+          "s": 5200,
+          "e": 5420
+        },
+        {
+          "w": "seau.",
+          "s": 5420,
+          "e": 5640
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "sacha_couleurs/audio/p04.mp3",
+      "durationMs": 6609,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "L'herbe est verte, comme le gilet. Sacha s'allonge, il compte trois brins, puis il rit et s'arrête.",
+      "words": [
+        {
+          "w": "L'herbe",
+          "s": 0,
+          "e": 360
+        },
+        {
+          "w": "est",
+          "s": 360,
+          "e": 480
+        },
+        {
+          "w": "verte,",
+          "s": 480,
+          "e": 920
+        },
+        {
+          "w": "comme",
+          "s": 1140,
+          "e": 1400
+        },
+        {
+          "w": "le",
+          "s": 1400,
+          "e": 1560
+        },
+        {
+          "w": "gilet.",
+          "s": 1560,
+          "e": 1940
+        },
+        {
+          "w": "Sacha",
+          "s": 2380,
+          "e": 2900
+        },
+        {
+          "w": "s'allonge.",
+          "s": 2900,
+          "e": 3400
+        },
+        {
+          "w": "Il",
+          "s": 3620,
+          "e": 3960
+        },
+        {
+          "w": "compte",
+          "s": 3960,
+          "e": 4220
+        },
+        {
+          "w": "trois",
+          "s": 4220,
+          "e": 4480
+        },
+        {
+          "w": "brins,",
+          "s": 4480,
+          "e": 4800
+        },
+        {
+          "w": "puis",
+          "s": 5080,
+          "e": 5200
+        },
+        {
+          "w": "il",
+          "s": 5200,
+          "e": 5420
+        },
+        {
+          "w": "rit",
+          "s": 5420,
+          "e": 5620
+        },
+        {
+          "w": "et",
+          "s": 5620,
+          "e": 5880
+        },
+        {
+          "w": "s'arrête.",
+          "s": 5880,
+          "e": 6380
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "sacha_couleurs/audio/p05.mp3",
+      "durationMs": 6269,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Sur une feuille, il fait quatre tâches, rouge, jaune, bleu, vert, mamie devine le jardin.",
+      "words": [
+        {
+          "w": "Sur",
+          "s": 0,
+          "e": 240
+        },
+        {
+          "w": "une",
+          "s": 240,
+          "e": 420
+        },
+        {
+          "w": "feuille,",
+          "s": 420,
+          "e": 780
+        },
+        {
+          "w": "il",
+          "s": 940,
+          "e": 1220
+        },
+        {
+          "w": "fait",
+          "s": 1220,
+          "e": 1400
+        },
+        {
+          "w": "quatre",
+          "s": 1400,
+          "e": 1660
+        },
+        {
+          "w": "taches",
+          "s": 1660,
+          "e": 2140
+        },
+        {
+          "w": ":",
+          "s": 2140,
+          "e": 2280
+        },
+        {
+          "w": "rouge,",
+          "s": 2280,
+          "e": 2720
+        },
+        {
+          "w": "jaune,",
+          "s": 2940,
+          "e": 3420
+        },
+        {
+          "w": "bleu,",
+          "s": 3760,
+          "e": 4040
+        },
+        {
+          "w": "vert.",
+          "s": 4380,
+          "e": 4680
+        },
+        {
+          "w": "Mamie",
+          "s": 4960,
+          "e": 5280
+        },
+        {
+          "w": "devine",
+          "s": 5280,
+          "e": 5620
+        },
+        {
+          "w": "le",
+          "s": 5620,
+          "e": 5720
+        },
+        {
+          "w": "jardin.",
+          "s": 5720,
+          "e": 6100
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "sacha_couleurs/audio/p06.mp3",
+      "durationMs": 10371,
+      "matchRatio": 0.958,
+      "precision": 0.958,
+      "missing": [
+        "est"
+      ],
+      "extra": [
+        "et"
+      ],
+      "transcript": "Une orange et... Orange ? Sacha est surprise. Comme mon pelage ! Il ne change pas de couleur. C'est le fruit qui porte ce nom.",
+      "words": [
+        {
+          "w": "Une",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "orange",
+          "s": 180,
+          "e": 720
+        },
+        {
+          "w": "est…",
+          "s": 720,
+          "e": 1320
+        },
+        {
+          "w": "orange.",
+          "s": 1320,
+          "e": 2080
+        },
+        {
+          "w": "Sacha",
+          "s": 2500,
+          "e": 3220
+        },
+        {
+          "w": "est",
+          "s": 3220,
+          "e": 3340
+        },
+        {
+          "w": "surpris.",
+          "s": 3340,
+          "e": 3760
+        },
+        {
+          "w": "«",
+          "s": 3760,
+          "e": 4420
+        },
+        {
+          "w": "Comme",
+          "s": 4420,
+          "e": 4900
+        },
+        {
+          "w": "mon",
+          "s": 4900,
+          "e": 5100
+        },
+        {
+          "w": "pelage",
+          "s": 5100,
+          "e": 5880
+        },
+        {
+          "w": "!",
+          "s": 5880,
+          "e": 5970
+        },
+        {
+          "w": "»",
+          "s": 5970,
+          "e": 6060
+        },
+        {
+          "w": "Il",
+          "s": 6060,
+          "e": 6400
+        },
+        {
+          "w": "ne",
+          "s": 6400,
+          "e": 6560
+        },
+        {
+          "w": "change",
+          "s": 6560,
+          "e": 6800
+        },
+        {
+          "w": "pas",
+          "s": 6800,
+          "e": 6980
+        },
+        {
+          "w": "de",
+          "s": 6980,
+          "e": 7160
+        },
+        {
+          "w": "couleur.",
+          "s": 7160,
+          "e": 7520
+        },
+        {
+          "w": "C'est",
+          "s": 7940,
+          "e": 8320
+        },
+        {
+          "w": "le",
+          "s": 8320,
+          "e": 8420
+        },
+        {
+          "w": "fruit",
+          "s": 8420,
+          "e": 8620
+        },
+        {
+          "w": "qui",
+          "s": 8620,
+          "e": 8760
+        },
+        {
+          "w": "porte",
+          "s": 8760,
+          "e": 9000
+        },
+        {
+          "w": "ce",
+          "s": 9000,
+          "e": 9160
+        },
+        {
+          "w": "nom.",
+          "s": 9160,
+          "e": 9400
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "sacha_couleurs/audio/p07.mp3",
+      "durationMs": 7967,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Après la pluie, l'arc-en-ciel revient. Sacha nomme seulement les couleurs qu'il connaît. Les autres, il les garde pour demain.",
+      "words": [
+        {
+          "w": "Après",
+          "s": 0,
+          "e": 260
+        },
+        {
+          "w": "la",
+          "s": 260,
+          "e": 440
+        },
+        {
+          "w": "pluie,",
+          "s": 440,
+          "e": 840
+        },
+        {
+          "w": "l'arc-en-ciel",
+          "s": 1400,
+          "e": 2220
+        },
+        {
+          "w": "revient.",
+          "s": 2220,
+          "e": 2740
+        },
+        {
+          "w": "Sacha",
+          "s": 3280,
+          "e": 3780
+        },
+        {
+          "w": "nomme",
+          "s": 3780,
+          "e": 4120
+        },
+        {
+          "w": "seulement",
+          "s": 4120,
+          "e": 4480
+        },
+        {
+          "w": "les",
+          "s": 4480,
+          "e": 4660
+        },
+        {
+          "w": "couleurs",
+          "s": 4660,
+          "e": 5060
+        },
+        {
+          "w": "qu'il",
+          "s": 5060,
+          "e": 5280
+        },
+        {
+          "w": "connaît.",
+          "s": 5280,
+          "e": 5620
+        },
+        {
+          "w": "Les",
+          "s": 5840,
+          "e": 6220
+        },
+        {
+          "w": "autres,",
+          "s": 6220,
+          "e": 6520
+        },
+        {
+          "w": "il",
+          "s": 6580,
+          "e": 6860
+        },
+        {
+          "w": "les",
+          "s": 6860,
+          "e": 6980
+        },
+        {
+          "w": "garde",
+          "s": 6980,
+          "e": 7160
+        },
+        {
+          "w": "pour",
+          "s": 7160,
+          "e": 7460
+        },
+        {
+          "w": "demain.",
+          "s": 7460,
+          "e": 7700
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "sacha_couleurs/audio/p08.mp3",
+      "durationMs": 2769,
+      "matchRatio": 0.714,
+      "precision": 0.714,
+      "missing": [
+        "nommer",
+        "mot"
+      ],
+      "extra": [
+        "nomere",
+        "maud"
+      ],
+      "transcript": "Nomère, c'est voir mieux. Maud magique.",
+      "words": [
+        {
+          "w": "Nommer,",
+          "s": 0,
+          "e": 720
+        },
+        {
+          "w": "c'est",
+          "s": 720,
+          "e": 860
+        },
+        {
+          "w": "voir",
+          "s": 860,
+          "e": 980
+        },
+        {
+          "w": "mieux.",
+          "s": 980,
+          "e": 1280
+        },
+        {
+          "w": "Mot",
+          "s": 1280,
+          "e": 2080
+        },
+        {
+          "w": "magique…",
+          "s": 2080,
+          "e": 2500
+        }
+      ]
+    }
+  ]
+}

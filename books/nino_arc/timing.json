@@ -1,0 +1,3132 @@
+{
+  "bookId": "ms_nino_arc",
+  "language": "fr",
+  "title": "Nino et l'arc-en-ciel",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "nino_arc/audio/p01.mp3",
+      "durationMs": 10527,
+      "matchRatio": 0.931,
+      "precision": 0.964,
+      "missing": [
+        "le",
+        "monde"
+      ],
+      "extra": [
+        "douanant"
+      ],
+      "transcript": "La pluie vient de s'arrêter. Nino est mouillé et brillant. Le soleil perce entre deux nuages. Tout douanant blève les yeux, quelque chose de magique va arriver.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 200
+        },
+        {
+          "w": "pluie",
+          "s": 200,
+          "e": 580
+        },
+        {
+          "w": "vient",
+          "s": 580,
+          "e": 980
+        },
+        {
+          "w": "de",
+          "s": 980,
+          "e": 1120
+        },
+        {
+          "w": "s'arrêter.",
+          "s": 1120,
+          "e": 1580
+        },
+        {
+          "w": "Nino",
+          "s": 2300,
+          "e": 2620
+        },
+        {
+          "w": "est",
+          "s": 2620,
+          "e": 2940
+        },
+        {
+          "w": "mouillé",
+          "s": 2940,
+          "e": 3400
+        },
+        {
+          "w": "et",
+          "s": 3400,
+          "e": 3700
+        },
+        {
+          "w": "brillant.",
+          "s": 3700,
+          "e": 4220
+        },
+        {
+          "w": "Le",
+          "s": 4520,
+          "e": 4940
+        },
+        {
+          "w": "soleil",
+          "s": 4940,
+          "e": 5340
+        },
+        {
+          "w": "perce",
+          "s": 5340,
+          "e": 5680
+        },
+        {
+          "w": "entre",
+          "s": 5680,
+          "e": 5920
+        },
+        {
+          "w": "deux",
+          "s": 5920,
+          "e": 6120
+        },
+        {
+          "w": "nuages.",
+          "s": 6120,
+          "e": 6580
+        },
+        {
+          "w": "Tout",
+          "s": 6880,
+          "e": 7080
+        },
+        {
+          "w": "le",
+          "s": 7080,
+          "e": 7370
+        },
+        {
+          "w": "monde",
+          "s": 7370,
+          "e": 7660
+        },
+        {
+          "w": "lève",
+          "s": 7660,
+          "e": 8060
+        },
+        {
+          "w": "les",
+          "s": 8060,
+          "e": 8220
+        },
+        {
+          "w": "yeux",
+          "s": 8220,
+          "e": 8420
+        },
+        {
+          "w": ":",
+          "s": 8420,
+          "e": 8780
+        },
+        {
+          "w": "quelque",
+          "s": 8780,
+          "e": 8940
+        },
+        {
+          "w": "chose",
+          "s": 8940,
+          "e": 9200
+        },
+        {
+          "w": "de",
+          "s": 9200,
+          "e": 9360
+        },
+        {
+          "w": "magique",
+          "s": 9360,
+          "e": 9720
+        },
+        {
+          "w": "va",
+          "s": 9720,
+          "e": 9920
+        },
+        {
+          "w": "arriver.",
+          "s": 9920,
+          "e": 10260
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "nino_arc/audio/p02.mp3",
+      "durationMs": 9430,
+      "matchRatio": 0.929,
+      "precision": 0.929,
+      "missing": [
+        "le",
+        "la"
+      ],
+      "extra": [
+        "plus",
+        "les"
+      ],
+      "transcript": "Plus soleil envoie ses rayons à travers les gouttes de Nino, chaque goutte devient un petit miroir. Les lumières se cassent en morceaux colorés, Nino frissonne de joie.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "soleil",
+          "s": 160,
+          "e": 620
+        },
+        {
+          "w": "envoie",
+          "s": 620,
+          "e": 920
+        },
+        {
+          "w": "ses",
+          "s": 920,
+          "e": 1060
+        },
+        {
+          "w": "rayons",
+          "s": 1060,
+          "e": 1420
+        },
+        {
+          "w": "à",
+          "s": 1420,
+          "e": 1560
+        },
+        {
+          "w": "travers",
+          "s": 1560,
+          "e": 1800
+        },
+        {
+          "w": "les",
+          "s": 1800,
+          "e": 1940
+        },
+        {
+          "w": "gouttes",
+          "s": 1940,
+          "e": 2140
+        },
+        {
+          "w": "de",
+          "s": 2140,
+          "e": 2300
+        },
+        {
+          "w": "Nino.",
+          "s": 2300,
+          "e": 2560
+        },
+        {
+          "w": "Chaque",
+          "s": 2960,
+          "e": 3240
+        },
+        {
+          "w": "goutte",
+          "s": 3240,
+          "e": 3640
+        },
+        {
+          "w": "devient",
+          "s": 3640,
+          "e": 4060
+        },
+        {
+          "w": "un",
+          "s": 4060,
+          "e": 4180
+        },
+        {
+          "w": "petit",
+          "s": 4180,
+          "e": 4380
+        },
+        {
+          "w": "miroir.",
+          "s": 4380,
+          "e": 4900
+        },
+        {
+          "w": "La",
+          "s": 4900,
+          "e": 5560
+        },
+        {
+          "w": "lumière",
+          "s": 5560,
+          "e": 5900
+        },
+        {
+          "w": "se",
+          "s": 5900,
+          "e": 6080
+        },
+        {
+          "w": "casse",
+          "s": 6080,
+          "e": 6500
+        },
+        {
+          "w": "en",
+          "s": 6500,
+          "e": 6680
+        },
+        {
+          "w": "morceaux",
+          "s": 6680,
+          "e": 7000
+        },
+        {
+          "w": "colorés.",
+          "s": 7000,
+          "e": 7520
+        },
+        {
+          "w": "Nino",
+          "s": 7920,
+          "e": 8260
+        },
+        {
+          "w": "frissonne",
+          "s": 8260,
+          "e": 8700
+        },
+        {
+          "w": "de",
+          "s": 8700,
+          "e": 8860
+        },
+        {
+          "w": "joie.",
+          "s": 8860,
+          "e": 9180
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "nino_arc/audio/p03.mp3",
+      "durationMs": 11494,
+      "matchRatio": 1.0,
+      "precision": 0.968,
+      "missing": [],
+      "extra": [
+        "a"
+      ],
+      "transcript": "D'abord apparaît le rouge, chaud comme une fraise mûre, puis l'orange doux comme une clémentine. Nino les a ligné un par un, comme des perles sur un fil invisible.",
+      "words": [
+        {
+          "w": "D'abord",
+          "s": 0,
+          "e": 600
+        },
+        {
+          "w": "apparaît",
+          "s": 600,
+          "e": 1360
+        },
+        {
+          "w": "le",
+          "s": 1360,
+          "e": 1500
+        },
+        {
+          "w": "rouge,",
+          "s": 1500,
+          "e": 1880
+        },
+        {
+          "w": "chaud",
+          "s": 2420,
+          "e": 2700
+        },
+        {
+          "w": "comme",
+          "s": 2700,
+          "e": 3180
+        },
+        {
+          "w": "une",
+          "s": 3180,
+          "e": 3360
+        },
+        {
+          "w": "fraise",
+          "s": 3360,
+          "e": 3700
+        },
+        {
+          "w": "mûre.",
+          "s": 3700,
+          "e": 4080
+        },
+        {
+          "w": "Puis",
+          "s": 4460,
+          "e": 4700
+        },
+        {
+          "w": "l'orange,",
+          "s": 4700,
+          "e": 5640
+        },
+        {
+          "w": "doux",
+          "s": 5640,
+          "e": 6300
+        },
+        {
+          "w": "comme",
+          "s": 6300,
+          "e": 6620
+        },
+        {
+          "w": "une",
+          "s": 6620,
+          "e": 6760
+        },
+        {
+          "w": "clémentine.",
+          "s": 6760,
+          "e": 7440
+        },
+        {
+          "w": "Nino",
+          "s": 7920,
+          "e": 8180
+        },
+        {
+          "w": "les",
+          "s": 8180,
+          "e": 8340
+        },
+        {
+          "w": "aligne",
+          "s": 8500,
+          "e": 8720
+        },
+        {
+          "w": "un",
+          "s": 8720,
+          "e": 8780
+        },
+        {
+          "w": "par",
+          "s": 8780,
+          "e": 8940
+        },
+        {
+          "w": "un,",
+          "s": 8940,
+          "e": 9120
+        },
+        {
+          "w": "comme",
+          "s": 9260,
+          "e": 9640
+        },
+        {
+          "w": "des",
+          "s": 9640,
+          "e": 9780
+        },
+        {
+          "w": "perles",
+          "s": 9780,
+          "e": 10060
+        },
+        {
+          "w": "sur",
+          "s": 10060,
+          "e": 10240
+        },
+        {
+          "w": "un",
+          "s": 10240,
+          "e": 10400
+        },
+        {
+          "w": "fil",
+          "s": 10400,
+          "e": 10580
+        },
+        {
+          "w": "invisible.",
+          "s": 10580,
+          "e": 11100
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "nino_arc/audio/p04.mp3",
+      "durationMs": 9091,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Vienne le jaune, éclatant comme un tournesol, et le vert frais comme l'herbe après la pluie. Les enfants pointent du doigt et crient « Un arc-en-ciel ! »",
+      "words": [
+        {
+          "w": "Viennent",
+          "s": 0,
+          "e": 260
+        },
+        {
+          "w": "le",
+          "s": 260,
+          "e": 460
+        },
+        {
+          "w": "jaune,",
+          "s": 460,
+          "e": 720
+        },
+        {
+          "w": "éclatant",
+          "s": 1060,
+          "e": 1640
+        },
+        {
+          "w": "comme",
+          "s": 1640,
+          "e": 1840
+        },
+        {
+          "w": "un",
+          "s": 1840,
+          "e": 1980
+        },
+        {
+          "w": "tournesol,",
+          "s": 1980,
+          "e": 2540
+        },
+        {
+          "w": "et",
+          "s": 2680,
+          "e": 3000
+        },
+        {
+          "w": "le",
+          "s": 3000,
+          "e": 3140
+        },
+        {
+          "w": "vert,",
+          "s": 3140,
+          "e": 3400
+        },
+        {
+          "w": "frais",
+          "s": 3400,
+          "e": 3900
+        },
+        {
+          "w": "comme",
+          "s": 3900,
+          "e": 4080
+        },
+        {
+          "w": "l'herbe",
+          "s": 4080,
+          "e": 4420
+        },
+        {
+          "w": "après",
+          "s": 4420,
+          "e": 4800
+        },
+        {
+          "w": "la",
+          "s": 4800,
+          "e": 4960
+        },
+        {
+          "w": "pluie.",
+          "s": 4960,
+          "e": 5300
+        },
+        {
+          "w": "Les",
+          "s": 5440,
+          "e": 5880
+        },
+        {
+          "w": "enfants",
+          "s": 5880,
+          "e": 6260
+        },
+        {
+          "w": "pointent",
+          "s": 6260,
+          "e": 6600
+        },
+        {
+          "w": "du",
+          "s": 6600,
+          "e": 6680
+        },
+        {
+          "w": "doigt",
+          "s": 6680,
+          "e": 6880
+        },
+        {
+          "w": "et",
+          "s": 6880,
+          "e": 7060
+        },
+        {
+          "w": "crient",
+          "s": 7060,
+          "e": 7340
+        },
+        {
+          "w": ":",
+          "s": 7340,
+          "e": 7440
+        },
+        {
+          "w": "«",
+          "s": 7440,
+          "e": 7540
+        },
+        {
+          "w": "Un",
+          "s": 7540,
+          "e": 8080
+        },
+        {
+          "w": "arc-en-ciel",
+          "s": 8080,
+          "e": 8840
+        },
+        {
+          "w": "!",
+          "s": 8840,
+          "e": 8965
+        },
+        {
+          "w": "»",
+          "s": 8965,
+          "e": 9091
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "nino_arc/audio/p05.mp3",
+      "durationMs": 10527,
+      "matchRatio": 0.96,
+      "precision": 0.96,
+      "missing": [
+        "lilas"
+      ],
+      "extra": [
+        "lilac"
+      ],
+      "transcript": "Le bleu arrive, profond comme la mer calme. Puis l'indigo, presque la nuit. Enfin le violet, tendre comme une fleur de lilac au printemps.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "bleu",
+          "s": 140,
+          "e": 440
+        },
+        {
+          "w": "arrive,",
+          "s": 440,
+          "e": 800
+        },
+        {
+          "w": "profond",
+          "s": 1000,
+          "e": 1440
+        },
+        {
+          "w": "comme",
+          "s": 1440,
+          "e": 1720
+        },
+        {
+          "w": "la",
+          "s": 1720,
+          "e": 1840
+        },
+        {
+          "w": "mer",
+          "s": 1840,
+          "e": 2000
+        },
+        {
+          "w": "calme.",
+          "s": 2000,
+          "e": 2400
+        },
+        {
+          "w": "Puis",
+          "s": 2840,
+          "e": 3440
+        },
+        {
+          "w": "l'indigo,",
+          "s": 3440,
+          "e": 4300
+        },
+        {
+          "w": "presque",
+          "s": 4540,
+          "e": 4980
+        },
+        {
+          "w": "la",
+          "s": 4980,
+          "e": 5200
+        },
+        {
+          "w": "nuit.",
+          "s": 5200,
+          "e": 5380
+        },
+        {
+          "w": "Enfin",
+          "s": 5700,
+          "e": 6280
+        },
+        {
+          "w": "le",
+          "s": 6280,
+          "e": 6580
+        },
+        {
+          "w": "violet,",
+          "s": 6580,
+          "e": 7060
+        },
+        {
+          "w": "tendre",
+          "s": 7980,
+          "e": 8320
+        },
+        {
+          "w": "comme",
+          "s": 8320,
+          "e": 8520
+        },
+        {
+          "w": "une",
+          "s": 8520,
+          "e": 8680
+        },
+        {
+          "w": "fleur",
+          "s": 8680,
+          "e": 9140
+        },
+        {
+          "w": "de",
+          "s": 9140,
+          "e": 9320
+        },
+        {
+          "w": "lilas",
+          "s": 9320,
+          "e": 9760
+        },
+        {
+          "w": "au",
+          "s": 9760,
+          "e": 9940
+        },
+        {
+          "w": "printemps.",
+          "s": 9940,
+          "e": 10380
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "nino_arc/audio/p06.mp3",
+      "durationMs": 10371,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "« Lila compte les couleurs sur ses doigts, une, deux, trois, jusqu'à sept ! » Son frère Tom dessine l'arc dans la terre, mouillé avec un bâton. Nino les observe.",
+      "words": [
+        {
+          "w": "Lila",
+          "s": 120,
+          "e": 440
+        },
+        {
+          "w": "compte",
+          "s": 440,
+          "e": 780
+        },
+        {
+          "w": "les",
+          "s": 780,
+          "e": 920
+        },
+        {
+          "w": "couleurs",
+          "s": 920,
+          "e": 1360
+        },
+        {
+          "w": "sur",
+          "s": 1360,
+          "e": 1540
+        },
+        {
+          "w": "ses",
+          "s": 1540,
+          "e": 1720
+        },
+        {
+          "w": "doigts",
+          "s": 1720,
+          "e": 2060
+        },
+        {
+          "w": ":",
+          "s": 2060,
+          "e": 2380
+        },
+        {
+          "w": "une,",
+          "s": 2380,
+          "e": 2720
+        },
+        {
+          "w": "deux,",
+          "s": 2940,
+          "e": 3060
+        },
+        {
+          "w": "trois…",
+          "s": 3300,
+          "e": 3500
+        },
+        {
+          "w": "jusqu'à",
+          "s": 3680,
+          "e": 4120
+        },
+        {
+          "w": "sept",
+          "s": 4120,
+          "e": 4540
+        },
+        {
+          "w": "!",
+          "s": 4540,
+          "e": 5060
+        },
+        {
+          "w": "Son",
+          "s": 5060,
+          "e": 5220
+        },
+        {
+          "w": "frère",
+          "s": 5220,
+          "e": 5540
+        },
+        {
+          "w": "Tom",
+          "s": 5540,
+          "e": 5820
+        },
+        {
+          "w": "dessine",
+          "s": 5820,
+          "e": 6380
+        },
+        {
+          "w": "l'arc",
+          "s": 6380,
+          "e": 6680
+        },
+        {
+          "w": "dans",
+          "s": 6680,
+          "e": 6800
+        },
+        {
+          "w": "la",
+          "s": 6800,
+          "e": 7000
+        },
+        {
+          "w": "terre",
+          "s": 7000,
+          "e": 7320
+        },
+        {
+          "w": "mouillée",
+          "s": 7620,
+          "e": 8060
+        },
+        {
+          "w": "avec",
+          "s": 8060,
+          "e": 8260
+        },
+        {
+          "w": "un",
+          "s": 8260,
+          "e": 8400
+        },
+        {
+          "w": "bâton.",
+          "s": 8400,
+          "e": 8760
+        },
+        {
+          "w": "Nino",
+          "s": 9260,
+          "e": 9560
+        },
+        {
+          "w": "les",
+          "s": 9560,
+          "e": 9700
+        },
+        {
+          "w": "observe.",
+          "s": 9700,
+          "e": 10120
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "nino_arc/audio/p07.mp3",
+      "durationMs": 10162,
+      "matchRatio": 0.941,
+      "precision": 0.941,
+      "missing": [
+        "est",
+        "fier"
+      ],
+      "extra": [
+        "et",
+        "fir"
+      ],
+      "transcript": "L'arc-en-ciel fait un pont du jardin jusqu'à la colline. Personne ne peut marcher dessus, mais tout le monde peut le regarder. Nino et Fir, c'est son plus beau cadeau.",
+      "words": [
+        {
+          "w": "L'arc-en-ciel",
+          "s": 0,
+          "e": 740
+        },
+        {
+          "w": "fait",
+          "s": 740,
+          "e": 1000
+        },
+        {
+          "w": "un",
+          "s": 1000,
+          "e": 1160
+        },
+        {
+          "w": "pont",
+          "s": 1160,
+          "e": 1340
+        },
+        {
+          "w": "du",
+          "s": 1340,
+          "e": 1480
+        },
+        {
+          "w": "jardin",
+          "s": 1480,
+          "e": 2020
+        },
+        {
+          "w": "jusqu'à",
+          "s": 2020,
+          "e": 2620
+        },
+        {
+          "w": "la",
+          "s": 2620,
+          "e": 2740
+        },
+        {
+          "w": "colline.",
+          "s": 2740,
+          "e": 3120
+        },
+        {
+          "w": "Personne",
+          "s": 3960,
+          "e": 4360
+        },
+        {
+          "w": "ne",
+          "s": 4360,
+          "e": 4700
+        },
+        {
+          "w": "peut",
+          "s": 4700,
+          "e": 4940
+        },
+        {
+          "w": "marcher",
+          "s": 4940,
+          "e": 5400
+        },
+        {
+          "w": "dessus,",
+          "s": 5400,
+          "e": 5740
+        },
+        {
+          "w": "mais",
+          "s": 6020,
+          "e": 6140
+        },
+        {
+          "w": "tout",
+          "s": 6140,
+          "e": 6420
+        },
+        {
+          "w": "le",
+          "s": 6420,
+          "e": 6580
+        },
+        {
+          "w": "monde",
+          "s": 6580,
+          "e": 6760
+        },
+        {
+          "w": "peut",
+          "s": 6760,
+          "e": 6960
+        },
+        {
+          "w": "le",
+          "s": 6960,
+          "e": 7100
+        },
+        {
+          "w": "regarder.",
+          "s": 7100,
+          "e": 7520
+        },
+        {
+          "w": "Nino",
+          "s": 8020,
+          "e": 8340
+        },
+        {
+          "w": "est",
+          "s": 8340,
+          "e": 8560
+        },
+        {
+          "w": "fier",
+          "s": 8560,
+          "e": 8780
+        },
+        {
+          "w": ":",
+          "s": 8780,
+          "e": 9000
+        },
+        {
+          "w": "c'est",
+          "s": 9000,
+          "e": 9180
+        },
+        {
+          "w": "son",
+          "s": 9180,
+          "e": 9300
+        },
+        {
+          "w": "plus",
+          "s": 9300,
+          "e": 9460
+        },
+        {
+          "w": "beau",
+          "s": 9460,
+          "e": 9600
+        },
+        {
+          "w": "cadeau.",
+          "s": 9600,
+          "e": 9940
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "nino_arc/audio/p08.mp3",
+      "durationMs": 9430,
+      "matchRatio": 0.926,
+      "precision": 0.926,
+      "missing": [
+        "sort",
+        "click"
+      ],
+      "extra": [
+        "source",
+        "clique"
+      ],
+      "transcript": "Papi, source son appareil photo, clique, maman aussi, Lila fait un bisou vers le ciel. Nino pose pour la photo, même si personne ne le voit vraiment.",
+      "words": [
+        {
+          "w": "Papi",
+          "s": 0,
+          "e": 500
+        },
+        {
+          "w": "sort",
+          "s": 500,
+          "e": 1040
+        },
+        {
+          "w": "son",
+          "s": 1040,
+          "e": 1180
+        },
+        {
+          "w": "appareil",
+          "s": 1180,
+          "e": 1560
+        },
+        {
+          "w": "photo.",
+          "s": 1560,
+          "e": 1900
+        },
+        {
+          "w": "Click",
+          "s": 1900,
+          "e": 2450
+        },
+        {
+          "w": "!",
+          "s": 2450,
+          "e": 3000
+        },
+        {
+          "w": "Maman",
+          "s": 3000,
+          "e": 3260
+        },
+        {
+          "w": "aussi.",
+          "s": 3260,
+          "e": 3620
+        },
+        {
+          "w": "Lila",
+          "s": 3980,
+          "e": 4180
+        },
+        {
+          "w": "fait",
+          "s": 4180,
+          "e": 4340
+        },
+        {
+          "w": "un",
+          "s": 4340,
+          "e": 4460
+        },
+        {
+          "w": "bisou",
+          "s": 4460,
+          "e": 4700
+        },
+        {
+          "w": "vers",
+          "s": 4700,
+          "e": 4860
+        },
+        {
+          "w": "le",
+          "s": 4860,
+          "e": 5020
+        },
+        {
+          "w": "ciel.",
+          "s": 5020,
+          "e": 5300
+        },
+        {
+          "w": "Nino",
+          "s": 5860,
+          "e": 6200
+        },
+        {
+          "w": "pose",
+          "s": 6200,
+          "e": 6460
+        },
+        {
+          "w": "pour",
+          "s": 6460,
+          "e": 6760
+        },
+        {
+          "w": "la",
+          "s": 6760,
+          "e": 6920
+        },
+        {
+          "w": "photo,",
+          "s": 6920,
+          "e": 7300
+        },
+        {
+          "w": "même",
+          "s": 7540,
+          "e": 7760
+        },
+        {
+          "w": "si",
+          "s": 7760,
+          "e": 7920
+        },
+        {
+          "w": "personne",
+          "s": 7920,
+          "e": 8300
+        },
+        {
+          "w": "ne",
+          "s": 8300,
+          "e": 8500
+        },
+        {
+          "w": "le",
+          "s": 8500,
+          "e": 8640
+        },
+        {
+          "w": "voit",
+          "s": 8640,
+          "e": 8820
+        },
+        {
+          "w": "vraiment.",
+          "s": 8820,
+          "e": 9180
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "nino_arc/audio/p09.mp3",
+      "durationMs": 7967,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le chien de la maison aboie joyeusement, il court dans l'herbe mouillée, puis s'arrête pour regarder les couleurs, même les animaux aiment l'arc-en-ciel.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 260
+        },
+        {
+          "w": "chien",
+          "s": 260,
+          "e": 440
+        },
+        {
+          "w": "de",
+          "s": 440,
+          "e": 600
+        },
+        {
+          "w": "la",
+          "s": 600,
+          "e": 740
+        },
+        {
+          "w": "maison",
+          "s": 740,
+          "e": 1000
+        },
+        {
+          "w": "aboie",
+          "s": 1000,
+          "e": 1460
+        },
+        {
+          "w": "joyeusement.",
+          "s": 1460,
+          "e": 2040
+        },
+        {
+          "w": "Il",
+          "s": 2440,
+          "e": 2560
+        },
+        {
+          "w": "court",
+          "s": 2560,
+          "e": 2760
+        },
+        {
+          "w": "dans",
+          "s": 2760,
+          "e": 2960
+        },
+        {
+          "w": "l'herbe",
+          "s": 2960,
+          "e": 3340
+        },
+        {
+          "w": "mouillée,",
+          "s": 3340,
+          "e": 3880
+        },
+        {
+          "w": "puis",
+          "s": 4040,
+          "e": 4120
+        },
+        {
+          "w": "s'arrête",
+          "s": 4120,
+          "e": 4480
+        },
+        {
+          "w": "pour",
+          "s": 4480,
+          "e": 4660
+        },
+        {
+          "w": "regarder",
+          "s": 4660,
+          "e": 4980
+        },
+        {
+          "w": "les",
+          "s": 4980,
+          "e": 5260
+        },
+        {
+          "w": "couleurs.",
+          "s": 5260,
+          "e": 5840
+        },
+        {
+          "w": "Même",
+          "s": 6100,
+          "e": 6220
+        },
+        {
+          "w": "les",
+          "s": 6220,
+          "e": 6560
+        },
+        {
+          "w": "animaux",
+          "s": 6560,
+          "e": 6840
+        },
+        {
+          "w": "aiment",
+          "s": 6840,
+          "e": 7120
+        },
+        {
+          "w": "l'arc-en-ciel.",
+          "s": 7120,
+          "e": 7820
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "nino_arc/audio/p10.mp3",
+      "durationMs": 11024,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "À l'école, la maîtresse sort les peintures. « Rouge, orange, jaune, peignons ce qu'on a vu, » dit-elle. Les pinceaux dansent sur la feuille.",
+      "words": [
+        {
+          "w": "À",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "l'école,",
+          "s": 120,
+          "e": 520
+        },
+        {
+          "w": "la",
+          "s": 940,
+          "e": 1360
+        },
+        {
+          "w": "maîtresse",
+          "s": 1360,
+          "e": 2000
+        },
+        {
+          "w": "sort",
+          "s": 2000,
+          "e": 2360
+        },
+        {
+          "w": "les",
+          "s": 2360,
+          "e": 2520
+        },
+        {
+          "w": "peintures.",
+          "s": 2520,
+          "e": 3140
+        },
+        {
+          "w": "Rouge,",
+          "s": 4160,
+          "e": 4540
+        },
+        {
+          "w": "orange,",
+          "s": 4840,
+          "e": 5340
+        },
+        {
+          "w": "jaune…",
+          "s": 5840,
+          "e": 6260
+        },
+        {
+          "w": "«",
+          "s": 6260,
+          "e": 6700
+        },
+        {
+          "w": "Peignons",
+          "s": 6700,
+          "e": 7120
+        },
+        {
+          "w": "ce",
+          "s": 7120,
+          "e": 7240
+        },
+        {
+          "w": "qu'on",
+          "s": 7240,
+          "e": 7380
+        },
+        {
+          "w": "a",
+          "s": 7380,
+          "e": 7540
+        },
+        {
+          "w": "vu",
+          "s": 7540,
+          "e": 7700
+        },
+        {
+          "w": "»,",
+          "s": 7700,
+          "e": 8020
+        },
+        {
+          "w": "dit-elle.",
+          "s": 8020,
+          "e": 8440
+        },
+        {
+          "w": "Les",
+          "s": 8800,
+          "e": 9020
+        },
+        {
+          "w": "pinceaux",
+          "s": 9020,
+          "e": 9640
+        },
+        {
+          "w": "dansent",
+          "s": 9640,
+          "e": 10120
+        },
+        {
+          "w": "sur",
+          "s": 10120,
+          "e": 10240
+        },
+        {
+          "w": "la",
+          "s": 10240,
+          "e": 10400
+        },
+        {
+          "w": "feuille.",
+          "s": 10400,
+          "e": 10760
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "nino_arc/audio/p11.mp3",
+      "durationMs": 9848,
+      "matchRatio": 0.969,
+      "precision": 0.969,
+      "missing": [
+        "nuee"
+      ],
+      "extra": [
+        "nuet"
+      ],
+      "transcript": "Parfois, un second arc plus pâle apparaît au-dessus du premier. Nino le crée avec les gouttes les plus fines. « C'est pour ceux qui lèvent les yeux deux fois », murmure Nuet.",
+      "words": [
+        {
+          "w": "Parfois,",
+          "s": 0,
+          "e": 500
+        },
+        {
+          "w": "un",
+          "s": 680,
+          "e": 1000
+        },
+        {
+          "w": "second",
+          "s": 1000,
+          "e": 1220
+        },
+        {
+          "w": "arc",
+          "s": 1220,
+          "e": 1540
+        },
+        {
+          "w": "plus",
+          "s": 1540,
+          "e": 1860
+        },
+        {
+          "w": "pâle",
+          "s": 1860,
+          "e": 2220
+        },
+        {
+          "w": "apparaît",
+          "s": 2220,
+          "e": 2740
+        },
+        {
+          "w": "au-dessus",
+          "s": 2740,
+          "e": 3040
+        },
+        {
+          "w": "du",
+          "s": 3040,
+          "e": 3180
+        },
+        {
+          "w": "premier.",
+          "s": 3180,
+          "e": 3520
+        },
+        {
+          "w": "Nino",
+          "s": 3940,
+          "e": 4220
+        },
+        {
+          "w": "le",
+          "s": 4220,
+          "e": 4400
+        },
+        {
+          "w": "crée",
+          "s": 4400,
+          "e": 4680
+        },
+        {
+          "w": "avec",
+          "s": 4680,
+          "e": 5360
+        },
+        {
+          "w": "les",
+          "s": 5360,
+          "e": 5580
+        },
+        {
+          "w": "gouttes",
+          "s": 5580,
+          "e": 5780
+        },
+        {
+          "w": "les",
+          "s": 5780,
+          "e": 5880
+        },
+        {
+          "w": "plus",
+          "s": 5880,
+          "e": 6100
+        },
+        {
+          "w": "fines.",
+          "s": 6100,
+          "e": 6380
+        },
+        {
+          "w": "«",
+          "s": 6380,
+          "e": 7040
+        },
+        {
+          "w": "C'est",
+          "s": 7040,
+          "e": 7140
+        },
+        {
+          "w": "pour",
+          "s": 7140,
+          "e": 7280
+        },
+        {
+          "w": "ceux",
+          "s": 7280,
+          "e": 7440
+        },
+        {
+          "w": "qui",
+          "s": 7440,
+          "e": 7600
+        },
+        {
+          "w": "lèvent",
+          "s": 7600,
+          "e": 7860
+        },
+        {
+          "w": "les",
+          "s": 7860,
+          "e": 7980
+        },
+        {
+          "w": "yeux",
+          "s": 7980,
+          "e": 8160
+        },
+        {
+          "w": "deux",
+          "s": 8160,
+          "e": 8340
+        },
+        {
+          "w": "fois",
+          "s": 8340,
+          "e": 8660
+        },
+        {
+          "w": "»,",
+          "s": 8660,
+          "e": 8860
+        },
+        {
+          "w": "murmure",
+          "s": 8860,
+          "e": 9380
+        },
+        {
+          "w": "Nuée.",
+          "s": 9380,
+          "e": 9848
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "nino_arc/audio/p12.mp3",
+      "durationMs": 10710,
+      "matchRatio": 0.968,
+      "precision": 0.968,
+      "missing": [
+        "nino"
+      ],
+      "extra": [
+        "lino"
+      ],
+      "transcript": "Loin, loin, d'autres enfants voient l'arc aussi, au village voisin, à la mer, à la montagne. Lino comprend. Un arc-en-ciel est un message pour toute la Terre.",
+      "words": [
+        {
+          "w": "Loin,",
+          "s": 0,
+          "e": 400
+        },
+        {
+          "w": "loin,",
+          "s": 580,
+          "e": 840
+        },
+        {
+          "w": "d'autres",
+          "s": 1120,
+          "e": 1300
+        },
+        {
+          "w": "enfants",
+          "s": 1300,
+          "e": 1700
+        },
+        {
+          "w": "voient",
+          "s": 1700,
+          "e": 1980
+        },
+        {
+          "w": "l'arc",
+          "s": 1980,
+          "e": 2240
+        },
+        {
+          "w": "aussi.",
+          "s": 2240,
+          "e": 2560
+        },
+        {
+          "w": "Au",
+          "s": 2840,
+          "e": 3160
+        },
+        {
+          "w": "village",
+          "s": 3160,
+          "e": 3500
+        },
+        {
+          "w": "voisin,",
+          "s": 3500,
+          "e": 3960
+        },
+        {
+          "w": "à",
+          "s": 4140,
+          "e": 4400
+        },
+        {
+          "w": "la",
+          "s": 4400,
+          "e": 4520
+        },
+        {
+          "w": "mer,",
+          "s": 4520,
+          "e": 4860
+        },
+        {
+          "w": "à",
+          "s": 5080,
+          "e": 5160
+        },
+        {
+          "w": "la",
+          "s": 5160,
+          "e": 5300
+        },
+        {
+          "w": "montagne.",
+          "s": 5300,
+          "e": 5740
+        },
+        {
+          "w": "Nino",
+          "s": 5740,
+          "e": 6460
+        },
+        {
+          "w": "comprend",
+          "s": 6460,
+          "e": 6820
+        },
+        {
+          "w": ":",
+          "s": 6820,
+          "e": 7800
+        },
+        {
+          "w": "un",
+          "s": 7800,
+          "e": 8320
+        },
+        {
+          "w": "arc-en-ciel",
+          "s": 8320,
+          "e": 8960
+        },
+        {
+          "w": "est",
+          "s": 8960,
+          "e": 9200
+        },
+        {
+          "w": "un",
+          "s": 9200,
+          "e": 9300
+        },
+        {
+          "w": "message",
+          "s": 9300,
+          "e": 9640
+        },
+        {
+          "w": "pour",
+          "s": 9640,
+          "e": 9860
+        },
+        {
+          "w": "toute",
+          "s": 9860,
+          "e": 10040
+        },
+        {
+          "w": "la",
+          "s": 10040,
+          "e": 10200
+        },
+        {
+          "w": "terre.",
+          "s": 10200,
+          "e": 10420
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "nino_arc/audio/p13.mp3",
+      "durationMs": 11180,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Peu à peu, le soleil bouge, les couleurs s'effacent, doucement, comme un dessin qui s'envole. Lila dit « reviens demain ». Nino promet de faire de son mieux.",
+      "words": [
+        {
+          "w": "Peu",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "à",
+          "s": 180,
+          "e": 300
+        },
+        {
+          "w": "peu,",
+          "s": 300,
+          "e": 480
+        },
+        {
+          "w": "le",
+          "s": 720,
+          "e": 1040
+        },
+        {
+          "w": "soleil",
+          "s": 1040,
+          "e": 1380
+        },
+        {
+          "w": "bouge.",
+          "s": 1380,
+          "e": 1720
+        },
+        {
+          "w": "Les",
+          "s": 2180,
+          "e": 2860
+        },
+        {
+          "w": "couleurs",
+          "s": 2860,
+          "e": 3220
+        },
+        {
+          "w": "s'effacent,",
+          "s": 3220,
+          "e": 3940
+        },
+        {
+          "w": "doucement,",
+          "s": 4080,
+          "e": 4900
+        },
+        {
+          "w": "comme",
+          "s": 5220,
+          "e": 5660
+        },
+        {
+          "w": "un",
+          "s": 5660,
+          "e": 5820
+        },
+        {
+          "w": "dessin",
+          "s": 5820,
+          "e": 6140
+        },
+        {
+          "w": "qui",
+          "s": 6140,
+          "e": 6500
+        },
+        {
+          "w": "s'envole.",
+          "s": 6500,
+          "e": 6960
+        },
+        {
+          "w": "Lila",
+          "s": 7300,
+          "e": 7660
+        },
+        {
+          "w": "dit",
+          "s": 7660,
+          "e": 7880
+        },
+        {
+          "w": ":",
+          "s": 7880,
+          "e": 8050
+        },
+        {
+          "w": "«",
+          "s": 8050,
+          "e": 8220
+        },
+        {
+          "w": "Reviens",
+          "s": 8220,
+          "e": 8520
+        },
+        {
+          "w": "demain",
+          "s": 8520,
+          "e": 8780
+        },
+        {
+          "w": "!",
+          "s": 8780,
+          "e": 9120
+        },
+        {
+          "w": "»",
+          "s": 9120,
+          "e": 9460
+        },
+        {
+          "w": "Nino",
+          "s": 9460,
+          "e": 9780
+        },
+        {
+          "w": "promet",
+          "s": 9780,
+          "e": 10080
+        },
+        {
+          "w": "de",
+          "s": 10080,
+          "e": 10280
+        },
+        {
+          "w": "faire",
+          "s": 10280,
+          "e": 10520
+        },
+        {
+          "w": "de",
+          "s": 10520,
+          "e": 10660
+        },
+        {
+          "w": "son",
+          "s": 10660,
+          "e": 10820
+        },
+        {
+          "w": "mieux.",
+          "s": 10820,
+          "e": 11020
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "nino_arc/audio/p14.mp3",
+      "durationMs": 13035,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Tom trouve une flaque où le ciel se reflète. Il voit encore un bout de rouge et de bleu. Le cadeau reste un peu, dit-il. Nino sourit, la magie continue par terre.",
+      "words": [
+        {
+          "w": "Tom",
+          "s": 0,
+          "e": 380
+        },
+        {
+          "w": "trouve",
+          "s": 380,
+          "e": 1160
+        },
+        {
+          "w": "une",
+          "s": 1160,
+          "e": 1620
+        },
+        {
+          "w": "flaque",
+          "s": 1620,
+          "e": 2180
+        },
+        {
+          "w": "où",
+          "s": 2180,
+          "e": 2700
+        },
+        {
+          "w": "le",
+          "s": 2700,
+          "e": 2880
+        },
+        {
+          "w": "ciel",
+          "s": 2880,
+          "e": 3280
+        },
+        {
+          "w": "se",
+          "s": 3280,
+          "e": 3820
+        },
+        {
+          "w": "reflète.",
+          "s": 3820,
+          "e": 4480
+        },
+        {
+          "w": "Il",
+          "s": 4700,
+          "e": 5020
+        },
+        {
+          "w": "voit",
+          "s": 5020,
+          "e": 5220
+        },
+        {
+          "w": "encore",
+          "s": 5220,
+          "e": 5680
+        },
+        {
+          "w": "un",
+          "s": 5680,
+          "e": 6100
+        },
+        {
+          "w": "bout",
+          "s": 6100,
+          "e": 6260
+        },
+        {
+          "w": "de",
+          "s": 6260,
+          "e": 6420
+        },
+        {
+          "w": "rouge",
+          "s": 6420,
+          "e": 6720
+        },
+        {
+          "w": "et",
+          "s": 6720,
+          "e": 6900
+        },
+        {
+          "w": "de",
+          "s": 6900,
+          "e": 7060
+        },
+        {
+          "w": "bleu.",
+          "s": 7060,
+          "e": 7360
+        },
+        {
+          "w": "«",
+          "s": 7360,
+          "e": 7520
+        },
+        {
+          "w": "Le",
+          "s": 7520,
+          "e": 7900
+        },
+        {
+          "w": "cadeau",
+          "s": 7900,
+          "e": 8280
+        },
+        {
+          "w": "reste",
+          "s": 8280,
+          "e": 8520
+        },
+        {
+          "w": "un",
+          "s": 8520,
+          "e": 8720
+        },
+        {
+          "w": "peu",
+          "s": 8720,
+          "e": 8900
+        },
+        {
+          "w": "»,",
+          "s": 8900,
+          "e": 9020
+        },
+        {
+          "w": "dit-il.",
+          "s": 9020,
+          "e": 9420
+        },
+        {
+          "w": "Nino",
+          "s": 9800,
+          "e": 10220
+        },
+        {
+          "w": "sourit",
+          "s": 10220,
+          "e": 10660
+        },
+        {
+          "w": ":",
+          "s": 10660,
+          "e": 11000
+        },
+        {
+          "w": "la",
+          "s": 11000,
+          "e": 11180
+        },
+        {
+          "w": "magie",
+          "s": 11180,
+          "e": 11620
+        },
+        {
+          "w": "continue",
+          "s": 11620,
+          "e": 12200
+        },
+        {
+          "w": "par",
+          "s": 12200,
+          "e": 12460
+        },
+        {
+          "w": "terre.",
+          "s": 12460,
+          "e": 12720
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "nino_arc/audio/p15.mp3",
+      "durationMs": 9091,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "La maîtresse lit une histoire. Après la pluie, la lumière et l'eau font des merveilles. Nino écoute depuis la fenêtre. Il se reconnaît dans le livre.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "maîtresse",
+          "s": 140,
+          "e": 660
+        },
+        {
+          "w": "lit",
+          "s": 660,
+          "e": 960
+        },
+        {
+          "w": "une",
+          "s": 960,
+          "e": 1220
+        },
+        {
+          "w": "histoire",
+          "s": 1220,
+          "e": 1660
+        },
+        {
+          "w": ":",
+          "s": 1660,
+          "e": 2000
+        },
+        {
+          "w": "après",
+          "s": 2000,
+          "e": 2540
+        },
+        {
+          "w": "la",
+          "s": 2540,
+          "e": 2720
+        },
+        {
+          "w": "pluie,",
+          "s": 2720,
+          "e": 3080
+        },
+        {
+          "w": "la",
+          "s": 3260,
+          "e": 3560
+        },
+        {
+          "w": "lumière",
+          "s": 3560,
+          "e": 3900
+        },
+        {
+          "w": "et",
+          "s": 3900,
+          "e": 4080
+        },
+        {
+          "w": "l'eau",
+          "s": 4080,
+          "e": 4220
+        },
+        {
+          "w": "font",
+          "s": 4220,
+          "e": 4400
+        },
+        {
+          "w": "des",
+          "s": 4400,
+          "e": 4560
+        },
+        {
+          "w": "merveilles.",
+          "s": 4560,
+          "e": 5040
+        },
+        {
+          "w": "Nino",
+          "s": 5600,
+          "e": 5880
+        },
+        {
+          "w": "écoute",
+          "s": 5880,
+          "e": 6300
+        },
+        {
+          "w": "depuis",
+          "s": 6300,
+          "e": 6600
+        },
+        {
+          "w": "la",
+          "s": 6600,
+          "e": 6800
+        },
+        {
+          "w": "fenêtre.",
+          "s": 6800,
+          "e": 7220
+        },
+        {
+          "w": "Il",
+          "s": 7380,
+          "e": 7700
+        },
+        {
+          "w": "se",
+          "s": 7700,
+          "e": 7860
+        },
+        {
+          "w": "reconnaît",
+          "s": 7860,
+          "e": 8300
+        },
+        {
+          "w": "dans",
+          "s": 8300,
+          "e": 8440
+        },
+        {
+          "w": "le",
+          "s": 8440,
+          "e": 8580
+        },
+        {
+          "w": "livre.",
+          "s": 8580,
+          "e": 8880
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "nino_arc/audio/p16.mp3",
+      "durationMs": 8934,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Dans le jardin, les fleurs lèvent la tête, encore mouillée. Elles ont soif de soleil maintenant. Nino sait qu'il pleuvra encore un jour et qu'un nouvel arc naîtra.",
+      "words": [
+        {
+          "w": "Dans",
+          "s": 0,
+          "e": 200
+        },
+        {
+          "w": "le",
+          "s": 200,
+          "e": 340
+        },
+        {
+          "w": "jardin,",
+          "s": 340,
+          "e": 680
+        },
+        {
+          "w": "les",
+          "s": 840,
+          "e": 1200
+        },
+        {
+          "w": "fleurs",
+          "s": 1200,
+          "e": 1520
+        },
+        {
+          "w": "lèvent",
+          "s": 1520,
+          "e": 1800
+        },
+        {
+          "w": "la",
+          "s": 1800,
+          "e": 1940
+        },
+        {
+          "w": "tête,",
+          "s": 1940,
+          "e": 2240
+        },
+        {
+          "w": "encore",
+          "s": 2400,
+          "e": 2720
+        },
+        {
+          "w": "mouillées.",
+          "s": 2720,
+          "e": 3120
+        },
+        {
+          "w": "Elles",
+          "s": 3340,
+          "e": 3820
+        },
+        {
+          "w": "ont",
+          "s": 3820,
+          "e": 3900
+        },
+        {
+          "w": "soif",
+          "s": 3900,
+          "e": 4260
+        },
+        {
+          "w": "de",
+          "s": 4260,
+          "e": 4380
+        },
+        {
+          "w": "soleil",
+          "s": 4380,
+          "e": 4780
+        },
+        {
+          "w": "maintenant.",
+          "s": 4780,
+          "e": 5120
+        },
+        {
+          "w": "Nino",
+          "s": 5560,
+          "e": 5820
+        },
+        {
+          "w": "sait",
+          "s": 5820,
+          "e": 5960
+        },
+        {
+          "w": "qu'il",
+          "s": 5960,
+          "e": 6200
+        },
+        {
+          "w": "pleuvra",
+          "s": 6200,
+          "e": 6560
+        },
+        {
+          "w": "encore",
+          "s": 6560,
+          "e": 6820
+        },
+        {
+          "w": "un",
+          "s": 6820,
+          "e": 7020
+        },
+        {
+          "w": "jour.",
+          "s": 7020,
+          "e": 7240
+        },
+        {
+          "w": "Et",
+          "s": 7240,
+          "e": 7620
+        },
+        {
+          "w": "qu'un",
+          "s": 7620,
+          "e": 7800
+        },
+        {
+          "w": "nouvel",
+          "s": 7800,
+          "e": 8060
+        },
+        {
+          "w": "arc",
+          "s": 8060,
+          "e": 8340
+        },
+        {
+          "w": "naîtra.",
+          "s": 8340,
+          "e": 8720
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "nino_arc/audio/p17.mp3",
+      "durationMs": 10527,
+      "matchRatio": 1.0,
+      "precision": 0.962,
+      "missing": [],
+      "extra": [
+        "en"
+      ],
+      "transcript": "Nuée en tour, Nino, tu as bien travaillé. Pluie, vent, lumière, tu connais le ciel maintenant. Nino rougite, blanc et rose comme les nuages du soir.",
+      "words": [
+        {
+          "w": "Nuée",
+          "s": 0,
+          "e": 360
+        },
+        {
+          "w": "entoure",
+          "s": 600,
+          "e": 820
+        },
+        {
+          "w": "Nino.",
+          "s": 980,
+          "e": 1280
+        },
+        {
+          "w": "«",
+          "s": 1280,
+          "e": 1660
+        },
+        {
+          "w": "Tu",
+          "s": 1660,
+          "e": 1820
+        },
+        {
+          "w": "as",
+          "s": 1820,
+          "e": 1980
+        },
+        {
+          "w": "bien",
+          "s": 1980,
+          "e": 2240
+        },
+        {
+          "w": "travaillé.",
+          "s": 2240,
+          "e": 2920
+        },
+        {
+          "w": "Pluie,",
+          "s": 3240,
+          "e": 3760
+        },
+        {
+          "w": "vent,",
+          "s": 3920,
+          "e": 4100
+        },
+        {
+          "w": "lumière",
+          "s": 4320,
+          "e": 4760
+        },
+        {
+          "w": ":",
+          "s": 4760,
+          "e": 5080
+        },
+        {
+          "w": "tu",
+          "s": 5080,
+          "e": 5200
+        },
+        {
+          "w": "connais",
+          "s": 5200,
+          "e": 5420
+        },
+        {
+          "w": "le",
+          "s": 5420,
+          "e": 5600
+        },
+        {
+          "w": "ciel",
+          "s": 5600,
+          "e": 5860
+        },
+        {
+          "w": "maintenant.",
+          "s": 5860,
+          "e": 6260
+        },
+        {
+          "w": "»",
+          "s": 6260,
+          "e": 6740
+        },
+        {
+          "w": "Nino",
+          "s": 6740,
+          "e": 7260
+        },
+        {
+          "w": "rougit,",
+          "s": 7260,
+          "e": 7840
+        },
+        {
+          "w": "blanc",
+          "s": 8200,
+          "e": 8360
+        },
+        {
+          "w": "et",
+          "s": 8360,
+          "e": 8660
+        },
+        {
+          "w": "rose",
+          "s": 8660,
+          "e": 9020
+        },
+        {
+          "w": "comme",
+          "s": 9020,
+          "e": 9260
+        },
+        {
+          "w": "les",
+          "s": 9260,
+          "e": 9420
+        },
+        {
+          "w": "nuages",
+          "s": 9420,
+          "e": 9780
+        },
+        {
+          "w": "du",
+          "s": 9780,
+          "e": 9920
+        },
+        {
+          "w": "soir.",
+          "s": 9920,
+          "e": 10260
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "nino_arc/audio/p18.mp3",
+      "durationMs": 10475,
+      "matchRatio": 0.933,
+      "precision": 1.0,
+      "missing": [
+        "une",
+        "priere"
+      ],
+      "extra": [],
+      "transcript": "Lila murmure douce, merci pour les couleurs. Tom ajoute, et pour la pluie d'hier, Nino entend tout. Il sait que son travail a rendu les enfants heureux.",
+      "words": [
+        {
+          "w": "Lila",
+          "s": 0,
+          "e": 340
+        },
+        {
+          "w": "murmure",
+          "s": 340,
+          "e": 1280
+        },
+        {
+          "w": "une",
+          "s": 1280,
+          "e": 1340
+        },
+        {
+          "w": "prière",
+          "s": 1340,
+          "e": 1400
+        },
+        {
+          "w": "douce",
+          "s": 1340,
+          "e": 1560
+        },
+        {
+          "w": ":",
+          "s": 1560,
+          "e": 1650
+        },
+        {
+          "w": "«",
+          "s": 1650,
+          "e": 1740
+        },
+        {
+          "w": "Merci",
+          "s": 1740,
+          "e": 2260
+        },
+        {
+          "w": "pour",
+          "s": 2260,
+          "e": 2500
+        },
+        {
+          "w": "les",
+          "s": 2500,
+          "e": 2620
+        },
+        {
+          "w": "couleurs.",
+          "s": 2620,
+          "e": 3060
+        },
+        {
+          "w": "»",
+          "s": 3060,
+          "e": 3260
+        },
+        {
+          "w": "Tom",
+          "s": 3260,
+          "e": 3680
+        },
+        {
+          "w": "ajoute",
+          "s": 3680,
+          "e": 4140
+        },
+        {
+          "w": ":",
+          "s": 4140,
+          "e": 4340
+        },
+        {
+          "w": "«",
+          "s": 4340,
+          "e": 4540
+        },
+        {
+          "w": "Et",
+          "s": 4540,
+          "e": 4620
+        },
+        {
+          "w": "pour",
+          "s": 4620,
+          "e": 4820
+        },
+        {
+          "w": "la",
+          "s": 4820,
+          "e": 4980
+        },
+        {
+          "w": "pluie",
+          "s": 4980,
+          "e": 5280
+        },
+        {
+          "w": "d'hier.",
+          "s": 5280,
+          "e": 5660
+        },
+        {
+          "w": "»",
+          "s": 5660,
+          "e": 6280
+        },
+        {
+          "w": "Nino",
+          "s": 6280,
+          "e": 6600
+        },
+        {
+          "w": "entend",
+          "s": 6600,
+          "e": 6960
+        },
+        {
+          "w": "tout.",
+          "s": 6960,
+          "e": 7220
+        },
+        {
+          "w": "Il",
+          "s": 7480,
+          "e": 7860
+        },
+        {
+          "w": "sait",
+          "s": 7860,
+          "e": 8040
+        },
+        {
+          "w": "que",
+          "s": 8040,
+          "e": 8180
+        },
+        {
+          "w": "son",
+          "s": 8180,
+          "e": 8340
+        },
+        {
+          "w": "travail",
+          "s": 8340,
+          "e": 8680
+        },
+        {
+          "w": "a",
+          "s": 8680,
+          "e": 8820
+        },
+        {
+          "w": "rendu",
+          "s": 8820,
+          "e": 9140
+        },
+        {
+          "w": "les",
+          "s": 9140,
+          "e": 9280
+        },
+        {
+          "w": "enfants",
+          "s": 9280,
+          "e": 9640
+        },
+        {
+          "w": "heureux.",
+          "s": 9640,
+          "e": 10280
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "nino_arc/audio/p19.mp3",
+      "durationMs": 10867,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le soir, une fine bande de couleurs reste à l'horizon. Les étoiles arrivent une à une. Nino se couche, fatigué mais heureux. Demain est un autre jour de ciel.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "soir,",
+          "s": 160,
+          "e": 560
+        },
+        {
+          "w": "une",
+          "s": 920,
+          "e": 1080
+        },
+        {
+          "w": "fine",
+          "s": 1080,
+          "e": 1320
+        },
+        {
+          "w": "bande",
+          "s": 1320,
+          "e": 1520
+        },
+        {
+          "w": "de",
+          "s": 1520,
+          "e": 1660
+        },
+        {
+          "w": "couleur",
+          "s": 1660,
+          "e": 2040
+        },
+        {
+          "w": "reste",
+          "s": 2040,
+          "e": 2300
+        },
+        {
+          "w": "à",
+          "s": 2300,
+          "e": 2400
+        },
+        {
+          "w": "l'horizon.",
+          "s": 2400,
+          "e": 2820
+        },
+        {
+          "w": "Les",
+          "s": 2980,
+          "e": 3400
+        },
+        {
+          "w": "étoiles",
+          "s": 3400,
+          "e": 3840
+        },
+        {
+          "w": "arrivent",
+          "s": 3840,
+          "e": 4520
+        },
+        {
+          "w": "une",
+          "s": 4520,
+          "e": 5020
+        },
+        {
+          "w": "à",
+          "s": 5020,
+          "e": 5280
+        },
+        {
+          "w": "une.",
+          "s": 5280,
+          "e": 5540
+        },
+        {
+          "w": "Nino",
+          "s": 6060,
+          "e": 6320
+        },
+        {
+          "w": "se",
+          "s": 6320,
+          "e": 6480
+        },
+        {
+          "w": "couche,",
+          "s": 6480,
+          "e": 6880
+        },
+        {
+          "w": "fatigué",
+          "s": 7520,
+          "e": 7940
+        },
+        {
+          "w": "mais",
+          "s": 7940,
+          "e": 8040
+        },
+        {
+          "w": "heureux.",
+          "s": 8040,
+          "e": 8460
+        },
+        {
+          "w": "Demain",
+          "s": 8880,
+          "e": 9400
+        },
+        {
+          "w": "est",
+          "s": 9400,
+          "e": 9560
+        },
+        {
+          "w": "un",
+          "s": 9560,
+          "e": 9680
+        },
+        {
+          "w": "autre",
+          "s": 9680,
+          "e": 9900
+        },
+        {
+          "w": "jour",
+          "s": 9900,
+          "e": 10140
+        },
+        {
+          "w": "de",
+          "s": 10140,
+          "e": 10320
+        },
+        {
+          "w": "ciel.",
+          "s": 10320,
+          "e": 10600
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "nino_arc/audio/p20.mp3",
+      "durationMs": 13584,
+      "matchRatio": 0.913,
+      "precision": 0.913,
+      "missing": [
+        "ferme",
+        "sept"
+      ],
+      "extra": [
+        "fermait",
+        "cette"
+      ],
+      "transcript": "Nino fermait les yeux, il rêve de cette couleur qui danse autour de lui. Rouge, orange, jaune, vert, bleu, indigo, violette, mots magiques.",
+      "words": [
+        {
+          "w": "Nino",
+          "s": 0,
+          "e": 360
+        },
+        {
+          "w": "ferme",
+          "s": 360,
+          "e": 700
+        },
+        {
+          "w": "les",
+          "s": 700,
+          "e": 860
+        },
+        {
+          "w": "yeux.",
+          "s": 860,
+          "e": 1080
+        },
+        {
+          "w": "Il",
+          "s": 1440,
+          "e": 1880
+        },
+        {
+          "w": "rêve",
+          "s": 1880,
+          "e": 2160
+        },
+        {
+          "w": "de",
+          "s": 2160,
+          "e": 2300
+        },
+        {
+          "w": "sept",
+          "s": 2300,
+          "e": 2500
+        },
+        {
+          "w": "couleurs",
+          "s": 2500,
+          "e": 2860
+        },
+        {
+          "w": "qui",
+          "s": 2860,
+          "e": 3060
+        },
+        {
+          "w": "dansent",
+          "s": 3060,
+          "e": 3360
+        },
+        {
+          "w": "autour",
+          "s": 3360,
+          "e": 3560
+        },
+        {
+          "w": "de",
+          "s": 3560,
+          "e": 3700
+        },
+        {
+          "w": "lui.",
+          "s": 3700,
+          "e": 3920
+        },
+        {
+          "w": "Rouge,",
+          "s": 4340,
+          "e": 5060
+        },
+        {
+          "w": "orange,",
+          "s": 5300,
+          "e": 5760
+        },
+        {
+          "w": "jaune,",
+          "s": 6280,
+          "e": 6800
+        },
+        {
+          "w": "vert,",
+          "s": 7180,
+          "e": 7720
+        },
+        {
+          "w": "bleu,",
+          "s": 8300,
+          "e": 8720
+        },
+        {
+          "w": "indigo,",
+          "s": 9220,
+          "e": 9780
+        },
+        {
+          "w": "violet…",
+          "s": 10380,
+          "e": 10920
+        },
+        {
+          "w": "Mot",
+          "s": 11780,
+          "e": 11960
+        },
+        {
+          "w": "magique…",
+          "s": 11960,
+          "e": 12660
+        }
+      ]
+    }
+  ]
+}

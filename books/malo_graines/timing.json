@@ -1,0 +1,820 @@
+{
+  "bookId": "ms_malo_graines",
+  "language": "fr",
+  "title": "Malo plante des graines",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "malo_graines/audio/p01.mp3",
+      "durationMs": 9587,
+      "matchRatio": 0.957,
+      "precision": 0.957,
+      "missing": [
+        "escargot"
+      ],
+      "extra": [
+        "excargot"
+      ],
+      "transcript": "Malo, l'excargot, glisse jusqu'au jardin. L'air sent la terre mouillée. Grand-père, hibou, lui tend un sachet, voici des graines.",
+      "words": [
+        {
+          "w": "Malo",
+          "s": 0,
+          "e": 400
+        },
+        {
+          "w": "l'escargot",
+          "s": 600,
+          "e": 700
+        },
+        {
+          "w": "glisse",
+          "s": 1480,
+          "e": 2000
+        },
+        {
+          "w": "jusqu'au",
+          "s": 2000,
+          "e": 2560
+        },
+        {
+          "w": "jardin.",
+          "s": 2560,
+          "e": 3020
+        },
+        {
+          "w": "L'air",
+          "s": 3380,
+          "e": 4120
+        },
+        {
+          "w": "sent",
+          "s": 4120,
+          "e": 4500
+        },
+        {
+          "w": "la",
+          "s": 4500,
+          "e": 4640
+        },
+        {
+          "w": "terre",
+          "s": 4640,
+          "e": 4960
+        },
+        {
+          "w": "mouillée.",
+          "s": 4960,
+          "e": 5520
+        },
+        {
+          "w": "Grand-père",
+          "s": 5900,
+          "e": 6500
+        },
+        {
+          "w": "Hibou",
+          "s": 6720,
+          "e": 7000
+        },
+        {
+          "w": "lui",
+          "s": 7300,
+          "e": 7400
+        },
+        {
+          "w": "tend",
+          "s": 7400,
+          "e": 7540
+        },
+        {
+          "w": "un",
+          "s": 7540,
+          "e": 7720
+        },
+        {
+          "w": "sachet",
+          "s": 7720,
+          "e": 8120
+        },
+        {
+          "w": ":",
+          "s": 8120,
+          "e": 8260
+        },
+        {
+          "w": "«",
+          "s": 8260,
+          "e": 8400
+        },
+        {
+          "w": "Voici",
+          "s": 8400,
+          "e": 8760
+        },
+        {
+          "w": "des",
+          "s": 8760,
+          "e": 8920
+        },
+        {
+          "w": "graines.",
+          "s": 8920,
+          "e": 9320
+        },
+        {
+          "w": "»",
+          "s": 9320,
+          "e": 9587
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "malo_graines/audio/p02.mp3",
+      "durationMs": 8777,
+      "matchRatio": 0.944,
+      "precision": 0.944,
+      "missing": [
+        "dorment"
+      ],
+      "extra": [
+        "dormant"
+      ],
+      "transcript": "Malou regarde. Des graines rondes, des graines plates, des graines noires. Il les écoute. Silence. Elles dormant encore.",
+      "words": [
+        {
+          "w": "Malo",
+          "s": 0,
+          "e": 440
+        },
+        {
+          "w": "regarde",
+          "s": 440,
+          "e": 920
+        },
+        {
+          "w": ":",
+          "s": 920,
+          "e": 1160
+        },
+        {
+          "w": "des",
+          "s": 1160,
+          "e": 1600
+        },
+        {
+          "w": "graines",
+          "s": 1600,
+          "e": 1900
+        },
+        {
+          "w": "rondes,",
+          "s": 1900,
+          "e": 2320
+        },
+        {
+          "w": "des",
+          "s": 2440,
+          "e": 2640
+        },
+        {
+          "w": "graines",
+          "s": 2640,
+          "e": 2940
+        },
+        {
+          "w": "plates,",
+          "s": 2940,
+          "e": 3300
+        },
+        {
+          "w": "des",
+          "s": 3640,
+          "e": 3780
+        },
+        {
+          "w": "graines",
+          "s": 3780,
+          "e": 4120
+        },
+        {
+          "w": "noires.",
+          "s": 4120,
+          "e": 4500
+        },
+        {
+          "w": "Il",
+          "s": 4720,
+          "e": 5080
+        },
+        {
+          "w": "les",
+          "s": 5080,
+          "e": 5300
+        },
+        {
+          "w": "écoute…",
+          "s": 5300,
+          "e": 5720
+        },
+        {
+          "w": "silence.",
+          "s": 6060,
+          "e": 6760
+        },
+        {
+          "w": "Elles",
+          "s": 7180,
+          "e": 7580
+        },
+        {
+          "w": "dorment",
+          "s": 7580,
+          "e": 7920
+        },
+        {
+          "w": "encore.",
+          "s": 7920,
+          "e": 8360
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "malo_graines/audio/p03.mp3",
+      "durationMs": 6217,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Il touche la terre, elle est fraîche et un peu collante. On creuse un petit trou, dit grand-père.",
+      "words": [
+        {
+          "w": "Il",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "touche",
+          "s": 120,
+          "e": 480
+        },
+        {
+          "w": "la",
+          "s": 480,
+          "e": 680
+        },
+        {
+          "w": "terre",
+          "s": 680,
+          "e": 1080
+        },
+        {
+          "w": ":",
+          "s": 1080,
+          "e": 1300
+        },
+        {
+          "w": "elle",
+          "s": 1300,
+          "e": 1680
+        },
+        {
+          "w": "est",
+          "s": 1680,
+          "e": 1840
+        },
+        {
+          "w": "fraîche",
+          "s": 1840,
+          "e": 2300
+        },
+        {
+          "w": "et",
+          "s": 2300,
+          "e": 2540
+        },
+        {
+          "w": "un",
+          "s": 2540,
+          "e": 2680
+        },
+        {
+          "w": "peu",
+          "s": 2680,
+          "e": 2780
+        },
+        {
+          "w": "collante.",
+          "s": 2780,
+          "e": 3260
+        },
+        {
+          "w": "«",
+          "s": 3260,
+          "e": 3540
+        },
+        {
+          "w": "On",
+          "s": 3540,
+          "e": 3900
+        },
+        {
+          "w": "creuse",
+          "s": 3900,
+          "e": 4220
+        },
+        {
+          "w": "un",
+          "s": 4220,
+          "e": 4420
+        },
+        {
+          "w": "petit",
+          "s": 4420,
+          "e": 4660
+        },
+        {
+          "w": "trou",
+          "s": 4660,
+          "e": 4920
+        },
+        {
+          "w": "»,",
+          "s": 4920,
+          "e": 5200
+        },
+        {
+          "w": "dit",
+          "s": 5200,
+          "e": 5400
+        },
+        {
+          "w": "Grand-père.",
+          "s": 5400,
+          "e": 5960
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "malo_graines/audio/p04.mp3",
+      "durationMs": 6113,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Une graine, puis une autre, Malo les pose doucement, il les couvre comme une couette brune.",
+      "words": [
+        {
+          "w": "Une",
+          "s": 0,
+          "e": 200
+        },
+        {
+          "w": "graine,",
+          "s": 200,
+          "e": 660
+        },
+        {
+          "w": "puis",
+          "s": 880,
+          "e": 1020
+        },
+        {
+          "w": "une",
+          "s": 1020,
+          "e": 1200
+        },
+        {
+          "w": "autre.",
+          "s": 1200,
+          "e": 1400
+        },
+        {
+          "w": "Malo",
+          "s": 2060,
+          "e": 2340
+        },
+        {
+          "w": "les",
+          "s": 2340,
+          "e": 2500
+        },
+        {
+          "w": "pose",
+          "s": 2500,
+          "e": 2680
+        },
+        {
+          "w": "doucement.",
+          "s": 2680,
+          "e": 3140
+        },
+        {
+          "w": "Il",
+          "s": 3640,
+          "e": 4340
+        },
+        {
+          "w": "les",
+          "s": 4340,
+          "e": 4520
+        },
+        {
+          "w": "couvre",
+          "s": 4520,
+          "e": 4900
+        },
+        {
+          "w": "comme",
+          "s": 4900,
+          "e": 5180
+        },
+        {
+          "w": "une",
+          "s": 5180,
+          "e": 5320
+        },
+        {
+          "w": "couette",
+          "s": 5320,
+          "e": 5580
+        },
+        {
+          "w": "brune.",
+          "s": 5580,
+          "e": 5940
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "malo_graines/audio/p05.mp3",
+      "durationMs": 7706,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Il renifle, odeur de feuilles, de menthe, de soleil, cinq sens pour découvrir le jardin.",
+      "words": [
+        {
+          "w": "Il",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "renifle",
+          "s": 180,
+          "e": 920
+        },
+        {
+          "w": ":",
+          "s": 920,
+          "e": 1060
+        },
+        {
+          "w": "odeur",
+          "s": 1060,
+          "e": 1960
+        },
+        {
+          "w": "de",
+          "s": 1960,
+          "e": 2140
+        },
+        {
+          "w": "feuilles,",
+          "s": 2140,
+          "e": 2700
+        },
+        {
+          "w": "de",
+          "s": 2920,
+          "e": 3100
+        },
+        {
+          "w": "menthe,",
+          "s": 3100,
+          "e": 3740
+        },
+        {
+          "w": "de",
+          "s": 3980,
+          "e": 4080
+        },
+        {
+          "w": "soleil.",
+          "s": 4080,
+          "e": 4760
+        },
+        {
+          "w": "Cinq",
+          "s": 5380,
+          "e": 5580
+        },
+        {
+          "w": "sens",
+          "s": 5580,
+          "e": 5900
+        },
+        {
+          "w": "pour",
+          "s": 5900,
+          "e": 6200
+        },
+        {
+          "w": "découvrir",
+          "s": 6200,
+          "e": 6720
+        },
+        {
+          "w": "le",
+          "s": 6720,
+          "e": 6980
+        },
+        {
+          "w": "jardin",
+          "s": 6980,
+          "e": 7480
+        },
+        {
+          "w": "!",
+          "s": 7480,
+          "e": 7706
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "malo_graines/audio/p06.mp3",
+      "durationMs": 6426,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Grand-père plante une petite pancarte « Patience ». Malo dessine une goutte d'eau dessus.",
+      "words": [
+        {
+          "w": "Grand-père",
+          "s": 0,
+          "e": 740
+        },
+        {
+          "w": "plante",
+          "s": 740,
+          "e": 1060
+        },
+        {
+          "w": "une",
+          "s": 1060,
+          "e": 1300
+        },
+        {
+          "w": "petite",
+          "s": 1300,
+          "e": 1660
+        },
+        {
+          "w": "pancarte",
+          "s": 1660,
+          "e": 2400
+        },
+        {
+          "w": ":",
+          "s": 2400,
+          "e": 2550
+        },
+        {
+          "w": "«",
+          "s": 2550,
+          "e": 2700
+        },
+        {
+          "w": "Patience.",
+          "s": 2700,
+          "e": 3320
+        },
+        {
+          "w": "»",
+          "s": 3320,
+          "e": 4300
+        },
+        {
+          "w": "Malo",
+          "s": 4300,
+          "e": 4820
+        },
+        {
+          "w": "dessine",
+          "s": 4820,
+          "e": 5260
+        },
+        {
+          "w": "une",
+          "s": 5260,
+          "e": 5420
+        },
+        {
+          "w": "goutte",
+          "s": 5420,
+          "e": 5700
+        },
+        {
+          "w": "d'eau",
+          "s": 5700,
+          "e": 5860
+        },
+        {
+          "w": "dessus.",
+          "s": 5860,
+          "e": 6180
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "malo_graines/audio/p07.mp3",
+      "durationMs": 5799,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Un verre de terre passe. Bonjour, je travaille sous la terre. Malo le salue poliment.",
+      "words": [
+        {
+          "w": "Un",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "ver",
+          "s": 180,
+          "e": 400
+        },
+        {
+          "w": "de",
+          "s": 400,
+          "e": 480
+        },
+        {
+          "w": "terre",
+          "s": 480,
+          "e": 660
+        },
+        {
+          "w": "passe",
+          "s": 660,
+          "e": 1040
+        },
+        {
+          "w": ":",
+          "s": 1040,
+          "e": 1140
+        },
+        {
+          "w": "«",
+          "s": 1140,
+          "e": 1240
+        },
+        {
+          "w": "Bonjour",
+          "s": 1240,
+          "e": 1660
+        },
+        {
+          "w": "!",
+          "s": 1660,
+          "e": 2020
+        },
+        {
+          "w": "Je",
+          "s": 2020,
+          "e": 2320
+        },
+        {
+          "w": "travaille",
+          "s": 2320,
+          "e": 2740
+        },
+        {
+          "w": "sous",
+          "s": 2740,
+          "e": 2960
+        },
+        {
+          "w": "la",
+          "s": 2960,
+          "e": 3160
+        },
+        {
+          "w": "terre.",
+          "s": 3160,
+          "e": 3440
+        },
+        {
+          "w": "»",
+          "s": 3440,
+          "e": 3980
+        },
+        {
+          "w": "Malo",
+          "s": 3980,
+          "e": 4380
+        },
+        {
+          "w": "le",
+          "s": 4380,
+          "e": 4800
+        },
+        {
+          "w": "salue",
+          "s": 4800,
+          "e": 5120
+        },
+        {
+          "w": "poliment.",
+          "s": 5120,
+          "e": 5540
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "malo_graines/audio/p08.mp3",
+      "durationMs": 5329,
+      "matchRatio": 1.0,
+      "precision": 0.923,
+      "missing": [],
+      "extra": [
+        "au"
+      ],
+      "transcript": "Le soir, mal au rêve de tige verte. Demain, on attendra. Mot magique.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "soir,",
+          "s": 160,
+          "e": 580
+        },
+        {
+          "w": "Malo",
+          "s": 780,
+          "e": 920
+        },
+        {
+          "w": "rêve",
+          "s": 1100,
+          "e": 1360
+        },
+        {
+          "w": "de",
+          "s": 1360,
+          "e": 1560
+        },
+        {
+          "w": "tiges",
+          "s": 1560,
+          "e": 1820
+        },
+        {
+          "w": "vertes.",
+          "s": 1820,
+          "e": 2140
+        },
+        {
+          "w": "Demain,",
+          "s": 2680,
+          "e": 3200
+        },
+        {
+          "w": "on",
+          "s": 3280,
+          "e": 3440
+        },
+        {
+          "w": "attendra.",
+          "s": 3440,
+          "e": 4020
+        },
+        {
+          "w": "Mot",
+          "s": 4280,
+          "e": 4620
+        },
+        {
+          "w": "magique…",
+          "s": 4620,
+          "e": 5100
+        }
+      ]
+    }
+  ]
+}

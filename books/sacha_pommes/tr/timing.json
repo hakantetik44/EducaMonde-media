@@ -1,0 +1,556 @@
+{
+  "bookId": "ms_sacha_pommes",
+  "language": "tr",
+  "title": "Sacha Elmaları Sayıyor",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "sacha_pommes/tr/audio/p01.mp3",
+      "durationMs": 12225,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sacha",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "meyve",
+          "s": 704,
+          "e": 1081
+        },
+        {
+          "w": "bahçesine",
+          "s": 1081,
+          "e": 1764
+        },
+        {
+          "w": "girer.",
+          "s": 1765,
+          "e": 2215
+        },
+        {
+          "w": "Elmalar",
+          "s": 3459,
+          "e": 4040
+        },
+        {
+          "w": "kırmızıdır.",
+          "s": 4055,
+          "e": 4839
+        },
+        {
+          "w": "Yeşil",
+          "s": 6017,
+          "e": 6467
+        },
+        {
+          "w": "yeleğinin",
+          "s": 6468,
+          "e": 7049
+        },
+        {
+          "w": "düğmeleri",
+          "s": 7049,
+          "e": 7674
+        },
+        {
+          "w": "iliklidir.",
+          "s": 7674,
+          "e": 8371
+        },
+        {
+          "w": "\"Sayacağım,\"",
+          "s": 9578,
+          "e": 10391
+        },
+        {
+          "w": "der.",
+          "s": 10552,
+          "e": 10988
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "sacha_pommes/tr/audio/p02.mp3",
+      "durationMs": 9143,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yerde",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "bir",
+          "s": 587,
+          "e": 775
+        },
+        {
+          "w": "elma",
+          "s": 776,
+          "e": 1124
+        },
+        {
+          "w": "var.",
+          "s": 1125,
+          "e": 1430
+        },
+        {
+          "w": "Sacha",
+          "s": 2688,
+          "e": 3283
+        },
+        {
+          "w": "onu",
+          "s": 3343,
+          "e": 3619
+        },
+        {
+          "w": "alır.",
+          "s": 3619,
+          "e": 4040
+        },
+        {
+          "w": "\"Bir.\"",
+          "s": 5247,
+          "e": 5624
+        },
+        {
+          "w": "Sepete",
+          "s": 6787,
+          "e": 7339
+        },
+        {
+          "w": "koyar.",
+          "s": 7354,
+          "e": 7833
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "sacha_pommes/tr/audio/p03.mp3",
+      "durationMs": 10736,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İki,",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "üç.",
+          "s": 675,
+          "e": 849
+        },
+        {
+          "w": "Sacha",
+          "s": 2136,
+          "e": 2644
+        },
+        {
+          "w": "hata",
+          "s": 2645,
+          "e": 2993
+        },
+        {
+          "w": "yapmamak",
+          "s": 3023,
+          "e": 3575
+        },
+        {
+          "w": "için",
+          "s": 3590,
+          "e": 3924
+        },
+        {
+          "w": "parmaklarını",
+          "s": 3924,
+          "e": 4737
+        },
+        {
+          "w": "kaldırır.",
+          "s": 4738,
+          "e": 5421
+        },
+        {
+          "w": "Dört.",
+          "s": 6627,
+          "e": 7048
+        },
+        {
+          "w": "Sepet",
+          "s": 8270,
+          "e": 8735
+        },
+        {
+          "w": "ağırlaşır.",
+          "s": 8735,
+          "e": 9519
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "sacha_pommes/tr/audio/p04.mp3",
+      "durationMs": 10344,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Beş",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "elma.",
+          "s": 471,
+          "e": 921
+        },
+        {
+          "w": "Sacha",
+          "s": 2151,
+          "e": 2688
+        },
+        {
+          "w": "durur.",
+          "s": 2703,
+          "e": 3109
+        },
+        {
+          "w": "\"Atıştırmalık",
+          "s": 4316,
+          "e": 5086
+        },
+        {
+          "w": "için",
+          "s": 5101,
+          "e": 5435
+        },
+        {
+          "w": "beş",
+          "s": 5436,
+          "e": 5813
+        },
+        {
+          "w": "yeter.\"",
+          "s": 5813,
+          "e": 6307
+        },
+        {
+          "w": "Bütün",
+          "s": 7543,
+          "e": 7949
+        },
+        {
+          "w": "ağacı",
+          "s": 7965,
+          "e": 8342
+        },
+        {
+          "w": "toplamaz.",
+          "s": 8343,
+          "e": 9113
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "sacha_pommes/tr/audio/p05.mp3",
+      "durationMs": 10736,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sepeti",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "iki",
+          "s": 704,
+          "e": 965
+        },
+        {
+          "w": "pençesiyle",
+          "s": 980,
+          "e": 1721
+        },
+        {
+          "w": "taşır.",
+          "s": 1721,
+          "e": 2200
+        },
+        {
+          "w": "Beyaz",
+          "s": 3401,
+          "e": 3866
+        },
+        {
+          "w": "uçlu",
+          "s": 3880,
+          "e": 4257
+        },
+        {
+          "w": "kuyruğu",
+          "s": 4273,
+          "e": 4709
+        },
+        {
+          "w": "arkadan",
+          "s": 4723,
+          "e": 5348
+        },
+        {
+          "w": "gelir.",
+          "s": 5348,
+          "e": 5784
+        },
+        {
+          "w": "Hiçbir",
+          "s": 6976,
+          "e": 7426
+        },
+        {
+          "w": "şey",
+          "s": 7427,
+          "e": 7674
+        },
+        {
+          "w": "düşmesin",
+          "s": 7674,
+          "e": 8299
+        },
+        {
+          "w": "diye",
+          "s": 8299,
+          "e": 8618
+        },
+        {
+          "w": "yavaş",
+          "s": 8619,
+          "e": 9069
+        },
+        {
+          "w": "yürür.",
+          "s": 9069,
+          "e": 9475
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "sacha_pommes/tr/audio/p06.mp3",
+      "durationMs": 11285,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Büyükanne",
+          "s": 108,
+          "e": 805
+        },
+        {
+          "w": "bankta",
+          "s": 805,
+          "e": 1255
+        },
+        {
+          "w": "bekliyor.",
+          "s": 1256,
+          "e": 1895
+        },
+        {
+          "w": "Aynı",
+          "s": 3168,
+          "e": 3502
+        },
+        {
+          "w": "turuncu",
+          "s": 3502,
+          "e": 3996
+        },
+        {
+          "w": "tüyler,",
+          "s": 3997,
+          "e": 4534
+        },
+        {
+          "w": "biraz",
+          "s": 4665,
+          "e": 5130
+        },
+        {
+          "w": "gri",
+          "s": 5130,
+          "e": 5406
+        },
+        {
+          "w": "burun,",
+          "s": 5406,
+          "e": 5842
+        },
+        {
+          "w": "krem",
+          "s": 5959,
+          "e": 6351
+        },
+        {
+          "w": "renkli",
+          "s": 6351,
+          "e": 6743
+        },
+        {
+          "w": "şal.",
+          "s": 6744,
+          "e": 7136
+        },
+        {
+          "w": "\"Göster",
+          "s": 8357,
+          "e": 8909
+        },
+        {
+          "w": "bakalım,\"",
+          "s": 8909,
+          "e": 9446
+        },
+        {
+          "w": "der.",
+          "s": 9636,
+          "e": 10042
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "sacha_pommes/tr/audio/p07.mp3",
+      "durationMs": 11259,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Her",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "biri",
+          "s": 427,
+          "e": 717
+        },
+        {
+          "w": "bir",
+          "s": 718,
+          "e": 892
+        },
+        {
+          "w": "elma",
+          "s": 893,
+          "e": 1256
+        },
+        {
+          "w": "yer.",
+          "s": 1256,
+          "e": 1575
+        },
+        {
+          "w": "Üç",
+          "s": 2805,
+          "e": 2964
+        },
+        {
+          "w": "elma",
+          "s": 3052,
+          "e": 3371
+        },
+        {
+          "w": "kalır.",
+          "s": 3386,
+          "e": 3822
+        },
+        {
+          "w": "Sacha",
+          "s": 5058,
+          "e": 5581
+        },
+        {
+          "w": "yine",
+          "s": 5581,
+          "e": 5900
+        },
+        {
+          "w": "sayar:",
+          "s": 5901,
+          "e": 6395
+        },
+        {
+          "w": "bir,",
+          "s": 6555,
+          "e": 6991
+        },
+        {
+          "w": "iki,",
+          "s": 7136,
+          "e": 7499
+        },
+        {
+          "w": "üç.",
+          "s": 7659,
+          "e": 7847
+        },
+        {
+          "w": "Çok",
+          "s": 9142,
+          "e": 9389
+        },
+        {
+          "w": "gururlu.",
+          "s": 9389,
+          "e": 9999
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "sacha_pommes/tr/audio/p08.mp3",
+      "durationMs": 5851,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Saymak,",
+          "s": 108,
+          "e": 674
+        },
+        {
+          "w": "gerçekten",
+          "s": 762,
+          "e": 1488
+        },
+        {
+          "w": "bakmaktır.",
+          "s": 1488,
+          "e": 2214
+        },
+        {
+          "w": "Sihirli",
+          "s": 3415,
+          "e": 3981
+        },
+        {
+          "w": "kelime…",
+          "s": 3982,
+          "e": 4534
+        }
+      ]
+    }
+  ]
+}

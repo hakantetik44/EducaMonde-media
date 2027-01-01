@@ -1,0 +1,1829 @@
+{
+  "bookId": "ms_leo_cat",
+  "language": "en",
+  "title": "Leo and the Little Cat",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "leo_cat/en/audio/p01.mp3",
+      "durationMs": 13767,
+      "matchRatio": 1.0,
+      "text": "Leo loves animals. Today, in the school garden, he hears a tiny meow. Behind a flower pot he discovers a very little white cat! Leo finds a white kitten behind a pot.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Leo",
+          "s": 100,
+          "e": 521
+        },
+        {
+          "w": "loves",
+          "s": 536,
+          "e": 928
+        },
+        {
+          "w": "animals.",
+          "s": 943,
+          "e": 1655
+        },
+        {
+          "w": "Today,",
+          "s": 2084,
+          "e": 2694
+        },
+        {
+          "w": "in",
+          "s": 2797,
+          "e": 2956
+        },
+        {
+          "w": "the",
+          "s": 2971,
+          "e": 3058
+        },
+        {
+          "w": "school",
+          "s": 3073,
+          "e": 3450
+        },
+        {
+          "w": "garden,",
+          "s": 3465,
+          "e": 4031
+        },
+        {
+          "w": "he",
+          "s": 4468,
+          "e": 4642
+        },
+        {
+          "w": "hears",
+          "s": 4657,
+          "e": 4976
+        },
+        {
+          "w": "a",
+          "s": 4991,
+          "e": 5078
+        },
+        {
+          "w": "tiny",
+          "s": 5093,
+          "e": 5587
+        },
+        {
+          "w": "meow.",
+          "s": 5602,
+          "e": 6067
+        },
+        {
+          "w": "Behind",
+          "s": 6488,
+          "e": 6967
+        },
+        {
+          "w": "a",
+          "s": 6983,
+          "e": 7055
+        },
+        {
+          "w": "flower",
+          "s": 7070,
+          "e": 7578
+        },
+        {
+          "w": "pot",
+          "s": 7593,
+          "e": 7883
+        },
+        {
+          "w": "he",
+          "s": 7898,
+          "e": 8086
+        },
+        {
+          "w": "discovers",
+          "s": 8102,
+          "e": 8756
+        },
+        {
+          "w": "a",
+          "s": 8858,
+          "e": 8918
+        },
+        {
+          "w": "very",
+          "s": 8930,
+          "e": 9424
+        },
+        {
+          "w": "little",
+          "s": 9439,
+          "e": 9773
+        },
+        {
+          "w": "white",
+          "s": 9788,
+          "e": 10006
+        },
+        {
+          "w": "cat!",
+          "s": 10020,
+          "e": 10441
+        },
+        {
+          "w": "Leo",
+          "s": 10863,
+          "e": 11313
+        },
+        {
+          "w": "finds",
+          "s": 11329,
+          "e": 11648
+        },
+        {
+          "w": "a",
+          "s": 11663,
+          "e": 11735
+        },
+        {
+          "w": "white",
+          "s": 11750,
+          "e": 12011
+        },
+        {
+          "w": "kitten",
+          "s": 12026,
+          "e": 12389
+        },
+        {
+          "w": "behind",
+          "s": 12404,
+          "e": 12796
+        },
+        {
+          "w": "a",
+          "s": 12811,
+          "e": 12883
+        },
+        {
+          "w": "pot.",
+          "s": 12898,
+          "e": 13290
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "leo_cat/en/audio/p02.mp3",
+      "durationMs": 15752,
+      "matchRatio": 1.0,
+      "text": "The little cat trembles a bit. Leo comes closer very gently. “Don’t be afraid,” he whispers. The cat rubs its head against Leo’s hand. It is as soft as a cloud. The kitten rubs against Leo’s hand.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 347
+        },
+        {
+          "w": "little",
+          "s": 361,
+          "e": 680
+        },
+        {
+          "w": "cat",
+          "s": 695,
+          "e": 1014
+        },
+        {
+          "w": "trembles",
+          "s": 1030,
+          "e": 1495
+        },
+        {
+          "w": "a",
+          "s": 1509,
+          "e": 1581
+        },
+        {
+          "w": "bit.",
+          "s": 1597,
+          "e": 1989
+        },
+        {
+          "w": "Leo",
+          "s": 2419,
+          "e": 2869
+        },
+        {
+          "w": "comes",
+          "s": 2884,
+          "e": 3305
+        },
+        {
+          "w": "closer",
+          "s": 3320,
+          "e": 3901
+        },
+        {
+          "w": "very",
+          "s": 3916,
+          "e": 4250
+        },
+        {
+          "w": "gently.",
+          "s": 4265,
+          "e": 4890
+        },
+        {
+          "w": "“Don’t",
+          "s": 5311,
+          "e": 5616
+        },
+        {
+          "w": "be",
+          "s": 5631,
+          "e": 5747
+        },
+        {
+          "w": "afraid,”",
+          "s": 5762,
+          "e": 6372
+        },
+        {
+          "w": "he",
+          "s": 6459,
+          "e": 6647
+        },
+        {
+          "w": "whispers.",
+          "s": 6663,
+          "e": 7433
+        },
+        {
+          "w": "The",
+          "s": 7855,
+          "e": 8029
+        },
+        {
+          "w": "cat",
+          "s": 8044,
+          "e": 8378
+        },
+        {
+          "w": "rubs",
+          "s": 8393,
+          "e": 8640
+        },
+        {
+          "w": "its",
+          "s": 8654,
+          "e": 8784
+        },
+        {
+          "w": "head",
+          "s": 8800,
+          "e": 9018
+        },
+        {
+          "w": "against",
+          "s": 9032,
+          "e": 9395
+        },
+        {
+          "w": "Leo’s",
+          "s": 9410,
+          "e": 9773
+        },
+        {
+          "w": "hand.",
+          "s": 9788,
+          "e": 10354
+        },
+        {
+          "w": "It",
+          "s": 10776,
+          "e": 10964
+        },
+        {
+          "w": "is",
+          "s": 10980,
+          "e": 11110
+        },
+        {
+          "w": "as",
+          "s": 11125,
+          "e": 11284
+        },
+        {
+          "w": "soft",
+          "s": 11300,
+          "e": 11779
+        },
+        {
+          "w": "as",
+          "s": 11794,
+          "e": 11895
+        },
+        {
+          "w": "a",
+          "s": 11910,
+          "e": 11970
+        },
+        {
+          "w": "cloud.",
+          "s": 11983,
+          "e": 12564
+        },
+        {
+          "w": "The",
+          "s": 12986,
+          "e": 13174
+        },
+        {
+          "w": "kitten",
+          "s": 13189,
+          "e": 13610
+        },
+        {
+          "w": "rubs",
+          "s": 13625,
+          "e": 13930
+        },
+        {
+          "w": "against",
+          "s": 13945,
+          "e": 14337
+        },
+        {
+          "w": "Leo’s",
+          "s": 14352,
+          "e": 14715
+        },
+        {
+          "w": "hand.",
+          "s": 14730,
+          "e": 15296
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "leo_cat/en/audio/p03.mp3",
+      "durationMs": 16013,
+      "matchRatio": 1.0,
+      "text": "Leo calls Mrs Julie, his teacher. “Look — a lost kitten!” Mrs Julie strokes it. “Poor little one, he must be hungry. Let’s fetch some fresh water.” Mrs Julie strokes the lost kitten.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Leo",
+          "s": 100,
+          "e": 506
+        },
+        {
+          "w": "calls",
+          "s": 521,
+          "e": 869
+        },
+        {
+          "w": "Mrs",
+          "s": 884,
+          "e": 1363
+        },
+        {
+          "w": "Julie,",
+          "s": 1379,
+          "e": 1945
+        },
+        {
+          "w": "his",
+          "s": 2076,
+          "e": 2250
+        },
+        {
+          "w": "teacher.",
+          "s": 2265,
+          "e": 2875
+        },
+        {
+          "w": "“Look",
+          "s": 3305,
+          "e": 3697
+        },
+        {
+          "w": "—",
+          "s": 3697,
+          "e": 3829
+        },
+        {
+          "w": "a",
+          "s": 3829,
+          "e": 3916
+        },
+        {
+          "w": "lost",
+          "s": 3930,
+          "e": 4380
+        },
+        {
+          "w": "kitten!”",
+          "s": 4395,
+          "e": 4918
+        },
+        {
+          "w": "Mrs",
+          "s": 5340,
+          "e": 5935
+        },
+        {
+          "w": "Julie",
+          "s": 5951,
+          "e": 6387
+        },
+        {
+          "w": "strokes",
+          "s": 6401,
+          "e": 6822
+        },
+        {
+          "w": "it.",
+          "s": 6837,
+          "e": 7127
+        },
+        {
+          "w": "“Poor",
+          "s": 7550,
+          "e": 7884
+        },
+        {
+          "w": "little",
+          "s": 7898,
+          "e": 8203
+        },
+        {
+          "w": "one,",
+          "s": 8218,
+          "e": 8595
+        },
+        {
+          "w": "he",
+          "s": 8712,
+          "e": 8886
+        },
+        {
+          "w": "must",
+          "s": 8901,
+          "e": 9278
+        },
+        {
+          "w": "be",
+          "s": 9294,
+          "e": 9439
+        },
+        {
+          "w": "hungry.",
+          "s": 9454,
+          "e": 10108
+        },
+        {
+          "w": "Let’s",
+          "s": 10529,
+          "e": 10848
+        },
+        {
+          "w": "fetch",
+          "s": 10863,
+          "e": 11197
+        },
+        {
+          "w": "some",
+          "s": 11212,
+          "e": 11459
+        },
+        {
+          "w": "fresh",
+          "s": 11474,
+          "e": 11779
+        },
+        {
+          "w": "water.”",
+          "s": 11794,
+          "e": 12360
+        },
+        {
+          "w": "Mrs",
+          "s": 12782,
+          "e": 13392
+        },
+        {
+          "w": "Julie",
+          "s": 13407,
+          "e": 13886
+        },
+        {
+          "w": "strokes",
+          "s": 13901,
+          "e": 14467
+        },
+        {
+          "w": "the",
+          "s": 14483,
+          "e": 14628
+        },
+        {
+          "w": "lost",
+          "s": 14643,
+          "e": 15035
+        },
+        {
+          "w": "kitten.",
+          "s": 15050,
+          "e": 15558
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "leo_cat/en/audio/p04.mp3",
+      "durationMs": 16379,
+      "matchRatio": 1.0,
+      "text": "In class all the children gather round the little guest. The cat drinks its water very fast. “He really was thirsty!” Leo cries. They call him Snowball, because he is all white. Snowball drinks in the classroom.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "In",
+          "s": 100,
+          "e": 347
+        },
+        {
+          "w": "class",
+          "s": 361,
+          "e": 797
+        },
+        {
+          "w": "all",
+          "s": 870,
+          "e": 1102
+        },
+        {
+          "w": "the",
+          "s": 1117,
+          "e": 1233
+        },
+        {
+          "w": "children",
+          "s": 1248,
+          "e": 1771
+        },
+        {
+          "w": "gather",
+          "s": 1786,
+          "e": 2280
+        },
+        {
+          "w": "round",
+          "s": 2294,
+          "e": 2628
+        },
+        {
+          "w": "the",
+          "s": 2643,
+          "e": 2730
+        },
+        {
+          "w": "little",
+          "s": 2745,
+          "e": 3021
+        },
+        {
+          "w": "guest.",
+          "s": 3036,
+          "e": 3646
+        },
+        {
+          "w": "The",
+          "s": 4076,
+          "e": 4250
+        },
+        {
+          "w": "cat",
+          "s": 4265,
+          "e": 4584
+        },
+        {
+          "w": "drinks",
+          "s": 4599,
+          "e": 4889
+        },
+        {
+          "w": "its",
+          "s": 4904,
+          "e": 5034
+        },
+        {
+          "w": "water",
+          "s": 5050,
+          "e": 5529
+        },
+        {
+          "w": "very",
+          "s": 5544,
+          "e": 5878
+        },
+        {
+          "w": "fast.",
+          "s": 5893,
+          "e": 6503
+        },
+        {
+          "w": "“He",
+          "s": 6925,
+          "e": 7230
+        },
+        {
+          "w": "really",
+          "s": 7244,
+          "e": 7680
+        },
+        {
+          "w": "was",
+          "s": 7695,
+          "e": 7869
+        },
+        {
+          "w": "thirsty!”",
+          "s": 7884,
+          "e": 8509
+        },
+        {
+          "w": "Leo",
+          "s": 8930,
+          "e": 9366
+        },
+        {
+          "w": "cries.",
+          "s": 9381,
+          "e": 10049
+        },
+        {
+          "w": "They",
+          "s": 10471,
+          "e": 10718
+        },
+        {
+          "w": "call",
+          "s": 10733,
+          "e": 11023
+        },
+        {
+          "w": "him",
+          "s": 11038,
+          "e": 11197
+        },
+        {
+          "w": "Snowball,",
+          "s": 11212,
+          "e": 11880
+        },
+        {
+          "w": "because",
+          "s": 11983,
+          "e": 12331
+        },
+        {
+          "w": "he",
+          "s": 12346,
+          "e": 12505
+        },
+        {
+          "w": "is",
+          "s": 12520,
+          "e": 12708
+        },
+        {
+          "w": "all",
+          "s": 12738,
+          "e": 12970
+        },
+        {
+          "w": "white.",
+          "s": 12986,
+          "e": 13392
+        },
+        {
+          "w": "Snowball",
+          "s": 13814,
+          "e": 14526
+        },
+        {
+          "w": "drinks",
+          "s": 14541,
+          "e": 14904
+        },
+        {
+          "w": "in",
+          "s": 14919,
+          "e": 15006
+        },
+        {
+          "w": "the",
+          "s": 15020,
+          "e": 15107
+        },
+        {
+          "w": "classroom.",
+          "s": 15122,
+          "e": 15906
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "leo_cat/en/audio/p05.mp3",
+      "durationMs": 15099,
+      "matchRatio": 1.0,
+      "text": "But Snowball must have a family. Leo has a brilliant idea. He takes out his coloured felt-tips. He draws a beautiful poster with a portrait of the little white cat. Leo draws a lost-cat poster.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "But",
+          "s": 100,
+          "e": 376
+        },
+        {
+          "w": "Snowball",
+          "s": 390,
+          "e": 1029
+        },
+        {
+          "w": "must",
+          "s": 1044,
+          "e": 1349
+        },
+        {
+          "w": "have",
+          "s": 1364,
+          "e": 1494
+        },
+        {
+          "w": "a",
+          "s": 1509,
+          "e": 1610
+        },
+        {
+          "w": "family.",
+          "s": 1626,
+          "e": 2294
+        },
+        {
+          "w": "Leo",
+          "s": 2724,
+          "e": 3160
+        },
+        {
+          "w": "has",
+          "s": 3175,
+          "e": 3407
+        },
+        {
+          "w": "a",
+          "s": 3422,
+          "e": 3509
+        },
+        {
+          "w": "brilliant",
+          "s": 3523,
+          "e": 4191
+        },
+        {
+          "w": "idea.",
+          "s": 4206,
+          "e": 4787
+        },
+        {
+          "w": "He",
+          "s": 5209,
+          "e": 5427
+        },
+        {
+          "w": "takes",
+          "s": 5442,
+          "e": 5747
+        },
+        {
+          "w": "out",
+          "s": 5762,
+          "e": 5907
+        },
+        {
+          "w": "his",
+          "s": 5922,
+          "e": 6067
+        },
+        {
+          "w": "coloured",
+          "s": 6081,
+          "e": 6517
+        },
+        {
+          "w": "felt-tips.",
+          "s": 6532,
+          "e": 7302
+        },
+        {
+          "w": "He",
+          "s": 7724,
+          "e": 7971
+        },
+        {
+          "w": "draws",
+          "s": 7986,
+          "e": 8349
+        },
+        {
+          "w": "a",
+          "s": 8363,
+          "e": 8479
+        },
+        {
+          "w": "beautiful",
+          "s": 8494,
+          "e": 9162
+        },
+        {
+          "w": "poster",
+          "s": 9177,
+          "e": 9729
+        },
+        {
+          "w": "with",
+          "s": 9744,
+          "e": 9918
+        },
+        {
+          "w": "a",
+          "s": 9933,
+          "e": 10005
+        },
+        {
+          "w": "portrait",
+          "s": 10020,
+          "e": 10645
+        },
+        {
+          "w": "of",
+          "s": 10704,
+          "e": 10820
+        },
+        {
+          "w": "the",
+          "s": 10834,
+          "e": 10979
+        },
+        {
+          "w": "little",
+          "s": 10994,
+          "e": 11357
+        },
+        {
+          "w": "white",
+          "s": 11372,
+          "e": 11604
+        },
+        {
+          "w": "cat.",
+          "s": 11619,
+          "e": 12069
+        },
+        {
+          "w": "Leo",
+          "s": 12491,
+          "e": 12941
+        },
+        {
+          "w": "draws",
+          "s": 12956,
+          "e": 13304
+        },
+        {
+          "w": "a",
+          "s": 13320,
+          "e": 13392
+        },
+        {
+          "w": "lost-cat",
+          "s": 13407,
+          "e": 14032
+        },
+        {
+          "w": "poster.",
+          "s": 14047,
+          "e": 14628
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "leo_cat/en/audio/p06.mp3",
+      "durationMs": 13688,
+      "matchRatio": 1.0,
+      "text": "Leo draws pointed ears and a little pink nose. At the top he writes: “LOST CAT”. They stick the poster on the gate. That way everyone can see it. The “Lost Cat” poster on the gate.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Leo",
+          "s": 100,
+          "e": 536
+        },
+        {
+          "w": "draws",
+          "s": 550,
+          "e": 971
+        },
+        {
+          "w": "pointed",
+          "s": 986,
+          "e": 1465
+        },
+        {
+          "w": "ears",
+          "s": 1509,
+          "e": 1974
+        },
+        {
+          "w": "and",
+          "s": 1989,
+          "e": 2207
+        },
+        {
+          "w": "a",
+          "s": 2222,
+          "e": 2294
+        },
+        {
+          "w": "little",
+          "s": 2309,
+          "e": 2643
+        },
+        {
+          "w": "pink",
+          "s": 2658,
+          "e": 2948
+        },
+        {
+          "w": "nose.",
+          "s": 2963,
+          "e": 3544
+        },
+        {
+          "w": "At",
+          "s": 3974,
+          "e": 4177
+        },
+        {
+          "w": "the",
+          "s": 4192,
+          "e": 4293
+        },
+        {
+          "w": "top",
+          "s": 4308,
+          "e": 4627
+        },
+        {
+          "w": "he",
+          "s": 4643,
+          "e": 4802
+        },
+        {
+          "w": "writes:",
+          "s": 4817,
+          "e": 5267
+        },
+        {
+          "w": "“LOST",
+          "s": 5544,
+          "e": 5921
+        },
+        {
+          "w": "CAT”.",
+          "s": 5936,
+          "e": 6328
+        },
+        {
+          "w": "They",
+          "s": 6750,
+          "e": 6968
+        },
+        {
+          "w": "stick",
+          "s": 6983,
+          "e": 7259
+        },
+        {
+          "w": "the",
+          "s": 7273,
+          "e": 7389
+        },
+        {
+          "w": "poster",
+          "s": 7404,
+          "e": 7840
+        },
+        {
+          "w": "on",
+          "s": 7855,
+          "e": 7971
+        },
+        {
+          "w": "the",
+          "s": 7986,
+          "e": 8073
+        },
+        {
+          "w": "gate.",
+          "s": 8087,
+          "e": 8537
+        },
+        {
+          "w": "That",
+          "s": 8959,
+          "e": 9278
+        },
+        {
+          "w": "way",
+          "s": 9294,
+          "e": 9512
+        },
+        {
+          "w": "everyone",
+          "s": 9526,
+          "e": 10063
+        },
+        {
+          "w": "can",
+          "s": 10079,
+          "e": 10238
+        },
+        {
+          "w": "see",
+          "s": 10253,
+          "e": 10456
+        },
+        {
+          "w": "it.",
+          "s": 10471,
+          "e": 10747
+        },
+        {
+          "w": "The",
+          "s": 11169,
+          "e": 11401
+        },
+        {
+          "w": "“Lost",
+          "s": 11416,
+          "e": 11808
+        },
+        {
+          "w": "Cat”",
+          "s": 11823,
+          "e": 12084
+        },
+        {
+          "w": "poster",
+          "s": 12099,
+          "e": 12535
+        },
+        {
+          "w": "on",
+          "s": 12550,
+          "e": 12666
+        },
+        {
+          "w": "the",
+          "s": 12680,
+          "e": 12767
+        },
+        {
+          "w": "gate.",
+          "s": 12782,
+          "e": 13218
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "leo_cat/en/audio/p07.mp3",
+      "durationMs": 13427,
+      "matchRatio": 1.0,
+      "text": "At playtime Snowball plays with a little bottle top. He runs all over the yard! Leo laughs a lot watching him. What a little champion this kitten is! Snowball plays in the yard.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "At",
+          "s": 100,
+          "e": 405
+        },
+        {
+          "w": "playtime",
+          "s": 419,
+          "e": 1044
+        },
+        {
+          "w": "Snowball",
+          "s": 1059,
+          "e": 1582
+        },
+        {
+          "w": "plays",
+          "s": 1597,
+          "e": 2003
+        },
+        {
+          "w": "with",
+          "s": 2018,
+          "e": 2177
+        },
+        {
+          "w": "a",
+          "s": 2193,
+          "e": 2280
+        },
+        {
+          "w": "little",
+          "s": 2294,
+          "e": 2686
+        },
+        {
+          "w": "bottle",
+          "s": 2701,
+          "e": 3020
+        },
+        {
+          "w": "top.",
+          "s": 3036,
+          "e": 3428
+        },
+        {
+          "w": "He",
+          "s": 3858,
+          "e": 4119
+        },
+        {
+          "w": "runs",
+          "s": 4134,
+          "e": 4497
+        },
+        {
+          "w": "all",
+          "s": 4541,
+          "e": 4759
+        },
+        {
+          "w": "over",
+          "s": 4773,
+          "e": 5020
+        },
+        {
+          "w": "the",
+          "s": 5035,
+          "e": 5107
+        },
+        {
+          "w": "yard!",
+          "s": 5122,
+          "e": 5674
+        },
+        {
+          "w": "Leo",
+          "s": 6096,
+          "e": 6517
+        },
+        {
+          "w": "laughs",
+          "s": 6532,
+          "e": 6968
+        },
+        {
+          "w": "a",
+          "s": 6983,
+          "e": 7055
+        },
+        {
+          "w": "lot",
+          "s": 7070,
+          "e": 7447
+        },
+        {
+          "w": "watching",
+          "s": 7462,
+          "e": 7883
+        },
+        {
+          "w": "him.",
+          "s": 7898,
+          "e": 8232
+        },
+        {
+          "w": "What",
+          "s": 8654,
+          "e": 8944
+        },
+        {
+          "w": "a",
+          "s": 8974,
+          "e": 9046
+        },
+        {
+          "w": "little",
+          "s": 9061,
+          "e": 9380
+        },
+        {
+          "w": "champion",
+          "s": 9395,
+          "e": 9918
+        },
+        {
+          "w": "this",
+          "s": 9933,
+          "e": 10136
+        },
+        {
+          "w": "kitten",
+          "s": 10151,
+          "e": 10470
+        },
+        {
+          "w": "is!",
+          "s": 10486,
+          "e": 10863
+        },
+        {
+          "w": "Snowball",
+          "s": 11285,
+          "e": 11939
+        },
+        {
+          "w": "plays",
+          "s": 11954,
+          "e": 12273
+        },
+        {
+          "w": "in",
+          "s": 12288,
+          "e": 12360
+        },
+        {
+          "w": "the",
+          "s": 12375,
+          "e": 12435
+        },
+        {
+          "w": "yard.",
+          "s": 12448,
+          "e": 12956
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "leo_cat/en/audio/p08.mp3",
+      "durationMs": 15856,
+      "matchRatio": 1.0,
+      "text": "Suddenly a lady arrives at the school. She looks very worried. When she sees Leo’s drawing, her face lights up. “That’s my little Bell! That’s my cat!” The lady recognises her cat on the poster.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Suddenly",
+          "s": 100,
+          "e": 754
+        },
+        {
+          "w": "a",
+          "s": 768,
+          "e": 855
+        },
+        {
+          "w": "lady",
+          "s": 870,
+          "e": 1262
+        },
+        {
+          "w": "arrives",
+          "s": 1277,
+          "e": 1843
+        },
+        {
+          "w": "at",
+          "s": 1858,
+          "e": 1945
+        },
+        {
+          "w": "the",
+          "s": 1960,
+          "e": 2032
+        },
+        {
+          "w": "school.",
+          "s": 2047,
+          "e": 2628
+        },
+        {
+          "w": "She",
+          "s": 3058,
+          "e": 3377
+        },
+        {
+          "w": "looks",
+          "s": 3393,
+          "e": 3698
+        },
+        {
+          "w": "very",
+          "s": 3712,
+          "e": 4104
+        },
+        {
+          "w": "worried.",
+          "s": 4119,
+          "e": 4685
+        },
+        {
+          "w": "When",
+          "s": 5108,
+          "e": 5355
+        },
+        {
+          "w": "she",
+          "s": 5369,
+          "e": 5557
+        },
+        {
+          "w": "sees",
+          "s": 5573,
+          "e": 5907
+        },
+        {
+          "w": "Leo’s",
+          "s": 5922,
+          "e": 6401
+        },
+        {
+          "w": "drawing,",
+          "s": 6416,
+          "e": 6895
+        },
+        {
+          "w": "her",
+          "s": 7331,
+          "e": 7519
+        },
+        {
+          "w": "face",
+          "s": 7535,
+          "e": 8029
+        },
+        {
+          "w": "lights",
+          "s": 8044,
+          "e": 8465
+        },
+        {
+          "w": "up.",
+          "s": 8480,
+          "e": 8843
+        },
+        {
+          "w": "“That’s",
+          "s": 9265,
+          "e": 9584
+        },
+        {
+          "w": "my",
+          "s": 9599,
+          "e": 9773
+        },
+        {
+          "w": "little",
+          "s": 9788,
+          "e": 10122
+        },
+        {
+          "w": "Bell!",
+          "s": 10137,
+          "e": 10529
+        },
+        {
+          "w": "That’s",
+          "s": 10951,
+          "e": 11299
+        },
+        {
+          "w": "my",
+          "s": 11314,
+          "e": 11459
+        },
+        {
+          "w": "cat!”",
+          "s": 11474,
+          "e": 11968
+        },
+        {
+          "w": "The",
+          "s": 12390,
+          "e": 12622
+        },
+        {
+          "w": "lady",
+          "s": 12637,
+          "e": 13000
+        },
+        {
+          "w": "recognises",
+          "s": 13015,
+          "e": 13872
+        },
+        {
+          "w": "her",
+          "s": 13887,
+          "e": 14061
+        },
+        {
+          "w": "cat",
+          "s": 14076,
+          "e": 14453
+        },
+        {
+          "w": "on",
+          "s": 14468,
+          "e": 14598
+        },
+        {
+          "w": "the",
+          "s": 14613,
+          "e": 14700
+        },
+        {
+          "w": "poster.",
+          "s": 14715,
+          "e": 15369
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "leo_cat/en/audio/p09.mp3",
+      "durationMs": 16274,
+      "matchRatio": 1.0,
+      "text": "The cat jumps into her arms, purring very loudly. Leo is happy to have helped. “Thank you, Leo — you are a real hero!” says the teacher. Snowball has found his home. The kitten finds his owner, purring.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 288
+        },
+        {
+          "w": "cat",
+          "s": 303,
+          "e": 666
+        },
+        {
+          "w": "jumps",
+          "s": 681,
+          "e": 1029
+        },
+        {
+          "w": "into",
+          "s": 1044,
+          "e": 1291
+        },
+        {
+          "w": "her",
+          "s": 1306,
+          "e": 1451
+        },
+        {
+          "w": "arms,",
+          "s": 1466,
+          "e": 2018
+        },
+        {
+          "w": "purring",
+          "s": 2338,
+          "e": 2832
+        },
+        {
+          "w": "very",
+          "s": 2847,
+          "e": 3181
+        },
+        {
+          "w": "loudly.",
+          "s": 3195,
+          "e": 3834
+        },
+        {
+          "w": "Leo",
+          "s": 4265,
+          "e": 4686
+        },
+        {
+          "w": "is",
+          "s": 4701,
+          "e": 4846
+        },
+        {
+          "w": "happy",
+          "s": 4861,
+          "e": 5180
+        },
+        {
+          "w": "to",
+          "s": 5195,
+          "e": 5267
+        },
+        {
+          "w": "have",
+          "s": 5282,
+          "e": 5412
+        },
+        {
+          "w": "helped.",
+          "s": 5427,
+          "e": 5877
+        },
+        {
+          "w": "“Thank",
+          "s": 6300,
+          "e": 6648
+        },
+        {
+          "w": "you,",
+          "s": 6663,
+          "e": 6866
+        },
+        {
+          "w": "Leo",
+          "s": 6895,
+          "e": 7345
+        },
+        {
+          "w": "—",
+          "s": 7345,
+          "e": 7666
+        },
+        {
+          "w": "you",
+          "s": 7666,
+          "e": 7753
+        },
+        {
+          "w": "are",
+          "s": 7768,
+          "e": 7927
+        },
+        {
+          "w": "a",
+          "s": 7942,
+          "e": 8043
+        },
+        {
+          "w": "real",
+          "s": 8058,
+          "e": 8406
+        },
+        {
+          "w": "hero!”",
+          "s": 8422,
+          "e": 8974
+        },
+        {
+          "w": "says",
+          "s": 9395,
+          "e": 9772
+        },
+        {
+          "w": "the",
+          "s": 9788,
+          "e": 9904
+        },
+        {
+          "w": "teacher.",
+          "s": 9919,
+          "e": 10514
+        },
+        {
+          "w": "Snowball",
+          "s": 10936,
+          "e": 11662
+        },
+        {
+          "w": "has",
+          "s": 11677,
+          "e": 11909
+        },
+        {
+          "w": "found",
+          "s": 11925,
+          "e": 12302
+        },
+        {
+          "w": "his",
+          "s": 12317,
+          "e": 12462
+        },
+        {
+          "w": "home.",
+          "s": 12477,
+          "e": 13014
+        },
+        {
+          "w": "The",
+          "s": 13436,
+          "e": 13639
+        },
+        {
+          "w": "kitten",
+          "s": 13654,
+          "e": 14090
+        },
+        {
+          "w": "finds",
+          "s": 14105,
+          "e": 14468
+        },
+        {
+          "w": "his",
+          "s": 14483,
+          "e": 14657
+        },
+        {
+          "w": "owner,",
+          "s": 14672,
+          "e": 15078
+        },
+        {
+          "w": "purring.",
+          "s": 15238,
+          "e": 15804
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "leo_cat/en/audio/p10.mp3",
+      "durationMs": 13531,
+      "matchRatio": 1.0,
+      "text": "Snowball leaves in his basket. Leo gives a little wave. Tonight he will tell his parents this adventure. Helping others is truly magical! Leo says goodbye to Snowball.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Snowball",
+          "s": 100,
+          "e": 739
+        },
+        {
+          "w": "leaves",
+          "s": 754,
+          "e": 1059
+        },
+        {
+          "w": "in",
+          "s": 1073,
+          "e": 1145
+        },
+        {
+          "w": "his",
+          "s": 1161,
+          "e": 1306
+        },
+        {
+          "w": "basket.",
+          "s": 1320,
+          "e": 1988
+        },
+        {
+          "w": "Leo",
+          "s": 2419,
+          "e": 2942
+        },
+        {
+          "w": "gives",
+          "s": 2956,
+          "e": 3246
+        },
+        {
+          "w": "a",
+          "s": 3262,
+          "e": 3334
+        },
+        {
+          "w": "little",
+          "s": 3349,
+          "e": 3668
+        },
+        {
+          "w": "wave.",
+          "s": 3683,
+          "e": 4264
+        },
+        {
+          "w": "Tonight",
+          "s": 4686,
+          "e": 5267
+        },
+        {
+          "w": "he",
+          "s": 5297,
+          "e": 5471
+        },
+        {
+          "w": "will",
+          "s": 5486,
+          "e": 5631
+        },
+        {
+          "w": "tell",
+          "s": 5645,
+          "e": 5877
+        },
+        {
+          "w": "his",
+          "s": 5893,
+          "e": 6067
+        },
+        {
+          "w": "parents",
+          "s": 6081,
+          "e": 6618
+        },
+        {
+          "w": "this",
+          "s": 6634,
+          "e": 6837
+        },
+        {
+          "w": "adventure.",
+          "s": 6852,
+          "e": 7607
+        },
+        {
+          "w": "Helping",
+          "s": 8029,
+          "e": 8552
+        },
+        {
+          "w": "others",
+          "s": 8567,
+          "e": 8959
+        },
+        {
+          "w": "is",
+          "s": 8974,
+          "e": 9221
+        },
+        {
+          "w": "truly",
+          "s": 9236,
+          "e": 9802
+        },
+        {
+          "w": "magical!",
+          "s": 9817,
+          "e": 10558
+        },
+        {
+          "w": "Leo",
+          "s": 10980,
+          "e": 11401
+        },
+        {
+          "w": "says",
+          "s": 11416,
+          "e": 11808
+        },
+        {
+          "w": "goodbye",
+          "s": 11823,
+          "e": 12229
+        },
+        {
+          "w": "to",
+          "s": 12244,
+          "e": 12360
+        },
+        {
+          "w": "Snowball.",
+          "s": 12375,
+          "e": 13043
+        }
+      ]
+    }
+  ]
+}

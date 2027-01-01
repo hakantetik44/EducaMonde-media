@@ -1,0 +1,541 @@
+{
+  "bookId": "ms_sacha_formes",
+  "language": "tr",
+  "title": "Sacha ve Şekiller",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "sacha_formes/tr/audio/p01.mp3",
+      "durationMs": 10449,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sacha",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "şekil",
+          "s": 602,
+          "e": 1052
+        },
+        {
+          "w": "arıyor.",
+          "s": 1052,
+          "e": 1546
+        },
+        {
+          "w": "Önce",
+          "s": 2805,
+          "e": 3197
+        },
+        {
+          "w": "daire.",
+          "s": 3197,
+          "e": 3822
+        },
+        {
+          "w": "Tabağı",
+          "s": 5043,
+          "e": 5508
+        },
+        {
+          "w": "yuvarlak.",
+          "s": 5508,
+          "e": 6176
+        },
+        {
+          "w": "Gece",
+          "s": 7427,
+          "e": 7819
+        },
+        {
+          "w": "ayı",
+          "s": 7834,
+          "e": 8139
+        },
+        {
+          "w": "da",
+          "s": 8139,
+          "e": 8284
+        },
+        {
+          "w": "yuvarlaktır.",
+          "s": 8284,
+          "e": 9214
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "sacha_formes/tr/audio/p02.mp3",
+      "durationMs": 10318,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Karenin",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "dört",
+          "s": 616,
+          "e": 950
+        },
+        {
+          "w": "eşit",
+          "s": 965,
+          "e": 1299
+        },
+        {
+          "w": "kenarı",
+          "s": 1314,
+          "e": 1691
+        },
+        {
+          "w": "vardır.",
+          "s": 1692,
+          "e": 2287
+        },
+        {
+          "w": "Mutfak",
+          "s": 3531,
+          "e": 4010
+        },
+        {
+          "w": "penceresi",
+          "s": 4026,
+          "e": 4694
+        },
+        {
+          "w": "karedir.",
+          "s": 4694,
+          "e": 5260
+        },
+        {
+          "w": "Sacha",
+          "s": 6482,
+          "e": 7034
+        },
+        {
+          "w": "her",
+          "s": 7034,
+          "e": 7324
+        },
+        {
+          "w": "köşeye",
+          "s": 7325,
+          "e": 7804
+        },
+        {
+          "w": "pençesini",
+          "s": 7819,
+          "e": 8502
+        },
+        {
+          "w": "koyar.",
+          "s": 8502,
+          "e": 8981
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "sacha_formes/tr/audio/p03.mp3",
+      "durationMs": 9691,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kuş",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "evinin",
+          "s": 413,
+          "e": 805
+        },
+        {
+          "w": "çatısı",
+          "s": 805,
+          "e": 1255
+        },
+        {
+          "w": "üçgendir.",
+          "s": 1256,
+          "e": 2040
+        },
+        {
+          "w": "Üç",
+          "s": 3241,
+          "e": 3386
+        },
+        {
+          "w": "kenar.",
+          "s": 3488,
+          "e": 4011
+        },
+        {
+          "w": "Sacha",
+          "s": 5247,
+          "e": 5741
+        },
+        {
+          "w": "yumuşakça",
+          "s": 5741,
+          "e": 6395
+        },
+        {
+          "w": "sayar:",
+          "s": 6395,
+          "e": 6889
+        },
+        {
+          "w": "bir,",
+          "s": 7063,
+          "e": 7499
+        },
+        {
+          "w": "iki,",
+          "s": 7674,
+          "e": 8037
+        },
+        {
+          "w": "üç.",
+          "s": 8197,
+          "e": 8385
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "sacha_formes/tr/audio/p04.mp3",
+      "durationMs": 9169,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Üç",
+          "s": 108,
+          "e": 238
+        },
+        {
+          "w": "blokla",
+          "s": 340,
+          "e": 848
+        },
+        {
+          "w": "Sacha",
+          "s": 849,
+          "e": 1357
+        },
+        {
+          "w": "bir",
+          "s": 1358,
+          "e": 1561
+        },
+        {
+          "w": "ev",
+          "s": 1561,
+          "e": 1779
+        },
+        {
+          "w": "yapar.",
+          "s": 1779,
+          "e": 2229
+        },
+        {
+          "w": "Duvar",
+          "s": 3473,
+          "e": 3836
+        },
+        {
+          "w": "için",
+          "s": 3837,
+          "e": 4156
+        },
+        {
+          "w": "kare,",
+          "s": 4156,
+          "e": 4562
+        },
+        {
+          "w": "çatı",
+          "s": 4651,
+          "e": 4970
+        },
+        {
+          "w": "için",
+          "s": 4970,
+          "e": 5304
+        },
+        {
+          "w": "üçgen.",
+          "s": 5319,
+          "e": 5900
+        },
+        {
+          "w": "Ayakta",
+          "s": 7063,
+          "e": 7528
+        },
+        {
+          "w": "durur.",
+          "s": 7529,
+          "e": 7935
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "sacha_formes/tr/audio/p05.mp3",
+      "durationMs": 9195,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Peynir",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "üçgendir.",
+          "s": 544,
+          "e": 1343
+        },
+        {
+          "w": "Sacha",
+          "s": 2529,
+          "e": 2994
+        },
+        {
+          "w": "güler:",
+          "s": 3008,
+          "e": 3487
+        },
+        {
+          "w": "\"Bir",
+          "s": 3648,
+          "e": 3866
+        },
+        {
+          "w": "şekil",
+          "s": 3866,
+          "e": 4316
+        },
+        {
+          "w": "yiyorum!\"",
+          "s": 4316,
+          "e": 4781
+        },
+        {
+          "w": "Yarısını",
+          "s": 6017,
+          "e": 6583
+        },
+        {
+          "w": "büyükanneye",
+          "s": 6584,
+          "e": 7383
+        },
+        {
+          "w": "bırakır.",
+          "s": 7383,
+          "e": 7935
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "sacha_formes/tr/audio/p06.mp3",
+      "durationMs": 7889,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çizer:",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "yuvarlak",
+          "s": 776,
+          "e": 1371
+        },
+        {
+          "w": "güneş,",
+          "s": 1372,
+          "e": 1851
+        },
+        {
+          "w": "kare",
+          "s": 1997,
+          "e": 2360
+        },
+        {
+          "w": "ev,",
+          "s": 2361,
+          "e": 2695
+        },
+        {
+          "w": "üçgen",
+          "s": 2840,
+          "e": 3290
+        },
+        {
+          "w": "çatı.",
+          "s": 3291,
+          "e": 3683
+        },
+        {
+          "w": "Büyükanne",
+          "s": 4898,
+          "e": 5595
+        },
+        {
+          "w": "bahçeyi",
+          "s": 5595,
+          "e": 6147
+        },
+        {
+          "w": "tanır.",
+          "s": 6148,
+          "e": 6613
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "sacha_formes/tr/audio/p07.mp3",
+      "durationMs": 10632,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dışarıda",
+          "s": 108,
+          "e": 689
+        },
+        {
+          "w": "Sacha",
+          "s": 689,
+          "e": 1125
+        },
+        {
+          "w": "daha",
+          "s": 1125,
+          "e": 1430
+        },
+        {
+          "w": "çok",
+          "s": 1445,
+          "e": 1677
+        },
+        {
+          "w": "şey",
+          "s": 1677,
+          "e": 1909
+        },
+        {
+          "w": "görür:",
+          "s": 1910,
+          "e": 2316
+        },
+        {
+          "w": "el",
+          "s": 2608,
+          "e": 2753
+        },
+        {
+          "w": "arabasının",
+          "s": 2811,
+          "e": 3436
+        },
+        {
+          "w": "yuvarlak",
+          "s": 3436,
+          "e": 3944
+        },
+        {
+          "w": "tekerleği,",
+          "s": 3959,
+          "e": 4671
+        },
+        {
+          "w": "kare",
+          "s": 4861,
+          "e": 5195
+        },
+        {
+          "w": "kapı,",
+          "s": 5209,
+          "e": 5572
+        },
+        {
+          "w": "sivri",
+          "s": 5704,
+          "e": 6081
+        },
+        {
+          "w": "çatı.",
+          "s": 6081,
+          "e": 6502
+        },
+        {
+          "w": "Şekiller",
+          "s": 7761,
+          "e": 8487
+        },
+        {
+          "w": "her",
+          "s": 8488,
+          "e": 8822
+        },
+        {
+          "w": "yerde.",
+          "s": 8822,
+          "e": 9374
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "sacha_formes/tr/audio/p08.mp3",
+      "durationMs": 5721,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bakmak",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "zaten",
+          "s": 616,
+          "e": 1139
+        },
+        {
+          "w": "öğrenmektir.",
+          "s": 1140,
+          "e": 2041
+        },
+        {
+          "w": "Sihirli",
+          "s": 3284,
+          "e": 3850
+        },
+        {
+          "w": "kelime…",
+          "s": 3851,
+          "e": 4403
+        }
+      ]
+    }
+  ]
+}

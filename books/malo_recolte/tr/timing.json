@@ -1,0 +1,501 @@
+{
+  "bookId": "ms_malo_recolte",
+  "language": "tr",
+  "title": "Malo Hasat Ediyor",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "malo_recolte/tr/audio/p01.mp3",
+      "durationMs": 8647,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yaz",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "güneşi",
+          "s": 442,
+          "e": 863
+        },
+        {
+          "w": "bahçeyi",
+          "s": 863,
+          "e": 1415
+        },
+        {
+          "w": "ısıtır.",
+          "s": 1416,
+          "e": 1997
+        },
+        {
+          "w": "Saplar",
+          "s": 3212,
+          "e": 3822
+        },
+        {
+          "w": "uzun.",
+          "s": 3822,
+          "e": 4243
+        },
+        {
+          "w": "Malo",
+          "s": 5465,
+          "e": 5886
+        },
+        {
+          "w": "gözlerine",
+          "s": 5886,
+          "e": 6583
+        },
+        {
+          "w": "inanamaz.",
+          "s": 6584,
+          "e": 7427
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "malo_recolte/tr/audio/p02.mp3",
+      "durationMs": 12878,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Turuncu",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "bir",
+          "s": 587,
+          "e": 790
+        },
+        {
+          "w": "havucu",
+          "s": 791,
+          "e": 1285
+        },
+        {
+          "w": "nazikçe",
+          "s": 1285,
+          "e": 1808
+        },
+        {
+          "w": "çeker.",
+          "s": 1808,
+          "e": 2316
+        },
+        {
+          "w": "Pat!",
+          "s": 3517,
+          "e": 3807
+        },
+        {
+          "w": "\"Teşekkürler",
+          "s": 4985,
+          "e": 5842
+        },
+        {
+          "w": "toprak.",
+          "s": 5843,
+          "e": 6380
+        },
+        {
+          "w": "Teşekkürler",
+          "s": 7688,
+          "e": 8560
+        },
+        {
+          "w": "yağmur.",
+          "s": 8561,
+          "e": 9098
+        },
+        {
+          "w": "Teşekkürler",
+          "s": 10305,
+          "e": 11162
+        },
+        {
+          "w": "zaman.\"",
+          "s": 11162,
+          "e": 11641
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "malo_recolte/tr/audio/p03.mp3",
+      "durationMs": 9221,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kırmızı",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "domatesler",
+          "s": 602,
+          "e": 1430
+        },
+        {
+          "w": "parlar.",
+          "s": 1445,
+          "e": 1982
+        },
+        {
+          "w": "Malo",
+          "s": 3241,
+          "e": 3662
+        },
+        {
+          "w": "sepete",
+          "s": 3662,
+          "e": 4170
+        },
+        {
+          "w": "koyar.",
+          "s": 4171,
+          "e": 4636
+        },
+        {
+          "w": "Sayar:",
+          "s": 5901,
+          "e": 6424
+        },
+        {
+          "w": "bir,",
+          "s": 6569,
+          "e": 7019
+        },
+        {
+          "w": "iki,",
+          "s": 7122,
+          "e": 7514
+        },
+        {
+          "w": "üç…",
+          "s": 7674,
+          "e": 7877
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "malo_recolte/tr/audio/p04.mp3",
+      "durationMs": 9273,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bir",
+          "s": 108,
+          "e": 355
+        },
+        {
+          "w": "fesleğen",
+          "s": 355,
+          "e": 980
+        },
+        {
+          "w": "yaprağını",
+          "s": 980,
+          "e": 1590
+        },
+        {
+          "w": "koklar.",
+          "s": 1590,
+          "e": 2113
+        },
+        {
+          "w": "Oh,",
+          "s": 3372,
+          "e": 3604
+        },
+        {
+          "w": "ne",
+          "s": 3691,
+          "e": 3894
+        },
+        {
+          "w": "güzel",
+          "s": 3924,
+          "e": 4316
+        },
+        {
+          "w": "kokuyor!",
+          "s": 4316,
+          "e": 4882
+        },
+        {
+          "w": "Beş",
+          "s": 6119,
+          "e": 6424
+        },
+        {
+          "w": "duyusu",
+          "s": 6424,
+          "e": 6889
+        },
+        {
+          "w": "hasadı",
+          "s": 6889,
+          "e": 7339
+        },
+        {
+          "w": "kutluyor.",
+          "s": 7340,
+          "e": 7994
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "malo_recolte/tr/audio/p05.mp3",
+      "durationMs": 6844,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dede",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "daha",
+          "s": 456,
+          "e": 775
+        },
+        {
+          "w": "büyük",
+          "s": 776,
+          "e": 1081
+        },
+        {
+          "w": "bir",
+          "s": 1081,
+          "e": 1211
+        },
+        {
+          "w": "sepetle",
+          "s": 1212,
+          "e": 1793
+        },
+        {
+          "w": "gelir.",
+          "s": 1794,
+          "e": 2244
+        },
+        {
+          "w": "\"Bahçe",
+          "s": 3430,
+          "e": 3836
+        },
+        {
+          "w": "dostlarıyla",
+          "s": 3851,
+          "e": 4548
+        },
+        {
+          "w": "paylaşacağız.\"",
+          "s": 4563,
+          "e": 5594
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "malo_recolte/tr/audio/p06.mp3",
+      "durationMs": 9874,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Lila,",
+          "s": 108,
+          "e": 544
+        },
+        {
+          "w": "Tom",
+          "s": 689,
+          "e": 1008
+        },
+        {
+          "w": "ve",
+          "s": 1038,
+          "e": 1212
+        },
+        {
+          "w": "Pipou",
+          "s": 1227,
+          "e": 1663
+        },
+        {
+          "w": "tadar.",
+          "s": 1663,
+          "e": 2128
+        },
+        {
+          "w": "Çıt!",
+          "s": 3313,
+          "e": 3574
+        },
+        {
+          "w": "\"Çok",
+          "s": 4723,
+          "e": 4955
+        },
+        {
+          "w": "lezzetli!\"",
+          "s": 4985,
+          "e": 5697
+        },
+        {
+          "w": "Malo",
+          "s": 6889,
+          "e": 7310
+        },
+        {
+          "w": "sevinçten",
+          "s": 7311,
+          "e": 8037
+        },
+        {
+          "w": "kızarır.",
+          "s": 8037,
+          "e": 8618
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "malo_recolte/tr/audio/p07.mp3",
+      "durationMs": 8934,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Malo",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "defterine",
+          "s": 427,
+          "e": 1022
+        },
+        {
+          "w": "yazar:",
+          "s": 1023,
+          "e": 1488
+        },
+        {
+          "w": "dikmek,",
+          "s": 1648,
+          "e": 2171
+        },
+        {
+          "w": "beklemek,",
+          "s": 2288,
+          "e": 2898
+        },
+        {
+          "w": "toplamak.",
+          "s": 3029,
+          "e": 3624
+        },
+        {
+          "w": "Büyük",
+          "s": 5465,
+          "e": 5799
+        },
+        {
+          "w": "bir",
+          "s": 5799,
+          "e": 5987
+        },
+        {
+          "w": "macera",
+          "s": 5988,
+          "e": 6583
+        },
+        {
+          "w": "için",
+          "s": 6613,
+          "e": 6961
+        },
+        {
+          "w": "üç",
+          "s": 6976,
+          "e": 7164
+        },
+        {
+          "w": "kelime.",
+          "s": 7238,
+          "e": 7703
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "malo_recolte/tr/audio/p08.mp3",
+      "durationMs": 8150,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bahçe",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "uyur.",
+          "s": 631,
+          "e": 1081
+        },
+        {
+          "w": "Malo",
+          "s": 2311,
+          "e": 2732
+        },
+        {
+          "w": "da",
+          "s": 2732,
+          "e": 2906
+        },
+        {
+          "w": "sepetinin",
+          "s": 2906,
+          "e": 3589
+        },
+        {
+          "w": "yanında",
+          "s": 3590,
+          "e": 4055
+        },
+        {
+          "w": "uyur.",
+          "s": 4055,
+          "e": 4476
+        },
+        {
+          "w": "Sihirli",
+          "s": 5712,
+          "e": 6278
+        },
+        {
+          "w": "kelime…",
+          "s": 6279,
+          "e": 6831
+        }
+      ]
+    }
+  ]
+}

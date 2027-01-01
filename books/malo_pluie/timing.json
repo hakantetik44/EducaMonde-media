@@ -1,0 +1,742 @@
+{
+  "bookId": "ms_malo_pluie",
+  "language": "fr",
+  "title": "Malo et la pluie",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "malo_pluie/audio/p01.mp3",
+      "durationMs": 5329,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le ciel devient gris. Ploc, ploc, ploc. Malo sort sa petite feuille parapluie.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "ciel",
+          "s": 180,
+          "e": 360
+        },
+        {
+          "w": "devient",
+          "s": 360,
+          "e": 700
+        },
+        {
+          "w": "gris.",
+          "s": 700,
+          "e": 1060
+        },
+        {
+          "w": "Ploc…",
+          "s": 1280,
+          "e": 1600
+        },
+        {
+          "w": "ploc…",
+          "s": 1800,
+          "e": 2120
+        },
+        {
+          "w": "ploc.",
+          "s": 2360,
+          "e": 2640
+        },
+        {
+          "w": "Malo",
+          "s": 3180,
+          "e": 3720
+        },
+        {
+          "w": "sort",
+          "s": 3720,
+          "e": 3900
+        },
+        {
+          "w": "sa",
+          "s": 3900,
+          "e": 4100
+        },
+        {
+          "w": "petite",
+          "s": 4100,
+          "e": 4380
+        },
+        {
+          "w": "feuille-parapluie.",
+          "s": 4380,
+          "e": 5180
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "malo_pluie/audio/p02.mp3",
+      "durationMs": 5329,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Il écoute la pluie sur les feuilles. C'est une musique douce. Sous la terre, les graines boivent.",
+      "words": [
+        {
+          "w": "Il",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "écoute",
+          "s": 140,
+          "e": 400
+        },
+        {
+          "w": "la",
+          "s": 400,
+          "e": 540
+        },
+        {
+          "w": "pluie",
+          "s": 540,
+          "e": 780
+        },
+        {
+          "w": "sur",
+          "s": 780,
+          "e": 920
+        },
+        {
+          "w": "les",
+          "s": 920,
+          "e": 1060
+        },
+        {
+          "w": "feuilles.",
+          "s": 1060,
+          "e": 1380
+        },
+        {
+          "w": "C'est",
+          "s": 1560,
+          "e": 2100
+        },
+        {
+          "w": "une",
+          "s": 2100,
+          "e": 2220
+        },
+        {
+          "w": "musique",
+          "s": 2220,
+          "e": 2520
+        },
+        {
+          "w": "douce.",
+          "s": 2520,
+          "e": 2920
+        },
+        {
+          "w": "Sous",
+          "s": 3280,
+          "e": 3620
+        },
+        {
+          "w": "la",
+          "s": 3620,
+          "e": 3760
+        },
+        {
+          "w": "terre,",
+          "s": 3760,
+          "e": 4040
+        },
+        {
+          "w": "les",
+          "s": 4200,
+          "e": 4460
+        },
+        {
+          "w": "graines",
+          "s": 4460,
+          "e": 4760
+        },
+        {
+          "w": "boivent.",
+          "s": 4760,
+          "e": 5140
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "malo_pluie/audio/p03.mp3",
+      "durationMs": 5486,
+      "matchRatio": 1.0,
+      "precision": 0.941,
+      "missing": [],
+      "extra": [
+        "y"
+      ],
+      "transcript": "Malo s'y patiente, pourquoi rien ne pousse ? Grand-père répond, les plantes ont besoin de temps.",
+      "words": [
+        {
+          "w": "Malo",
+          "s": 0,
+          "e": 460
+        },
+        {
+          "w": "s'impatiente",
+          "s": 460,
+          "e": 1260
+        },
+        {
+          "w": ":",
+          "s": 1260,
+          "e": 1350
+        },
+        {
+          "w": "«",
+          "s": 1350,
+          "e": 1440
+        },
+        {
+          "w": "Pourquoi",
+          "s": 1440,
+          "e": 1940
+        },
+        {
+          "w": "rien",
+          "s": 1940,
+          "e": 2180
+        },
+        {
+          "w": "ne",
+          "s": 2180,
+          "e": 2360
+        },
+        {
+          "w": "pousse",
+          "s": 2360,
+          "e": 2620
+        },
+        {
+          "w": "?",
+          "s": 2620,
+          "e": 2760
+        },
+        {
+          "w": "»",
+          "s": 2760,
+          "e": 2900
+        },
+        {
+          "w": "Grand-père",
+          "s": 2900,
+          "e": 3440
+        },
+        {
+          "w": "répond",
+          "s": 3440,
+          "e": 3800
+        },
+        {
+          "w": ":",
+          "s": 3800,
+          "e": 3930
+        },
+        {
+          "w": "«",
+          "s": 3930,
+          "e": 4060
+        },
+        {
+          "w": "Les",
+          "s": 4060,
+          "e": 4240
+        },
+        {
+          "w": "plantes",
+          "s": 4240,
+          "e": 4540
+        },
+        {
+          "w": "ont",
+          "s": 4540,
+          "e": 4600
+        },
+        {
+          "w": "besoin",
+          "s": 4600,
+          "e": 4900
+        },
+        {
+          "w": "de",
+          "s": 4900,
+          "e": 5080
+        },
+        {
+          "w": "temps.",
+          "s": 5080,
+          "e": 5260
+        },
+        {
+          "w": "»",
+          "s": 5260,
+          "e": 5486
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "malo_pluie/audio/p04.mp3",
+      "durationMs": 6766,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Malo touche une goutte sur sa coquille. « Froide ! » il rit. « Même mon toit est mouillé. »",
+      "words": [
+        {
+          "w": "Malo",
+          "s": 0,
+          "e": 460
+        },
+        {
+          "w": "touche",
+          "s": 460,
+          "e": 740
+        },
+        {
+          "w": "une",
+          "s": 740,
+          "e": 860
+        },
+        {
+          "w": "goutte",
+          "s": 860,
+          "e": 1120
+        },
+        {
+          "w": "sur",
+          "s": 1120,
+          "e": 1260
+        },
+        {
+          "w": "sa",
+          "s": 1260,
+          "e": 1460
+        },
+        {
+          "w": "coquille.",
+          "s": 1460,
+          "e": 1880
+        },
+        {
+          "w": "Froide",
+          "s": 2840,
+          "e": 3340
+        },
+        {
+          "w": "!",
+          "s": 3340,
+          "e": 3880
+        },
+        {
+          "w": "Il",
+          "s": 3880,
+          "e": 4100
+        },
+        {
+          "w": "rit",
+          "s": 4100,
+          "e": 4320
+        },
+        {
+          "w": ":",
+          "s": 4320,
+          "e": 4860
+        },
+        {
+          "w": "«",
+          "s": 4860,
+          "e": 5400
+        },
+        {
+          "w": "Même",
+          "s": 5400,
+          "e": 5600
+        },
+        {
+          "w": "mon",
+          "s": 5600,
+          "e": 5860
+        },
+        {
+          "w": "toit",
+          "s": 5860,
+          "e": 6080
+        },
+        {
+          "w": "est",
+          "s": 6080,
+          "e": 6240
+        },
+        {
+          "w": "mouillé.",
+          "s": 6240,
+          "e": 6620
+        },
+        {
+          "w": "»",
+          "s": 6620,
+          "e": 6766
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "malo_pluie/audio/p05.mp3",
+      "durationMs": 5146,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Après la pluie, le verre de terre danse, les oiseaux chantent, le jardin respire.",
+      "words": [
+        {
+          "w": "Après",
+          "s": 0,
+          "e": 300
+        },
+        {
+          "w": "la",
+          "s": 300,
+          "e": 500
+        },
+        {
+          "w": "pluie,",
+          "s": 500,
+          "e": 880
+        },
+        {
+          "w": "le",
+          "s": 1140,
+          "e": 1240
+        },
+        {
+          "w": "ver",
+          "s": 1240,
+          "e": 1540
+        },
+        {
+          "w": "de",
+          "s": 1540,
+          "e": 1620
+        },
+        {
+          "w": "terre",
+          "s": 1620,
+          "e": 1820
+        },
+        {
+          "w": "danse.",
+          "s": 1820,
+          "e": 2220
+        },
+        {
+          "w": "Les",
+          "s": 2360,
+          "e": 2680
+        },
+        {
+          "w": "oiseaux",
+          "s": 2680,
+          "e": 3100
+        },
+        {
+          "w": "chantent.",
+          "s": 3100,
+          "e": 3600
+        },
+        {
+          "w": "Le",
+          "s": 3880,
+          "e": 4020
+        },
+        {
+          "w": "jardin",
+          "s": 4020,
+          "e": 4400
+        },
+        {
+          "w": "respire.",
+          "s": 4400,
+          "e": 4940
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "malo_pluie/audio/p06.mp3",
+      "durationMs": 6426,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Malo regarde de près, une toute petite pointe verte, une pousse, il saute lentement.",
+      "words": [
+        {
+          "w": "Malo",
+          "s": 0,
+          "e": 440
+        },
+        {
+          "w": "regarde",
+          "s": 440,
+          "e": 900
+        },
+        {
+          "w": "de",
+          "s": 900,
+          "e": 1120
+        },
+        {
+          "w": "près",
+          "s": 1120,
+          "e": 1360
+        },
+        {
+          "w": ":",
+          "s": 1360,
+          "e": 1560
+        },
+        {
+          "w": "une",
+          "s": 1560,
+          "e": 1940
+        },
+        {
+          "w": "toute",
+          "s": 1940,
+          "e": 2200
+        },
+        {
+          "w": "petite",
+          "s": 2200,
+          "e": 2640
+        },
+        {
+          "w": "pointe",
+          "s": 2640,
+          "e": 3120
+        },
+        {
+          "w": "verte",
+          "s": 3120,
+          "e": 3400
+        },
+        {
+          "w": "!",
+          "s": 3400,
+          "e": 3590
+        },
+        {
+          "w": "«",
+          "s": 3590,
+          "e": 3780
+        },
+        {
+          "w": "Une",
+          "s": 3780,
+          "e": 4020
+        },
+        {
+          "w": "pousse",
+          "s": 4020,
+          "e": 4460
+        },
+        {
+          "w": "!",
+          "s": 4460,
+          "e": 4570
+        },
+        {
+          "w": "»",
+          "s": 4570,
+          "e": 4680
+        },
+        {
+          "w": "Il",
+          "s": 4680,
+          "e": 5000
+        },
+        {
+          "w": "saute…",
+          "s": 5000,
+          "e": 5420
+        },
+        {
+          "w": "lentement.",
+          "s": 5420,
+          "e": 6180
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "malo_pluie/audio/p07.mp3",
+      "durationMs": 5956,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Il dessine la pousse dans son carnet. Date, couleur, odeur, observer, c'est déjà comprendre.",
+      "words": [
+        {
+          "w": "Il",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "dessine",
+          "s": 120,
+          "e": 500
+        },
+        {
+          "w": "la",
+          "s": 500,
+          "e": 640
+        },
+        {
+          "w": "pousse",
+          "s": 640,
+          "e": 840
+        },
+        {
+          "w": "dans",
+          "s": 840,
+          "e": 960
+        },
+        {
+          "w": "son",
+          "s": 960,
+          "e": 1180
+        },
+        {
+          "w": "carnet.",
+          "s": 1180,
+          "e": 1540
+        },
+        {
+          "w": "Date,",
+          "s": 1960,
+          "e": 2220
+        },
+        {
+          "w": "couleur,",
+          "s": 2520,
+          "e": 2920
+        },
+        {
+          "w": "odeur.",
+          "s": 3580,
+          "e": 3960
+        },
+        {
+          "w": "Observer,",
+          "s": 4380,
+          "e": 4680
+        },
+        {
+          "w": "c'est",
+          "s": 4800,
+          "e": 5040
+        },
+        {
+          "w": "déjà",
+          "s": 5040,
+          "e": 5200
+        },
+        {
+          "w": "comprendre.",
+          "s": 5200,
+          "e": 5640
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "malo_pluie/audio/p08.mp3",
+      "durationMs": 4362,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "La pluie a aidé. Malo dit merci au ciel. Mot magique.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "pluie",
+          "s": 180,
+          "e": 480
+        },
+        {
+          "w": "a",
+          "s": 480,
+          "e": 580
+        },
+        {
+          "w": "aidé.",
+          "s": 580,
+          "e": 960
+        },
+        {
+          "w": "Malo",
+          "s": 1360,
+          "e": 1920
+        },
+        {
+          "w": "dit",
+          "s": 1920,
+          "e": 2060
+        },
+        {
+          "w": "merci",
+          "s": 2060,
+          "e": 2300
+        },
+        {
+          "w": "au",
+          "s": 2300,
+          "e": 2500
+        },
+        {
+          "w": "ciel.",
+          "s": 2500,
+          "e": 2800
+        },
+        {
+          "w": "Mot",
+          "s": 3340,
+          "e": 3600
+        },
+        {
+          "w": "magique…",
+          "s": 3600,
+          "e": 4060
+        }
+      ]
+    }
+  ]
+}

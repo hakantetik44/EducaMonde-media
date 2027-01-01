@@ -1,0 +1,1410 @@
+{
+  "bookId": "ms_quatre_saisons",
+  "language": "fr",
+  "title": "Le Secret des Saisons",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "quatre_saisons/audio/p01.mp3",
+      "durationMs": 11755,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le petit hibou se réveille sur sa branche. C'est le printemps. Les fleurs de cérisier sont toutes roses. Elles sentent très bon. La nature se réveille doucement. Le hibou admire les cérisiers en fleurs.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 200
+        },
+        {
+          "w": "petit",
+          "s": 200,
+          "e": 480
+        },
+        {
+          "w": "hibou",
+          "s": 480,
+          "e": 840
+        },
+        {
+          "w": "se",
+          "s": 840,
+          "e": 1080
+        },
+        {
+          "w": "réveille",
+          "s": 1080,
+          "e": 1380
+        },
+        {
+          "w": "sur",
+          "s": 1380,
+          "e": 1540
+        },
+        {
+          "w": "sa",
+          "s": 1540,
+          "e": 1720
+        },
+        {
+          "w": "branche.",
+          "s": 1720,
+          "e": 2080
+        },
+        {
+          "w": "C'est",
+          "s": 2220,
+          "e": 2520
+        },
+        {
+          "w": "le",
+          "s": 2520,
+          "e": 2640
+        },
+        {
+          "w": "PRINTEMPS",
+          "s": 2640,
+          "e": 3260
+        },
+        {
+          "w": "!",
+          "s": 3260,
+          "e": 3460
+        },
+        {
+          "w": "Les",
+          "s": 3460,
+          "e": 3760
+        },
+        {
+          "w": "fleurs",
+          "s": 3760,
+          "e": 4100
+        },
+        {
+          "w": "de",
+          "s": 4100,
+          "e": 4240
+        },
+        {
+          "w": "cerisier",
+          "s": 4240,
+          "e": 4760
+        },
+        {
+          "w": "sont",
+          "s": 4760,
+          "e": 4940
+        },
+        {
+          "w": "toutes",
+          "s": 4940,
+          "e": 5180
+        },
+        {
+          "w": "roses.",
+          "s": 5180,
+          "e": 5500
+        },
+        {
+          "w": "Elles",
+          "s": 5760,
+          "e": 6280
+        },
+        {
+          "w": "sentent",
+          "s": 6280,
+          "e": 6580
+        },
+        {
+          "w": "très",
+          "s": 6580,
+          "e": 6700
+        },
+        {
+          "w": "bon.",
+          "s": 6700,
+          "e": 6920
+        },
+        {
+          "w": "La",
+          "s": 7400,
+          "e": 7840
+        },
+        {
+          "w": "nature",
+          "s": 7840,
+          "e": 8160
+        },
+        {
+          "w": "se",
+          "s": 8160,
+          "e": 8400
+        },
+        {
+          "w": "réveille",
+          "s": 8400,
+          "e": 8680
+        },
+        {
+          "w": "doucement.",
+          "s": 8680,
+          "e": 9120
+        },
+        {
+          "w": "Le",
+          "s": 9340,
+          "e": 9600
+        },
+        {
+          "w": "hibou",
+          "s": 9600,
+          "e": 10000
+        },
+        {
+          "w": "admire",
+          "s": 10000,
+          "e": 10380
+        },
+        {
+          "w": "les",
+          "s": 10380,
+          "e": 10600
+        },
+        {
+          "w": "cerisiers",
+          "s": 10600,
+          "e": 11040
+        },
+        {
+          "w": "en",
+          "s": 11040,
+          "e": 11240
+        },
+        {
+          "w": "fleurs.",
+          "s": 11240,
+          "e": 11600
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "quatre_saisons/audio/p02.mp3",
+      "durationMs": 12408,
+      "matchRatio": 0.976,
+      "precision": 0.976,
+      "missing": [
+        "cache"
+      ],
+      "extra": [
+        "cage"
+      ],
+      "transcript": "Puis vient l'été. Il fait très chaud sous le grand soleil. Le petit hibou se cage dans les feuilles vertes. Il reste à l'ombre. Les papillons dansent dans le ciel bleu. Le hibou se repose à l'ombre en été.",
+      "words": [
+        {
+          "w": "Puis",
+          "s": 0,
+          "e": 200
+        },
+        {
+          "w": "vient",
+          "s": 200,
+          "e": 480
+        },
+        {
+          "w": "l'ÉTÉ.",
+          "s": 480,
+          "e": 780
+        },
+        {
+          "w": "Il",
+          "s": 1020,
+          "e": 1400
+        },
+        {
+          "w": "fait",
+          "s": 1400,
+          "e": 1560
+        },
+        {
+          "w": "très",
+          "s": 1560,
+          "e": 1800
+        },
+        {
+          "w": "chaud",
+          "s": 1800,
+          "e": 2040
+        },
+        {
+          "w": "sous",
+          "s": 2040,
+          "e": 2200
+        },
+        {
+          "w": "le",
+          "s": 2200,
+          "e": 2360
+        },
+        {
+          "w": "grand",
+          "s": 2360,
+          "e": 2540
+        },
+        {
+          "w": "soleil.",
+          "s": 2540,
+          "e": 3000
+        },
+        {
+          "w": "Le",
+          "s": 3200,
+          "e": 3600
+        },
+        {
+          "w": "petit",
+          "s": 3600,
+          "e": 3940
+        },
+        {
+          "w": "hibou",
+          "s": 3940,
+          "e": 4360
+        },
+        {
+          "w": "se",
+          "s": 4360,
+          "e": 4720
+        },
+        {
+          "w": "cache",
+          "s": 4720,
+          "e": 5060
+        },
+        {
+          "w": "dans",
+          "s": 5060,
+          "e": 5520
+        },
+        {
+          "w": "les",
+          "s": 5520,
+          "e": 5660
+        },
+        {
+          "w": "feuilles",
+          "s": 5660,
+          "e": 5920
+        },
+        {
+          "w": "vertes.",
+          "s": 5920,
+          "e": 6360
+        },
+        {
+          "w": "Il",
+          "s": 6660,
+          "e": 7140
+        },
+        {
+          "w": "reste",
+          "s": 7140,
+          "e": 7380
+        },
+        {
+          "w": "à",
+          "s": 7380,
+          "e": 7500
+        },
+        {
+          "w": "l'ombre.",
+          "s": 7500,
+          "e": 7740
+        },
+        {
+          "w": "Les",
+          "s": 8060,
+          "e": 8420
+        },
+        {
+          "w": "papillons",
+          "s": 8420,
+          "e": 8960
+        },
+        {
+          "w": "dansent",
+          "s": 8960,
+          "e": 9380
+        },
+        {
+          "w": "dans",
+          "s": 9380,
+          "e": 9520
+        },
+        {
+          "w": "le",
+          "s": 9520,
+          "e": 9680
+        },
+        {
+          "w": "ciel",
+          "s": 9680,
+          "e": 9920
+        },
+        {
+          "w": "bleu.",
+          "s": 9920,
+          "e": 10280
+        },
+        {
+          "w": "Le",
+          "s": 10380,
+          "e": 10560
+        },
+        {
+          "w": "hibou",
+          "s": 10560,
+          "e": 10880
+        },
+        {
+          "w": "se",
+          "s": 10880,
+          "e": 11060
+        },
+        {
+          "w": "repose",
+          "s": 11060,
+          "e": 11460
+        },
+        {
+          "w": "à",
+          "s": 11460,
+          "e": 11560
+        },
+        {
+          "w": "l'ombre",
+          "s": 11560,
+          "e": 11860
+        },
+        {
+          "w": "en",
+          "s": 11860,
+          "e": 12000
+        },
+        {
+          "w": "été.",
+          "s": 12000,
+          "e": 12180
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "quatre_saisons/audio/p03.mp3",
+      "durationMs": 10214,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le vent souffle plus fort. C'est l'automne. Les feuilles deviennent oranges, rouges et jaunes. Elles tombent de l'arbre comme de petits cadeaux colorés. Les feuilles d'automne tombent en pluie colorée.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "vent",
+          "s": 180,
+          "e": 400
+        },
+        {
+          "w": "souffle",
+          "s": 400,
+          "e": 760
+        },
+        {
+          "w": "plus",
+          "s": 760,
+          "e": 940
+        },
+        {
+          "w": "fort.",
+          "s": 940,
+          "e": 1220
+        },
+        {
+          "w": "C'est",
+          "s": 1360,
+          "e": 1540
+        },
+        {
+          "w": "l'AUTOMNE",
+          "s": 1540,
+          "e": 2040
+        },
+        {
+          "w": "!",
+          "s": 2040,
+          "e": 2200
+        },
+        {
+          "w": "Les",
+          "s": 2200,
+          "e": 2500
+        },
+        {
+          "w": "feuilles",
+          "s": 2500,
+          "e": 2780
+        },
+        {
+          "w": "deviennent",
+          "s": 2780,
+          "e": 3120
+        },
+        {
+          "w": "orange,",
+          "s": 3120,
+          "e": 3540
+        },
+        {
+          "w": "rouges",
+          "s": 3840,
+          "e": 4120
+        },
+        {
+          "w": "et",
+          "s": 4120,
+          "e": 4280
+        },
+        {
+          "w": "jaunes.",
+          "s": 4280,
+          "e": 4580
+        },
+        {
+          "w": "Elles",
+          "s": 5140,
+          "e": 5340
+        },
+        {
+          "w": "tombent",
+          "s": 5340,
+          "e": 5520
+        },
+        {
+          "w": "de",
+          "s": 5520,
+          "e": 5620
+        },
+        {
+          "w": "l'arbre",
+          "s": 5620,
+          "e": 5940
+        },
+        {
+          "w": "comme",
+          "s": 5940,
+          "e": 6180
+        },
+        {
+          "w": "de",
+          "s": 6180,
+          "e": 6320
+        },
+        {
+          "w": "petits",
+          "s": 6320,
+          "e": 6560
+        },
+        {
+          "w": "cadeaux",
+          "s": 6560,
+          "e": 6860
+        },
+        {
+          "w": "colorés.",
+          "s": 6860,
+          "e": 7280
+        },
+        {
+          "w": "Les",
+          "s": 7560,
+          "e": 8040
+        },
+        {
+          "w": "feuilles",
+          "s": 8040,
+          "e": 8300
+        },
+        {
+          "w": "d'automne",
+          "s": 8300,
+          "e": 8780
+        },
+        {
+          "w": "tombent",
+          "s": 8780,
+          "e": 9180
+        },
+        {
+          "w": "en",
+          "s": 9180,
+          "e": 9300
+        },
+        {
+          "w": "pluie",
+          "s": 9300,
+          "e": 9560
+        },
+        {
+          "w": "colorée.",
+          "s": 9560,
+          "e": 10000
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "quatre_saisons/audio/p04.mp3",
+      "durationMs": 14002,
+      "matchRatio": 1.0,
+      "precision": 0.972,
+      "missing": [],
+      "extra": [
+        "hiv"
+      ],
+      "transcript": "Brrr, il fait froid maintenant, c'est la HIV-R, la neige a recouvert la forêt. Tout est blanc, le petit hibou gonfle ses plumes pour rester au chaud. La forêt blanche endort le petit hibou.",
+      "words": [
+        {
+          "w": "Brrr",
+          "s": 0,
+          "e": 480
+        },
+        {
+          "w": "!",
+          "s": 480,
+          "e": 760
+        },
+        {
+          "w": "Il",
+          "s": 760,
+          "e": 920
+        },
+        {
+          "w": "fait",
+          "s": 920,
+          "e": 1120
+        },
+        {
+          "w": "froid",
+          "s": 1120,
+          "e": 1440
+        },
+        {
+          "w": "maintenant.",
+          "s": 1440,
+          "e": 1780
+        },
+        {
+          "w": "C'est",
+          "s": 2040,
+          "e": 2320
+        },
+        {
+          "w": "l'HIVER",
+          "s": 2320,
+          "e": 3320
+        },
+        {
+          "w": "!",
+          "s": 3320,
+          "e": 3520
+        },
+        {
+          "w": "La",
+          "s": 3520,
+          "e": 3720
+        },
+        {
+          "w": "neige",
+          "s": 3720,
+          "e": 3940
+        },
+        {
+          "w": "a",
+          "s": 3940,
+          "e": 4040
+        },
+        {
+          "w": "recouvert",
+          "s": 4040,
+          "e": 4420
+        },
+        {
+          "w": "la",
+          "s": 4420,
+          "e": 4580
+        },
+        {
+          "w": "forêt.",
+          "s": 4580,
+          "e": 4940
+        },
+        {
+          "w": "Tout",
+          "s": 5200,
+          "e": 5560
+        },
+        {
+          "w": "est",
+          "s": 5560,
+          "e": 5860
+        },
+        {
+          "w": "blanc.",
+          "s": 5860,
+          "e": 6200
+        },
+        {
+          "w": "Le",
+          "s": 6520,
+          "e": 6860
+        },
+        {
+          "w": "petit",
+          "s": 6860,
+          "e": 7480
+        },
+        {
+          "w": "hibou",
+          "s": 7480,
+          "e": 8120
+        },
+        {
+          "w": "gonfle",
+          "s": 8120,
+          "e": 8920
+        },
+        {
+          "w": "ses",
+          "s": 8920,
+          "e": 9160
+        },
+        {
+          "w": "plumes",
+          "s": 9160,
+          "e": 9580
+        },
+        {
+          "w": "pour",
+          "s": 9580,
+          "e": 9900
+        },
+        {
+          "w": "rester",
+          "s": 9900,
+          "e": 10420
+        },
+        {
+          "w": "au",
+          "s": 10420,
+          "e": 10800
+        },
+        {
+          "w": "chaud.",
+          "s": 10800,
+          "e": 11080
+        },
+        {
+          "w": "La",
+          "s": 11400,
+          "e": 11720
+        },
+        {
+          "w": "forêt",
+          "s": 11720,
+          "e": 12020
+        },
+        {
+          "w": "blanche",
+          "s": 12020,
+          "e": 12480
+        },
+        {
+          "w": "endort",
+          "s": 12480,
+          "e": 13020
+        },
+        {
+          "w": "le",
+          "s": 13020,
+          "e": 13180
+        },
+        {
+          "w": "petit",
+          "s": 13180,
+          "e": 13440
+        },
+        {
+          "w": "hibou.",
+          "s": 13440,
+          "e": 13820
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "quatre_saisons/audio/p05.mp3",
+      "durationMs": 12408,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le petit hibou regarde les animaux se préparer. L'ours va dormir tout l'hiver dans sa grotte. L'écureuil a bien caché ses noisettes. Personne ne veut avoir faim. L'ours et l'écureuil se préparent pour l'hiver.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 200
+        },
+        {
+          "w": "petit",
+          "s": 200,
+          "e": 500
+        },
+        {
+          "w": "hibou",
+          "s": 500,
+          "e": 820
+        },
+        {
+          "w": "regarde",
+          "s": 820,
+          "e": 1180
+        },
+        {
+          "w": "les",
+          "s": 1180,
+          "e": 1360
+        },
+        {
+          "w": "animaux",
+          "s": 1360,
+          "e": 1700
+        },
+        {
+          "w": "se",
+          "s": 1700,
+          "e": 1860
+        },
+        {
+          "w": "préparer.",
+          "s": 1860,
+          "e": 2360
+        },
+        {
+          "w": "L'ours",
+          "s": 2540,
+          "e": 3060
+        },
+        {
+          "w": "va",
+          "s": 3060,
+          "e": 3300
+        },
+        {
+          "w": "dormir",
+          "s": 3300,
+          "e": 3580
+        },
+        {
+          "w": "tout",
+          "s": 3580,
+          "e": 3820
+        },
+        {
+          "w": "l'hiver",
+          "s": 3820,
+          "e": 4140
+        },
+        {
+          "w": "dans",
+          "s": 4140,
+          "e": 4300
+        },
+        {
+          "w": "sa",
+          "s": 4300,
+          "e": 4480
+        },
+        {
+          "w": "grotte.",
+          "s": 4480,
+          "e": 4820
+        },
+        {
+          "w": "L'écureuil",
+          "s": 5120,
+          "e": 6060
+        },
+        {
+          "w": "a",
+          "s": 6060,
+          "e": 6160
+        },
+        {
+          "w": "bien",
+          "s": 6160,
+          "e": 6420
+        },
+        {
+          "w": "caché",
+          "s": 6420,
+          "e": 6880
+        },
+        {
+          "w": "ses",
+          "s": 6880,
+          "e": 7060
+        },
+        {
+          "w": "noisettes.",
+          "s": 7060,
+          "e": 7600
+        },
+        {
+          "w": "Personne",
+          "s": 8060,
+          "e": 8540
+        },
+        {
+          "w": "ne",
+          "s": 8540,
+          "e": 8700
+        },
+        {
+          "w": "veut",
+          "s": 8700,
+          "e": 8840
+        },
+        {
+          "w": "avoir",
+          "s": 8840,
+          "e": 9140
+        },
+        {
+          "w": "faim",
+          "s": 9140,
+          "e": 9440
+        },
+        {
+          "w": "!",
+          "s": 9440,
+          "e": 9680
+        },
+        {
+          "w": "L'ours",
+          "s": 9680,
+          "e": 10240
+        },
+        {
+          "w": "et",
+          "s": 10240,
+          "e": 10420
+        },
+        {
+          "w": "l'écureuil",
+          "s": 10420,
+          "e": 10980
+        },
+        {
+          "w": "se",
+          "s": 10980,
+          "e": 11140
+        },
+        {
+          "w": "préparent",
+          "s": 11140,
+          "e": 11520
+        },
+        {
+          "w": "pour",
+          "s": 11520,
+          "e": 11680
+        },
+        {
+          "w": "l'hiver.",
+          "s": 11680,
+          "e": 12020
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "quatre_saisons/audio/p06.mp3",
+      "durationMs": 13688,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Soudain, une petite fleur perce la neige. Le soleil devient plus chaud. « Regardez ! » crie le hibou. « Le printemps revient, le cycle des saisons recommence. » Une fleur perce la neige. Le printemps revient.",
+      "words": [
+        {
+          "w": "Soudain,",
+          "s": 0,
+          "e": 440
+        },
+        {
+          "w": "une",
+          "s": 620,
+          "e": 800
+        },
+        {
+          "w": "petite",
+          "s": 800,
+          "e": 1060
+        },
+        {
+          "w": "fleur",
+          "s": 1060,
+          "e": 1400
+        },
+        {
+          "w": "perce",
+          "s": 1400,
+          "e": 1660
+        },
+        {
+          "w": "la",
+          "s": 1660,
+          "e": 1860
+        },
+        {
+          "w": "neige.",
+          "s": 1860,
+          "e": 2180
+        },
+        {
+          "w": "Le",
+          "s": 2400,
+          "e": 2820
+        },
+        {
+          "w": "soleil",
+          "s": 2820,
+          "e": 3140
+        },
+        {
+          "w": "devient",
+          "s": 3140,
+          "e": 3440
+        },
+        {
+          "w": "plus",
+          "s": 3440,
+          "e": 3660
+        },
+        {
+          "w": "chaud.",
+          "s": 3660,
+          "e": 3900
+        },
+        {
+          "w": "«",
+          "s": 3900,
+          "e": 4620
+        },
+        {
+          "w": "Regardez",
+          "s": 4620,
+          "e": 5160
+        },
+        {
+          "w": "!",
+          "s": 5160,
+          "e": 5280
+        },
+        {
+          "w": "»",
+          "s": 5280,
+          "e": 5400
+        },
+        {
+          "w": "crie",
+          "s": 5400,
+          "e": 5600
+        },
+        {
+          "w": "le",
+          "s": 5600,
+          "e": 5740
+        },
+        {
+          "w": "hibou.",
+          "s": 5740,
+          "e": 6020
+        },
+        {
+          "w": "«",
+          "s": 6020,
+          "e": 6440
+        },
+        {
+          "w": "Le",
+          "s": 6440,
+          "e": 6500
+        },
+        {
+          "w": "printemps",
+          "s": 6480,
+          "e": 7000
+        },
+        {
+          "w": "revient",
+          "s": 7000,
+          "e": 7480
+        },
+        {
+          "w": "!",
+          "s": 7480,
+          "e": 7580
+        },
+        {
+          "w": "»",
+          "s": 7580,
+          "e": 7680
+        },
+        {
+          "w": "Le",
+          "s": 7680,
+          "e": 8060
+        },
+        {
+          "w": "cycle",
+          "s": 8060,
+          "e": 8420
+        },
+        {
+          "w": "des",
+          "s": 8420,
+          "e": 8660
+        },
+        {
+          "w": "saisons",
+          "s": 8660,
+          "e": 9020
+        },
+        {
+          "w": "recommence.",
+          "s": 9020,
+          "e": 9660
+        },
+        {
+          "w": "Une",
+          "s": 10120,
+          "e": 10300
+        },
+        {
+          "w": "fleur",
+          "s": 10300,
+          "e": 10740
+        },
+        {
+          "w": "perce",
+          "s": 10740,
+          "e": 11060
+        },
+        {
+          "w": "la",
+          "s": 11060,
+          "e": 11280
+        },
+        {
+          "w": "neige",
+          "s": 11280,
+          "e": 11660
+        },
+        {
+          "w": ":",
+          "s": 11660,
+          "e": 11980
+        },
+        {
+          "w": "le",
+          "s": 11980,
+          "e": 12540
+        },
+        {
+          "w": "printemps",
+          "s": 12540,
+          "e": 13020
+        },
+        {
+          "w": "revient.",
+          "s": 13020,
+          "e": 13460
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "quatre_saisons/audio/p07.mp3",
+      "durationMs": 11990,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le petit hibou compte dans sa tête printemps, été, automne, hiver. Quatre saisons, quatre couleurs, un même arbre. Il aime chaque moment de l'année.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "petit",
+          "s": 140,
+          "e": 540
+        },
+        {
+          "w": "hibou",
+          "s": 540,
+          "e": 1200
+        },
+        {
+          "w": "compte",
+          "s": 1200,
+          "e": 1660
+        },
+        {
+          "w": "dans",
+          "s": 1660,
+          "e": 1960
+        },
+        {
+          "w": "sa",
+          "s": 1960,
+          "e": 2180
+        },
+        {
+          "w": "tête",
+          "s": 2180,
+          "e": 2540
+        },
+        {
+          "w": ":",
+          "s": 2540,
+          "e": 2600
+        },
+        {
+          "w": "printemps,",
+          "s": 2540,
+          "e": 3460
+        },
+        {
+          "w": "été,",
+          "s": 3580,
+          "e": 3820
+        },
+        {
+          "w": "automne,",
+          "s": 4280,
+          "e": 4660
+        },
+        {
+          "w": "hiver.",
+          "s": 4980,
+          "e": 5300
+        },
+        {
+          "w": "Quatre",
+          "s": 5720,
+          "e": 6000
+        },
+        {
+          "w": "saisons,",
+          "s": 6000,
+          "e": 6540
+        },
+        {
+          "w": "quatre",
+          "s": 6920,
+          "e": 7160
+        },
+        {
+          "w": "couleurs,",
+          "s": 7160,
+          "e": 7880
+        },
+        {
+          "w": "un",
+          "s": 8280,
+          "e": 8660
+        },
+        {
+          "w": "même",
+          "s": 8660,
+          "e": 8960
+        },
+        {
+          "w": "arbre.",
+          "s": 8960,
+          "e": 9520
+        },
+        {
+          "w": "Il",
+          "s": 9720,
+          "e": 10160
+        },
+        {
+          "w": "aime",
+          "s": 10160,
+          "e": 10440
+        },
+        {
+          "w": "chaque",
+          "s": 10440,
+          "e": 10920
+        },
+        {
+          "w": "moment",
+          "s": 10920,
+          "e": 11300
+        },
+        {
+          "w": "de",
+          "s": 11300,
+          "e": 11460
+        },
+        {
+          "w": "l'année.",
+          "s": 11460,
+          "e": 11800
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "quatre_saisons/audio/p08.mp3",
+      "durationMs": 6870,
+      "matchRatio": 0.947,
+      "precision": 0.947,
+      "missing": [
+        "hibou"
+      ],
+      "extra": [
+        "tibou"
+      ],
+      "transcript": "Il ferme les yeux pour faire dodo. Demain sera une nouvelle journée pleine de couleurs. Bonne nuit, petit tibou.",
+      "words": [
+        {
+          "w": "Il",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "ferme",
+          "s": 140,
+          "e": 640
+        },
+        {
+          "w": "les",
+          "s": 640,
+          "e": 760
+        },
+        {
+          "w": "yeux",
+          "s": 760,
+          "e": 980
+        },
+        {
+          "w": "pour",
+          "s": 980,
+          "e": 1360
+        },
+        {
+          "w": "faire",
+          "s": 1360,
+          "e": 1600
+        },
+        {
+          "w": "dodo.",
+          "s": 1600,
+          "e": 1920
+        },
+        {
+          "w": "Demain",
+          "s": 2220,
+          "e": 2740
+        },
+        {
+          "w": "sera",
+          "s": 2740,
+          "e": 3000
+        },
+        {
+          "w": "une",
+          "s": 3000,
+          "e": 3220
+        },
+        {
+          "w": "nouvelle",
+          "s": 3220,
+          "e": 3480
+        },
+        {
+          "w": "journée",
+          "s": 3480,
+          "e": 3860
+        },
+        {
+          "w": "pleine",
+          "s": 3860,
+          "e": 4460
+        },
+        {
+          "w": "de",
+          "s": 4460,
+          "e": 4600
+        },
+        {
+          "w": "couleurs.",
+          "s": 4600,
+          "e": 5040
+        },
+        {
+          "w": "Bonne",
+          "s": 5340,
+          "e": 5700
+        },
+        {
+          "w": "nuit,",
+          "s": 5700,
+          "e": 5900
+        },
+        {
+          "w": "petit",
+          "s": 6120,
+          "e": 6320
+        },
+        {
+          "w": "hibou",
+          "s": 6320,
+          "e": 6595
+        },
+        {
+          "w": "!",
+          "s": 6595,
+          "e": 6870
+        }
+      ]
+    }
+  ]
+}

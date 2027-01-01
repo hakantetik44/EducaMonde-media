@@ -1,0 +1,566 @@
+{
+  "bookId": "ms_sacha_couleurs",
+  "language": "tr",
+  "title": "Sacha ve Renkler",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "sacha_couleurs/tr/audio/p01.mp3",
+      "durationMs": 12382,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Domates",
+          "s": 108,
+          "e": 703
+        },
+        {
+          "w": "kırmızıdır.",
+          "s": 704,
+          "e": 1445
+        },
+        {
+          "w": "Sacha",
+          "s": 2630,
+          "e": 3109
+        },
+        {
+          "w": "parmağının",
+          "s": 3110,
+          "e": 3836
+        },
+        {
+          "w": "ucuyla",
+          "s": 3866,
+          "e": 4316
+        },
+        {
+          "w": "dokunur.",
+          "s": 4316,
+          "e": 4882
+        },
+        {
+          "w": "\"Burnum",
+          "s": 6104,
+          "e": 6540
+        },
+        {
+          "w": "gibi",
+          "s": 6584,
+          "e": 6860
+        },
+        {
+          "w": "kırmızı,\"",
+          "s": 6875,
+          "e": 7470
+        },
+        {
+          "w": "der.",
+          "s": 7616,
+          "e": 8022
+        },
+        {
+          "w": "Burnu",
+          "s": 9215,
+          "e": 9592
+        },
+        {
+          "w": "gerçekten",
+          "s": 9593,
+          "e": 10363
+        },
+        {
+          "w": "kırmızıdır.",
+          "s": 10363,
+          "e": 11133
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "sacha_couleurs/tr/audio/p02.mp3",
+      "durationMs": 11755,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ayçiçeği",
+          "s": 108,
+          "e": 747
+        },
+        {
+          "w": "sarıdır.",
+          "s": 747,
+          "e": 1328
+        },
+        {
+          "w": "Sacha'dan",
+          "s": 2514,
+          "e": 3284
+        },
+        {
+          "w": "uzundur.",
+          "s": 3299,
+          "e": 3880
+        },
+        {
+          "w": "Sacha",
+          "s": 5101,
+          "e": 5653
+        },
+        {
+          "w": "yukarı",
+          "s": 5668,
+          "e": 6074
+        },
+        {
+          "w": "bakar.",
+          "s": 6075,
+          "e": 6569
+        },
+        {
+          "w": "Yeşil",
+          "s": 7848,
+          "e": 8313
+        },
+        {
+          "w": "yeleği",
+          "s": 8313,
+          "e": 8705
+        },
+        {
+          "w": "altta",
+          "s": 8720,
+          "e": 9126
+        },
+        {
+          "w": "parlak",
+          "s": 9142,
+          "e": 9578
+        },
+        {
+          "w": "bir",
+          "s": 9593,
+          "e": 9738
+        },
+        {
+          "w": "leke",
+          "s": 9738,
+          "e": 10072
+        },
+        {
+          "w": "yapar.",
+          "s": 10072,
+          "e": 10493
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "sacha_couleurs/tr/audio/p03.mp3",
+      "durationMs": 10841,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kova",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "mavidir.",
+          "s": 471,
+          "e": 1197
+        },
+        {
+          "w": "İçindeki",
+          "s": 2383,
+          "e": 2993
+        },
+        {
+          "w": "su",
+          "s": 2994,
+          "e": 3197
+        },
+        {
+          "w": "berraktır.",
+          "s": 3197,
+          "e": 3996
+        },
+        {
+          "w": "Sacha",
+          "s": 5203,
+          "e": 5726
+        },
+        {
+          "w": "der",
+          "s": 5726,
+          "e": 6045
+        },
+        {
+          "w": "ki:",
+          "s": 6061,
+          "e": 6308
+        },
+        {
+          "w": "\"Mavi.\"",
+          "s": 6540,
+          "e": 7121
+        },
+        {
+          "w": "Kovayı",
+          "s": 8357,
+          "e": 8807
+        },
+        {
+          "w": "devirmez.",
+          "s": 8808,
+          "e": 9549
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "sacha_couleurs/tr/audio/p04.mp3",
+      "durationMs": 9482,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Çimen",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "yeşildir,",
+          "s": 515,
+          "e": 1169
+        },
+        {
+          "w": "yelek",
+          "s": 1300,
+          "e": 1648
+        },
+        {
+          "w": "gibi.",
+          "s": 1648,
+          "e": 2025
+        },
+        {
+          "w": "Sacha",
+          "s": 3226,
+          "e": 3763
+        },
+        {
+          "w": "uzanır.",
+          "s": 3779,
+          "e": 4374
+        },
+        {
+          "w": "Üç",
+          "s": 5595,
+          "e": 5740
+        },
+        {
+          "w": "sap",
+          "s": 5813,
+          "e": 6103
+        },
+        {
+          "w": "sayar,",
+          "s": 6119,
+          "e": 6642
+        },
+        {
+          "w": "sonra",
+          "s": 6802,
+          "e": 7238
+        },
+        {
+          "w": "güler",
+          "s": 7238,
+          "e": 7688
+        },
+        {
+          "w": "ve",
+          "s": 7688,
+          "e": 7833
+        },
+        {
+          "w": "durur.",
+          "s": 7834,
+          "e": 8226
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "sacha_couleurs/tr/audio/p05.mp3",
+      "durationMs": 9300,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bir",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "yaprağa",
+          "s": 369,
+          "e": 805
+        },
+        {
+          "w": "dört",
+          "s": 849,
+          "e": 1139
+        },
+        {
+          "w": "leke",
+          "s": 1140,
+          "e": 1459
+        },
+        {
+          "w": "yapar:",
+          "s": 1459,
+          "e": 1895
+        },
+        {
+          "w": "kırmızı,",
+          "s": 2143,
+          "e": 2738
+        },
+        {
+          "w": "sarı,",
+          "s": 2869,
+          "e": 3290
+        },
+        {
+          "w": "mavi,",
+          "s": 3465,
+          "e": 4002
+        },
+        {
+          "w": "yeşil.",
+          "s": 4148,
+          "e": 4642
+        },
+        {
+          "w": "Büyükanne",
+          "s": 5843,
+          "e": 6526
+        },
+        {
+          "w": "bahçeyi",
+          "s": 6526,
+          "e": 7092
+        },
+        {
+          "w": "tahmin",
+          "s": 7107,
+          "e": 7601
+        },
+        {
+          "w": "eder.",
+          "s": 7601,
+          "e": 8037
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "sacha_couleurs/tr/audio/p06.mp3",
+      "durationMs": 13113,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Portakal…",
+          "s": 108,
+          "e": 849
+        },
+        {
+          "w": "turuncudur.",
+          "s": 922,
+          "e": 1677
+        },
+        {
+          "w": "Sacha",
+          "s": 2877,
+          "e": 3385
+        },
+        {
+          "w": "şaşırır.",
+          "s": 3401,
+          "e": 4069
+        },
+        {
+          "w": "\"Tüylerim",
+          "s": 5276,
+          "e": 5813
+        },
+        {
+          "w": "gibi!\"",
+          "s": 5828,
+          "e": 6234
+        },
+        {
+          "w": "Tüyleri",
+          "s": 7441,
+          "e": 7906
+        },
+        {
+          "w": "değişmez.",
+          "s": 7906,
+          "e": 8690
+        },
+        {
+          "w": "Bu",
+          "s": 9941,
+          "e": 10100
+        },
+        {
+          "w": "rengin",
+          "s": 10130,
+          "e": 10624
+        },
+        {
+          "w": "adı",
+          "s": 10639,
+          "e": 10857
+        },
+        {
+          "w": "meyveden",
+          "s": 10857,
+          "e": 11438
+        },
+        {
+          "w": "gelir.",
+          "s": 11438,
+          "e": 11874
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "sacha_couleurs/tr/audio/p07.mp3",
+      "durationMs": 10841,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yağmurdan",
+          "s": 108,
+          "e": 805
+        },
+        {
+          "w": "sonra",
+          "s": 805,
+          "e": 1168
+        },
+        {
+          "w": "gökkuşağı",
+          "s": 1169,
+          "e": 1881
+        },
+        {
+          "w": "geri",
+          "s": 1881,
+          "e": 2157
+        },
+        {
+          "w": "gelir.",
+          "s": 2157,
+          "e": 2607
+        },
+        {
+          "w": "Sacha",
+          "s": 3808,
+          "e": 4331
+        },
+        {
+          "w": "yalnızca",
+          "s": 4345,
+          "e": 4999
+        },
+        {
+          "w": "bildiği",
+          "s": 5000,
+          "e": 5450
+        },
+        {
+          "w": "renkleri",
+          "s": 5450,
+          "e": 6002
+        },
+        {
+          "w": "söyler.",
+          "s": 6002,
+          "e": 6597
+        },
+        {
+          "w": "Diğerlerini",
+          "s": 7848,
+          "e": 8632
+        },
+        {
+          "w": "yarına",
+          "s": 8633,
+          "e": 9039
+        },
+        {
+          "w": "bırakır.",
+          "s": 9040,
+          "e": 9577
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "sacha_couleurs/tr/audio/p08.mp3",
+      "durationMs": 6217,
+      "matchRatio": 1.0,
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Adını",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "söylemek,",
+          "s": 456,
+          "e": 1051
+        },
+        {
+          "w": "daha",
+          "s": 1183,
+          "e": 1560
+        },
+        {
+          "w": "iyi",
+          "s": 1576,
+          "e": 1764
+        },
+        {
+          "w": "görmektir.",
+          "s": 1765,
+          "e": 2535
+        },
+        {
+          "w": "Sihirli",
+          "s": 3764,
+          "e": 4330
+        },
+        {
+          "w": "kelime…",
+          "s": 4331,
+          "e": 4883
+        }
+      ]
+    }
+  ]
+}

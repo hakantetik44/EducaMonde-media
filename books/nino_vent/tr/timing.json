@@ -1,0 +1,2144 @@
+{
+  "bookId": "ms_nino_vent",
+  "language": "tr",
+  "title": "Nino ve Rüzgâr",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "nino_vent/tr/audio/p01.mp3",
+      "durationMs": 16248,
+      "matchRatio": 1.0,
+      "text": "Nino ilkbahar sabahı uyanır. Bir şey onu gıdıklar: ffff… ffff… Bu sabah rüzgârı Zephyr. \"Benimle yolculuk et!\" diye eser Zephyr.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Nino",
+          "s": 108,
+          "e": 485
+        },
+        {
+          "w": "ilkbahar",
+          "s": 500,
+          "e": 1139
+        },
+        {
+          "w": "sabahı",
+          "s": 1140,
+          "e": 1619
+        },
+        {
+          "w": "uyanır.",
+          "s": 1619,
+          "e": 2156
+        },
+        {
+          "w": "Bir",
+          "s": 3401,
+          "e": 3589
+        },
+        {
+          "w": "şey",
+          "s": 3590,
+          "e": 3851
+        },
+        {
+          "w": "onu",
+          "s": 3866,
+          "e": 4098
+        },
+        {
+          "w": "gıdıklar:",
+          "s": 4098,
+          "e": 4723
+        },
+        {
+          "w": "ffff…",
+          "s": 4898,
+          "e": 5871
+        },
+        {
+          "w": "ffff…",
+          "s": 6031,
+          "e": 7004
+        },
+        {
+          "w": "Bu",
+          "s": 8226,
+          "e": 8414
+        },
+        {
+          "w": "sabah",
+          "s": 8415,
+          "e": 8880
+        },
+        {
+          "w": "rüzgârı",
+          "s": 8895,
+          "e": 9418
+        },
+        {
+          "w": "Zephyr.",
+          "s": 9418,
+          "e": 9926
+        },
+        {
+          "w": "\"Benimle",
+          "s": 11119,
+          "e": 11613
+        },
+        {
+          "w": "yolculuk",
+          "s": 11613,
+          "e": 12150
+        },
+        {
+          "w": "et!\"",
+          "s": 12165,
+          "e": 12412
+        },
+        {
+          "w": "diye",
+          "s": 13677,
+          "e": 14025
+        },
+        {
+          "w": "eser",
+          "s": 14026,
+          "e": 14505
+        },
+        {
+          "w": "Zephyr.",
+          "s": 14505,
+          "e": 15028
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "nino_vent/tr/audio/p02.mp3",
+      "durationMs": 13244,
+      "matchRatio": 1.0,
+      "text": "Zephyr Nino'yu ağaçların üstünden iter. Yapraklar titrer ve alkışlar. Nino şekil değiştirir: uzun, sonra yuvarlak, oyun hamuru gibi.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Zephyr",
+          "s": 108,
+          "e": 587
+        },
+        {
+          "w": "Nino'yu",
+          "s": 587,
+          "e": 1066
+        },
+        {
+          "w": "ağaçların",
+          "s": 1067,
+          "e": 1692
+        },
+        {
+          "w": "üstünden",
+          "s": 1721,
+          "e": 2360
+        },
+        {
+          "w": "iter.",
+          "s": 2361,
+          "e": 2782
+        },
+        {
+          "w": "Yapraklar",
+          "s": 4026,
+          "e": 4767
+        },
+        {
+          "w": "titrer",
+          "s": 4767,
+          "e": 5290
+        },
+        {
+          "w": "ve",
+          "s": 5290,
+          "e": 5406
+        },
+        {
+          "w": "alkışlar.",
+          "s": 5421,
+          "e": 6162
+        },
+        {
+          "w": "Nino",
+          "s": 7398,
+          "e": 7717
+        },
+        {
+          "w": "şekil",
+          "s": 7718,
+          "e": 8124
+        },
+        {
+          "w": "değiştirir:",
+          "s": 8125,
+          "e": 8866
+        },
+        {
+          "w": "uzun,",
+          "s": 9156,
+          "e": 9635
+        },
+        {
+          "w": "sonra",
+          "s": 9680,
+          "e": 10057
+        },
+        {
+          "w": "yuvarlak,",
+          "s": 10058,
+          "e": 10668
+        },
+        {
+          "w": "oyun",
+          "s": 10901,
+          "e": 11191
+        },
+        {
+          "w": "hamuru",
+          "s": 11191,
+          "e": 11597
+        },
+        {
+          "w": "gibi.",
+          "s": 11598,
+          "e": 11975
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "nino_vent/tr/audio/p03.mp3",
+      "durationMs": 13427,
+      "matchRatio": 1.0,
+      "text": "Parkta bir çocuk mavi uçurtma uçurur. Zephyr yakalar ve yukarı çeker. Nino onunla gider. İp gergin ama çocuk yürekten güler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Parkta",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "bir",
+          "s": 573,
+          "e": 776
+        },
+        {
+          "w": "çocuk",
+          "s": 776,
+          "e": 1124
+        },
+        {
+          "w": "mavi",
+          "s": 1125,
+          "e": 1531
+        },
+        {
+          "w": "uçurtma",
+          "s": 1547,
+          "e": 2055
+        },
+        {
+          "w": "uçurur.",
+          "s": 2055,
+          "e": 2563
+        },
+        {
+          "w": "Zephyr",
+          "s": 3779,
+          "e": 4258
+        },
+        {
+          "w": "yakalar",
+          "s": 4258,
+          "e": 4839
+        },
+        {
+          "w": "ve",
+          "s": 4840,
+          "e": 4999
+        },
+        {
+          "w": "yukarı",
+          "s": 5000,
+          "e": 5377
+        },
+        {
+          "w": "çeker.",
+          "s": 5377,
+          "e": 5929
+        },
+        {
+          "w": "Nino",
+          "s": 7151,
+          "e": 7528
+        },
+        {
+          "w": "onunla",
+          "s": 7543,
+          "e": 8037
+        },
+        {
+          "w": "gider.",
+          "s": 8037,
+          "e": 8545
+        },
+        {
+          "w": "İp",
+          "s": 9752,
+          "e": 9868
+        },
+        {
+          "w": "gergin",
+          "s": 9927,
+          "e": 10508
+        },
+        {
+          "w": "ama",
+          "s": 10537,
+          "e": 10813
+        },
+        {
+          "w": "çocuk",
+          "s": 10813,
+          "e": 11147
+        },
+        {
+          "w": "yürekten",
+          "s": 11148,
+          "e": 11729
+        },
+        {
+          "w": "güler.",
+          "s": 11729,
+          "e": 12179
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "nino_vent/tr/audio/p04.mp3",
+      "durationMs": 14106,
+      "matchRatio": 1.0,
+      "text": "Bir tarlanın üstünde rüzgâr buğdayı altın deniz gibi dalgalandırır. Tohumlar Nino ile uçar. \"Ben de yolculuk ediyorum!\" der hafif bir tohum.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bir",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "tarlanın",
+          "s": 369,
+          "e": 935
+        },
+        {
+          "w": "üstünde",
+          "s": 980,
+          "e": 1546
+        },
+        {
+          "w": "rüzgâr",
+          "s": 1547,
+          "e": 2055
+        },
+        {
+          "w": "buğdayı",
+          "s": 2055,
+          "e": 2491
+        },
+        {
+          "w": "altın",
+          "s": 2491,
+          "e": 2956
+        },
+        {
+          "w": "deniz",
+          "s": 2956,
+          "e": 3304
+        },
+        {
+          "w": "gibi",
+          "s": 3305,
+          "e": 3493
+        },
+        {
+          "w": "dalgalandırır.",
+          "s": 3494,
+          "e": 4525
+        },
+        {
+          "w": "Tohumlar",
+          "s": 5755,
+          "e": 6365
+        },
+        {
+          "w": "Nino",
+          "s": 6366,
+          "e": 6758
+        },
+        {
+          "w": "ile",
+          "s": 6758,
+          "e": 6976
+        },
+        {
+          "w": "uçar.",
+          "s": 6991,
+          "e": 7441
+        },
+        {
+          "w": "\"Ben",
+          "s": 8691,
+          "e": 8996
+        },
+        {
+          "w": "de",
+          "s": 8997,
+          "e": 9142
+        },
+        {
+          "w": "yolculuk",
+          "s": 9142,
+          "e": 9679
+        },
+        {
+          "w": "ediyorum!\"",
+          "s": 9680,
+          "e": 10246
+        },
+        {
+          "w": "der",
+          "s": 11511,
+          "e": 11859
+        },
+        {
+          "w": "hafif",
+          "s": 11860,
+          "e": 12237
+        },
+        {
+          "w": "bir",
+          "s": 12252,
+          "e": 12411
+        },
+        {
+          "w": "tohum.",
+          "s": 12412,
+          "e": 12818
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "nino_vent/tr/audio/p05.mp3",
+      "durationMs": 16849,
+      "matchRatio": 1.0,
+      "text": "Genç bir kartal kanatlarını açar. Zephyr onu zorlanmadan taşır. Nino yanında süzülür, hayran. \"Güçlüsün rüzgâr,\" der kuş. Zephyr neşeli bir melodi eser.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Genç",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "bir",
+          "s": 471,
+          "e": 645
+        },
+        {
+          "w": "kartal",
+          "s": 660,
+          "e": 1212
+        },
+        {
+          "w": "kanatlarını",
+          "s": 1212,
+          "e": 1924
+        },
+        {
+          "w": "açar.",
+          "s": 1925,
+          "e": 2346
+        },
+        {
+          "w": "Zephyr",
+          "s": 3575,
+          "e": 4054
+        },
+        {
+          "w": "onu",
+          "s": 4069,
+          "e": 4316
+        },
+        {
+          "w": "zorlanmadan",
+          "s": 4316,
+          "e": 5129
+        },
+        {
+          "w": "taşır.",
+          "s": 5130,
+          "e": 5595
+        },
+        {
+          "w": "Nino",
+          "s": 6787,
+          "e": 7150
+        },
+        {
+          "w": "yanında",
+          "s": 7151,
+          "e": 7630
+        },
+        {
+          "w": "süzülür,",
+          "s": 7630,
+          "e": 8240
+        },
+        {
+          "w": "hayran.",
+          "s": 8415,
+          "e": 9025
+        },
+        {
+          "w": "\"Güçlüsün",
+          "s": 10232,
+          "e": 10886
+        },
+        {
+          "w": "rüzgâr,\"",
+          "s": 10886,
+          "e": 11496
+        },
+        {
+          "w": "der",
+          "s": 11584,
+          "e": 11961
+        },
+        {
+          "w": "kuş.",
+          "s": 11976,
+          "e": 12368
+        },
+        {
+          "w": "Zephyr",
+          "s": 13590,
+          "e": 14040
+        },
+        {
+          "w": "neşeli",
+          "s": 14040,
+          "e": 14505
+        },
+        {
+          "w": "bir",
+          "s": 14505,
+          "e": 14664
+        },
+        {
+          "w": "melodi",
+          "s": 14665,
+          "e": 15071
+        },
+        {
+          "w": "eser.",
+          "s": 15072,
+          "e": 15566
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "nino_vent/tr/audio/p06.mp3",
+      "durationMs": 12016,
+      "matchRatio": 1.0,
+      "text": "Bir değirmenin üstünden geçerler. Kollar dönüp durur. Değirmen tahılı un yapar. Nino ekmek kokusu alır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bir",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "değirmenin",
+          "s": 369,
+          "e": 979
+        },
+        {
+          "w": "üstünden",
+          "s": 1009,
+          "e": 1648
+        },
+        {
+          "w": "geçerler.",
+          "s": 1663,
+          "e": 2389
+        },
+        {
+          "w": "Kollar",
+          "s": 3619,
+          "e": 4142
+        },
+        {
+          "w": "dönüp",
+          "s": 4142,
+          "e": 4447
+        },
+        {
+          "w": "durur.",
+          "s": 4476,
+          "e": 4853
+        },
+        {
+          "w": "Değirmen",
+          "s": 6061,
+          "e": 6671
+        },
+        {
+          "w": "tahılı",
+          "s": 6671,
+          "e": 7107
+        },
+        {
+          "w": "un",
+          "s": 7122,
+          "e": 7354
+        },
+        {
+          "w": "yapar.",
+          "s": 7369,
+          "e": 7834
+        },
+        {
+          "w": "Nino",
+          "s": 9084,
+          "e": 9447
+        },
+        {
+          "w": "ekmek",
+          "s": 9447,
+          "e": 9868
+        },
+        {
+          "w": "kokusu",
+          "s": 9869,
+          "e": 10363
+        },
+        {
+          "w": "alır.",
+          "s": 10363,
+          "e": 10769
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "nino_vent/tr/audio/p07.mp3",
+      "durationMs": 14550,
+      "matchRatio": 1.0,
+      "text": "Daha ileride deniz parlar. Beyaz yelken, nefes alan bir göğüs gibi şişer. Tekne küreksiz ilerler. Nino ve Zephyr denizcilere el sallar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Daha",
+          "s": 108,
+          "e": 442
+        },
+        {
+          "w": "ileride",
+          "s": 456,
+          "e": 950
+        },
+        {
+          "w": "deniz",
+          "s": 951,
+          "e": 1357
+        },
+        {
+          "w": "parlar.",
+          "s": 1372,
+          "e": 1924
+        },
+        {
+          "w": "Beyaz",
+          "s": 3197,
+          "e": 3647
+        },
+        {
+          "w": "yelken,",
+          "s": 3648,
+          "e": 4287
+        },
+        {
+          "w": "nefes",
+          "s": 4433,
+          "e": 4869
+        },
+        {
+          "w": "alan",
+          "s": 4869,
+          "e": 5188
+        },
+        {
+          "w": "bir",
+          "s": 5188,
+          "e": 5318
+        },
+        {
+          "w": "göğüs",
+          "s": 5319,
+          "e": 5711
+        },
+        {
+          "w": "gibi",
+          "s": 5712,
+          "e": 5930
+        },
+        {
+          "w": "şişer.",
+          "s": 5930,
+          "e": 6467
+        },
+        {
+          "w": "Tekne",
+          "s": 7674,
+          "e": 8080
+        },
+        {
+          "w": "küreksiz",
+          "s": 8081,
+          "e": 8676
+        },
+        {
+          "w": "ilerler.",
+          "s": 8677,
+          "e": 9302
+        },
+        {
+          "w": "Nino",
+          "s": 10523,
+          "e": 10959
+        },
+        {
+          "w": "ve",
+          "s": 10973,
+          "e": 11132
+        },
+        {
+          "w": "Zephyr",
+          "s": 11133,
+          "e": 11583
+        },
+        {
+          "w": "denizcilere",
+          "s": 11584,
+          "e": 12383
+        },
+        {
+          "w": "el",
+          "s": 12383,
+          "e": 12644
+        },
+        {
+          "w": "sallar.",
+          "s": 12645,
+          "e": 13255
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "nino_vent/tr/audio/p08.mp3",
+      "durationMs": 13009,
+      "matchRatio": 1.0,
+      "text": "Bir terasta rüzgâr çanları: çın-çın! Rüzgâr onları şarkı söyletir. Nino dinler. Cam ve havadan ince bir müzik.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bir",
+          "s": 108,
+          "e": 355
+        },
+        {
+          "w": "terasta",
+          "s": 355,
+          "e": 921
+        },
+        {
+          "w": "rüzgâr",
+          "s": 922,
+          "e": 1416
+        },
+        {
+          "w": "çanları:",
+          "s": 1430,
+          "e": 2011
+        },
+        {
+          "w": "çın-çın!",
+          "s": 2215,
+          "e": 2810
+        },
+        {
+          "w": "Rüzgâr",
+          "s": 4011,
+          "e": 4548
+        },
+        {
+          "w": "onları",
+          "s": 4549,
+          "e": 4970
+        },
+        {
+          "w": "şarkı",
+          "s": 4970,
+          "e": 5406
+        },
+        {
+          "w": "söyletir.",
+          "s": 5406,
+          "e": 6118
+        },
+        {
+          "w": "Nino",
+          "s": 7340,
+          "e": 7703
+        },
+        {
+          "w": "dinler.",
+          "s": 7703,
+          "e": 8284
+        },
+        {
+          "w": "Cam",
+          "s": 9534,
+          "e": 9882
+        },
+        {
+          "w": "ve",
+          "s": 9927,
+          "e": 10115
+        },
+        {
+          "w": "havadan",
+          "s": 10116,
+          "e": 10639
+        },
+        {
+          "w": "ince",
+          "s": 10654,
+          "e": 10988
+        },
+        {
+          "w": "bir",
+          "s": 10988,
+          "e": 11162
+        },
+        {
+          "w": "müzik.",
+          "s": 11162,
+          "e": 11612
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "nino_vent/tr/audio/p09.mp3",
+      "durationMs": 12487,
+      "matchRatio": 1.0,
+      "text": "Zephyr biraz daha sert eser. Kuru yapraklar döner. Nino biraz korkar ama Zephyr der ki: \"Sıkı tutun — seni uzağa götürmeyeceğim.\"",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Zephyr",
+          "s": 108,
+          "e": 616
+        },
+        {
+          "w": "biraz",
+          "s": 616,
+          "e": 1052
+        },
+        {
+          "w": "daha",
+          "s": 1052,
+          "e": 1342
+        },
+        {
+          "w": "sert",
+          "s": 1343,
+          "e": 1720
+        },
+        {
+          "w": "eser.",
+          "s": 1736,
+          "e": 2186
+        },
+        {
+          "w": "Kuru",
+          "s": 3386,
+          "e": 3676
+        },
+        {
+          "w": "yapraklar",
+          "s": 3677,
+          "e": 4461
+        },
+        {
+          "w": "döner.",
+          "s": 4462,
+          "e": 4883
+        },
+        {
+          "w": "Nino",
+          "s": 6119,
+          "e": 6438
+        },
+        {
+          "w": "biraz",
+          "s": 6438,
+          "e": 6844
+        },
+        {
+          "w": "korkar",
+          "s": 6845,
+          "e": 7324
+        },
+        {
+          "w": "ama",
+          "s": 7354,
+          "e": 7572
+        },
+        {
+          "w": "Zephyr",
+          "s": 7572,
+          "e": 7949
+        },
+        {
+          "w": "der",
+          "s": 7950,
+          "e": 8240
+        },
+        {
+          "w": "ki:",
+          "s": 8255,
+          "e": 8473
+        },
+        {
+          "w": "\"Sıkı",
+          "s": 8691,
+          "e": 8996
+        },
+        {
+          "w": "tutun",
+          "s": 8997,
+          "e": 9418
+        },
+        {
+          "w": "—",
+          "s": 9418,
+          "e": 9563
+        },
+        {
+          "w": "seni",
+          "s": 9563,
+          "e": 9882
+        },
+        {
+          "w": "uzağa",
+          "s": 9883,
+          "e": 10217
+        },
+        {
+          "w": "götürmeyeceğim.\"",
+          "s": 10247,
+          "e": 11177
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "nino_vent/tr/audio/p10.mp3",
+      "durationMs": 14681,
+      "matchRatio": 1.0,
+      "text": "Yolda bir hanım paltosunu tutar. Bir şapka uçar! Bir çocuk yakalamak için koşar. Nino güler: rüzgâr bazen şaka yapar ama kötü değildir.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Yolda",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "bir",
+          "s": 529,
+          "e": 732
+        },
+        {
+          "w": "hanım",
+          "s": 733,
+          "e": 1081
+        },
+        {
+          "w": "paltosunu",
+          "s": 1096,
+          "e": 1764
+        },
+        {
+          "w": "tutar.",
+          "s": 1765,
+          "e": 2244
+        },
+        {
+          "w": "Bir",
+          "s": 3488,
+          "e": 3706
+        },
+        {
+          "w": "şapka",
+          "s": 3706,
+          "e": 4171
+        },
+        {
+          "w": "uçar!",
+          "s": 4186,
+          "e": 4651
+        },
+        {
+          "w": "Bir",
+          "s": 5886,
+          "e": 6162
+        },
+        {
+          "w": "çocuk",
+          "s": 6162,
+          "e": 6525
+        },
+        {
+          "w": "yakalamak",
+          "s": 6526,
+          "e": 7136
+        },
+        {
+          "w": "için",
+          "s": 7151,
+          "e": 7456
+        },
+        {
+          "w": "koşar.",
+          "s": 7456,
+          "e": 8008
+        },
+        {
+          "w": "Nino",
+          "s": 9258,
+          "e": 9563
+        },
+        {
+          "w": "güler:",
+          "s": 9563,
+          "e": 10013
+        },
+        {
+          "w": "rüzgâr",
+          "s": 10348,
+          "e": 10856
+        },
+        {
+          "w": "bazen",
+          "s": 10857,
+          "e": 11365
+        },
+        {
+          "w": "şaka",
+          "s": 11366,
+          "e": 11656
+        },
+        {
+          "w": "yapar",
+          "s": 11656,
+          "e": 12092
+        },
+        {
+          "w": "ama",
+          "s": 12136,
+          "e": 12368
+        },
+        {
+          "w": "kötü",
+          "s": 12369,
+          "e": 12630
+        },
+        {
+          "w": "değildir.",
+          "s": 12630,
+          "e": 13269
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "nino_vent/tr/audio/p11.mp3",
+      "durationMs": 14524,
+      "matchRatio": 1.0,
+      "text": "Zephyr sakinleşir. Yürüyenlerin yüzünde yumuşak bir esinti olur. \"Rüzgâr güçlü veya nazik olabilir,\" fısıldar Nino. İki yüzünü de anlar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Zephyr",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "sakinleşir.",
+          "s": 602,
+          "e": 1503
+        },
+        {
+          "w": "Yürüyenlerin",
+          "s": 2688,
+          "e": 3531
+        },
+        {
+          "w": "yüzünde",
+          "s": 3531,
+          "e": 4068
+        },
+        {
+          "w": "yumuşak",
+          "s": 4069,
+          "e": 4577
+        },
+        {
+          "w": "bir",
+          "s": 4578,
+          "e": 4723
+        },
+        {
+          "w": "esinti",
+          "s": 4723,
+          "e": 5188
+        },
+        {
+          "w": "olur.",
+          "s": 5188,
+          "e": 5565
+        },
+        {
+          "w": "\"Rüzgâr",
+          "s": 6773,
+          "e": 7296
+        },
+        {
+          "w": "güçlü",
+          "s": 7296,
+          "e": 7790
+        },
+        {
+          "w": "veya",
+          "s": 7805,
+          "e": 8182
+        },
+        {
+          "w": "nazik",
+          "s": 8241,
+          "e": 8720
+        },
+        {
+          "w": "olabilir,\"",
+          "s": 8720,
+          "e": 9286
+        },
+        {
+          "w": "fısıldar",
+          "s": 9476,
+          "e": 10101
+        },
+        {
+          "w": "Nino.",
+          "s": 10101,
+          "e": 10493
+        },
+        {
+          "w": "İki",
+          "s": 11686,
+          "e": 11976
+        },
+        {
+          "w": "yüzünü",
+          "s": 11991,
+          "e": 12456
+        },
+        {
+          "w": "de",
+          "s": 12456,
+          "e": 12630
+        },
+        {
+          "w": "anlar.",
+          "s": 12630,
+          "e": 13182
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "nino_vent/tr/audio/p12.mp3",
+      "durationMs": 16013,
+      "matchRatio": 1.0,
+      "text": "Bir tüy yavaşça düşer. Zephyr onu spiralde dans ettirir. Nino gözleriyle izler. Açık bir avuca iner. \"Teşekkürler rüzgâr,\" der küçük kız.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Bir",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "tüy",
+          "s": 369,
+          "e": 645
+        },
+        {
+          "w": "yavaşça",
+          "s": 645,
+          "e": 1211
+        },
+        {
+          "w": "düşer.",
+          "s": 1212,
+          "e": 1735
+        },
+        {
+          "w": "Zephyr",
+          "s": 2965,
+          "e": 3430
+        },
+        {
+          "w": "onu",
+          "s": 3444,
+          "e": 3705
+        },
+        {
+          "w": "spiralde",
+          "s": 3706,
+          "e": 4360
+        },
+        {
+          "w": "dans",
+          "s": 4360,
+          "e": 4752
+        },
+        {
+          "w": "ettirir.",
+          "s": 4752,
+          "e": 5304
+        },
+        {
+          "w": "Nino",
+          "s": 6497,
+          "e": 6860
+        },
+        {
+          "w": "gözleriyle",
+          "s": 6860,
+          "e": 7644
+        },
+        {
+          "w": "izler.",
+          "s": 7645,
+          "e": 8211
+        },
+        {
+          "w": "Açık",
+          "s": 9447,
+          "e": 9752
+        },
+        {
+          "w": "bir",
+          "s": 9767,
+          "e": 9999
+        },
+        {
+          "w": "avuca",
+          "s": 10000,
+          "e": 10406
+        },
+        {
+          "w": "iner.",
+          "s": 10406,
+          "e": 10842
+        },
+        {
+          "w": "\"Teşekkürler",
+          "s": 12078,
+          "e": 12921
+        },
+        {
+          "w": "rüzgâr,\"",
+          "s": 12921,
+          "e": 13473
+        },
+        {
+          "w": "der",
+          "s": 13590,
+          "e": 13924
+        },
+        {
+          "w": "küçük",
+          "s": 13924,
+          "e": 14301
+        },
+        {
+          "w": "kız.",
+          "s": 14316,
+          "e": 14722
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "nino_vent/tr/audio/p13.mp3",
+      "durationMs": 13113,
+      "matchRatio": 1.0,
+      "text": "Okulun üstünde plastik bardaklar uçar… sonra çöpe düşer. Öğretmen der ki: \"Rüzgâr bize düzgünce toparlamayı hatırlatır.\" Nino katılır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Okulun",
+          "s": 108,
+          "e": 514
+        },
+        {
+          "w": "üstünde",
+          "s": 544,
+          "e": 1081
+        },
+        {
+          "w": "plastik",
+          "s": 1096,
+          "e": 1590
+        },
+        {
+          "w": "bardaklar",
+          "s": 1590,
+          "e": 2244
+        },
+        {
+          "w": "uçar…",
+          "s": 2244,
+          "e": 2709
+        },
+        {
+          "w": "sonra",
+          "s": 2898,
+          "e": 3304
+        },
+        {
+          "w": "çöpe",
+          "s": 3305,
+          "e": 3610
+        },
+        {
+          "w": "düşer.",
+          "s": 3611,
+          "e": 4090
+        },
+        {
+          "w": "Öğretmen",
+          "s": 5334,
+          "e": 5944
+        },
+        {
+          "w": "der",
+          "s": 5944,
+          "e": 6205
+        },
+        {
+          "w": "ki:",
+          "s": 6220,
+          "e": 6452
+        },
+        {
+          "w": "\"Rüzgâr",
+          "s": 6802,
+          "e": 7296
+        },
+        {
+          "w": "bize",
+          "s": 7296,
+          "e": 7601
+        },
+        {
+          "w": "düzgünce",
+          "s": 7601,
+          "e": 8211
+        },
+        {
+          "w": "toparlamayı",
+          "s": 8212,
+          "e": 8924
+        },
+        {
+          "w": "hatırlatır.\"",
+          "s": 8924,
+          "e": 9650
+        },
+        {
+          "w": "Nino",
+          "s": 10915,
+          "e": 11263
+        },
+        {
+          "w": "katılır.",
+          "s": 11264,
+          "e": 11859
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "nino_vent/tr/audio/p14.mp3",
+      "durationMs": 14237,
+      "matchRatio": 1.0,
+      "text": "Nino ve Zephyr çok yükselir. Orada rüzgâr soğuk ve sessizdir. Dağlar, nehirler, bütün ülke harita gibi görünür. Nino hayran kalır.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Nino",
+          "s": 108,
+          "e": 529
+        },
+        {
+          "w": "ve",
+          "s": 544,
+          "e": 718
+        },
+        {
+          "w": "Zephyr",
+          "s": 718,
+          "e": 1168
+        },
+        {
+          "w": "çok",
+          "s": 1183,
+          "e": 1430
+        },
+        {
+          "w": "yükselir.",
+          "s": 1445,
+          "e": 2084
+        },
+        {
+          "w": "Orada",
+          "s": 3313,
+          "e": 3705
+        },
+        {
+          "w": "rüzgâr",
+          "s": 3706,
+          "e": 4301
+        },
+        {
+          "w": "soğuk",
+          "s": 4302,
+          "e": 4738
+        },
+        {
+          "w": "ve",
+          "s": 4796,
+          "e": 4984
+        },
+        {
+          "w": "sessizdir.",
+          "s": 4985,
+          "e": 5798
+        },
+        {
+          "w": "Dağlar,",
+          "s": 7020,
+          "e": 7601
+        },
+        {
+          "w": "nehirler,",
+          "s": 7674,
+          "e": 8371
+        },
+        {
+          "w": "bütün",
+          "s": 8502,
+          "e": 8908
+        },
+        {
+          "w": "ülke",
+          "s": 8924,
+          "e": 9258
+        },
+        {
+          "w": "harita",
+          "s": 9258,
+          "e": 9679
+        },
+        {
+          "w": "gibi",
+          "s": 9680,
+          "e": 9941
+        },
+        {
+          "w": "görünür.",
+          "s": 9941,
+          "e": 10464
+        },
+        {
+          "w": "Nino",
+          "s": 11642,
+          "e": 12034
+        },
+        {
+          "w": "hayran",
+          "s": 12034,
+          "e": 12528
+        },
+        {
+          "w": "kalır.",
+          "s": 12529,
+          "e": 12965
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "nino_vent/tr/audio/p15.mp3",
+      "durationMs": 14211,
+      "matchRatio": 1.0,
+      "text": "İleride Nuée bekler. \"İyi yolculuk ettin, minik Nino.\" Zephyr selam verir ve denize döner. Nino onu vedalaşan bir arkadaş gibi izler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "İleride",
+          "s": 108,
+          "e": 631
+        },
+        {
+          "w": "Nuée",
+          "s": 631,
+          "e": 921
+        },
+        {
+          "w": "bekler.",
+          "s": 922,
+          "e": 1503
+        },
+        {
+          "w": "\"İyi",
+          "s": 2747,
+          "e": 3066
+        },
+        {
+          "w": "yolculuk",
+          "s": 3066,
+          "e": 3589
+        },
+        {
+          "w": "ettin,",
+          "s": 3590,
+          "e": 4127
+        },
+        {
+          "w": "minik",
+          "s": 4200,
+          "e": 4577
+        },
+        {
+          "w": "Nino.\"",
+          "s": 4593,
+          "e": 4985
+        },
+        {
+          "w": "Zephyr",
+          "s": 6162,
+          "e": 6641
+        },
+        {
+          "w": "selam",
+          "s": 6642,
+          "e": 7121
+        },
+        {
+          "w": "verir",
+          "s": 7122,
+          "e": 7543
+        },
+        {
+          "w": "ve",
+          "s": 7558,
+          "e": 7732
+        },
+        {
+          "w": "denize",
+          "s": 7732,
+          "e": 8153
+        },
+        {
+          "w": "döner.",
+          "s": 8154,
+          "e": 8619
+        },
+        {
+          "w": "Nino",
+          "s": 9883,
+          "e": 10260
+        },
+        {
+          "w": "onu",
+          "s": 10276,
+          "e": 10537
+        },
+        {
+          "w": "vedalaşan",
+          "s": 10537,
+          "e": 11365
+        },
+        {
+          "w": "bir",
+          "s": 11366,
+          "e": 11554
+        },
+        {
+          "w": "arkadaş",
+          "s": 11555,
+          "e": 12150
+        },
+        {
+          "w": "gibi",
+          "s": 12151,
+          "e": 12383
+        },
+        {
+          "w": "izler.",
+          "s": 12383,
+          "e": 12935
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "nino_vent/tr/audio/p16.mp3",
+      "durationMs": 14028,
+      "matchRatio": 1.0,
+      "text": "Akşam bir çocuk defterine kavisli çizgiler çizer: \"Rüzgâr görünmez.\" Nino okur. \"Ama hissedebilirsin,\" diye yumuşakça ekler, yolculuğundan gururlu.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Akşam",
+          "s": 108,
+          "e": 573
+        },
+        {
+          "w": "bir",
+          "s": 573,
+          "e": 791
+        },
+        {
+          "w": "çocuk",
+          "s": 791,
+          "e": 1110
+        },
+        {
+          "w": "defterine",
+          "s": 1125,
+          "e": 1720
+        },
+        {
+          "w": "kavisli",
+          "s": 1736,
+          "e": 2230
+        },
+        {
+          "w": "çizgiler",
+          "s": 2230,
+          "e": 2825
+        },
+        {
+          "w": "çizer:",
+          "s": 2826,
+          "e": 3291
+        },
+        {
+          "w": "\"Rüzgâr",
+          "s": 3581,
+          "e": 4089
+        },
+        {
+          "w": "görünmez.\"",
+          "s": 4090,
+          "e": 4816
+        },
+        {
+          "w": "Nino",
+          "s": 6250,
+          "e": 6627
+        },
+        {
+          "w": "okur.",
+          "s": 6642,
+          "e": 7063
+        },
+        {
+          "w": "\"Ama",
+          "s": 8255,
+          "e": 8473
+        },
+        {
+          "w": "hissedebilirsin,\"",
+          "s": 8473,
+          "e": 9563
+        },
+        {
+          "w": "diye",
+          "s": 9593,
+          "e": 9956
+        },
+        {
+          "w": "yumuşakça",
+          "s": 9956,
+          "e": 10566
+        },
+        {
+          "w": "ekler,",
+          "s": 10566,
+          "e": 11089
+        },
+        {
+          "w": "yolculuğundan",
+          "s": 11308,
+          "e": 12121
+        },
+        {
+          "w": "gururlu.",
+          "s": 12122,
+          "e": 12688
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "nino_vent/tr/audio/p17.mp3",
+      "durationMs": 16353,
+      "matchRatio": 1.0,
+      "text": "Patikada küçük bir kız gözlerini kapatır ve dinler. \"Rüzgâr shhhh… diye gider.\" Dudaklarıyla sesi taklit eder. Nino ve Zephyr gülümser: kendi şarkıları var.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Patikada",
+          "s": 108,
+          "e": 645
+        },
+        {
+          "w": "küçük",
+          "s": 645,
+          "e": 1051
+        },
+        {
+          "w": "bir",
+          "s": 1052,
+          "e": 1226
+        },
+        {
+          "w": "kız",
+          "s": 1227,
+          "e": 1503
+        },
+        {
+          "w": "gözlerini",
+          "s": 1503,
+          "e": 2069
+        },
+        {
+          "w": "kapatır",
+          "s": 2070,
+          "e": 2593
+        },
+        {
+          "w": "ve",
+          "s": 2593,
+          "e": 2752
+        },
+        {
+          "w": "dinler.",
+          "s": 2753,
+          "e": 3305
+        },
+        {
+          "w": "\"Rüzgâr",
+          "s": 4534,
+          "e": 5115
+        },
+        {
+          "w": "shhhh…",
+          "s": 5116,
+          "e": 6351
+        },
+        {
+          "w": "diye",
+          "s": 6511,
+          "e": 6903
+        },
+        {
+          "w": "gider.\"",
+          "s": 6904,
+          "e": 7398
+        },
+        {
+          "w": "Dudaklarıyla",
+          "s": 8619,
+          "e": 9432
+        },
+        {
+          "w": "sesi",
+          "s": 9447,
+          "e": 9810
+        },
+        {
+          "w": "taklit",
+          "s": 9811,
+          "e": 10247
+        },
+        {
+          "w": "eder.",
+          "s": 10247,
+          "e": 10668
+        },
+        {
+          "w": "Nino",
+          "s": 11860,
+          "e": 12252
+        },
+        {
+          "w": "ve",
+          "s": 12267,
+          "e": 12441
+        },
+        {
+          "w": "Zephyr",
+          "s": 12441,
+          "e": 12847
+        },
+        {
+          "w": "gülümser:",
+          "s": 12848,
+          "e": 13502
+        },
+        {
+          "w": "kendi",
+          "s": 13750,
+          "e": 14127
+        },
+        {
+          "w": "şarkıları",
+          "s": 14127,
+          "e": 14766
+        },
+        {
+          "w": "var.",
+          "s": 14767,
+          "e": 15057
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "nino_vent/tr/audio/p18.mp3",
+      "durationMs": 14916,
+      "matchRatio": 1.0,
+      "text": "Gece çöker. Rüzgâr tepelerin ardında uzanır. Nino hareketsiz süzülür, uçurtmaları, yelkenleri, yaprakları hatırlar. Kalbi yavaşça atar.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gece",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "çöker.",
+          "s": 471,
+          "e": 1037
+        },
+        {
+          "w": "Rüzgâr",
+          "s": 2238,
+          "e": 2790
+        },
+        {
+          "w": "tepelerin",
+          "s": 2790,
+          "e": 3400
+        },
+        {
+          "w": "ardında",
+          "s": 3401,
+          "e": 3953
+        },
+        {
+          "w": "uzanır.",
+          "s": 3953,
+          "e": 4563
+        },
+        {
+          "w": "Nino",
+          "s": 5799,
+          "e": 6118
+        },
+        {
+          "w": "hareketsiz",
+          "s": 6119,
+          "e": 6744
+        },
+        {
+          "w": "süzülür,",
+          "s": 6744,
+          "e": 7252
+        },
+        {
+          "w": "uçurtmaları,",
+          "s": 7456,
+          "e": 8226
+        },
+        {
+          "w": "yelkenleri,",
+          "s": 8386,
+          "e": 9229
+        },
+        {
+          "w": "yaprakları",
+          "s": 9418,
+          "e": 10086
+        },
+        {
+          "w": "hatırlar.",
+          "s": 10087,
+          "e": 10726
+        },
+        {
+          "w": "Kalbi",
+          "s": 12020,
+          "e": 12514
+        },
+        {
+          "w": "yavaşça",
+          "s": 12514,
+          "e": 13124
+        },
+        {
+          "w": "atar.",
+          "s": 13125,
+          "e": 13619
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "nino_vent/tr/audio/p19.mp3",
+      "durationMs": 13505,
+      "matchRatio": 1.0,
+      "text": "Nino gördüklerini düşünür: yapraklar, deniz, değirmenler. Rüzgârı göremezsin ama dünyayı değiştirir. Nino yarın yine onunla buluşmak ister.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Nino",
+          "s": 108,
+          "e": 427
+        },
+        {
+          "w": "gördüklerini",
+          "s": 427,
+          "e": 1153
+        },
+        {
+          "w": "düşünür:",
+          "s": 1154,
+          "e": 1706
+        },
+        {
+          "w": "yapraklar,",
+          "s": 1925,
+          "e": 2680
+        },
+        {
+          "w": "deniz,",
+          "s": 2782,
+          "e": 3276
+        },
+        {
+          "w": "değirmenler.",
+          "s": 3334,
+          "e": 4191
+        },
+        {
+          "w": "Rüzgârı",
+          "s": 5436,
+          "e": 5930
+        },
+        {
+          "w": "göremezsin",
+          "s": 5930,
+          "e": 6773
+        },
+        {
+          "w": "ama",
+          "s": 6816,
+          "e": 7063
+        },
+        {
+          "w": "dünyayı",
+          "s": 7063,
+          "e": 7586
+        },
+        {
+          "w": "değiştirir.",
+          "s": 7587,
+          "e": 8357
+        },
+        {
+          "w": "Nino",
+          "s": 9549,
+          "e": 9926
+        },
+        {
+          "w": "yarın",
+          "s": 9941,
+          "e": 10289
+        },
+        {
+          "w": "yine",
+          "s": 10290,
+          "e": 10609
+        },
+        {
+          "w": "onunla",
+          "s": 10625,
+          "e": 11090
+        },
+        {
+          "w": "buluşmak",
+          "s": 11090,
+          "e": 11613
+        },
+        {
+          "w": "ister.",
+          "s": 11627,
+          "e": 12208
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "nino_vent/tr/audio/p20.mp3",
+      "durationMs": 13296,
+      "matchRatio": 1.0,
+      "text": "Gün doğumunda Zephyr geri gelebilir. Nino hazır. Rüzgârın tohum, müzik ve büyük yolculuklar getirdiğini bilir. Sihirli kelime…",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Gün",
+          "s": 108,
+          "e": 369
+        },
+        {
+          "w": "doğumunda",
+          "s": 384,
+          "e": 965
+        },
+        {
+          "w": "Zephyr",
+          "s": 965,
+          "e": 1371
+        },
+        {
+          "w": "geri",
+          "s": 1372,
+          "e": 1662
+        },
+        {
+          "w": "gelebilir.",
+          "s": 1663,
+          "e": 2360
+        },
+        {
+          "w": "Nino",
+          "s": 3619,
+          "e": 4011
+        },
+        {
+          "w": "hazır.",
+          "s": 4011,
+          "e": 4505
+        },
+        {
+          "w": "Rüzgârın",
+          "s": 5741,
+          "e": 6278
+        },
+        {
+          "w": "tohum,",
+          "s": 6279,
+          "e": 6700
+        },
+        {
+          "w": "müzik",
+          "s": 6875,
+          "e": 7296
+        },
+        {
+          "w": "ve",
+          "s": 7311,
+          "e": 7470
+        },
+        {
+          "w": "büyük",
+          "s": 7470,
+          "e": 7789
+        },
+        {
+          "w": "yolculuklar",
+          "s": 7805,
+          "e": 8546
+        },
+        {
+          "w": "getirdiğini",
+          "s": 8546,
+          "e": 9185
+        },
+        {
+          "w": "bilir.",
+          "s": 9186,
+          "e": 9607
+        },
+        {
+          "w": "Sihirli",
+          "s": 10857,
+          "e": 11423
+        },
+        {
+          "w": "kelime…",
+          "s": 11424,
+          "e": 11976
+        }
+      ]
+    }
+  ]
+}

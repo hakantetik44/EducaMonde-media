@@ -1,0 +1,1144 @@
+{
+  "bookId": "ms_leo_cat",
+  "language": "tr",
+  "title": "Leo ve Minik Kedi",
+  "voice": "tr-TR-EmelNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "leo_cat/tr/audio/p01.mp3",
+      "durationMs": 11964,
+      "matchRatio": 1.0,
+      "text": "Leo hayvanları sever. Bugün okul bahçesinde minicik bir miyav duyar. Saksının arkasında çok küçük beyaz bir kedi keşfeder!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Leo",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "hayvanları",
+          "s": 471,
+          "e": 1212
+        },
+        {
+          "w": "sever.",
+          "s": 1212,
+          "e": 1706
+        },
+        {
+          "w": "Bugün",
+          "s": 2979,
+          "e": 3356
+        },
+        {
+          "w": "okul",
+          "s": 3401,
+          "e": 3735
+        },
+        {
+          "w": "bahçesinde",
+          "s": 3735,
+          "e": 4548
+        },
+        {
+          "w": "minicik",
+          "s": 4549,
+          "e": 5028
+        },
+        {
+          "w": "bir",
+          "s": 5043,
+          "e": 5231
+        },
+        {
+          "w": "miyav",
+          "s": 5232,
+          "e": 5595
+        },
+        {
+          "w": "duyar.",
+          "s": 5595,
+          "e": 6016
+        },
+        {
+          "w": "Saksının",
+          "s": 7267,
+          "e": 7892
+        },
+        {
+          "w": "arkasında",
+          "s": 7906,
+          "e": 8589
+        },
+        {
+          "w": "çok",
+          "s": 8604,
+          "e": 8851
+        },
+        {
+          "w": "küçük",
+          "s": 8851,
+          "e": 9214
+        },
+        {
+          "w": "beyaz",
+          "s": 9215,
+          "e": 9636
+        },
+        {
+          "w": "bir",
+          "s": 9636,
+          "e": 9737
+        },
+        {
+          "w": "kedi",
+          "s": 9738,
+          "e": 10014
+        },
+        {
+          "w": "keşfeder!",
+          "s": 10014,
+          "e": 10755
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "leo_cat/tr/audio/p02.mp3",
+      "durationMs": 15125,
+      "matchRatio": 1.0,
+      "text": "Minik kedi biraz titrer. Leo çok nazikçe yaklaşır. \"Korkma,\" diye fısıldar. Kedi Leo'nun eline kafasını sürter. Bulut kadar yumuşak.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Minik",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "kedi",
+          "s": 486,
+          "e": 805
+        },
+        {
+          "w": "biraz",
+          "s": 805,
+          "e": 1226
+        },
+        {
+          "w": "titrer.",
+          "s": 1227,
+          "e": 1793
+        },
+        {
+          "w": "Leo",
+          "s": 3023,
+          "e": 3386
+        },
+        {
+          "w": "çok",
+          "s": 3401,
+          "e": 3648
+        },
+        {
+          "w": "nazikçe",
+          "s": 3662,
+          "e": 4170
+        },
+        {
+          "w": "yaklaşır.",
+          "s": 4171,
+          "e": 4839
+        },
+        {
+          "w": "\"Korkma,\"",
+          "s": 6046,
+          "e": 6583
+        },
+        {
+          "w": "diye",
+          "s": 6700,
+          "e": 7048
+        },
+        {
+          "w": "fısıldar.",
+          "s": 7049,
+          "e": 7746
+        },
+        {
+          "w": "Kedi",
+          "s": 8968,
+          "e": 9287
+        },
+        {
+          "w": "Leo'nun",
+          "s": 9287,
+          "e": 9723
+        },
+        {
+          "w": "eline",
+          "s": 9767,
+          "e": 10115
+        },
+        {
+          "w": "kafasını",
+          "s": 10130,
+          "e": 10667
+        },
+        {
+          "w": "sürter.",
+          "s": 10668,
+          "e": 11263
+        },
+        {
+          "w": "Bulut",
+          "s": 12514,
+          "e": 12877
+        },
+        {
+          "w": "kadar",
+          "s": 12892,
+          "e": 13313
+        },
+        {
+          "w": "yumuşak.",
+          "s": 13313,
+          "e": 13850
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "leo_cat/tr/audio/p03.mp3",
+      "durationMs": 15464,
+      "matchRatio": 1.0,
+      "text": "Leo öğretmeni Julie'yi çağırır. \"Bakın — kayıp bir yavru kedi!\" Julie öğretmen onu okşar. \"Zavallı minik, acıkmış olmalı. Taze su getirelim.\"",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Leo",
+          "s": 108,
+          "e": 471
+        },
+        {
+          "w": "öğretmeni",
+          "s": 486,
+          "e": 1198
+        },
+        {
+          "w": "Julie'yi",
+          "s": 1198,
+          "e": 1561
+        },
+        {
+          "w": "çağırır.",
+          "s": 1561,
+          "e": 2171
+        },
+        {
+          "w": "\"Bakın",
+          "s": 3386,
+          "e": 3865
+        },
+        {
+          "w": "—",
+          "s": 3865,
+          "e": 3982
+        },
+        {
+          "w": "kayıp",
+          "s": 3982,
+          "e": 4345
+        },
+        {
+          "w": "bir",
+          "s": 4360,
+          "e": 4534
+        },
+        {
+          "w": "yavru",
+          "s": 4534,
+          "e": 4911
+        },
+        {
+          "w": "kedi!\"",
+          "s": 4912,
+          "e": 5348
+        },
+        {
+          "w": "Julie",
+          "s": 6555,
+          "e": 6889
+        },
+        {
+          "w": "öğretmen",
+          "s": 6889,
+          "e": 7499
+        },
+        {
+          "w": "onu",
+          "s": 7529,
+          "e": 7790
+        },
+        {
+          "w": "okşar.",
+          "s": 7790,
+          "e": 8327
+        },
+        {
+          "w": "\"Zavallı",
+          "s": 9578,
+          "e": 10159
+        },
+        {
+          "w": "minik,",
+          "s": 10159,
+          "e": 10536
+        },
+        {
+          "w": "acıkmış",
+          "s": 10683,
+          "e": 11220
+        },
+        {
+          "w": "olmalı.",
+          "s": 11220,
+          "e": 11670
+        },
+        {
+          "w": "Taze",
+          "s": 12877,
+          "e": 13342
+        },
+        {
+          "w": "su",
+          "s": 13343,
+          "e": 13531
+        },
+        {
+          "w": "getirelim.\"",
+          "s": 13531,
+          "e": 14185
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "leo_cat/tr/audio/p04.mp3",
+      "durationMs": 17763,
+      "matchRatio": 1.0,
+      "text": "Sınıfta bütün çocuklar minik misafirin etrafında toplanır. Kedi suyunu çok hızlı içer. \"Gerçekten susamış!\" diye haykırır Leo. Bembeyaz olduğu için ona Kar Topu adını verirler.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Sınıfta",
+          "s": 108,
+          "e": 602
+        },
+        {
+          "w": "bütün",
+          "s": 602,
+          "e": 950
+        },
+        {
+          "w": "çocuklar",
+          "s": 951,
+          "e": 1532
+        },
+        {
+          "w": "minik",
+          "s": 1532,
+          "e": 1851
+        },
+        {
+          "w": "misafirin",
+          "s": 1866,
+          "e": 2563
+        },
+        {
+          "w": "etrafında",
+          "s": 2564,
+          "e": 3203
+        },
+        {
+          "w": "toplanır.",
+          "s": 3204,
+          "e": 3858
+        },
+        {
+          "w": "Kedi",
+          "s": 5072,
+          "e": 5377
+        },
+        {
+          "w": "suyunu",
+          "s": 5377,
+          "e": 5856
+        },
+        {
+          "w": "çok",
+          "s": 5857,
+          "e": 6118
+        },
+        {
+          "w": "hızlı",
+          "s": 6119,
+          "e": 6453
+        },
+        {
+          "w": "içer.",
+          "s": 6453,
+          "e": 6889
+        },
+        {
+          "w": "\"Gerçekten",
+          "s": 8095,
+          "e": 8865
+        },
+        {
+          "w": "susamış!\"",
+          "s": 8866,
+          "e": 9461
+        },
+        {
+          "w": "diye",
+          "s": 10668,
+          "e": 11002
+        },
+        {
+          "w": "haykırır",
+          "s": 11002,
+          "e": 11612
+        },
+        {
+          "w": "Leo.",
+          "s": 11613,
+          "e": 11990
+        },
+        {
+          "w": "Bembeyaz",
+          "s": 13168,
+          "e": 13822
+        },
+        {
+          "w": "olduğu",
+          "s": 13822,
+          "e": 14170
+        },
+        {
+          "w": "için",
+          "s": 14171,
+          "e": 14563
+        },
+        {
+          "w": "ona",
+          "s": 14622,
+          "e": 14898
+        },
+        {
+          "w": "Kar",
+          "s": 14898,
+          "e": 15217
+        },
+        {
+          "w": "Topu",
+          "s": 15218,
+          "e": 15494
+        },
+        {
+          "w": "adını",
+          "s": 15494,
+          "e": 15842
+        },
+        {
+          "w": "verirler.",
+          "s": 15843,
+          "e": 16482
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "leo_cat/tr/audio/p05.mp3",
+      "durationMs": 14785,
+      "matchRatio": 1.0,
+      "text": "Ama Kar Topu'nun bir ailesi olmalı. Leo parlak bir fikir bulur. Renkli keçeli kalemlerini çıkarır. Minik beyaz kedinin portresiyle güzel bir afiş çizer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Ama",
+          "s": 108,
+          "e": 340
+        },
+        {
+          "w": "Kar",
+          "s": 340,
+          "e": 645
+        },
+        {
+          "w": "Topu'nun",
+          "s": 645,
+          "e": 1139
+        },
+        {
+          "w": "bir",
+          "s": 1140,
+          "e": 1358
+        },
+        {
+          "w": "ailesi",
+          "s": 1358,
+          "e": 1939
+        },
+        {
+          "w": "olmalı.",
+          "s": 1939,
+          "e": 2476
+        },
+        {
+          "w": "Leo",
+          "s": 3735,
+          "e": 4083
+        },
+        {
+          "w": "parlak",
+          "s": 4098,
+          "e": 4548
+        },
+        {
+          "w": "bir",
+          "s": 4563,
+          "e": 4751
+        },
+        {
+          "w": "fikir",
+          "s": 4752,
+          "e": 5129
+        },
+        {
+          "w": "bulur.",
+          "s": 5130,
+          "e": 5536
+        },
+        {
+          "w": "Renkli",
+          "s": 6729,
+          "e": 7165
+        },
+        {
+          "w": "keçeli",
+          "s": 7165,
+          "e": 7601
+        },
+        {
+          "w": "kalemlerini",
+          "s": 7601,
+          "e": 8298
+        },
+        {
+          "w": "çıkarır.",
+          "s": 8299,
+          "e": 8894
+        },
+        {
+          "w": "Minik",
+          "s": 10087,
+          "e": 10435
+        },
+        {
+          "w": "beyaz",
+          "s": 10450,
+          "e": 10871
+        },
+        {
+          "w": "kedinin",
+          "s": 10872,
+          "e": 11337
+        },
+        {
+          "w": "portresiyle",
+          "s": 11337,
+          "e": 12136
+        },
+        {
+          "w": "güzel",
+          "s": 12136,
+          "e": 12557
+        },
+        {
+          "w": "bir",
+          "s": 12558,
+          "e": 12688
+        },
+        {
+          "w": "afiş",
+          "s": 12688,
+          "e": 13065
+        },
+        {
+          "w": "çizer.",
+          "s": 13081,
+          "e": 13546
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "leo_cat/tr/audio/p06.mp3",
+      "durationMs": 13531,
+      "matchRatio": 1.0,
+      "text": "Leo sivri kulaklar ve pembe minik burun çizer. Üstte yazar: \"KAYIP KEDİ\". Afişi kapıya yapıştırırlar. Böylece herkes görür.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Leo",
+          "s": 108,
+          "e": 456
+        },
+        {
+          "w": "sivri",
+          "s": 456,
+          "e": 833
+        },
+        {
+          "w": "kulaklar",
+          "s": 849,
+          "e": 1488
+        },
+        {
+          "w": "ve",
+          "s": 1488,
+          "e": 1633
+        },
+        {
+          "w": "pembe",
+          "s": 1648,
+          "e": 2113
+        },
+        {
+          "w": "minik",
+          "s": 2113,
+          "e": 2418
+        },
+        {
+          "w": "burun",
+          "s": 2433,
+          "e": 2767
+        },
+        {
+          "w": "çizer.",
+          "s": 2768,
+          "e": 3276
+        },
+        {
+          "w": "Üstte",
+          "s": 4505,
+          "e": 4897
+        },
+        {
+          "w": "yazar:",
+          "s": 4898,
+          "e": 5377
+        },
+        {
+          "w": "\"KAYIP",
+          "s": 5552,
+          "e": 5958
+        },
+        {
+          "w": "KEDİ\".",
+          "s": 5988,
+          "e": 6365
+        },
+        {
+          "w": "Afişi",
+          "s": 7558,
+          "e": 7979
+        },
+        {
+          "w": "kapıya",
+          "s": 7979,
+          "e": 8415
+        },
+        {
+          "w": "yapıştırırlar.",
+          "s": 8415,
+          "e": 9417
+        },
+        {
+          "w": "Böylece",
+          "s": 10668,
+          "e": 11263
+        },
+        {
+          "w": "herkes",
+          "s": 11264,
+          "e": 11874
+        },
+        {
+          "w": "görür.",
+          "s": 11875,
+          "e": 12296
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "leo_cat/tr/audio/p07.mp3",
+      "durationMs": 13270,
+      "matchRatio": 1.0,
+      "text": "Teneffüste Kar Topu küçük bir kapakla oynar. Avluda koşturur! Leo onu izlerken çok güler. Ne küçük bir şampiyon bu yavru kedi!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Teneffüste",
+          "s": 108,
+          "e": 805
+        },
+        {
+          "w": "Kar",
+          "s": 805,
+          "e": 1124
+        },
+        {
+          "w": "Topu",
+          "s": 1125,
+          "e": 1415
+        },
+        {
+          "w": "küçük",
+          "s": 1416,
+          "e": 1779
+        },
+        {
+          "w": "bir",
+          "s": 1779,
+          "e": 1895
+        },
+        {
+          "w": "kapakla",
+          "s": 1895,
+          "e": 2432
+        },
+        {
+          "w": "oynar.",
+          "s": 2433,
+          "e": 2927
+        },
+        {
+          "w": "Avluda",
+          "s": 4142,
+          "e": 4592
+        },
+        {
+          "w": "koşturur!",
+          "s": 4593,
+          "e": 5247
+        },
+        {
+          "w": "Leo",
+          "s": 6424,
+          "e": 6758
+        },
+        {
+          "w": "onu",
+          "s": 6787,
+          "e": 7048
+        },
+        {
+          "w": "izlerken",
+          "s": 7049,
+          "e": 7775
+        },
+        {
+          "w": "çok",
+          "s": 7776,
+          "e": 8037
+        },
+        {
+          "w": "güler.",
+          "s": 8037,
+          "e": 8502
+        },
+        {
+          "w": "Ne",
+          "s": 9738,
+          "e": 9912
+        },
+        {
+          "w": "küçük",
+          "s": 9927,
+          "e": 10290
+        },
+        {
+          "w": "bir",
+          "s": 10290,
+          "e": 10406
+        },
+        {
+          "w": "şampiyon",
+          "s": 10406,
+          "e": 11074
+        },
+        {
+          "w": "bu",
+          "s": 11075,
+          "e": 11220
+        },
+        {
+          "w": "yavru",
+          "s": 11220,
+          "e": 11612
+        },
+        {
+          "w": "kedi!",
+          "s": 11613,
+          "e": 12019
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "leo_cat/tr/audio/p08.mp3",
+      "durationMs": 14838,
+      "matchRatio": 1.0,
+      "text": "Birdenbire okula bir hanım gelir. Çok endişeli görünür. Leo'nun çizimini görünce yüzü aydınlanır. \"Bu benim minik Bell'im! Bu benim kedim!\"",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Birdenbire",
+          "s": 108,
+          "e": 820
+        },
+        {
+          "w": "okula",
+          "s": 834,
+          "e": 1240
+        },
+        {
+          "w": "bir",
+          "s": 1241,
+          "e": 1400
+        },
+        {
+          "w": "hanım",
+          "s": 1401,
+          "e": 1720
+        },
+        {
+          "w": "gelir.",
+          "s": 1750,
+          "e": 2229
+        },
+        {
+          "w": "Çok",
+          "s": 3430,
+          "e": 3662
+        },
+        {
+          "w": "endişeli",
+          "s": 3662,
+          "e": 4228
+        },
+        {
+          "w": "görünür.",
+          "s": 4229,
+          "e": 4752
+        },
+        {
+          "w": "Leo'nun",
+          "s": 5944,
+          "e": 6423
+        },
+        {
+          "w": "çizimini",
+          "s": 6438,
+          "e": 6990
+        },
+        {
+          "w": "görünce",
+          "s": 6991,
+          "e": 7543
+        },
+        {
+          "w": "yüzü",
+          "s": 7543,
+          "e": 7906
+        },
+        {
+          "w": "aydınlanır.",
+          "s": 7906,
+          "e": 8763
+        },
+        {
+          "w": "\"Bu",
+          "s": 10000,
+          "e": 10174
+        },
+        {
+          "w": "benim",
+          "s": 10188,
+          "e": 10551
+        },
+        {
+          "w": "minik",
+          "s": 10552,
+          "e": 10886
+        },
+        {
+          "w": "Bell'im!",
+          "s": 10915,
+          "e": 11394
+        },
+        {
+          "w": "Bu",
+          "s": 12630,
+          "e": 12804
+        },
+        {
+          "w": "benim",
+          "s": 12819,
+          "e": 13153
+        },
+        {
+          "w": "kedim!\"",
+          "s": 13168,
+          "e": 13589
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "leo_cat/tr/audio/p09.mp3",
+      "durationMs": 16849,
+      "matchRatio": 1.0,
+      "text": "Kedi kollarına atlar, yüksek sesle mırlar. Leo yardım ettiği için mutludur. \"Teşekkürler Leo — gerçek bir kahramansın!\" der öğretmen. Kar Topu evini bulmuştur.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kedi",
+          "s": 108,
+          "e": 398
+        },
+        {
+          "w": "kollarına",
+          "s": 398,
+          "e": 950
+        },
+        {
+          "w": "atlar,",
+          "s": 951,
+          "e": 1488
+        },
+        {
+          "w": "yüksek",
+          "s": 1619,
+          "e": 2069
+        },
+        {
+          "w": "sesle",
+          "s": 2070,
+          "e": 2506
+        },
+        {
+          "w": "mırlar.",
+          "s": 2506,
+          "e": 2985
+        },
+        {
+          "w": "Leo",
+          "s": 4258,
+          "e": 4606
+        },
+        {
+          "w": "yardım",
+          "s": 4607,
+          "e": 5072
+        },
+        {
+          "w": "ettiği",
+          "s": 5072,
+          "e": 5420
+        },
+        {
+          "w": "için",
+          "s": 5421,
+          "e": 5740
+        },
+        {
+          "w": "mutludur.",
+          "s": 5741,
+          "e": 6380
+        },
+        {
+          "w": "\"Teşekkürler",
+          "s": 7587,
+          "e": 8400
+        },
+        {
+          "w": "Leo",
+          "s": 8401,
+          "e": 8691
+        },
+        {
+          "w": "—",
+          "s": 8691,
+          "e": 8793
+        },
+        {
+          "w": "gerçek",
+          "s": 8793,
+          "e": 9316
+        },
+        {
+          "w": "bir",
+          "s": 9316,
+          "e": 9417
+        },
+        {
+          "w": "kahramansın!\"",
+          "s": 9418,
+          "e": 10348
+        },
+        {
+          "w": "der",
+          "s": 11540,
+          "e": 11859
+        },
+        {
+          "w": "öğretmen.",
+          "s": 11860,
+          "e": 12644
+        },
+        {
+          "w": "Kar",
+          "s": 13808,
+          "e": 14127
+        },
+        {
+          "w": "Topu",
+          "s": 14127,
+          "e": 14490
+        },
+        {
+          "w": "evini",
+          "s": 14491,
+          "e": 14854
+        },
+        {
+          "w": "bulmuştur.",
+          "s": 14854,
+          "e": 15566
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "leo_cat/tr/audio/p10.mp3",
+      "durationMs": 14890,
+      "matchRatio": 1.0,
+      "text": "Kar Topu sepetinde gider. Leo küçük elini sallar. Bu gece anne babasına macerayı anlatacak. Başkalarına yardım etmek gerçekten sihirlidir!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Kar",
+          "s": 108,
+          "e": 413
+        },
+        {
+          "w": "Topu",
+          "s": 427,
+          "e": 717
+        },
+        {
+          "w": "sepetinde",
+          "s": 718,
+          "e": 1415
+        },
+        {
+          "w": "gider.",
+          "s": 1416,
+          "e": 1895
+        },
+        {
+          "w": "Leo",
+          "s": 3125,
+          "e": 3473
+        },
+        {
+          "w": "küçük",
+          "s": 3473,
+          "e": 3865
+        },
+        {
+          "w": "elini",
+          "s": 3880,
+          "e": 4243
+        },
+        {
+          "w": "sallar.",
+          "s": 4244,
+          "e": 4839
+        },
+        {
+          "w": "Bu",
+          "s": 6090,
+          "e": 6235
+        },
+        {
+          "w": "gece",
+          "s": 6250,
+          "e": 6656
+        },
+        {
+          "w": "anne",
+          "s": 6671,
+          "e": 7063
+        },
+        {
+          "w": "babasına",
+          "s": 7063,
+          "e": 7629
+        },
+        {
+          "w": "macerayı",
+          "s": 7630,
+          "e": 8385
+        },
+        {
+          "w": "anlatacak.",
+          "s": 8386,
+          "e": 9141
+        },
+        {
+          "w": "Başkalarına",
+          "s": 10508,
+          "e": 11278
+        },
+        {
+          "w": "yardım",
+          "s": 11279,
+          "e": 11729
+        },
+        {
+          "w": "etmek",
+          "s": 11729,
+          "e": 12077
+        },
+        {
+          "w": "gerçekten",
+          "s": 12093,
+          "e": 12848
+        },
+        {
+          "w": "sihirlidir!",
+          "s": 12848,
+          "e": 13589
+        }
+      ]
+    }
+  ]
+}

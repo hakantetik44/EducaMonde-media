@@ -1,0 +1,3345 @@
+{
+  "bookId": "ms_nino_pluie",
+  "language": "fr",
+  "title": "Nino et la pluie",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "nino_pluie/audio/p01.mp3",
+      "durationMs": 11442,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Tôt le matin, Nino flotte, tout en haut du ciel bleu. Il est rond, tout blanc et un peu paresseux. Le soleil le réchauffe doucement. Nino baille et dit « Bonjour aux oiseaux qui passent ».",
+      "words": [
+        {
+          "w": "Tôt",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "le",
+          "s": 140,
+          "e": 260
+        },
+        {
+          "w": "matin,",
+          "s": 260,
+          "e": 640
+        },
+        {
+          "w": "Nino",
+          "s": 1280,
+          "e": 1560
+        },
+        {
+          "w": "flotte",
+          "s": 1560,
+          "e": 2040
+        },
+        {
+          "w": "tout",
+          "s": 2040,
+          "e": 2480
+        },
+        {
+          "w": "en",
+          "s": 2480,
+          "e": 2680
+        },
+        {
+          "w": "haut",
+          "s": 2680,
+          "e": 2820
+        },
+        {
+          "w": "du",
+          "s": 2820,
+          "e": 2980
+        },
+        {
+          "w": "ciel",
+          "s": 2980,
+          "e": 3220
+        },
+        {
+          "w": "bleu.",
+          "s": 3220,
+          "e": 3600
+        },
+        {
+          "w": "Il",
+          "s": 3760,
+          "e": 4060
+        },
+        {
+          "w": "est",
+          "s": 4060,
+          "e": 4220
+        },
+        {
+          "w": "rond,",
+          "s": 4220,
+          "e": 4360
+        },
+        {
+          "w": "tout",
+          "s": 4620,
+          "e": 4740
+        },
+        {
+          "w": "blanc,",
+          "s": 4740,
+          "e": 4960
+        },
+        {
+          "w": "et",
+          "s": 4960,
+          "e": 5260
+        },
+        {
+          "w": "un",
+          "s": 5260,
+          "e": 5400
+        },
+        {
+          "w": "peu",
+          "s": 5400,
+          "e": 5520
+        },
+        {
+          "w": "paresseux.",
+          "s": 5520,
+          "e": 6040
+        },
+        {
+          "w": "Le",
+          "s": 6280,
+          "e": 6680
+        },
+        {
+          "w": "soleil",
+          "s": 6680,
+          "e": 7020
+        },
+        {
+          "w": "le",
+          "s": 7020,
+          "e": 7180
+        },
+        {
+          "w": "réchauffe",
+          "s": 7180,
+          "e": 7580
+        },
+        {
+          "w": "doucement.",
+          "s": 7580,
+          "e": 7920
+        },
+        {
+          "w": "Nino",
+          "s": 8380,
+          "e": 8760
+        },
+        {
+          "w": "baille",
+          "s": 8760,
+          "e": 9100
+        },
+        {
+          "w": "et",
+          "s": 9100,
+          "e": 9220
+        },
+        {
+          "w": "dit",
+          "s": 9220,
+          "e": 9440
+        },
+        {
+          "w": "bonjour",
+          "s": 9640,
+          "e": 10180
+        },
+        {
+          "w": "aux",
+          "s": 10180,
+          "e": 10440
+        },
+        {
+          "w": "oiseaux",
+          "s": 10440,
+          "e": 10700
+        },
+        {
+          "w": "qui",
+          "s": 10700,
+          "e": 10860
+        },
+        {
+          "w": "passent.",
+          "s": 10860,
+          "e": 11300
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "nino_pluie/audio/p02.mp3",
+      "durationMs": 14158,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "En bas, la mer scintille ! Le soleil chauffe l'eau, elle monte, monte, monte, invisible, comme de la vapeur. Nino ne voit rien, mais il sent l'air devenir humide autour de lui. Quelque chose commence.",
+      "words": [
+        {
+          "w": "En",
+          "s": 0,
+          "e": 460
+        },
+        {
+          "w": "bas,",
+          "s": 460,
+          "e": 780
+        },
+        {
+          "w": "la",
+          "s": 1180,
+          "e": 1360
+        },
+        {
+          "w": "mer",
+          "s": 1360,
+          "e": 1620
+        },
+        {
+          "w": "scintille.",
+          "s": 1620,
+          "e": 2400
+        },
+        {
+          "w": "Le",
+          "s": 2780,
+          "e": 2960
+        },
+        {
+          "w": "soleil",
+          "s": 2960,
+          "e": 3280
+        },
+        {
+          "w": "chauffe",
+          "s": 3280,
+          "e": 3620
+        },
+        {
+          "w": "l'eau",
+          "s": 3620,
+          "e": 4040
+        },
+        {
+          "w": ":",
+          "s": 4040,
+          "e": 4400
+        },
+        {
+          "w": "elle",
+          "s": 4400,
+          "e": 4540
+        },
+        {
+          "w": "monte,",
+          "s": 4540,
+          "e": 4920
+        },
+        {
+          "w": "monte,",
+          "s": 5400,
+          "e": 5740
+        },
+        {
+          "w": "monte,",
+          "s": 6060,
+          "e": 6360
+        },
+        {
+          "w": "invisible",
+          "s": 7020,
+          "e": 7100
+        },
+        {
+          "w": "comme",
+          "s": 7540,
+          "e": 7660
+        },
+        {
+          "w": "de",
+          "s": 7660,
+          "e": 7820
+        },
+        {
+          "w": "la",
+          "s": 7820,
+          "e": 7960
+        },
+        {
+          "w": "vapeur.",
+          "s": 7960,
+          "e": 8600
+        },
+        {
+          "w": "Nino",
+          "s": 8860,
+          "e": 9020
+        },
+        {
+          "w": "ne",
+          "s": 9020,
+          "e": 9220
+        },
+        {
+          "w": "voit",
+          "s": 9220,
+          "e": 9320
+        },
+        {
+          "w": "rien,",
+          "s": 9320,
+          "e": 9640
+        },
+        {
+          "w": "mais",
+          "s": 10080,
+          "e": 10220
+        },
+        {
+          "w": "il",
+          "s": 10220,
+          "e": 10420
+        },
+        {
+          "w": "sent",
+          "s": 10420,
+          "e": 10540
+        },
+        {
+          "w": "l'air",
+          "s": 10540,
+          "e": 10760
+        },
+        {
+          "w": "devenir",
+          "s": 10760,
+          "e": 11180
+        },
+        {
+          "w": "humide",
+          "s": 11180,
+          "e": 11660
+        },
+        {
+          "w": "autour",
+          "s": 11660,
+          "e": 12000
+        },
+        {
+          "w": "de",
+          "s": 12000,
+          "e": 12200
+        },
+        {
+          "w": "lui.",
+          "s": 12200,
+          "e": 12420
+        },
+        {
+          "w": "Quelque",
+          "s": 13060,
+          "e": 13360
+        },
+        {
+          "w": "chose",
+          "s": 13360,
+          "e": 13500
+        },
+        {
+          "w": "commence.",
+          "s": 13500,
+          "e": 13960
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "nino_pluie/audio/p03.mp3",
+      "durationMs": 12251,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "La vapeur se rassemble près de Nino, il grossit un tout petit peu. Ses bords deviennent plus doux, comme du coton. « Je suis plus lourd », murmure Nino. Le ciel devient un peu gris.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "vapeur",
+          "s": 100,
+          "e": 440
+        },
+        {
+          "w": "se",
+          "s": 440,
+          "e": 620
+        },
+        {
+          "w": "rassemble",
+          "s": 620,
+          "e": 940
+        },
+        {
+          "w": "près",
+          "s": 940,
+          "e": 1180
+        },
+        {
+          "w": "de",
+          "s": 1180,
+          "e": 1320
+        },
+        {
+          "w": "Nino.",
+          "s": 1320,
+          "e": 1620
+        },
+        {
+          "w": "Il",
+          "s": 1780,
+          "e": 2080
+        },
+        {
+          "w": "grossit",
+          "s": 2080,
+          "e": 2480
+        },
+        {
+          "w": "un",
+          "s": 2480,
+          "e": 2700
+        },
+        {
+          "w": "tout",
+          "s": 2700,
+          "e": 2900
+        },
+        {
+          "w": "petit",
+          "s": 2900,
+          "e": 3180
+        },
+        {
+          "w": "peu.",
+          "s": 3180,
+          "e": 3400
+        },
+        {
+          "w": "Ses",
+          "s": 3640,
+          "e": 4020
+        },
+        {
+          "w": "bords",
+          "s": 4020,
+          "e": 4420
+        },
+        {
+          "w": "deviennent",
+          "s": 4420,
+          "e": 5320
+        },
+        {
+          "w": "plus",
+          "s": 5320,
+          "e": 5760
+        },
+        {
+          "w": "doux,",
+          "s": 5760,
+          "e": 6140
+        },
+        {
+          "w": "comme",
+          "s": 6260,
+          "e": 6700
+        },
+        {
+          "w": "du",
+          "s": 6700,
+          "e": 6880
+        },
+        {
+          "w": "coton.",
+          "s": 6880,
+          "e": 7340
+        },
+        {
+          "w": "«",
+          "s": 7340,
+          "e": 8120
+        },
+        {
+          "w": "Je",
+          "s": 8120,
+          "e": 8220
+        },
+        {
+          "w": "suis",
+          "s": 8220,
+          "e": 8380
+        },
+        {
+          "w": "plus",
+          "s": 8380,
+          "e": 8600
+        },
+        {
+          "w": "lourd",
+          "s": 8600,
+          "e": 8940
+        },
+        {
+          "w": "»,",
+          "s": 8940,
+          "e": 9280
+        },
+        {
+          "w": "murmure",
+          "s": 9280,
+          "e": 9760
+        },
+        {
+          "w": "Nino.",
+          "s": 9760,
+          "e": 10120
+        },
+        {
+          "w": "Le",
+          "s": 10500,
+          "e": 10780
+        },
+        {
+          "w": "ciel",
+          "s": 10780,
+          "e": 11060
+        },
+        {
+          "w": "devient",
+          "s": 11060,
+          "e": 11420
+        },
+        {
+          "w": "un",
+          "s": 11420,
+          "e": 11660
+        },
+        {
+          "w": "peu",
+          "s": 11660,
+          "e": 11780
+        },
+        {
+          "w": "gris.",
+          "s": 11780,
+          "e": 12100
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "nino_pluie/audio/p04.mp3",
+      "durationMs": 11598,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Sur la terre, les fleurs attendent, les feuilles sont poussiéreuses. Une abeille butine, mais la terre est sèche, les plantes ont soif. Nino regarde en bas avec tendresse.",
+      "words": [
+        {
+          "w": "Sur",
+          "s": 0,
+          "e": 220
+        },
+        {
+          "w": "la",
+          "s": 220,
+          "e": 380
+        },
+        {
+          "w": "terre,",
+          "s": 380,
+          "e": 800
+        },
+        {
+          "w": "les",
+          "s": 980,
+          "e": 1260
+        },
+        {
+          "w": "fleurs",
+          "s": 1260,
+          "e": 1620
+        },
+        {
+          "w": "attendent.",
+          "s": 1620,
+          "e": 2220
+        },
+        {
+          "w": "Les",
+          "s": 2340,
+          "e": 2660
+        },
+        {
+          "w": "feuilles",
+          "s": 2660,
+          "e": 2980
+        },
+        {
+          "w": "sont",
+          "s": 2980,
+          "e": 3140
+        },
+        {
+          "w": "poussiéreuses.",
+          "s": 3140,
+          "e": 3900
+        },
+        {
+          "w": "Une",
+          "s": 4140,
+          "e": 4440
+        },
+        {
+          "w": "abeille",
+          "s": 4440,
+          "e": 4780
+        },
+        {
+          "w": "butine,",
+          "s": 4780,
+          "e": 5280
+        },
+        {
+          "w": "mais",
+          "s": 5540,
+          "e": 5980
+        },
+        {
+          "w": "la",
+          "s": 5980,
+          "e": 6160
+        },
+        {
+          "w": "terre",
+          "s": 6160,
+          "e": 6420
+        },
+        {
+          "w": "est",
+          "s": 6420,
+          "e": 6820
+        },
+        {
+          "w": "sèche.",
+          "s": 6820,
+          "e": 7240
+        },
+        {
+          "w": "Les",
+          "s": 7600,
+          "e": 7940
+        },
+        {
+          "w": "plantes",
+          "s": 7940,
+          "e": 8400
+        },
+        {
+          "w": "ont",
+          "s": 8400,
+          "e": 8600
+        },
+        {
+          "w": "soif.",
+          "s": 8600,
+          "e": 8980
+        },
+        {
+          "w": "Nino",
+          "s": 9480,
+          "e": 9820
+        },
+        {
+          "w": "regarde",
+          "s": 9820,
+          "e": 10180
+        },
+        {
+          "w": "en",
+          "s": 10180,
+          "e": 10340
+        },
+        {
+          "w": "bas",
+          "s": 10340,
+          "e": 10480
+        },
+        {
+          "w": "avec",
+          "s": 10480,
+          "e": 10720
+        },
+        {
+          "w": "tendresse.",
+          "s": 10720,
+          "e": 11300
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "nino_pluie/audio/p05.mp3",
+      "durationMs": 11024,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Nino devient très lourd. Des gouttes se forment en lui, petites puis plus grosses. Il frissonne. « Je ne peux plus tenir, » dit-il. « La première goutte tombe. Ploc ! »",
+      "words": [
+        {
+          "w": "Nino",
+          "s": 0,
+          "e": 340
+        },
+        {
+          "w": "devient",
+          "s": 340,
+          "e": 600
+        },
+        {
+          "w": "très",
+          "s": 600,
+          "e": 980
+        },
+        {
+          "w": "lourd.",
+          "s": 980,
+          "e": 1320
+        },
+        {
+          "w": "Des",
+          "s": 1700,
+          "e": 2220
+        },
+        {
+          "w": "gouttes",
+          "s": 2220,
+          "e": 2540
+        },
+        {
+          "w": "se",
+          "s": 2540,
+          "e": 2800
+        },
+        {
+          "w": "forment",
+          "s": 2800,
+          "e": 3120
+        },
+        {
+          "w": "en",
+          "s": 3120,
+          "e": 3260
+        },
+        {
+          "w": "lui,",
+          "s": 3260,
+          "e": 3460
+        },
+        {
+          "w": "petites,",
+          "s": 3880,
+          "e": 4620
+        },
+        {
+          "w": "puis",
+          "s": 4620,
+          "e": 4960
+        },
+        {
+          "w": "plus",
+          "s": 4960,
+          "e": 5220
+        },
+        {
+          "w": "grosses.",
+          "s": 5220,
+          "e": 5800
+        },
+        {
+          "w": "Il",
+          "s": 6120,
+          "e": 6640
+        },
+        {
+          "w": "frissonne.",
+          "s": 6640,
+          "e": 7220
+        },
+        {
+          "w": "«",
+          "s": 7220,
+          "e": 7660
+        },
+        {
+          "w": "Je",
+          "s": 7660,
+          "e": 7740
+        },
+        {
+          "w": "ne",
+          "s": 7740,
+          "e": 7800
+        },
+        {
+          "w": "peux",
+          "s": 7800,
+          "e": 7900
+        },
+        {
+          "w": "plus",
+          "s": 7900,
+          "e": 8060
+        },
+        {
+          "w": "tenir",
+          "s": 8060,
+          "e": 8380
+        },
+        {
+          "w": "»,",
+          "s": 8380,
+          "e": 8540
+        },
+        {
+          "w": "dit-il.",
+          "s": 8540,
+          "e": 8840
+        },
+        {
+          "w": "La",
+          "s": 9440,
+          "e": 9500
+        },
+        {
+          "w": "première",
+          "s": 9500,
+          "e": 9740
+        },
+        {
+          "w": "goutte",
+          "s": 9740,
+          "e": 10000
+        },
+        {
+          "w": "tombe",
+          "s": 10000,
+          "e": 10240
+        },
+        {
+          "w": ":",
+          "s": 10240,
+          "e": 10380
+        },
+        {
+          "w": "ploc",
+          "s": 10380,
+          "e": 10700
+        },
+        {
+          "w": "!",
+          "s": 10700,
+          "e": 11024
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "nino_pluie/audio/p06.mp3",
+      "durationMs": 10057,
+      "matchRatio": 1.0,
+      "precision": 0.968,
+      "missing": [],
+      "extra": [
+        "vit"
+      ],
+      "transcript": "Ploc, ploc, ploc ! La pluie tombe doucement, elle ne crie pas, elle chante ! Nino se vit de petit à petit et se sent plus léger. Il sourit en regardant la terre.",
+      "words": [
+        {
+          "w": "Ploc,",
+          "s": 0,
+          "e": 320
+        },
+        {
+          "w": "ploc,",
+          "s": 540,
+          "e": 840
+        },
+        {
+          "w": "ploc…",
+          "s": 1020,
+          "e": 1320
+        },
+        {
+          "w": "La",
+          "s": 1480,
+          "e": 1860
+        },
+        {
+          "w": "pluie",
+          "s": 1860,
+          "e": 2200
+        },
+        {
+          "w": "tombe",
+          "s": 2200,
+          "e": 2560
+        },
+        {
+          "w": "doucement.",
+          "s": 2560,
+          "e": 3100
+        },
+        {
+          "w": "Elle",
+          "s": 3260,
+          "e": 3500
+        },
+        {
+          "w": "ne",
+          "s": 3500,
+          "e": 3680
+        },
+        {
+          "w": "crie",
+          "s": 3680,
+          "e": 3900
+        },
+        {
+          "w": "pas,",
+          "s": 3900,
+          "e": 4060
+        },
+        {
+          "w": "elle",
+          "s": 4260,
+          "e": 4360
+        },
+        {
+          "w": "chante.",
+          "s": 4360,
+          "e": 4780
+        },
+        {
+          "w": "Nino",
+          "s": 5160,
+          "e": 5520
+        },
+        {
+          "w": "se",
+          "s": 5520,
+          "e": 5760
+        },
+        {
+          "w": "vide",
+          "s": 5880,
+          "e": 6060
+        },
+        {
+          "w": "petit",
+          "s": 6060,
+          "e": 6260
+        },
+        {
+          "w": "à",
+          "s": 6260,
+          "e": 6460
+        },
+        {
+          "w": "petit",
+          "s": 6460,
+          "e": 6700
+        },
+        {
+          "w": "et",
+          "s": 6700,
+          "e": 7000
+        },
+        {
+          "w": "se",
+          "s": 7000,
+          "e": 7260
+        },
+        {
+          "w": "sent",
+          "s": 7260,
+          "e": 7440
+        },
+        {
+          "w": "plus",
+          "s": 7440,
+          "e": 7640
+        },
+        {
+          "w": "léger.",
+          "s": 7640,
+          "e": 7960
+        },
+        {
+          "w": "Il",
+          "s": 8300,
+          "e": 8640
+        },
+        {
+          "w": "sourit",
+          "s": 8640,
+          "e": 8960
+        },
+        {
+          "w": "en",
+          "s": 8960,
+          "e": 9080
+        },
+        {
+          "w": "regardant",
+          "s": 9080,
+          "e": 9460
+        },
+        {
+          "w": "la",
+          "s": 9460,
+          "e": 9560
+        },
+        {
+          "w": "terre.",
+          "s": 9560,
+          "e": 9780
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "nino_pluie/audio/p07.mp3",
+      "durationMs": 11572,
+      "matchRatio": 0.933,
+      "precision": 0.933,
+      "missing": [
+        "splach",
+        "rient"
+      ],
+      "extra": [
+        "splash",
+        "rit"
+      ],
+      "transcript": "Dans la rue, une fillette ouvre son parapluie rouge. Son frère saute dans une flaque. Splash ! Il rit. Nino écoute leur joie comme une musique. La pluie peut être amusante.",
+      "words": [
+        {
+          "w": "Dans",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "la",
+          "s": 140,
+          "e": 300
+        },
+        {
+          "w": "rue,",
+          "s": 300,
+          "e": 500
+        },
+        {
+          "w": "une",
+          "s": 700,
+          "e": 1040
+        },
+        {
+          "w": "fillette",
+          "s": 1040,
+          "e": 1380
+        },
+        {
+          "w": "ouvre",
+          "s": 1380,
+          "e": 1640
+        },
+        {
+          "w": "son",
+          "s": 1640,
+          "e": 1800
+        },
+        {
+          "w": "parapluie",
+          "s": 1800,
+          "e": 2280
+        },
+        {
+          "w": "rouge.",
+          "s": 2280,
+          "e": 2520
+        },
+        {
+          "w": "Son",
+          "s": 2820,
+          "e": 3280
+        },
+        {
+          "w": "frère",
+          "s": 3280,
+          "e": 3740
+        },
+        {
+          "w": "saute",
+          "s": 3740,
+          "e": 3960
+        },
+        {
+          "w": "dans",
+          "s": 3960,
+          "e": 4120
+        },
+        {
+          "w": "une",
+          "s": 4120,
+          "e": 4340
+        },
+        {
+          "w": "flaque",
+          "s": 4340,
+          "e": 4780
+        },
+        {
+          "w": ":",
+          "s": 4780,
+          "e": 5106
+        },
+        {
+          "w": "splach",
+          "s": 5106,
+          "e": 5433
+        },
+        {
+          "w": "!",
+          "s": 5433,
+          "e": 5760
+        },
+        {
+          "w": "Ils",
+          "s": 5760,
+          "e": 6140
+        },
+        {
+          "w": "rient.",
+          "s": 6140,
+          "e": 6920
+        },
+        {
+          "w": "Nino",
+          "s": 6920,
+          "e": 7240
+        },
+        {
+          "w": "écoute",
+          "s": 7240,
+          "e": 7640
+        },
+        {
+          "w": "leur",
+          "s": 7640,
+          "e": 7940
+        },
+        {
+          "w": "joie",
+          "s": 7940,
+          "e": 8180
+        },
+        {
+          "w": "comme",
+          "s": 8180,
+          "e": 8360
+        },
+        {
+          "w": "une",
+          "s": 8360,
+          "e": 8500
+        },
+        {
+          "w": "musique.",
+          "s": 8500,
+          "e": 8860
+        },
+        {
+          "w": "La",
+          "s": 9280,
+          "e": 9740
+        },
+        {
+          "w": "pluie",
+          "s": 9740,
+          "e": 10020
+        },
+        {
+          "w": "peut",
+          "s": 10020,
+          "e": 10420
+        },
+        {
+          "w": "être",
+          "s": 10420,
+          "e": 10620
+        },
+        {
+          "w": "amusante.",
+          "s": 10620,
+          "e": 11280
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "nino_pluie/audio/p08.mp3",
+      "durationMs": 9587,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Sur les fleurs, les gouttes brillent comme des diamants, les pétales boivent l'eau, les tiges se redressent. Le jardin respire enfin, Nino est fier d'avoir aidé.",
+      "words": [
+        {
+          "w": "Sur",
+          "s": 0,
+          "e": 240
+        },
+        {
+          "w": "les",
+          "s": 240,
+          "e": 400
+        },
+        {
+          "w": "fleurs,",
+          "s": 400,
+          "e": 840
+        },
+        {
+          "w": "les",
+          "s": 980,
+          "e": 1260
+        },
+        {
+          "w": "gouttes",
+          "s": 1260,
+          "e": 1560
+        },
+        {
+          "w": "brillent",
+          "s": 1560,
+          "e": 1920
+        },
+        {
+          "w": "comme",
+          "s": 1920,
+          "e": 2080
+        },
+        {
+          "w": "des",
+          "s": 2080,
+          "e": 2240
+        },
+        {
+          "w": "diamants.",
+          "s": 2240,
+          "e": 2580
+        },
+        {
+          "w": "Les",
+          "s": 2780,
+          "e": 3140
+        },
+        {
+          "w": "pétales",
+          "s": 3140,
+          "e": 3540
+        },
+        {
+          "w": "boivent",
+          "s": 3540,
+          "e": 3820
+        },
+        {
+          "w": "l'eau.",
+          "s": 3820,
+          "e": 4060
+        },
+        {
+          "w": "Les",
+          "s": 4340,
+          "e": 4520
+        },
+        {
+          "w": "tiges",
+          "s": 4520,
+          "e": 4860
+        },
+        {
+          "w": "se",
+          "s": 4860,
+          "e": 5140
+        },
+        {
+          "w": "redressent.",
+          "s": 5140,
+          "e": 5680
+        },
+        {
+          "w": "Le",
+          "s": 5800,
+          "e": 6140
+        },
+        {
+          "w": "jardin",
+          "s": 6140,
+          "e": 6600
+        },
+        {
+          "w": "respire",
+          "s": 6600,
+          "e": 7060
+        },
+        {
+          "w": "enfin.",
+          "s": 7060,
+          "e": 7400
+        },
+        {
+          "w": "Nino",
+          "s": 7880,
+          "e": 8200
+        },
+        {
+          "w": "est",
+          "s": 8200,
+          "e": 8440
+        },
+        {
+          "w": "fier",
+          "s": 8440,
+          "e": 8660
+        },
+        {
+          "w": "d'avoir",
+          "s": 8660,
+          "e": 9000
+        },
+        {
+          "w": "aidé.",
+          "s": 9000,
+          "e": 9320
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "nino_pluie/audio/p09.mp3",
+      "durationMs": 10057,
+      "matchRatio": 0.857,
+      "precision": 0.857,
+      "missing": [
+        "etang",
+        "rainette",
+        "coa",
+        "coa"
+      ],
+      "extra": [
+        "temps",
+        "ranette",
+        "koa",
+        "koa"
+      ],
+      "transcript": "Dans les temps, une ranette chante « Koa, koa », l'eau remplit les marécages, les poissons nagent plus haut. Nino écoute le concert de la nature après la pluie.",
+      "words": [
+        {
+          "w": "Dans",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "l'étang,",
+          "s": 140,
+          "e": 340
+        },
+        {
+          "w": "une",
+          "s": 900,
+          "e": 1160
+        },
+        {
+          "w": "rainette",
+          "s": 1160,
+          "e": 1480
+        },
+        {
+          "w": "chante",
+          "s": 1480,
+          "e": 1980
+        },
+        {
+          "w": ":",
+          "s": 1980,
+          "e": 2573
+        },
+        {
+          "w": "coa-coa",
+          "s": 2573,
+          "e": 3166
+        },
+        {
+          "w": "!",
+          "s": 3166,
+          "e": 3760
+        },
+        {
+          "w": "L'eau",
+          "s": 3760,
+          "e": 4320
+        },
+        {
+          "w": "remplit",
+          "s": 4320,
+          "e": 4740
+        },
+        {
+          "w": "les",
+          "s": 4740,
+          "e": 4880
+        },
+        {
+          "w": "marécages.",
+          "s": 4880,
+          "e": 5500
+        },
+        {
+          "w": "Les",
+          "s": 5780,
+          "e": 6080
+        },
+        {
+          "w": "poissons",
+          "s": 6080,
+          "e": 6500
+        },
+        {
+          "w": "nagent",
+          "s": 6500,
+          "e": 6760
+        },
+        {
+          "w": "plus",
+          "s": 6760,
+          "e": 6940
+        },
+        {
+          "w": "haut.",
+          "s": 6940,
+          "e": 7120
+        },
+        {
+          "w": "Nino",
+          "s": 7500,
+          "e": 7760
+        },
+        {
+          "w": "écoute",
+          "s": 7760,
+          "e": 8100
+        },
+        {
+          "w": "le",
+          "s": 8100,
+          "e": 8220
+        },
+        {
+          "w": "concert",
+          "s": 8220,
+          "e": 8480
+        },
+        {
+          "w": "de",
+          "s": 8480,
+          "e": 8620
+        },
+        {
+          "w": "la",
+          "s": 8620,
+          "e": 8720
+        },
+        {
+          "w": "nature",
+          "s": 8720,
+          "e": 9060
+        },
+        {
+          "w": "après",
+          "s": 9060,
+          "e": 9440
+        },
+        {
+          "w": "la",
+          "s": 9440,
+          "e": 9580
+        },
+        {
+          "w": "pluie.",
+          "s": 9580,
+          "e": 9860
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "nino_pluie/audio/p10.mp3",
+      "durationMs": 10710,
+      "matchRatio": 0.967,
+      "precision": 0.967,
+      "missing": [
+        "papi"
+      ],
+      "extra": [
+        "papy"
+      ],
+      "transcript": "Une fenêtre s'ouvre, maman regarde dehors, il pleut, resté au chaud. De l'autre côté, papy sort arroser quand même ses tomates. Chacun vit la pluie à sa façon.",
+      "words": [
+        {
+          "w": "Une",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "fenêtre",
+          "s": 180,
+          "e": 680
+        },
+        {
+          "w": "s'ouvre.",
+          "s": 680,
+          "e": 1260
+        },
+        {
+          "w": "Maman",
+          "s": 1680,
+          "e": 2000
+        },
+        {
+          "w": "regarde",
+          "s": 2000,
+          "e": 2400
+        },
+        {
+          "w": "dehors",
+          "s": 2400,
+          "e": 2900
+        },
+        {
+          "w": ":",
+          "s": 2900,
+          "e": 2980
+        },
+        {
+          "w": "«",
+          "s": 2980,
+          "e": 3060
+        },
+        {
+          "w": "Il",
+          "s": 3060,
+          "e": 3160
+        },
+        {
+          "w": "pleut,",
+          "s": 3160,
+          "e": 3540
+        },
+        {
+          "w": "restez",
+          "s": 3940,
+          "e": 4260
+        },
+        {
+          "w": "au",
+          "s": 4260,
+          "e": 4440
+        },
+        {
+          "w": "chaud.",
+          "s": 4440,
+          "e": 4640
+        },
+        {
+          "w": "»",
+          "s": 4640,
+          "e": 4900
+        },
+        {
+          "w": "De",
+          "s": 4900,
+          "e": 5160
+        },
+        {
+          "w": "l'autre",
+          "s": 5160,
+          "e": 5360
+        },
+        {
+          "w": "côté,",
+          "s": 5360,
+          "e": 5680
+        },
+        {
+          "w": "papi",
+          "s": 5680,
+          "e": 6460
+        },
+        {
+          "w": "sort",
+          "s": 6460,
+          "e": 6640
+        },
+        {
+          "w": "arroser",
+          "s": 6640,
+          "e": 7080
+        },
+        {
+          "w": "quand",
+          "s": 7080,
+          "e": 7260
+        },
+        {
+          "w": "même",
+          "s": 7260,
+          "e": 7460
+        },
+        {
+          "w": "ses",
+          "s": 7460,
+          "e": 7660
+        },
+        {
+          "w": "tomates.",
+          "s": 7660,
+          "e": 8200
+        },
+        {
+          "w": "Chacun",
+          "s": 8520,
+          "e": 9040
+        },
+        {
+          "w": "vit",
+          "s": 9040,
+          "e": 9240
+        },
+        {
+          "w": "la",
+          "s": 9240,
+          "e": 9420
+        },
+        {
+          "w": "pluie",
+          "s": 9420,
+          "e": 9740
+        },
+        {
+          "w": "à",
+          "s": 9740,
+          "e": 9840
+        },
+        {
+          "w": "sa",
+          "s": 9840,
+          "e": 10020
+        },
+        {
+          "w": "façon.",
+          "s": 10020,
+          "e": 10380
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "audio": "nino_pluie/audio/p11.mp3",
+      "durationMs": 10371,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le soleil revient entre deux nuages. Nino devient tout doré sur le bord. Il voit une lueur arc-en-ciel au loin. « Demain, peut-être », pense-t-il en souriant.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "soleil",
+          "s": 140,
+          "e": 600
+        },
+        {
+          "w": "revient",
+          "s": 600,
+          "e": 1000
+        },
+        {
+          "w": "entre",
+          "s": 1000,
+          "e": 1220
+        },
+        {
+          "w": "deux",
+          "s": 1220,
+          "e": 1420
+        },
+        {
+          "w": "nuages.",
+          "s": 1420,
+          "e": 1820
+        },
+        {
+          "w": "Nino",
+          "s": 2480,
+          "e": 2760
+        },
+        {
+          "w": "devient",
+          "s": 2760,
+          "e": 3160
+        },
+        {
+          "w": "tout",
+          "s": 3160,
+          "e": 3380
+        },
+        {
+          "w": "doré",
+          "s": 3380,
+          "e": 3660
+        },
+        {
+          "w": "sur",
+          "s": 3660,
+          "e": 3840
+        },
+        {
+          "w": "le",
+          "s": 3840,
+          "e": 3980
+        },
+        {
+          "w": "bord.",
+          "s": 3980,
+          "e": 4220
+        },
+        {
+          "w": "Il",
+          "s": 4440,
+          "e": 4700
+        },
+        {
+          "w": "voit",
+          "s": 4700,
+          "e": 4980
+        },
+        {
+          "w": "une",
+          "s": 4980,
+          "e": 5300
+        },
+        {
+          "w": "lueur",
+          "s": 5300,
+          "e": 5840
+        },
+        {
+          "w": "arc-en-ciel",
+          "s": 5840,
+          "e": 6700
+        },
+        {
+          "w": "au",
+          "s": 6700,
+          "e": 6880
+        },
+        {
+          "w": "loin.",
+          "s": 6880,
+          "e": 7120
+        },
+        {
+          "w": "«",
+          "s": 7120,
+          "e": 7760
+        },
+        {
+          "w": "Demain,",
+          "s": 7760,
+          "e": 8100
+        },
+        {
+          "w": "peut-être",
+          "s": 8260,
+          "e": 8700
+        },
+        {
+          "w": "»,",
+          "s": 8700,
+          "e": 8940
+        },
+        {
+          "w": "pense-t-il",
+          "s": 8940,
+          "e": 9460
+        },
+        {
+          "w": "en",
+          "s": 9460,
+          "e": 9740
+        },
+        {
+          "w": "souriant.",
+          "s": 9740,
+          "e": 10140
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "audio": "nino_pluie/audio/p12.mp3",
+      "durationMs": 11990,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Des flaques restent sur le chemin. Un escargot avance lentement sur le trottoir mouillé. Nino le salue. « Merci pour la pluie », dit l'escargot. Nino rougit de plaisir.",
+      "words": [
+        {
+          "w": "Des",
+          "s": 0,
+          "e": 100
+        },
+        {
+          "w": "flaques",
+          "s": 100,
+          "e": 540
+        },
+        {
+          "w": "restent",
+          "s": 540,
+          "e": 1280
+        },
+        {
+          "w": "sur",
+          "s": 1280,
+          "e": 1420
+        },
+        {
+          "w": "le",
+          "s": 1420,
+          "e": 1560
+        },
+        {
+          "w": "chemin.",
+          "s": 1560,
+          "e": 1840
+        },
+        {
+          "w": "Un",
+          "s": 2100,
+          "e": 2520
+        },
+        {
+          "w": "escargot",
+          "s": 2520,
+          "e": 3000
+        },
+        {
+          "w": "avance",
+          "s": 3000,
+          "e": 3420
+        },
+        {
+          "w": "lentement",
+          "s": 3420,
+          "e": 3860
+        },
+        {
+          "w": "sur",
+          "s": 3860,
+          "e": 4320
+        },
+        {
+          "w": "le",
+          "s": 4320,
+          "e": 4460
+        },
+        {
+          "w": "trottoir",
+          "s": 4460,
+          "e": 4900
+        },
+        {
+          "w": "mouillé.",
+          "s": 4900,
+          "e": 5280
+        },
+        {
+          "w": "Nino",
+          "s": 6040,
+          "e": 6340
+        },
+        {
+          "w": "le",
+          "s": 6340,
+          "e": 6520
+        },
+        {
+          "w": "salue.",
+          "s": 6520,
+          "e": 6840
+        },
+        {
+          "w": "«",
+          "s": 6840,
+          "e": 7320
+        },
+        {
+          "w": "Merci",
+          "s": 7320,
+          "e": 7680
+        },
+        {
+          "w": "pour",
+          "s": 7680,
+          "e": 7940
+        },
+        {
+          "w": "la",
+          "s": 7940,
+          "e": 8100
+        },
+        {
+          "w": "pluie",
+          "s": 8100,
+          "e": 8480
+        },
+        {
+          "w": "»,",
+          "s": 8480,
+          "e": 8800
+        },
+        {
+          "w": "dit",
+          "s": 8800,
+          "e": 9000
+        },
+        {
+          "w": "l'escargot.",
+          "s": 9000,
+          "e": 9560
+        },
+        {
+          "w": "Nino",
+          "s": 10160,
+          "e": 10800
+        },
+        {
+          "w": "rougit",
+          "s": 10800,
+          "e": 11260
+        },
+        {
+          "w": "de",
+          "s": 11260,
+          "e": 11340
+        },
+        {
+          "w": "plaisir.",
+          "s": 11340,
+          "e": 11700
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "audio": "nino_pluie/audio/p13.mp3",
+      "durationMs": 9430,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Dans le jardin de l'école, les enfants placent un seau. Ploc, ploc, il se remplit. Demain, ils arroseront les salades avec l'eau du ciel. Nino trouve ça très malin.",
+      "words": [
+        {
+          "w": "Dans",
+          "s": 0,
+          "e": 120
+        },
+        {
+          "w": "le",
+          "s": 120,
+          "e": 280
+        },
+        {
+          "w": "jardin",
+          "s": 280,
+          "e": 620
+        },
+        {
+          "w": "de",
+          "s": 620,
+          "e": 740
+        },
+        {
+          "w": "l'école,",
+          "s": 740,
+          "e": 1200
+        },
+        {
+          "w": "les",
+          "s": 1420,
+          "e": 1720
+        },
+        {
+          "w": "enfants",
+          "s": 1720,
+          "e": 2040
+        },
+        {
+          "w": "placent",
+          "s": 2040,
+          "e": 2440
+        },
+        {
+          "w": "un",
+          "s": 2440,
+          "e": 2580
+        },
+        {
+          "w": "seau.",
+          "s": 2580,
+          "e": 2820
+        },
+        {
+          "w": "Ploc,",
+          "s": 3240,
+          "e": 3560
+        },
+        {
+          "w": "ploc…",
+          "s": 3800,
+          "e": 4060
+        },
+        {
+          "w": "il",
+          "s": 4280,
+          "e": 4620
+        },
+        {
+          "w": "se",
+          "s": 4620,
+          "e": 4760
+        },
+        {
+          "w": "remplit.",
+          "s": 4760,
+          "e": 5160
+        },
+        {
+          "w": "Demain,",
+          "s": 5480,
+          "e": 5820
+        },
+        {
+          "w": "ils",
+          "s": 5920,
+          "e": 5980
+        },
+        {
+          "w": "arroseront",
+          "s": 5980,
+          "e": 6360
+        },
+        {
+          "w": "les",
+          "s": 6360,
+          "e": 6480
+        },
+        {
+          "w": "salades",
+          "s": 6480,
+          "e": 6820
+        },
+        {
+          "w": "avec",
+          "s": 6820,
+          "e": 6980
+        },
+        {
+          "w": "l'eau",
+          "s": 6980,
+          "e": 7200
+        },
+        {
+          "w": "du",
+          "s": 7200,
+          "e": 7320
+        },
+        {
+          "w": "ciel.",
+          "s": 7320,
+          "e": 7620
+        },
+        {
+          "w": "Nino",
+          "s": 8120,
+          "e": 8400
+        },
+        {
+          "w": "trouve",
+          "s": 8400,
+          "e": 8580
+        },
+        {
+          "w": "ça",
+          "s": 8580,
+          "e": 8740
+        },
+        {
+          "w": "très",
+          "s": 8740,
+          "e": 8960
+        },
+        {
+          "w": "malin.",
+          "s": 8960,
+          "e": 9240
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "audio": "nino_pluie/audio/p14.mp3",
+      "durationMs": 12460,
+      "matchRatio": 0.963,
+      "precision": 1.0,
+      "missing": [
+        "eau"
+      ],
+      "extra": [],
+      "transcript": "La maîtresse dessine un cercle au tableau. Soleil, vapeur, nuages, pluie, rivière, mer. Le voyage en boucle, dit-elle. Nino écoute et comprend son grand voyage.",
+      "words": [
+        {
+          "w": "La",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "maîtresse",
+          "s": 140,
+          "e": 560
+        },
+        {
+          "w": "dessine",
+          "s": 560,
+          "e": 900
+        },
+        {
+          "w": "un",
+          "s": 900,
+          "e": 1040
+        },
+        {
+          "w": "cercle",
+          "s": 1040,
+          "e": 1320
+        },
+        {
+          "w": "au",
+          "s": 1320,
+          "e": 1440
+        },
+        {
+          "w": "tableau",
+          "s": 1440,
+          "e": 1760
+        },
+        {
+          "w": ":",
+          "s": 1760,
+          "e": 2200
+        },
+        {
+          "w": "soleil,",
+          "s": 2200,
+          "e": 2880
+        },
+        {
+          "w": "vapeur,",
+          "s": 3080,
+          "e": 3760
+        },
+        {
+          "w": "nuage,",
+          "s": 4120,
+          "e": 4560
+        },
+        {
+          "w": "pluie,",
+          "s": 4920,
+          "e": 5220
+        },
+        {
+          "w": "rivière,",
+          "s": 5640,
+          "e": 6120
+        },
+        {
+          "w": "mer.",
+          "s": 6400,
+          "e": 6700
+        },
+        {
+          "w": "«",
+          "s": 6700,
+          "e": 7100
+        },
+        {
+          "w": "L'eau",
+          "s": 7100,
+          "e": 7280
+        },
+        {
+          "w": "voyage",
+          "s": 7280,
+          "e": 7740
+        },
+        {
+          "w": "en",
+          "s": 7740,
+          "e": 8080
+        },
+        {
+          "w": "boucle",
+          "s": 8080,
+          "e": 8420
+        },
+        {
+          "w": "»,",
+          "s": 8420,
+          "e": 8540
+        },
+        {
+          "w": "dit-elle.",
+          "s": 8540,
+          "e": 9040
+        },
+        {
+          "w": "Nino",
+          "s": 9600,
+          "e": 9860
+        },
+        {
+          "w": "écoute",
+          "s": 9860,
+          "e": 10340
+        },
+        {
+          "w": "et",
+          "s": 10340,
+          "e": 10760
+        },
+        {
+          "w": "comprend",
+          "s": 10760,
+          "e": 11140
+        },
+        {
+          "w": "son",
+          "s": 11140,
+          "e": 11380
+        },
+        {
+          "w": "grand",
+          "s": 11380,
+          "e": 11600
+        },
+        {
+          "w": "voyage.",
+          "s": 11600,
+          "e": 11980
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "audio": "nino_pluie/audio/p15.mp3",
+      "durationMs": 13531,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le soir, la pluie s'arrête enfin, Nino est petit à nouveau, tout léger comme une plume. Les étoiles apparaissent une par une dans le ciel noir. Il flotte doucement, bercé par le vent, et ferme les yeux pour rêver à demain.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "soir,",
+          "s": 140,
+          "e": 520
+        },
+        {
+          "w": "la",
+          "s": 780,
+          "e": 1040
+        },
+        {
+          "w": "pluie",
+          "s": 1040,
+          "e": 1300
+        },
+        {
+          "w": "s'arrête",
+          "s": 1300,
+          "e": 1620
+        },
+        {
+          "w": "enfin.",
+          "s": 1620,
+          "e": 1960
+        },
+        {
+          "w": "Nino",
+          "s": 2440,
+          "e": 2660
+        },
+        {
+          "w": "est",
+          "s": 2660,
+          "e": 2800
+        },
+        {
+          "w": "petit",
+          "s": 2800,
+          "e": 3040
+        },
+        {
+          "w": "à",
+          "s": 3040,
+          "e": 3220
+        },
+        {
+          "w": "nouveau,",
+          "s": 3220,
+          "e": 3500
+        },
+        {
+          "w": "tout",
+          "s": 3780,
+          "e": 3940
+        },
+        {
+          "w": "léger",
+          "s": 3940,
+          "e": 4220
+        },
+        {
+          "w": "comme",
+          "s": 4220,
+          "e": 4460
+        },
+        {
+          "w": "une",
+          "s": 4460,
+          "e": 4620
+        },
+        {
+          "w": "plume.",
+          "s": 4620,
+          "e": 4960
+        },
+        {
+          "w": "Les",
+          "s": 5180,
+          "e": 5560
+        },
+        {
+          "w": "étoiles",
+          "s": 5560,
+          "e": 5960
+        },
+        {
+          "w": "apparaissent",
+          "s": 5960,
+          "e": 6500
+        },
+        {
+          "w": "une",
+          "s": 6500,
+          "e": 6720
+        },
+        {
+          "w": "par",
+          "s": 6720,
+          "e": 7160
+        },
+        {
+          "w": "une",
+          "s": 7160,
+          "e": 7420
+        },
+        {
+          "w": "dans",
+          "s": 7420,
+          "e": 8100
+        },
+        {
+          "w": "le",
+          "s": 8100,
+          "e": 8260
+        },
+        {
+          "w": "ciel",
+          "s": 8260,
+          "e": 8580
+        },
+        {
+          "w": "noir.",
+          "s": 8580,
+          "e": 9040
+        },
+        {
+          "w": "Il",
+          "s": 9360,
+          "e": 9640
+        },
+        {
+          "w": "flotte",
+          "s": 9640,
+          "e": 9940
+        },
+        {
+          "w": "doucement,",
+          "s": 9940,
+          "e": 10360
+        },
+        {
+          "w": "bercé",
+          "s": 10540,
+          "e": 10840
+        },
+        {
+          "w": "par",
+          "s": 10840,
+          "e": 11000
+        },
+        {
+          "w": "le",
+          "s": 11000,
+          "e": 11140
+        },
+        {
+          "w": "vent,",
+          "s": 11140,
+          "e": 11340
+        },
+        {
+          "w": "et",
+          "s": 11580,
+          "e": 11660
+        },
+        {
+          "w": "ferme",
+          "s": 11660,
+          "e": 11960
+        },
+        {
+          "w": "les",
+          "s": 11960,
+          "e": 12080
+        },
+        {
+          "w": "yeux",
+          "s": 12080,
+          "e": 12260
+        },
+        {
+          "w": "pour",
+          "s": 12260,
+          "e": 12480
+        },
+        {
+          "w": "rêver",
+          "s": 12480,
+          "e": 12820
+        },
+        {
+          "w": "à",
+          "s": 12820,
+          "e": 12940
+        },
+        {
+          "w": "demain.",
+          "s": 12940,
+          "e": 13200
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "audio": "nino_pluie/audio/p16.mp3",
+      "durationMs": 12460,
+      "matchRatio": 0.964,
+      "precision": 1.0,
+      "missing": [
+        "dit"
+      ],
+      "extra": [],
+      "transcript": "D'autres nuages l'entourent. Bien joué, Nino. Dînuée, la nuée la plus vieille. Demain, tu pourras encore aider la terre. Nino se sent utile et heureux.",
+      "words": [
+        {
+          "w": "D'autres",
+          "s": 0,
+          "e": 380
+        },
+        {
+          "w": "nuages",
+          "s": 380,
+          "e": 840
+        },
+        {
+          "w": "l'entourent.",
+          "s": 840,
+          "e": 1380
+        },
+        {
+          "w": "«",
+          "s": 1380,
+          "e": 1920
+        },
+        {
+          "w": "Bien",
+          "s": 1920,
+          "e": 2120
+        },
+        {
+          "w": "joué,",
+          "s": 2120,
+          "e": 2440
+        },
+        {
+          "w": "Nino",
+          "s": 2460,
+          "e": 2740
+        },
+        {
+          "w": "»,",
+          "s": 2740,
+          "e": 2970
+        },
+        {
+          "w": "dit",
+          "s": 2970,
+          "e": 3200
+        },
+        {
+          "w": "Nuée,",
+          "s": 3200,
+          "e": 3700
+        },
+        {
+          "w": "la",
+          "s": 4140,
+          "e": 4220
+        },
+        {
+          "w": "nuée",
+          "s": 4220,
+          "e": 4520
+        },
+        {
+          "w": "la",
+          "s": 4520,
+          "e": 4660
+        },
+        {
+          "w": "plus",
+          "s": 4660,
+          "e": 4860
+        },
+        {
+          "w": "vieille.",
+          "s": 4860,
+          "e": 5280
+        },
+        {
+          "w": "«",
+          "s": 5280,
+          "e": 5740
+        },
+        {
+          "w": "Demain,",
+          "s": 5740,
+          "e": 6380
+        },
+        {
+          "w": "tu",
+          "s": 6840,
+          "e": 6940
+        },
+        {
+          "w": "pourras",
+          "s": 6940,
+          "e": 7420
+        },
+        {
+          "w": "encore",
+          "s": 7420,
+          "e": 7820
+        },
+        {
+          "w": "aider",
+          "s": 7820,
+          "e": 8240
+        },
+        {
+          "w": "la",
+          "s": 8240,
+          "e": 8560
+        },
+        {
+          "w": "terre.",
+          "s": 8560,
+          "e": 9140
+        },
+        {
+          "w": "»",
+          "s": 9140,
+          "e": 9620
+        },
+        {
+          "w": "Nino",
+          "s": 9620,
+          "e": 10260
+        },
+        {
+          "w": "se",
+          "s": 10260,
+          "e": 10540
+        },
+        {
+          "w": "sent",
+          "s": 10540,
+          "e": 10760
+        },
+        {
+          "w": "utile",
+          "s": 10760,
+          "e": 11420
+        },
+        {
+          "w": "et",
+          "s": 11420,
+          "e": 11680
+        },
+        {
+          "w": "heureux.",
+          "s": 11680,
+          "e": 12280
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "audio": "nino_pluie/audio/p17.mp3",
+      "durationMs": 9247,
+      "matchRatio": 0.9,
+      "precision": 0.964,
+      "missing": [
+        "histoires",
+        "sur",
+        "la"
+      ],
+      "extra": [
+        "aujourd"
+      ],
+      "transcript": "Une fillette écrit dans son carnet, aujourd'hui il a plu, j'ai lu sous la couette. Nino lit par dessus son épaule, invisible, il aime les pluies.",
+      "words": [
+        {
+          "w": "Une",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "fillette",
+          "s": 140,
+          "e": 560
+        },
+        {
+          "w": "écrit",
+          "s": 560,
+          "e": 880
+        },
+        {
+          "w": "dans",
+          "s": 880,
+          "e": 1040
+        },
+        {
+          "w": "son",
+          "s": 1040,
+          "e": 1280
+        },
+        {
+          "w": "carnet",
+          "s": 1280,
+          "e": 1660
+        },
+        {
+          "w": ":",
+          "s": 1660,
+          "e": 1980
+        },
+        {
+          "w": "«",
+          "s": 1980,
+          "e": 2300
+        },
+        {
+          "w": "Aujourd'hui",
+          "s": 2300,
+          "e": 2580
+        },
+        {
+          "w": "il",
+          "s": 2580,
+          "e": 2740
+        },
+        {
+          "w": "a",
+          "s": 2740,
+          "e": 2820
+        },
+        {
+          "w": "plu.",
+          "s": 2820,
+          "e": 3080
+        },
+        {
+          "w": "J'ai",
+          "s": 3640,
+          "e": 3880
+        },
+        {
+          "w": "lu",
+          "s": 3880,
+          "e": 3960
+        },
+        {
+          "w": "sous",
+          "s": 3960,
+          "e": 4120
+        },
+        {
+          "w": "la",
+          "s": 4120,
+          "e": 4320
+        },
+        {
+          "w": "couette.",
+          "s": 4320,
+          "e": 4640
+        },
+        {
+          "w": "»",
+          "s": 4640,
+          "e": 5140
+        },
+        {
+          "w": "Nino",
+          "s": 5140,
+          "e": 5380
+        },
+        {
+          "w": "lit",
+          "s": 5380,
+          "e": 5540
+        },
+        {
+          "w": "par-dessus",
+          "s": 5540,
+          "e": 5960
+        },
+        {
+          "w": "son",
+          "s": 5960,
+          "e": 6200
+        },
+        {
+          "w": "épaule,",
+          "s": 6200,
+          "e": 6620
+        },
+        {
+          "w": "invisible.",
+          "s": 6720,
+          "e": 7160
+        },
+        {
+          "w": "Il",
+          "s": 7640,
+          "e": 8060
+        },
+        {
+          "w": "aime",
+          "s": 8060,
+          "e": 8200
+        },
+        {
+          "w": "les",
+          "s": 8200,
+          "e": 8300
+        },
+        {
+          "w": "histoires",
+          "s": 8300,
+          "e": 8360
+        },
+        {
+          "w": "sur",
+          "s": 8360,
+          "e": 8420
+        },
+        {
+          "w": "la",
+          "s": 8420,
+          "e": 8480
+        },
+        {
+          "w": "pluie.",
+          "s": 8420,
+          "e": 8470
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "audio": "nino_pluie/audio/p18.mp3",
+      "durationMs": 9430,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Sous la terre, une graine boit enfin, demain, une pousse sortira. Nino le sait sans l'avoir, la pluie est un cadeau silencieux pour tout ce qui vit.",
+      "words": [
+        {
+          "w": "Sous",
+          "s": 0,
+          "e": 400
+        },
+        {
+          "w": "la",
+          "s": 400,
+          "e": 600
+        },
+        {
+          "w": "terre,",
+          "s": 600,
+          "e": 960
+        },
+        {
+          "w": "une",
+          "s": 1140,
+          "e": 1240
+        },
+        {
+          "w": "graine",
+          "s": 1240,
+          "e": 1580
+        },
+        {
+          "w": "boit",
+          "s": 1580,
+          "e": 1860
+        },
+        {
+          "w": "enfin.",
+          "s": 1860,
+          "e": 2400
+        },
+        {
+          "w": "Demain,",
+          "s": 2600,
+          "e": 2900
+        },
+        {
+          "w": "une",
+          "s": 3140,
+          "e": 3540
+        },
+        {
+          "w": "pousse",
+          "s": 3540,
+          "e": 3840
+        },
+        {
+          "w": "sortira.",
+          "s": 3840,
+          "e": 4460
+        },
+        {
+          "w": "Nino",
+          "s": 4920,
+          "e": 5200
+        },
+        {
+          "w": "le",
+          "s": 5200,
+          "e": 5340
+        },
+        {
+          "w": "sait",
+          "s": 5340,
+          "e": 5520
+        },
+        {
+          "w": "sans",
+          "s": 5520,
+          "e": 5680
+        },
+        {
+          "w": "la",
+          "s": 5680,
+          "e": 5780
+        },
+        {
+          "w": "voir",
+          "s": 5780,
+          "e": 6020
+        },
+        {
+          "w": ":",
+          "s": 6020,
+          "e": 6520
+        },
+        {
+          "w": "la",
+          "s": 6520,
+          "e": 6700
+        },
+        {
+          "w": "pluie",
+          "s": 6700,
+          "e": 7020
+        },
+        {
+          "w": "est",
+          "s": 7020,
+          "e": 7140
+        },
+        {
+          "w": "un",
+          "s": 7140,
+          "e": 7240
+        },
+        {
+          "w": "cadeau",
+          "s": 7240,
+          "e": 7660
+        },
+        {
+          "w": "silencieux",
+          "s": 7660,
+          "e": 8280
+        },
+        {
+          "w": "pour",
+          "s": 8280,
+          "e": 8480
+        },
+        {
+          "w": "tout",
+          "s": 8480,
+          "e": 8640
+        },
+        {
+          "w": "ce",
+          "s": 8640,
+          "e": 8780
+        },
+        {
+          "w": "qui",
+          "s": 8780,
+          "e": 8940
+        },
+        {
+          "w": "vit.",
+          "s": 8940,
+          "e": 9140
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "audio": "nino_pluie/audio/p19.mp3",
+      "durationMs": 10710,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Une libellule vole entre les gouttes. Nino la suit du regard. « Tu n'as pas peur de la pluie ? » demande-t-il. Elle répond. « La pluie nettoie mes ailes. »",
+      "words": [
+        {
+          "w": "Une",
+          "s": 0,
+          "e": 220
+        },
+        {
+          "w": "libellule",
+          "s": 220,
+          "e": 760
+        },
+        {
+          "w": "vole",
+          "s": 760,
+          "e": 1060
+        },
+        {
+          "w": "entre",
+          "s": 1060,
+          "e": 1320
+        },
+        {
+          "w": "les",
+          "s": 1320,
+          "e": 1540
+        },
+        {
+          "w": "gouttes.",
+          "s": 1540,
+          "e": 1920
+        },
+        {
+          "w": "Nino",
+          "s": 2620,
+          "e": 2980
+        },
+        {
+          "w": "la",
+          "s": 2980,
+          "e": 3160
+        },
+        {
+          "w": "suit",
+          "s": 3160,
+          "e": 3360
+        },
+        {
+          "w": "du",
+          "s": 3360,
+          "e": 3520
+        },
+        {
+          "w": "regard.",
+          "s": 3520,
+          "e": 3960
+        },
+        {
+          "w": "«",
+          "s": 3960,
+          "e": 4460
+        },
+        {
+          "w": "Tu",
+          "s": 4460,
+          "e": 4580
+        },
+        {
+          "w": "n'as",
+          "s": 4580,
+          "e": 4840
+        },
+        {
+          "w": "pas",
+          "s": 4840,
+          "e": 5020
+        },
+        {
+          "w": "peur",
+          "s": 5020,
+          "e": 5340
+        },
+        {
+          "w": "de",
+          "s": 5340,
+          "e": 5480
+        },
+        {
+          "w": "la",
+          "s": 5480,
+          "e": 5660
+        },
+        {
+          "w": "pluie",
+          "s": 5660,
+          "e": 6080
+        },
+        {
+          "w": "?",
+          "s": 6080,
+          "e": 6240
+        },
+        {
+          "w": "»",
+          "s": 6240,
+          "e": 6400
+        },
+        {
+          "w": "demande-t-il.",
+          "s": 6400,
+          "e": 7120
+        },
+        {
+          "w": "Elle",
+          "s": 7700,
+          "e": 7960
+        },
+        {
+          "w": "répond",
+          "s": 7960,
+          "e": 8340
+        },
+        {
+          "w": ":",
+          "s": 8340,
+          "e": 8790
+        },
+        {
+          "w": "«",
+          "s": 8790,
+          "e": 9240
+        },
+        {
+          "w": "La",
+          "s": 9240,
+          "e": 9380
+        },
+        {
+          "w": "pluie",
+          "s": 9380,
+          "e": 9740
+        },
+        {
+          "w": "nettoie",
+          "s": 9740,
+          "e": 10060
+        },
+        {
+          "w": "mes",
+          "s": 10060,
+          "e": 10300
+        },
+        {
+          "w": "ailes.",
+          "s": 10300,
+          "e": 10520
+        },
+        {
+          "w": "»",
+          "s": 10520,
+          "e": 10710
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "audio": "nino_pluie/audio/p20.mp3",
+      "durationMs": 11337,
+      "matchRatio": 0.966,
+      "precision": 0.966,
+      "missing": [
+        "ferme"
+      ],
+      "extra": [
+        "fermait"
+      ],
+      "transcript": "Nino fermait les yeux. Il rêve de gouttes, de fleurs et de rires. Demain, le soleil le réchauffera encore. Et peut-être qu'il pleuvra de nouveau. Mot magique ?",
+      "words": [
+        {
+          "w": "Nino",
+          "s": 0,
+          "e": 320
+        },
+        {
+          "w": "ferme",
+          "s": 320,
+          "e": 680
+        },
+        {
+          "w": "les",
+          "s": 680,
+          "e": 840
+        },
+        {
+          "w": "yeux.",
+          "s": 840,
+          "e": 1040
+        },
+        {
+          "w": "Il",
+          "s": 1260,
+          "e": 1700
+        },
+        {
+          "w": "rêve",
+          "s": 1700,
+          "e": 1960
+        },
+        {
+          "w": "de",
+          "s": 1960,
+          "e": 2080
+        },
+        {
+          "w": "gouttes,",
+          "s": 2080,
+          "e": 2460
+        },
+        {
+          "w": "de",
+          "s": 2700,
+          "e": 2800
+        },
+        {
+          "w": "fleurs",
+          "s": 2800,
+          "e": 3220
+        },
+        {
+          "w": "et",
+          "s": 3220,
+          "e": 3400
+        },
+        {
+          "w": "de",
+          "s": 3400,
+          "e": 3560
+        },
+        {
+          "w": "rires.",
+          "s": 3560,
+          "e": 3880
+        },
+        {
+          "w": "Demain,",
+          "s": 4260,
+          "e": 4680
+        },
+        {
+          "w": "le",
+          "s": 4940,
+          "e": 5080
+        },
+        {
+          "w": "soleil",
+          "s": 5080,
+          "e": 5600
+        },
+        {
+          "w": "le",
+          "s": 5600,
+          "e": 6000
+        },
+        {
+          "w": "réchauffera",
+          "s": 6000,
+          "e": 6620
+        },
+        {
+          "w": "encore.",
+          "s": 6620,
+          "e": 7140
+        },
+        {
+          "w": "Et",
+          "s": 7400,
+          "e": 7960
+        },
+        {
+          "w": "peut-être",
+          "s": 7960,
+          "e": 8420
+        },
+        {
+          "w": "qu'il",
+          "s": 8420,
+          "e": 8800
+        },
+        {
+          "w": "pleuvra",
+          "s": 8800,
+          "e": 9280
+        },
+        {
+          "w": "de",
+          "s": 9280,
+          "e": 9480
+        },
+        {
+          "w": "nouveau.",
+          "s": 9480,
+          "e": 9840
+        },
+        {
+          "w": "Mot",
+          "s": 10300,
+          "e": 10600
+        },
+        {
+          "w": "magique…",
+          "s": 10600,
+          "e": 11080
+        }
+      ]
+    }
+  ]
+}

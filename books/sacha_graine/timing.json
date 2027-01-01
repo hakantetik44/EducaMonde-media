@@ -1,0 +1,829 @@
+{
+  "bookId": "ms_sacha_graine",
+  "language": "fr",
+  "title": "Sacha plante une graine",
+  "voice": "VoxCPM2:actress_D",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "sacha_graine/audio/p01.mp3",
+      "durationMs": 7340,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Mamie donne une graine brune à Sacha. Elle est toute petite dans sa patte. On va la mettre au jardin.",
+      "words": [
+        {
+          "w": "Mamie",
+          "s": 0,
+          "e": 340
+        },
+        {
+          "w": "donne",
+          "s": 340,
+          "e": 500
+        },
+        {
+          "w": "une",
+          "s": 500,
+          "e": 880
+        },
+        {
+          "w": "graine",
+          "s": 880,
+          "e": 1180
+        },
+        {
+          "w": "brune",
+          "s": 1180,
+          "e": 1440
+        },
+        {
+          "w": "à",
+          "s": 1440,
+          "e": 1580
+        },
+        {
+          "w": "Sacha.",
+          "s": 1580,
+          "e": 1920
+        },
+        {
+          "w": "Elle",
+          "s": 2060,
+          "e": 2400
+        },
+        {
+          "w": "est",
+          "s": 2400,
+          "e": 2580
+        },
+        {
+          "w": "toute",
+          "s": 2580,
+          "e": 2760
+        },
+        {
+          "w": "petite",
+          "s": 2760,
+          "e": 3180
+        },
+        {
+          "w": "dans",
+          "s": 3180,
+          "e": 3320
+        },
+        {
+          "w": "sa",
+          "s": 3320,
+          "e": 3520
+        },
+        {
+          "w": "patte.",
+          "s": 3520,
+          "e": 3840
+        },
+        {
+          "w": "«",
+          "s": 3840,
+          "e": 4000
+        },
+        {
+          "w": "On",
+          "s": 4000,
+          "e": 4340
+        },
+        {
+          "w": "va",
+          "s": 4340,
+          "e": 4440
+        },
+        {
+          "w": "la",
+          "s": 4440,
+          "e": 4560
+        },
+        {
+          "w": "mettre",
+          "s": 4560,
+          "e": 4760
+        },
+        {
+          "w": "au",
+          "s": 4760,
+          "e": 4900
+        },
+        {
+          "w": "jardin.",
+          "s": 4900,
+          "e": 5240
+        },
+        {
+          "w": "»",
+          "s": 5240,
+          "e": 7340
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "sacha_graine/audio/p02.mp3",
+      "durationMs": 5329,
+      "matchRatio": 0.938,
+      "precision": 0.938,
+      "missing": [
+        "creuse"
+      ],
+      "extra": [
+        "creut"
+      ],
+      "transcript": "Sacha creut un petit trou avec le doigt, pas trop profond, la terre sent la pluie.",
+      "words": [
+        {
+          "w": "Sacha",
+          "s": 0,
+          "e": 640
+        },
+        {
+          "w": "creuse",
+          "s": 640,
+          "e": 920
+        },
+        {
+          "w": "un",
+          "s": 920,
+          "e": 1100
+        },
+        {
+          "w": "petit",
+          "s": 1100,
+          "e": 1360
+        },
+        {
+          "w": "trou",
+          "s": 1360,
+          "e": 1620
+        },
+        {
+          "w": "avec",
+          "s": 1620,
+          "e": 1880
+        },
+        {
+          "w": "le",
+          "s": 1880,
+          "e": 2040
+        },
+        {
+          "w": "doigt.",
+          "s": 2040,
+          "e": 2260
+        },
+        {
+          "w": "Pas",
+          "s": 2540,
+          "e": 2960
+        },
+        {
+          "w": "trop",
+          "s": 2960,
+          "e": 3120
+        },
+        {
+          "w": "profond.",
+          "s": 3120,
+          "e": 3600
+        },
+        {
+          "w": "La",
+          "s": 4060,
+          "e": 4180
+        },
+        {
+          "w": "terre",
+          "s": 4180,
+          "e": 4420
+        },
+        {
+          "w": "sent",
+          "s": 4420,
+          "e": 4640
+        },
+        {
+          "w": "la",
+          "s": 4640,
+          "e": 4780
+        },
+        {
+          "w": "pluie.",
+          "s": 4780,
+          "e": 5080
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "sacha_graine/audio/p03.mp3",
+      "durationMs": 8777,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Il pose la graine, il remet la terre, puis un peu d'eau avec l'arrosoir jaune. Pas trop. La graine n'est pas un poisson.",
+      "words": [
+        {
+          "w": "Il",
+          "s": 0,
+          "e": 140
+        },
+        {
+          "w": "pose",
+          "s": 140,
+          "e": 380
+        },
+        {
+          "w": "la",
+          "s": 380,
+          "e": 520
+        },
+        {
+          "w": "graine.",
+          "s": 520,
+          "e": 860
+        },
+        {
+          "w": "Il",
+          "s": 1060,
+          "e": 1420
+        },
+        {
+          "w": "remet",
+          "s": 1420,
+          "e": 1660
+        },
+        {
+          "w": "la",
+          "s": 1660,
+          "e": 1800
+        },
+        {
+          "w": "terre.",
+          "s": 1800,
+          "e": 2160
+        },
+        {
+          "w": "Puis",
+          "s": 2580,
+          "e": 2680
+        },
+        {
+          "w": "un",
+          "s": 2680,
+          "e": 2880
+        },
+        {
+          "w": "peu",
+          "s": 2880,
+          "e": 3000
+        },
+        {
+          "w": "d'eau,",
+          "s": 3000,
+          "e": 3240
+        },
+        {
+          "w": "avec",
+          "s": 3240,
+          "e": 3800
+        },
+        {
+          "w": "l'arrosoir",
+          "s": 3800,
+          "e": 4340
+        },
+        {
+          "w": "jaune.",
+          "s": 4340,
+          "e": 4660
+        },
+        {
+          "w": "Pas",
+          "s": 4940,
+          "e": 5240
+        },
+        {
+          "w": "trop",
+          "s": 5240,
+          "e": 5540
+        },
+        {
+          "w": ":",
+          "s": 5540,
+          "e": 6280
+        },
+        {
+          "w": "la",
+          "s": 6280,
+          "e": 6800
+        },
+        {
+          "w": "graine",
+          "s": 6800,
+          "e": 7260
+        },
+        {
+          "w": "n'est",
+          "s": 7260,
+          "e": 7740
+        },
+        {
+          "w": "pas",
+          "s": 7740,
+          "e": 7940
+        },
+        {
+          "w": "un",
+          "s": 7940,
+          "e": 8160
+        },
+        {
+          "w": "poisson.",
+          "s": 8160,
+          "e": 8580
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "sacha_graine/audio/p04.mp3",
+      "durationMs": 8464,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Le lendemain, rien. Sacha est déçu. Mamie dit, les plantes prennent leur temps. Toi aussi tu as grandi doucement.",
+      "words": [
+        {
+          "w": "Le",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "lendemain,",
+          "s": 180,
+          "e": 740
+        },
+        {
+          "w": "rien.",
+          "s": 1000,
+          "e": 1500
+        },
+        {
+          "w": "Sacha",
+          "s": 1900,
+          "e": 2500
+        },
+        {
+          "w": "est",
+          "s": 2500,
+          "e": 2600
+        },
+        {
+          "w": "déçu.",
+          "s": 2600,
+          "e": 2960
+        },
+        {
+          "w": "Mamie",
+          "s": 3540,
+          "e": 3980
+        },
+        {
+          "w": "dit",
+          "s": 3980,
+          "e": 4080
+        },
+        {
+          "w": ":",
+          "s": 4080,
+          "e": 4390
+        },
+        {
+          "w": "«",
+          "s": 4390,
+          "e": 4700
+        },
+        {
+          "w": "Les",
+          "s": 4700,
+          "e": 4880
+        },
+        {
+          "w": "plantes",
+          "s": 4880,
+          "e": 5280
+        },
+        {
+          "w": "prennent",
+          "s": 5280,
+          "e": 5620
+        },
+        {
+          "w": "leur",
+          "s": 5620,
+          "e": 5760
+        },
+        {
+          "w": "temps.",
+          "s": 5760,
+          "e": 5980
+        },
+        {
+          "w": "Toi",
+          "s": 6200,
+          "e": 6620
+        },
+        {
+          "w": "aussi,",
+          "s": 6620,
+          "e": 6960
+        },
+        {
+          "w": "tu",
+          "s": 6960,
+          "e": 7180
+        },
+        {
+          "w": "as",
+          "s": 7180,
+          "e": 7360
+        },
+        {
+          "w": "grandi",
+          "s": 7360,
+          "e": 7760
+        },
+        {
+          "w": "doucement.",
+          "s": 7760,
+          "e": 8260
+        },
+        {
+          "w": "»",
+          "s": 8260,
+          "e": 8464
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "sacha_graine/audio/p05.mp3",
+      "durationMs": 4833,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Chaque matin, Sacha donne trois gouttes. Il ne tire pas sur la terre pour aller plus vite.",
+      "words": [
+        {
+          "w": "Chaque",
+          "s": 0,
+          "e": 360
+        },
+        {
+          "w": "matin,",
+          "s": 360,
+          "e": 720
+        },
+        {
+          "w": "Sacha",
+          "s": 980,
+          "e": 1360
+        },
+        {
+          "w": "donne",
+          "s": 1360,
+          "e": 1520
+        },
+        {
+          "w": "trois",
+          "s": 1520,
+          "e": 1760
+        },
+        {
+          "w": "gouttes.",
+          "s": 1760,
+          "e": 2160
+        },
+        {
+          "w": "Il",
+          "s": 2280,
+          "e": 2620
+        },
+        {
+          "w": "ne",
+          "s": 2620,
+          "e": 2820
+        },
+        {
+          "w": "tire",
+          "s": 2820,
+          "e": 2980
+        },
+        {
+          "w": "pas",
+          "s": 2980,
+          "e": 3140
+        },
+        {
+          "w": "sur",
+          "s": 3140,
+          "e": 3340
+        },
+        {
+          "w": "la",
+          "s": 3340,
+          "e": 3480
+        },
+        {
+          "w": "terre",
+          "s": 3480,
+          "e": 3760
+        },
+        {
+          "w": "pour",
+          "s": 3760,
+          "e": 3980
+        },
+        {
+          "w": "aller",
+          "s": 3980,
+          "e": 4160
+        },
+        {
+          "w": "plus",
+          "s": 4160,
+          "e": 4340
+        },
+        {
+          "w": "vite.",
+          "s": 4340,
+          "e": 4620
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "sacha_graine/audio/p06.mp3",
+      "durationMs": 6426,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Un matin, une pointe verte sort, Sacha s'agenouille. Bonjour, petite plante, son cœur fait un bond.",
+      "words": [
+        {
+          "w": "Un",
+          "s": 0,
+          "e": 160
+        },
+        {
+          "w": "matin,",
+          "s": 160,
+          "e": 460
+        },
+        {
+          "w": "une",
+          "s": 640,
+          "e": 720
+        },
+        {
+          "w": "pointe",
+          "s": 720,
+          "e": 1060
+        },
+        {
+          "w": "verte",
+          "s": 1060,
+          "e": 1220
+        },
+        {
+          "w": "sort.",
+          "s": 1220,
+          "e": 1680
+        },
+        {
+          "w": "Sacha",
+          "s": 2220,
+          "e": 2560
+        },
+        {
+          "w": "s'agenouille.",
+          "s": 2560,
+          "e": 3100
+        },
+        {
+          "w": "«",
+          "s": 3100,
+          "e": 3580
+        },
+        {
+          "w": "Bonjour,",
+          "s": 3580,
+          "e": 3980
+        },
+        {
+          "w": "petite",
+          "s": 4100,
+          "e": 4280
+        },
+        {
+          "w": "plante.",
+          "s": 4280,
+          "e": 4660
+        },
+        {
+          "w": "»",
+          "s": 4660,
+          "e": 5160
+        },
+        {
+          "w": "Son",
+          "s": 5160,
+          "e": 5560
+        },
+        {
+          "w": "cœur",
+          "s": 5560,
+          "e": 5740
+        },
+        {
+          "w": "fait",
+          "s": 5740,
+          "e": 5940
+        },
+        {
+          "w": "un",
+          "s": 5940,
+          "e": 6120
+        },
+        {
+          "w": "bond.",
+          "s": 6120,
+          "e": 6260
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "sacha_graine/audio/p07.mp3",
+      "durationMs": 6687,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Les jours passent. Une fleur jaune s'ouvre. Sacha ne l'accueille pas. Il la laisse pour les abeilles.",
+      "words": [
+        {
+          "w": "Les",
+          "s": 0,
+          "e": 180
+        },
+        {
+          "w": "jours",
+          "s": 180,
+          "e": 360
+        },
+        {
+          "w": "passent.",
+          "s": 360,
+          "e": 920
+        },
+        {
+          "w": "Une",
+          "s": 1040,
+          "e": 1420
+        },
+        {
+          "w": "fleur",
+          "s": 1420,
+          "e": 1740
+        },
+        {
+          "w": "jaune",
+          "s": 1740,
+          "e": 2000
+        },
+        {
+          "w": "s'ouvre.",
+          "s": 2000,
+          "e": 2540
+        },
+        {
+          "w": "Sacha",
+          "s": 3000,
+          "e": 3380
+        },
+        {
+          "w": "ne",
+          "s": 3380,
+          "e": 3520
+        },
+        {
+          "w": "la",
+          "s": 3520,
+          "e": 3620
+        },
+        {
+          "w": "cueille",
+          "s": 3620,
+          "e": 3900
+        },
+        {
+          "w": "pas.",
+          "s": 3900,
+          "e": 4140
+        },
+        {
+          "w": "Il",
+          "s": 4420,
+          "e": 4820
+        },
+        {
+          "w": "la",
+          "s": 4820,
+          "e": 5140
+        },
+        {
+          "w": "laisse",
+          "s": 5140,
+          "e": 5540
+        },
+        {
+          "w": "pour",
+          "s": 5540,
+          "e": 5800
+        },
+        {
+          "w": "les",
+          "s": 5800,
+          "e": 5980
+        },
+        {
+          "w": "abeilles.",
+          "s": 5980,
+          "e": 6460
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "sacha_graine/audio/p08.mp3",
+      "durationMs": 3239,
+      "matchRatio": 1.0,
+      "precision": 1.0,
+      "missing": [],
+      "extra": [],
+      "transcript": "Attendre, c'est aussi prendre soin, mot magique.",
+      "words": [
+        {
+          "w": "Attendre,",
+          "s": 0,
+          "e": 620
+        },
+        {
+          "w": "c'est",
+          "s": 780,
+          "e": 980
+        },
+        {
+          "w": "aussi",
+          "s": 980,
+          "e": 1220
+        },
+        {
+          "w": "prendre",
+          "s": 1220,
+          "e": 1500
+        },
+        {
+          "w": "soin.",
+          "s": 1500,
+          "e": 2000
+        },
+        {
+          "w": "Mot",
+          "s": 2240,
+          "e": 2480
+        },
+        {
+          "w": "magique…",
+          "s": 2480,
+          "e": 2980
+        }
+      ]
+    }
+  ]
+}

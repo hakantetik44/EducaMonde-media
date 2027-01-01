@@ -1,0 +1,1314 @@
+{
+  "bookId": "ms_quatre_saisons",
+  "language": "en",
+  "title": "The Secret of the Seasons",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "quatre_saisons/en/audio/p01.mp3",
+      "durationMs": 13897,
+      "matchRatio": 1.0,
+      "text": "The little owl wakes on his branch. It is SPRING! The cherry blossoms are all pink. They smell wonderful. Nature wakes gently. The owl admires the flowering cherry trees.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 347
+        },
+        {
+          "w": "little",
+          "s": 361,
+          "e": 680
+        },
+        {
+          "w": "owl",
+          "s": 695,
+          "e": 913
+        },
+        {
+          "w": "wakes",
+          "s": 928,
+          "e": 1262
+        },
+        {
+          "w": "on",
+          "s": 1277,
+          "e": 1378
+        },
+        {
+          "w": "his",
+          "s": 1393,
+          "e": 1552
+        },
+        {
+          "w": "branch.",
+          "s": 1568,
+          "e": 2207
+        },
+        {
+          "w": "It",
+          "s": 2637,
+          "e": 2840
+        },
+        {
+          "w": "is",
+          "s": 2855,
+          "e": 2985
+        },
+        {
+          "w": "SPRING!",
+          "s": 3000,
+          "e": 3523
+        },
+        {
+          "w": "The",
+          "s": 3945,
+          "e": 4119
+        },
+        {
+          "w": "cherry",
+          "s": 4134,
+          "e": 4540
+        },
+        {
+          "w": "blossoms",
+          "s": 4555,
+          "e": 5209
+        },
+        {
+          "w": "are",
+          "s": 5224,
+          "e": 5398
+        },
+        {
+          "w": "all",
+          "s": 5413,
+          "e": 5616
+        },
+        {
+          "w": "pink.",
+          "s": 5631,
+          "e": 6168
+        },
+        {
+          "w": "They",
+          "s": 6590,
+          "e": 6851
+        },
+        {
+          "w": "smell",
+          "s": 6866,
+          "e": 7229
+        },
+        {
+          "w": "wonderful.",
+          "s": 7244,
+          "e": 7970
+        },
+        {
+          "w": "Nature",
+          "s": 8393,
+          "e": 8974
+        },
+        {
+          "w": "wakes",
+          "s": 8988,
+          "e": 9336
+        },
+        {
+          "w": "gently.",
+          "s": 9352,
+          "e": 9933
+        },
+        {
+          "w": "The",
+          "s": 10355,
+          "e": 10558
+        },
+        {
+          "w": "owl",
+          "s": 10587,
+          "e": 10877
+        },
+        {
+          "w": "admires",
+          "s": 10893,
+          "e": 11503
+        },
+        {
+          "w": "the",
+          "s": 11518,
+          "e": 11648
+        },
+        {
+          "w": "flowering",
+          "s": 11663,
+          "e": 12360
+        },
+        {
+          "w": "cherry",
+          "s": 12375,
+          "e": 12781
+        },
+        {
+          "w": "trees.",
+          "s": 12797,
+          "e": 13407
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "quatre_saisons/en/audio/p02.mp3",
+      "durationMs": 14707,
+      "matchRatio": 1.0,
+      "text": "Then comes SUMMER. It is very hot under the big sun. The little owl hides in the green leaves. He stays in the shade. Butterflies dance in the blue sky. The owl rests in the shade in summer.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Then",
+          "s": 100,
+          "e": 405
+        },
+        {
+          "w": "comes",
+          "s": 419,
+          "e": 738
+        },
+        {
+          "w": "SUMMER.",
+          "s": 754,
+          "e": 1306
+        },
+        {
+          "w": "It",
+          "s": 1736,
+          "e": 1954
+        },
+        {
+          "w": "is",
+          "s": 1968,
+          "e": 2156
+        },
+        {
+          "w": "very",
+          "s": 2172,
+          "e": 2578
+        },
+        {
+          "w": "hot",
+          "s": 2593,
+          "e": 2927
+        },
+        {
+          "w": "under",
+          "s": 2942,
+          "e": 3189
+        },
+        {
+          "w": "the",
+          "s": 3204,
+          "e": 3305
+        },
+        {
+          "w": "big",
+          "s": 3320,
+          "e": 3581
+        },
+        {
+          "w": "sun.",
+          "s": 3596,
+          "e": 4061
+        },
+        {
+          "w": "The",
+          "s": 4483,
+          "e": 4701
+        },
+        {
+          "w": "little",
+          "s": 4715,
+          "e": 5034
+        },
+        {
+          "w": "owl",
+          "s": 5050,
+          "e": 5253
+        },
+        {
+          "w": "hides",
+          "s": 5268,
+          "e": 5747
+        },
+        {
+          "w": "in",
+          "s": 5762,
+          "e": 5849
+        },
+        {
+          "w": "the",
+          "s": 5863,
+          "e": 5950
+        },
+        {
+          "w": "green",
+          "s": 5965,
+          "e": 6313
+        },
+        {
+          "w": "leaves.",
+          "s": 6329,
+          "e": 6968
+        },
+        {
+          "w": "He",
+          "s": 7390,
+          "e": 7651
+        },
+        {
+          "w": "stays",
+          "s": 7666,
+          "e": 8072
+        },
+        {
+          "w": "in",
+          "s": 8087,
+          "e": 8159
+        },
+        {
+          "w": "the",
+          "s": 8175,
+          "e": 8262
+        },
+        {
+          "w": "shade.",
+          "s": 8276,
+          "e": 8799
+        },
+        {
+          "w": "Butterflies",
+          "s": 9221,
+          "e": 10049
+        },
+        {
+          "w": "dance",
+          "s": 10064,
+          "e": 10514
+        },
+        {
+          "w": "in",
+          "s": 10529,
+          "e": 10645
+        },
+        {
+          "w": "the",
+          "s": 10660,
+          "e": 10747
+        },
+        {
+          "w": "blue",
+          "s": 10762,
+          "e": 11009
+        },
+        {
+          "w": "sky.",
+          "s": 11023,
+          "e": 11546
+        },
+        {
+          "w": "The",
+          "s": 11968,
+          "e": 12171
+        },
+        {
+          "w": "owl",
+          "s": 12186,
+          "e": 12447
+        },
+        {
+          "w": "rests",
+          "s": 12462,
+          "e": 12839
+        },
+        {
+          "w": "in",
+          "s": 12855,
+          "e": 13000
+        },
+        {
+          "w": "the",
+          "s": 13015,
+          "e": 13102
+        },
+        {
+          "w": "shade",
+          "s": 13116,
+          "e": 13508
+        },
+        {
+          "w": "in",
+          "s": 13523,
+          "e": 13653
+        },
+        {
+          "w": "summer.",
+          "s": 13669,
+          "e": 14235
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "quatre_saisons/en/audio/p03.mp3",
+      "durationMs": 13636,
+      "matchRatio": 1.0,
+      "text": "The wind blows harder. It is AUTUMN! The leaves turn orange, red and yellow. They fall from the tree like little coloured gifts. Autumn leaves fall in a colourful rain.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "wind",
+          "s": 332,
+          "e": 811
+        },
+        {
+          "w": "blows",
+          "s": 826,
+          "e": 1174
+        },
+        {
+          "w": "harder.",
+          "s": 1190,
+          "e": 1844
+        },
+        {
+          "w": "It",
+          "s": 2273,
+          "e": 2491
+        },
+        {
+          "w": "is",
+          "s": 2506,
+          "e": 2665
+        },
+        {
+          "w": "AUTUMN!",
+          "s": 2680,
+          "e": 3174
+        },
+        {
+          "w": "The",
+          "s": 3596,
+          "e": 3843
+        },
+        {
+          "w": "leaves",
+          "s": 3858,
+          "e": 4250
+        },
+        {
+          "w": "turn",
+          "s": 4265,
+          "e": 4584
+        },
+        {
+          "w": "orange,",
+          "s": 4599,
+          "e": 5136
+        },
+        {
+          "w": "red",
+          "s": 5180,
+          "e": 5630
+        },
+        {
+          "w": "and",
+          "s": 5660,
+          "e": 5834
+        },
+        {
+          "w": "yellow.",
+          "s": 5849,
+          "e": 6430
+        },
+        {
+          "w": "They",
+          "s": 6852,
+          "e": 7113
+        },
+        {
+          "w": "fall",
+          "s": 7128,
+          "e": 7462
+        },
+        {
+          "w": "from",
+          "s": 7477,
+          "e": 7665
+        },
+        {
+          "w": "the",
+          "s": 7680,
+          "e": 7781
+        },
+        {
+          "w": "tree",
+          "s": 7797,
+          "e": 8174
+        },
+        {
+          "w": "like",
+          "s": 8204,
+          "e": 8538
+        },
+        {
+          "w": "little",
+          "s": 8640,
+          "e": 8988
+        },
+        {
+          "w": "coloured",
+          "s": 9003,
+          "e": 9395
+        },
+        {
+          "w": "gifts.",
+          "s": 9410,
+          "e": 9976
+        },
+        {
+          "w": "Autumn",
+          "s": 10398,
+          "e": 10892
+        },
+        {
+          "w": "leaves",
+          "s": 10907,
+          "e": 11313
+        },
+        {
+          "w": "fall",
+          "s": 11329,
+          "e": 11779
+        },
+        {
+          "w": "in",
+          "s": 11794,
+          "e": 11924
+        },
+        {
+          "w": "a",
+          "s": 11939,
+          "e": 12011
+        },
+        {
+          "w": "colourful",
+          "s": 12026,
+          "e": 12694
+        },
+        {
+          "w": "rain.",
+          "s": 12709,
+          "e": 13159
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "quatre_saisons/en/audio/p04.mp3",
+      "durationMs": 15203,
+      "matchRatio": 1.0,
+      "text": "Brrr! It is cold now. It is WINTER! Snow has covered the forest. Everything is white. The little owl puffs up his feathers to stay warm. The white forest lulls the little owl.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Brrr!",
+          "s": 100,
+          "e": 841
+        },
+        {
+          "w": "It",
+          "s": 1270,
+          "e": 1473
+        },
+        {
+          "w": "is",
+          "s": 1488,
+          "e": 1633
+        },
+        {
+          "w": "cold",
+          "s": 1648,
+          "e": 1982
+        },
+        {
+          "w": "now.",
+          "s": 1997,
+          "e": 2433
+        },
+        {
+          "w": "It",
+          "s": 2855,
+          "e": 3073
+        },
+        {
+          "w": "is",
+          "s": 3087,
+          "e": 3217
+        },
+        {
+          "w": "WINTER!",
+          "s": 3233,
+          "e": 3814
+        },
+        {
+          "w": "Snow",
+          "s": 4236,
+          "e": 4701
+        },
+        {
+          "w": "has",
+          "s": 4715,
+          "e": 4962
+        },
+        {
+          "w": "covered",
+          "s": 4977,
+          "e": 5413
+        },
+        {
+          "w": "the",
+          "s": 5427,
+          "e": 5528
+        },
+        {
+          "w": "forest.",
+          "s": 5544,
+          "e": 6299
+        },
+        {
+          "w": "Everything",
+          "s": 6721,
+          "e": 7360
+        },
+        {
+          "w": "is",
+          "s": 7375,
+          "e": 7491
+        },
+        {
+          "w": "white.",
+          "s": 7506,
+          "e": 8014
+        },
+        {
+          "w": "The",
+          "s": 8436,
+          "e": 8683
+        },
+        {
+          "w": "little",
+          "s": 8698,
+          "e": 9017
+        },
+        {
+          "w": "owl",
+          "s": 9032,
+          "e": 9279
+        },
+        {
+          "w": "puffs",
+          "s": 9294,
+          "e": 9671
+        },
+        {
+          "w": "up",
+          "s": 9686,
+          "e": 9816
+        },
+        {
+          "w": "his",
+          "s": 9831,
+          "e": 10049
+        },
+        {
+          "w": "feathers",
+          "s": 10064,
+          "e": 10529
+        },
+        {
+          "w": "to",
+          "s": 10544,
+          "e": 10645
+        },
+        {
+          "w": "stay",
+          "s": 10660,
+          "e": 10965
+        },
+        {
+          "w": "warm.",
+          "s": 10980,
+          "e": 11546
+        },
+        {
+          "w": "The",
+          "s": 11968,
+          "e": 12200
+        },
+        {
+          "w": "white",
+          "s": 12215,
+          "e": 12505
+        },
+        {
+          "w": "forest",
+          "s": 12520,
+          "e": 13261
+        },
+        {
+          "w": "lulls",
+          "s": 13320,
+          "e": 13770
+        },
+        {
+          "w": "the",
+          "s": 13785,
+          "e": 13944
+        },
+        {
+          "w": "little",
+          "s": 13959,
+          "e": 14293
+        },
+        {
+          "w": "owl.",
+          "s": 14308,
+          "e": 14729
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "quatre_saisons/en/audio/p05.mp3",
+      "durationMs": 15386,
+      "matchRatio": 1.0,
+      "text": "The little owl watches the animals get ready. The bear will sleep all winter in his cave. The squirrel has hidden his hazelnuts well. Nobody wants to be hungry! The bear and the squirrel prepare for winter.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 361
+        },
+        {
+          "w": "little",
+          "s": 376,
+          "e": 724
+        },
+        {
+          "w": "owl",
+          "s": 739,
+          "e": 986
+        },
+        {
+          "w": "watches",
+          "s": 1001,
+          "e": 1480
+        },
+        {
+          "w": "the",
+          "s": 1495,
+          "e": 1625
+        },
+        {
+          "w": "animals",
+          "s": 1640,
+          "e": 2177
+        },
+        {
+          "w": "get",
+          "s": 2193,
+          "e": 2411
+        },
+        {
+          "w": "ready.",
+          "s": 2425,
+          "e": 2875
+        },
+        {
+          "w": "The",
+          "s": 3305,
+          "e": 3508
+        },
+        {
+          "w": "bear",
+          "s": 3523,
+          "e": 3857
+        },
+        {
+          "w": "will",
+          "s": 3872,
+          "e": 4031
+        },
+        {
+          "w": "sleep",
+          "s": 4047,
+          "e": 4526
+        },
+        {
+          "w": "all",
+          "s": 4599,
+          "e": 4817
+        },
+        {
+          "w": "winter",
+          "s": 4831,
+          "e": 5208
+        },
+        {
+          "w": "in",
+          "s": 5224,
+          "e": 5311
+        },
+        {
+          "w": "his",
+          "s": 5326,
+          "e": 5471
+        },
+        {
+          "w": "cave.",
+          "s": 5486,
+          "e": 6067
+        },
+        {
+          "w": "The",
+          "s": 6488,
+          "e": 6676
+        },
+        {
+          "w": "squirrel",
+          "s": 6692,
+          "e": 7346
+        },
+        {
+          "w": "has",
+          "s": 7361,
+          "e": 7593
+        },
+        {
+          "w": "hidden",
+          "s": 7608,
+          "e": 7985
+        },
+        {
+          "w": "his",
+          "s": 8000,
+          "e": 8174
+        },
+        {
+          "w": "hazelnuts",
+          "s": 8189,
+          "e": 8988
+        },
+        {
+          "w": "well.",
+          "s": 9003,
+          "e": 9497
+        },
+        {
+          "w": "Nobody",
+          "s": 9919,
+          "e": 10471
+        },
+        {
+          "w": "wants",
+          "s": 10486,
+          "e": 10718
+        },
+        {
+          "w": "to",
+          "s": 10733,
+          "e": 10834
+        },
+        {
+          "w": "be",
+          "s": 10849,
+          "e": 10979
+        },
+        {
+          "w": "hungry!",
+          "s": 10994,
+          "e": 11691
+        },
+        {
+          "w": "The",
+          "s": 12113,
+          "e": 12316
+        },
+        {
+          "w": "bear",
+          "s": 12331,
+          "e": 12810
+        },
+        {
+          "w": "and",
+          "s": 12840,
+          "e": 12941
+        },
+        {
+          "w": "the",
+          "s": 12956,
+          "e": 13043
+        },
+        {
+          "w": "squirrel",
+          "s": 13058,
+          "e": 13683
+        },
+        {
+          "w": "prepare",
+          "s": 13698,
+          "e": 14221
+        },
+        {
+          "w": "for",
+          "s": 14236,
+          "e": 14395
+        },
+        {
+          "w": "winter.",
+          "s": 14410,
+          "e": 14933
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "quatre_saisons/en/audio/p06.mp3",
+      "durationMs": 17476,
+      "matchRatio": 1.0,
+      "text": "Suddenly a little flower pushes through the snow. The sun grows warmer. “Look!” cries the owl. “Spring is coming back!” The cycle of seasons begins again. A flower breaks through the snow: spring returns.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Suddenly",
+          "s": 100,
+          "e": 783
+        },
+        {
+          "w": "a",
+          "s": 812,
+          "e": 913
+        },
+        {
+          "w": "little",
+          "s": 928,
+          "e": 1305
+        },
+        {
+          "w": "flower",
+          "s": 1320,
+          "e": 1843
+        },
+        {
+          "w": "pushes",
+          "s": 1858,
+          "e": 2366
+        },
+        {
+          "w": "through",
+          "s": 2381,
+          "e": 2555
+        },
+        {
+          "w": "the",
+          "s": 2570,
+          "e": 2671
+        },
+        {
+          "w": "snow.",
+          "s": 2687,
+          "e": 3210
+        },
+        {
+          "w": "The",
+          "s": 3640,
+          "e": 3858
+        },
+        {
+          "w": "sun",
+          "s": 3872,
+          "e": 4308
+        },
+        {
+          "w": "grows",
+          "s": 4323,
+          "e": 4744
+        },
+        {
+          "w": "warmer.",
+          "s": 4759,
+          "e": 5340
+        },
+        {
+          "w": "“Look!”",
+          "s": 5762,
+          "e": 6328
+        },
+        {
+          "w": "cries",
+          "s": 6750,
+          "e": 7244
+        },
+        {
+          "w": "the",
+          "s": 7259,
+          "e": 7389
+        },
+        {
+          "w": "owl.",
+          "s": 7404,
+          "e": 7840
+        },
+        {
+          "w": "“Spring",
+          "s": 8262,
+          "e": 8727
+        },
+        {
+          "w": "is",
+          "s": 8741,
+          "e": 8871
+        },
+        {
+          "w": "coming",
+          "s": 8887,
+          "e": 9192
+        },
+        {
+          "w": "back!”",
+          "s": 9206,
+          "e": 9700
+        },
+        {
+          "w": "The",
+          "s": 10122,
+          "e": 10325
+        },
+        {
+          "w": "cycle",
+          "s": 10340,
+          "e": 10834
+        },
+        {
+          "w": "of",
+          "s": 10849,
+          "e": 10950
+        },
+        {
+          "w": "seasons",
+          "s": 10965,
+          "e": 11633
+        },
+        {
+          "w": "begins",
+          "s": 11648,
+          "e": 12127
+        },
+        {
+          "w": "again.",
+          "s": 12143,
+          "e": 12709
+        },
+        {
+          "w": "A",
+          "s": 13131,
+          "e": 13363
+        },
+        {
+          "w": "flower",
+          "s": 13378,
+          "e": 13973
+        },
+        {
+          "w": "breaks",
+          "s": 13988,
+          "e": 14409
+        },
+        {
+          "w": "through",
+          "s": 14425,
+          "e": 14599
+        },
+        {
+          "w": "the",
+          "s": 14613,
+          "e": 14729
+        },
+        {
+          "w": "snow:",
+          "s": 14744,
+          "e": 15252
+        },
+        {
+          "w": "spring",
+          "s": 15689,
+          "e": 16125
+        },
+        {
+          "w": "returns.",
+          "s": 16140,
+          "e": 16983
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "quatre_saisons/en/audio/p07.mp3",
+      "durationMs": 12225,
+      "matchRatio": 1.0,
+      "text": "The little owl counts in his head: spring, summer, autumn, winter. Four seasons, four colours, the same tree. He loves every moment of the year.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "little",
+          "s": 332,
+          "e": 622
+        },
+        {
+          "w": "owl",
+          "s": 637,
+          "e": 825
+        },
+        {
+          "w": "counts",
+          "s": 841,
+          "e": 1204
+        },
+        {
+          "w": "in",
+          "s": 1219,
+          "e": 1306
+        },
+        {
+          "w": "his",
+          "s": 1320,
+          "e": 1465
+        },
+        {
+          "w": "head:",
+          "s": 1480,
+          "e": 1828
+        },
+        {
+          "w": "spring,",
+          "s": 2251,
+          "e": 2803
+        },
+        {
+          "w": "summer,",
+          "s": 3137,
+          "e": 3660
+        },
+        {
+          "w": "autumn,",
+          "s": 4097,
+          "e": 4547
+        },
+        {
+          "w": "winter.",
+          "s": 4576,
+          "e": 5171
+        },
+        {
+          "w": "Four",
+          "s": 5602,
+          "e": 5878
+        },
+        {
+          "w": "seasons,",
+          "s": 5893,
+          "e": 6590
+        },
+        {
+          "w": "four",
+          "s": 6648,
+          "e": 6836
+        },
+        {
+          "w": "colours,",
+          "s": 6852,
+          "e": 7477
+        },
+        {
+          "w": "the",
+          "s": 7738,
+          "e": 7854
+        },
+        {
+          "w": "same",
+          "s": 7869,
+          "e": 8348
+        },
+        {
+          "w": "tree.",
+          "s": 8363,
+          "e": 8828
+        },
+        {
+          "w": "He",
+          "s": 9250,
+          "e": 9482
+        },
+        {
+          "w": "loves",
+          "s": 9497,
+          "e": 10078
+        },
+        {
+          "w": "every",
+          "s": 10137,
+          "e": 10500
+        },
+        {
+          "w": "moment",
+          "s": 10515,
+          "e": 11023
+        },
+        {
+          "w": "of",
+          "s": 11038,
+          "e": 11125
+        },
+        {
+          "w": "the",
+          "s": 11140,
+          "e": 11212
+        },
+        {
+          "w": "year.",
+          "s": 11227,
+          "e": 11750
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "quatre_saisons/en/audio/p08.mp3",
+      "durationMs": 7602,
+      "matchRatio": 1.0,
+      "text": "He closes his eyes to sleep. Tomorrow will be a new day full of colours. Good night, little owl!",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "He",
+          "s": 100,
+          "e": 332
+        },
+        {
+          "w": "closes",
+          "s": 347,
+          "e": 870
+        },
+        {
+          "w": "his",
+          "s": 884,
+          "e": 1072
+        },
+        {
+          "w": "eyes",
+          "s": 1088,
+          "e": 1436
+        },
+        {
+          "w": "to",
+          "s": 1451,
+          "e": 1538
+        },
+        {
+          "w": "sleep.",
+          "s": 1553,
+          "e": 2178
+        },
+        {
+          "w": "Tomorrow",
+          "s": 2608,
+          "e": 3233
+        },
+        {
+          "w": "will",
+          "s": 3247,
+          "e": 3377
+        },
+        {
+          "w": "be",
+          "s": 3393,
+          "e": 3538
+        },
+        {
+          "w": "a",
+          "s": 3552,
+          "e": 3612
+        },
+        {
+          "w": "new",
+          "s": 3625,
+          "e": 3944
+        },
+        {
+          "w": "day",
+          "s": 3959,
+          "e": 4249
+        },
+        {
+          "w": "full",
+          "s": 4265,
+          "e": 4453
+        },
+        {
+          "w": "of",
+          "s": 4468,
+          "e": 4598
+        },
+        {
+          "w": "colours.",
+          "s": 4613,
+          "e": 5325
+        },
+        {
+          "w": "Good",
+          "s": 5747,
+          "e": 5994
+        },
+        {
+          "w": "night,",
+          "s": 6009,
+          "e": 6357
+        },
+        {
+          "w": "little",
+          "s": 6401,
+          "e": 6691
+        },
+        {
+          "w": "owl!",
+          "s": 6706,
+          "e": 7127
+        }
+      ]
+    }
+  ]
+}

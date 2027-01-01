@@ -1,0 +1,1779 @@
+{
+  "bookId": "ms_milo_robot",
+  "language": "en",
+  "title": "Milo and the Robot",
+  "voice": "en-US-AvaNeural",
+  "music": "milo_lanterne/audio/lullaby.mp3",
+  "pages": [
+    {
+      "page": 1,
+      "audio": "milo_robot/en/audio/p01.mp3",
+      "durationMs": 15961,
+      "matchRatio": 1.0,
+      "text": "Milo loves tinkering in the garage. He has lots of boxes and bottle tops. “I’m going to build a robot!” he says joyfully. He takes his tools like a great inventor. Milo prepares his tools in the garage.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Milo",
+          "s": 100,
+          "e": 623
+        },
+        {
+          "w": "loves",
+          "s": 637,
+          "e": 1189
+        },
+        {
+          "w": "tinkering",
+          "s": 1204,
+          "e": 1727
+        },
+        {
+          "w": "in",
+          "s": 1742,
+          "e": 1829
+        },
+        {
+          "w": "the",
+          "s": 1844,
+          "e": 1931
+        },
+        {
+          "w": "garage.",
+          "s": 1945,
+          "e": 2555
+        },
+        {
+          "w": "He",
+          "s": 2971,
+          "e": 3189
+        },
+        {
+          "w": "has",
+          "s": 3204,
+          "e": 3378
+        },
+        {
+          "w": "lots",
+          "s": 3393,
+          "e": 3712
+        },
+        {
+          "w": "of",
+          "s": 3727,
+          "e": 3814
+        },
+        {
+          "w": "boxes",
+          "s": 3829,
+          "e": 4468
+        },
+        {
+          "w": "and",
+          "s": 4483,
+          "e": 4686
+        },
+        {
+          "w": "bottle",
+          "s": 4701,
+          "e": 5049
+        },
+        {
+          "w": "tops.",
+          "s": 5064,
+          "e": 5601
+        },
+        {
+          "w": "“I’m",
+          "s": 6023,
+          "e": 6313
+        },
+        {
+          "w": "going",
+          "s": 6329,
+          "e": 6576
+        },
+        {
+          "w": "to",
+          "s": 6590,
+          "e": 6677
+        },
+        {
+          "w": "build",
+          "s": 6692,
+          "e": 6982
+        },
+        {
+          "w": "a",
+          "s": 6997,
+          "e": 7057
+        },
+        {
+          "w": "robot!”",
+          "s": 7055,
+          "e": 7694
+        },
+        {
+          "w": "he",
+          "s": 8116,
+          "e": 8406
+        },
+        {
+          "w": "says",
+          "s": 8422,
+          "e": 8785
+        },
+        {
+          "w": "joyfully.",
+          "s": 8800,
+          "e": 9497
+        },
+        {
+          "w": "He",
+          "s": 9919,
+          "e": 10151
+        },
+        {
+          "w": "takes",
+          "s": 10166,
+          "e": 10456
+        },
+        {
+          "w": "his",
+          "s": 10471,
+          "e": 10645
+        },
+        {
+          "w": "tools",
+          "s": 10660,
+          "e": 11183
+        },
+        {
+          "w": "like",
+          "s": 11198,
+          "e": 11372
+        },
+        {
+          "w": "a",
+          "s": 11387,
+          "e": 11474
+        },
+        {
+          "w": "great",
+          "s": 11488,
+          "e": 11953
+        },
+        {
+          "w": "inventor.",
+          "s": 11968,
+          "e": 12636
+        },
+        {
+          "w": "Milo",
+          "s": 13058,
+          "e": 13581
+        },
+        {
+          "w": "prepares",
+          "s": 13596,
+          "e": 14162
+        },
+        {
+          "w": "his",
+          "s": 14177,
+          "e": 14336
+        },
+        {
+          "w": "tools",
+          "s": 14352,
+          "e": 14744
+        },
+        {
+          "w": "in",
+          "s": 14759,
+          "e": 14860
+        },
+        {
+          "w": "the",
+          "s": 14875,
+          "e": 14962
+        },
+        {
+          "w": "garage.",
+          "s": 14977,
+          "e": 15500
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "audio": "milo_robot/en/audio/p02.mp3",
+      "durationMs": 14184,
+      "matchRatio": 1.0,
+      "text": "He uses a big box for the tummy and cans for the arms. His robot is called Beep-Bop. He has funny antennae. His eyes are made of red buttons. Beep-Bop has red buttons for eyes.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "He",
+          "s": 100,
+          "e": 318
+        },
+        {
+          "w": "uses",
+          "s": 332,
+          "e": 622
+        },
+        {
+          "w": "a",
+          "s": 637,
+          "e": 738
+        },
+        {
+          "w": "big",
+          "s": 754,
+          "e": 1044
+        },
+        {
+          "w": "box",
+          "s": 1059,
+          "e": 1436
+        },
+        {
+          "w": "for",
+          "s": 1451,
+          "e": 1567
+        },
+        {
+          "w": "the",
+          "s": 1582,
+          "e": 1698
+        },
+        {
+          "w": "tummy",
+          "s": 1713,
+          "e": 2236
+        },
+        {
+          "w": "and",
+          "s": 2251,
+          "e": 2396
+        },
+        {
+          "w": "cans",
+          "s": 2411,
+          "e": 2803
+        },
+        {
+          "w": "for",
+          "s": 2818,
+          "e": 2948
+        },
+        {
+          "w": "the",
+          "s": 2963,
+          "e": 3093
+        },
+        {
+          "w": "arms.",
+          "s": 3108,
+          "e": 3689
+        },
+        {
+          "w": "His",
+          "s": 4119,
+          "e": 4438
+        },
+        {
+          "w": "robot",
+          "s": 4454,
+          "e": 5006
+        },
+        {
+          "w": "is",
+          "s": 5137,
+          "e": 5282
+        },
+        {
+          "w": "called",
+          "s": 5297,
+          "e": 5689
+        },
+        {
+          "w": "Beep-Bop.",
+          "s": 5704,
+          "e": 6314
+        },
+        {
+          "w": "He",
+          "s": 6736,
+          "e": 6968
+        },
+        {
+          "w": "has",
+          "s": 6983,
+          "e": 7230
+        },
+        {
+          "w": "funny",
+          "s": 7244,
+          "e": 7607
+        },
+        {
+          "w": "antennae.",
+          "s": 7622,
+          "e": 8261
+        },
+        {
+          "w": "His",
+          "s": 8683,
+          "e": 9017
+        },
+        {
+          "w": "eyes",
+          "s": 9032,
+          "e": 9468
+        },
+        {
+          "w": "are",
+          "s": 9483,
+          "e": 9628
+        },
+        {
+          "w": "made",
+          "s": 9643,
+          "e": 9933
+        },
+        {
+          "w": "of",
+          "s": 9948,
+          "e": 10049
+        },
+        {
+          "w": "red",
+          "s": 10064,
+          "e": 10311
+        },
+        {
+          "w": "buttons.",
+          "s": 10326,
+          "e": 11009
+        },
+        {
+          "w": "Beep-Bop",
+          "s": 11430,
+          "e": 12040
+        },
+        {
+          "w": "has",
+          "s": 12055,
+          "e": 12302
+        },
+        {
+          "w": "red",
+          "s": 12317,
+          "e": 12622
+        },
+        {
+          "w": "buttons",
+          "s": 12637,
+          "e": 12985
+        },
+        {
+          "w": "for",
+          "s": 13000,
+          "e": 13145
+        },
+        {
+          "w": "eyes.",
+          "s": 13160,
+          "e": 13697
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "audio": "milo_robot/en/audio/p03.mp3",
+      "durationMs": 15438,
+      "matchRatio": 1.0,
+      "text": "Milo presses a magic button. “Walk, Beep-Bop!” Milo imagines his robot coming to life. It walks with a metal noise. It is really funny! Beep-Bop starts walking with a big noise.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Milo",
+          "s": 100,
+          "e": 666
+        },
+        {
+          "w": "presses",
+          "s": 681,
+          "e": 1189
+        },
+        {
+          "w": "a",
+          "s": 1204,
+          "e": 1276
+        },
+        {
+          "w": "magic",
+          "s": 1291,
+          "e": 1945
+        },
+        {
+          "w": "button.",
+          "s": 1960,
+          "e": 2526
+        },
+        {
+          "w": "“Walk,",
+          "s": 2956,
+          "e": 3450
+        },
+        {
+          "w": "Beep-Bop!”",
+          "s": 3552,
+          "e": 4235
+        },
+        {
+          "w": "Milo",
+          "s": 4657,
+          "e": 5238
+        },
+        {
+          "w": "imagines",
+          "s": 5253,
+          "e": 5907
+        },
+        {
+          "w": "his",
+          "s": 5922,
+          "e": 6096
+        },
+        {
+          "w": "robot",
+          "s": 6111,
+          "e": 6648
+        },
+        {
+          "w": "coming",
+          "s": 6663,
+          "e": 6953
+        },
+        {
+          "w": "to",
+          "s": 6968,
+          "e": 7084
+        },
+        {
+          "w": "life.",
+          "s": 7099,
+          "e": 7665
+        },
+        {
+          "w": "It",
+          "s": 8087,
+          "e": 8305
+        },
+        {
+          "w": "walks",
+          "s": 8320,
+          "e": 8756
+        },
+        {
+          "w": "with",
+          "s": 8770,
+          "e": 8915
+        },
+        {
+          "w": "a",
+          "s": 8930,
+          "e": 8990
+        },
+        {
+          "w": "metal",
+          "s": 8988,
+          "e": 9322
+        },
+        {
+          "w": "noise.",
+          "s": 9337,
+          "e": 10005
+        },
+        {
+          "w": "It",
+          "s": 10427,
+          "e": 10645
+        },
+        {
+          "w": "is",
+          "s": 10675,
+          "e": 10863
+        },
+        {
+          "w": "really",
+          "s": 10893,
+          "e": 11401
+        },
+        {
+          "w": "funny!",
+          "s": 11416,
+          "e": 11953
+        },
+        {
+          "w": "Beep-Bop",
+          "s": 12375,
+          "e": 12912
+        },
+        {
+          "w": "starts",
+          "s": 12927,
+          "e": 13348
+        },
+        {
+          "w": "walking",
+          "s": 13363,
+          "e": 13769
+        },
+        {
+          "w": "with",
+          "s": 13785,
+          "e": 13944
+        },
+        {
+          "w": "a",
+          "s": 13959,
+          "e": 14031
+        },
+        {
+          "w": "big",
+          "s": 14047,
+          "e": 14323
+        },
+        {
+          "w": "noise.",
+          "s": 14337,
+          "e": 14976
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "audio": "milo_robot/en/audio/p04.mp3",
+      "durationMs": 15308,
+      "matchRatio": 1.0,
+      "text": "The robot arrives in the kitchen. Uh-oh! Beep-Bop is a bit clumsy. He bumps into the table. He knocks over a spoon. Milo runs to help him stop. Beep-Bop knocks over a spoon in the kitchen.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "robot",
+          "s": 318,
+          "e": 841
+        },
+        {
+          "w": "arrives",
+          "s": 870,
+          "e": 1364
+        },
+        {
+          "w": "in",
+          "s": 1379,
+          "e": 1451
+        },
+        {
+          "w": "the",
+          "s": 1466,
+          "e": 1553
+        },
+        {
+          "w": "kitchen.",
+          "s": 1568,
+          "e": 2149
+        },
+        {
+          "w": "Uh-oh!",
+          "s": 2579,
+          "e": 3131
+        },
+        {
+          "w": "Beep-Bop",
+          "s": 3552,
+          "e": 4177
+        },
+        {
+          "w": "is",
+          "s": 4250,
+          "e": 4366
+        },
+        {
+          "w": "a",
+          "s": 4381,
+          "e": 4468
+        },
+        {
+          "w": "bit",
+          "s": 4483,
+          "e": 4788
+        },
+        {
+          "w": "clumsy.",
+          "s": 4802,
+          "e": 5427
+        },
+        {
+          "w": "He",
+          "s": 5849,
+          "e": 6081
+        },
+        {
+          "w": "bumps",
+          "s": 6096,
+          "e": 6532
+        },
+        {
+          "w": "into",
+          "s": 6547,
+          "e": 6750
+        },
+        {
+          "w": "the",
+          "s": 6765,
+          "e": 6881
+        },
+        {
+          "w": "table.",
+          "s": 6895,
+          "e": 7432
+        },
+        {
+          "w": "He",
+          "s": 7855,
+          "e": 8102
+        },
+        {
+          "w": "knocks",
+          "s": 8116,
+          "e": 8508
+        },
+        {
+          "w": "over",
+          "s": 8523,
+          "e": 8755
+        },
+        {
+          "w": "a",
+          "s": 8770,
+          "e": 8830
+        },
+        {
+          "w": "spoon.",
+          "s": 8829,
+          "e": 9454
+        },
+        {
+          "w": "Milo",
+          "s": 9875,
+          "e": 10412
+        },
+        {
+          "w": "runs",
+          "s": 10427,
+          "e": 10775
+        },
+        {
+          "w": "to",
+          "s": 10791,
+          "e": 10907
+        },
+        {
+          "w": "help",
+          "s": 10922,
+          "e": 11154
+        },
+        {
+          "w": "him",
+          "s": 11169,
+          "e": 11357
+        },
+        {
+          "w": "stop.",
+          "s": 11372,
+          "e": 11895
+        },
+        {
+          "w": "Beep-Bop",
+          "s": 12317,
+          "e": 12912
+        },
+        {
+          "w": "knocks",
+          "s": 12927,
+          "e": 13261
+        },
+        {
+          "w": "over",
+          "s": 13276,
+          "e": 13523
+        },
+        {
+          "w": "a",
+          "s": 13538,
+          "e": 13598
+        },
+        {
+          "w": "spoon",
+          "s": 13611,
+          "e": 14032
+        },
+        {
+          "w": "in",
+          "s": 14047,
+          "e": 14119
+        },
+        {
+          "w": "the",
+          "s": 14134,
+          "e": 14221
+        },
+        {
+          "w": "kitchen.",
+          "s": 14236,
+          "e": 14817
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "audio": "milo_robot/en/audio/p05.mp3",
+      "durationMs": 16013,
+      "matchRatio": 1.0,
+      "text": "The robot plays with the laundry basket. He throws socks in the air! Milo laughs a lot. “What a rascal this robot is!” He must catch him before Mum sees the mess. Beep-Bop throws socks in the air.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "The",
+          "s": 100,
+          "e": 288
+        },
+        {
+          "w": "robot",
+          "s": 303,
+          "e": 840
+        },
+        {
+          "w": "plays",
+          "s": 855,
+          "e": 1276
+        },
+        {
+          "w": "with",
+          "s": 1291,
+          "e": 1421
+        },
+        {
+          "w": "the",
+          "s": 1437,
+          "e": 1553
+        },
+        {
+          "w": "laundry",
+          "s": 1568,
+          "e": 2004
+        },
+        {
+          "w": "basket.",
+          "s": 2018,
+          "e": 2701
+        },
+        {
+          "w": "He",
+          "s": 3131,
+          "e": 3392
+        },
+        {
+          "w": "throws",
+          "s": 3407,
+          "e": 3843
+        },
+        {
+          "w": "socks",
+          "s": 3858,
+          "e": 4308
+        },
+        {
+          "w": "in",
+          "s": 4323,
+          "e": 4439
+        },
+        {
+          "w": "the",
+          "s": 4454,
+          "e": 4526
+        },
+        {
+          "w": "air!",
+          "s": 4541,
+          "e": 4962
+        },
+        {
+          "w": "Milo",
+          "s": 5384,
+          "e": 5892
+        },
+        {
+          "w": "laughs",
+          "s": 5907,
+          "e": 6284
+        },
+        {
+          "w": "a",
+          "s": 6300,
+          "e": 6372
+        },
+        {
+          "w": "lot.",
+          "s": 6387,
+          "e": 6866
+        },
+        {
+          "w": "“What",
+          "s": 7288,
+          "e": 7564
+        },
+        {
+          "w": "a",
+          "s": 7579,
+          "e": 7639
+        },
+        {
+          "w": "rascal",
+          "s": 7651,
+          "e": 8261
+        },
+        {
+          "w": "this",
+          "s": 8276,
+          "e": 8479
+        },
+        {
+          "w": "robot",
+          "s": 8494,
+          "e": 8959
+        },
+        {
+          "w": "is!”",
+          "s": 8988,
+          "e": 9424
+        },
+        {
+          "w": "He",
+          "s": 9846,
+          "e": 10093
+        },
+        {
+          "w": "must",
+          "s": 10108,
+          "e": 10471
+        },
+        {
+          "w": "catch",
+          "s": 10486,
+          "e": 10820
+        },
+        {
+          "w": "him",
+          "s": 10834,
+          "e": 11066
+        },
+        {
+          "w": "before",
+          "s": 11081,
+          "e": 11487
+        },
+        {
+          "w": "Mum",
+          "s": 11503,
+          "e": 11866
+        },
+        {
+          "w": "sees",
+          "s": 11895,
+          "e": 12229
+        },
+        {
+          "w": "the",
+          "s": 12244,
+          "e": 12345
+        },
+        {
+          "w": "mess.",
+          "s": 12361,
+          "e": 12927
+        },
+        {
+          "w": "Beep-Bop",
+          "s": 13349,
+          "e": 14003
+        },
+        {
+          "w": "throws",
+          "s": 14018,
+          "e": 14454
+        },
+        {
+          "w": "socks",
+          "s": 14468,
+          "e": 14933
+        },
+        {
+          "w": "in",
+          "s": 14948,
+          "e": 15049
+        },
+        {
+          "w": "the",
+          "s": 15064,
+          "e": 15136
+        },
+        {
+          "w": "air.",
+          "s": 15151,
+          "e": 15557
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "audio": "milo_robot/en/audio/p06.mp3",
+      "durationMs": 16170,
+      "matchRatio": 1.0,
+      "text": "Milo has an idea to calm his friend. He gives him a little bottle of imaginary oil. “Here — it’s your snack!” Beep-Bop finally stops with a little spring sound. Milo calms Beep-Bop with an oil “snack”.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Milo",
+          "s": 100,
+          "e": 652
+        },
+        {
+          "w": "has",
+          "s": 666,
+          "e": 913
+        },
+        {
+          "w": "an",
+          "s": 928,
+          "e": 1029
+        },
+        {
+          "w": "idea",
+          "s": 1044,
+          "e": 1552
+        },
+        {
+          "w": "to",
+          "s": 1568,
+          "e": 1684
+        },
+        {
+          "w": "calm",
+          "s": 1698,
+          "e": 2017
+        },
+        {
+          "w": "his",
+          "s": 2033,
+          "e": 2207
+        },
+        {
+          "w": "friend.",
+          "s": 2222,
+          "e": 2788
+        },
+        {
+          "w": "He",
+          "s": 3218,
+          "e": 3450
+        },
+        {
+          "w": "gives",
+          "s": 3465,
+          "e": 3755
+        },
+        {
+          "w": "him",
+          "s": 3770,
+          "e": 3944
+        },
+        {
+          "w": "a",
+          "s": 3959,
+          "e": 4046
+        },
+        {
+          "w": "little",
+          "s": 4061,
+          "e": 4497
+        },
+        {
+          "w": "bottle",
+          "s": 4512,
+          "e": 5020
+        },
+        {
+          "w": "of",
+          "s": 5035,
+          "e": 5136
+        },
+        {
+          "w": "imaginary",
+          "s": 5151,
+          "e": 5935
+        },
+        {
+          "w": "oil.",
+          "s": 5951,
+          "e": 6590
+        },
+        {
+          "w": "“Here",
+          "s": 7012,
+          "e": 7520
+        },
+        {
+          "w": "—",
+          "s": 7520,
+          "e": 7768
+        },
+        {
+          "w": "it’s",
+          "s": 7768,
+          "e": 7913
+        },
+        {
+          "w": "your",
+          "s": 7927,
+          "e": 8086
+        },
+        {
+          "w": "snack!”",
+          "s": 8102,
+          "e": 8683
+        },
+        {
+          "w": "Beep-Bop",
+          "s": 9105,
+          "e": 9700
+        },
+        {
+          "w": "finally",
+          "s": 9715,
+          "e": 10238
+        },
+        {
+          "w": "stops",
+          "s": 10253,
+          "e": 10805
+        },
+        {
+          "w": "with",
+          "s": 10820,
+          "e": 10994
+        },
+        {
+          "w": "a",
+          "s": 11009,
+          "e": 11096
+        },
+        {
+          "w": "little",
+          "s": 11111,
+          "e": 11517
+        },
+        {
+          "w": "spring",
+          "s": 11532,
+          "e": 11924
+        },
+        {
+          "w": "sound.",
+          "s": 11939,
+          "e": 12520
+        },
+        {
+          "w": "Milo",
+          "s": 12942,
+          "e": 13421
+        },
+        {
+          "w": "calms",
+          "s": 13436,
+          "e": 13857
+        },
+        {
+          "w": "Beep-Bop",
+          "s": 13872,
+          "e": 14409
+        },
+        {
+          "w": "with",
+          "s": 14454,
+          "e": 14613
+        },
+        {
+          "w": "an",
+          "s": 14628,
+          "e": 14773
+        },
+        {
+          "w": "oil",
+          "s": 14788,
+          "e": 15122
+        },
+        {
+          "w": "“snack”.",
+          "s": 15137,
+          "e": 15689
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "audio": "milo_robot/en/audio/p07.mp3",
+      "durationMs": 10136,
+      "matchRatio": 1.0,
+      "text": "Now Beep-Bop is good. He helps Milo pick everything up! He is very fast with his can arms. The kitchen is clean again in a wink.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Now",
+          "s": 100,
+          "e": 463
+        },
+        {
+          "w": "Beep-Bop",
+          "s": 492,
+          "e": 1015
+        },
+        {
+          "w": "is",
+          "s": 1044,
+          "e": 1189
+        },
+        {
+          "w": "good.",
+          "s": 1204,
+          "e": 1552
+        },
+        {
+          "w": "He",
+          "s": 1983,
+          "e": 2215
+        },
+        {
+          "w": "helps",
+          "s": 2230,
+          "e": 2549
+        },
+        {
+          "w": "Milo",
+          "s": 2564,
+          "e": 2970
+        },
+        {
+          "w": "pick",
+          "s": 2986,
+          "e": 3305
+        },
+        {
+          "w": "everything",
+          "s": 3393,
+          "e": 3901
+        },
+        {
+          "w": "up!",
+          "s": 3916,
+          "e": 4250
+        },
+        {
+          "w": "He",
+          "s": 4672,
+          "e": 4904
+        },
+        {
+          "w": "is",
+          "s": 4919,
+          "e": 5093
+        },
+        {
+          "w": "very",
+          "s": 5108,
+          "e": 5529
+        },
+        {
+          "w": "fast",
+          "s": 5544,
+          "e": 5965
+        },
+        {
+          "w": "with",
+          "s": 5980,
+          "e": 6096
+        },
+        {
+          "w": "his",
+          "s": 6111,
+          "e": 6270
+        },
+        {
+          "w": "can",
+          "s": 6285,
+          "e": 6430
+        },
+        {
+          "w": "arms.",
+          "s": 6445,
+          "e": 7040
+        },
+        {
+          "w": "The",
+          "s": 7462,
+          "e": 7650
+        },
+        {
+          "w": "kitchen",
+          "s": 7666,
+          "e": 8087
+        },
+        {
+          "w": "is",
+          "s": 8102,
+          "e": 8261
+        },
+        {
+          "w": "clean",
+          "s": 8276,
+          "e": 8624
+        },
+        {
+          "w": "again",
+          "s": 8640,
+          "e": 8945
+        },
+        {
+          "w": "in",
+          "s": 8959,
+          "e": 9075
+        },
+        {
+          "w": "a",
+          "s": 9090,
+          "e": 9162
+        },
+        {
+          "w": "wink.",
+          "s": 9177,
+          "e": 9671
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "audio": "milo_robot/en/audio/p08.mp3",
+      "durationMs": 15203,
+      "matchRatio": 1.0,
+      "text": "Dad comes home. He sees Milo’s robot. “Wow, it’s wonderful! Can he sing?” Dad asks. Beep-Bop waves his arms with lots of energy. Dad admires Milo’s robot.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Dad",
+          "s": 100,
+          "e": 492
+        },
+        {
+          "w": "comes",
+          "s": 506,
+          "e": 840
+        },
+        {
+          "w": "home.",
+          "s": 855,
+          "e": 1392
+        },
+        {
+          "w": "He",
+          "s": 1823,
+          "e": 2099
+        },
+        {
+          "w": "sees",
+          "s": 2113,
+          "e": 2476
+        },
+        {
+          "w": "Milo’s",
+          "s": 2491,
+          "e": 3057
+        },
+        {
+          "w": "robot.",
+          "s": 3073,
+          "e": 3698
+        },
+        {
+          "w": "“Wow,",
+          "s": 4119,
+          "e": 4874
+        },
+        {
+          "w": "it’s",
+          "s": 5093,
+          "e": 5311
+        },
+        {
+          "w": "wonderful!",
+          "s": 5326,
+          "e": 6125
+        },
+        {
+          "w": "Can",
+          "s": 6547,
+          "e": 6765
+        },
+        {
+          "w": "he",
+          "s": 6779,
+          "e": 6895
+        },
+        {
+          "w": "sing?”",
+          "s": 6910,
+          "e": 7273
+        },
+        {
+          "w": "Dad",
+          "s": 7695,
+          "e": 8029
+        },
+        {
+          "w": "asks.",
+          "s": 8044,
+          "e": 8625
+        },
+        {
+          "w": "Beep-Bop",
+          "s": 9047,
+          "e": 9672
+        },
+        {
+          "w": "waves",
+          "s": 9686,
+          "e": 10078
+        },
+        {
+          "w": "his",
+          "s": 10093,
+          "e": 10238
+        },
+        {
+          "w": "arms",
+          "s": 10253,
+          "e": 10703
+        },
+        {
+          "w": "with",
+          "s": 10718,
+          "e": 10892
+        },
+        {
+          "w": "lots",
+          "s": 10907,
+          "e": 11372
+        },
+        {
+          "w": "of",
+          "s": 11387,
+          "e": 11488
+        },
+        {
+          "w": "energy.",
+          "s": 11532,
+          "e": 12084
+        },
+        {
+          "w": "Dad",
+          "s": 12506,
+          "e": 12869
+        },
+        {
+          "w": "admires",
+          "s": 12942,
+          "e": 13552
+        },
+        {
+          "w": "Milo’s",
+          "s": 13567,
+          "e": 14119
+        },
+        {
+          "w": "robot.",
+          "s": 14134,
+          "e": 14744
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "audio": "milo_robot/en/audio/p09.mp3",
+      "durationMs": 14184,
+      "matchRatio": 1.0,
+      "text": "Milo makes music on the cans: “Ting, tang!” Beep-Bop dances left and right. It’s a party in the garage! Even the dog wants to join the concert. An improvised concert in the garage.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "Milo",
+          "s": 100,
+          "e": 652
+        },
+        {
+          "w": "makes",
+          "s": 666,
+          "e": 971
+        },
+        {
+          "w": "music",
+          "s": 986,
+          "e": 1407
+        },
+        {
+          "w": "on",
+          "s": 1422,
+          "e": 1523
+        },
+        {
+          "w": "the",
+          "s": 1538,
+          "e": 1625
+        },
+        {
+          "w": "cans:",
+          "s": 1640,
+          "e": 2163
+        },
+        {
+          "w": "“Ting,",
+          "s": 2469,
+          "e": 2905
+        },
+        {
+          "w": "tang!”",
+          "s": 2963,
+          "e": 3457
+        },
+        {
+          "w": "Beep-Bop",
+          "s": 3887,
+          "e": 4512
+        },
+        {
+          "w": "dances",
+          "s": 4526,
+          "e": 5049
+        },
+        {
+          "w": "left",
+          "s": 5064,
+          "e": 5529
+        },
+        {
+          "w": "and",
+          "s": 5573,
+          "e": 5732
+        },
+        {
+          "w": "right.",
+          "s": 5747,
+          "e": 6066
+        },
+        {
+          "w": "It’s",
+          "s": 6488,
+          "e": 6706
+        },
+        {
+          "w": "a",
+          "s": 6721,
+          "e": 6793
+        },
+        {
+          "w": "party",
+          "s": 6808,
+          "e": 7200
+        },
+        {
+          "w": "in",
+          "s": 7215,
+          "e": 7287
+        },
+        {
+          "w": "the",
+          "s": 7302,
+          "e": 7374
+        },
+        {
+          "w": "garage!",
+          "s": 7390,
+          "e": 8000
+        },
+        {
+          "w": "Even",
+          "s": 8422,
+          "e": 8770
+        },
+        {
+          "w": "the",
+          "s": 8785,
+          "e": 8901
+        },
+        {
+          "w": "dog",
+          "s": 8916,
+          "e": 9308
+        },
+        {
+          "w": "wants",
+          "s": 9323,
+          "e": 9555
+        },
+        {
+          "w": "to",
+          "s": 9570,
+          "e": 9671
+        },
+        {
+          "w": "join",
+          "s": 9686,
+          "e": 10005
+        },
+        {
+          "w": "the",
+          "s": 10020,
+          "e": 10107
+        },
+        {
+          "w": "concert.",
+          "s": 10122,
+          "e": 10834
+        },
+        {
+          "w": "An",
+          "s": 11256,
+          "e": 11546
+        },
+        {
+          "w": "improvised",
+          "s": 11605,
+          "e": 12288
+        },
+        {
+          "w": "concert",
+          "s": 12302,
+          "e": 12868
+        },
+        {
+          "w": "in",
+          "s": 12884,
+          "e": 13000
+        },
+        {
+          "w": "the",
+          "s": 13015,
+          "e": 13087
+        },
+        {
+          "w": "garage.",
+          "s": 13102,
+          "e": 13683
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "audio": "milo_robot/en/audio/p10.mp3",
+      "durationMs": 14211,
+      "matchRatio": 1.0,
+      "text": "It is bedtime. Milo puts Beep-Bop on his shelf. In the moonlight the little robot seems to smile. Tomorrow they will make more brilliant inventions! Beep-Bop smiles on the shelf in the moonlight.",
+      "source": "edge_tts_word_boundary",
+      "words": [
+        {
+          "w": "It",
+          "s": 100,
+          "e": 303
+        },
+        {
+          "w": "is",
+          "s": 318,
+          "e": 477
+        },
+        {
+          "w": "bedtime.",
+          "s": 492,
+          "e": 1247
+        },
+        {
+          "w": "Milo",
+          "s": 1677,
+          "e": 2185
+        },
+        {
+          "w": "puts",
+          "s": 2201,
+          "e": 2491
+        },
+        {
+          "w": "Beep-Bop",
+          "s": 2506,
+          "e": 3014
+        },
+        {
+          "w": "on",
+          "s": 3029,
+          "e": 3145
+        },
+        {
+          "w": "his",
+          "s": 3160,
+          "e": 3290
+        },
+        {
+          "w": "shelf.",
+          "s": 3305,
+          "e": 3871
+        },
+        {
+          "w": "In",
+          "s": 4294,
+          "e": 4497
+        },
+        {
+          "w": "the",
+          "s": 4512,
+          "e": 4584
+        },
+        {
+          "w": "moonlight",
+          "s": 4599,
+          "e": 5122
+        },
+        {
+          "w": "the",
+          "s": 5137,
+          "e": 5253
+        },
+        {
+          "w": "little",
+          "s": 5268,
+          "e": 5631
+        },
+        {
+          "w": "robot",
+          "s": 5645,
+          "e": 6124
+        },
+        {
+          "w": "seems",
+          "s": 6140,
+          "e": 6517
+        },
+        {
+          "w": "to",
+          "s": 6532,
+          "e": 6633
+        },
+        {
+          "w": "smile.",
+          "s": 6648,
+          "e": 7273
+        },
+        {
+          "w": "Tomorrow",
+          "s": 7695,
+          "e": 8290
+        },
+        {
+          "w": "they",
+          "s": 8305,
+          "e": 8421
+        },
+        {
+          "w": "will",
+          "s": 8436,
+          "e": 8581
+        },
+        {
+          "w": "make",
+          "s": 8596,
+          "e": 8828
+        },
+        {
+          "w": "more",
+          "s": 8843,
+          "e": 9162
+        },
+        {
+          "w": "brilliant",
+          "s": 9177,
+          "e": 9845
+        },
+        {
+          "w": "inventions!",
+          "s": 9861,
+          "e": 10747
+        },
+        {
+          "w": "Beep-Bop",
+          "s": 11169,
+          "e": 11764
+        },
+        {
+          "w": "smiles",
+          "s": 11779,
+          "e": 12345
+        },
+        {
+          "w": "on",
+          "s": 12361,
+          "e": 12477
+        },
+        {
+          "w": "the",
+          "s": 12491,
+          "e": 12563
+        },
+        {
+          "w": "shelf",
+          "s": 12579,
+          "e": 12942
+        },
+        {
+          "w": "in",
+          "s": 12956,
+          "e": 13057
+        },
+        {
+          "w": "the",
+          "s": 13073,
+          "e": 13133
+        },
+        {
+          "w": "moonlight.",
+          "s": 13145,
+          "e": 13740
+        }
+      ]
+    }
+  ]
+}
